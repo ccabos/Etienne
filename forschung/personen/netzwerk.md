@@ -486,6 +486,7 @@ graph LR
 | Cure | Rousseau | Ehe, Verwandtschaft, Patenschaft | R1729b-10, R1730-55 |
 | Daix | Martin | Patenschaft | C1737a-18 |
 | Darquier | Delteil | Zeuge oder Amt | C1737a-69 |
+| Darquier | Palmié | Verwandtschaft, Arbeit | S1908-20 |
 | Darquier | Virac | Zeuge oder Amt | C1737a-69 |
 | Dautry | Prunières | Patenschaft | R1731-4 |
 | David | Donadieu / Donnedieu | Ehe, Verwandtschaft | C1737a-5 |
@@ -535,7 +536,7 @@ graph LR
 | Doumerc | Prévôt | Patenschaft | C1737a-80 |
 | Doumerc | Venerailles | Ehe, Verwandtschaft | C1737a-80 |
 | Dubroy | Maurice | Patenschaft | C1737a-43 |
-| Dumas | Pomiés | Ehe, Verwandtschaft | C1737a-24 |
+| Dumas | Pomiès / Pomiés | Ehe, Verwandtschaft | C1737a-24 |
 | Duperié | Rousseau | Patenschaft | R1730-55 |
 | Dupeyré | Grieumard | Ehe, Verwandtschaft | C1737a-40 |
 | Dutil | Lafargue | Zeuge oder Amt | MS1787-6 |
@@ -704,7 +705,9 @@ graph LR
 | Ouvrié | Sudre | Ehe, Verwandtschaft | C1737a-81 |
 | Pagès | Picou | Ehe, Verwandtschaft | C1737a-72 |
 | Pagès | Salèles | Zeuge oder Amt | C1737a-72 |
+| Palmié | Pomiès / Pomiés | Verwandtschaft | S1908-21 |
 | Palmié | Rey | Verwandtschaft | S1908-10 |
+| Palmié | Rossal-Delisle | Verwandtschaft | S1908-23 |
 | Palmié | Serres | Ehe, Verwandtschaft, Patenschaft | MS1787-15, MS1787-18 |
 | Palmié | Thuet | Verwandtschaft | S1907-2, S1908-2 |
 | Pardaillan | Salèles | Patenschaft | C1737a-20 |

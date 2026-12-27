@@ -13,14 +13,16 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Loubradou | 18 | 14 | 1730, 1731, 1771 | Anne Loubradou; Antoine Loubradou; Françoise Loubradou; Jean Loubradou; Jeanne Loubradou; Pierre Loubradou; Suzanne Loubradou; Thomas Loubradou |
 | Soulié | 25 | 14 | 1717, 1729, 1730, 1731 | Antoine Soulié; Catherine Soulié; Gaillarde Soulié; Jean Soulié; Jeanne Soulié; Marguerite Soulié; Marie Soulié; Pierre Soulié |
 | Lacoste / Lacau | 17 | 13 | 1737, 1743, 1771, 1787, 1788, 1789 | Anne Lacoste; Antoine Lacoste; Arnaud Lacoste; Hugues Daniel Lacoste; Jean Lacoste; Jean Lacoste, Schneider; Louis Lacau; Marie Lacoste; Marie Lacoste, verh. Descousis; Pierre Lacoste; Thomas Lacoste |
+| Palmié | 15 | 13 | 1588, 1682, 1685, 1706, 1717, 1733, 1756, 1764, 1771, 1782, 1784, 1788 | Antoine Palmié, Apotheker in Berlin; Antoine-Thomas Palmié, Weinhändler in Berlin; Etienne Palmié, Kaufmann in La Rochelle; Henriette Palmié; Jean Palmié; Jean-Michel Palmié; Jeanne Marie Palmié (Kind, * 1788); Michel Palmié, Stadtrat; Palmié; Paul Palmié; Pierre Palmié in Montevols; Thomas Palmié |
 | Teulières | 15 | 13 | 1717, 1730, 1737, 1743, 1760, 1788, 1789, 1797 | Antoine Teulières; Antoinette Teulières, verh. Lacoste; Guillaumette Teulières; Hugues Teulières; Jean Teulières; Jean Teulières, Advokat; Jeanne Teulières; Laurens Teulières; Pierre Teulières; Teulières |
 | Grimal | 16 | 11 | 1730, 1731, 1737, 1747 | Antoine Grimal; François Grimal; Françoise Grimal; Jean Grimal; Jeanne Grimal; Marie Grimal; Perrette Grimal; Peyronne Grimal; Pierre Grimal |
+| Thuet | 13 | 10 | 1455, 1685, 1734, 1760, 1765, 1766, 1784, 1793, 1795, 1797 | Antoine Thuet; Jacques Thuet; Jacques Thuet, Einnehmer der Forstverwaltung; Jean Thuet; Jean Thuet, Kaufmann in Cap-Français; Laurent Thuet; Louis Thuet; Thomas Thuet; Thomas Thuet der Jüngere, Kaufmann; Thuet |
 | Bedé | 12 | 9 | 1730, 1737, 1787, 1788, 1789 | Anne Bedé; Antoine Bedé; Guillaume Bedé; Jean Bedé; Marie Bedé |
 | Benech | 13 | 9 | 1729, 1731, 1737, 1787, 1788 | Guillaume Benech; Jean Benech; Jeanne Benech; Jeanne Benech (Kind, * 1787); Marie Benech; Pierre Benech; Samuel Benech |
 | Feyt | 1 | 9 | 1728, 1737, 1747 | Jean-Joseph Feyt, Pfarrer von Caussade |
+| Fournier / Fournié | 11 | 9 | 1682, 1717, 1737, 1760, 1764, 1795, 1797 | Antoine Fournié; Antoinette Fournié; Catherine Fournié; Fournier; Fournié; Jean Fournier; Jean Pierre Fournier; Jeanne Fournier; Joseph Fournier; Pierre Fournier; Pierre Fournié |
 | Laffite / Lafite | 11 | 9 | 1729, 1730, 1731, 1788, 1789 | Antoinette Lafite; Jean Lafite; Jean Lafite aus Grézel; Jeanne Laffite; Marie Laffite, verh. Delpech; Marie Lafite |
 | Portal | 14 | 9 | 1730, 1731, 1737, 1788 | Antoine Portal; Antoinette Portal; Barthélemy Portal; Bernard Portal; Blaise Portal; Catherine Portal; Jeanne Portal; Marie Portal |
-| Fournier / Fournié | 10 | 8 | 1682, 1717, 1737, 1760, 1795, 1797 | Antoine Fournié; Antoinette Fournié; Catherine Fournié; Fournié; Jean Fournier; Jean Pierre Fournier; Jeanne Fournier; Joseph Fournier; Pierre Fournier; Pierre Fournié |
 | Gisbert | 6 | 8 | 1729, 1730, 1731, 1771, 1788, 1789 | Etienne Gisbert; Gisbert, Prior von Réalville; Jean Gisbert; Jean Pierre Gisbert; Pierre Gisbert; Sébastien Gisbert |
 | Lafon / Lafond | 11 | 8 | 1730, 1731, 1737, 1760, 1771 | Anne Lafon; Antoine Lafon; Jean Lafon; Jeannette Lafon; Lafond; Marguerite Lafon; Marthe Lafon; Pierre Lafon; Suzanne Lafon |
 | Martin | 13 | 8 | 1730, 1737, 1747 | Catherine Martin; Georges Martin; Jean Martin; Jeanne Grimal; Jeanne Martin; Marie Martin; Martin; Pierre Martin |
@@ -29,7 +31,6 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Andrieu | 13 | 7 | 1729, 1731, 1737 | Antoine Andrieu; Françoise Andrieu; Guillaume Andrieu; Jacques Andrieu; Jean Andrieu; Jeanne Andrieu; Raymond Andrieu |
 | Laëns | 4 | 7 | 1729, 1730 | Joseph Laëns, Wundarzt; Marie Laëns; Marion Laëns |
 | Massip | 10 | 7 | 1737, 1788 | Elisabeth Massip; Guillaume Massip; Guillaume Massip, Sergeweber; Jean Massip; Jeanne Massip; Marie Massip; Pierre Massip |
-| Palmié | 7 | 7 | 1682, 1685, 1717, 1771, 1784, 1788 | Antoine Palmié, Apotheker in Berlin; Antoine-Thomas Palmié, Weinhändler in Berlin; Jean-Michel Palmié; Jeanne Marie Palmié (Kind, * 1788); Michel Palmié; Palmié; Pierre Palmié in Montevols |
 | Valès / Valette | 8 | 7 | 1729, 1731, 1788, 1789 | Catherine Valès; Françoise Valès; Guillaume Valès; Jean Valès; Jeanne Valette; Marie Valette; Marie Valès |
 | Alauzet | 6 | 6 | 1729, 1731 | Hugues Alauzet; Jeanne Alauzet; Joseph Alauzet; Marie Alauzet; Pierre Alauzet, Notar |
 | Borrel | 11 | 6 | 1788, 1789 | Antoinette Borrel; Borrel; François Borrel; Marie Borrel; Marie Borrel (Kind, * und † 1788); Pierre Borrel |
@@ -39,8 +40,8 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Miquel | 12 | 6 | 1737 | Antoinette Miquel; Jacques Miquel; Jean Miquel; Jeanne Miquel; Pierre Miquel; Pons Miquel; Raymond Miquel |
 | Miramon | 10 | 6 | 1730, 1731, 1788 | Anne Miramon; Antoine Miramon; Catherine Miramon; Guillaumette Miramon; Jacques Miramon; Marie Miramon |
 | Perry / Périé | 14 | 6 | 1730, 1737, 1788 | Antoine Perry; Antoinette Perry; Guillaume Périé; Hugues Périé; Jean Perry; Jean Périé; Marguerite Périé; Marie Périé; Pierre Perry |
-| Thuet | 7 | 6 | 1685, 1760, 1766, 1784, 1795, 1797 | Antoine Thuet; Jacques Thuet; Jean Thuet, Kaufmann in Cap-Français; Thomas Thuet; Thomas Thuet der Jüngere, Kaufmann; Thuet |
 | Bec | 6 | 5 | 1737, 1788 | Antoine Bec; Françoise Bec; Jean Bec; Joseph Bec |
+| Boudet / Boute | 5 | 5 | 1682, 1737, 1753, 1764, 1789 | Anne Boudet; Antoinette Boute; Boudet; Pierre Boudet |
 | Burgères | 6 | 5 | 1729, 1730, 1731, 1787 | Anne Burgères; Antoine Burgères; Guillaumette Burgères; Jean Burgères; Jeanne Burgères; Jeanne Burgères, verh. Fouissac |
 | Calvet | 7 | 5 | 1737, 1787, 1789, 1797 | Anne Calvet; Anne Calvet, verh. Bedé; Antoine Calvet; Antoinette Calvet; Etienne Calvet; Jeanne Calvet; Pierre Calvet |
 | Couffinhal | 11 | 5 | 1729, 1730, 1731 | Guillaume Couffinhal; Jacques Couffinhal; Jean Couffinhal; Marguerite Couffinhal; Marie Couffinhal |
@@ -56,7 +57,6 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Viala | 5 | 5 | 1730, 1731 | Anne Viala; Pierre Viala; Suzanne Viala |
 | Alard | 2 | 4 | 1729, 1731, 1737 | Honoré Alard, Richter; Marie Alard |
 | Bosc / Bosque | 3 | 4 | 1737, 1747, 1787 | Antoine Bosc; Bosc; Catherine Bosque |
-| Boudet / Boute | 4 | 4 | 1682, 1737, 1753, 1789 | Anne Boudet; Antoinette Boute; Boudet |
 | Bourrel / Bourrés | 5 | 4 | 1730, 1747, 1788 | Antoine Bourrel; Claire Bourrel; François Bourrés; Jean Bourrel; Thomas Bourrel |
 | Bousquet | 5 | 4 | 1730, 1731, 1737 | Anne Bousquet; Antoine Bousquet; Guillaume Bousquet; Hugues Bousquet; Magdelaine Bousquet |
 | Caors | 2 | 4 | 1730, 1731, 1737, 1747 | Caors, Vikar; Jean Antoine Caors |
@@ -89,6 +89,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Constans | 4 | 3 | 1730, 1731 | Jean Constans; Pierre Constans |
 | Conte / Conté | 4 | 3 | 1737, 1789, 1797 | Jean Baptiste Conte; Jeanne Conté; Pierre Conté |
 | Cure | 2 | 3 | 1729, 1730 | Françoise de Cure; Marguerite de Cure |
+| Darquier | 5 | 3 | 1706, 1737, 1743 | Isabeau Darquier; Jacques Darquier; Jean Darquier; Pierre Darquier; Suzanne Darquier |
 | David | 6 | 3 | 1730, 1737 | Isabeau David; Jacques David; Jean David; Joseph David; Marie David; Pierre David |
 | Decurton | 1 | 3 | 1729, 1730 | Decurton, Vikar |
 | Descousis | 5 | 3 | 1737, 1788, 1789 | Antoinette Descousis; Jean Descousis; Jeanne Descousis; Michel Descousis |
@@ -140,7 +141,6 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Crabillac | 2 | 2 | 1730 | Guillaumette Crabillac; Marie Crabillac |
 | Cros | 3 | 2 | 1737 | Anne Cros; Jean Cros |
 | Cuquel | 2 | 2 | 1730 | Antoine Cuquel; Pierre Cuquel |
-| Darquier | 3 | 2 | 1737, 1743 | Jacques Darquier; Pierre Darquier; Suzanne Darquier |
 | Delgal | 1 | 2 | 1730 | Raymond Delgal |
 | Donadieu / Donnedieu | 3 | 2 | 1737 | Jean Donadieu; Marguerite Donnedieu |
 | Doulet | 3 | 2 | 1737, 1771 | Catherine Doulet; Jean Doulet; Marie Doulet |
@@ -166,6 +166,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Massieye | 3 | 2 | 1737 | Barthélemy Massieye; Jacques Massieye, Kaufmann aus der Dauphiné; Joseph Massieye |
 | Montet | 3 | 2 | 1730, 1737 | Antoinette Montet; Joseph Montet; Pierre Montet |
 | Moysset | 2 | 2 | 1737 | Jacques Moysset (Kind); Jacques Moysset, Schulmeister |
+| Pomiès / Pomiés | 2 | 2 | 1733, 1737 | Pomiès; Renée Pomiés |
 | Quans | 2 | 2 | 1737 | Jeanne Quans; Pierre Quans |
 | Quercy | 5 | 2 | 1730, 1731 | Jean Quercy; Pierre Quercy |
 | Richard | 3 | 2 | 1737 | Arnaud Richard; Jean Richard; Jeanne Richard |
@@ -184,8 +185,8 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Familie | Konfession | Bekannt | Vorbehalt | Belege |
 |---|---|---|---|---|
 | Cabos | nach außen katholisch, protestantischer Hintergrund | 1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt; 1737 leben in Caussade auch Jeanne Cabos, Frau des Advokaten Jean Teulières, und Marie Cabos, Frau des Färbers Hugues Bribes | Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt; Jeanne ist wahrscheinlich Laurens’ Schwester, bei Marie ist es offen | S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35 |
-| Thuet | protestantisch, Kinder katholisch getauft | Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville |  | S1908-8, S2019-2, S1907-2 |
-| Palmié | protestantisch, ein Zweig später katholisch | Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade |  | S1908-2, S1908-3, S2019-1, S1907-2 |
+| Thuet | protestantisch, Kinder katholisch getauft | Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville; 1455 und 1505 als Tuet in Caussade, im 17. Jahrhundert Jacques als Chronist der Religionskriege; Familiengrab in Gouzes | Durchgehende Abstammung seit 1455 nicht belegt. In den gelesenen Kirchenbuchseiten nur 1797 als Grundbesitzer genannt, 1760 als Onkel von Jeanne Fournier (Abschrift) | S1908-8, S2019-2, S1907-2, S1908-18, S1908-22, S1908-25, S1760-1, C1797-2 |
+| Palmié | protestantisch, ein Zweig später katholisch | Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; 1782 Bruch zwischen Berlin und Campieu | Pierre Palmié in Malmary (Montevols, 1788) kann nicht schreiben; eine Verwandtschaft mit den Kaufleuten ist nicht belegt | S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1787-15 |
 | Fournier | neubekehrt, protestantischer Hintergrund | ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade | Verwandtschaft zwischen diesen Personen nicht belegt | S2019-1, S1908-3, S1760-2, C1737a-49 |
 | Teulières | neubekehrt, protestantischer Hintergrund | Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe | Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; die Bauern und Ziegelbrenner Teulières in Saint-Sernin de Montevols (1787–1789) sind eine andere Schicht | S1908-3, S1908-17, S1760-1, C1737a-21, MS1787-42 |
 | Delpech | überwiegend katholisch | 1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“ | Mehrere Zweige; zu welchem die Paten von 1747 gehören, ist offen | S1908-3, S1908-5, S1908-7, C1747-7, C1737a-76 |

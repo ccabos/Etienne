@@ -113,6 +113,7 @@ personen:
     leben: "ab 1764 in Cap-Français, mindestens bis 1767"
     erwaehnungen:
       - {id: S1908-8.2, sicherheit: sicher}
+      - {id: S1908-25.1, sicherheit: sicher}
       - {id: S1907-2.3, sicherheit: wahrscheinlich, grund: "ebenfalls Bruder des Thomas Thuet"}
   antoine-thomas-palmie:
     name: "Antoine-Thomas Palmié, Weinhändler in Berlin"
@@ -120,6 +121,7 @@ personen:
     leben: "† 1811 Berlin"
     erwaehnungen:
       - {id: S1908-10.2, sicherheit: sicher}
+      - {id: S1908-26.3, sicherheit: wahrscheinlich, grund: "„Vetter in Berlin“ 1782; Jean-Michel war 1771 gestorben"}
       - {id: S1907-2.2, sicherheit: wahrscheinlich, grund: "Jean-Michel starb 1771; die Firma hieß „Jean Michel et fils“, der Briefpartner von 1784 ist der Sohn"}
   antoine-palmie:
     name: "Antoine Palmié, Apotheker in Berlin"
@@ -128,6 +130,27 @@ personen:
     erwaehnungen:
       - {id: S1908-2.1, sicherheit: sicher}
       - {id: S1907-2.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
+  michel-palmie:
+    name: "Michel Palmié, Stadtrat"
+    kreis: Thuet und Palmié
+    leben: "1706 Vater eines Sohnes, 1717 aus dem Stadtrat ausgeschlossen; verheiratet mit Isabeau Darquier"
+    erwaehnungen:
+      - {id: S1908-20.2, sicherheit: sicher}
+      - {id: S1908-3.3, sicherheit: wahrscheinlich, grund: "gleicher Name, gleiche Stadt, elf Jahre später"}
+  etienne-palmie:
+    name: "Etienne Palmié, Kaufmann in La Rochelle"
+    kreis: Thuet und Palmié
+    leben: "verkauft 1733 Campieu an seinen Bruder Thomas, um 1764 als alter Mann in La Rochelle"
+    erwaehnungen:
+      - {id: S1908-21.1, sicherheit: sicher}
+      - {id: S1908-24.1, sicherheit: wahrscheinlich, grund: "gleicher Name, gleiche Stadt; 1764 „schöner Greis“"}
+  jacques-thuet-forst:
+    name: "Jacques Thuet, Einnehmer der Forstverwaltung"
+    kreis: Thuet und Palmié
+    leben: "Vetter des jüngeren Thomas, 1767 Mitbesitzer eines Schiffs"
+    erwaehnungen:
+      - {id: S1908-8.3, sicherheit: sicher}
+      - {id: S1908-25.3, sicherheit: wahrscheinlich, grund: "im selben Briefwechsel ohne Zusatz genannt"}
   pierre-larrieu:
     name: Pierre Larrieu, Notar
     kreis: Larrieu

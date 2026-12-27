@@ -7,7 +7,7 @@ Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher lieg
 | Nr. | Was | Welche Frage es klärt |
 |---|---|---|
 | 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis Ende 1736 | Wer war der ältere Bruder? Wann wurde Jean geboren? In Réalville wurde bis Juni 1731 kein Kind des Paares getauft, also ist Caussade der richtige Ort. Im Ancestry-Film mit Etiennes Taufe fehlen diese Jahre vermutlich ([Bericht 05, Abschnitt 7](05_caussade-1737.md)). |
-| 1a | **Derselbe Ancestry-Film, ab der Seite nach Etiennes Taufe** (gezählt ab Bild 420, bis 500) | Jüngere Geschwister, weitere Kinder von Jeanne und Marie Cabos, Tod der Geschwister. Schließt auch den Heiratseintrag C1737-8 ab. |
+| 1a | **Derselbe Ancestry-Film, ab der Seite nach Etiennes Taufe** (gezählt ab Bild 420, bis 500) | Jüngere Geschwister, weitere Kinder von Jeanne und Marie Cabos, Tod der Geschwister. Schließt auch den Heiratseintrag C1737-8 ab. Ab 1734 stehen in den Taufen auch Kinder der **Thuet** (S1908-22). |
 | 1b | **Heirat oder Ehevertrag Teulières × Cabos und Bribes × Cabos, Caussade, vor 1737** | Nennt die Eltern von Jeanne und Marie, wahrscheinlich auch die von **Laurens Cabos**. Das wäre eine Generation mehr. |
 | 2 | **Cap-Français, Saint-Domingue, Dezember 1769**: Begräbnisse der Pfarrei und Tote des Hospitals, bei den [Archives nationales d'outre-mer](http://anom.archivesnationales.culture.gouv.fr/caomec2/recherche.php?territoire=SAINT-DOMINGUE). Gestorben am 11. Dezember, Name Cabos, auch Cabot, Cabau, Cabosse | Wie hieß der Bruder, wie alt war er, was tat er dort? Ob genau dieser Jahrgang erhalten ist, weiß ich nicht. |
 | 3 | **Akten des Notars Pierre Alauzet, Réalville, bis Januar 1731**, vor allem Eheverträge 1729–1730 (Archives départementales de Tarn-et-Garonne, Notariat) | Ehevertrag Cabos-Rey vom Sommer 1729: Namen der Eltern von Laurens und Marie, Mitgift, Verwandte. Vielleicht auch die Verträge von Jean und Marie Cabos 1730 |
@@ -45,6 +45,9 @@ Einen Anfragebrief auf Französisch kann ich vorbereiten.
 | Taufen und Heiraten Cabos, Rey, Lacombe, Teulières vor 1729 | Gemeinsame Urgroßeltern von Anne und Pierre Lacombe |
 | Begräbnisse Caussade 1743 | Der Advokat Jean Teuillères, ohne kirchliche Ehren begraben (S1908-17): Alter, Tag, Umstände |
 | Saint-Sernin de Montevols, 1730–1787 | In Gouzes, sehr wahrscheinlich in dieser Pfarrei, lag das Familiengrab der Thuet: Gibt es dort Spuren von ihnen? |
+| Taufen Caussade, August und September 1706 | Sohn von Michel Palmié und Isabeau Darquier, Pate Jean Darquier im Exil (S1908-20): Vorname, Paten, Verwandtschaft mit dem Berliner Zweig |
+| Sterberegister Caussade, 2. Ventôse VI (20. Februar 1798) | Henriette Palmié: Eltern, damit der Name des Palmié von Campieu (S1908-26) |
+| Heirat Thuet × Palmié, Caussade, etwa 1720–1735 | Verbindet die beiden Familien; Verhältnis zu Antoine Thuet, dem Onkel von Jeanne Fournier |
 | Réalville, Seiten 1–5 des Registers von 1729 | Weitere Heiraten zum Vergleich mit der von Laurens |
 
 ## C. Andere Archive

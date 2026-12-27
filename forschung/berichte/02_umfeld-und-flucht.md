@@ -114,8 +114,8 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche |
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
-| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde |
-| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet |
+| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde; in Caussade seit 1455 genannt (S. 387) |
+| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241) |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
 | **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
 | **Prunes** | Etiennes Pate, Wundarzt | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
@@ -132,6 +132,35 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 Nur Isenburg fällt aus dieser Reihe. [Schluss: Das Muster ist auffällig, eine Vermittlung durch die Kaufleute ist nicht belegt.]
 
 Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie, dann wäre Etienne mit den Berliner Palmié verschwägert gewesen. [Hypothese]
+
+### Palmié und Thuet: was die französischen Quellen hergeben
+
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1787–1789):
+
+| Name | Fund | Einordnung |
+|---|---|---|
+| Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
+| Palmié | 1788 Pierre Palmié und Marie Serres in Malmary, Taufe und Tod der Tochter Jeanne Marie ([MS1787-15 und 18](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md)) | der Vater kann nicht schreiben; Verwandtschaft mit den Kaufleuten nicht belegt |
+
+Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevertrags (S1760-1, nur als Abschrift bekannt).
+
+**In der Stadtgeschichte von 1908 steht viel** ([S1908-18 bis 27](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)):
+
+| Jahr | Palmié | Thuet |
+|---|---|---|
+| 1455, 1505 | | Laurent und Louis Tuet, dieser als Priester (S. 387, 79) |
+| 1588 | Paul, Bürger und Zehntpächter (S. 133) | |
+| 1628 | | Jacques, Chronist der Religionskriege, besitzt einen Turm (S. 66) |
+| um 1669 | Thomas spricht mit anderen für die Hugenotten (S. 160) | |
+| 1706 | Michel lässt in Caussade einen Sohn taufen; der Pate Jean Darquier lebt im Exil (S. 181–182) | |
+| 1733 | Etienne, Kaufmann in La Rochelle, verkauft Campieu an den Bruder Thomas, Arzt (S. 239) | |
+| ab 1734 | | Kinder katholisch getauft, Tote ohne Priester auf eigenem Land begraben (S. 240) |
+| 1756 | Jean bekommt Post aus Cap-Français (S. 236) | |
+| um 1765 | Etienne lebt als alter Mann in La Rochelle (S. 260) | Jeans Laden in Cap-Français ist Anlaufstelle für Leute aus Caussade (S. 261–262) |
+| 1782 | der Berliner Palmié bricht mit dem Vetter in Campieu, dessen Tochter Ordensschwester wird (S. 241) | |
+| 1793 | | Jean übernimmt Nationalgut in Saint-Sernin (S. 337) |
+
+**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor.
 
 ### Woher der Wohlstand kam
 
@@ -167,7 +196,7 @@ Ausgeschlossen ist es nicht. Nach dem Gefecht vom September 1761 flohen viele Be
 | **A** | **Ein weiterer, noch unbekannter Bruder** (jetzt am wahrscheinlichsten) | Beide Texte unterscheiden ihn klar von Etienne; Jean passt schlechter als bisher gedacht | Seine Taufe ist nicht gefunden | Taufen Caussade 1729–1736 |
 | B | Etienne selbst, Überlieferung verwechselt | Das Bulletin nennt ihn „déserteur“ | Beide Texte unterscheiden die Brüder | Militärakten in Vincennes |
 | C | Pierre | – | 1747 geboren, also zehn Jahre jünger; scheidet aus | erledigt |
-| D | Jean | Einziger bekannter Bruder, der älter sein kann; 1760 offen protestantisch getraut | 1795 wird ein „**Cabos, marchand**“ in Caussade als Anhänger der Schreckensherrschaft entwaffnet, neben einem Fournier und einem Thuet (S. 323). Das ist eher Jean als Pierre; dann lebte er dort offen | Kinder des Paares im protestantischen Register ab 1763 (GG 18) |
+| D | Jean | Einziger bekannter Bruder, der älter sein kann; 1760 offen protestantisch getraut | 1795 wird ein „**Cabos, marchand**“ in Caussade als Anhänger der Schreckensherrschaft entwaffnet, neben einem Fournier und einem Thuet (S. 321). Das ist eher Jean als Pierre; dann lebte er dort offen | Kinder des Paares im protestantischen Register ab 1763 (GG 18) |
 
 Zu D: Der Vorname fehlt 1795, es könnte auch Pierre sein. Ein altes Urteil hätte nach der 30-Jahre-Regel in den 1790er Jahren verjährt sein können. Deshalb ist D geschwächt, aber nicht erledigt.
 

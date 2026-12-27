@@ -15,7 +15,7 @@
 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Caussade, Januar–Juni 1737 (Anfang des Registers bis zur Seite vor Etiennes Taufe) | Kirchenbuch (katholisch) | 11 | 83 | vollständig gelesen, zweite Lesung offen |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
-| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 14 | 17 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
+| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 29 | 27 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
@@ -26,9 +26,12 @@
 
 | Datum | Ort | Art | Betrifft | Quelle |
 |---|---|---|---|---|
+| 1455-04-12 | Caussade | Nachricht | Die Thuet gehören zu den alten Familien der Stadt (S. 387, 79, 66) | [S1908-18](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1588-07-08 | Caussade | Nachricht | Palmié in Caussade, 1588 und um 1669 (S. 133, 160) | [S1908-19](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1658 | Caussade | Nachricht | Isaac Cabos tritt zum Katholizismus über (S. 166) | [S1908-1](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1682 | Caussade | Nachricht | Drei protestantische Konsuln abgesetzt | [S2019-1](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | 1685-02-11 | Caussade | Nachricht | Die Berliner Palmié kommen aus Caussade (S. 182–183, 265) | [S1908-2](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1706-08-30 | Caussade | Nachricht | Ein Pate im Exil: Sohn des Michel Palmié (S. 181–182) | [S1908-20](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1717-03-11 | Caussade | Nachricht | Dreizehn „Neubekehrte“ aus dem Stadtrat geworfen (S. 186) | [S1908-3](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1728-02-01 | Caussade | Nachricht | Anfrage: Darf ich Scheinbekehrte trauen? | [S1728-1](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | 1728-04-11 | Caussade | Nachricht | Antwort der Sorbonne: vier Bedingungen | [S1728-2](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
@@ -146,6 +149,8 @@
 | 1731-05-20 | Réalville | Taufe | Jean Resseguié | [R1731-33](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-06-03 | Réalville | Taufe | Jean Bébin | [R1731-34](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | um 1733 | Caussade | Nachricht | Waren, Wege und Märkte (S. 245–248) | [S1908-14](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1733-02-17 | Caussade | Nachricht | Etienne Palmié verkauft Campieu an seinen Bruder (S. 239) | [S1908-21](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1734 | Caussade | Nachricht | Die Thuet lassen katholisch taufen, aber nicht katholisch begraben (S. 240) | [S1908-22](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1736 | Caussade | Nachricht | Begräbnisse ohne Priester (S. 187) | [S1908-15](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Marguerite Cassaignes | [C1737a-4](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Antoinette Cavaillé | [C1737a-26](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -247,11 +252,14 @@
 | 1747-10-29 | Caussade | Begräbnis | Jeanne Prunes, Müllerin | [C1747-5](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-11-01 | Caussade | Taufe | Pierre Cabos | [C1747-7](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1753-04-10 | Caussade | Nachricht | Leute aus dem Raum Caussade in Rotterdam (S. 263) | [S1908-4](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1756-02-18 | Caussade | Nachricht | Ein Brief aus Cap-Français an Jean Palmié (S. 236) | [S1908-23](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1760-02-03 | Caussade | Vertrag | Ehevertrag vor Maître Lacombe | [S1760-1](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1760-02-08 | Caussade | Heirat | Protestantische Trauung | [S1760-2](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1761-09-14 | Caussade | Nachricht | Wer Pastor Rochette verhaftete und wer verurteilt wurde (S. 228–233) | [S1908-5](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1763 | Caussade | Nachricht | Eigene Register der Protestanten ab 1763 (S. 238) | [S1908-6](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1764 | Caussade | Nachricht | Die Kolonie aus Caussade in La Rochelle (S. 259–260) | [S1908-24](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1765 | Caussade | Nachricht | Witwe Delpech kehrt aus Grenada zurück (S. 268) | [S1908-7](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1765 | Caussade | Nachricht | Jean Thuets Laden in Cap-Français als Anlaufstelle (S. 261–262) | [S1908-25](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1766 | Caussade | Nachricht | Thomas Thuet war 1766 beim Onkel in Berlin (S. 254) | [S1908-8](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1769-12-11 | Caussade | Nachricht | Ein Bruder Etiennes stirbt im Hospital von Cap-Français (S. 258) | [S1908-9](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1771 | Caussade | Nachricht | Rey in Berlin, Onkel des Antoine-Thomas Palmié (S. 184) | [S1908-10](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -263,6 +271,7 @@
 | 1771-10-07 | Réalville | Taufe | Jean Petillan | [R1771-6](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | um 1775 | Caussade | Nachricht | Etienne Cabos in Stettin, sein Bruder „pendu en effigie“ (S. 263) | [S1908-11](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1776 | Caussade | Nachricht | Stettin als Hafen für den Weinhandel aus Caussade (S. 264–265) | [S1908-12](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1782-09-10 | Caussade | Nachricht | Der Berliner Palmié sagt sich vom Vetter in Campieu los (S. 241, 307) | [S1908-26](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1784-12-28 | Berlin / Caussade | Nachricht | Thomas Thuet fragt nach Berlin | [S1907-2](sekundaerquellen/1907_bulletin/lesefassung.md) |
 | 1786-11-21 | Berlin / Caussade | Nachricht | Gemeinsame Reise des Adressaten mit „directeur Grodait“ im Jahr 1766 | [S1907-3](sekundaerquellen/1907_bulletin/lesefassung.md) |
 | um 1787 | Caussade | Nachricht | Wie viele Protestanten? (S. 241) | [S1908-16](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -311,7 +320,8 @@
 | 1789-12-10 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Catherine Combettes | [MS1787-41](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | 1789-12-23 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoinette Teulières | [MS1787-42](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | 1789-12-25 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Louis Delpech | [MS1787-43](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| 1795-05-31 | Caussade | Nachricht | „Cabos, marchand“ als Terrorist entwaffnet (S. 323) | [S1908-13](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1793-04-13 | Caussade | Nachricht | Jean Thuet übernimmt Nationalgut in Saint-Sernin (S. 337) | [S1908-27](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1795-05-31 | Caussade | Nachricht | „Cabos, marchand“ als Terrorist entwaffnet (S. 321) | [S1908-13](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1797-12-05 | Caussade | Sterbefall (zivil) | Marianne Valade | [C1797-1](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-08 | Caussade | Sterbefall (zivil) | Antoinette Calvet | [C1797-2](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-12 | Caussade | Sterbefall (zivil) | Jacques Souloumiac | [C1797-3](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |

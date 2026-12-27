@@ -8,12 +8,14 @@ familien:
     belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35]
   - name: Thuet
     konfession: protestantisch, Kinder katholisch getauft
-    bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville"
-    belege: [S1908-8, S2019-2, S1907-2]
+    bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville; 1455 und 1505 als Tuet in Caussade, im 17. Jahrhundert Jacques als Chronist der Religionskriege; Familiengrab in Gouzes"
+    vorbehalt: "Durchgehende Abstammung seit 1455 nicht belegt. In den gelesenen Kirchenbuchseiten nur 1797 als Grundbesitzer genannt, 1760 als Onkel von Jeanne Fournier (Abschrift)"
+    belege: [S1908-8, S2019-2, S1907-2, S1908-18, S1908-22, S1908-25, S1760-1, C1797-2]
   - name: Palmié
     konfession: protestantisch, ein Zweig später katholisch
-    bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade"
-    belege: [S1908-2, S1908-3, S2019-1, S1907-2]
+    bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; 1782 Bruch zwischen Berlin und Campieu"
+    vorbehalt: "Pierre Palmié in Malmary (Montevols, 1788) kann nicht schreiben; eine Verwandtschaft mit den Kaufleuten ist nicht belegt"
+    belege: [S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1787-15]
   - name: Fournier
     konfession: neubekehrt, protestantischer Hintergrund
     bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade"

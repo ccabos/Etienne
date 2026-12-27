@@ -1055,7 +1055,7 @@ S1908-2.2,1685-02-11,nachricht,Caussade,Jean-Michel Palmié,Jean-Michel,Palmié,
 S1908-2.3,1685-02-11,nachricht,Caussade,Thomas Thuet,Thomas,Thuet,erwaehnt,m,,,,Caussade,,,sicher,,1680,1712,
 S1908-3.1,1717-03-11,nachricht,Caussade,Jean Teuillères,Jean,Teulières,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,jean-teulieres-avocat
 S1908-3.2,1717-03-11,nachricht,Caussade,Jean Fournier,Jean,Fournier,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,
-S1908-3.3,1717-03-11,nachricht,Caussade,Michel Palmié,Michel,Palmié,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,
+S1908-3.3,1717-03-11,nachricht,Caussade,Michel Palmié,Michel,Palmié,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,michel-palmie
 S1908-3.4,1717-03-11,nachricht,Caussade,Pierre Soulié,Pierre,Soulié,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,
 S1908-3.5,1717-03-11,nachricht,Caussade,Jean Delpech,Jean,Delpech,erwaehnt,m,,conseiller politique (Stadtrat),,Caussade,,ja,sicher,,1627,1703,
 S1908-4.1,1753-04-10,nachricht,Caussade,Boudet,,Boudet,erwaehnt,m,,négociant (Großkaufmann),,Rotterdam,,ja,sicher,,1663,1739,
@@ -1067,7 +1067,7 @@ S1908-7.1,1765-01-01,nachricht,Caussade,Marie-Anne Vigois,Marie-Anne,Vigois,erwa
 S1908-7.2,1765-01-01,nachricht,Caussade,Etienne Delpech,Etienne,Delpech,erwaehnt,m,,président de chambre (Kammerpräsident),,Grenada (Antillen),,nein,sicher,,1635,1751,
 S1908-8.1,1766-12-01,nachricht,Caussade,Thomas Thuet,Thomas,Thuet,erwaehnt,m,,négociant (Großkaufmann),,Caussade,,ja,sicher,,1728,1740,thomas-thuet
 S1908-8.2,1766-12-01,nachricht,Caussade,Jean Thuet,Jean,Thuet,erwaehnt,m,,négociant au Cap (Kaufmann in Cap-Français),,,,ja,sicher,,1676,1752,jean-thuet
-S1908-8.3,1766-12-01,nachricht,Caussade,Jacques Thuet,Jacques,Thuet,erwaehnt,m,,receveur des Eaux-et-Forêts (Einnehmer der Forstverwaltung),,,,ja,sicher,,1676,1752,
+S1908-8.3,1766-12-01,nachricht,Caussade,Jacques Thuet,Jacques,Thuet,erwaehnt,m,,receveur des Eaux-et-Forêts (Einnehmer der Forstverwaltung),,,,ja,sicher,,1676,1752,jacques-thuet-forst
 S1908-9.1,1769-12-11,nachricht,Caussade,un Cabos,,Cabos,verstorben,m,,,,Cap-Français (Saint-Domingue),,,sicher,,1729,1752,bruder-cap
 S1908-9.2,1769-12-11,nachricht,Caussade,un autre [Etienne Cabos],Etienne,Cabos,erwaehnt,m,,,,Stettin,,ja,sicher,,1679,1755,etienne-cabos
 S1908-10.1,1771-01-01,nachricht,Caussade,des Rey,,Rey,erwaehnt,m,,,,Berlin,,ja,sicher,,1681,1757,
@@ -1083,6 +1083,32 @@ S1908-17.1,1743-01-01,nachricht,Caussade,Jean Teuillères,Jean,Teulières,versto
 S1908-17.2,1743-01-01,nachricht,Caussade,Thomas Lacoste,Thomas,Lacoste,verstorben,m,,avocat (Advokat),,Caussade,,,sicher,,1653,1729,
 S1908-17.3,1743-01-01,nachricht,Caussade,Castelbou,,Castelbou,verstorben,m,,avocat (Advokat),,Caussade,,,sicher,,1653,1729,
 S1908-17.4,1743-01-01,nachricht,Caussade,Suzanne Darquié,Suzanne,Darquier,erwaehnt,w,,,,Caussade,,,sicher,,1653,1729,
+S1908-18.1,1455-04-12,nachricht,Caussade,Laurent Tuet,Laurent,Thuet,erwaehnt,m,,habitant (Einwohner),,Caussade,,ja,sicher,,1365,1441,
+S1908-18.2,1455-04-12,nachricht,Caussade,Louis Tuet,Louis,Thuet,erwaehnt,m,,prêtre (Priester),,Caussade,,,sicher,,1365,1441,
+S1908-18.3,1455-04-12,nachricht,Caussade,Jacques Thuet,Jacques,Thuet,erwaehnt,m,,,,Caussade,,,sicher,,1365,1441,
+S1908-19.1,1588-07-08,nachricht,Caussade,Paul Palmié,Paul,Palmié,erwaehnt,m,,"bourgeois (Bürger), Zehntpächter",,Caussade,,ja,sicher,,1498,1574,
+S1908-19.2,1588-07-08,nachricht,Caussade,Thomas Palmié,Thomas,Palmié,erwaehnt,m,,bourgeois (Bürger),,Caussade,,,sicher,,1498,1574,
+S1908-20.1,1706-08-30,nachricht,Caussade,un fils [Palmié],,Palmié,erwaehnt,m,,,,Caussade,,ja,sicher,,1706,1706,
+S1908-20.2,1706-08-30,nachricht,Caussade,Michel Palmié,Michel,Palmié,erwaehnt,m,,,,Caussade,,ja,sicher,,1616,1692,michel-palmie
+S1908-20.3,1706-08-30,nachricht,Caussade,Isabeau Darquier,Isabeau,Darquier,erwaehnt,w,,,,Caussade,,ja,sicher,,1616,1692,
+S1908-20.4,1706-08-30,nachricht,Caussade,Jean Darquier,Jean,Darquier,erwaehnt,m,,chirurgien (Wundarzt),,außerhalb Frankreichs,,ja,sicher,,1616,1692,
+S1908-21.1,1733-02-17,nachricht,Caussade,Etienne Palmié,Etienne,Palmié,erwaehnt,m,,négociant (Großkaufmann),,La Rochelle,,ja,sicher,,1675,1712,etienne-palmie
+S1908-21.2,1733-02-17,nachricht,Caussade,Thomas Palmié,Thomas,Palmié,erwaehnt,m,,médecin (Arzt),,Caussade,,ja,sicher,,1675,1712,
+S1908-21.3,1733-02-17,nachricht,Caussade,Pomiès,,Pomiès,erwaehnt,m,,,,,,ja,sicher,,1643,1719,
+S1908-22.1,1734-01-01,nachricht,Caussade,les Thuet,,Thuet,erwaehnt,,,,,Caussade,,ja,sicher,,1644,1720,
+S1908-23.1,1756-02-18,nachricht,Caussade,Jean Palmié,Jean,Palmié,erwaehnt,m,,,,Caussade,,ja,sicher,,1666,1742,
+S1908-23.2,1756-02-18,nachricht,Caussade,Rossal-Delisle,,Rossal-Delisle,erwaehnt,m,,capitaine (Kapitän),,Cap-Français (Saint-Domingue),,ja,sicher,,1666,1742,
+S1908-24.1,1764-01-01,nachricht,Caussade,Etienne Palmié,Etienne,Palmié,erwaehnt,m,,,,La Rochelle,,ja,sicher,,1675,1700,etienne-palmie
+S1908-24.2,1764-01-01,nachricht,Caussade,Fournier,,Fournier,erwaehnt,m,,,,La Rochelle,,ja,sicher,,1674,1750,
+S1908-24.3,1764-01-01,nachricht,Caussade,Pierre Boudet,Pierre,Boudet,erwaehnt,m,,armateur (Reeder),,La Rochelle,,ja,sicher,,1704,1705,
+S1908-25.1,1765-01-01,nachricht,Caussade,Jean Thuet,Jean,Thuet,erwaehnt,m,,négociant au Cap (Kaufmann in Cap-Français),,Cap-Français (Saint-Domingue),,ja,sicher,,1675,1751,jean-thuet
+S1908-25.2,1765-01-01,nachricht,Caussade,le Capdétou Thuet,,Thuet,erwaehnt,m,,,,Cap-Français (Saint-Domingue),,,sicher,,1675,1751,
+S1908-25.3,1765-01-01,nachricht,Caussade,Jacques Thuet,Jacques,Thuet,erwaehnt,m,,,,,,ja,sicher,,1675,1751,jacques-thuet-forst
+S1908-26.1,1782-09-10,nachricht,Caussade,Palmié l'aîné de Campieu,,Palmié,erwaehnt,m,,,,Campieu (Caussade),,ja,sicher,,1692,1768,
+S1908-26.2,1782-09-10,nachricht,Caussade,Henriette Palmié,Henriette,Palmié,erwaehnt,w,,religieuse (Ordensschwester),,Caussade,,,sicher,,1692,1768,
+S1908-26.3,1782-09-10,nachricht,Caussade,son cousin de Berlin [Antoine-Thomas Palmié],Antoine-Thomas,Palmié,erwaehnt,m,,,,Berlin,,ja,sicher,,1692,1768,antoine-thomas-palmie
+S1908-27.1,1793-04-13,nachricht,Caussade,Jean Thuet,Jean,Thuet,erwaehnt,m,,,,Caussade,,ja,sicher,,1703,1779,
+S1908-27.2,1793-04-13,nachricht,Caussade,Jean-Agricole Raquin,Jean-Agricole,Raquin,erwaehnt,m,,,,Caussade,,ja,sicher,,1703,1779,
 R1771-0.1,1771-09-29,amtspersonen,Réalville,hebray vicaire / m.e jean pierre hebray,Jean Pierre,Hebray,priester,m,,vicaire (Vikar),,Réalville,ja,,sicher,,1683,1747,hebray-vikar
 R1771-1.1,1771-09-29,taufe,Réalville,[…]armene,,[…]armene,erwaehnt,,,,,Réalville,,,unsicher,,1681,1757,
 R1771-1.2,1771-09-29,taufe,Réalville,jean Serrieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1681,1757,jean-serrieres

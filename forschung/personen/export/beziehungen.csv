@@ -1044,8 +1044,13 @@ S1760-1.9,Antoine Thuet,Onkel,jeanne-fournier,Jeanne Fournier,familie,S1760-1
 S1760-2.3,Lafond,Geistlicher,jean-cabos,Jean Cabos,zeugnis,S1760-2
 S1908-10.1,Rey,Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1908-10
 S1908-2.3,Thomas Thuet,Schwager,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
+S1908-20.3,Isabeau Darquier,Mutter,S1908-20.1,Palmié,familie,S1908-20
+S1908-20.4,Jean Darquier,Pate,S1908-20.1,Palmié,beruf,S1908-20
+S1908-21.3,Pomiès,Schwager,etienne-palmie,"Etienne Palmié, Kaufmann in La Rochelle",familie,S1908-21
+S1908-23.2,Rossal-Delisle,Vetter,S1908-23.1,Jean Palmié,familie,S1908-23
+S1908-25.2,Thuet,Bruder,jacques-thuet-forst,"Jacques Thuet, Einnehmer der Forstverwaltung",familie,S1908-25
+S1908-26.1,Palmié,Vater,S1908-26.2,Henriette Palmié,familie,S1908-26
 S1908-7.1,Marie-Anne Vigois,Ehe,S1908-7.2,Etienne Delpech,beruf,S1908-7
-S1908-8.3,Jacques Thuet,Vetter,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1908-8
 anne-calvet,"Anne Calvet, verh. Bedé",Mutter,MS1787-38.1,Anne Bedé,familie,MS1787-38
 anne-calvet,"Anne Calvet, verh. Bedé",Mutter,MS1787-4.1,Jean Bedé,familie,MS1787-4
 anne-loubradou,Anne Loubradou,Mutter,R1730-54.1,Catherine Cabos,familie,R1730-54
@@ -1062,6 +1067,7 @@ antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabo
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
 antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2
+antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",Vetter,S1908-26.1,Palmié,familie,S1908-26
 antoinette-frigoul,"Antoinette Frigoul, verh. Borrel",Mutter,MS1787-37.1,Marie Borrel,familie,MS1787-37
 antoinette-frigoul,"Antoinette Frigoul, verh. Borrel",Mutter,MS1787-37.2,Pierre Borrel,familie,MS1787-37
 antoinette-frigoul,"Antoinette Frigoul, verh. Borrel",Mutter,MS1787-37.3,Borrel,familie,MS1787-37
@@ -1079,6 +1085,7 @@ bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-ca
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
 decurton,"Decurton, Vikar",Geistlicher,jean-cabos-sergeweber,"Jean Cabos, Sergeweber",zeugnis,R1730-13
+etienne-palmie,"Etienne Palmié, Kaufmann in La Rochelle",Bruder,S1908-21.2,Thomas Palmié,familie,S1908-21
 etienne-saint-genies,"Etienne Saint-Geniès, Wundarzt",Zeuge,jacques-massieye,"Jacques Massieye, Kaufmann aus der Dauphiné",zeugnis,C1737a-81
 francois-borrel,François Borrel,Vater,MS1787-37.1,Marie Borrel,familie,MS1787-37
 francois-borrel,François Borrel,Vater,MS1787-37.2,Pierre Borrel,familie,MS1787-37
@@ -1117,6 +1124,7 @@ jacques-massieye,"Jacques Massieye, Kaufmann aus der Dauphiné",Pate,jacques-moy
 jacques-massieye,"Jacques Massieye, Kaufmann aus der Dauphiné",verheiratet,marguerite-ouvrie,Marguerite Ouvrié,ehe,C1737a-81
 jacques-moysset-schulmeister,"Jacques Moysset, Schulmeister",Vater,jacques-moysset-kind,Jacques Moysset (Kind),familie,C1737-3 C1737a-50
 jacques-moysset-schulmeister,"Jacques Moysset, Schulmeister",verheiratet,marie-ailet,"Marie Ailet, verh. Moysset",ehe,C1737-3 C1737a-50
+jacques-thuet-forst,"Jacques Thuet, Einnehmer der Forstverwaltung",Vetter,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1908-8
 jean-aurel,"Jean Aurel, Vater der Zwillinge",Vater,C1737a-56.1,Jean Aurel,familie,C1737a-56
 jean-aurel,"Jean Aurel, Vater der Zwillinge",Vater,C1737a-57.1,Jean Pierre Aurel,familie,C1737a-57
 jean-aurel,"Jean Aurel, Vater der Zwillinge",verheiratet,francoise-sol,"Françoise Sol, verh. Aurel",ehe,C1737a-56 C1737a-57
@@ -1227,6 +1235,7 @@ marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos,familie,C1747-7
 marie-savi,"Marie Savi, verh. Verbière",Mutter,MS1787-1.1,Verbière,familie,MS1787-1
 marie-savi,"Marie Savi, verh. Verbière",Mutter,MS1787-35.1,Pierre Verbière,familie,MS1787-35
 marie-serres,"Marie Serres, verh. Palmié",Mutter,jeanne-marie-palmie,"Jeanne Marie Palmié (Kind, * 1788)",familie,MS1787-15 MS1787-18
+michel-palmie,"Michel Palmié, Stadtrat",Vater,S1908-20.1,Palmié,familie,S1908-20
 pierre-alauzet,"Pierre Alauzet, Notar",Vater,R1729b-6.1,Joseph Alauzet,familie,R1729b-6
 pierre-alauzet,"Pierre Alauzet, Notar",verheiratet,R1729b-6.3,Marie Meux,ehe,R1729b-6
 pierre-alauzet,"Pierre Alauzet, Notar",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1

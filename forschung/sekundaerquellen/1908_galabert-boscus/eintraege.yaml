@@ -19,16 +19,31 @@ seite:
     - {datei: seite-264.png, herkunft: "Buchseite 264 (PDF-Seite 292), Gallica/BnF"}
     - {datei: seite-265.png, herkunft: "Buchseite 265 (PDF-Seite 293), Gallica/BnF"}
     - {datei: seite-268.png, herkunft: "Buchseite 268 (PDF-Seite 296), Gallica/BnF"}
-    - {datei: seite-323.png, herkunft: "Buchseite 323 (PDF-Seite 351), Gallica/BnF"}
+    - {datei: seite-321.png, herkunft: "Buchseite 321 (PDF-Seite 351), Gallica/BnF"}
     - {datei: seite-182.png, herkunft: "Buchseite 182 (PDF-Seite 210), Gallica/BnF"}
     - {datei: seite-187.png, herkunft: "Buchseite 187 (PDF-Seite 215), Gallica/BnF"}
+    - {datei: seite-066.png, herkunft: "Buchseite 66 (PDF-Seite 88), Gallica/BnF"}
+    - {datei: seite-079.png, herkunft: "Buchseite 79 (PDF-Seite 103), Gallica/BnF"}
+    - {datei: seite-133.png, herkunft: "Buchseite 133 (PDF-Seite 161), Gallica/BnF"}
+    - {datei: seite-160.png, herkunft: "Buchseite 160 (PDF-Seite 188), Gallica/BnF"}
+    - {datei: seite-181.png, herkunft: "Buchseite 181 (PDF-Seite 209), Gallica/BnF"}
+    - {datei: seite-236.png, herkunft: "Buchseite 236 (PDF-Seite 264), Gallica/BnF"}
+    - {datei: seite-239.png, herkunft: "Buchseite 239 (PDF-Seite 267), Gallica/BnF"}
+    - {datei: seite-240.png, herkunft: "Buchseite 240 (PDF-Seite 268), Gallica/BnF"}
+    - {datei: seite-241.png, herkunft: "Buchseite 241 (PDF-Seite 269), Gallica/BnF"}
+    - {datei: seite-260.png, herkunft: "Buchseite 260 (PDF-Seite 288), Gallica/BnF"}
+    - {datei: seite-261.png, herkunft: "Buchseite 261 (PDF-Seite 289), Gallica/BnF"}
+    - {datei: seite-262.png, herkunft: "Buchseite 262 (PDF-Seite 290), Gallica/BnF"}
+    - {datei: seite-307.png, herkunft: "Buchseite 307 (PDF-Seite 335), Gallica/BnF"}
+    - {datei: seite-337.png, herkunft: "Buchseite 337 (PDF-Seite 367), Gallica/BnF"}
+    - {datei: seite-387.png, herkunft: "Buchseite 387 (PDF-Seite 419), Gallica/BnF"}
   archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
   signatur: "ark:/12148/bpt6k378588t"
   link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
   status: "464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft"
   bemerkungen:
-    - "Ganzes Buch: [PDF, 464 Seiten, 18 MB](galabert-boscus_1908_la-ville-de-caussade.pdf). Buchseite = PDF-Seite minus 28. Gemeinfrei; Quelle: gallica.bnf.fr / Bibliothèque nationale de France, nicht kommerzielle Nutzung mit dieser Angabe frei."
-    - "Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 323. Verlesene Formen wurden mitgesucht."
+    - "Ganzes Buch: [PDF, 464 Seiten, 18 MB](galabert-boscus_1908_la-ville-de-caussade.pdf). Von S. 127 bis 310 gilt: Buchseite = PDF-Seite minus 28. Davor und danach verschieben mitgezählte Bildtafeln den Abstand (S. 38 = PDF 60, S. 79 = PDF 103, S. 321 = PDF 351, S. 387 = PDF 419); maßgeblich ist die gedruckte Seitenzahl. Gemeinfrei; Quelle: gallica.bnf.fr / Bibliothèque nationale de France, nicht kommerzielle Nutzung mit dieser Angabe frei."
+    - "Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 321. Verlesene Formen wurden mitgesucht."
     - "Die Stellen auf S. 258 und 263 stützen sich auf den Briefwechsel Thuet–Palmié (1750–1811), damals im Besitz von Mme Valmary, geb. Thuet. Auf denselben Briefen beruht der Aufsatz von 1907 (S1907). Beide Texte sind also keine unabhängigen Zeugen."
     - "Für örtliche Ereignisse nutzen die Verfasser die ungedruckten „Mémoires des Lacombe“: Notare der Familie Lacombe schrieben 150 Jahre lang die Stadtereignisse zwischen ihre Urkunden (S. 175, Fußnote 3; damals Notariat Granié in Caussade)."
 eintraege:
@@ -168,6 +183,7 @@ eintraege:
     anmerkungen:
       - "Damit ist der Empfänger des Berliner Briefes von 1786 bekannt, der „1766 mit Direktor Grodait gereist“ war (S1907-3): sehr wahrscheinlich Thomas Thuet selbst."
       - "Thomas Thuet nahm 1751–1753 und 1754–1756 an zwei Fahrten von Sklavenschiffen teil (S. 250–253). Ein Teil des Wohlstands von Caussade beruhte nach Angabe der Verfasser auf dem Sklavenhandel (S. 248)."
+      - "Auf der ersten Fahrt unterstützten ihn die Onkel Palmié „in Caussade und in Berlin“ (S. 251). Auf der zweiten kaufte er mit Geld von Verwandten und Freunden selbst ein afrikanisches Mädchen, um es in Saint-Domingue weiterzuverkaufen (S. 252–253)."
     personen:
       - {nr: 1, name: "Thomas Thuet", vn: Thomas, nn: Thuet, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Caussade, lebt: ja, geburt: [1728, 1740], bemerkung: "der Jüngere; 1751 Lotsenlehrling"}
       - {nr: 2, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, beruf: "négociant au Cap (Kaufmann in Cap-Français)", lebt: ja}
@@ -252,13 +268,14 @@ eintraege:
     art: nachricht
     datum: 1795-05-31
     bild: [12]
-    titel: "„Cabos, marchand“ als Terrorist entwaffnet (S. 323)"
+    titel: "„Cabos, marchand“ als Terrorist entwaffnet (S. 321)"
     original: |-
       Les terroristes furent, en vertu de la loi du 21 germinal, exclus au nombre de sept, de la Société populaire et désarmés ; ce fut la seule vengeance publique tirée de leurs excès. Voici leurs noms : Joseph Fournier, propriétaire, Cabos, marchand, Jean Fabre, marchand, Jean Antoine Fraïsse-Latour, Pierre Lhospital jeune, Jacques Thuet, de la Placette et Benoît Fraïsse, de Gouzes.
     uebersetzung: |-
       Die Terroristen, sieben an der Zahl, wurden aufgrund des Gesetzes vom 21. Germinal aus der Volksgesellschaft ausgeschlossen und entwaffnet; das war die einzige öffentliche Vergeltung für ihre Ausschreitungen. Hier ihre Namen: Joseph Fournier, Grundbesitzer, Cabos, Kaufmann, Jean Fabre, Kaufmann, Jean Antoine Fraïsse-Latour, Pierre Lhospital der Jüngere, Jacques Thuet von der Placette und Benoît Fraïsse von Gouzes.
     anmerkungen:
       - "„Terroristen“ hießen nach dem Sturz Robespierres die örtlichen Anhänger der Schreckensherrschaft. Der Gemeinderat bestätigte den Beschluss am 12. Prairial III (31. Mai 1795)."
+      - "Bis Ende 2026 stand hier und im Buch „S. 323“; gedruckt ist es S. 321 (Kapitelanfang ohne Seitenzahl zwischen S. 320 und 322)."
       - "Der Vorname fehlt. In Frage kommen Jean Cabos (Kaufmann, vor Dezember 1797 gestorben) und Pierre Cabos (geboren 1747). Für Jean spricht, dass ein Fournier und ein Thuet neben ihm stehen, die Familien seiner Frau."
     personen:
       - {nr: 1, name: "Joseph Fournier", vn: Joseph, nn: Fournier, rolle: erwaehnt, g: m, beruf: "propriétaire (Grundbesitzer)", ort: Caussade, lebt: ja}
@@ -329,3 +346,189 @@ eintraege:
       - {nr: 2, name: "Thomas Lacoste", vn: Thomas, nn: Lacoste, rolle: verstorben, g: m, beruf: "avocat (Advokat)", ort: Caussade}
       - {nr: 3, name: "Castelbou", nn: Castelbou, rolle: verstorben, g: m, beruf: "avocat (Advokat)", ort: Caussade}
       - {nr: 4, name: "Suzanne Darquié", vn: Suzanne, nn: Darquier, rolle: erwaehnt, g: w, ort: Caussade, bemerkung: "1749 ebenso begraben"}
+  - nr: 18
+    art: nachricht
+    datum: 1455-04-12
+    bild: [29, 16, 15]
+    titel: "Die Thuet gehören zu den alten Familien der Stadt (S. 387, 79, 66)"
+    original: |-
+      [S. 387, 12. April 1455:] Les consuls [ausgelassen] avec les habitants [ausgelassen] Aymeric Rolland, Laurent Tuet, [ausgelassen] baillent la charpente de l'église
+      [S. 79, Priester der Kirche von Caussade:] En 1505: Vital de Monsera, [ausgelassen] Vital Andrieu, Louis Tuet, Pierre de Lauda
+      [S. 66, zu 1628:] La tour appartenait alors à Jacques Thuet, l'auteur des Mémoires que nous citerons souvent, elle appartient aujourd'hui à Mme Valmary née Thuet.
+    uebersetzung: |-
+      [S. 387, 12. April 1455:] Die Konsuln [ausgelassen] vergeben zusammen mit den Einwohnern [ausgelassen] Aymeric Rolland, Laurent Tuet [ausgelassen] den Dachstuhl der Kirche
+      [S. 79, Priester der Kirche von Caussade:] Im Jahr 1505: Vital de Monsera, [ausgelassen] Vital Andrieu, Louis Tuet, Pierre de Lauda
+      [S. 66, zu 1628:] Der Turm gehörte damals Jacques Thuet, dem Verfasser der „Mémoires“, die wir oft anführen werden; heute gehört er Mme Valmary, geb. Thuet.
+    anmerkungen:
+      - "Vor der Reformation war also ein Tuet Priester in Caussade; im 17. Jahrhundert ist Jacques Thuet der Chronist der Religionskriege (S. 139–158)."
+      - "Eine durchgehende Abstammung ist nicht belegt. Der Turm („la tour Vermeille“ oder ein Nachbarbau, die Fußnote ist nicht eindeutig) blieb aber bis 1908 mit der Familie verbunden, obwohl er 1637 verkauft wurde."
+    personen:
+      - {nr: 1, name: "Laurent Tuet", vn: Laurent, nn: Thuet, rolle: erwaehnt, g: m, beruf: "habitant (Einwohner)", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Louis Tuet", vn: Louis, nn: Thuet, rolle: erwaehnt, g: m, beruf: "prêtre (Priester)", ort: Caussade, bemerkung: "1505"}
+      - {nr: 3, name: "Jacques Thuet", vn: Jacques, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, bemerkung: "1628 Besitzer des Turms, Verfasser der Mémoires"}
+  - nr: 19
+    art: nachricht
+    datum: 1588-07-08
+    bild: [17, 18]
+    titel: "Palmié in Caussade, 1588 und um 1669 (S. 133, 160)"
+    original: |-
+      [S. 133:] ceux de la paroisse Saint-Vincent d'Antéjac, affermés à Paul Palmié, bourgeois de Caussade, ne s'élevaient qu'à 10 écus de 3 livres; [ausgelassen] le 8 juillet 1588
+      [S. 160:] les huguenots signifient au recteur, par l'organe de leur syndic particulier, Me Daniel Frayssé, bachelier en droit, accompagné de Thomas Palmié, bourgeois et Molinié jeune, marchand, qu'ils devaient être exemptés de cette contribution, [ausgelassen] aussi en vertu de la déclaration royale du 28 mai 1669.
+    uebersetzung: |-
+      [S. 133:] Die [Zehnteinkünfte] der Pfarrei Saint-Vincent d'Antéjac, an Paul Palmié, Bürger von Caussade, verpachtet, betrugen nur 10 Écus zu 3 Livres; [ausgelassen] am 8. Juli 1588
+      [S. 160:] Die Hugenotten teilen dem Pfarrer durch ihren eigenen Syndikus, Maître Daniel Frayssé, Bakkalaureus der Rechte, begleitet von Thomas Palmié, Bürger, und Molinié dem Jüngeren, Kaufmann, mit, dass sie von dieser Abgabe [für den Kirchenbau] befreit sein müssten, [ausgelassen] auch aufgrund der königlichen Erklärung vom 28. Mai 1669.
+    anmerkungen:
+      - "Die Palmié gehören damit schon hundert Jahre vor der Auswanderung nach Berlin zum Bürgertum von Caussade. Um 1669 spricht einer von ihnen für die Protestanten der Stadt."
+      - "Für die zweite Nachricht nennt das Buch kein genaues Jahr, nur „nach Mai 1669“."
+    personen:
+      - {nr: 1, name: "Paul Palmié", vn: Paul, nn: Palmié, rolle: erwaehnt, g: m, beruf: "bourgeois (Bürger), Zehntpächter", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Thomas Palmié", vn: Thomas, nn: Palmié, rolle: erwaehnt, g: m, beruf: "bourgeois (Bürger)", ort: Caussade, bemerkung: "um 1669"}
+  - nr: 20
+    art: nachricht
+    datum: 1706-08-30
+    bild: [19, 13]
+    titel: "Ein Pate im Exil: Sohn des Michel Palmié (S. 181–182)"
+    original: |-
+      Jean Darquier, chirurgien, était hors de France, le 30 août 1706, quand il accepta le parrainage d'un fils de Michel Palmié, et d'Isabeau Darquier, né à Caussade
+    uebersetzung: |-
+      Der Wundarzt Jean Darquier war außerhalb Frankreichs, als er am 30. August 1706 die Patenschaft für einen in Caussade geborenen Sohn von Michel Palmié und Isabeau Darquier annahm.
+    anmerkungen:
+      - "Die Taufe müsste im Kirchenbuch von Caussade 1706 stehen. Der Vorname des Kindes fehlt im Buch."
+      - "Auch die Frau des Berliner Apothekers Antoine Palmié war eine Darquier (Marie, † 1724, S. 182). Die Familien waren also doppelt verbunden und hielten über die Grenze hinweg Kontakt."
+      - "Michel Palmié ist wahrscheinlich der Stadtrat, der 1717 ausgeschlossen wurde (S1908-3)."
+    personen:
+      - {nr: 1, name: "un fils [Palmié]", nn: Palmié, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja, geburt: [1706, 1706], bemerkung: "Vorname nicht genannt"}
+      - {nr: 2, name: "Michel Palmié", vn: Michel, nn: Palmié, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Isabeau Darquier", vn: Isabeau, nn: Darquier, rolle: erwaehnt, g: w, ort: Caussade, lebt: ja}
+      - {nr: 4, name: "Jean Darquier", vn: Jean, nn: Darquier, rolle: erwaehnt, g: m, beruf: "chirurgien (Wundarzt)", ort: "außerhalb Frankreichs", lebt: ja}
+    beziehungen:
+      - {von: 2, art: Vater, zu: 1}
+      - {von: 3, art: Mutter, zu: 1}
+      - {von: 4, art: Pate, zu: 1}
+  - nr: 21
+    art: nachricht
+    datum: 1733-02-17
+    bild: [21]
+    titel: "Etienne Palmié verkauft Campieu an seinen Bruder (S. 239)"
+    original: |-
+      C'est ainsi qu'Etienne Palmié, négociant de La Rochelle, obtint, afin de payer son beau-frère Pomiès, la permission de vendre au prix de 8,000 livres, le domaine de Campieu, le tombeau de famille, et la mouline, à son frère Thomas, médecin à Caussade, et cela en vertu d'un brevet donné par le roi à Marly, le 17 février 1733
+    uebersetzung: |-
+      So erhielt Etienne Palmié, Kaufmann in La Rochelle, um seinen Schwager Pomiès auszahlen zu können, die Erlaubnis, das Gut Campieu, das Familiengrab und die Mühle für 8.000 Livres an seinen Bruder Thomas, Arzt in Caussade, zu verkaufen, aufgrund eines Patents, das der König am 17. Februar 1733 in Marly ausstellte.
+    anmerkungen:
+      - "Der Grund für die Erlaubnis steht im Satz davor: Protestanten durften ihren Besitz nicht frei verkaufen."
+      - "Wie Etienne und Thomas mit dem Berliner Jean-Michel Palmié verwandt waren, sagt das Buch nicht. Campieu ist aber dasselbe Gut, auf dem Antoine 1685 aus der väterlichen Gewalt entlassen wurde (S1908-2)."
+    personen:
+      - {nr: 1, name: "Etienne Palmié", vn: Etienne, nn: Palmié, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: "La Rochelle", lebt: ja, geburt: [1675, 1712]}
+      - {nr: 2, name: "Thomas Palmié", vn: Thomas, nn: Palmié, rolle: erwaehnt, g: m, beruf: "médecin (Arzt)", ort: Caussade, lebt: ja, geburt: [1675, 1712]}
+      - {nr: 3, name: "Pomiès", nn: Pomiès, rolle: erwaehnt, g: m, lebt: ja}
+    beziehungen:
+      - {von: 1, art: Bruder, zu: 2}
+      - {von: 3, art: Schwager, zu: 1}
+  - nr: 22
+    art: nachricht
+    datum: 1734-01-01
+    datum_unsicher: true
+    bild: [22]
+    titel: "Die Thuet lassen katholisch taufen, aber nicht katholisch begraben (S. 240)"
+    original: |-
+      Les registres de l'Etat-civil, à partir de 1734, nous montrent divers protestants, comme les Thuet, présentant leurs enfants au baptême catholique, sauf quand venait la dernière heure à aller, sans appeler le prêtre, dormir leur grand sommeil sous les floraisons grasses de leurs domaines
+    uebersetzung: |-
+      Die Standesregister [gemeint sind die Kirchenbücher] zeigen uns ab 1734 verschiedene Protestanten wie die Thuet, die ihre Kinder zur katholischen Taufe brachten, dann aber, wenn die letzte Stunde kam, ohne den Priester zu rufen, ihren langen Schlaf unter dem üppigen Grün ihrer Güter antraten.
+    anmerkungen:
+      - "Wichtig für die Suche: In den Taufen von Caussade ab 1734 stehen Kinder der Thuet. In den gelesenen Monaten Januar bis Juli 1737 kommt der Name nicht vor."
+      - "Eine katholische Taufe sagt also nichts über den Glauben der Eltern. Das gilt auch für die Taufe von Etienne Cabos 1737."
+    personen:
+      - {nr: 1, name: "les Thuet", nn: Thuet, rolle: erwaehnt, ort: Caussade, lebt: ja, bemerkung: "die Familie, ohne Vornamen"}
+  - nr: 23
+    art: nachricht
+    datum: 1756-02-18
+    bild: [20]
+    titel: "Ein Brief aus Cap-Français an Jean Palmié (S. 236)"
+    original: |-
+      C'était à Roucou, aux portes de la ville que, déjà depuis plusieurs années en 1756 se réunissaient le Jeudi-Saint les protestants caussadais, ainsi qu'en témoigne la lettre suivante, écrite du Cap français par Rossal-Delisle, le 18 février, à son cousin Jean Palmié: « Bezi ame autant de plazé que ses anats, suivant bostre bouno coustumo de cadans, a Roucou, lou Dijos Sant, toujoun lous mêmes acturs. Je vous remercie de tout mon cœur des coupes que vous avez beus à ma santé [ausgelassen] »
+    uebersetzung: |-
+      In Roucou, vor den Toren der Stadt, versammelten sich 1756 schon seit mehreren Jahren am Gründonnerstag die Protestanten von Caussade, wie der folgende Brief bezeugt, den Rossal-Delisle am 18. Februar aus Cap-Français an seinen Vetter Jean Palmié schrieb: „[okzitanisch:] Ich sehe mit ebenso viel Vergnügen, dass ihr nach eurer guten Gewohnheit wie jedes Jahr am Gründonnerstag nach Roucou gegangen seid, immer dieselben Akteure. [französisch:] Ich danke euch von ganzem Herzen für die Becher, die ihr auf meine Gesundheit getrunken habt [ausgelassen]“
+    anmerkungen:
+      - "Die Deutung als Gottesdienst stammt von den Verfassern. Der Brief selbst spricht von einem Treffen mit Wein; vielleicht ist das absichtlich harmlos formuliert."
+      - "Rossal-Delisle war der Kapitän des Sklavenschiffs, auf dem Thomas Thuet 1754–1756 mitfuhr (S. 252–253)."
+      - "Die Übersetzung aus dem Okzitanischen ist ein Vorschlag."
+    personen:
+      - {nr: 1, name: "Jean Palmié", vn: Jean, nn: Palmié, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja, bemerkung: "Bruder des Jean-Michel in Berlin (S. 265)"}
+      - {nr: 2, name: "Rossal-Delisle", nn: "Rossal-Delisle", rolle: erwaehnt, g: m, beruf: "capitaine (Kapitän)", ort: "Cap-Français (Saint-Domingue)", lebt: ja}
+    beziehungen:
+      - {von: 2, art: Vetter, zu: 1}
+  - nr: 24
+    art: nachricht
+    datum: 1764-01-01
+    datum_unsicher: true
+    bild: [24]
+    titel: "Die Kolonie aus Caussade in La Rochelle (S. 259–260)"
+    original: |-
+      Sur le port de la Rochelle l'on voyait alors se promener, en attendant l'arrivée ou le départ de leurs navires, les familles dont les noms suivent: Aliès, Pomiès, Pierre Boudet, Thouron, Durand, Noalhac, deux Rattier, Rigail, Sénilh, Fournier, un beau vieillard du nom d'Etienne Palmié qui avait la goutte depuis cinquante ans, le chevalier Maleville [ausgelassen]. Ils formaient la colonie caussadaise établie depuis longues années déjà.
+      C'était d'instinct que ces familles, toutes protestantes, s'étaient établies à la Rochelle, ancien boulevard du protestantisme
+    uebersetzung: |-
+      Im Hafen von La Rochelle sah man damals, während sie auf die Ankunft oder Abfahrt ihrer Schiffe warteten, die folgenden Familien spazieren gehen: Aliès, Pomiès, Pierre Boudet, Thouron, Durand, Noalhac, zwei Rattier, Rigail, Sénilh, Fournier, einen schönen Greis namens Etienne Palmié, der seit fünfzig Jahren die Gicht hatte, den Chevalier Maleville [ausgelassen]. Sie bildeten die schon seit langen Jahren ansässige Kolonie aus Caussade.
+      Instinktiv hatten sich diese Familien, alle protestantisch, in La Rochelle niedergelassen, dem alten Bollwerk des Protestantismus.
+    anmerkungen:
+      - "„Damals“ meint nach dem Absatz davor die Jahre um 1764–1765."
+      - "Fournier hieß auch die Frau des Jean Cabos. Ob der Fournier in La Rochelle zu ihrer Familie gehört, ist nicht belegt."
+      - "Weiter heißt es: „Alle verschickten nach Cap-Français, nach Holland und nach Preußen Wein und andere Erzeugnisse des Landes“ (S. 261, zu den Häusern in Bordeaux)."
+    personen:
+      - {nr: 1, name: "Etienne Palmié", vn: Etienne, nn: Palmié, rolle: erwaehnt, g: m, ort: "La Rochelle", lebt: ja, geburt: [1675, 1700], bemerkung: "alter Mann"}
+      - {nr: 2, name: "Fournier", nn: Fournier, rolle: erwaehnt, g: m, ort: "La Rochelle", lebt: ja}
+      - {nr: 3, name: "Pierre Boudet", vn: Pierre, nn: Boudet, rolle: erwaehnt, g: m, beruf: "armateur (Reeder)", ort: "La Rochelle", lebt: ja, geburt: [1704, 1705], bemerkung: "† 5. Januar 1780 mit 75 Jahren"}
+  - nr: 25
+    art: nachricht
+    datum: 1765-01-01
+    datum_unsicher: true
+    bild: [25, 26]
+    titel: "Jean Thuets Laden in Cap-Français als Anlaufstelle (S. 261–262)"
+    original: |-
+      Notons le Capdétou Thuet, frère de Jacques, toujours malade au Cap, et qui montrait, en 1755, peu de dispositions pour le commerce. [ausgelassen] tels en 1765 le fils Anglas, établi au Mole Saint-Nicolas, et qui faisait prendre ses lettres au magasin de Jean Thuet, au Cap; tels encore les fils Labiasse [ausgelassen] correspondaient avec leurs parents par l'intermédiaire de Thuet [ausgelassen] Lhospital jeune [ausgelassen] sollicitait auprès de Jean Thuet le modeste office de commis dans son magasin.
+    uebersetzung: |-
+      Erwähnt sei der „Capdétou“ [okzitanisch: der jüngere Sohn] Thuet, Bruder von Jacques, in Cap-Français stets krank, der 1755 wenig Neigung zum Handel zeigte. [ausgelassen] so 1765 der Sohn Anglas, ansässig in Môle Saint-Nicolas, der seine Briefe im Laden von Jean Thuet in Cap-Français abholen ließ; so auch die Söhne Labiasse [ausgelassen] schrieben ihren Eltern durch Vermittlung von Thuet [ausgelassen] Lhospital der Jüngere [ausgelassen] bat Jean Thuet um die bescheidene Stelle eines Gehilfen in seinem Laden.
+    anmerkungen:
+      - "Wer aus Caussade nach Cap-Français kam, meldete sich also bei Jean Thuet. Ein Bruder Etiennes starb dort 1769 im Hospital (S1908-9). Dass er Thuet kannte, ist naheliegend, aber nicht belegt."
+      - "So erklärt sich auch, warum sein Tod in den Briefen der Thuet steht. [Schluss]"
+    personen:
+      - {nr: 1, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, beruf: "négociant au Cap (Kaufmann in Cap-Français)", ort: "Cap-Français (Saint-Domingue)", lebt: ja}
+      - {nr: 2, name: "le Capdétou Thuet", nn: Thuet, rolle: erwaehnt, g: m, ort: "Cap-Français (Saint-Domingue)", bemerkung: "1755; Vorname nicht genannt"}
+      - {nr: 3, name: "Jacques Thuet", vn: Jacques, nn: Thuet, rolle: erwaehnt, g: m, lebt: ja}
+    beziehungen:
+      - {von: 2, art: Bruder, zu: 3}
+  - nr: 26
+    art: nachricht
+    datum: 1782-09-10
+    bild: [23, 27]
+    titel: "Der Berliner Palmié sagt sich vom Vetter in Campieu los (S. 241, 307)"
+    original: |-
+      [S. 241, Fußnote:] La correspondance commerciale de Thomas Thuet parle [ausgelassen] de Palmié l'aîné de Campieu, qui fut renié par son cousin de Berlin, le 10 septembre 1782; sa fille, Henriette, devint religieuse Mirepoise et mourut à Caussade en 1798.
+      [S. 307:] Henriette Palmié, des écoles chrétiennes de Caussade, qui mourut le 2 ventôse an VI (20 février 1798)
+    uebersetzung: |-
+      [S. 241, Fußnote:] Der Geschäftsbriefwechsel des Thomas Thuet spricht [ausgelassen] von Palmié dem Älteren von Campieu, der am 10. September 1782 von seinem Vetter in Berlin verleugnet wurde; seine Tochter Henriette wurde Schwester bei den „Mirepoises“ [katholischer Schulorden] und starb 1798 in Caussade.
+      [S. 307:] Henriette Palmié von den christlichen Schulen in Caussade, die am 2. Ventôse des Jahres VI (20. Februar 1798) starb
+    anmerkungen:
+      - "Die Verfasser führen den Fall als Beispiel dafür an, dass protestantische Familien katholische Zweige hatten. Einen Grund für den Bruch nennen sie nicht ausdrücklich."
+      - "Henriettes Tod müsste im Sterberegister von Caussade für das Jahr VI stehen (C1797 endet vorher)."
+    personen:
+      - {nr: 1, name: "Palmié l'aîné de Campieu", nn: Palmié, rolle: erwaehnt, g: m, ort: "Campieu (Caussade)", lebt: ja}
+      - {nr: 2, name: "Henriette Palmié", vn: Henriette, nn: Palmié, rolle: erwaehnt, g: w, beruf: "religieuse (Ordensschwester)", ort: Caussade, bemerkung: "† 20. Februar 1798"}
+      - {nr: 3, name: "son cousin de Berlin [Antoine-Thomas Palmié]", vn: "Antoine-Thomas", nn: Palmié, rolle: erwaehnt, g: m, ort: Berlin, lebt: ja, bemerkung: "Vorname erschlossen; Jean-Michel war 1771 gestorben"}
+    beziehungen:
+      - {von: 1, art: Vater, zu: 2}
+      - {von: 3, art: Vetter, zu: 1}
+  - nr: 27
+    art: nachricht
+    datum: 1793-04-13
+    bild: [28]
+    titel: "Jean Thuet übernimmt Nationalgut in Saint-Sernin (S. 337)"
+    original: |-
+      Jean-Agricole Raquin avait acquis, le 13 avril 1793, [ausgelassen] la métairie sise à Saint-Sernin au prix de 728 livres 2 sous 6 deniers. Il rétrocéda 3 pièces de ces biens nationaux à Jean Thuet.
+    uebersetzung: |-
+      Jean-Agricole Raquin hatte am 13. April 1793 [ausgelassen] den Pachthof in Saint-Sernin für 728 Livres 2 Sous 6 Deniers erworben. Er trat drei Stücke dieser Nationalgüter an Jean Thuet ab.
+    anmerkungen:
+      - "Nationalgut war beschlagnahmter Kirchenbesitz. Wann die Abtretung geschah, steht nicht da; 1793 ist das Jahr des ersten Kaufs."
+      - "Ob dieser Jean Thuet der frühere Kaufmann in Cap-Français ist, bleibt offen."
+    personen:
+      - {nr: 1, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Jean-Agricole Raquin", vn: "Jean-Agricole", nn: Raquin, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}

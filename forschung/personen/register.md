@@ -137,6 +137,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
+| 1765-01-01 | [S1908-25.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jean Thuet | erwähnt | négociant au Cap (Kaufmann in Cap-Français) | sicher |  |
 | 1766-12-01 | [S1908-8.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jean Thuet | erwähnt | négociant au Cap (Kaufmann in Cap-Français) | sicher |  |
 | 1784-12-28 | [S1907-2.3](../sekundaerquellen/1907_bulletin/lesefassung.md) | Jean Thuet | erwähnt | apothicaire (Apotheker, geplant) | wahrscheinlich | ebenfalls Bruder des Thomas Thuet |
 
@@ -145,6 +146,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1771-01-01 | [S1908-10.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Antoine-Thomas Palmié | erwähnt | négociant en vin (Weinhändler) | sicher |  |
+| 1782-09-10 | [S1908-26.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | son cousin de Berlin [Antoine-Thomas Palmié] | erwähnt |  | wahrscheinlich | „Vetter in Berlin“ 1782; Jean-Michel war 1771 gestorben |
 | 1784-12-28 | [S1907-2.2](../sekundaerquellen/1907_bulletin/lesefassung.md) | J.-M. Palmié | erwähnt | marchand de vin (Weinhändler) | wahrscheinlich | Jean-Michel starb 1771; die Firma hieß „Jean Michel et fils“, der Briefpartner von 1784 ist der Sohn |
 
 **Antoine Palmié, Apotheker in Berlin** (`antoine-palmie`) – aus Caussade, seit 1686 in Berlin
@@ -153,6 +155,27 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1685-02-11 | [S1908-2.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Antoine Palmié | erwähnt | apothicaire (Apotheker) | sicher |  |
 | 1784-12-28 | [S1907-2.4](../sekundaerquellen/1907_bulletin/lesefassung.md) | Antoine Palmié | erwähnt | apothicaire (Apotheker) | sicher | Name, Beruf und Ort |
+
+**Michel Palmié, Stadtrat** (`michel-palmie`) – 1706 Vater eines Sohnes, 1717 aus dem Stadtrat ausgeschlossen; verheiratet mit Isabeau Darquier
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1706-08-30 | [S1908-20.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Michel Palmié | erwähnt |  | sicher |  |
+| 1717-03-11 | [S1908-3.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Michel Palmié | erwähnt | conseiller politique (Stadtrat) | wahrscheinlich | gleicher Name, gleiche Stadt, elf Jahre später |
+
+**Etienne Palmié, Kaufmann in La Rochelle** (`etienne-palmie`) – verkauft 1733 Campieu an seinen Bruder Thomas, um 1764 als alter Mann in La Rochelle
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1733-02-17 | [S1908-21.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Etienne Palmié | erwähnt | négociant (Großkaufmann) | sicher |  |
+| 1764-01-01 | [S1908-24.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Etienne Palmié | erwähnt |  | wahrscheinlich | gleicher Name, gleiche Stadt; 1764 „schöner Greis“ |
+
+**Jacques Thuet, Einnehmer der Forstverwaltung** (`jacques-thuet-forst`) – Vetter des jüngeren Thomas, 1767 Mitbesitzer eines Schiffs
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1765-01-01 | [S1908-25.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jacques Thuet | erwähnt |  | wahrscheinlich | im selben Briefwechsel ohne Zusatz genannt |
+| 1766-12-01 | [S1908-8.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jacques Thuet | erwähnt | receveur des Eaux-et-Forêts (Einnehmer der Forstverwaltung) | sicher |  |
 
 ### Larrieu
 
@@ -975,6 +998,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Boudet, ? | Boudet | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.1](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | Boudet, ? | Boudet | 1753-04-10 | erwähnt | négociant (Großkaufmann) | Rotterdam | [S1908-4.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Boudet, Anne | demoiselle Anne boudet | 1737-06-11 | Mutter |  | Caussade | [C1737a-74.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Boudet, Pierre | Pierre Boudet | 1764-01-01 | erwähnt | armateur (Reeder) | La Rochelle | [S1908-24.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Boudou, Françoise | francoise boudou | 1731-04-01 | Patin |  |  | [R1731-24.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Boudou, Jean | Jean Boudou durbo | 1731-04-01 | Pate |  |  | [R1731-24.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Boudou, Marie | marie boudou | 1789-06-01 | Mutter |  |  | [MS1787-32.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -1150,7 +1174,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cuquel, Pierre | pierre cuquel | 1730-02-26 | Kind |  | Réalville | [R1730-16.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Daix, Françoise | françoise daix | 1737-02-02 | Patin |  |  | [C1737a-18.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Daris, Marie | Marie daris | 1737-02-04 | Mutter |  | Caussade | [C1737a-23.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Darquier, Isabeau | Isabeau Darquier | 1706-08-30 | erwähnt |  | Caussade | [S1908-20.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Darquier, Jacques | sieur jacques darquier marchant | 1737-06-09 | Vater | marchand (Kaufmann) | Caussade | [C1737a-69.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Darquier, Jean | Jean Darquier | 1706-08-30 | erwähnt | chirurgien (Wundarzt) | außerhalb Frankreichs | [S1908-20.4](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Darquier, Pierre | pierre darquier | 1737-06-09 | verstorben |  | Caussade | [C1737a-69.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Darquier, Suzanne | Suzanne Darquié | 1743-01-01 | erwähnt |  | Caussade | [S1908-17.4](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Dautry, Marguerite | marguerite dautry | 1731-01-25 | Patin |  |  | [R1731-4.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -1249,6 +1275,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Fournié, Antoinette | toinete fournié | 1737-03-17 | Patin |  | Caussade | [C1737a-44.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Fournié, Catherine | catherine fournié | 1737-03-17 | Mutter |  | Caussade | [C1737a-44.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Fournié, Pierre | sieur pierre fournier grefier | 1737-04-06 | Vater | greffier (Gerichtsschreiber) | Caussade | [C1737a-49.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Fournier, ? | Fournier | 1764-01-01 | erwähnt |  | La Rochelle | [S1908-24.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Fournier, Jean | Jean Fournier | 1717-03-11 | erwähnt | conseiller politique (Stadtrat) | Caussade | [S1908-3.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Fournier, Jean Pierre | Jean Pierre Fournier | 1760-02-03 | Zeuge/Zeugin |  | Caussade | [S1760-1.8](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | Fournier, Joseph | Joseph Fournier | 1795-05-31 | erwähnt | propriétaire (Grundbesitzer) | Caussade | [S1908-13.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -1624,8 +1651,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pagès, Pierre | pierre pagés presseur d'huile | 1737-06-11 | Bräutigam | presseur d'huile (Ölpresser) | Caussade | [C1737a-72.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Palafré, Marie | marie palafré | 1737-05-10 | Mutter |  | Caussade | [C1737a-58.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Palmié, ? | Palmié | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.2](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
+| Palmié, ? | un fils [Palmié] | 1706-08-30 | erwähnt |  | Caussade | [S1908-20.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, ? | Palmié l'aîné de Campieu | 1782-09-10 | erwähnt |  | Campieu (Caussade) | [S1908-26.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, Henriette | Henriette Palmié | 1782-09-10 | erwähnt | religieuse (Ordensschwester) | Caussade | [S1908-26.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, Jean | Jean Palmié | 1756-02-18 | erwähnt |  | Caussade | [S1908-23.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palmié, Jean-Michel | Jean-Michel Palmié | 1685-02-11 | erwähnt | négociant en vin (Weinhändler) | Berlin | [S1908-2.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
-| Palmié, Michel | Michel Palmié | 1717-03-11 | erwähnt | conseiller politique (Stadtrat) | Caussade | [S1908-3.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, Paul | Paul Palmié | 1588-07-08 | erwähnt | bourgeois (Bürger), Zehntpächter | Caussade | [S1908-19.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, Thomas | Thomas Palmié | 1588-07-08 | erwähnt | bourgeois (Bürger) | Caussade | [S1908-19.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Palmié, Thomas | Thomas Palmié | 1733-02-17 | erwähnt | médecin (Arzt) | Caussade | [S1908-21.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Pan, Françoise | françoise pan | 1788-02-16 | Patin |  | Saint-Sernin | [MS1787-10.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Pardaillan, Jacques | sieur jacques pardaillan maitre chirurgien | 1737-02-02 | Vater | maître chirurgien (Meister-Wundarzt) | Caussade | [C1737a-20.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Pardaillan, Jean | jean pardaillan | 1737-02-02 | Kind |  | Caussade | [C1737a-20.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -1671,6 +1704,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Picou, Jean | Jean Picou | 1730-11-26 | Pate |  |  | [R1730-50.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Picou, Jeanne | Jeanne Picou | 1730-04-30 | Kind |  | Réalville | [R1730-23.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Picou, Jeanne | Jeanne Picou | 1730-04-30 | Patin |  |  | [R1730-23.5](../kirchenbuecher/realville/1730/lesefassung.md) |
+| Pomiès, ? | Pomiès | 1733-02-17 | erwähnt |  |  | [S1908-21.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Pomiés, Renée | Demoiselle renée pomiés | 1737-02-04 | Mutter |  | Caussade | [C1737a-24.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Porramon, Anne | anne de Pourramond | 1731-01-25 | Braut |  | Salcet (Saint-Martin) | [R1731-3.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Porramon, Antoine | Anthoine Pourramond | 1731-04-07 | verstorben |  | Réalville | [R1731-26.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -1729,6 +1763,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Quercy, Pierre | pierre quercy brassier | 1730-02-09 | Bräutigam | brassier (Tagelöhner) | Grimard (Caussade) | [R1730-7.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Quercy, Pierre | Pierre [Quercy] | 1731-05-13 | Vater |  | Taché (Réalville) | [R1731-32.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Rafi, Jacques | jacques rafi brassier | 1737-06-08 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1737a-68.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Raquin, Jean-Agricole | Jean-Agricole Raquin | 1793-04-13 | erwähnt |  | Caussade | [S1908-27.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Ratié, Magdelaine | magdelaine ratié | 1737-06-25 | Mutter der Braut |  | Bouys (Caussade) | [C1737a-82.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Rebières, Jacques | jacques rebieres | 1737-01-22 | Zeuge/Zeugin |  |  | [C1737a-12.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Relié, Guillaume | guillaume reillé munier | 1737-03-05 | Vater des Bräutigams | meunier (Müller) | Caussade | [C1737a-38.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -1763,6 +1798,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Roques, Jean | jean Roques | 1737-04-04 | Kind |  | Sol (Caussade) | [C1737a-48.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Roques, Jeanne | jeanne roques | 1737-04-04 | Patin |  |  | [C1737a-48.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Roques, Pierre | pierre roques laboureur | 1737-04-04 | Vater | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1737a-48.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Rossal-Delisle, ? | Rossal-Delisle | 1756-02-18 | erwähnt | capitaine (Kapitän) | Cap-Français (Saint-Domingue) | [S1908-23.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Roucou, Arnaud | arnauld Roucou | 1730-09-22 | Kind |  | Réalville | [R1730-43.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Roucou, Arnaud | arnauld Roucou tonelier | 1730-09-22 | Pate | tonnelier (Küfer) |  | [R1730-43.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Roucou, François | françois [Roucou] | 1730-09-22 | Vater |  | Réalville | [R1730-43.2](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -1881,10 +1917,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Théron, Marguerite | Marguerite theron de panat | 1737-01-23 | Patin |  | Montricoux | [C1737a-13.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Théron, Marie | marie theron | 1788-01-26 | Patin |  | Réalville | [MS1787-8.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Thou, Jeanne | jeanne de thou | 1730-02-26 | Mutter |  | Martel (Réalville) | [R1730-15.3](../kirchenbuecher/realville/1730/lesefassung.md) |
+| Thuet, ? | les Thuet | 1734-01-01 | erwähnt |  | Caussade | [S1908-22.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Thuet, ? | le Capdétou Thuet | 1765-01-01 | erwähnt |  | Cap-Français (Saint-Domingue) | [S1908-25.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Thuet, ? | Citoyen Thuet | 1797-12-08 | erwähnt | Grundbesitzer (erschlossen) | Caussade | [C1797-2.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Thuet, Antoine | Antoine Thuet | 1760-02-03 | Zeuge/Zeugin |  | Caussade | [S1760-1.9](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
-| Thuet, Jacques | Jacques Thuet | 1766-12-01 | erwähnt | receveur des Eaux-et-Forêts (Einnehmer der Forstverwaltung) |  | [S1908-8.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Thuet, Jacques | Jacques Thuet | 1455-04-12 | erwähnt |  | Caussade | [S1908-18.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Thuet, Jacques | Jacques Thuet, de la Placette | 1795-05-31 | erwähnt |  | Caussade | [S1908-13.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Thuet, Jean | Jean Thuet | 1793-04-13 | erwähnt |  | Caussade | [S1908-27.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Thuet, Laurent | Laurent Tuet | 1455-04-12 | erwähnt | habitant (Einwohner) | Caussade | [S1908-18.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Thuet, Louis | Louis Tuet | 1455-04-12 | erwähnt | prêtre (Priester) | Caussade | [S1908-18.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Thuet, Thomas | Thomas Thuet | 1685-02-11 | erwähnt |  | Caussade | [S1908-2.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Tibaudet, Tobie | tobie Tibaudet | 1730-02-12 | Pate |  |  | [R1730-11.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Timbal, Jean | jean timbal | 1729-12-27 | Pate |  | Réalville | [R1729b-17.4](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |

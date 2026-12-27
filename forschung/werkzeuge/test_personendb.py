@@ -54,7 +54,19 @@ class Bestand(unittest.TestCase):
 
     def test_suche_findet_falsch_gelesene_namen(self):
         for frage, erwartet in [("Etienne Prunet", "C1737-6.4"), ("Jeanne Michel", "C1737-5.1"), ("Geraud Simon", "C1737-4.2")]:
-            self.assertEqual(suche(self.db, frage)[0][1].id, erwartet, frage)
+            treffer = suche(self.db, frage)
+            beste = [t[1].id for t in treffer if t[0] == treffer[0][0]]      # Namensgleiche teilen sich den ersten Platz
+            self.assertIn(erwartet, beste, frage)
+
+    def test_vermutete_verwandtschaft_steht_im_netz_und_wird_geprueft(self):
+        self.assertIn(("C1737a-21.3", "wohl Schwester", "C1737-6.2", "familie"), self.db.bez)
+        db = Datenbank()
+        db.vermutet = [{"von": "X9999-1.1", "art": "wohl Bruder", "zu": "C1737-6.2"}]
+        self.assertTrue(any("X9999-1.1" in f for f in db.pruefen()[0]))
+
+    def test_verlobte_eltern_gelten_nicht_als_verheiratet(self):
+        self.assertIn(("C1737a-71.2", "verlobt", "C1737a-71.3", "ehe"), self.db.bez)
+        self.assertNotIn(("C1737a-71.2", "verheiratet", "C1737a-71.3", "ehe"), self.db.bez)
 
 
 if __name__ == "__main__":

@@ -6,7 +6,9 @@ Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher lieg
 
 | Nr. | Was | Welche Frage es klärt |
 |---|---|---|
-| 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis 1737 | Wer war der ältere Bruder? Wann wurde Jean geboren? In Réalville wurde bis Juni 1731 kein Kind des Paares getauft, also ist Caussade der richtige Ort. |
+| 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis Ende 1736 | Wer war der ältere Bruder? Wann wurde Jean geboren? In Réalville wurde bis Juni 1731 kein Kind des Paares getauft, also ist Caussade der richtige Ort. Im Ancestry-Film mit Etiennes Taufe fehlen diese Jahre vermutlich ([Bericht 05, Abschnitt 7](05_caussade-1737.md)). |
+| 1a | **Derselbe Ancestry-Film, ab der Seite nach Etiennes Taufe** (gezählt ab Bild 420, bis 500) | Jüngere Geschwister, weitere Kinder von Jeanne und Marie Cabos, Tod der Geschwister. Schließt auch den Heiratseintrag C1737-8 ab. |
+| 1b | **Heirat oder Ehevertrag Teulières × Cabos und Bribes × Cabos, Caussade, vor 1737** | Nennt die Eltern von Jeanne und Marie, wahrscheinlich auch die von **Laurens Cabos**. Das wäre eine Generation mehr. |
 | 2 | **Cap-Français, Saint-Domingue, Dezember 1769**: Begräbnisse der Pfarrei und Tote des Hospitals, bei den [Archives nationales d'outre-mer](http://anom.archivesnationales.culture.gouv.fr/caomec2/recherche.php?territoire=SAINT-DOMINGUE). Gestorben am 11. Dezember, Name Cabos, auch Cabot, Cabau, Cabosse | Wie hieß der Bruder, wie alt war er, was tat er dort? Ob genau dieser Jahrgang erhalten ist, weiß ich nicht. |
 | 3 | **Akten des Notars Pierre Alauzet, Réalville, bis Januar 1731**, vor allem Eheverträge 1729–1730 (Archives départementales de Tarn-et-Garonne, Notariat) | Ehevertrag Cabos-Rey vom Sommer 1729: Namen der Eltern von Laurens und Marie, Mitgift, Verwandte. Vielleicht auch die Verträge von Jean und Marie Cabos 1730 |
 | 4 | **Protestantische Register Caussade ab 1763, alte Signatur GG 18**, und 1779–1786, AD 82, ac037-gg15: Cabos, Fournier, Thuet, Teulières | Bekamen Jean und Jeanne nach 1762 Kinder in Caussade? Wenn ja, war er nicht der Verurteilte. |
@@ -15,7 +17,7 @@ Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher lieg
 
 Die Seiten zu Nr. 2 und 5 kann ich von hier aus nicht öffnen.
 
-Erledigt: Réalville September 1729 bis Juni 1731 ([Bericht 04](04_realville-1729-1731.md)); damit sind das Hochzeitsjahr und die Frage nach der üblichen Trauformel geklärt. Außerdem [Galabert/Boscus](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) (Stadtgeschichte), [Donat](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) (Anfrage an die Sorbonne) und [Lenglet](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) (Protestanten in Caussade).
+Erledigt: Caussade Januar bis Juni 1737 ([Bericht 05](05_caussade-1737.md)). Réalville September 1729 bis Juni 1731 ([Bericht 04](04_realville-1729-1731.md)); damit sind das Hochzeitsjahr und die Frage nach der üblichen Trauformel geklärt. Außerdem [Galabert/Boscus](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) (Stadtgeschichte), [Donat](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) (Anfrage an die Sorbonne) und [Lenglet](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) (Protestanten in Caussade).
 
 ### Die wichtigste Spur: die Briefe der Familie Thuet
 
@@ -41,7 +43,8 @@ Einen Anfragebrief auf Französisch kann ich vorbereiten.
 | Bruniquel und Réalville um 1700–1710, Rey | Herkunft der Marie Rey; ein Pierre Rey aus Bruniquel ist 1731 Pate in Réalville |
 | Taufe Anne Cabos, Caussade um 1741–1743 | Paten, weiteres Netzwerk |
 | Taufen und Heiraten Cabos, Rey, Lacombe, Teulières vor 1729 | Gemeinsame Urgroßeltern von Anne und Pierre Lacombe |
-| Seite nach dem 17. Juli 1737 in Caussade | Vervollständigt den Heiratseintrag C1737-8 |
+| Begräbnisse Caussade 1743 | Der Advokat Jean Teuillères, ohne kirchliche Ehren begraben (S1908-17): Alter, Tag, Umstände |
+| Saint-Sernin de Montevols, 1730–1787 | In Gouzes, sehr wahrscheinlich in dieser Pfarrei, lag das Familiengrab der Thuet: Gibt es dort Spuren von ihnen? |
 | Réalville, Seiten 1–5 des Registers von 1729 | Weitere Heiraten zum Vergleich mit der von Laurens |
 
 ## C. Andere Archive
@@ -52,6 +55,7 @@ Einen Anfragebrief auf Französisch kann ich vorbereiten.
 | Aufsatz im [Bulletin 1907](https://gallica.bnf.fr/ark:/12148/bpt6k5663511j), Seiten vor 142 und nach 144 | Gallica |
 | O. de Grenier-Fajal, François Rochette et les trois frères de Grenier (1886): Dokumente zu den Verfolgten von 1761 | Gallica oder Bibliothek |
 | Volksgesellschaft und Gemeinderat Caussade, Mai 1795: Vorname des „Cabos, marchand“ | Stadtarchiv Caussade, Registre des délibérations |
+| Verfügungen des Richters von Caussade über unkirchliche Begräbnisse, 1737–1760; eine von 1749 lag 1908 bei Maître Valmary | Archives départementales de Tarn-et-Garonne, Gericht Caussade; Nachlass Valmary-Thuet |
 | Urteile in Abwesenheit, 1755–1770, Name Cabos | Parlement de Toulouse, Série B, Archives départementales de la Haute-Garonne |
 | Protestantisches Register Montauban 1757–1764, Trauung vom 8. Februar 1760 | Archives départementales de Tarn-et-Garonne |
 | Ehevertrag vom 3. Februar 1760, Notar Lacombe in Caussade | Archives départementales de Tarn-et-Garonne, Notariat |
@@ -66,4 +70,4 @@ Die französischsprachigen Register aus Rotterdam und Berlin sowie die Stettiner
 
 ## Was zu jedem Bild dazugehört
 
-Ort und Pfarrei, Art und Jahr des Registers, Signatur, Bildnummer und wenn möglich der Link. Ohne diese Angaben lässt sich eine Seite später kaum wiederfinden. Bei den acht erfassten Registerabschnitten fehlt die Signatur noch; nur für Caussade 1737 ist sie vermutlich bekannt. Bei den Seiten aus Ancestry hilft ein Bildschirmfoto, auf dem Titel und Bildnummer zu sehen sind.
+Ort und Pfarrei, Art und Jahr des Registers, Signatur, Bildnummer und wenn möglich der Link. Ohne diese Angaben lässt sich eine Seite später kaum wiederfinden. Bei neun der zehn erfassten Registerabschnitte fehlt die Signatur noch; nur bei Saint-Sernin steht sie auf der letzten Seite (6 E 037-4, letzte Ziffer unsicher). Bei den Seiten aus Ancestry hilft ein Bildschirmfoto, auf dem Titel und Bildnummer zu sehen sind.

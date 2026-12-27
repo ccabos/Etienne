@@ -12,11 +12,13 @@
 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | Réalville, Januar–Dezember 1730 (vollständiger Jahrgang) | Kirchenbuch (katholisch) | 11 | 57 | vollständig gelesen, zweite Lesung offen |
 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | Réalville, Januar–Juni 1731 (Seite 1–6 des Registers) | Kirchenbuch (katholisch) | 6 | 35 | vollständig gelesen, zweite Lesung offen |
 | [C1737](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Caussade, Juni–Juli 1737 | Kirchenbuch (katholisch) | 1 | 8 | vollständig gelesen, zweite Lesung offen |
+| [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Caussade, Januar–Juni 1737 (Anfang des Registers bis zur Seite vor Etiennes Taufe) | Kirchenbuch (katholisch) | 11 | 83 | vollständig gelesen, zweite Lesung offen |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
-| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 13 | 16 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
+| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 14 | 17 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
+| [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
 | [S2019](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) | Catherine Lenglet: Protestanten und Katholiken in Caussade (2019) | Sekundärquelle (Fachaufsatz) | 0 | 3 | vollständig gelesen; hier nur kurze Zitate, weil der Text geschützt ist |
 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | Caussade, ziviles Sterberegister, Dezember 1797 (Frimaire–Nivôse an VI) | Zivilstandsregister (kein Kirchenbuch) | 2 | 6 | vollständig gelesen, zweite Lesung offen |
 
@@ -145,6 +147,89 @@
 | 1731-06-03 | Réalville | Taufe | Jean Bébin | [R1731-34](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | um 1733 | Caussade | Nachricht | Waren, Wege und Märkte (S. 245–248) | [S1908-14](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1736 | Caussade | Nachricht | Begräbnisse ohne Priester (S. 187) | [S1908-15](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1737 | Caussade | Taufe | Marguerite Cassaignes | [C1737a-4](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| um 1737 | Caussade | Taufe | Antoinette Cavaillé | [C1737a-26](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-03 | Caussade | Taufe | Marie Grieumard | [C1737a-1](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-04 | Caussade | Taufe | Jean Gabert Bouyssou | [C1737a-2](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-07 | Caussade | Taufe | Antoine Ailet | [C1737a-3](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-09 | Caussade | Taufe | Jacques David | [C1737a-5](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-13 | Caussade | Taufe | Françoise Crantelle | [C1737a-6](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-15 | Caussade | Heirat | Jean Donadieu und Catherine Martin | [C1737a-7](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-15 | Caussade | Heirat | Jean Bedé und Françoise Cas | [C1737a-8](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-17 | Caussade | Taufe | Pierre Vidau | [C1737a-9](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-20 | Caussade | Taufe | Marguerite Bergines | [C1737a-10](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-22 | Caussade | Taufe | Jeanne Salvi | [C1737a-11](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-22 | Caussade | Heirat | Jacques Pecoul und Jeanne Delrieu | [C1737a-12](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-23 | Caussade | Taufe | Jean Raymond Théron | [C1737a-13](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-24 | Caussade | Taufe | Jeanne Salèles | [C1737a-14](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-27 | Caussade | Taufe | Antoinette Courtés | [C1737a-15](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-29 | Caussade | Taufe | Anne Lacoste | [C1737a-16](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-30 | Caussade | Heirat | Antoine Vidal und Marie Barreau | [C1737a-17](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-01 | Caussade | Begräbnis | Antoine Marciel | [C1737a-19](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-02 | Caussade | Taufe | Pierre Martin | [C1737a-18](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-02 | Caussade | Taufe | Jean Pardaillan | [C1737a-20](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-03 | Caussade | Taufe | Pierre Teulières | [C1737a-21](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-04 | Caussade | Taufe | Hugues Daniel Lacoste | [C1737a-22](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-04 | Caussade | Taufe | Marie Cassier | [C1737a-23](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-04 | Caussade | Begräbnis | Namenlose Tochter Dumas | [C1737a-24](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-09 | Caussade | Begräbnis | Marguerite Bayronnat | [C1737a-25](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-10 | Caussade | Taufe | Antoinette Fonlongue | [C1737a-27](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-10 | Caussade | Taufe | Guillaume Longairou | [C1737a-28](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-11 | Caussade | Begräbnis | Pierre Verliac | [C1737a-29](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-17 | Caussade | Taufe | Marie Caubain | [C1737a-30](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-20 | Caussade | Taufe | Jean Belcastel | [C1737a-31](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-26 | Caussade | Heirat | Pierre Perry und Jeanne Courdesse | [C1737a-32](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-28 | Caussade | Taufe | François Molinié | [C1737a-33](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-03 | Caussade | Taufe | Joseph Per | [C1737a-34](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-04 | Caussade | Taufe | Jean Bribes | [C1737a-35](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-05 | Caussade | Heirat | François Linon und Jeanne Clamans | [C1737a-36](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-05 | Caussade | Heirat | Jean Cayrou und Marie Durocher | [C1737a-37](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-05 | Caussade | Heirat | Raymond Relié und Jeanne Conté | [C1737a-38](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-05 | Caussade | Heirat | Jean Martin und Philippe Marciel | [C1737a-39](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-05 | Caussade | Taufe | Jean Pierre Grieumard | [C1737a-40](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-08 | Caussade | Taufe | Marie Rey | [C1737a-41](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-11 | Caussade | Begräbnis | Jean David | [C1737a-42](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-16 | Caussade | Taufe | Pierre Dubroy | [C1737a-43](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-17 | Caussade | Taufe | Jean Veyrès | [C1737a-44](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-21 | Caussade | Begräbnis | Michel Delpech | [C1737a-45](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-22 | Caussade | Taufe | Jean Segui | [C1737a-46](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-03-29 | Caussade | Begräbnis | Jeanne Cambousas | [C1737a-47](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-04 | Caussade | Taufe | Jean Roques | [C1737a-48](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-06 | Caussade | Taufe | Antoine Fournié | [C1737a-49](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-07 | Caussade | Taufe | Jacques Moysset | [C1737a-50](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-10 | Caussade | Begräbnis | Elisabeth Veyrès | [C1737a-52](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-11 | Caussade | Begräbnis | Jean Bajol | [C1737a-53](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-14 | Caussade | Taufe | Jean Longairou | [C1737a-51](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-20 | Caussade | Begräbnis | Jean Doulet | [C1737a-55](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-23 | Caussade | Taufe | Antoine Gardes | [C1737a-54](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-29 | Caussade | Taufe | Jean Aurel | [C1737a-56](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-04-29 | Caussade | Taufe | Jean Pierre Aurel | [C1737a-57](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-10 | Caussade | Taufe | Pierre Ladoux | [C1737a-58](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-14 | Caussade | Heirat | Jean Rival und Jeanne Miquel | [C1737a-59](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-16 | Caussade | Taufe | Antoinette Miquel | [C1737a-60](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-16 | Caussade | Begräbnis | Jeanne Bucays | [C1737a-61](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-19 | Caussade | Taufe | Catherine Grieumard | [C1737a-62](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-25 | Caussade | Taufe | Catherine Delteil | [C1737a-63](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-30 | Caussade | Taufe | Jean Gibert | [C1737a-64](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-30 | Caussade | Taufe | Marie Anne Auteserre | [C1737a-65](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-01 | Caussade | Taufe | Jean Bedenes | [C1737a-66](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-08 | Caussade | Begräbnis | Antoine Brandoui | [C1737a-67](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-08 | Caussade | Begräbnis | Laurent Delpech | [C1737a-68](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-09 | Caussade | Begräbnis | Pierre Darquier | [C1737a-69](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-09 | Caussade | Taufe | Jean Cayrou | [C1737a-70](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-09 | Caussade | Taufe | Françoise Gouzes | [C1737a-71](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-11 | Caussade | Heirat | Pierre Pagès und Françoise Bec | [C1737a-72](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-11 | Caussade | Taufe | Jean Bonnet | [C1737a-73](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-11 | Caussade | Begräbnis | Etienne Calvet | [C1737a-74](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-13 | Caussade | Begräbnis | Gilles Lugan | [C1737a-75](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-18 | Caussade | Begräbnis | Elisabeth Delpech | [C1737a-76](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-22 | Caussade | Begräbnis | Raymonde Guibert | [C1737a-77](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-23 | Caussade | Begräbnis | Joseph Cassaignes | [C1737a-78](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-23 | Caussade | Taufe | Jean Benech, genannt Vidalet | [C1737a-79](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-24 | Caussade | Taufe | Marie Jeanne Doumerc | [C1737a-80](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-25 | Caussade | Heirat | Jacques Massieye und Marguerite Ouvrié | [C1737a-81](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-25 | Caussade | Heirat | Jean Andrieu und Françoise Daynés | [C1737a-82](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-27 | Caussade | Taufe | Jean Benech, genannt Vidalet | [C1737a-83](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-28 | Caussade | Begräbnis | Guillaume Massip | [C1737-1](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-06-30 | Caussade | Taufe | Jean Perry | [C1737-2](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-07-02 | Caussade | Begräbnis | Jacques Moysset (Kind) | [C1737-3](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
@@ -153,6 +238,7 @@
 | 1737-07-10 | Caussade | Taufe | Etienne Cabos | [C1737-6](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-07-12 | Caussade | Taufe | Guillaume Henry Bernadou | [C1737-7](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-07-17 | Caussade | Heirat | Heirat, nur der Anfang (Namen auf der nächsten Seite) | [C1737-8](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| um 1743 | Caussade | Nachricht | Drei Advokaten ohne kirchliche Ehren begraben (S. 187) | [S1908-17](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1747-10-01 | Caussade | Taufe | Pierre Bourdoncle | [C1747-6](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-10-18 | Caussade | Taufe | Marie Linon | [C1747-1](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-10-22 | Caussade | Taufe | Jean Marcilhac | [C1747-2](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
@@ -180,8 +266,51 @@
 | 1784-12-28 | Berlin / Caussade | Nachricht | Thomas Thuet fragt nach Berlin | [S1907-2](sekundaerquellen/1907_bulletin/lesefassung.md) |
 | 1786-11-21 | Berlin / Caussade | Nachricht | Gemeinsame Reise des Adressaten mit „directeur Grodait“ im Jahr 1766 | [S1907-3](sekundaerquellen/1907_bulletin/lesefassung.md) |
 | um 1787 | Caussade | Nachricht | Wie viele Protestanten? (S. 241) | [S1908-16](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1787 | Saint-Sernin de Montevols (bei Caussade) | Taufe | [Vorname fehlt] Verbière | [MS1787-1](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-10-01 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jeanne Benech | [MS1787-2](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-10-20 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jean Chaubard | [MS1787-3](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-10-21 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Bedé | [MS1787-4](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-10-22 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Catherine Per | [MS1787-5](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-11-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Louis Lafargue | [MS1787-6](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1787-11-30 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Carbonnel | [MS1787-7](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-01-26 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Portal | [MS1787-8](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-02-05 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jean Descousis und Marie Lacoste | [MS1787-9](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-02-16 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Françoise Alba | [MS1787-10](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-03-02 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Gisbert | [MS1787-11](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-04-27 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Joseph Cavaillé | [MS1787-12](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-05-03 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Gabrielle Treilles | [MS1787-13](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-05-13 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoinette Combettes | [MS1787-14](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-05-19 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jeanne Marie Palmié | [MS1787-15](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-08-04 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jeanne Marie Palmié | [MS1787-18](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-08-05 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marguerite Courdesse | [MS1787-16](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-08-08 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Sicard | [MS1787-17](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-08-27 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marguerite Maynard | [MS1787-19](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-08-27 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Borrel | [MS1787-20](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-09-05 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Françoise Fourtet | [MS1787-21](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-09-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Delpech | [MS1787-22](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-10-19 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jeanne Portal | [MS1787-23](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-10-28 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jeanne Benech | [MS1787-24](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-10-31 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Pouzergues | [MS1787-25](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-10-31 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Borrel | [MS1787-26](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1788-12-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoine Teulières | [MS1787-27](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| um 1789 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoinette Borrel | [MS1787-33](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| um 1789 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Anne Bedé | [MS1787-38](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | um 1789 | Caussade | Nachricht | Die Thuet blieben protestantisch | [S2019-2](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | um 1789 | Caussade | Nachricht | Handel mit dem Norden, Geld in der Karibik | [S2019-3](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
+| 1789-01-03 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Descousis | [MS1787-28](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-05-19 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Pierre Gisbert | [MS1787-29](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-05-25 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Catherine Arbus | [MS1787-30](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-05-27 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Moulet, genannt Causon | [MS1787-31](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-06-01 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | François Gaben, genannt Marot | [MS1787-32](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-09-17 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jacques Louis Teysseyre und Jeanne Gautier | [MS1787-34](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-09-17 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Pierre Verbière | [MS1787-35](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-09-20 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoine Cavalié | [MS1787-36](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-09-26 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Drei Kinder Borrel (Marie, Pierre, ein Neugeborenes) | [MS1787-37](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-10-31 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoinette Combettes | [MS1787-39](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-12-04 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoine Lacoste | [MS1787-40](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-12-10 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Catherine Combettes | [MS1787-41](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-12-23 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoinette Teulières | [MS1787-42](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| 1789-12-25 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Louis Delpech | [MS1787-43](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | 1795-05-31 | Caussade | Nachricht | „Cabos, marchand“ als Terrorist entwaffnet (S. 323) | [S1908-13](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1797-12-05 | Caussade | Sterbefall (zivil) | Marianne Valade | [C1797-1](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-08 | Caussade | Sterbefall (zivil) | Antoinette Calvet | [C1797-2](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |

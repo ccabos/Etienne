@@ -74,6 +74,10 @@
 
 *Bild 13: seite-182.png, Herkunft: Buchseite 182 (PDF-Seite 210), Gallica/BnF*
 
+![Seite 14](seite-187.png)
+
+*Bild 14: seite-187.png, Herkunft: Buchseite 187 (PDF-Seite 215), Gallica/BnF*
+
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
@@ -152,7 +156,7 @@ Cette conversion d'un personnage avantageusement connu amena bientôt après cel
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| S1908-3.1 | Jean Teuillères | erwähnt | conseiller politique (Stadtrat); Caussade |  |
+| S1908-3.1 | Jean Teuillères | erwähnt | conseiller politique (Stadtrat); Caussade | Jean Teulières, Advokat |
 | S1908-3.2 | Jean Fournier | erwähnt | conseiller politique (Stadtrat); Caussade |  |
 | S1908-3.3 | Michel Palmié | erwähnt | conseiller politique (Stadtrat); Caussade |  |
 | S1908-3.4 | Pierre Soulié | erwähnt | conseiller politique (Stadtrat); Caussade |  |
@@ -211,7 +215,7 @@ Cette conversion d'un personnage avantageusement connu amena bientôt après cel
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | S1908-5.1 | Raymond Delpech Saint-Maurice | Beamter | ancien officier (ehemaliger Offizier); Caussade |  |
-| S1908-5.2 | Etienne Saint-Géniès | Beamter | chirurgien, consul (Wundarzt und Konsul); Caussade |  |
+| S1908-5.2 | Etienne Saint-Géniès | Beamter | chirurgien, consul (Wundarzt und Konsul); Caussade | Etienne Saint-Geniès, Wundarzt |
 | S1908-5.3 | Raymond Delpech | Beamter | consul (Konsul); Caussade |  |
 
 
@@ -434,23 +438,24 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 
 ## S1908-15 · Nachricht · Begräbnisse ohne Priester (S. 187)
 
-**Eintrag:** 1.1.1736 (geschätzt)
+**Eintrag:** 1.1.1736 (geschätzt) · **Bild:** 14
 
 **Original**
 
 > Ces déconfès [ausgelassen] étaient, en vertu d'une ordonnance royale de 1736, enterrés à la brune, sans les honneurs de la sépulture ecclésiastique. [ausgelassen] on allait déposer leur dépouille mortelle dans un coin de leurs domaines, au pied de cyprès [ausgelassen]
 >
-> [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu [ausgelassen] celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
+> [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu, celui de Pomiés, est de l'autre côté du Traversié, près de la route de Labénèche, sous trois ormes séculaires; celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
 
 **Übersetzung**
 
 > Diese ohne Beichte Verstorbenen [ausgelassen] wurden aufgrund einer königlichen Verordnung von 1736 in der Dämmerung begraben, ohne die Ehren eines kirchlichen Begräbnisses. [ausgelassen] Man legte ihre sterbliche Hülle in einen Winkel ihrer Güter, am Fuß von Zypressen [ausgelassen]
 >
-> [Fußnote:] Das Grab der Familie Palmié liegt auf dem Gut Campieu [ausgelassen], das der Thuet auf dem Gut Gouzes, das der Familie Fournier in La Rengade.
+> [Fußnote:] Das Grab der Familie Palmié liegt auf dem Gut Campieu, das der Pomiés jenseits des Traversié nahe der Straße nach Labénèche unter drei jahrhundertealten Ulmen, das der Thuet auf dem Gut Gouzes, das der Familie Fournier in La Rengade.
 
 **Anmerkungen**
 
-- 1743 wurde unter anderen ein Advokat Jean Teuillères so begraben.
+- Wen das 1743 traf, steht in S1908-17.
+- Gouzes liegt nach dem Kirchenbuch von 1788/89 in der Nachbarpfarrei Saint-Sernin de Montevols (MS1787-8).
 
 
 ## S1908-16 · Nachricht · Wie viele Protestanten? (S. 241)
@@ -468,3 +473,29 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 **Anmerkungen**
 
 - Die Zahl für 1787 ist aus 27 Geburten hochgerechnet (27 mal 25, also rund 675).
+
+
+## S1908-17 · Nachricht · Drei Advokaten ohne kirchliche Ehren begraben (S. 187)
+
+**Eintrag:** 1.1.1743 (geschätzt) · **Bild:** 14
+
+**Original**
+
+> Ainsi fut-il fait en 1743 pour Thomas Lacoste, Jean Teuillères et Castelbou, avocats; de même encore en 1749 pour Suzanne Darquié, le juge Raymond ayant fait son ordonnance, appuyée d'un appointement du procureur Péchoier.
+
+**Übersetzung**
+
+> So geschah es 1743 mit Thomas Lacoste, Jean Teuillères und Castelbou, Advokaten; ebenso noch 1749 mit Suzanne Darquié, nachdem Richter Raymond seine Verfügung erlassen hatte, gestützt auf einen Bescheid des Prokurators Péchoier.
+
+**Anmerkungen**
+
+- „So“ bezieht sich auf die „déconfès“: Menschen, die ohne die Sakramente der katholischen Kirche starben, also Protestanten bis zuletzt.
+- Jean Teuillères ist sehr wahrscheinlich der Advokat, der 1737 mit Jeanne Cabos einen Sohn taufen lässt (C1737a-21).
+- Die Verfügung von 1749 lag 1908 bei Maître Valmary (Fußnote 3), vermutlich in derselben Familie wie die Briefe der Thuet (Mme Valmary, geb. Thuet).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-17.1 | Jean Teuillères | verstorben | avocat (Advokat); Caussade | Jean Teulières, Advokat |
+| S1908-17.2 | Thomas Lacoste | verstorben | avocat (Advokat); Caussade |  |
+| S1908-17.3 | Castelbou | verstorben | avocat (Advokat); Caussade |  |
+| S1908-17.4 | Suzanne Darquié | erwähnt | Caussade; 1749 ebenso begraben |  |

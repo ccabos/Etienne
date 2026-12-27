@@ -1,6 +1,6 @@
 # Bericht 02: Umfeld, Rolle der Familie und die Flucht
 
-Stand: 27. Dezember 2026, vierte Fassung, ergänzt um Réalville 1729–1731. Grundlage: 140 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es erst 21 Einträge; Aussagen über „die“ Bewohner der Stadt sind vorläufig. Die neuen Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus.
+Stand: 27. Dezember 2026, fünfte Fassung, ergänzt um Caussade Januar bis Juni 1737. Grundlage: 266 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md).
 
 Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
@@ -8,6 +8,7 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 
 - Die Cabos gehörten zur lesenden, handelnden Oberschicht der Kleinstadt. Ihr Umfeld bestand aus Kaufleuten, Notaren, einem Advokaten und Wundärzten.
 - **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Der Vergleich mit elf weiteren Paaren in Réalville zeigt: Diese Auflagen waren die Ausnahme. Das Paar galt der Kirche also als verdächtig.
+- **Auch die nächste Verwandtschaft hielt am protestantischen Glauben fest.** Der Advokat Jean Teulières, Mann einer Jeanne Cabos, wurde 1743 sehr wahrscheinlich ohne kirchliche Ehren begraben.
 - Die Vorfahren lebten zwischen zwei Welten: 1729 nach außen katholisch, 1760 eine protestantische Trauung, 1771 wieder eine katholische.
 - **Ein Bruder Etiennes starb am 11. Dezember 1769 im Hospital von Cap-Français** in der Karibik (heute Cap-Haïtien, Haiti).
 - **Der ältere Bruder wurde in Caussade „pendu en effigie“, im Bildnis gehängt.** Er war also zum Tod verurteilt. Den Grund kannten auch die Verfasser von 1908 nicht. Ob er der Tote von 1769 ist, ist offen.
@@ -17,13 +18,13 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 
 ## 2. Wie man lebte
 
-**Schnell getauft.** In Caussade lagen bei neun von zwölf Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
+**Schnell getauft.** In Caussade lagen 1737 und 1747 bei 50 von 59 Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
 
-**Früh gestorben.** Unter den 15 Verstorbenen der ersten acht Aufnahmen sind acht Kinder, sieben davon höchstens drei Jahre alt. In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
+**Früh gestorben.** In Caussade sind im ersten Halbjahr 1737 zehn der 21 Begrabenen Kinder, neun davon höchstens zwei Jahre alt; vier weitere tote Säuglinge nennt nur ein Randvermerk. In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
 
-**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Textil und Handwerk prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. [Beleg]
+**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Handwerk und Textil prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. Unter den Vätern und Bräutigamen von 1737 sind Tagelöhner (10) und Bauern (9) am häufigsten, dann Schuhmacher (6) und Zimmerleute (5). [Beleg]
 
-**Schreiben trennt die Schichten.** Auf den Seiten von 1737 und 1747 ist für 25 Laien vermerkt, ob sie unterschreiben: 11 können es, 14 nicht. Im Umkreis der Cabos unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
+**Schreiben trennt die Schichten.** Auf den Seiten von 1737 und 1747 ist für 178 unterscheidbare Personen vermerkt, ob sie unterschreiben: 49 können es, 127 nicht, bei zweien schwankt es. Im engsten Umkreis von Laurens und Marie unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
 
 **Ort des Grabes als Rang.** Die Tochter des ersten Schöffen von Réalville wurde 1771 in der Kirche begraben, die übrigen Toten auf dem Friedhof (R1771-2). [Beleg]
 
@@ -52,6 +53,10 @@ Im Dezember 1658 trat der angesehene Protestant de Lolmie zum Katholizismus übe
 1717 warf der Intendant dreizehn „Neubekehrte“ aus dem Stadtrat, weil sie ihre katholischen Pflichten nicht erfüllten. Darunter sind ein **Teuillères** (Vettern der Cabos), ein **Fournier** (Familie von Jeans Frau) und ein **Palmié** (S. 186). Als Altkatholiken blieben nur der Syndikus und drei Räte übrig, darunter ein **Delpech** und ein **Soulié**. Diese beiden Namen tragen auch Pate und Trauzeuge der Cabos. Die Familie hatte also Verbindungen in beide Lager. [Schluss aus Namen, Verwandtschaft nicht belegt]
 
 Dieselbe Seite erklärt, warum Protestanten ihre Kinder katholisch taufen ließen: „pour jouir des avantages de l'état-civil et éviter la confiscation des biens“, also wegen des Personenstands und um ihren Besitz nicht zu verlieren.
+
+### Der Schwager wurde ohne Kirche begraben
+
+Im Februar 1737 lässt der Advokat **Jean Teulières** mit **Jeanne Cabos**, wahrscheinlich einer Schwester von Laurens, einen Sohn taufen (C1737a-21). 1743 wird in Caussade ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, wie es mit Menschen geschah, die ohne die Sakramente starben (S. 187, [S1908-17](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)). Es ist sehr wahrscheinlich derselbe Mann. Damit steht der protestantische Hintergrund der Cabos nicht mehr allein auf dem Heiratseintrag von 1729. [Schluss, [Bericht 05](05_caussade-1737.md)]
 
 ### Der Pfarrer der Cabos traute seinen Leuten nicht
 
@@ -106,12 +111,13 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
 | **Larrieu** | „Larieu de cabos“ unterschreibt 1730, „Cabos de Larrieu“ 1771 | wohl zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
 | **Laëns, Alauzet, Rochin** | Trauzeugen 1729; Laëns ist 1730 Pate neben Marianne Larrieu | führende Schicht von Réalville; Alauzets Akten könnten den Ehevertrag enthalten |
-| **Teulières** | Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über fast 40 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen |
+| **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche |
+| **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
 | **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde |
 | **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
-| **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
+| **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
 | **Prunes** | Etiennes Pate, Wundarzt | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
 
 ### Die Handelsstraße der Leute aus Caussade
@@ -158,7 +164,7 @@ Ausgeschlossen ist es nicht. Nach dem Gefecht vom September 1761 flohen viele Be
 
 | | Hypothese | Dafür | Dagegen | Was sie entscheiden würde |
 |---|---|---|---|---|
-| **A** | **Ein weiterer, noch unbekannter Bruder** (jetzt am wahrscheinlichsten) | Beide Texte unterscheiden ihn klar von Etienne; Jean passt schlechter als bisher gedacht | Seine Taufe ist nicht gefunden | Taufen Caussade und Réalville 1729–1737 |
+| **A** | **Ein weiterer, noch unbekannter Bruder** (jetzt am wahrscheinlichsten) | Beide Texte unterscheiden ihn klar von Etienne; Jean passt schlechter als bisher gedacht | Seine Taufe ist nicht gefunden | Taufen Caussade 1729–1736 |
 | B | Etienne selbst, Überlieferung verwechselt | Das Bulletin nennt ihn „déserteur“ | Beide Texte unterscheiden die Brüder | Militärakten in Vincennes |
 | C | Pierre | – | 1747 geboren, also zehn Jahre jünger; scheidet aus | erledigt |
 | D | Jean | Einziger bekannter Bruder, der älter sein kann; 1760 offen protestantisch getraut | 1795 wird ein „**Cabos, marchand**“ in Caussade als Anhänger der Schreckensherrschaft entwaffnet, neben einem Fournier und einem Thuet (S. 323). Das ist eher Jean als Pierre; dann lebte er dort offen | Kinder des Paares im protestantischen Register ab 1763 (GG 18) |

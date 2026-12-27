@@ -17,6 +17,7 @@ import sys
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 
@@ -58,6 +59,7 @@ def ohne_akzente(text):
     return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
 
 
+@lru_cache(maxsize=None)
 def falten(name):
     """Kleinschreibung ohne Akzente, Anreden und Partikel."""
     n = ohne_akzente(str(name or "")).lower().replace("œ", "oe").replace("æ", "ae")
@@ -66,6 +68,7 @@ def falten(name):
     return re.sub(r"[^a-z]", "", n)
 
 
+@lru_cache(maxsize=None)
 def lautform(gefaltet):
     """Grobe Lautform für französisch-okzitanische Schreibungen des 18. Jahrhunderts."""
     n = gefaltet
@@ -84,42 +87,46 @@ def lautform(gefaltet):
 _AEHNLICH = ("nu", "uv", "nv", "ij", "iy", "sf", "lt", "sl", "ce", "rv", "ao", "mn", "ct", "ei", "bl",
              "dl", "kr", "hk", "pq", "st", "sr", "gy", "sz", "rn", "ft", "fl", "ec", "ea", "xr", "td",
              "cx", "ae", "bh", "dt")
-VERWECHSLUNG = {frozenset(p) for p in _AEHNLICH}
-LIGATUR = {frozenset(p) for p in (("m", "in"), ("m", "ni"), ("m", "ui"), ("m", "rn"), ("w", "vv"),
-                                  ("d", "cl"), ("u", "ii"), ("n", "ii"), ("h", "li"), ("y", "ij"))}
+VERWECHSLUNG = {p for q in _AEHNLICH for p in (q, q[::-1])}
+LIGATUR = {p for x, y in (("m", "in"), ("m", "ni"), ("m", "ui"), ("m", "rn"), ("w", "vv"), ("d", "cl"),
+                          ("u", "ii"), ("n", "ii"), ("h", "li"), ("y", "ij")) for p in ((x, y), (y, x))}
 
 
+def _luecken(s):
+    """Kosten für das Auslassen jedes einzelnen Buchstabens."""
+    return [0.2 if i > 0 and c == s[i - 1]                      # Doppelbuchstabe
+            else 0.35 if i == len(s) - 1 and c in "stxzde"      # stummer Auslaut
+            else 0.5 if c == "h" else 1.0 for i, c in enumerate(s)]
+
+
+@lru_cache(maxsize=None)
 def abstand(a, b):
     """Gewichteter Editierabstand: Lesefehler sind billig, echte Unterschiede teuer."""
-    za, zb = len(a), len(b)
-    d = [[0.0] * (zb + 1) for _ in range(za + 1)]
-
-    def luecke(s, i):
-        if i > 0 and s[i] == s[i - 1]:
-            return 0.2                      # Doppelbuchstabe
-        if i == len(s) - 1 and s[i] in "stxzde":
-            return 0.35                     # stummer Auslaut
-        return 0.5 if s[i] == "h" else 1.0
-
-    for i in range(1, za + 1):
-        d[i][0] = d[i - 1][0] + luecke(a, i - 1)
-    for j in range(1, zb + 1):
-        d[0][j] = d[0][j - 1] + luecke(b, j - 1)
-    for i in range(1, za + 1):
-        for j in range(1, zb + 1):
-            x, y = a[i - 1], b[j - 1]
-            tausch = 0.0 if x == y else 0.45 if frozenset((x, y)) in VERWECHSLUNG else 1.0
-            if tausch == 1.0 and i == j == 1:
-                tausch = 1.4                # Anfangsbuchstaben sind meist verlässlich
-            wert = min(d[i - 1][j - 1] + tausch, d[i - 1][j] + luecke(a, i - 1), d[i][j - 1] + luecke(b, j - 1))
-            if j > 1 and frozenset((x, b[j - 2:j])) in LIGATUR:
-                wert = min(wert, d[i - 1][j - 2] + 0.45)
-            if i > 1 and frozenset((a[i - 2:i], y)) in LIGATUR:
-                wert = min(wert, d[i - 2][j - 1] + 0.45)
-            d[i][j] = wert
-    return d[za][zb]
+    ka, kb = _luecken(a), _luecken(b)
+    zeile = [0.0]
+    for k in kb:
+        zeile.append(zeile[-1] + k)
+    davor = None                                # vorletzte Zeile, nur für Ligaturen
+    for i, x in enumerate(a):
+        neu = [zeile[0] + ka[i]]
+        for j, y in enumerate(b):
+            if x == y:
+                tausch = 0.0
+            elif x + y in VERWECHSLUNG:
+                tausch = 0.45
+            else:
+                tausch = 1.0 if i or j else 1.4         # Anfangsbuchstaben sind meist verlässlich
+            wert = min(zeile[j] + tausch, zeile[j + 1] + ka[i], neu[j] + kb[j])
+            if j and (x, b[j - 1:j + 1]) in LIGATUR:
+                wert = min(wert, zeile[j - 1] + 0.45)
+            if i and (a[i - 1:i + 1], y) in LIGATUR:
+                wert = min(wert, davor[j] + 0.45)
+            neu.append(wert)
+        davor, zeile = zeile, neu
+    return zeile[-1]
 
 
+@lru_cache(maxsize=None)
 def aehnlichkeit(a, b):
     """0 = völlig verschieden, 1 = gleich."""
     fa, fb = falten(a), falten(b)
@@ -257,6 +264,7 @@ class Datenbank:
         roh = yaml.safe_load((self.basis / "personen/personen.yaml").read_text("utf-8"))
         self.personen = roh.get("personen") or {}
         self.ausschluss = {frozenset((x["a"], x["b"])): x["grund"] for x in roh.get("nicht_identisch") or []}
+        self.vermutet = roh.get("vermutet") or []
         datei = self.basis / "personen/familien.yaml"
         self.familien = (yaml.safe_load(datei.read_text("utf-8")) or {}).get("familien") or [] if datei.exists() else []
         self.person_von = {}
@@ -287,7 +295,8 @@ class Datenbank:
 
             verbinde(rolle["vater"], "Vater", haupt, "familie")
             verbinde(rolle["mutter"], "Mutter", haupt, "familie")
-            verbinde(rolle["vater"], "verheiratet", rolle["mutter"], "ehe")
+            paar = "verlobt" if e.get("eltern") == "verlobt" else "verheiratet"      # „fiancés“ statt „mariés“
+            verbinde(rolle["vater"], paar, rolle["mutter"], "ehe")
             verbinde(rolle["braeutigam"], "verheiratet", rolle["braut"], "ehe")
             for seite in ("braeutigam", "braut"):
                 verbinde(rolle["vater_" + seite], "Vater", rolle[seite], "familie")
@@ -307,17 +316,23 @@ class Datenbank:
                 verbinde([i for i in rolle[r] if int(i.rsplit(".", 1)[1]) not in ausdruecklich],
                          art, ziel, "zeugnis")
             for b in e.get("beziehungen") or []:
-                klasse = "familie" if re.search(
-                    r"onkel|tante|bruder|schw[aäi]|vetter|neffe|mutter|vater|verwandt|ehefrau|sohn|tochter",
-                    b["art"].lower()) else "hinweis" if b["art"].startswith(("vertritt", "dieselbe")) else "beruf"
-                self.bez.append((f"{eid}.{b['von']}", b["art"], f"{eid}.{b['zu']}", klasse))
+                self.bez.append((f"{eid}.{b['von']}", b["art"], f"{eid}.{b['zu']}", self._klasse(b["art"])))
+        for v in self.vermutet:                 # Schlüsse über mehrere Einträge hinweg, aus personen.yaml
+            if v["von"] in self.erw and v["zu"] in self.erw:
+                self.bez.append((v["von"], v["art"], v["zu"], self._klasse(v["art"])))
+
+    @staticmethod
+    def _klasse(art):
+        if re.search(r"onkel|tante|bruder|schw[aäei]|vetter|neffe|mutter|vater|verwandt|ehefrau|sohn|tochter", art.lower()):
+            return "familie"
+        return "hinweis" if art.startswith(("vertritt", "dieselbe")) else "beruf"
 
     def verwandte(self, eid):
         """Namen der Ehepartner, Eltern und Kinder einer Erwähnung: {art: [Erwaehnung]}"""
         if not hasattr(self, "_verw"):
             self._verw = defaultdict(lambda: defaultdict(list))
             for von, art, zu, _ in self.bez:
-                if art == "verheiratet":
+                if art in ("verheiratet", "verlobt"):
                     self._verw[von]["Ehepartner"].append(self.erw[zu])
                     self._verw[zu]["Ehepartner"].append(self.erw[von])
                 elif art in ("Vater", "Mutter"):
@@ -517,6 +532,8 @@ class Datenbank:
                         fehler.append(f"{eid}.{p['nr']}: geburt muss [frühestens, spätestens] sein")
                     if p.get("unterschrift") not in (None, "ja", "nein"):
                         fehler.append(f"{eid}.{p['nr']}: unterschrift muss ja oder nein sein")
+                if e.get("eltern") not in (None, "verlobt"):
+                    fehler.append(f"{eid}: eltern kennt nur den Wert „verlobt“")
                 for b in e.get("beziehungen") or []:
                     if not {b["von"], b["zu"]} <= nummern:
                         fehler.append(f"{eid}: Beziehung verweist auf fehlende Person")
@@ -536,6 +553,7 @@ class Datenbank:
             fehler += [f"familien.yaml/{f['name']}: Beleg {b} gibt es nicht" for b in f.get("belege", []) if b not in self.eintraege]
         fehler += [f"personen.yaml: {i} ist mehreren Personen zugeordnet" for i, n in gesehen.items() if n > 1]
         fehler += [f"nicht_identisch: Erwähnung {i} gibt es nicht" for k in self.ausschluss for i in k if i not in self.erw]
+        fehler += [f"vermutet: Erwähnung {v[k]} gibt es nicht" for v in self.vermutet for k in ("von", "zu") if v[k] not in self.erw]
         return fehler, hinweise
 
 

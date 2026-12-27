@@ -18,6 +18,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/02_umfeld-und-flucht.md](berichte/02_umfeld-und-flucht.md) | Alltag, Stellung der Familie, Netzwerk, Fluchthypothesen |
 | [berichte/03_suchliste.md](berichte/03_suchliste.md) | Welche Seiten als Nächstes helfen |
 | [berichte/04_realville-1729-1731.md](berichte/04_realville-1729-1731.md) | Réalville nach der Hochzeit der Eltern: Cabos, Larrieu, Trauzeugen, Alltag in Zahlen |
+| [berichte/05_caussade-1737.md](berichte/05_caussade-1737.md) | Caussade im halben Jahr vor Etiennes Geburt: Jeanne Cabos und der Advokat Teulières, Alltag in Zahlen |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |
@@ -41,6 +42,7 @@ Seiten ohne den Namen Cabos sind ebenso willkommen. Paten, Zeugen und Nachbarn e
 
 1. **Erwähnung.** Jede Nennung bleibt so stehen, wie sie im Register steht, mit eigener Kennung: `C1737-6.4` ist Seite C1737, Eintrag 6, Person 4. Unsichere Lesungen und andere mögliche Lesarten werden mitgespeichert.
 2. **Person.** In `personen/personen.yaml` steht, welche Erwähnungen dieselbe Person sind: *sicher*, *wahrscheinlich* oder *möglich*, jeweils mit Grund. Irrtümer lassen sich dort korrigieren, ohne die Quelle anzutasten.
+   Verwandtschaft, die erst aus mehreren Einträgen folgt, steht dort unter `vermutet`, mit Grund und einem „wohl“ oder „vielleicht“ in der Bezeichnung.
 3. **Vorschlag.** Das Programm sucht weitere Übereinstimmungen. Es kennt typische Lesefehler (n/u, s/t, L/S), Lautformen, Namensvarianten (Etienne/Etiene, Miquel/Michel) und prüft Alter, Lebensdaten, Beruf, Ort und Verwandte. Es legt nie selbst Personen zusammen.
 
 ## Bedienung

@@ -1,0 +1,1162 @@
+seite:
+  id: MS1787
+  titel: "Saint-Sernin de Montevols, September 1787 bis Dezember 1789"
+  ort: "Saint-Sernin de Montevols (bei Caussade)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1787
+  datierung: "Sicher: Jeder Eintrag nennt das Jahr. Nur der erste ist aus der Reihenfolge datiert, weil sein Anfang fehlt."
+  sprache: Französisch
+  schreiber: "Bosc, 1787 Pfarrverweser („vicaire régent“), ab Januar 1788 Pfarrer"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“)"
+  signatur: "6 E 037-4 (Bleistift auf der letzten Seite, letzte Ziffer unsicher)"
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 398; Bildschirmfoto IMG_0551, zugeschnitten"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 399; Bildschirmfoto IMG_0550, zugeschnitten"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 400; Bildschirmfoto IMG_0549, zugeschnitten"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 401; Bildschirmfoto IMG_0548, zugeschnitten"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 402; Bildschirmfoto IMG_0547, zugeschnitten"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 403; Bildschirmfoto IMG_0546, zugeschnitten"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 404; Bildschirmfoto IMG_0545, zugeschnitten"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 405; Bildschirmfoto IMG_0544, zugeschnitten"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 406; Bildschirmfoto IMG_0543, zugeschnitten"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 407; Bildschirmfoto IMG_0542, zugeschnitten"}
+  bemerkungen:
+    - "Nachbarpfarrei im Gerichtsbezirk von Caussade. Die Seiten liegen im Film unmittelbar vor dem Register von Caussade 1737."
+    - "Der Kopf von 1788 und der von 1789 sagen es ausdrücklich: Der Richter von Caussade, Jean Liausu, nummeriert und zeichnet die Blätter ab."
+    - "Auf den Heften steht, wann sie abgeliefert wurden: 6. Februar 1788, 27. Januar 1789, 30. Januar 1790."
+    - "Der Pfarrer schreibt den Ort „Montevols“, „Montebols“, „Montebouls“ und „Montevouls“."
+    - "Bildnummer 398 ist abgelesen, die übrigen sind gezählt."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1787-09-30
+    titel: "Geistliche und Richter der Seiten"
+    personen:
+      - {nr: 1, name: "Bosc vic. reg. / Bosc curé", nn: Bosc, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", unterschrift: ja, bemerkung: "1787 noch vicaire régent (Pfarrverweser)"}
+      - {nr: 2, name: "Gerlié curé", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", unterschrift: ja, bemerkung: "nur am 30. November 1787"}
+      - {nr: 3, name: "jean Liausu juge", vn: Jean, nn: Liausu, rolle: beamter, g: m, beruf: "conseiller du roi, juge (königlicher Rat und Richter von Caussade)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: taufe
+    datum: 1787-09-30
+    datum_unsicher: true
+    ereignis: 1787-09-29
+    bild: [1, 2]
+    titel: "[Vorname fehlt] Verbière"
+    original: |-
+      [...]
+      ||
+      et à marie savi mariés habitans de la présente parroisse
+      et à été baptisé le lendemain par moy soussigné
+      parrein à été pierre verbiere grand pere marreine
+      marguerite savi épouse d'antoine gardes de st
+      martin de sesquieres, non signés pour ne sçavoir de ce requis   Bosc vic. reg.
+    uebersetzung: |-
+      [Der Anfang steht auf der nicht erfassten Seite davor: ein Kind Verbière, Sohn des … Verbière] und der Marie Savi, Eheleute, Einwohner der hiesigen Pfarrei, ist am folgenden Tag von mir, dem Unterzeichneten, getauft worden. Pate war der Großvater Pierre Verbière. Patin war Marguerite Savi, Ehefrau des Antoine Gardes aus Saint-Martin de Sesquières. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrverweser.
+    anmerkungen:
+      - "Vorname und Tag des Kindes stehen auf der vorhergehenden Seite. Das Datum hier ist aus der Reihenfolge erschlossen."
+    personen:
+      - {nr: 1, name: "[Kind] verbiere", nn: Verbière, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "marie savi", vn: Marie, nn: Savi, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 3, name: "pierre verbiere", vn: Pierre, nn: Verbière, rolle: pate, g: m, unterschrift: nein, bemerkung: "Großvater"}
+      - {nr: 4, name: "marguerite savi", vn: Marguerite, nn: Savi, rolle: patin, g: w, ort: "Saint-Martin de Sesquières", unterschrift: nein, bemerkung: "Ehefrau des Antoine Gardes"}
+      - {nr: 5, name: "antoine gardes", vn: Antoine, nn: Gardes, rolle: erwaehnt, g: m, ort: "Saint-Martin de Sesquières"}
+    beziehungen:
+      - {von: 3, art: "Großvater", zu: 1}
+      - {von: 4, art: "Ehefrau", zu: 5}
+  - nr: 2
+    art: taufe
+    datum: 1787-10-01
+    ereignis: 1787-09-30
+    bild: [1]
+    titel: "Jeanne Benech"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le trentieme
+      jour du mois de septembre naquit au vilage de gaben
+      nau présente parroisse jeanne {guillaumme} Benech
+      {travailleur} fille legitime à guilhomme Benech
+      travailleur et à marie perbosc mariés de la présente
+      parroisse {et} fut baptisée le lendemain par moy
+      soussigné. parrein à été jean lacoste tailleur et
+      marreine, jeanne catherine lafargue de la parroisse
+      non signés pour ne sçavoir de ce requis
+      Bosc vic. reg. aprouvant la rature
+    uebersetzung: |-
+      Jeanne Benech, eheliche Tochter des Guillaume, Arbeiter, und der Marie Perbosc, Eheleute aus dem Weiler Gabennau in hiesiger Pfarrei, ist am 30. September 1787 geboren und am 1. Oktober getauft worden. Pate: Jean Lacoste, Schneider. Patin: Jeanne Catherine Lafargue. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrverweser.
+    personen:
+      - {nr: 1, name: "jeanne Benech", vn: Jeanne, nn: Benech, rolle: kind, g: w, ort: "Gabennau (Saint-Sernin)"}
+      - {nr: 2, name: "guilhomme Benech travailleur", vn: Guillaume, nn: Benech, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Gabennau (Saint-Sernin)"}
+      - {nr: 3, name: "marie perbosc", vn: Marie, nn: Perbosc, rolle: mutter, g: w, ort: "Gabennau (Saint-Sernin)"}
+      - {nr: 4, name: "jean lacoste tailleur", vn: Jean, nn: Lacoste, rolle: pate, g: m, beruf: "tailleur (Schneider)", ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 5, name: "jeanne catherine lafargue", vn: "Jeanne Catherine", nn: Lafargue, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 3
+    art: begraebnis
+    datum: 1787-10-20
+    ereignis: 1787-10-19
+    bild: [1]
+    titel: "Jean Chaubard"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le dix neuf{ieme}
+      jour du mois d'octobre mourut jean chaubard âgé d'environ
+      trois mois fils à antoine chaubard aubergiste de
+      caussade et d'anne laussagrives mariés habitans de caussade
+      et à été enseveli le lendemain par moy soussigné en
+      présence d'antoine chaubard pere de l'enfant et de
+      pierre combettes son pere nourricier. non signés pour ne
+      sçavoir de ce requis   Bosc vic reg
+    uebersetzung: |-
+      Am 19. Oktober 1787 starb Jean Chaubard, etwa drei Monate alt, Sohn des Antoine Chaubard, Gastwirt in Caussade, und der Anne Laussagrives, Eheleute und Einwohner von Caussade. Er wurde am folgenden Tag von mir, dem Unterzeichneten, begraben, in Gegenwart des Vaters Antoine Chaubard und des Pflegevaters Pierre Combettes. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrverweser.
+    anmerkungen:
+      - "Beleg für das Ammenwesen: Ein Gastwirt aus der Stadt gibt seinen Säugling zu einer Familie aufs Land. Dort stirbt er mit drei Monaten."
+    personen:
+      - {nr: 1, name: "jean chaubard", vn: Jean, nn: Chaubard, rolle: verstorben, g: m, ort: "Caussade", alter: 0.25, bemerkung: "in Pflege bei einer Amme in Saint-Sernin"}
+      - {nr: 2, name: "antoine chaubard aubergiste", vn: Antoine, nn: Chaubard, rolle: vater, g: m, beruf: "aubergiste (Gastwirt)", ort: "Caussade", unterschrift: nein}
+      - {nr: 3, name: "anne laussagrives", vn: Anne, nn: Laussagrives, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre combettes", vn: Pierre, nn: Combettes, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Pflegevater (père nourricier)"}
+    beziehungen:
+      - {von: 4, art: "Pflegevater", zu: 1}
+  - nr: 4
+    art: taufe
+    datum: 1787-10-21
+    ereignis: 1787-10-21
+    bild: [1]
+    titel: "Jean Bedé"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le vingt unieme
+      jour du mois d'octobre naquit jean Bédé fils légitime
+      d'antoine Bédé et d'anne calvet mariés de la présente
+      parroisse et à été baptisé le même jour par moy
+      soussigné. parrein à été jean couderc de blaujou de la
+      parroisse de labeneche et marreine marie perbosc
+      épouse de guilhomme Benech de la parroisse non signés pour ne sçavoir de ce requis   Bosc vic. reg
+    uebersetzung: |-
+      Jean Bedé, ehelicher Sohn des Antoine und der Anne Calvet, Eheleute aus hiesiger Pfarrei, ist am 21. Oktober 1787 geboren und am selben Tag getauft worden. Pate: Jean Couderc, aus Blaujou in der Pfarrei Labenèche. Patin: Marie Perbosc, Ehefrau des Guillaume Benech. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrverweser.
+    personen:
+      - {nr: 1, name: "jean Bédé", vn: Jean, nn: Bedé, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "antoine Bédé", vn: Antoine, nn: Bedé, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "anne calvet", vn: Anne, nn: Calvet, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean couderc", vn: Jean, nn: Couderc, rolle: pate, g: m, ort: "Blaujou (Labenèche)", unterschrift: nein}
+      - {nr: 5, name: "marie perbosc", vn: Marie, nn: Perbosc, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Ehefrau des Guillaume Benech"}
+  - nr: 5
+    art: taufe
+    datum: 1787-10-22
+    ereignis: 1787-10-22
+    bild: [1]
+    titel: "Catherine Per"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le vingt
+      deusieme jour du mois d'octobre naquit catherine per
+      fille legitime de françois per dit laussel et de guillelme
+      Balaxin mariés de la présente parroisse <et a été baptisée le même jour> parrein à été
+      jean Balaxin et marreine catherine per habitans de
+      la parroisse non signés pour ne sçavoir de ce requis
+      Bosc vic. reg. approuvant l'interligne
+    uebersetzung: |-
+      Catherine Per, eheliche Tochter des François, genannt Laussel, und der Guillelme Balaxin, Eheleute aus hiesiger Pfarrei, ist am 22. Oktober 1787 geboren und am selben Tag getauft worden. Pate: Jean Balaxin. Patin: Catherine Per. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrverweser.
+    personen:
+      - {nr: 1, name: "catherine per", vn: Catherine, nn: Per, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "françois per dit laussel", vn: François, nn: Per, rolle: vater, g: m, ort: "Saint-Sernin", beiname: "dit Laussel"}
+      - {nr: 3, name: "guillelme Balaxin", vn: Guillelme, nn: Balaxin, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean Balaxin", vn: Jean, nn: Balaxin, rolle: pate, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 5, name: "catherine per", vn: Catherine, nn: Per, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 6
+    art: taufe
+    datum: 1787-11-04
+    ereignis: 1787-11-02
+    bild: [1, 2]
+    titel: "Pierre Louis Lafargue"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le
+      deusieme jour du mois de novembre naquit pierre
+      louis Lafargue fils légitime de jean antoine
+      ||
+      Lafargue et de demoiselle marie linon mariés
+      du lieu de gaben présente parroisse et à
+      été baptisé le quatrieme jour du même mois
+      par moy soussigné parrein à été monsieur maitre
+      pierre linon prêtre curé de Livrac du
+      présent diocese et marreine demoiselle antoinette
+      galand ajeule de l'enfant le parrein à été
+      représenté par sieur Louis Lafargue oncle de
+      l'enfant qui à signé avec moy et non la
+      marreine pour ne sçavoir de ce requise.
+      présens m<essieu>rs antoine dutil, françois dutil, demoiselle
+      anne burgeres qui ont signé avec moy ainsi
+      que le parrein et non la marreine pour ne
+      sçavoir de ce requise.   Louis Lafargue
+      Burgeres   Duthil   Dutil   Bosc vic. reg
+    uebersetzung: |-
+      Am 2. November 1787 wurde Pierre Louis Lafargue geboren, ehelicher Sohn des Jean Antoine Lafargue und der Demoiselle Marie Linon, Eheleute aus Gaben in hiesiger Pfarrei. Er wurde am 4. November von mir, dem Unterzeichneten, getauft. Pate war Maître Pierre Linon, Priester und Pfarrer von Livrac in dieser Diözese, vertreten durch den Sieur Louis Lafargue, Onkel des Kindes, der mit mir unterschrieben hat. Patin war die Großmutter Demoiselle Antoinette Galand, die nicht schreiben kann. Anwesend waren die Herren Antoine Dutil und François Dutil und Demoiselle Anne Burgères, die mit mir unterschrieben haben. Bosc, Pfarrverweser.
+    personen:
+      - {nr: 1, name: "pierre louis Lafargue", vn: "Pierre Louis", nn: Lafargue, rolle: kind, g: m, ort: "Gaben (Saint-Sernin)"}
+      - {nr: 2, name: "jean antoine Lafargue", vn: "Jean Antoine", nn: Lafargue, rolle: vater, g: m, ort: "Gaben (Saint-Sernin)"}
+      - {nr: 3, name: "demoiselle marie linon", vn: Marie, nn: Linon, rolle: mutter, g: w, stand: "Demoiselle", ort: "Gaben (Saint-Sernin)"}
+      - {nr: 4, name: "monsieur maitre pierre linon prêtre curé de Livrac", vn: Pierre, nn: Linon, rolle: pate, g: m, beruf: "prêtre, curé de Livrac (Pfarrer von Livrac)", stand: "Maître", ort: "Livrac", bemerkung: "abwesend, vertreten durch Louis Lafargue"}
+      - {nr: 5, name: "sieur Louis Lafargue", vn: Louis, nn: Lafargue, rolle: pate_vertreter, g: m, stand: "Sieur", unterschrift: ja, bemerkung: "Onkel des Kindes"}
+      - {nr: 6, name: "demoiselle antoinette galand", vn: Antoinette, nn: Galand, rolle: patin, g: w, stand: "Demoiselle", unterschrift: nein, bemerkung: "Großmutter des Kindes"}
+      - {nr: 7, name: "antoine dutil", vn: Antoine, nn: Dutil, rolle: zeuge, g: m, unterschrift: ja}
+      - {nr: 8, name: "françois dutil", vn: François, nn: Dutil, rolle: zeuge, g: m, unterschrift: ja}
+      - {nr: 9, name: "demoiselle anne burgeres", vn: Anne, nn: Burgères, rolle: unterzeichner, g: w, stand: "Demoiselle", unterschrift: ja}
+    beziehungen:
+      - {von: 6, art: "Großmutter", zu: 1}
+      - {von: 5, art: "Onkel", zu: 1}
+  - nr: 7
+    art: taufe
+    datum: 1787-11-30
+    ereignis: 1787-11-29
+    bild: [2]
+    titel: "Pierre Carbonnel"
+    original: |-
+      L'an mil sept cens quatre vingt sept et le trentieme
+      jour du mois de novembre fut baptisé par m<aî>tre
+      Combarieu p<rê>tre et victaire [sic] de st vincens, à la priere
+      de monsieur le curé de st sernin de montevols
+      pierre carbonel né le vingt neuf du même
+      mois de legitime mariage de jean carbonel
+      brassier [?] et de raymonde Lombrat mariés
+      du lieu de gouzes présente parroisse et à eu
+      pour parrein pierre Lombrat son oncle maternel
+      boulanger de la parroisse de caussade et pour
+      marreine jeanne benech épouse de pierre
+      carbonnel de la parroisse de st martin de las tours
+      sa grand mere paternelle, non signés pour ne sçavoir de ce requis   Gerlié Curé   Combarieu vicaire
+      [kopfüber:] Remis le 6 février 1788
+      1787 St Sernin de Montevolz
+    uebersetzung: |-
+      Am 30. November 1787 wurde von Maître Combarieu, Priester und Vikar von Saint-Vincent, auf Bitten des Herrn Pfarrers von Saint-Sernin de Montevols Pierre Carbonnel getauft, geboren am 29. desselben Monats aus der rechtmäßigen Ehe des Jean Carbonnel, Tagelöhner, und der Raymonde Lombrat, Eheleute aus Gouzes in hiesiger Pfarrei. Pate: sein Onkel mütterlicherseits Pierre Lombrat, Bäcker in der Pfarrei Caussade. Patin: seine Großmutter väterlicherseits Jeanne Benech, Ehefrau des Pierre Carbonnel aus der Pfarrei Saint-Martin de Lastours. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer; Combarieu, Vikar. [Kopfüber, Rückseite des Hefts:] Eingereicht am 6. Februar 1788. 1787, Saint-Sernin de Montevols.
+    anmerkungen:
+      - "Der Pfarrer Gerlié unterschreibt noch selbst, lässt sich aber vertreten. 1737 war schon ein Gerlié Pfarrer von Saint-Sernin; nach fünfzig Jahren ist das wohl ein anderer."
+    personen:
+      - {nr: 1, name: "pierre carbonel", vn: Pierre, nn: Carbonnel, rolle: kind, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "jean carbonel brassier [?]", vn: Jean, nn: Carbonnel, rolle: vater, g: m, beruf: "brassier? (Tagelöhner?)", ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 3, name: "raymonde Lombrat", vn: Raymonde, nn: Lombrat, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "pierre Lombrat boulanger", vn: Pierre, nn: Lombrat, rolle: pate, g: m, beruf: "boulanger (Bäcker)", ort: "Caussade", unterschrift: nein, bemerkung: "Onkel mütterlicherseits"}
+      - {nr: 5, name: "jeanne benech", vn: Jeanne, nn: Benech, rolle: patin, g: w, ort: "Saint-Martin de Lastours", unterschrift: nein, bemerkung: "Großmutter väterlicherseits"}
+      - {nr: 6, name: "Combarieu vicaire", nn: Combarrieu, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: "Saint-Vincent", unterschrift: ja}
+    beziehungen:
+      - {von: 4, art: "Onkel", zu: 1}
+      - {von: 5, art: "Großmutter", zu: 1}
+  - nr: 8
+    art: taufe
+    datum: 1788-01-26
+    ereignis: 1788-01-25
+    bild: [3]
+    titel: "Marie Portal"
+    original: |-
+      [Kopf:] Premier feuillet
+      Pour servir de registre des Baptemes, mariages
+      et sepultures a l'église de St Sernin de Montebouls
+      de notre juridiction Coté et parraphé par nous jean
+      Liausu juge de la ville et Baronie de Caussade ce douze janvier
+      mille sept cens quatre vingt huit   Liausu juge
+      L'an mil sept cens quatre vingts huit et le vingt cinquieme jour
+      du mois de janvier naquit au lieu de gouzes présente parroisse
+      marie portal fille d'antoine portal brassier de m<onsieu>r sallelés [?] et de
+      marguerite peries mariés et à été baptisée le lendemain par
+      nous soussigné. parrein Bernard portal, marreine marie theron
+      de la parroisse de realville non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      [Kopf:] Erstes Blatt. Als Register der Taufen, Heiraten und Begräbnisse für die Kirche Saint-Sernin de Montevols in unserem Gerichtsbezirk, nummeriert und abgezeichnet von uns, Jean Liausu, Richter der Stadt und Baronie Caussade, am 12. Januar 1788. Liausu, Richter. [Eintrag:] Am 25. Januar 1788 wurde in Gouzes in hiesiger Pfarrei Marie Portal geboren, Tochter des Antoine Portal, Tagelöhner des Herrn Salèles, und der Marguerite Périé, Eheleute. Sie wurde am folgenden Tag von uns, dem Unterzeichneten, getauft. Pate: Bernard Portal. Patin: Marie Théron aus der Pfarrei Réalville. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marie portal", vn: Marie, nn: Portal, rolle: kind, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "antoine portal brassier", vn: Antoine, nn: Portal, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Gouzes (Saint-Sernin)", bemerkung: "im Dienst eines Herrn Salèles"}
+      - {nr: 3, name: "marguerite peries", vn: Marguerite, nn: Périé, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "Bernard portal", vn: Bernard, nn: Portal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie theron", vn: Marie, nn: Théron, rolle: patin, g: w, ort: "Réalville", unterschrift: nein}
+      - {nr: 6, name: "mr sallelés [?]", nn: Salèles, rolle: erwaehnt, g: m, lesung: unsicher, bemerkung: "Dienstherr des Vaters"}
+    beziehungen:
+      - {von: 2, art: "Tagelöhner bei", zu: 6}
+  - nr: 9
+    art: heirat
+    datum: 1788-02-05
+    bild: [3]
+    titel: "Jean Descousis und Marie Lacoste"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le cinquieme jour
+      du mois de fevrier apres la due publication des bans pendant trois
+      jours de dimanche ou fettes consecutifs à la messe de parroisse
+      tant dans l'église de caussade assignée à nous à cet effet par
+      l'ordonnance de m<onsieu>r l'eveque de cahors que dans celle de st jean
+      de monteils ainsi qu'il nous à consté par le certificat de m<onsieu>r mazue [?]
+      vicaire de la dite parroisse sans qu'il soit venu à sa connoissance
+      ny à la notre aucun empechement canonique, ny opposition cyvile
+      les fiançailles celebrées et les autres formalités requises observées, nous
+      avons departi la benediction nuptiale au nommé jean descouzis
+      domestique de jean Badel au lieu du cauhaillou parroisse et juridiction
+      de monteils fils à feu michel descouzis brassier et de fue marie iché
+      mariés, et à marie lacoste fille à feu pierre lacoste brassier et de
+      marguerite nelles [?] mariés, apres avoir reçu leur consentement mutuel
+      en présence de m<aîtr>e jean Rival [?] bourgois de pierre bonet
+      habitans de caussade de françois bourrés de st sernin
+      et d'antoine bec qui ont signé avec moy   Rival
+      bonnet   bources   Bec   Bosc curé
+    uebersetzung: |-
+      Am 5. Februar 1788, nach der vorgeschriebenen Verkündigung des Aufgebots an drei aufeinanderfolgenden Sonn- oder Feiertagen in der Pfarrmesse, sowohl in der Kirche von Caussade, die uns dafür durch Anordnung des Bischofs von Cahors zugewiesen ist, als auch in der von Saint-Jean de Monteils (bescheinigt vom dortigen Vikar Herrn Mazue), ohne dass ihm oder uns ein kanonisches Hindernis oder ein bürgerlicher Einspruch bekannt geworden wäre, nach Feier des Verlöbnisses und Beachtung der übrigen Vorschriften, haben wir den Ehesegen erteilt dem Jean Descouzis, Knecht des Jean Badel in Cauhaillou, Pfarrei und Gerichtsbezirk Monteils, Sohn des verstorbenen Tagelöhners Michel und der verstorbenen Marie Iché, und der Marie Lacoste, Tochter des verstorbenen Tagelöhners Pierre und der Marguerite Nelles. Zeugen: Maître Jean Rival, Bürger, Pierre Bonnet, beide aus Caussade, François Bourrés aus Saint-Sernin und Antoine Bec, die mit mir unterschrieben haben. Bosc, Pfarrer.
+    anmerkungen:
+      - "Die Pfarrkirche war damals offenbar nicht benutzbar: Der Bischof hat Saint-Sernin die Kirche von Caussade zugewiesen."
+      - "Zum Vergleich mit 1729: Hier gibt es drei Aufgebote und keinerlei Auflagen für das Paar."
+    personen:
+      - {nr: 1, name: "jean descouzis", vn: Jean, nn: Descousis, rolle: braeutigam, g: m, beruf: "domestique (Knecht)", ort: "Monteils", bemerkung: "Knecht des Jean Badel"}
+      - {nr: 2, name: "marie lacoste", vn: Marie, nn: Lacoste, rolle: braut, g: w, ort: "Saint-Sernin"}
+      - {nr: 3, name: "feu michel descouzis brassier", vn: Michel, nn: Descousis, rolle: vater_braeutigam, g: m, beruf: "brassier (Tagelöhner)", lebt: nein}
+      - {nr: 4, name: "fue marie iché", vn: Marie, nn: Iché, rolle: mutter_braeutigam, g: w, lebt: nein}
+      - {nr: 5, name: "feu pierre lacoste brassier", vn: Pierre, nn: Lacoste, rolle: vater_braut, g: m, beruf: "brassier (Tagelöhner)", lebt: nein}
+      - {nr: 6, name: "marguerite nelles [?]", vn: Marguerite, nn: Nelles, rolle: mutter_braut, g: w, lesung: unsicher}
+      - {nr: 7, name: "me jean Rival [?] bourgois", vn: Jean, nn: Rival, rolle: zeuge, g: m, beruf: "bourgeois (Bürger)", stand: "Maître", ort: "Caussade", unterschrift: ja}
+      - {nr: 8, name: "pierre bonet", vn: Pierre, nn: Bonnet, rolle: zeuge, g: m, ort: "Caussade", unterschrift: ja}
+      - {nr: 9, name: "françois bourrés", vn: François, nn: Bourrés, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: ja, varianten: ["Bources"]}
+      - {nr: 10, name: "antoine bec", vn: Antoine, nn: Bec, rolle: zeuge, g: m, unterschrift: ja}
+      - {nr: 11, name: "jean Badel", vn: Jean, nn: Badel, rolle: erwaehnt, g: m, ort: "Monteils", bemerkung: "Dienstherr"}
+    beziehungen:
+      - {von: 1, art: "Knecht", zu: 11}
+  - nr: 10
+    art: taufe
+    datum: 1788-02-16
+    ereignis: 1788-02-15
+    bild: [3]
+    titel: "Françoise Alba"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le quinzieme jour du
+      mois de fevrier naquit au village de marinis présente parroisse
+      françoise alba fille de jean alba et de marie lacoste mariés
+      de la présente parroisse et à été baptisée le lendemain par
+      nous soussigné, parrein à été jean lacoste son oncle maternel
+      marreine françoise pan de la {[...]} même parroisse qui n'ont
+      signé non plus que le pere pour ne sçavoir de ce requis
+      Bosc curé   [unten:] ne varietur   Liausu juge
+    uebersetzung: |-
+      Françoise Alba, Tochter des Jean und der Marie Lacoste, Eheleute aus dem Weiler Marinis in hiesiger Pfarrei, ist am 15. Februar 1788 geboren und am 16. Februar getauft worden. Pate: Jean Lacoste, Onkel mütterlicherseits. Patin: Françoise Pan. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "françoise alba", vn: Françoise, nn: Alba, rolle: kind, g: w, ort: "Marinis (Saint-Sernin)"}
+      - {nr: 2, name: "jean alba", vn: Jean, nn: Alba, rolle: vater, g: m, ort: "Marinis (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "marie lacoste", vn: Marie, nn: Lacoste, rolle: mutter, g: w, ort: "Marinis (Saint-Sernin)"}
+      - {nr: 4, name: "jean lacoste", vn: Jean, nn: Lacoste, rolle: pate, g: m, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Onkel mütterlicherseits"}
+      - {nr: 5, name: "françoise pan", vn: Françoise, nn: Pan, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: "Onkel", zu: 1}
+  - nr: 11
+    art: taufe
+    datum: 1788-03-02
+    ereignis: 1788-03-02
+    bild: [4]
+    titel: "Jean Gisbert"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le deusieme de mars naquit
+      jean gisbert fils legitime à jean pierre gisbert travailleur et
+      d'anne miramon mariés de la présente parroisse * il a eu pour
+      parrein jean negril laboureur de gasc parroisse de la beneche et
+      pour marreine catherine miramon épouse de pierre laffon
+      travailleur non signés pour ne sçavoir de ce requis
+      * et à été baptisé le même jour.   Bosc curé approuvant
+      le renvoy
+    uebersetzung: |-
+      Jean Gisbert, ehelicher Sohn des Jean Pierre, Arbeiter, und der Anne Miramon, Eheleute aus hiesiger Pfarrei, ist am 2. März 1788 geboren und am selben Tag getauft worden. Pate: Jean Négril, Bauer mit eigenem Gespann, aus Gasc in der Pfarrei Labenèche. Patin: Catherine Miramon, Ehefrau des Arbeiters Pierre Laffon. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "jean gisbert", vn: Jean, nn: Gisbert, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "jean pierre gisbert travailleur", vn: "Jean Pierre", nn: Gisbert, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "anne miramon", vn: Anne, nn: Miramon, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean negril laboureur", vn: Jean, nn: Négril, rolle: pate, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Gasc (Labenèche)", unterschrift: nein}
+      - {nr: 5, name: "catherine miramon", vn: Catherine, nn: Miramon, rolle: patin, g: w, unterschrift: nein, bemerkung: "Ehefrau des Arbeiters Pierre Laffon"}
+  - nr: 12
+    art: taufe
+    datum: 1788-04-27
+    ereignis: 1788-04-26
+    bild: [4]
+    titel: "Joseph Cavaillé"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le vingt sixieme jour du
+      mois d'avril naquit {antoine cavaillé} joseph cavaillé fils légitime à antoine
+      cavaillé travailleur et a anne cantarel mariés de la présente parroisse
+      et à été baptisé le lendemain par moy soussigné marreine à été
+      jeanne teulieres, parrein joseph cavaillé bourgois de caussade représenté
+      par antoine cavaillou de st sernin non signés; le parrein réel
+      d'icy absent et les autres pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Joseph Cavaillé, ehelicher Sohn des Antoine, Arbeiter, und der Anne Cantarel, Eheleute aus hiesiger Pfarrei, ist am 26. April 1788 geboren und am 27. April getauft worden. Pate: Joseph Cavaillé, Bürger, aus Caussade (abwesend, vertreten durch Antoine Cavaillou). Patin: Jeanne Teulières. Der eigentliche Pate war abwesend, die anderen können nicht schreiben. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "joseph cavaillé", vn: Joseph, nn: Cavaillé, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "antoine cavaillé travailleur", vn: Antoine, nn: Cavaillé, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "anne cantarel", vn: Anne, nn: Cantarel, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "joseph cavaillé bourgois", vn: Joseph, nn: Cavaillé, rolle: pate, g: m, beruf: "bourgeois (Bürger)", ort: "Caussade", bemerkung: "abwesend, vertreten durch Antoine Cavaillou"}
+      - {nr: 5, name: "antoine cavaillou", vn: Antoine, nn: Cavaillou, rolle: pate_vertreter, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 6, name: "jeanne teulieres", vn: Jeanne, nn: Teulières, rolle: patin, g: w, unterschrift: nein}
+  - nr: 13
+    art: taufe
+    datum: 1788-05-03
+    ereignis: 1788-05-01
+    bild: [4]
+    titel: "Gabrielle Treilles"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le premier jour du
+      mois de may naquit gabrielle treilles fille legitime à pierre
+      treilles et à jeanne per, mariés habitans du lieu de gouzes
+      présente parroisse et à été baptisée le troisieme jour du même
+      mois parrein à été jean per de st julien et marreine gabrielle
+      per tante de l'enfant non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Gabrielle Treilles, eheliche Tochter des Pierre und der Jeanne Per, Eheleute aus dem Weiler Gouzes in hiesiger Pfarrei, ist am 1. Mai 1788 geboren und am 3. Mai getauft worden. Pate: Jean Per, aus Saint-Julien. Patin: Gabrielle Per, Tante des Kindes. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "gabrielle treilles", vn: Gabrielle, nn: Treilles, rolle: kind, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "pierre treilles", vn: Pierre, nn: Treilles, rolle: vater, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 3, name: "jeanne per", vn: Jeanne, nn: Per, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "jean per", vn: Jean, nn: Per, rolle: pate, g: m, ort: "Saint-Julien", unterschrift: nein}
+      - {nr: 5, name: "gabrielle per", vn: Gabrielle, nn: Per, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante des Kindes"}
+    beziehungen:
+      - {von: 5, art: "Tante", zu: 1}
+  - nr: 14
+    art: taufe
+    datum: 1788-05-13
+    ereignis: 1788-05-12
+    bild: [4]
+    titel: "Antoinette Combettes"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le douzieme jour
+      du mois de may naquit antoinette combettes fille legitime à pierre
+      combettes et à cecille bajol mariés de la présente parroisse et
+      fut baptisée le lendemain par moy soussigné. elle eut pour
+      parrein jean lacoste tailleur et pour marreine antoinette
+      teulieres épouse de jean lacoste de la parroisse non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Antoinette Combettes, eheliche Tochter des Pierre und der Cécile Bajol, Eheleute aus hiesiger Pfarrei, ist am 12. Mai 1788 geboren und am 13. Mai getauft worden. Pate: Jean Lacoste, Schneider. Patin: Antoinette Teulières, Ehefrau des Jean Lacoste. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Pierre Combettes ist der Pflegevater des im Oktober 1787 gestorbenen Säuglings Chaubard."
+    personen:
+      - {nr: 1, name: "antoinette combettes", vn: Antoinette, nn: Combettes, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "pierre combettes", vn: Pierre, nn: Combettes, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "cecille bajol", vn: Cécile, nn: Bajol, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean lacoste tailleur", vn: Jean, nn: Lacoste, rolle: pate, g: m, beruf: "tailleur (Schneider)", ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 5, name: "antoinette teulieres", vn: Antoinette, nn: Teulières, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Ehefrau des Jean Lacoste"}
+    beziehungen:
+      - {von: 5, art: "Ehefrau", zu: 4}
+  - nr: 15
+    art: taufe
+    datum: 1788-05-19
+    ereignis: 1788-05-18
+    bild: [4]
+    titel: "Jeanne Marie Palmié"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le dix huitieme jour
+      du mois de may naquit au lieu de malmary présente parroisse
+      jeanne marie palmié fille légitime à pierre palmié et à marie
+      serres mariés restant sur la présente parroisse et à été baptisée
+      le lendemain elle à eu pour parrein françois serres son
+      grand pere maternel et pour marreine jeanne laffite non
+      signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Jeanne Marie Palmié, eheliche Tochter des Pierre und der Marie Serres, Eheleute aus dem Weiler Malmary in hiesiger Pfarrei, ist am 18. Mai 1788 geboren und am 19. Mai getauft worden. Pate: François Serres, Großvater mütterlicherseits. Patin: Jeanne Laffite. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "jeanne marie palmié", vn: "Jeanne Marie", nn: Palmié, rolle: kind, g: w, ort: "Malmary (Saint-Sernin)"}
+      - {nr: 2, name: "pierre palmié", vn: Pierre, nn: Palmié, rolle: vater, g: m, ort: "Malmary (Saint-Sernin)"}
+      - {nr: 3, name: "marie serres", vn: Marie, nn: Serres, rolle: mutter, g: w, ort: "Malmary (Saint-Sernin)"}
+      - {nr: 4, name: "françois serres", vn: François, nn: Serres, rolle: pate, g: m, unterschrift: nein, bemerkung: "Großvater mütterlicherseits"}
+      - {nr: 5, name: "jeanne laffite", vn: Jeanne, nn: Laffite, rolle: patin, g: w, unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: "Großvater", zu: 1}
+  - nr: 16
+    art: begraebnis
+    datum: 1788-08-05
+    ereignis: 1788-08-04
+    bild: [4]
+    titel: "Marguerite Courdesse"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le quatrieme jour
+      du mois d'aoust mourut marguerite courdeche épouse de jean
+      goutier bordier de la présente parroisse et fut enterrée le
+      lendemain dans le cimetiere de caussade par moy soussigné
+      en présence de jean goutier son époux et de joseph gautier
+      son beau pere non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 4. August 1788 starb Marguerite Courdeche, Ehefrau des Jean Gautier, Pächter in der hiesigen Pfarrei. Sie wurde am folgenden Tag auf dem Friedhof von Caussade von mir, dem Unterzeichneten, begraben, in Gegenwart ihres Mannes Jean Gautier und ihres Schwiegervaters Joseph Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marguerite courdeche", vn: Marguerite, nn: Courdesse, rolle: verstorben, g: w, ort: "Saint-Sernin", varianten: ["Courdeche"]}
+      - {nr: 2, name: "jean goutier bordier", vn: Jean, nn: Gautier, rolle: ehemann, g: m, beruf: "bordier (Pächter eines kleinen Hofs)", ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 3, name: "joseph gautier", vn: Joseph, nn: Gautier, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Schwiegervater der Verstorbenen"}
+    beziehungen:
+      - {von: 3, art: "Vater", zu: 2}
+  - nr: 17
+    art: begraebnis
+    datum: 1788-08-08
+    ereignis: 1788-08-07
+    bild: [4]
+    titel: "Marie Sicard"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le septieme jour du
+      mois d'aoust mourut au lieu de font neuve présente parroisse
+      marie sicard épouse de pierre borrel et fut ensevelie le lendemain
+      par moy soussigné. dans le cimetiere de la parroisse en présence
+      d'antoine bedé dit rascalet et de pierre borrel son mari non
+      signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 7. August 1788 starb in Font-Neuve in hiesiger Pfarrei Marie Sicard, Ehefrau des Pierre Borrel. Sie wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart des Antoine Bedé, genannt Rascalet, und ihres Mannes Pierre Borrel. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marie sicard", vn: Marie, nn: Sicard, rolle: verstorben, g: w, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 2, name: "pierre borrel", vn: Pierre, nn: Borrel, rolle: ehemann, g: m, ort: "Font-Neuve (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "antoine bedé dit rascalet", vn: Antoine, nn: Bedé, rolle: zeuge, g: m, beiname: "dit Rascalet", unterschrift: nein}
+  - nr: 18
+    art: begraebnis
+    datum: 1788-08-04
+    ereignis: 1788-08-03
+    bild: [5]
+    titel: "Jeanne Marie Palmié"
+    original: |-
+      [Kopf:] Second feuillet
+      L'an mil sept cens quatre vingts huit et le troisieme jour du
+      mois d'aoust mourut au lieu de malmari présente parroisse
+      jeanne palmié fille legitime à pierre palmié et à marie
+      serres agée d'environ trois mois et fut ensevelie le lendemain
+      dans le cimetiere de la parroisse par moy soussigné en présence
+      de pierre palmié son pere et de miquel mazue tisseran
+      habitant de la présente parroisse non signés pour ne sçavoir
+      de ce requis.   Bosc curé
+    uebersetzung: |-
+      Am 3. August 1788 starb in Malmary in hiesiger Pfarrei Jeanne Palmié, eheliche Tochter des Pierre und der Marie Serres, etwa drei Monate alt. Sie wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Vaters Pierre Palmié und des Webers Miquel Mazue aus der hiesigen Pfarrei. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Es ist das am 19. Mai getaufte Kind Jeanne Marie."
+    personen:
+      - {nr: 1, name: "jeanne palmié", vn: "Jeanne Marie", nn: Palmié, rolle: verstorben, g: w, ort: "Malmary (Saint-Sernin)", alter: 0.21}
+      - {nr: 2, name: "pierre palmié", vn: Pierre, nn: Palmié, rolle: vater, g: m, ort: "Malmary (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "marie serres", vn: Marie, nn: Serres, rolle: mutter, g: w, ort: "Malmary (Saint-Sernin)"}
+      - {nr: 4, name: "miquel mazue tisseran", vn: Michel, nn: Mazue, rolle: zeuge, g: m, beruf: "tisserand (Weber)", ort: "Saint-Sernin", unterschrift: nein, lesung: unsicher}
+  - nr: 19
+    art: begraebnis
+    datum: 1788-08-27
+    ereignis: 1788-08-26
+    bild: [5]
+    titel: "Marguerite Maynard"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le vingt sixieme
+      jour du mois d'aoust mourut sur la présente parroisse
+      marguerite mainard fille d'antoine mainard et de françoise
+      valés mariés, agée d'environ un an et fut ensevelie le lendemain
+      dans le cimetiere de la parroisse en présence d'antoine
+      mainard pere de l'enfant et de jean gautier bordier
+      non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 26. August 1788 starb in der hiesigen Pfarrei Marguerite Mainard, Tochter des Antoine und der Françoise Valès, Eheleute, etwa ein Jahr alt. Sie wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Vaters Antoine Mainard und des Pächters Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marguerite mainard", vn: Marguerite, nn: Maynard, rolle: verstorben, g: w, ort: "Saint-Sernin", alter: 1}
+      - {nr: 2, name: "antoine mainard", vn: Antoine, nn: Maynard, rolle: vater, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 3, name: "françoise valés", vn: Françoise, nn: Valès, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean gautier bordier", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "bordier (Pächter eines kleinen Hofs)", ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 20
+    art: taufe
+    datum: 1788-08-27
+    ereignis: 1788-08-26
+    bild: [5]
+    titel: "Marie Borrel"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le vingt sixieme
+      jour du mois d'aoust naquit au lieu des gouzes présente
+      parroisse marie borrel fille legitime à françois borrel et à
+      antoinette frigoul mariés de la parroisse et fut baptisée le
+      lendemain. elle eut pour parrein hugues frigoul son oncle
+      maternel, et pour marreine marie borrel sa tante paternelle
+      qui n'ont signé pour ne sçavoir de ce requis, mais le pere
+      avec nous   Borel pere   Bosc curé
+    uebersetzung: |-
+      Marie Borrel, eheliche Tochter des François und der Antoinette Frigoul, Eheleute aus dem Weiler Gouzes in hiesiger Pfarrei, ist am 26. August 1788 geboren und am 27. August getauft worden. Pate: Hugues Frigoul, Onkel mütterlicherseits. Patin: Marie Borrel, Tante väterlicherseits. Die Paten können nicht schreiben. Der Vater hat mit uns unterschrieben. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marie borrel", vn: Marie, nn: Borrel, rolle: kind, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "françois borrel", vn: François, nn: Borrel, rolle: vater, g: m, ort: "Gouzes (Saint-Sernin)", unterschrift: ja}
+      - {nr: 3, name: "antoinette frigoul", vn: Antoinette, nn: Frigoul, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "hugues frigoul", vn: Hugues, nn: Frigoul, rolle: pate, g: m, unterschrift: nein, bemerkung: "Onkel mütterlicherseits"}
+      - {nr: 5, name: "marie borrel", vn: Marie, nn: Borrel, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante väterlicherseits"}
+    beziehungen:
+      - {von: 4, art: "Onkel", zu: 1}
+      - {von: 5, art: "Tante", zu: 1}
+  - nr: 21
+    art: begraebnis
+    datum: 1788-09-05
+    ereignis: 1788-09-04
+    bild: [5]
+    titel: "Françoise Fourtet"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le quatrieme jour du
+      mois de septembre mourut au lieu de gouzes présente parroisse
+      françoise fourtet fille de jean fourtet travailleur et de catherine
+      valés mariés, agée d'environ un an et fut inhumée le lendemain
+      en présence dud<it> jean fourtet pere de l'enfant et de jean gautier
+      non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 4. September 1788 starb in Gouzes in hiesiger Pfarrei Françoise Fourtet, Tochter des Jean, Arbeiter, und der Catherine Valès, Eheleute, etwa ein Jahr alt. Sie wurde am folgenden Tag begraben, in Gegenwart des Vaters Jean Fourtet und des Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "françoise fourtet", vn: Françoise, nn: Fourtet, rolle: verstorben, g: w, ort: "Gouzes (Saint-Sernin)", alter: 1}
+      - {nr: 2, name: "jean fourtet travailleur", vn: Jean, nn: Fourtet, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Gouzes (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "catherine valés", vn: Catherine, nn: Valès, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "jean gautier", vn: Jean, nn: Gautier, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 22
+    art: taufe
+    datum: 1788-09-15
+    ereignis: 1788-09-14
+    bild: [5]
+    titel: "Marie Delpech"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le quatorsieme jour du mois
+      de septembre naquit au lieu delbourrut marie delpech fille
+      legitime à Louis delpech et à marie lafitte mariés de la présente
+      parroisse et fut baptisée le lendemain par moy soussigné. elle
+      eut pour parrein antoine terral de caussade et marie benech
+      de la présente parroisse. non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Marie Delpech, eheliche Tochter des Louis und der Marie Laffite, Eheleute aus dem Weiler Bourrut in hiesiger Pfarrei, ist am 14. September 1788 geboren und am 15. September getauft worden. Pate: Antoine Terral, aus Caussade. Patin: Marie Benech. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marie delpech", vn: Marie, nn: Delpech, rolle: kind, g: w, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 2, name: "Louis delpech", vn: Louis, nn: Delpech, rolle: vater, g: m, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 3, name: "marie lafitte", vn: Marie, nn: Laffite, rolle: mutter, g: w, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 4, name: "antoine terral", vn: Antoine, nn: Terral, rolle: pate, g: m, ort: "Caussade", unterschrift: nein}
+      - {nr: 5, name: "marie benech", vn: Marie, nn: Benech, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 23
+    art: taufe
+    datum: 1788-10-19
+    ereignis: 1788-10-18
+    bild: [5]
+    titel: "Jeanne Portal"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le dix huitieme
+      jour du mois d'octobre naquit au lieu de castel jeanne portal née de
+      legitime mariage de blaise portal et de marguerite nonals hab<itan>ts
+      de la présente parroisse et fut baptisée le lendemain. elle eut
+      pour parrein jean Laffargue de la parroisse de la beneche et
+      pour marreine jeanne teulieres de la présente parroisse non signés pour ne sçavoir de ce requis   Bosc curé
+      [unten:] ne varietur   Liausu juge
+    uebersetzung: |-
+      Jeanne Portal, eheliche Tochter des Blaise und der Marguerite Nonals, Eheleute aus dem Weiler Castel in hiesiger Pfarrei, ist am 18. Oktober 1788 geboren und am 19. Oktober getauft worden. Pate: Jean Lafargue, aus Labenèche. Patin: Jeanne Teulières. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "jeanne portal", vn: Jeanne, nn: Portal, rolle: kind, g: w, ort: "Castel (Saint-Sernin)"}
+      - {nr: 2, name: "blaise portal", vn: Blaise, nn: Portal, rolle: vater, g: m, ort: "Castel (Saint-Sernin)"}
+      - {nr: 3, name: "marguerite nonals", vn: Marguerite, nn: Nonals, rolle: mutter, g: w, ort: "Castel (Saint-Sernin)", lesung: unsicher, varianten: ["Vonals"]}
+      - {nr: 4, name: "jean Laffargue", vn: Jean, nn: Lafargue, rolle: pate, g: m, ort: "Labenèche", unterschrift: nein}
+      - {nr: 5, name: "jeanne teulieres", vn: Jeanne, nn: Teulières, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 24
+    art: begraebnis
+    datum: 1788-10-28
+    ereignis: 1788-10-27
+    bild: [6]
+    titel: "Jeanne Benech"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le vingt septieme
+      jour du mois d'octobre mourut à gaben nau jeanne Benech fille
+      de guilhaumme Benech et de marie perbos de la présente parroisse
+      agée d'environ un an et fut ensevelie le lendemain dans le
+      cimetiere de la parroisse par moy soussigné en présence de
+      guilhaumme Benech son pere et de jean gautier non signés
+      pour ne sçavoir de ce requis.   Bosc curé
+    uebersetzung: |-
+      Am 27. Oktober 1788 starb in Gabennau Jeanne Benech, Tochter des Guillaume und der Marie Perbosc aus hiesiger Pfarrei, etwa ein Jahr alt. Sie wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Vaters Guillaume Benech und des Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Es ist das am 1. Oktober 1787 getaufte Kind."
+    personen:
+      - {nr: 1, name: "jeanne Benech", vn: Jeanne, nn: Benech, rolle: verstorben, g: w, ort: "Gabennau (Saint-Sernin)", alter: 1}
+      - {nr: 2, name: "guilhaumme Benech", vn: Guillaume, nn: Benech, rolle: vater, g: m, ort: "Gabennau (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "marie perbos", vn: Marie, nn: Perbosc, rolle: mutter, g: w, ort: "Gabennau (Saint-Sernin)"}
+      - {nr: 4, name: "jean gautier", vn: Jean, nn: Gautier, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 25
+    art: begraebnis
+    datum: 1788-10-31
+    ereignis: 1788-10-30
+    bild: [6]
+    titel: "Marie Pouzergues"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le trentieme jour du
+      mois d'octobre mourut au lieu de conté agée d'environ dix neuf ans
+      marie pousergues fille à pierre pousergues et a jeanne massip
+      mariés de la présente parroisse. et fut ensevelie le lendemain
+      dans le cimetiere de caussade par moy soussigné en présence de
+      pierre pousergues son pere et de jean gautier non signés
+      pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 30. Oktober 1788 starb in Conté, etwa neunzehn Jahre alt, Marie Pouzergues, Tochter des Pierre und der Jeanne Massip, Eheleute aus hiesiger Pfarrei. Sie wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof von Caussade begraben, in Gegenwart ihres Vaters Pierre Pouzergues und des Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "marie pousergues", vn: Marie, nn: Pouzergues, rolle: verstorben, g: w, ort: "Conté (Saint-Sernin)", alter: 19}
+      - {nr: 2, name: "pierre pousergues", vn: Pierre, nn: Pouzergues, rolle: vater, g: m, ort: "Conté (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "jeanne massip", vn: Jeanne, nn: Massip, rolle: mutter, g: w, ort: "Conté (Saint-Sernin)"}
+      - {nr: 4, name: "jean gautier", vn: Jean, nn: Gautier, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 26
+    art: begraebnis
+    datum: 1788-10-31
+    ereignis: 1788-10-30
+    bild: [6]
+    titel: "Marie Borrel"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le trentieme jour du
+      mois d'octobre mourut au lieu de gouzes agée d'environ deux mois
+      marie borrel fille à françois borrel et a antoinette frigoul mariés
+      de la présente parroisse et fut ensevelie le lendemain dans le
+      cimetiere de la parroisse par moy soussigné en présence de jean
+      gautier et de françois borrel pere de l'enfant qui à signé avec
+      moy et non le dit gautier pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 30. Oktober 1788 starb in Gouzes, etwa zwei Monate alt, Marie Borrel, Tochter des François und der Antoinette Frigoul, Eheleute aus hiesiger Pfarrei. Sie wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart des Jean Gautier und des Vaters François Borrel, der mit mir unterschrieben hat, Gautier dagegen nicht, weil er es nicht kann. Bosc, Pfarrer.
+    anmerkungen:
+      - "Es ist das am 27. August getaufte Kind."
+      - "Der Text sagt, der Vater habe unterschrieben. Eine Unterschrift steht aber nicht auf der Seite."
+    personen:
+      - {nr: 1, name: "marie borrel", vn: Marie, nn: Borrel, rolle: verstorben, g: w, ort: "Gouzes (Saint-Sernin)", alter: 0.18}
+      - {nr: 2, name: "françois borrel", vn: François, nn: Borrel, rolle: vater, g: m, ort: "Gouzes (Saint-Sernin)", bemerkung: "soll unterschrieben haben, die Unterschrift fehlt"}
+      - {nr: 3, name: "antoinette frigoul", vn: Antoinette, nn: Frigoul, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "jean gautier", vn: Jean, nn: Gautier, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 27
+    art: taufe
+    datum: 1788-12-15
+    ereignis: 1788-12-14
+    bild: [6]
+    titel: "Antoine Teulières"
+    original: |-
+      L'an mil sept cens quatre vingts huit et le quatorsieme
+      jour du mois de decembre naquit au lieu de bousinat
+      antoine teulieres né de legitime mariage de jean teulieres
+      et de jeanne Bennac de la présente parroisse et fut baptisé
+      le lendemain par moy soussigné. il eut pour parrein antoine
+      Bennac son oncle maternel et pour marraine jeanne teulieres
+      sa tante paternelle non signés pour ne sçavoir de ce requis
+      Bosc curé
+      [kopfüber:] Remis le 27 jan<vier> 1789
+      1788. St Sernin demontebol
+    uebersetzung: |-
+      Antoine Teulières, ehelicher Sohn des Jean und der Jeanne Bennac, Eheleute aus dem Weiler Bousinat in hiesiger Pfarrei, ist am 14. Dezember 1788 geboren und am 15. Dezember getauft worden. Pate: Antoine Bennac, Onkel mütterlicherseits. Patin: Jeanne Teulières, Tante väterlicherseits. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Die bäuerlichen Teulières von Saint-Sernin tragen denselben Namen wie die Juristenfamilie, die mit den Cabos verschwägert war. Eine Verbindung ist nicht belegt."
+    personen:
+      - {nr: 1, name: "antoine teulieres", vn: Antoine, nn: Teulières, rolle: kind, g: m, ort: "Bousinat (Saint-Sernin)"}
+      - {nr: 2, name: "jean teulieres", vn: Jean, nn: Teulières, rolle: vater, g: m, ort: "Bousinat (Saint-Sernin)"}
+      - {nr: 3, name: "jeanne Bennac", vn: Jeanne, nn: Bennac, rolle: mutter, g: w, ort: "Bousinat (Saint-Sernin)"}
+      - {nr: 4, name: "antoine Bennac", vn: Antoine, nn: Bennac, rolle: pate, g: m, unterschrift: nein, bemerkung: "Onkel mütterlicherseits"}
+      - {nr: 5, name: "jeanne teulieres", vn: Jeanne, nn: Teulières, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante väterlicherseits"}
+    beziehungen:
+      - {von: 4, art: "Onkel", zu: 1}
+      - {von: 5, art: "Tante", zu: 1}
+  - nr: 28
+    art: taufe
+    datum: 1789-01-03
+    ereignis: 1789-01-02
+    bild: [7]
+    titel: "Jean Descousis"
+    original: |-
+      [Kopf:] Premier feuillet
+      Pour servir de registre de Baptemes, mariages et
+      sepultures a l'eglise parroissiale de St Sernin de montevouls
+      cotté et paraphé par nous jean Liausu conseiller du
+      roy juge de la ville et Baronie de Caussade pour Sa Majesté
+      a Caussade ce vingt janvier mille sept cent quatre vingt
+      neuf   Liausu juge
+      L'an mil sept cens quatre vingts neuf et le second jour du mois
+      de jenvier naquit au lieu des veirieres jean descousis du legitime
+      mariage de jean descousis travailleur et de marie lacoste de la présente
+      parroisse il fut baptisé le lendemain et eut pour parrein jean
+      Lacoste son oncle maternel et pour marraine antoinette descousis
+      sa tante paternelle non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      [Kopf:] Erstes Blatt. Als Register der Taufen, Heiraten und Begräbnisse für die Pfarrkirche Saint-Sernin de Montevols, nummeriert und abgezeichnet von uns, Jean Liausu, königlicher Rat, Richter der Stadt und Baronie Caussade für Seine Majestät, zu Caussade am 20. Januar 1789. Liausu, Richter. [Eintrag:] Am 2. Januar 1789 wurde in Les Veyrières Jean Descousis geboren, aus der rechtmäßigen Ehe des Jean, Arbeiter, und der Marie Lacoste aus hiesiger Pfarrei. Er wurde am folgenden Tag getauft. Pate: sein Onkel mütterlicherseits Jean Lacoste. Patin: seine Tante väterlicherseits Antoinette Descousis. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Die Eltern hatten am 5. Februar 1788 geheiratet, das erste Kind kommt elf Monate später."
+    personen:
+      - {nr: 1, name: "jean descousis", vn: Jean, nn: Descousis, rolle: kind, g: m, ort: "Les Veyrières (Saint-Sernin)"}
+      - {nr: 2, name: "jean descousis travailleur", vn: Jean, nn: Descousis, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Les Veyrières (Saint-Sernin)"}
+      - {nr: 3, name: "marie lacoste", vn: Marie, nn: Lacoste, rolle: mutter, g: w, ort: "Les Veyrières (Saint-Sernin)"}
+      - {nr: 4, name: "jean Lacoste", vn: Jean, nn: Lacoste, rolle: pate, g: m, unterschrift: nein, bemerkung: "Onkel mütterlicherseits"}
+      - {nr: 5, name: "antoinette descousis", vn: Antoinette, nn: Descousis, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante väterlicherseits"}
+    beziehungen:
+      - {von: 4, art: "Onkel", zu: 1}
+      - {von: 5, art: "Tante", zu: 1}
+  - nr: 29
+    art: begraebnis
+    datum: 1789-05-19
+    ereignis: 1789-05-18
+    bild: [7]
+    titel: "Pierre Gisbert"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le dix huitieme jour du
+      mois de may mourut au lieu de pech pelat pierre gisbert agé d'environ
+      trente sept ans et fut enseveli le lendemain dans le cimetiere de la
+      parroisse par moy soussigné en présente [sic] de sebastien gisbert et
+      d'etienne gisbert ses freres non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 18. Mai 1789 starb in Pech-Pelat Pierre Gisbert, etwa siebenunddreißig Jahre alt. Er wurde am folgenden Tag von mir, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart seiner Brüder Sébastien und Etienne Gisbert. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "pierre gisbert", vn: Pierre, nn: Gisbert, rolle: verstorben, g: m, ort: "Pech-Pelat (Saint-Sernin)", alter: 37}
+      - {nr: 2, name: "sebastien gisbert", vn: Sébastien, nn: Gisbert, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "etienne gisbert", vn: Etienne, nn: Gisbert, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 2, art: "Bruder", zu: 1}
+      - {von: 3, art: "Bruder", zu: 1}
+  - nr: 30
+    art: taufe
+    datum: 1789-05-25
+    ereignis: 1789-05-24
+    bild: [7]
+    titel: "Catherine Arbus"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt quatrieme
+      jour du mois de may naquit au lieu de gouzes présente parroisse
+      catherine arbus du legitime mariage de Louis arbus bordier et
+      de françoise cadieyrac habitans de la présente parroisse en qualité
+      de bordiers ches m<onsieu>r l'hopital cadet. elle fut baptisée le lendemain
+      et eut pour parrein Louis arbus son grand pere paternel
+      et pour marraine anne amiel arbus non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Catherine Arbus, eheliche Tochter des Louis, Pächter eines kleinen Hofs, und der Françoise Cadieyrac, Eheleute aus dem Weiler Gouzes in hiesiger Pfarrei, ist am 24. Mai 1789 geboren und am 25. Mai getauft worden. Pate: Louis Arbus, Großvater väterlicherseits. Patin: Anne Amiel. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "catherine arbus", vn: Catherine, nn: Arbus, rolle: kind, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "Louis arbus bordier", vn: Louis, nn: Arbus, rolle: vater, g: m, beruf: "bordier (Pächter eines kleinen Hofs)", ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 3, name: "françoise cadieyrac", vn: Françoise, nn: Cadieyrac, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "Louis arbus", vn: Louis, nn: Arbus, rolle: pate, g: m, unterschrift: nein, bemerkung: "Großvater väterlicherseits"}
+      - {nr: 5, name: "anne amiel arbus", vn: Anne, nn: Amiel, nn_alt: [Arbus], rolle: patin, g: w, unterschrift: nein, bemerkung: "„amiel arbus“, wohl verheiratete Arbus"}
+      - {nr: 6, name: "mr l'hopital cadet", nn: Lhôpital, rolle: erwaehnt, g: m, bemerkung: "„cadet“ (der Jüngere), Besitzer des Hofs"}
+    beziehungen:
+      - {von: 4, art: "Großvater", zu: 1}
+      - {von: 2, art: "Pächter bei", zu: 6}
+  - nr: 31
+    art: taufe
+    datum: 1789-05-27
+    ereignis: 1789-05-26
+    bild: [7]
+    titel: "Jean Moulet, genannt Causon"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt six du mois de may
+      naquit au lieu de grifoulet jean moulet causon [causou?] du legitime
+      mariage de jean moulet causon et de marguerite savi de la
+      présente parroisse. il fut baptisé le lendemain et eut pour
+      parrain jean savi de la parroisse de st. pierre de l'herm et pour
+      marraine marie gourdonis de caussade non signés pour
+      ne sçavoir de ce requis   Bosc curé   [unten:] ne varietur   Liausu juge
+    uebersetzung: |-
+      Jean Moulet, genannt Causon, ehelicher Sohn des Jean, genannt Causon, und der Marguerite Savi, Eheleute aus dem Weiler Grifoulet in hiesiger Pfarrei, ist am 26. Mai 1789 geboren und am 27. Mai getauft worden. Pate: Jean Savi, aus Saint-Pierre de Lherm. Patin: Marie Gourdonis, aus Caussade. Sie haben nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "jean moulet causon", vn: Jean, nn: Moulet, rolle: kind, g: m, ort: "Grifoulet (Saint-Sernin)", beiname: "dit Causon", bemerkung: "Beiname auch „Causou“ lesbar"}
+      - {nr: 2, name: "jean moulet causon", vn: Jean, nn: Moulet, rolle: vater, g: m, ort: "Grifoulet (Saint-Sernin)", beiname: "dit Causon", bemerkung: "Beiname auch „Causou“ lesbar"}
+      - {nr: 3, name: "marguerite savi", vn: Marguerite, nn: Savi, rolle: mutter, g: w, ort: "Grifoulet (Saint-Sernin)"}
+      - {nr: 4, name: "jean savi", vn: Jean, nn: Savi, rolle: pate, g: m, ort: "Saint-Pierre de Lherm", unterschrift: nein}
+      - {nr: 5, name: "marie gourdonis", vn: Marie, nn: Gourdonis, rolle: patin, g: w, ort: "Caussade", unterschrift: nein}
+  - nr: 32
+    art: begraebnis
+    datum: 1789-06-01
+    ereignis: 1789-05-31
+    bild: [8]
+    titel: "François Gaben, genannt Marot"
+    original: |-
+      [L'an] mil sept cens quatre vingts neuf et le trente un du mois de
+      may mourut sur la présente parroisse françois gaben marot [marat?]
+      natif de st pierre de l'herm habitant en qualité de brassier
+      à la petite metairie de m<onsieu>r tulieres, agé d'environ vingt cinq
+      ans, fils à pierre gaben marot [marat?] et a marie boudou mariés
+      et fut enseveli le len[demain] dans le cimetiere de la
+      parroisse par nous soussigné, en présence de pierre gaben
+      marot son pere et de jean gautier carrilloneur non signés
+      pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 31. Mai 1789 starb in der hiesigen Pfarrei François Gaben, genannt Marot, gebürtig aus Saint-Pierre de Lherm, Tagelöhner auf dem kleinen Pachthof des Herrn Teulières, etwa fünfundzwanzig Jahre alt, Sohn des Pierre Gaben, genannt Marot, und der Marie Boudou, Eheleute. Er wurde am folgenden Tag von uns, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart seines Vaters Pierre Gaben und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Ein Herr Teulières besitzt hier einen Pachthof. Er gehört wohl zu der Juristenfamilie aus Caussade, die mit den Cabos verschwägert war. Belegt ist das nicht."
+    personen:
+      - {nr: 1, name: "françois gaben marot", vn: François, nn: Gaben, rolle: verstorben, g: m, beruf: "brassier (Tagelöhner)", ort: "Saint-Sernin", alter: 25, beiname: "dit Marot", bemerkung: "Beiname auch „Marat“ lesbar"}
+      - {nr: 2, name: "pierre gaben marot", vn: Pierre, nn: Gaben, rolle: vater, g: m, beiname: "dit Marot", unterschrift: nein, bemerkung: "Beiname auch „Marat“ lesbar"}
+      - {nr: 3, name: "marie boudou", vn: Marie, nn: Boudou, rolle: mutter, g: w}
+      - {nr: 4, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+      - {nr: 5, name: "mr tulieres", nn: Teulières, rolle: erwaehnt, g: m, varianten: ["Tulières"], bemerkung: "Besitzer des Pachthofs „petite métairie“"}
+    beziehungen:
+      - {von: 1, art: "Tagelöhner bei", zu: 5}
+  - nr: 33
+    art: taufe
+    datum: 1789-07-30
+    datum_unsicher: true
+    ereignis: 1789-07-29
+    bild: [8]
+    titel: "Antoinette Borrel"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt neuvieme
+      jour du mois de juillet, naquit au lieu de font neuve
+      antoinette borrel du legitime mariage de pierre Borrel
+      et de marie Lauquet de la présente parroisse. elle eut
+      pour parrein pierre sicard et pour marraine antoinette
+      barreau non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 29. Juli 1789 wurde in Font-Neuve Antoinette Borrel geboren, aus der rechtmäßigen Ehe des Pierre und der Marie Lauquet aus hiesiger Pfarrei. Pate: Pierre Sicard. Patin: Antoinette Barreau. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Den Tauftag nennt der Eintrag nicht, hier steht der Tag nach der Geburt."
+      - "Pierre Borrel aus Font-Neuve hatte am 7. August 1788 seine Frau Marie Sicard verloren. Ist es derselbe, hat er binnen Monaten wieder geheiratet, und der Pate käme aus der Familie der ersten Frau."
+      - "Es ist die erste Taufe nach dem Sturm auf die Bastille. Das Register zeigt davon nichts."
+    personen:
+      - {nr: 1, name: "antoinette borrel", vn: Antoinette, nn: Borrel, rolle: kind, g: w, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 2, name: "pierre Borrel", vn: Pierre, nn: Borrel, rolle: vater, g: m, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 3, name: "marie Lauquet", vn: Marie, nn: Lauquet, rolle: mutter, g: w, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 4, name: "pierre sicard", vn: Pierre, nn: Sicard, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "antoinette barreau", vn: Antoinette, nn: Barreau, rolle: patin, g: w, unterschrift: nein}
+  - nr: 34
+    art: heirat
+    datum: 1789-09-17
+    bild: [8]
+    titel: "Jacques Louis Teysseyre und Jeanne Gautier"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le dix septieme
+      jour du mois de septembre, apres la publication des bans
+      de mariage entre jacques Louis teysseyré brassier fils de
+      jean teysseiré sergier et d'antoinette boute mariés habitans
+      de mirabel. et jeanne gautier fille plus jeune de joseph
+      gautier brassier et de raymonde oulieu mariés habitante
+      avec ses pere et mere sur la présente parroisse. faite
+      pendant trois jours de dimanche ou fettes consecutifs
+      {à} tant à la messe de parroisse de notre église qu'à
+      celles de caussade et mirabel selon les certificats à nous
+      donnés par m<onsieu>r les viciaire [sic] de caussade et m<onsieu>r verdiere
+      curé de mirabel en datte du dix du présent mois
+      sans qu'il soit parvenu a leur connaissance ny à la
+      notre aucun empéchement quelconque, ny oppolition [sic]
+      civille: les fiancailles celebrées et les autres formalités
+      requises observées; nous curé de st. sernin leur avons
+      imperti la benediction nuptiale apres avoir réçu
+      leur consentement mutuel et de l'agrement de leurs
+      parens respectifs en presence de jean teyseiré pere de
+      l'epoux, de françois borrel habitant de cette parroisse
+      de jean valés charron et d'antoine terral garçon serrurier
+      habitans de caussade qui ont signé avec nous et non les
+      [d]its époux pour ne sçavoir de ce requis
+      Tesseyre   Borrel   Valés   Terral   Bosc curé
+    uebersetzung: |-
+      Am 17. September 1789, nach der Verkündigung des Aufgebots zwischen Jacques Louis Teysseyre, Tagelöhner, Sohn des Sergewebers Jean und der Antoinette Boute, Eheleute in Mirabel, und Jeanne Gautier, jüngerer Tochter des Tagelöhners Joseph und der Raymonde Oulieu, Eheleute, die bei ihren Eltern in hiesiger Pfarrei wohnt, an drei aufeinanderfolgenden Sonn- oder Feiertagen in unserer Kirche und in denen von Caussade und Mirabel, bescheinigt vom Vikar von Caussade und von Herrn Verdier, Pfarrer von Mirabel, am 10. dieses Monats, ohne dass ihnen oder uns irgendein Hindernis oder ein bürgerlicher Einspruch bekannt geworden wäre, nach Feier des Verlöbnisses und Beachtung der übrigen Vorschriften, haben wir, Pfarrer von Saint-Sernin, ihnen den Ehesegen erteilt, mit Zustimmung ihrer Eltern. Zeugen: Jean Teysseyre, Vater des Bräutigams, François Borrel aus dieser Pfarrei, Jean Valès, Wagner, und Antoine Terral, Schlossergeselle, beide aus Caussade, die mit uns unterschrieben haben. Die Eheleute können es nicht. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "jacques Louis teysseyré brassier", vn: "Jacques Louis", nn: Teysseyre, rolle: braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: "Mirabel", unterschrift: nein}
+      - {nr: 2, name: "jeanne gautier", vn: Jeanne, nn: Gautier, rolle: braut, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 3, name: "jean teysseiré sergier", vn: Jean, nn: Teysseyre, rolle: vater_braeutigam, g: m, beruf: "sergier (Sergeweber)", ort: "Mirabel", unterschrift: ja}
+      - {nr: 4, name: "antoinette boute", vn: Antoinette, nn: Boute, rolle: mutter_braeutigam, g: w, ort: "Mirabel"}
+      - {nr: 5, name: "joseph gautier brassier", vn: Joseph, nn: Gautier, rolle: vater_braut, g: m, beruf: "brassier (Tagelöhner)", ort: "Saint-Sernin"}
+      - {nr: 6, name: "raymonde oulieu", vn: Raymonde, nn: Oulieu, rolle: mutter_braut, g: w, ort: "Saint-Sernin"}
+      - {nr: 7, name: "françois borrel", vn: François, nn: Borrel, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: ja}
+      - {nr: 8, name: "jean valés charron", vn: Jean, nn: Valès, rolle: zeuge, g: m, beruf: "charron (Wagner)", ort: "Caussade", unterschrift: ja}
+      - {nr: 9, name: "antoine terral garçon serrurier", vn: Antoine, nn: Terral, rolle: zeuge, g: m, beruf: "garçon serrurier (Schlossergeselle)", ort: "Caussade", unterschrift: ja}
+      - {nr: 10, name: "mr verdiere curé", nn: Verdier, rolle: erwaehnt, g: m, beruf: "curé (Pfarrer)", ort: "Mirabel"}
+  - nr: 35
+    art: begraebnis
+    datum: 1789-09-17
+    ereignis: 1789-09-16
+    bild: [9]
+    titel: "Pierre Verbière"
+    original: |-
+      [Kopf:] Second feuillet
+      L'an mil sept cens quatre vingts neuf et le seizieme jour du
+      mois de septembre mourut au lieu gaben bas pierre {[...]}
+      Berbier agé d'environ deux ans fils à jean Berbier
+      charpentier et à marie savi et à été enseveli le lendemain
+      dans le cimetiere de la parroisse en présence de pierre
+      berbier son grand père paternel et de jean berbier son
+      pere non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 16. September 1789 starb in Gaben-Bas Pierre Verbière, etwa zwei Jahre alt, Sohn des Zimmermanns Jean und der Marie Savi. Er wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart seines Großvaters väterlicherseits Pierre Verbière und seines Vaters. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Wohl das Kind aus dem ersten Eintrag dieses Abschnitts (Ende September 1787): gleiche Mutter, gleicher Großvater, das Alter passt."
+    personen:
+      - {nr: 1, name: "pierre Berbier", vn: Pierre, nn: Verbière, rolle: verstorben, g: m, ort: "Gaben-Bas (Saint-Sernin)", alter: 2, varianten: ["Berbier"]}
+      - {nr: 2, name: "jean Berbier charpentier", vn: Jean, nn: Verbière, rolle: vater, g: m, beruf: "charpentier (Zimmermann)", ort: "Gaben-Bas (Saint-Sernin)", unterschrift: nein, varianten: ["Berbier"]}
+      - {nr: 3, name: "marie savi", vn: Marie, nn: Savi, rolle: mutter, g: w, ort: "Gaben-Bas (Saint-Sernin)"}
+      - {nr: 4, name: "pierre berbier", vn: Pierre, nn: Verbière, rolle: zeuge, g: m, unterschrift: nein, varianten: ["Berbier"], bemerkung: "Großvater väterlicherseits"}
+    beziehungen:
+      - {von: 4, art: "Großvater", zu: 1}
+  - nr: 36
+    art: begraebnis
+    datum: 1789-09-20
+    ereignis: 1789-09-19
+    bild: [9]
+    titel: "Antoine Cavalié"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le dix neufvieme jour
+      du mois de septembre mourut agé d'environ soixante dix ans
+      antoine cavalié natif du lieu de mazeras pres puylaroque et
+      fut enseveli le lendemain dans le cimetiere de la parroisse par
+      nous soussignés en présence d'antoine cavalié son fils et de jean
+      gautier carrilloneur non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 19. September 1789 starb, etwa siebzig Jahre alt, Antoine Cavalié, gebürtig aus Mazeras bei Puylaroque. Er wurde am folgenden Tag von uns, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart seines Sohnes Antoine Cavalié und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "antoine cavalié", vn: Antoine, nn: Cavalié, rolle: verstorben, g: m, ort: "Saint-Sernin", alter: 70, bemerkung: "gebürtig aus Mazeras bei Puylaroque"}
+      - {nr: 2, name: "antoine cavalié", vn: Antoine, nn: Cavalié, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Sohn"}
+      - {nr: 3, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+    beziehungen:
+      - {von: 2, art: "Sohn", zu: 1}
+  - nr: 37
+    art: begraebnis
+    datum: 1789-09-26
+    ereignis: 1789-09-25
+    bild: [9]
+    titel: "Drei Kinder Borrel (Marie, Pierre, ein Neugeborenes)"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt cinquieme
+      jour du mois de septembre moururent au lieu de gouzes trois
+      enfans de françois borrel travailleur et d'antoinette frigoul mariés
+      habitans de la présente parroisse. ces trois enfans etoient marie borrel
+      agée d'environ huit ans, pierre borrel agé d'environ trois ans
+      et le troisieme né du même jour et ondoyé à la maison. ils
+      furent ensevelis le lendemain dans le cimetiere de la parroisse
+      en présence de pierre borrel leur oncle paternel et de jean
+      gautier carrilloneur. non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 25. September 1789 starben in Gouzes drei Kinder des Arbeiters François Borrel und der Antoinette Frigoul, Eheleute aus hiesiger Pfarrei: Marie Borrel, etwa acht Jahre alt, Pierre Borrel, etwa drei Jahre alt, und das dritte, am selben Tag geboren und zu Hause notgetauft. Sie wurden am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Onkels väterlicherseits Pierre Borrel und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Drei Kinder einer Familie an einem Tag. Das spricht für eine ansteckende Krankheit oder ein Unglück. Einen Grund nennt der Pfarrer nicht. Im Oktober 1788 hatte dieselbe Familie schon eine zwei Monate alte Marie verloren."
+    personen:
+      - {nr: 1, name: "marie borrel", vn: Marie, nn: Borrel, rolle: verstorben, g: w, ort: "Gouzes (Saint-Sernin)", alter: 8}
+      - {nr: 2, name: "pierre borrel", vn: Pierre, nn: Borrel, rolle: verstorben, g: m, ort: "Gouzes (Saint-Sernin)", alter: 3}
+      - {nr: 3, name: "[Neugeborenes] borrel", nn: Borrel, rolle: verstorben, g: m, ort: "Gouzes (Saint-Sernin)", alter: 0.003, bemerkung: "am selben Tag geboren und zu Hause notgetauft"}
+      - {nr: 4, name: "françois borrel travailleur", vn: François, nn: Borrel, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 5, name: "antoinette frigoul", vn: Antoinette, nn: Frigoul, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 6, name: "pierre borrel", vn: Pierre, nn: Borrel, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Onkel väterlicherseits"}
+      - {nr: 7, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+    beziehungen:
+      - {von: 6, art: "Onkel", zu: 1}
+      - {von: 6, art: "Onkel", zu: 2}
+      - {von: 6, art: "Onkel", zu: 3}
+  - nr: 38
+    art: taufe
+    datum: 1789-10-13
+    datum_unsicher: true
+    ereignis: 1789-10-12
+    bild: [9]
+    titel: "Anne Bedé"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le douzieme jour
+      du mois d'octobre naquit au lieu de font neuve anne bedé fille
+      legitime à antoine bédé et à anne calvet mariés de la présente
+      parroisse elle eut pour parrain emeric laval de la parroisse
+      de realville et pour marraine anne calvet sa tante maternelle
+      non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 12. Oktober 1789 wurde in Font-Neuve Anne Bedé geboren, eheliche Tochter des Antoine und der Anne Calvet, Eheleute aus hiesiger Pfarrei. Pate: Emeric Laval aus der Pfarrei Réalville. Patin: ihre Tante mütterlicherseits Anne Calvet. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Den Tauftag nennt der Eintrag nicht, hier steht der Tag nach der Geburt."
+    personen:
+      - {nr: 1, name: "anne bedé", vn: Anne, nn: Bedé, rolle: kind, g: w, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 2, name: "antoine bédé", vn: Antoine, nn: Bedé, rolle: vater, g: m, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 3, name: "anne calvet", vn: Anne, nn: Calvet, rolle: mutter, g: w, ort: "Font-Neuve (Saint-Sernin)"}
+      - {nr: 4, name: "emeric laval", vn: Emeric, nn: Laval, rolle: pate, g: m, ort: "Réalville", unterschrift: nein}
+      - {nr: 5, name: "anne calvet", vn: Anne, nn: Calvet, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante mütterlicherseits, Namensschwester der Mutter"}
+    beziehungen:
+      - {von: 5, art: "Tante", zu: 1}
+  - nr: 39
+    art: begraebnis
+    datum: 1789-10-31
+    ereignis: 1789-10-30
+    bild: [9]
+    titel: "Antoinette Combettes"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le trentieme jour
+      du mois d'octobre est décédée au lieu de marinis agée d'environ
+      un an antoinette combettes fille de pierre vital combettes
+      et de marie bajol mariés de la présente parroisse. elle fut
+      inhumée le lendemain dans le cimetiere de la parroisse
+      en présence de pierre vital combettes son pere et de jean
+      gautier carrilloneur non signés pour ne sçavoir
+      de ce requis   Bosc curé   [unten:] ne varietur   Liausu juge
+    uebersetzung: |-
+      Am 30. Oktober 1789 ist in Marinis, etwa ein Jahr alt, Antoinette Combettes gestorben, Tochter des Pierre Vital Combettes und der Marie Bajol, Eheleute aus hiesiger Pfarrei. Sie wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Vaters Pierre Vital Combettes und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    anmerkungen:
+      - "Es ist wohl das am 13. Mai 1788 getaufte Kind. Damals heißt die Mutter Cécile, hier Marie."
+    personen:
+      - {nr: 1, name: "antoinette combettes", vn: Antoinette, nn: Combettes, rolle: verstorben, g: w, ort: "Marinis (Saint-Sernin)", alter: 1.46}
+      - {nr: 2, name: "pierre vital combettes", vn: "Pierre Vital", nn: Combettes, rolle: vater, g: m, ort: "Marinis (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "marie bajol", vn: Marie, nn: Bajol, rolle: mutter, g: w, ort: "Marinis (Saint-Sernin)", bemerkung: "bei der Taufe 1788 heißt die Mutter Cécile Bajol"}
+      - {nr: 4, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+  - nr: 40
+    art: begraebnis
+    datum: 1789-12-04
+    ereignis: 1789-12-03
+    bild: [10]
+    titel: "Antoine Lacoste"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le troisieme jour
+      du mois de décembre mourut au lieu de marinis présente
+      parroisse agé d'environ soixante ans antoine Lacoste fils à
+      arnaud Lacoste et à susanne Laporte mariés de la parroisse
+      de realville et fut enseveli le lendemain dans le cimetiere
+      de la parroisse en présence de jean lacoste son frere
+      Et de jean gautier carrilloneur non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 3. Dezember 1789 starb in Marinis in hiesiger Pfarrei, etwa sechzig Jahre alt, Antoine Lacoste, Sohn des Arnaud und der Suzanne Laporte, Eheleute aus der Pfarrei Réalville. Er wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart seines Bruders Jean Lacoste und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "antoine Lacoste", vn: Antoine, nn: Lacoste, rolle: verstorben, g: m, ort: "Marinis (Saint-Sernin)", alter: 60}
+      - {nr: 2, name: "arnaud Lacoste", vn: Arnaud, nn: Lacoste, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "susanne Laporte", vn: Suzanne, nn: Laporte, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "jean lacoste", vn: Jean, nn: Lacoste, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Bruder"}
+      - {nr: 5, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: "Bruder", zu: 1}
+  - nr: 41
+    art: begraebnis
+    datum: 1789-12-10
+    ereignis: 1789-12-09
+    bild: [10]
+    titel: "Catherine Combettes"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le neuvieme jour
+      du mois de decembre mourut au lieu de marinis présente
+      parroisse agée d'environ soixante douze ans catherine
+      combettes fille à jean vital combettes et à jeanne conté
+      mariés de la présente parroisse. elle fut ensevelie le
+      lendemain dans le cimetiere de la parroisse en présence
+      de jean lacoste tailleur de cette parroisse et de jean goutier
+      carrilloneur non signés pour ne sçavoir de ce requis
+      Bosc curé
+    uebersetzung: |-
+      Am 9. Dezember 1789 starb in Marinis in hiesiger Pfarrei, etwa zweiundsiebzig Jahre alt, Catherine Combettes, Tochter des Jean Vital und der Jeanne Conté, Eheleute aus hiesiger Pfarrei. Sie wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart des Schneiders Jean Lacoste und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "catherine combettes", vn: Catherine, nn: Combettes, rolle: verstorben, g: w, ort: "Marinis (Saint-Sernin)", alter: 72}
+      - {nr: 2, name: "jean vital combettes", vn: "Jean Vital", nn: Combettes, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "jeanne conté", vn: Jeanne, nn: Conté, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean lacoste tailleur", vn: Jean, nn: Lacoste, rolle: zeuge, g: m, beruf: "tailleur (Schneider)", ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 5, name: "jean goutier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", unterschrift: nein}
+  - nr: 42
+    art: begraebnis
+    datum: 1789-12-23
+    ereignis: 1789-12-22
+    bild: [10]
+    titel: "Antoinette Teulières"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt deusieme
+      jour du mois de decembre mourut au lieu de marinis
+      agée d'environ trente cinq ans antoinette teulieres fille
+      legitime à jean teulieres briquetier et à jeanne lafargue
+      mariés et épouse de jean lacoste tailleur de la presente
+      parroisse. elle fut ensevelie le lendemain dans le
+      cimetiere de la parroisse en présence de jean teulieres
+      son pere et de jean lacoste son epoux non signés pour ne sçavoir de ce requis   Bosc curé
+    uebersetzung: |-
+      Am 22. Dezember 1789 starb in Marinis, etwa fünfunddreißig Jahre alt, Antoinette Teulières, eheliche Tochter des Ziegelbrenners Jean und der Jeanne Lafargue, Ehefrau des Schneiders Jean Lacoste aus hiesiger Pfarrei. Sie wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart ihres Vaters Jean Teulières und ihres Mannes Jean Lacoste. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "antoinette teulieres", vn: Antoinette, nn: Teulières, rolle: verstorben, g: w, ort: "Marinis (Saint-Sernin)", alter: 35}
+      - {nr: 2, name: "jean teulieres briquetier", vn: Jean, nn: Teulières, rolle: vater, g: m, beruf: "briquetier (Ziegelbrenner)", unterschrift: nein}
+      - {nr: 3, name: "jeanne lafargue", vn: Jeanne, nn: Lafargue, rolle: mutter, g: w}
+      - {nr: 4, name: "jean lacoste tailleur", vn: Jean, nn: Lacoste, rolle: ehemann, g: m, beruf: "tailleur (Schneider)", ort: "Marinis (Saint-Sernin)", unterschrift: nein}
+  - nr: 43
+    art: begraebnis
+    datum: 1789-12-25
+    ereignis: 1789-12-24
+    bild: [10]
+    titel: "Louis Delpech"
+    original: |-
+      L'an mil sept cens quatre vingts neuf et le vingt quatrieme
+      jour du mois de decembre mourut au lieu delbourrut agé
+      d'environ quarente cinq ans Louis delpech, fils à pierre delpech
+      travailleur et à jeanne valette mariés habitans de la ville de
+      st. antonin marié depuis environ douze ans à marie Laffitte
+      de cette parroisse. il fut enseveli le lendemain dans le cimetiere
+      de la parroisse en présence de jean durand et de jean
+      gautier carrilloneur habitans de cette parroisse non signés pour ne sçavoir de ce requis   Bosc curé
+      [kopfüber:] Remi le 30 jan<vier> 1790
+      Montebols 1789
+    uebersetzung: |-
+      Am 24. Dezember 1789 starb in Bourrut, etwa fünfundvierzig Jahre alt, Louis Delpech, Sohn des Arbeiters Pierre und der Jeanne Valette, Eheleute aus der Stadt Saint-Antonin, seit etwa zwölf Jahren verheiratet mit Marie Laffite aus dieser Pfarrei. Er wurde am folgenden Tag auf dem Friedhof der Pfarrei begraben, in Gegenwart des Jean Durand und des Glöckners Jean Gautier aus dieser Pfarrei. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
+    personen:
+      - {nr: 1, name: "Louis delpech", vn: Louis, nn: Delpech, rolle: verstorben, g: m, ort: "Bourrut (Saint-Sernin)", alter: 45, bemerkung: "aus Saint-Antonin"}
+      - {nr: 2, name: "pierre delpech travailleur", vn: Pierre, nn: Delpech, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Saint-Antonin"}
+      - {nr: 3, name: "jeanne valette", vn: Jeanne, nn: Valette, rolle: mutter, g: w, ort: "Saint-Antonin"}
+      - {nr: 4, name: "marie Laffitte", vn: Marie, nn: Laffite, rolle: ehefrau, g: w, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 5, name: "jean durand", vn: Jean, nn: Durand, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 6, name: "jean gautier carrilloneur", vn: Jean, nn: Gautier, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: "Saint-Sernin", unterschrift: nein}

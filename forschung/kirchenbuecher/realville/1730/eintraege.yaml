@@ -558,6 +558,7 @@ eintraege:
     ereignis: 1730-04-27
     bild: [4, 5]
     rand: "Bapt:"
+    eltern: verlobt
     titel: "Marie Natalis"
     original: |-
       Marie natalis fille legitime au sieur Jean natalis, et
@@ -898,6 +899,7 @@ eintraege:
     ereignis: 1730-08-10
     bild: [7]
     rand: "Bapt:"
+    eltern: verlobt
     titel: "Hugues Bousquet"
     original: |-
       Hugues Bousquet fils d'anthoine et de toinete

@@ -9,10 +9,11 @@ seite:
   bilder:
     - {datei: seite-1.jpg, herkunft: "docs/images/taufe-etienne-1737.jpg"}
   archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
-  signatur: "vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019, am Digitalisat zu prüfen"
+  signatur: "vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019; es kann auch das Doppel für das Gericht sein, siehe Bericht 05"
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bemerkungen:
+    - "Die Seite davor ist C1737a-83 (seite-11.jpg dort); beide schließen ohne Lücke aneinander an."
     - "Gegenseite: nur Randvermerke „mari.“, „sep.“, „sep.“, „mari.“, „mari.“"
     - "Auf der Seite stehen 5 Taufen, 2 Begräbnisse und der Beginn einer Heirat."
 eintraege:

@@ -156,6 +156,17 @@ personen:
       - {id: C1737-3.4, sicherheit: sicher}
       - {id: C1747-4.5, sicherheit: wahrscheinlich, grund: "gleiche Rolle (Begräbniszeuge), beide Male schreibunkundig"}
       - {id: C1747-5.3, sicherheit: wahrscheinlich, grund: "wie C1747-4.5"}
+      - {id: C1737a-29.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-45.3, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-47.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-61.3, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-63.2, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-67.2, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-68.2, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-69.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-74.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-75.2, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737a-76.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
   antoine-bosc:
     name: Antoine Bosc
     kreis: Ortspersonal
@@ -180,6 +191,7 @@ personen:
     erwaehnungen:
       - {id: C1737-0.1, sicherheit: sicher}
       - {id: C1747-0.2, sicherheit: wahrscheinlich, grund: "gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig"}
+      - {id: C1737a-0.1, sicherheit: sicher, grund: "Name, Amt und Hand; die Seiten schließen direkt aneinander an"}
   joseph-feyt:
     name: "Jean-Joseph Feyt, Pfarrer von Caussade"
     kreis: Geistliche
@@ -188,6 +200,12 @@ personen:
       - {id: S1728-1.1, sicherheit: sicher, grund: "voller Name und Amt"}
       - {id: C1737-0.2, sicherheit: sicher}
       - {id: C1747-0.1, sicherheit: sicher, grund: "gleiches Amt, gleiche Unterschrift"}
+      - {id: C1737a-0.2, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
+      - {id: C1737a-31.7, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: C1737a-34.7, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: C1737a-58.6, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: C1737a-60.6, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: C1737a-72.12, sicherheit: sicher, grund: "Name und Amt"}
     notiz: "Fragte 1728 die Sorbonne, ob er Protestanten trauen dürfe, die sich nur zum Schein bekehren."
   hebray-vikar:
     name: Jean Pierre Hebray, Vikar
@@ -336,6 +354,7 @@ personen:
     erwaehnungen:
       - {id: R1730-0.3, sicherheit: sicher}
       - {id: R1731-0.2, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: C1737a-38.11, sicherheit: wahrscheinlich, grund: "Name; „vicaire de Réalville“"}
   jean-tissandie:
     name: "Jean Tissandié"
     kreis: Umkreis der Zeugen
@@ -418,6 +437,323 @@ personen:
       - {id: R1730-1.3, sicherheit: sicher}
       - {id: R1731-18.3, sicherheit: sicher, grund: "Name, Ort, Ehemann"}
 
+  # Caussade, Januar bis Juni 1737
+  jean-teulieres-avocat:
+    name: "Jean Teulières, Advokat"
+    kreis: Cabos in Caussade
+    leben: "1737 Advokat in Caussade, 1743 ohne kirchliche Ehren begraben"
+    erwaehnungen:
+      - {id: C1737a-21.2, sicherheit: sicher}
+      - {id: S1908-17.1, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ort; sechs Jahre Abstand"}
+      - {id: S1908-3.1, sicherheit: möglich, grund: "Name und Ort; 1717 als „Neubekehrter“ aus dem Stadtrat geworfen, kann auch der Vater sein"}
+    notiz: "Verheiratet mit Jeanne Cabos. Der Großkaufmann Jean Teulières, 1760 leiblicher Vetter des Jean Cabos (S1760-1.11), könnte sein Sohn sein. Wer so begraben wurde wie er 1743, hatte die Sakramente bis zuletzt abgelehnt oder nicht bekommen."
+  jeanne-cabos-teulieres:
+    name: "Jeanne Cabos, verh. Teulières"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-21.3, sicherheit: sicher}
+    notiz: "Wahrscheinlich Schwester des Laurens Cabos: Das würde erklären, warum Jean Teulières 1760 „cousin germain“ des Jean Cabos heißt. Kein Eintrag sagt es ausdrücklich."
+  marie-cabos-bribes:
+    name: "Marie Cabos, verh. Bribes"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-35.3, sicherheit: sicher}
+    notiz: "Verwandtschaft mit Laurens Cabos nicht belegt. Nicht dieselbe wie Marie de Cabos, die 1730 in Réalville Pierre Anglas heiratet, solange kein Beleg für eine zweite Ehe auftaucht."
+  hugues-bribes:
+    name: "Hugues Bribes, Färber"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-35.2, sicherheit: sicher}
+    notiz: "In Réalville lebt 1730 ein Sieur Etienne Bribes oder Brives mit Marie Vergnes. Verwandtschaft möglich, nicht belegt."
+  etienne-saint-genies:
+    name: "Etienne Saint-Geniès, Wundarzt"
+    kreis: Oberschicht von Caussade
+    leben: "1737 und 1761 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-81.9, sicherheit: sicher}
+      - {id: S1908-5.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ort; 24 Jahre Abstand, auch Vater und Sohn möglich"}
+    notiz: "Trägt den Namen von Etiennes Patin Claire Saint-Geniès und übt den Beruf von Etiennes Pate aus."
+  geraud-lacombe:
+    name: "Géraud Lacombe"
+    kreis: Lacombe
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-4.4, sicherheit: sicher}
+      - {id: C1737a-23.4, sicherheit: wahrscheinlich, grund: "Name; beide Male Pate neben einer Liausu, beide Male mit Unterschrift"}
+      - {id: C1737a-59.10, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+      - {id: R1771-4.9, sicherheit: möglich, grund: "Name; 1771 Advokat, 34 Jahre Abstand"}
+  raymond-liausu:
+    name: "Raymond Liausu, Richter von Caussade"
+    kreis: Oberschicht von Caussade
+    leben: "1737 königlicher Rat und Richter"
+    erwaehnungen:
+      - {id: C1737a-0.3, sicherheit: wahrscheinlich, grund: "Die Unterschrift „Liausu juge“ steht auf jeder Seite; den Vornamen nennt C1737a-72"}
+      - {id: C1737a-72.9, sicherheit: sicher}
+  jean-saleles:
+    name: "Jean Salèles, Gerber und Händler"
+    kreis: Kaufleute in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-14.2, sicherheit: sicher}
+      - {id: C1737a-20.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1737a-30.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1737a-72.10, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+  jean-molinie-kaufmann:
+    name: "Jean Molinié, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-14.4, sicherheit: sicher}
+      - {id: C1737a-72.7, sicherheit: wahrscheinlich, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1737a-59.11, sicherheit: möglich, grund: "nur „J. Molinié“; es kann auch Joseph sein"}
+  jean-dumas-kaufmann:
+    name: "Jean Dumas, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-24.2, sicherheit: sicher}
+      - {id: C1737a-65.4, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
+    notiz: "1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade (S1908-4). Verwandtschaft nicht belegt."
+  jacques-massieye:
+    name: "Jacques Massieye, Kaufmann aus der Dauphiné"
+    kreis: Kaufleute in Caussade
+    leben: "heiratet am 25. Juni 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-81.1, sicherheit: sicher}
+      - {id: C1737a-50.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; Patin ist seine spätere Frau"}
+  marguerite-ouvrie:
+    name: "Marguerite Ouvrié"
+    kreis: Kaufleute in Caussade
+    leben: "heiratet am 25. Juni 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-81.2, sicherheit: sicher}
+      - {id: C1737a-50.5, sicherheit: sicher, grund: "Pate ist ihr späterer Mann"}
+      - {id: C1737a-66.5, sicherheit: sicher, grund: "gleiche Unterschrift „marguerite douurié“"}
+  jacques-moysset-schulmeister:
+    name: "Jacques Moysset, Schulmeister"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-50.2, sicherheit: sicher}
+      - {id: C1737-3.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau und Kind"}
+  marie-ailet:
+    name: "Marie Ailet, verh. Moysset"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-50.3, sicherheit: sicher}
+      - {id: C1737-3.3, sicherheit: sicher, grund: "Name, Ehemann und Kind"}
+  jacques-moysset-kind:
+    name: "Jacques Moysset (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft im April 1737, † 1. Juli 1737"
+    erwaehnungen:
+      - {id: C1737a-50.1, sicherheit: sicher}
+      - {id: C1737-3.1, sicherheit: sicher, grund: "Name, Eltern und Alter („etwa drei Monate“)"}
+  jean-bonnet-seiler:
+    name: "Jean Bonnet, Seiler"
+    kreis: Familien in Caussade
+    leben: "lebte 1737–1747 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-73.2, sicherheit: sicher}
+      - {id: C1747-4.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  guillaumette-fontalba:
+    name: "Guillaumette Fontalba, verh. Bonnet"
+    kreis: Familien in Caussade
+    leben: "lebte 1737–1747 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-73.3, sicherheit: sicher}
+      - {id: C1747-4.3, sicherheit: sicher, grund: "Name und Ehemann; 1747 „Guillalme Fontalbe“"}
+  jean-rival:
+    name: "Jean Rival, Kesselschmied"
+    kreis: Familien in Caussade
+    leben: "heiratet am 14. Mai 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-59.1, sicherheit: sicher}
+      - {id: C1737a-51.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+  jean-aurel:
+    name: "Jean Aurel, Vater der Zwillinge"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-56.2, sicherheit: sicher}
+      - {id: C1737a-57.2, sicherheit: sicher, grund: "Taufe des Zwillings am selben Tag"}
+  francoise-sol:
+    name: "Françoise Sol, verh. Aurel"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-56.3, sicherheit: sicher}
+      - {id: C1737a-57.3, sicherheit: sicher, grund: "Taufe des Zwillings am selben Tag"}
+  guillaume-massip:
+    name: "Guillaume Massip, Sergeweber"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-80.4, sicherheit: sicher}
+      - {id: C1737a-62.5, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+  raymond-marciel:
+    name: "Raymond Marciel"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Janicou bei Caussade"
+    erwaehnungen:
+      - {id: C1737a-19.2, sicherheit: sicher}
+      - {id: C1737a-39.9, sicherheit: sicher, grund: "Trauzeuge der Philippe Marciel aus demselben Weiler"}
+      - {id: C1737a-37.6, sicherheit: wahrscheinlich, grund: "Name; Trauzeuge am selben Tag"}
+      - {id: C1737a-38.9, sicherheit: wahrscheinlich, grund: "Name; Trauzeuge am selben Tag"}
+  # Saint-Sernin de Montevols, 1787 bis 1789
+  francois-borrel:
+    name: "François Borrel"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-20.2, sicherheit: sicher}
+      - {id: MS1787-26.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: MS1787-37.4, sicherheit: sicher, grund: "Name und Ehefrau"}
+  antoinette-frigoul:
+    name: "Antoinette Frigoul, verh. Borrel"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-20.3, sicherheit: sicher}
+      - {id: MS1787-26.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: MS1787-37.5, sicherheit: sicher, grund: "Name und Ehemann"}
+  marie-borrel-1788:
+    name: "Marie Borrel (Kind, * und † 1788)"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-20.1, sicherheit: sicher}
+      - {id: MS1787-26.1, sicherheit: sicher, grund: "Name und Eltern"}
+  guillaume-benech:
+    name: "Guillaume Benech"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-2.2, sicherheit: sicher}
+      - {id: MS1787-24.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-perbosc:
+    name: "Marie Perbosc, verh. Benech"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-2.3, sicherheit: sicher}
+      - {id: MS1787-24.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jeanne-benech-1787:
+    name: "Jeanne Benech (Kind, * 1787)"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-2.1, sicherheit: sicher}
+      - {id: MS1787-24.1, sicherheit: sicher, grund: "Name und Eltern"}
+  pierre-palmie-ms:
+    name: "Pierre Palmié in Montevols"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-15.2, sicherheit: sicher}
+      - {id: MS1787-18.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-serres:
+    name: "Marie Serres, verh. Palmié"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-15.3, sicherheit: sicher}
+      - {id: MS1787-18.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jeanne-marie-palmie:
+    name: "Jeanne Marie Palmié (Kind, * 1788)"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-15.1, sicherheit: sicher}
+      - {id: MS1787-18.1, sicherheit: sicher, grund: "Name und Eltern"}
+  antoine-bede:
+    name: "Antoine Bedé"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-4.2, sicherheit: sicher}
+      - {id: MS1787-38.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  anne-calvet:
+    name: "Anne Calvet, verh. Bedé"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-4.3, sicherheit: sicher}
+      - {id: MS1787-38.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-descousis:
+    name: "Jean Descousis"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-9.1, sicherheit: sicher}
+      - {id: MS1787-28.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-lacoste:
+    name: "Marie Lacoste, verh. Descousis"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-9.2, sicherheit: sicher}
+      - {id: MS1787-28.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  marie-savi:
+    name: "Marie Savi, verh. Verbière"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-1.2, sicherheit: sicher}
+      - {id: MS1787-35.3, sicherheit: sicher, grund: "Name; Großvater Pierre Verbière in beiden Einträgen"}
+  jean-lacoste-schneider:
+    name: "Jean Lacoste, Schneider"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-14.4, sicherheit: sicher}
+      - {id: MS1787-42.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
+      - {id: MS1787-2.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
+      - {id: MS1787-41.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
+  antoinette-teulieres-ms:
+    name: "Antoinette Teulières, verh. Lacoste"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-42.1, sicherheit: sicher}
+      - {id: MS1787-14.5, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-gautier:
+    name: "Jean Gautier, Glöckner"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-32.4, sicherheit: sicher}
+      - {id: MS1787-36.3, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-37.7, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-39.4, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-40.5, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-41.5, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-43.6, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1787-16.2, sicherheit: sicher, grund: "Name und Amt"}
+  louis-delpech-ms:
+    name: "Louis Delpech"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-43.1, sicherheit: sicher}
+      - {id: MS1787-22.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-laffite-ms:
+    name: "Marie Laffite, verh. Delpech"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte zwischen 1787 und 1789 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1787-43.4, sicherheit: sicher}
+      - {id: MS1787-22.3, sicherheit: sicher, grund: "Name und Ehemann"}
+
+# Verwandtschaft, die aus mehreren Einträgen erschlossen ist. „wohl“ und „vielleicht“ gehören in die Art.
+vermutet:
+  - {von: C1737a-21.3, art: "wohl Schwester", zu: C1737-6.2, grund: "Jean Teulières ist 1760 leiblicher Vetter des Jean Cabos (S1760-1)"}
+  - {von: C1737a-21.2, art: "vielleicht Vater", zu: S1760-1.11, grund: "gleicher Name; der Advokat war mit einer Cabos verheiratet"}
+
 nicht_identisch:
   - {a: C1747-7.4, b: C1747-7.5, grund: "Der Text unterscheidet ausdrücklich den Paten auf Grenada vom „anderen“ Pierre Delpech in Caussade."}
   - {a: C1747-7.1, b: S1907-1.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
@@ -430,3 +766,6 @@ nicht_identisch:
   - {a: R1729b-4.4, b: R1730-36.4, grund: "Der eine Pierre Soulié unterschreibt, der andere kann es nicht."}
   - {a: R1730-14.3, b: R1729b-14.3, grund: "Zwei Frauen mit verschiedenen Ehemännern und Wohnorten."}
   - {a: R1730-14.3, b: R1731-35.3, grund: "Zwei Frauen mit verschiedenen Ehemännern und Wohnorten."}
+  - {a: C1737a-35.3, b: C1737a-21.3, grund: "Zwei Frauen mit verschiedenen Vornamen und Ehemännern, beide 1737 in Caussade."}
+  - {a: C1737a-21.2, b: MS1787-42.2, grund: "Der eine ist 1737 Advokat, der andere 1789 Ziegelbrenner."}
+  - {a: C1737a-41.1, b: R1771-4.14, grund: "Tochter eines Webers; die Unterschrift von 1771 gehört in den Umkreis der Mutter Marie Rey."}

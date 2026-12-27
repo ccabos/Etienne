@@ -10,11 +10,12 @@
 | Jahr | 1737 |
 | Schreiber | Vikar Lacroix (Einträge 1–3, 5–7), Pfarrer Joseph Feyt (Eintrag 4) |
 | Archiv | vermutlich Archives départementales de Tarn-et-Garonne, Caussade |
-| Signatur | vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019, am Digitalisat zu prüfen |
+| Signatur | vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019; es kann auch das Doppel für das Gericht sein, siehe Bericht 05 |
 | Stand | vollständig gelesen, zweite Lesung offen |
 
 **Zur Seite**
 
+- Die Seite davor ist C1737a-83 (seite-11.jpg dort); beide schließen ohne Lücke aneinander an.
 - Gegenseite: nur Randvermerke „mari.“, „sep.“, „sep.“, „mari.“, „mari.“
 - Auf der Seite stehen 5 Taufen, 2 Begräbnisse und der Beginn einer Heirat.
 
@@ -110,9 +111,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-3.1 | Jacques moysset | verstorben | Caussade; 3 Monate alt |  |
-| C1737-3.2 | sieur jacques moysset | Vater | maître d'écoles (Schulmeister); Sieur; Caussade |  |
-| C1737-3.3 | marie Ailet | Mutter | Caussade |  |
+| C1737-3.1 | Jacques moysset | verstorben | Caussade; 3 Monate alt | Jacques Moysset (Kind) |
+| C1737-3.2 | sieur jacques moysset | Vater | maître d'écoles (Schulmeister); Sieur; Caussade | Jacques Moysset, Schulmeister |
+| C1737-3.3 | marie Ailet | Mutter | Caussade | Marie Ailet, verh. Moysset |
 | C1737-3.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 
 

@@ -3,9 +3,9 @@
 familien:
   - name: Cabos
     konfession: nach außen katholisch, protestantischer Hintergrund
-    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt"
-    vorbehalt: "Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt"
-    belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11]
+    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt; 1737 leben in Caussade auch Jeanne Cabos, Frau des Advokaten Jean Teulières, und Marie Cabos, Frau des Färbers Hugues Bribes"
+    vorbehalt: "Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt; Jeanne ist wahrscheinlich Laurens’ Schwester, bei Marie ist es offen"
+    belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35]
   - name: Thuet
     konfession: protestantisch, Kinder katholisch getauft
     bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville"
@@ -16,29 +16,29 @@ familien:
     belege: [S1908-2, S1908-3, S2019-1, S1907-2]
   - name: Fournier
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor"
+    bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade"
     vorbehalt: "Verwandtschaft zwischen diesen Personen nicht belegt"
-    belege: [S2019-1, S1908-3, S1760-2]
+    belege: [S2019-1, S1908-3, S1760-2, C1737a-49]
   - name: Teulières
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; ein Advokat dieses Namens wurde 1743 ohne kirchliche Ehren begraben (Galabert/Boscus, S. 187)"
-    vorbehalt: "Ob es dieselbe Linie wie die Vettern der Cabos ist, ist offen"
-    belege: [S1908-3, S1760-1]
+    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
+    vorbehalt: "Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; die Bauern und Ziegelbrenner Teulières in Saint-Sernin de Montevols (1787–1789) sind eine andere Schicht"
+    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, MS1787-42]
   - name: Delpech
     konfession: überwiegend katholisch
-    bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada"
+    bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“"
     vorbehalt: "Mehrere Zweige; zu welchem die Paten von 1747 gehören, ist offen"
-    belege: [S1908-3, S1908-5, S1908-7, C1747-7]
+    belege: [S1908-3, S1908-5, S1908-7, C1747-7, C1737a-76]
   - name: Saint-Geniès
     konfession: nicht genannt
-    bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde"
+    bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde; 1737 ist ein Wundarzt Etienne Saint-Geniès Trauzeuge eines Kaufmanns"
     vorbehalt: "Verwandtschaft mit Etiennes Patin Claire nicht belegt"
-    belege: [S1908-5, C1737-6]
+    belege: [S1908-5, C1737-6, C1737a-81]
   - name: Rey
     konfession: unbekannt
-    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié"
+    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié; 1737 lässt in Caussade der Weber Thomas Rey eine Tochter Marie taufen"
     vorbehalt: "häufiger Name; keine dieser Verwandtschaften mit Marie ist belegt"
-    belege: [S1908-10, R1729-1, R1730-9, R1731-31]
+    belege: [S1908-10, R1729-1, R1730-9, R1731-31, C1737a-41]
   - name: Larrieu
     konfession: nicht genannt
     bekannt: "In Réalville zweimal mit den Cabos verbunden: 1730 unterschreibt Marianne Larrieu als „Larieu de cabos“, 1771 eine Cabos als „Cabos de larrieu“ neben dem Notar Pierre Larrieu; Antoine Larrieu ist 1729 Zeuge beim Notar Alauzet"
@@ -55,13 +55,13 @@ familien:
     belege: [R1729-1, R1729b-6, R1729b-15, R1731-6]
   - name: Boudet
     konfession: protestantisch
-    bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle"
-    belege: [S2019-1, S2019-3, S1908-4]
+    bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle; 1737 stirbt in Caussade ein Kind des Bürgers Pierre Calvet und der Anne Boudet"
+    belege: [S2019-1, S2019-3, S1908-4, C1737a-74]
   - name: Lacombe
     konfession: katholisch
-    bekannt: "Notare in Caussade, die 150 Jahre lang die Stadtereignisse aufschrieben; die adligen Lacombe de Monteils stiegen aus dem Bürgertum von Caussade auf (Galabert/Boscus, S. 224)"
+    bekannt: "Notare in Caussade, die 150 Jahre lang die Stadtereignisse aufschrieben; die adligen Lacombe de Monteils stiegen aus dem Bürgertum von Caussade auf (Galabert/Boscus, S. 224); ein Géraud Lacombe ist 1737 zweimal Pate neben einer Liausu"
     vorbehalt: "Verwandtschaft zwischen Notaren und Adelslinie nicht belegt"
-    belege: [R1771-4, S1760-1]
+    belege: [R1771-4, S1760-1, C1737a-4, C1737a-23]
   - name: Fraysse
     konfession: adlig, ursprünglich protestantisch
     bekannt: "der Zweig Fraysse de la Condamine wurde katholisch"
@@ -76,3 +76,23 @@ familien:
     bekannt: "Joseph Cavalié war 1788 ein reicher, offen protestantischer Pflanzer"
     vorbehalt: "Verwandtschaft mit dem Schlosser Antoine Cavalié von 1737 nicht belegt"
     belege: [C1737-5]
+  - name: Bribes
+    konfession: nicht genannt
+    bekannt: "Hugues, Färber in Caussade, ist 1737 mit Marie Cabos verheiratet, Pate ihres Sohnes ist Jean Bribes aus Saint-Nazaire; in Réalville lebt 1730 ein Sieur Etienne Bribes mit Marie Vergnes"
+    vorbehalt: "Verwandtschaft zwischen beiden Orten nicht belegt"
+    belege: [C1737a-35, R1730-6, R1730-25]
+  - name: Prunes
+    konfession: nicht genannt
+    bekannt: "Etienne, Meister-Wundarzt, ist 1737 Pate Etiennes; im selben Jahr unterschreibt eine Patin „perete de prunes“"
+    vorbehalt: "Verwandtschaft zwischen beiden nicht belegt"
+    belege: [C1737-6, C1737a-58]
+  - name: Liausu
+    konfession: nicht genannt
+    bekannt: "stellt den königlichen Richter, der die Kirchenbücher von Caussade abzeichnet: 1737 Raymond, 1788/89 Jean"
+    vorbehalt: "Verwandtschaft zwischen beiden nicht belegt"
+    belege: [C1737a-72, C1737a-4, C1737a-23]
+  - name: Dumas
+    konfession: nicht genannt
+    bekannt: "Jean, Bürger und Kaufmann, und Renée Pomiés verlieren 1737 eine Tochter; 1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade"
+    vorbehalt: "Verwandtschaft nicht belegt"
+    belege: [C1737a-24, C1737a-65, S1908-4]

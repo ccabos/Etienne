@@ -143,8 +143,8 @@ Montaignes vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1747-4.1 | margueritte bonet | verstorben | Caussade; 2 Jahre alt |  |
-| C1747-4.2 | jean [bonet] cordier | Vater | cordier (Seiler); Caussade |  |
-| C1747-4.3 | guillalme fontalbe | Mutter | Caussade |  |
+| C1747-4.2 | jean [bonet] cordier | Vater | cordier (Seiler); Caussade | Jean Bonnet, Seiler |
+| C1747-4.3 | guillalme fontalbe | Mutter | Caussade | Guillaumette Fontalba, verh. Bonnet |
 | C1747-4.4 | antoine bosc | Zeuge/Zeugin | kann nicht unterschreiben | Antoine Bosc |
 | C1747-4.5 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 

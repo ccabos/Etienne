@@ -139,13 +139,15 @@ personen:
     erwaehnungen:
       - {id: C1737-0.1, sicherheit: sicher}
       - {id: C1747-0.2, sicherheit: wahrscheinlich, grund: "gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig"}
-  seyt-pfarrer:
-    name: "Seyt oder Feyt, Pfarrer von Caussade"
+  joseph-feyt:
+    name: "Joseph Feyt, Pfarrer von Caussade"
     kreis: Geistliche
-    leben: "1737–1747"
+    leben: "Pfarrer spätestens ab Februar 1728, noch im November 1747"
     erwaehnungen:
+      - {id: S1728-1.1, sicherheit: sicher, grund: "voller Name und Amt"}
       - {id: C1737-0.2, sicherheit: sicher}
       - {id: C1747-0.1, sicherheit: sicher, grund: "gleiches Amt, gleiche Unterschrift"}
+    notiz: "Fragte 1728 die Sorbonne, ob er Protestanten trauen dürfe, die sich nur zum Schein bekehren."
   hebray-vikar:
     name: Jean Pierre Hebray, Vikar
     kreis: Geistliche

@@ -1,0 +1,44 @@
+# Was über ganze Familien bekannt ist (nicht über einzelne Personen).
+# Ein gleicher Name beweist keine Verwandtschaft; „vorbehalt“ sagt, wo Vorsicht nötig ist.
+familien:
+  - name: Thuet
+    konfession: protestantisch
+    bekannt: "blieb protestantisch, verschwägert mit den führenden Familien Boudet und Maleville; unter Napoleon im Gemeinderat"
+    belege: [S2019-2]
+  - name: Palmié
+    konfession: protestantisch
+    bekannt: "stellte bis 1682 einen Konsul in Caussade; ein Zweig lebte im 18. Jahrhundert als Apotheker und Weinhändler in Berlin"
+    vorbehalt: "Herkunft der Berliner Palmié offen: Der Name und der Vetter Thuet sprechen für Caussade, Henry de France führt sie aber 1887 unter den Flüchtlingen aus Montauban"
+    belege: [S2019-1, S1907-2]
+  - name: Fournier
+    konfession: vermutlich protestantisch
+    bekannt: "ein Fournié war bis 1682 protestantischer Konsul; Jeanne Fournier heiratete 1760 vor einem reformierten Pastor"
+    vorbehalt: "Verwandtschaft zwischen dem Konsul und Jeanne nicht belegt"
+    belege: [S2019-1, S1760-2]
+  - name: Cabos
+    konfession: nach außen katholisch, vermutlich protestantisch
+    bekannt: "1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1771 katholische Heirat mit Dispens"
+    belege: [R1729-1, S1760-2, R1771-4]
+  - name: Boudet
+    konfession: protestantisch
+    bekannt: "führende Kaufmannsfamilie mit Verwandten in Nordeuropa; Pierre Boudet (1705–1780) war Reeder in La Rochelle"
+    belege: [S2019-1, S2019-3]
+  - name: Lacombe
+    konfession: katholisch (Adelsfamilie)
+    bekannt: "die adligen Lacombe de Monteils waren alteingesessene Katholiken"
+    vorbehalt: "Ob die Notare Lacombe zu ihnen gehören, ist offen"
+    belege: [R1771-4]
+  - name: Fraysse
+    konfession: adlig, ursprünglich protestantisch
+    bekannt: "der Zweig Fraysse de la Condamine wurde katholisch"
+    vorbehalt: "Ob der Hausverkäufer von 1760 dazugehört, ist offen"
+    belege: [S1760-1]
+  - name: de Lolmie
+    konfession: nicht genannt
+    bekannt: "Lolmie de Lapenche, alter Militäradel; 1737 sitzt ein Herr de Lolmie auf Colombié"
+    belege: [C1737-4]
+  - name: Cavalié
+    konfession: protestantisch (1788)
+    bekannt: "Joseph Cavalié war 1788 ein reicher, offen protestantischer Pflanzer"
+    vorbehalt: "Verwandtschaft mit dem Schlosser Antoine Cavalié von 1737 nicht belegt"
+    belege: [C1737-5]

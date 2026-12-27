@@ -1,4 +1,7 @@
 id,datum,art,ort_register,wie_geschrieben,vorname,nachname,rolle,geschlecht,alter,beruf,stand,ort,unterschrift,lebt,lesung,varianten,geburt_von,geburt_bis,person
+S1728-1.1,1728-02-01,nachricht,Caussade,Me Joseph Feyt,Joseph,Feyt,priester,m,,curé (Pfarrer),Maître,Caussade,ja,,sicher,,1640,1704,joseph-feyt
+S1728-2.1,1728-04-11,nachricht,Caussade,A. Lemoyne,A.,Lemoyne,unterzeichner,m,,docteur en Sorbonne (Doktor der Theologie),,Paris,ja,,sicher,,1638,1714,
+S1728-2.2,1728-04-11,nachricht,Caussade,de Romigon,,de Romigon,unterzeichner,m,,docteur en Sorbonne (Doktor der Theologie),,Paris,ja,,sicher,,1638,1714,
 R1729-1.1,1729-07-14,heirat,Réalville,Laurens Cabos,Laurens,Cabos,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1659,1714,laurens-cabos
 R1729-1.2,1729-07-14,heirat,Réalville,Marie Rey,Marie,Rey,braut,w,,,Demoiselle,Réalville,,,sicher,,1669,1716,marie-rey
 R1729-1.3,1729-07-14,heirat,Réalville,Raymond Rochin,Raymond,Rochin,zeuge,m,,substitut du Roy (Vertreter des königlichen Prokurators),,,ja,,unsicher,Rochiné Rochine,1639,1715,
@@ -16,7 +19,7 @@ R1729-2.5,1729-08-14,taufe,Réalville,catherine de mercadié,Catherine,Mercadié
 R1729-3.1,1729-08-14,begraebnis,Réalville,Peyronne gary,Peyronne,Gary,verstorben,w,40,,,Réalville,,,sicher,,1684,1694,
 R1729-4.1,1729-08-25,begraebnis,Réalville,Anthoine auzet dit Jojouse,Antoine,Auzet,verstorben,m,60,,,Réalville,,,sicher,,1661,1677,
 C1737-0.1,1737-07-01,amtspersonen,Caussade,Lacroix vic,,Lacroix,priester,m,,vicaire (Vikar),,Caussade,ja,,sicher,,1649,1713,lacroix-vikar
-C1737-0.2,1737-07-01,amtspersonen,Caussade,Seyt Curé,,Seyt,priester,m,,curé (Pfarrer),,Caussade,ja,,unsicher,Feyt,1649,1713,seyt-pfarrer
+C1737-0.2,1737-07-01,amtspersonen,Caussade,Feyt Curé,,Feyt,priester,m,,curé (Pfarrer),,Caussade,ja,,sicher,,1649,1713,joseph-feyt
 C1737-1.1,1737-06-28,begraebnis,Caussade,guillaume massip,Guillaume,Massip,verstorben,m,1.25,,,Caussade,,,sicher,,1734,1737,
 C1737-1.2,1737-06-28,begraebnis,Caussade,Jean massis / jean massip,Jean,Massip,vater,m,,voiturier (Fuhrmann),,Caussade,nein,ja,sicher,,1662,1721,
 C1737-1.3,1737-06-28,begraebnis,Caussade,marie Aymard,Marie,Aymard,mutter,w,,,,Caussade,,,sicher,,1687,1722,
@@ -54,7 +57,7 @@ C1737-7.4,1737-07-12,taufe,Caussade,noble guillaume henry durieu,Guillaume Henry
 C1737-7.5,1737-07-12,taufe,Caussade,demoiselle marguerite de Lanause,Marguerite,de Lanause,patin,w,,,"Adel, Demoiselle",,,,sicher,,1652,1730,
 C1737-7.6,1737-07-12,taufe,Caussade,sieur guillaume Molinié,Guillaume,Molinié,pate_vertreter,m,,,Sieur,,ja,,sicher,,1652,1725,
 C1737-7.7,1737-07-12,taufe,Caussade,françoise berbié,Françoise,Berbié,patin_vertreterin,w,,,,,nein,,sicher,,1652,1725,
-C1747-0.1,1747-10-18,amtspersonen,Caussade,Seyt Curé,,Seyt,priester,m,,curé (Pfarrer),,Caussade,ja,,unsicher,Feyt,1659,1723,seyt-pfarrer
+C1747-0.1,1747-10-18,amtspersonen,Caussade,Feyt Curé,,Feyt,priester,m,,curé (Pfarrer),,Caussade,ja,,sicher,,1659,1723,joseph-feyt
 C1747-0.2,1747-10-18,amtspersonen,Caussade,Lacroix curé de floyrac,,Lacroix,priester,m,,curé de Floyrac (Pfarrer von Floyrac),,Floyrac,ja,,sicher,,1659,1723,lacroix-vikar
 C1747-0.3,1747-10-18,amtspersonen,Caussade,Montaignes vic,,Montaignes,priester,m,,vicaire (Vikar),,Caussade,ja,,sicher,,1659,1723,
 C1747-1.1,1747-10-18,taufe,Caussade,Marie Linon,Marie,Linon,kind,w,,,,Caussade,,,sicher,,1747,1747,
@@ -156,6 +159,9 @@ S1907-2.4,1784-12-28,nachricht,Berlin / Caussade,Antoine Palmié,Antoine,Palmié
 S1907-3.1,1786-11-21,nachricht,Berlin / Caussade,"vous (Adressat, Palmiés Vetter)",,,erwaehnt,m,,,,,,ja,sicher,,1696,1772,
 S1907-3.2,1786-11-21,nachricht,Berlin / Caussade,directeur Grodait,,Grodait,erwaehnt,m,,directeur de la régie (Direktor der Zollverwaltung),,Preußen,,ja,sicher,,1696,1772,
 S1907-3.3,1786-11-21,nachricht,Berlin / Caussade,M. de Launay,,de Launay,erwaehnt,m,,chef de la régie (Leiter der Zollverwaltung),,Berlin,,ja,sicher,,1696,1772,
+S2019-1.1,1682-01-01,nachricht,Caussade,Boudet,,Boudet,erwaehnt,m,,consul (Ratsherr),,Caussade,,ja,sicher,,1592,1668,
+S2019-1.2,1682-01-01,nachricht,Caussade,Palmié,,Palmié,erwaehnt,m,,consul (Ratsherr),,Caussade,,ja,sicher,,1592,1668,
+S2019-1.3,1682-01-01,nachricht,Caussade,Fournié,,Fournié,erwaehnt,m,,consul (Ratsherr),,Caussade,,ja,sicher,,1592,1668,
 C1797-0.1,1797-12-05,amtspersonen,Caussade,jean pujol,Jean,Pujol,beamter,m,,agent municipal (Gemeindebeamter),,Caussade,ja,,sicher,,1712,1773,
 C1797-0.2,1797-12-05,amtspersonen,Caussade,valentin vilhiez,Valentin,Vilhiez,zeuge,m,,propriétaire (Grundbesitzer),,Caussade,ja,,unsicher,Vilhier,1707,1783,
 C1797-0.3,1797-12-05,amtspersonen,Caussade,francois mousset,François,Mousset,zeuge,m,,instituteur (Lehrer),,Caussade,ja,,sicher,,1707,1783,

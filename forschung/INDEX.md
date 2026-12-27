@@ -6,18 +6,23 @@
 
 | Kennung | Titel | Quellenart | Bilder | Einträge | Stand |
 |---|---|---|---|---|---|
+| [S1728](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) | Pfarrer Feyt von Caussade fragt die Sorbonne, 1728 | Sekundärquelle (Druck eines Archivstücks) | 0 | 2 | am Druckbild gelesen, Auszug; das Original liegt nicht vor |
 | [R1729](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) | Réalville, Juli–August 1729 („Sixieme page“) | Kirchenbuch (katholisch) | 1 | 4 | vollständig gelesen, zweite Lesung offen |
 | [C1737](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Caussade, Juni–Juli 1737 | Kirchenbuch (katholisch) | 1 | 8 | vollständig gelesen, zweite Lesung offen |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
+| [S2019](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) | Catherine Lenglet: Protestanten und Katholiken in Caussade (2019) | Sekundärquelle (Fachaufsatz) | 0 | 3 | vollständig gelesen; hier nur kurze Zitate, weil der Text geschützt ist |
 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | Caussade, ziviles Sterberegister, Dezember 1797 (Frimaire–Nivôse an VI) | Zivilstandsregister (kein Kirchenbuch) | 2 | 6 | vollständig gelesen, zweite Lesung offen |
 
 ## Einträge nach Datum
 
 | Datum | Ort | Art | Betrifft | Quelle |
 |---|---|---|---|---|
+| um 1682 | Caussade | Nachricht | Drei protestantische Konsuln abgesetzt | [S2019-1](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
+| 1728-02-01 | Caussade | Nachricht | Anfrage: Darf ich Scheinbekehrte trauen? | [S1728-1](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
+| 1728-04-11 | Caussade | Nachricht | Antwort der Sorbonne: vier Bedingungen | [S1728-2](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | 1729-07-14 | Réalville | Heirat | Laurens Cabos und Marie Rey | [R1729-1](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | 1729-08-14 | Réalville | Taufe | Catherine de Cayla | [R1729-2](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | 1729-08-14 | Réalville | Begräbnis | Peyronne Gary | [R1729-3](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
@@ -47,6 +52,8 @@
 | 1771-10-07 | Réalville | Taufe | Jean Petillan | [R1771-6](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | 1784-12-28 | Berlin / Caussade | Nachricht | Thomas Thuet fragt nach Berlin | [S1907-2](sekundaerquellen/1907_bulletin/lesefassung.md) |
 | 1786-11-21 | Berlin / Caussade | Nachricht | Gemeinsame Reise des Adressaten mit „directeur Grodait“ im Jahr 1766 | [S1907-3](sekundaerquellen/1907_bulletin/lesefassung.md) |
+| um 1789 | Caussade | Nachricht | Die Thuet blieben protestantisch | [S2019-2](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
+| um 1789 | Caussade | Nachricht | Handel mit dem Norden, Geld in der Karibik | [S2019-3](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | 1797-12-05 | Caussade | Sterbefall (zivil) | Marianne Valade | [C1797-1](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-08 | Caussade | Sterbefall (zivil) | Antoinette Calvet | [C1797-2](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-12 | Caussade | Sterbefall (zivil) | Jacques Souloumiac | [C1797-3](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |

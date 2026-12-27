@@ -257,6 +257,8 @@ class Datenbank:
         roh = yaml.safe_load((self.basis / "personen/personen.yaml").read_text("utf-8"))
         self.personen = roh.get("personen") or {}
         self.ausschluss = {frozenset((x["a"], x["b"])): x["grund"] for x in roh.get("nicht_identisch") or []}
+        datei = self.basis / "personen/familien.yaml"
+        self.familien = (yaml.safe_load(datei.read_text("utf-8")) or {}).get("familien") or [] if datei.exists() else []
         self.person_von = {}
         for key, p in self.personen.items():
             for z in p["erwaehnungen"]:
@@ -526,6 +528,8 @@ class Datenbank:
             for x, y in combinations(gruppe, 2):
                 if self._widerspruch(self.erw[x["id"]], self.erw[y["id"]]):
                     fehler.append(f"personen.yaml/{key}: {x['id']} und {y['id']} widersprechen sich (Zeit oder Ausschluss)")
+        for f in self.familien:
+            fehler += [f"familien.yaml/{f['name']}: Beleg {b} gibt es nicht" for b in f.get("belege", []) if b not in self.eintraege]
         fehler += [f"personen.yaml: {i} ist mehreren Personen zugeordnet" for i, n in gesehen.items() if n > 1]
         fehler += [f"nicht_identisch: Erwähnung {i} gibt es nicht" for k in self.ausschluss for i in k if i not in self.erw]
         return fehler, hinweise
@@ -592,8 +596,11 @@ def lesefassung(db, s):
                 kopf.append("**Bild:** " + ", ".join(map(str, e["bild"])))
             t.append(" · ".join(kopf) + "\n")
             zeilen = e["original"].replace("<", "‹").replace(">", "›").rstrip()
-            t.append(f"**Original**\n\n```text\n{zeilen}\n```\n")
-            t.append(f"**Übersetzung**\n\n{zitat(e['uebersetzung'])}\n")
+            if max(map(len, zeilen.split("\n"))) > 160:     # Fließtext aus Drucken: umbrechen lassen
+                t.append("**Original**\n\n" + zitat(zeilen.replace("\n", "\n\n")) + "\n")
+            else:
+                t.append(f"**Original**\n\n```text\n{zeilen}\n```\n")
+            t.append(f"**Übersetzung**\n\n{zitat(e['uebersetzung'].rstrip().replace(chr(10), chr(10) * 2))}\n")
         if e.get("anmerkungen"):
             t.append("**Anmerkungen**\n\n" + "\n".join(f"- {a}" for a in e["anmerkungen"]) + "\n")
         if e.get("personen"):
@@ -704,6 +711,11 @@ def familiennamen(db):
                        "; ".join(sorted({personentitel(db, es[0].id) for es in leute.values()}))]))
     zeilen.sort(key=lambda z: (-z[0], z[1][0]))
     t.append(tabelle(["Name", "Personen", "Einträge", "Jahre", "Wer"], [z[1] for z in zeilen]))
+    if db.familien:
+        t.append("## Was über die Familien bekannt ist\n")
+        t.append(tabelle(["Familie", "Konfession", "Bekannt", "Vorbehalt", "Belege"],
+                         [[f["name"], f.get("konfession"), f["bekannt"], f.get("vorbehalt", ""), ", ".join(f.get("belege", []))]
+                          for f in db.familien]))
     schreibe(db.basis / "personen/familiennamen.md", "\n".join(t))
 
 

@@ -48,7 +48,7 @@ eintraege:
     anmerkungen:
       - "Die Trauung fand in Réalville statt („dans l'eglise du present lieu“), nicht in Caussade."
       - "Getraut hat Prior Gisbert. Der Jesuit Maisonneuve stellte nur den Beichtzettel aus."
-      - "Unterweisung, Beichtzettel, Glaubensversprechen und Sonderauftrag des Generalvikars gehören nicht zur üblichen Trauformel. Solche Auflagen trafen „nouveaux convertis“, also Familien protestantischer Herkunft."
+      - "Unterweisung, Beichtzettel, Glaubensversprechen und Sonderauftrag des Generalvikars gehören nicht zur üblichen Trauformel. Es sind genau die Auflagen, die die Sorbonne im April 1728 dem Pfarrer von Caussade für Eheleute „von verdächtigem Glauben“ empfahl (S1728-2). Die Kommunion fehlt hier wie dort. Einschränkung: Das Glaubensversprechen wurde in Paris auch von Katholiken verlangt."
     personen:
       - {nr: 1, name: "Laurens Cabos", vn: Laurens, nn: Cabos, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade}
       - {nr: 2, name: "Marie Rey", vn: Marie, nn: Rey, rolle: braut, g: w, stand: Demoiselle, ort: Réalville}

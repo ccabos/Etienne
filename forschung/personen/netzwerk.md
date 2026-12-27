@@ -110,7 +110,7 @@ graph LR
 |---|---|---|---|
 | Alauzet | Cabos | Zeuge oder Amt | R1729-1 |
 | Cabos | Delpech | Patenschaft | C1747-7 |
-| Cabos | Fournier | Ehe | C1797-4, S1760-1, S1760-2 |
+| Cabos | Fournier / Fournié | Ehe | C1797-4, S1760-1, S1760-2 |
 | Cabos | Gisbert | Zeuge oder Amt | R1729-1 |
 | Cabos | Lacombe | Ehe, Verwandtschaft, Zeuge oder Amt | R1771-4, S1760-1 |
 | Cabos | Lafon / Lafond | Zeuge oder Amt | S1760-2 |
@@ -161,9 +161,9 @@ graph LR
 | Delteil | Prunes | Zeuge oder Amt | C1747-5 |
 | Doulet | Petillan | Ehe, Verwandtschaft, Patenschaft | R1771-6 |
 | Espanel | Lacombe | Zeuge oder Amt | R1771-4 |
-| Fournier | Fregevise | Verwandtschaft | S1760-1 |
-| Fournier | Teulières | Verwandtschaft | C1797-4 |
-| Fournier | Thuet | Verwandtschaft | S1760-1 |
+| Fournier / Fournié | Fregevise | Verwandtschaft | S1760-1 |
+| Fournier / Fournié | Teulières | Verwandtschaft | C1797-4 |
+| Fournier / Fournié | Thuet | Verwandtschaft | S1760-1 |
 | Gisbert | Lacombe | Zeuge oder Amt | R1771-4 |
 | Grimal | Marcilhac | Patenschaft | C1747-2 |
 | Grimal | Martin | Verwandtschaft | C1747-2 |

@@ -62,7 +62,7 @@ Realville
 
 - Die Trauung fand in Réalville statt („dans l'eglise du present lieu“), nicht in Caussade.
 - Getraut hat Prior Gisbert. Der Jesuit Maisonneuve stellte nur den Beichtzettel aus.
-- Unterweisung, Beichtzettel, Glaubensversprechen und Sonderauftrag des Generalvikars gehören nicht zur üblichen Trauformel. Solche Auflagen trafen „nouveaux convertis“, also Familien protestantischer Herkunft.
+- Unterweisung, Beichtzettel, Glaubensversprechen und Sonderauftrag des Generalvikars gehören nicht zur üblichen Trauformel. Es sind genau die Auflagen, die die Sorbonne im April 1728 dem Pfarrer von Caussade für Eheleute „von verdächtigem Glauben“ empfahl (S1728-2). Die Kommunion fehlt hier wie dort. Einschränkung: Das Glaubensversprechen wurde in Paris auch von Katholiken verlangt.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|

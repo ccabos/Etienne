@@ -37,6 +37,11 @@ class Bestand(unittest.TestCase):
                     verfehlt.append((key, a, b, v))
         self.assertEqual(verfehlt, [])
 
+    def test_familien_mit_falschem_beleg_fallen_auf(self):
+        db = Datenbank()
+        db.familien = [{"name": "Probe", "bekannt": "-", "belege": ["X9999-1"]}]
+        self.assertTrue(any("X9999-1" in f for f in db.pruefen()[0]))
+
     def test_ausgeschlossene_paare_bleiben_getrennt(self):
         for paar in self.db.ausschluss:
             a, b = (self.db.erw[i] for i in paar)

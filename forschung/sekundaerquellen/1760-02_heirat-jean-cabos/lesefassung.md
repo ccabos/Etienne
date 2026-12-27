@@ -26,14 +26,14 @@
 
 **Original**
 
-```text
-Dans le contrat de mariage reçu par Maître Lacombe, Laurent Cabos émancipe son fils Jean, lui donne 2 pièces de terre semé de blé. Jeanne Fregevise donne la boutique de la maison qu'elle habite sise en face de la halle de la ville, et le fond de la marchandise dans la boutique (elles demeureront ensemble dans la maison). Plus la jouissance de la moitié de la maison acquise du Sieur Fraysse.
-Présents: Laurent Teulières, Pierre Lacombe praticien, cousins du futur époux, Jean Pierre Fournier, oncle de la future, Antoine Thuet aussi bourgeois, oncle de la demoiselle, Pierre Fournier bourgeois, cousin germain de la demoiselle, Jean Teulières, négociant cousin germain du futur, tous habitants de Caussade.
-```
+> Dans le contrat de mariage reçu par Maître Lacombe, Laurent Cabos émancipe son fils Jean, lui donne 2 pièces de terre semé de blé. Jeanne Fregevise donne la boutique de la maison qu'elle habite sise en face de la halle de la ville, et le fond de la marchandise dans la boutique (elles demeureront ensemble dans la maison). Plus la jouissance de la moitié de la maison acquise du Sieur Fraysse.
+>
+> Présents: Laurent Teulières, Pierre Lacombe praticien, cousins du futur époux, Jean Pierre Fournier, oncle de la future, Antoine Thuet aussi bourgeois, oncle de la demoiselle, Pierre Fournier bourgeois, cousin germain de la demoiselle, Jean Teulières, négociant cousin germain du futur, tous habitants de Caussade.
 
 **Übersetzung**
 
 > Im Ehevertrag, den Maître Lacombe aufgenommen hat, entlässt Laurent Cabos seinen Sohn Jean aus der väterlichen Gewalt und gibt ihm zwei mit Weizen besäte Stücke Land. Jeanne Fregevise gibt den Laden des Hauses, das sie bewohnt, gegenüber der Markthalle der Stadt, und den Warenbestand im Laden (sie werden gemeinsam im Haus wohnen bleiben), dazu die Nutzung der Hälfte des vom Sieur Fraysse erworbenen Hauses.
+>
 > Anwesend: Laurent Teulières und Pierre Lacombe, Praktiker, Vettern des künftigen Ehemanns; Jean Pierre Fournier, Onkel der Braut; Antoine Thuet, ebenfalls Bürger, Onkel der Braut; Pierre Fournier, Bürger, leiblicher Vetter der Braut; Jean Teulières, Kaufmann, leiblicher Vetter des Bräutigams; alle Einwohner von Caussade.
 
 **Anmerkungen**

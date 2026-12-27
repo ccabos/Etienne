@@ -6,7 +6,7 @@ seite:
   jahr: 1747
   datierung: "Das Jahr ist in fünf Einträgen ausgeschrieben („mil sept cens quarante sept“)."
   sprache: Französisch
-  schreiber: "Pfarrer Seyt/Feyt (1, 7), Lacroix, Pfarrer von Floyrac (2, 3), Vikar Montaignes (4–6)"
+  schreiber: "Pfarrer Joseph Feyt (1, 7), Lacroix, Pfarrer von Floyrac (2, 3), Vikar Montaignes (4–6)"
   bilder:
     - {datei: seite-1.jpg, herkunft: "docs/images/1740-11-01-Geburt Pierre.jpg (Dateiname nennt irrtümlich 1740)"}
   archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
@@ -21,7 +21,7 @@ eintraege:
     datum: 1747-10-18
     titel: "Geistliche der Seite"
     personen:
-      - {nr: 1, name: "Seyt Curé", nn: Seyt, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: Caussade, unterschrift: ja, lesung: unsicher, varianten: [Feyt]}
+      - {nr: 1, name: "Feyt Curé", nn: Feyt, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: Caussade, unterschrift: ja, bemerkung: "Lesung gesichert durch S1728"}
       - {nr: 2, name: "Lacroix curé de floyrac", nn: Lacroix, rolle: priester, g: m, beruf: "curé de Floyrac (Pfarrer von Floyrac)", ort: Floyrac, unterschrift: ja}
       - {nr: 3, name: "Montaignes vic", nn: Montaignes, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: Caussade, unterschrift: ja}
   - nr: 1
@@ -36,9 +36,9 @@ eintraege:
       sept, et a été batisée le dixhuitiéme desd. mois et an. parrein jean antoine Caors, —
       et marreine jeanne Marie linon signés,
       marie linon   caors
-      Seyt [Feyt?] Curé
+      Feyt Curé
     uebersetzung: |-
-      Marie Linon, Tochter des Schneiders Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 15. Oktober 1747 geboren und am 18. desselben Monats und Jahres getauft worden. Pate: Jean Antoine Caors; Patin: Jeanne Marie Linon. Sie haben unterschrieben: Marie Linon – Caors – Seyt [Feyt?], Pfarrer.
+      Marie Linon, Tochter des Schneiders Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 15. Oktober 1747 geboren und am 18. desselben Monats und Jahres getauft worden. Pate: Jean Antoine Caors; Patin: Jeanne Marie Linon. Sie haben unterschrieben: Marie Linon – Caors – Feyt, Pfarrer.
     personen:
       - {nr: 1, name: "Marie Linon", vn: Marie, nn: Linon, rolle: kind, g: w, ort: Caussade}
       - {nr: 2, name: "geraud Linon", vn: Géraud, nn: Linon, rolle: vater, g: m, beruf: "tailleur d'habits (Schneider)", ort: Caussade}
@@ -170,9 +170,9 @@ eintraege:
       habitant de cette ville tenant sa place, et marraine demoiselle
       jeanne Delpech signés avec nous
       pierre delpech   jeanne Delpech
-      Seyt [Feyt?] curé
+      Feyt curé
     uebersetzung: |-
-      Pierre Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 1. November 1747 geboren und am selben Tag getauft worden. Pate: der Sieur Pierre Delpech, Einwohner der Insel Grenada in Amerika, hier abwesend, an dessen Stelle der andere Sieur Pierre Delpech, Einwohner dieser Stadt, trat; Patin: Demoiselle Jeanne Delpech. Sie haben mit uns unterschrieben. Pierre Delpech – Jeanne Delpech – Seyt [Feyt?], Pfarrer.
+      Pierre Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 1. November 1747 geboren und am selben Tag getauft worden. Pate: der Sieur Pierre Delpech, Einwohner der Insel Grenada in Amerika, hier abwesend, an dessen Stelle der andere Sieur Pierre Delpech, Einwohner dieser Stadt, trat; Patin: Demoiselle Jeanne Delpech. Sie haben mit uns unterschrieben. Pierre Delpech – Jeanne Delpech – Feyt, Pfarrer.
     anmerkungen:
       - "Das Jahr ist 1747, nicht 1740."
       - "Grenada war 1747 französische Kolonie. „habitant“ heißt auf den Antillen oft auch Pflanzer; sicher ist hier nur der Wohnsitz."

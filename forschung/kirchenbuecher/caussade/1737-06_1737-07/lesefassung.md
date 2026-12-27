@@ -8,9 +8,9 @@
 | Ort | Caussade |
 | Quellenart | Kirchenbuch (katholisch) |
 | Jahr | 1737 |
-| Schreiber | Vikar Lacroix (Einträge 1–3, 5–7), Pfarrer Seyt/Feyt (Eintrag 4) |
+| Schreiber | Vikar Lacroix (Einträge 1–3, 5–7), Pfarrer Joseph Feyt (Eintrag 4) |
 | Archiv | vermutlich Archives départementales de Tarn-et-Garonne, Caussade |
-| Signatur | fehlt noch |
+| Signatur | vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019, am Digitalisat zu prüfen |
 | Stand | vollständig gelesen, zweite Lesung offen |
 
 **Zur Seite**
@@ -30,7 +30,7 @@
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-0.1 | Lacroix vic | Geistlicher | vicaire (Vikar); Caussade; unterschreibt | Lacroix, Vikar in Caussade, später Pfarrer von Floyrac |
-| C1737-0.2 | Seyt Curé | Geistlicher | curé (Pfarrer); Caussade; unterschreibt; Lesung unsicher (auch: Feyt) | Seyt oder Feyt, Pfarrer von Caussade |
+| C1737-0.2 | Feyt Curé | Geistlicher | curé (Pfarrer); Caussade; Lesung gesichert durch S1728; unterschreibt | Joseph Feyt, Pfarrer von Caussade |
 
 
 ## C1737-1 · Begräbnis · Guillaume Massip
@@ -129,12 +129,12 @@ Le septieme dud mois et an. parrain Le S.r jean Clement de la ville de versaille
 actuellement M.e d'autel [sic, = maître d'hôtel] de M.r de L'olmie au colombié, et marraine jeanne
 Rousset de la p‹rese›nte ville signés avec moy. Clement
 jeanne de rousset
-Seyt [Feyt?] Curé
+Feyt Curé
 ```
 
 **Übersetzung**
 
-> Jeanne Linon, Tochter des Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 2. Juli 1737 geboren und am 7. desselben Monats und Jahres getauft worden. Pate: der Sieur Jean Clement aus der Stadt Versailles, gegenwärtig Haushofmeister des Herrn de Lolmie auf Colombié; Patin: Jeanne Rousset aus hiesiger Stadt. Sie haben mit mir unterschrieben. Clement – Jeanne de Rousset – Seyt [Feyt?], Pfarrer.
+> Jeanne Linon, Tochter des Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 2. Juli 1737 geboren und am 7. desselben Monats und Jahres getauft worden. Pate: der Sieur Jean Clement aus der Stadt Versailles, gegenwärtig Haushofmeister des Herrn de Lolmie auf Colombié; Patin: Jeanne Rousset aus hiesiger Stadt. Sie haben mit mir unterschrieben. Clement – Jeanne de Rousset – Feyt, Pfarrer.
 
 **Anmerkungen**
 

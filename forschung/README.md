@@ -45,7 +45,7 @@ python3 forschung/werkzeuge/personendb.py bauen                           # prü
 python3 -m unittest discover -s forschung/werkzeuge                       # Tests
 ```
 
-Benötigt Python 3 und PyYAML. Von Hand gepflegt werden nur `eintraege.yaml`, `personen/personen.yaml`, `personen/namen.yaml` und die Berichte. Alles andere wird überschrieben.
+Benötigt Python 3 und PyYAML. Von Hand gepflegt werden nur `eintraege.yaml`, `personen/personen.yaml`, `personen/namen.yaml`, `personen/familien.yaml` und die Berichte. Alles andere wird überschrieben.
 
 ## Umschrift
 

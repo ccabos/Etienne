@@ -32,9 +32,7 @@
 
 **Original**
 
-```text
-L'un de ces déserteurs, Etienne Cabos, dont le frère aîné avait été effigié à Caussade pour je ne sais quel méfait, avait été chassé de Hollande par l'occupation française en 1792 ; dans sa fuite précipitée, il avait perdu ses hardes. Cet aventurier se fit tour à tour barbier, dentiste, parfumeur, engagé au régiment dé Brévern ; il reçut force coups de schlague pour apprendre l'exercice à la prussienne. Sa femme, après avoir capté la succession d'un officier, était, avec son mari et ses enfants, réduite à l'hôpital en 1802.
-```
+> L'un de ces déserteurs, Etienne Cabos, dont le frère aîné avait été effigié à Caussade pour je ne sais quel méfait, avait été chassé de Hollande par l'occupation française en 1792 ; dans sa fuite précipitée, il avait perdu ses hardes. Cet aventurier se fit tour à tour barbier, dentiste, parfumeur, engagé au régiment dé Brévern ; il reçut force coups de schlague pour apprendre l'exercice à la prussienne. Sa femme, après avoir capté la succession d'un officier, était, avec son mari et ses enfants, réduite à l'hôpital en 1802.
 
 **Übersetzung**
 
@@ -52,9 +50,7 @@ L'un de ces déserteurs, Etienne Cabos, dont le frère aîné avait été effigi
 
 **Original**
 
-```text
-Dans une lettre du 28 décembre 1784, on voit que Thomas Thuet consultait son cousin, J.-M. Palmié, sur un projet d'envoyer son frère, Jean Thuet, en Allemagne pour y lever une boutique d'apothicaire.
-```
+> Dans une lettre du 28 décembre 1784, on voit que Thomas Thuet consultait son cousin, J.-M. Palmié, sur un projet d'envoyer son frère, Jean Thuet, en Allemagne pour y lever une boutique d'apothicaire.
 
 **Übersetzung**
 

@@ -162,12 +162,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-07-01 | [C1737-0.1](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher |  |
 | 1747-10-18 | [C1747-0.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Lacroix curé de floyrac | Geistlicher | curé de Floyrac (Pfarrer von Floyrac) | wahrscheinlich | gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig |
 
-**Seyt oder Feyt, Pfarrer von Caussade** (`seyt-pfarrer`) – 1737–1747
+**Joseph Feyt, Pfarrer von Caussade** (`joseph-feyt`) – Pfarrer spätestens ab Februar 1728, noch im November 1747
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1737-07-01 | [C1737-0.2](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Seyt Curé | Geistlicher | curé (Pfarrer) | sicher |  |
-| 1747-10-18 | [C1747-0.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Seyt Curé | Geistlicher | curé (Pfarrer) | sicher | gleiches Amt, gleiche Unterschrift |
+| 1728-02-01 | [S1728-1.1](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) | Me Joseph Feyt | Geistlicher | curé (Pfarrer) | sicher | voller Name und Amt |
+| 1737-07-01 | [C1737-0.2](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher |  |
+| 1747-10-18 | [C1747-0.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | gleiches Amt, gleiche Unterschrift |
+
+*Fragte 1728 die Sorbonne, ob er Protestanten trauen dürfe, die sich nur zum Schein bekehren.*
 
 **Jean Pierre Hebray, Vikar** (`hebray-vikar`) – in Réalville 1771
 
@@ -195,6 +198,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Blau, Catherine | catherine blau | 1737-06-30 | Mutter |  | Grifolet (Caussade) | [C1737-2.3](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Bonet, Jean | jean [bonet] cordier | 1747-10-29 | Vater | cordier (Seiler) | Caussade | [C1747-4.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bonet, Marguerite | margueritte bonet | 1747-10-29 | verstorben |  | Caussade | [C1747-4.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
+| Boudet, ? | Boudet | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.1](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | Bourdoncle, Bertrand | bertrand [bourdoncle] | 1747-10-01 | Vater | travailleur (Tagelöhner) | Grifolet (Caussade) | [C1747-6.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bourdoncle, Pierre | pierre bourdoncle | 1747-10-01 | Kind |  | Grifolet (Caussade) | [C1747-6.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bourrel, Antoine | Antoine bourrel | 1747-10-22 | Pate | travailleur (Tagelöhner) |  | [C1747-3.4](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
@@ -227,6 +231,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Durieu, Guillaume Henry | noble guillaume henry durieu | 1737-07-12 | Pate |  |  | [C1737-7.4](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Espanel, Dominique | m.e Dominique espanel | 1771-10-02 | Zeuge/Zeugin | curé de Sainte-Catherine (Pfarrer) | Réalville | [R1771-4.11](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Fontalbe, Guillalme | guillalme fontalbe | 1747-10-29 | Mutter |  | Caussade | [C1747-4.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
+| Fournié, ? | Fournié | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.3](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | Fournier, Jean Pierre | Jean Pierre Fournier | 1760-02-03 | Zeuge/Zeugin |  | Caussade | [S1760-1.8](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | Fournier, Pierre | Pierre Fournier | 1760-02-03 | Zeuge/Zeugin |  | Caussade | [S1760-1.10](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | Fraysse, ? | Sieur Fraysse | 1760-02-03 | erwähnt |  | Caussade | [S1760-1.12](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
@@ -250,6 +255,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lafond, ? | pasteur Lafond | 1760-02-08 | Geistlicher | pasteur (reformierter Pastor) | Montauban | [S1760-2.3](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | de Lanause, Marguerite | demoiselle marguerite de Lanause | 1737-07-12 | Patin |  |  | [C1737-7.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | de Launay, ? | M. de Launay | 1786-11-21 | erwähnt | chef de la régie (Leiter der Zollverwaltung) | Berlin | [S1907-3.3](../sekundaerquellen/1907_bulletin/lesefassung.md) |
+| Lemoyne, A. | A. Lemoyne | 1728-04-11 | unterschreibt mit | docteur en Sorbonne (Doktor der Theologie) | Paris | [S1728-2.1](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | Lescot, Catherine | Catherine Lescot | 1797-12-12 | Mutter |  | Caussade | [C1797-3.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Linon, Jeanne | jeanne Linon | 1737-07-07 | Kind |  | Caussade | [C1737-4.1](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Linon, Jeanne Marie | jeanne Marie linon / marie linon | 1747-10-18 | Patin |  |  | [C1747-1.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
@@ -278,6 +284,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Mousset, François | francois mousset | 1797-12-05 | Zeuge/Zeugin | instituteur (Lehrer) | Caussade | [C1797-0.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Moysset, Jacques | Jacques moysset | 1737-07-02 | verstorben |  | Caussade | [C1737-3.1](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Moysset, Jacques | sieur jacques moysset | 1737-07-02 | Vater | maître d'écoles (Schulmeister) | Caussade | [C1737-3.2](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| Palmié, ? | Palmié | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.2](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | Palmié, Antoine | Antoine Palmié | 1784-12-28 | erwähnt | apothicaire (Apotheker) | Berlin | [S1907-2.4](../sekundaerquellen/1907_bulletin/lesefassung.md) |
 | Palmié, Jean-M. | J.-M. Palmié | 1784-12-28 | erwähnt | marchand de vin (Weinhändler) | Berlin | [S1907-2.2](../sekundaerquellen/1907_bulletin/lesefassung.md) |
 | Perry, Antoine | Antoine perry | 1737-06-30 | Vater | faiseur de sabots (Holzschuhmacher) | Grifolet (Caussade) | [C1737-2.2](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
@@ -292,6 +299,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Queilles, Jeanne | jeanne queilles | 1737-07-07 | Patin |  |  | [C1737-5.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Rey, M. | M Rey | 1771-10-02 | unterschreibt mit |  |  | [R1771-4.14](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Rochin, Raymond | Raymond Rochin | 1729-07-14 | Zeuge/Zeugin | substitut du Roy (Vertreter des königlichen Prokurators) |  | [R1729-1.3](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
+| de Romigon, ? | de Romigon | 1728-04-11 | unterschreibt mit | docteur en Sorbonne (Doktor der Theologie) | Paris | [S1728-2.2](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | Rousset, Jeanne | jeanne Rousset / jeanne de rousset | 1737-07-07 | Patin |  | Caussade | [C1737-4.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Saint-Geniès, Claire | claire st geniés / claire sainct genies | 1737-07-10 | Patin |  |  | [C1737-6.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Sol, Marthe | marthe sol | 1747-10-01 | Mutter |  | Grifolet (Caussade) | [C1747-6.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |

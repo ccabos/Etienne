@@ -51,13 +51,14 @@ Only then did the pressure ease. From 1763 the Protestants of Caussade kept thei
 
 What should be done with couples who are Catholic only for show? The new priest of Caussade, Joseph Feyt, put this question to the theologians of the Sorbonne in Paris on February 1, 1728. Before the wedding, he wrote, the Reformed did everything that was asked. *"But this docility hardly lasts beyond the nuptial blessing."*
 
-The answer came in April. The priest should instruct such couples, bring them to confession, urge them to attend church services and have them swear to live and die as Catholics. Fifteen months later Etienne's parents married in nearby Réalville, and **their entry meets all four points**. On July 28, 1737, when Etienne was 19 days old, three people marrying in Feyt's own church swore as well, before the assembled parish. The words are almost the same:
+The answer came in April: the priest should impose four conditions on such couples. Fifteen months later Etienne's parents married in nearby Réalville, and **their entry meets all four**. On July 28, 1737, when Etienne was 19 days old, three people marrying in Feyt's own church swore as well, before the assembled parish. For them only the fourth condition is recorded, but in almost the same words:
 
-| | Wording | In English |
-|---|---------|------------|
-| **1728**, advice of the Sorbonne | "la foy et religion catholique, apostolique et romaine, prometant d'y **vivre et mourir**" | promising "to live and die" in the Catholic faith |
-| **1729**, Etienne's parents in Réalville | "promis en face de l'eglise de **vivre et mourir** dans la Religion C. A. et Romaine" | promised before the church "to live and die" in the Catholic religion |
-| **1737**, two weddings in Caussade | "juré vouloir **vivre et mourir** dans le sein de L'eglise catholique apostolique et romaine" | swore to be willing "to live and die" in the bosom of the Catholic Church |
+| Advice of the Sorbonne, 1728 | Etienne's parents in Réalville, 1729 | Two weddings in Caussade, 1737 |
+|------------------------------|--------------------------------------|--------------------------------|
+| **1. Instruct them** | attended the "instructions" diligently | not mentioned |
+| **2. Bring them to confession** | went to confession and presented a certificate from the Jesuit father Maisonneuve | not mentioned |
+| **3. Urge them to attend services** | attended the "divine services" diligently | not mentioned |
+| **4. Have them swear** to live and die as Catholics: "prometant d'y vivre et mourir" | promised it before the church: "vivre et mourir dans la Religion C. A. et Romaine" | swore it before the parish: "vivre et mourir dans le sein de L'eglise catholique" |
 
 In Caussade in 1737 the tone was harsher: those marrying also had to submit to the penalties for returning to Protestantism, and the royal prosecutor had the oath written into the parish register.
 
@@ -67,7 +68,7 @@ The oath alone proves little, because in Paris it was asked of Catholics as well
 
 ### Parents and Siblings
 
-Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required. As proof of confession the couple had to present a certificate from the Jesuit father Maisonneuve.
+Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required.
 
 The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was the surgeon Etienne Prunes, from whom he also got his first name, and his godmother was Claire Saint-Geniès.
 

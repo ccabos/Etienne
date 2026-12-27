@@ -19,7 +19,7 @@
 | Quelle | Was dort steht | Zeitraum |
 |--------|----------------|----------|
 | Kirchenbuch Réalville | Hochzeiten und Taufen nach der Heirat der Eltern, zum Vergleich | Juli 1729 bis Juni 1731 |
-| Kirchenbuch Caussade | Alle Einträge bis zu Etiennes Taufe, darunter Jeanne Cabos und Jean Teulières | Januar bis Juli 1737 |
+| Kirchenbuch Caussade | Alle Einträge vor und kurz nach Etiennes Taufe, darunter Jeanne Cabos und Jean Teulières und die Hochzeiten mit Schwur vom 28. Juli | Januar bis August 1737 |
 | Kirchenbuch Saint-Sernin de Montevols | Der Pachthof des "Sieur Cabos" (1734), der Hof des Arztes Palmié (1736) | 1731 bis 1736 |
 | Kirchenbuch Saint-Sernin de Montevols | Die Pfarrei kurz vor und zu Beginn der Revolution | September 1787 bis Dezember 1789 |
 

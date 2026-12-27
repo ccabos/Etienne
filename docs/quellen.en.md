@@ -19,7 +19,7 @@
 | Source | What it contains | Period |
 |--------|------------------|--------|
 | Parish register Réalville | Weddings and baptisms after the parents' marriage, for comparison | July 1729 to June 1731 |
-| Parish register Caussade | All entries up to Etienne's baptism, among them Jeanne Cabos and Jean Teulières | January to July 1737 |
+| Parish register Caussade | All entries before and shortly after Etienne's baptism, among them Jeanne Cabos and Jean Teulières and the weddings with an oath on 28 July | January to August 1737 |
 | Parish register Saint-Sernin de Montevols | The farm of the "Sieur Cabos" (1734), the farm of the doctor Palmié (1736) | 1731 to 1736 |
 | Parish register Saint-Sernin de Montevols | The parish shortly before and at the start of the Revolution | September 1787 to December 1789 |
 

@@ -70,6 +70,10 @@ The vicar general also had to give special authorisation.
 
 **With peasants it was said openly.** In September 1732 Jean Carbonnel and Catherine Bec married in Saint-Sernin. The priest calls them "new Catholics" and had them publicly renounce their faith before the wedding. This word does not appear for Laurens and Marie. But their promise before the whole church came close to it.
 
+**Oaths were sworn in Caussade too.** On Sunday, 28 July 1737, two couples married in the church where Etienne had just been baptised. He was 19 days old. Three of the four partners first had to profess their faith and swear to "live and die in the bosom of the Catholic Church". A "multitude of assembled parishioners" listened. They also submitted to the penalties against "relaps", converts who returned to Protestantism. The royal prosecutor had the oath written into the parish register, so that it could be used later if necessary. Laurens and Marie had promised almost the same in 1729, but without this threat.
+
+**Was the state present in 1729 as well?** The first witness to sign for Laurens and Marie was Raymond Rochin, the deputy of the royal prosecutor in Réalville. He does not appear as a witness for any of the eleven other couples. So perhaps he came not only as an acquaintance of the family, but in his official role. This is not certain: he is also missing at the wedding of Marie de Cabos, although the same conditions applied to her.
+
 ### Three Weddings, Three Ways
 
 | Year | Couple | Way |
@@ -82,7 +86,7 @@ The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienn
 
 ### Respected and Well Connected
 
-Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were the deputy of the royal prosecutor, a notary, a surgeon and a merchant. His daughter married the son of a royal notary. Of 75 fathers and bridegrooms named in the parish register from January to mid-July 1737, only eleven were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
+Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of 75 fathers and bridegrooms named in the parish register from January to mid-July 1737, only eleven were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
 
 **The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens. In 1743 a lawyer of this name was buried in Caussade without church honours, very probably the same man. Etienne was five or six years old at the time. So he presumably grew up knowing what refusal cost.
 
@@ -167,7 +171,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1728 | The priest Feyt asks the Sorbonne | |
 | 1729 | | Laurens marries Marie Rey |
 | 1734 | | A Sieur Cabos owns a farm in Saint-Sernin |
-| 1737 | | Jeanne Cabos and Jean Teulières have a son baptised; Etienne is born |
+| 1737 | Three people marrying swear in public to remain Catholic | Jeanne Cabos and Jean Teulières have a son baptised; Etienne is born |
 | 1743 | Paris-Toulouse road opened | The lawyer Teulières is probably buried without church honours |
 | 1747 | | Pierre baptised, godfather on Grenada |
 | 1760 | | Jean has a Protestant wedding |

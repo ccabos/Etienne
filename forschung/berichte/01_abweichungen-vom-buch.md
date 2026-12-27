@@ -92,15 +92,13 @@ Sie fielen beim Abgleich aller Seiten auf und sind berichtigt.
 | Etiennes Teilnahme am Kartoffelkrieg | auf vier Seiten als Tatsache, auf zwei als Vermutung | überall Vermutung, weil ein Nachweis fehlt |
 | Vergleich mit anderen Hochzeiten in Réalville | als offene Aufgabe genannt | Ergebnis eingetragen ([Bericht 04](04_realville-1729-1731.md)) |
 
-## Offene Vorschläge aus Bericht 08
+## Ergänzungen aus Bericht 08
 
-Hier ist im Buch noch nichts geändert.
-
-| Seite im Buch | Heutiger Text | Vorschlag |
-|---|---|---|
-| Caussade, „Angesehen und gut vernetzt“ | Der Vertreter des königlichen Prokurators gehört zu den Trauzeugen, die das Ansehen der Familie zeigen | ergänzen, dass er auch von Amts wegen dabei gewesen sein kann ([Bericht 08, Abschnitt 3](08_caussade-juli-august-1737.md)) |
-| Caussade, „Bei Bauern sprach man es offen aus“ | nur das Beispiel Saint-Sernin 1732 | die beiden Hochzeiten vom 28. Juli 1737 in Caussade ergänzen, 19 Tage nach Etiennes Geburt |
-| Netzwerk oder Stammbaum | nur die Familie des Kaufmanns Laurens | erwähnen, dass in Caussade auch ein Schuhmacher und ein Weber Pierre Cabos lebten, Verwandtschaft unbekannt |
+| Thema | Stand im Buch |
+|---|---|
+| Hochzeiten mit öffentlichem Schwur am 28. Juli 1737 | im Kapitel Caussade ergänzt, deutsch und englisch |
+| Raymond Rochin 1729 vielleicht von Amts wegen dabei ([Bericht 08, Abschnitt 3](08_caussade-juli-august-1737.md)) | im Kapitel Caussade als offene Frage ergänzt |
+| Der Schuhmacher und der Weber Pierre Cabos | bleibt nur hier im Forschungsteil |
 
 ## Einzelne Lesungen auf der Seite von Juli 1737
 

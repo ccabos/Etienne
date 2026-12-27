@@ -70,6 +70,10 @@ Dazu kam ein Sonderauftrag des Generalvikars.
 
 **Bei Bauern sprach man es offen aus.** Im September 1732 heirateten in Saint-Sernin Jean Carbonnel und Catherine Bec. Der Pfarrer nennt sie "Neukatholiken" und ließ sie vor der Trauung öffentlich ihrem Glauben abschwören. Bei Laurens und Marie steht dieses Wort nicht. Ihr Versprechen vor der ganzen Kirche kam dem aber nahe.
 
+**Auch in Caussade wurde geschworen.** Am Sonntag, dem 28. Juli 1737, heirateten zwei Paare in der Kirche, in der man Etienne gerade getauft hatte. Er war 19 Tage alt. Drei der vier Brautleute mussten vorher ihren Glauben bekennen und schwören, "im Schoß der katholischen Kirche leben und sterben" zu wollen. Eine "Menge versammelter Pfarrkinder" hörte zu. Sie unterwarfen sich auch den Strafen gegen "relaps", also gegen Bekehrte, die wieder protestantisch wurden. Der Prokurator des Königs ließ den Schwur ins Kirchenbuch schreiben, um nötigenfalls darauf zurückgreifen zu können. Laurens und Marie hatten 1729 fast dasselbe versprochen, aber ohne diese Drohung.
+
+**War der Staat auch 1729 dabei?** Als erster Trauzeuge von Laurens und Marie unterschrieb Raymond Rochin, der Vertreter des königlichen Prokurators in Réalville. Bei keinem der elf anderen Paare tritt er als Zeuge auf. Vielleicht kam er also nicht nur als Bekannter der Familie, sondern von Amts wegen. Sicher ist das nicht: Auch bei Marie de Cabos fehlt er, obwohl für sie dieselben Auflagen galten.
+
 ### Drei Hochzeiten, drei Wege
 
 | Jahr | Brautpaar | Weg |
@@ -82,7 +86,7 @@ Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/
 
 ### Angesehen und gut vernetzt
 
-Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren der Vertreter des königlichen Prokurators, ein Notar, ein Wundarzt und ein Kaufmann. Die Tochter heiratete den Sohn eines königlichen Notars. Von 75 Vätern und Bräutigamen, die das Kirchenbuch von Januar bis Mitte Juli 1737 nennt, trugen nur elf die Anrede "Sieur" oder "Maître". Die Cabos gehörten also zu einer kleinen gebildeten Schicht, aber nicht zum Adel und nicht zu den großen Handelshäusern.
+Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren ein Notar, ein Wundarzt, ein Kaufmann und, vielleicht von Amts wegen, der Vertreter des königlichen Prokurators. Die Tochter heiratete den Sohn eines königlichen Notars. Von 75 Vätern und Bräutigamen, die das Kirchenbuch von Januar bis Mitte Juli 1737 nennt, trugen nur elf die Anrede "Sieur" oder "Maître". Die Cabos gehörten also zu einer kleinen gebildeten Schicht, aber nicht zum Adel und nicht zu den großen Handelshäusern.
 
 **Die Tante und der Advokat.** Im Februar 1737, fünf Monate vor Etiennes Geburt, ließ der Advokat **Jean Teulières** mit seiner Frau **Jeanne Cabos** einen Sohn taufen. Sie war wahrscheinlich eine Schwester von Laurens. 1743 wurde in Caussade ein Advokat dieses Namens ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe Mann. Etienne war damals fünf oder sechs Jahre alt. Er wuchs also vermutlich mit dem Wissen auf, was die Weigerung kostete.
 
@@ -167,7 +171,7 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1728 | Pfarrer Feyt fragt die Sorbonne | |
 | 1729 | | Laurens heiratet Marie Rey |
 | 1734 | | Ein Sieur Cabos besitzt einen Pachthof in Saint-Sernin |
-| 1737 | | Jeanne Cabos und Jean Teulières lassen einen Sohn taufen; Etienne wird geboren |
+| 1737 | Drei Brautleute schwören öffentlich, katholisch zu bleiben | Jeanne Cabos und Jean Teulières lassen einen Sohn taufen; Etienne wird geboren |
 | 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
 | 1747 | | Pierre getauft, Pate auf Grenada |
 | 1760 | | Jean lässt sich protestantisch trauen |

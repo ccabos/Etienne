@@ -11,6 +11,7 @@
 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | Réalville, September–Dezember 1729 (Seite 7–10 des Registers) | Kirchenbuch (katholisch) | 4 | 17 | vollständig gelesen, zweite Lesung offen |
 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | Le Colombier, 1730 und Anfang 1731 | Kirchenbuch (katholisch) | 9 | 26 | vollständig gelesen, beide Ausfertigungen Zeile für Zeile verglichen |
 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | Réalville, Januar–Dezember 1730 (vollständiger Jahrgang) | Kirchenbuch (katholisch) | 11 | 57 | vollständig gelesen, zweite Lesung offen |
+| [U1730](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) | Landpfarrei bei Caussade, Name noch unbekannt, Juni bis Dezember 1730 | Kirchenbuch (katholisch) | 2 | 9 | vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft |
 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | Saint-Sernin de Montevols, Januar 1731 bis September 1732 | Kirchenbuch (katholisch) | 6 | 21 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | Réalville, Januar–Juni 1731 (Seite 1–6 des Registers) | Kirchenbuch (katholisch) | 6 | 35 | vollständig gelesen, zweite Lesung offen |
 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | Saint-Sernin de Montevols, Oktober 1732 bis September 1734 | Kirchenbuch (katholisch) | 7 | 26 | vollständig gelesen, Kernstellen zweimal geprüft |
@@ -66,6 +67,7 @@
 | 1729-12-13 | Réalville | Taufe | Jean Froun | [R1729b-16](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | 1729-12-27 | Réalville | Taufe | Jean Valès | [R1729b-17](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | um 1730 | Réalville | Taufe | Catherine Lagarde | [R1730-48](kirchenbuecher/realville/1730/lesefassung.md) |
+| um 1730 | unbekannte Pfarrei (Pfarrer Ganille) | Heirat | Jean Costes und Marie Fourès | [U1730-8](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-01-01 | Réalville | Taufe | Jean Lafite | [R1730-1](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-01-02 | Réalville | Begräbnis | Pierre Loubradou | [R1730-2](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-01-03 | Le Colombier (bei Caussade) | Begräbnis | Jean Terrieu, genannt Coucharlet | [LC1730-1](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -106,33 +108,41 @@
 | 1730-05-12 | Réalville | Heirat | Jean Seguy und Guillaumette Teulières | [R1730-28](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-05-13 | Réalville | Taufe | Catherine Mieulet und Jeanne Mieulet | [R1730-27](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-06-01 | Réalville | Heirat | Pierre Anglas und Marie Cabos | [R1730-29](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-06-04 | unbekannte Pfarrei (Pfarrer Ganille) | Taufe | Pierre Hermène | [U1730-1](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-06-06 | Réalville | Begräbnis | Marie Crabillac | [R1730-30](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-06-18 | Réalville | Taufe | Pierre Soulié | [R1730-31](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-07-02 | Réalville | Taufe | Antoine Verdié | [R1730-33](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-07-05 | unbekannte Pfarrei (Pfarrer Ganille) | Heirat | Antoine Debernard und Jeanne Loniou | [U1730-2](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-07-07 | Réalville | Begräbnis | Raymond Vierge | [R1730-34](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-07-09 | Réalville | Taufe | Antoinette Resseguié | [R1730-35](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-07-20 | Réalville | Taufe | Marie Soulié | [R1730-36](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-07-23 | unbekannte Pfarrei (Pfarrer Ganille) | Taufe | Antoinette Ruamps | [U1730-3](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-07-24 | Le Colombier (bei Caussade) | Taufe | Raymonde Courtés | [LC1730-11](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-07-30 | Réalville | Taufe | Jean Raymond Rochin | [R1730-37](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-08-10 | Le Colombier (bei Caussade) | Taufe | Marguerite Fau | [LC1730-12](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-08-13 | Réalville | Taufe | Hugues Bousquet | [R1730-38](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-08-13 | Réalville | Taufe | Jean Pierre Mounié | [R1730-39](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-08-14 | unbekannte Pfarrei (Pfarrer Ganille) | Begräbnis | Etienne Fraysse, sechs oder sieben Jahre | [U1730-4](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-08-15 | Réalville | Taufe | Suzanne Loubradou | [R1730-40](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-08-17 | unbekannte Pfarrei (Pfarrer Ganille) | Begräbnis | Gisbert Fourès und seine Frau, am selben Tag gestorben | [U1730-5](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-09-03 | Réalville | Taufe | Marie Grelou | [R1730-41](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-09-05 | Réalville | Taufe | Antoinette Esclabissat und Marguerite Esclabissat | [R1730-42](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-09-17 | Le Colombier (bei Caussade) | Begräbnis | Françoise Perbosc, 80 Jahre | [LC1730-13](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1730-09-17 | unbekannte Pfarrei (Pfarrer Ganille) | Taufe | Louise Bories | [U1730-6](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-09-22 | Réalville | Taufe | Arnaud Roucou | [R1730-43](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-09-30 | Le Colombier (bei Caussade) | Begräbnis | Marie Catusse, Frau des Pierre Dejean | [LC1730-14](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-10-01 | Réalville | Taufe | Catherine Pouzelgues | [R1730-44](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-10-08 | Réalville | Taufe | Anne Lafon | [R1730-45](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-10-15 | Le Colombier (bei Caussade) | Taufe | Antoine Serni; der Pate heißt „Papistou“ | [LC1730-15](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-10-22 | Réalville | Taufe | Jeanne Berbié | [R1730-46](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-11-07 | unbekannte Pfarrei (Pfarrer Ganille) | Taufe | Jean Poujol, unehelich; die Mutter klagt vor Gericht | [U1730-7](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-11-12 | Réalville | Taufe | Pierre Resseguié | [R1730-49](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-11-26 | Le Colombier (bei Caussade) | Begräbnis | Antoinette Lytar aus Le Pouget | [LC1730-16](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-11-26 | Réalville | Taufe | Antoinette Portal | [R1730-50](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-11-26 | Réalville | Taufe | Anne Gardes | [R1730-51](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-11-28 | Le Colombier (bei Caussade) | Taufe | Jean Durou | [LC1730-17](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-11-29 | Réalville | Begräbnis | Marguerite | [R1730-47](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-12-07 | unbekannte Pfarrei (Pfarrer Ganille) | Begräbnis | Pierre Ruamps, Sohn des Hugues | [U1730-9](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | 1730-12-10 | Le Colombier (bei Caussade) | Begräbnis | Guillaume Saiset, genannt Courbau | [LC1730-18](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-12-10 | Réalville | Taufe | Marie Bedé | [R1730-52](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-12-10 | Réalville | Taufe | Marguerite Couffinhal | [R1730-53](kirchenbuecher/realville/1730/lesefassung.md) |

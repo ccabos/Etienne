@@ -1,0 +1,246 @@
+seite:
+  id: U1730
+  titel: "Landpfarrei bei Caussade, Name noch unbekannt, Juni bis Dezember 1730"
+  ort: "unbekannte Pfarrei (Pfarrer Ganille)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1730
+  datierung: "Sicher: Fast jeder Eintrag nennt 1730."
+  sprache: Französisch
+  schreiber: "Ganille (vielleicht Ganilh), Pfarrer („curé susdit“)"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 431"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 432"}
+  bemerkungen:
+    - "**Nicht die Stadt Caussade.** Der Pfarrer heißt Ganille; in Caussade taufte 1737 Vikar Lacroix. In sieben Monaten gibt es hier nur vier Taufen, in Caussade waren es 1737 im ersten Halbjahr 51."
+    - "Der Name der Pfarrei steht auf der Seite davor. Dort scheint auf Bild 431 spiegelverkehrt der Kopf des Hefts durch: „[v]eu pour servir […]“, darunter ein Todesfall vom Januar 1730. Mehr ist nicht lesbar. Bild 430 des Films würde die Frage klären."
+    - "Genannt werden Montpezat, ein Saint-Laurent und eine Pfarrei „reuele“ [?]. Das spricht für die Gegend nördlich von Caussade, beweist es aber nicht."
+    - "Der Pfarrer schreibt u für v, i für j und die Ziffer 7 wie ein y („1y30“, „yb<re>“)."
+    - "Jean Bernadou, Maffre Laporte und Hugues Ruamps sind abwechselnd bei fast allen Einträgen Zeugen. Niemand unterschreibt."
+    - "Der Name Cabos kommt nicht vor."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1730-06-04
+    datum_unsicher: true
+    bild: [1, 2]
+    titel: "Amtsperson: Pfarrer Ganille"
+    original: |-
+      Ganille Curé susd<it>
+    uebersetzung: |-
+      Ganille, oben genannter Pfarrer.
+    personen:
+      - {nr: 1, name: "Ganille Curé", nn: Ganille, rolle: priester, g: m, beruf: "curé (Pfarrer)", unterschrift: ja, varianten: [Ganilh]}
+  - nr: 1
+    art: taufe
+    datum: 1730-06-04
+    ereignis: 1730-06-01
+    bild: [1]
+    rand: "baptesme de pierre hermene"
+    titel: "Pierre Hermène"
+    original: |-
+      {iean preuot} fils de iean et de
+      pierre hermene fils de francois et de
+      toinete de souliéé est né le premier iuin 1730
+      et a este baptisé le 4 dud<it> mois parrin pierre
+      Rouset de s<ain>t laurens marrine iaquette de Castel
+      de la parroisse de reuele [?] presens iean Bernadou
+      francois laporte non signes Ganille Curé susd<it>
+    uebersetzung: |-
+      Pierre Hermène, Sohn des François und der Antoinette Soulié, ist am 1. Juni 1730 geboren und am 4. getauft worden. Pate: Pierre Rouzet aus Saint-Laurent. Patin: Jacquette Castel aus der Pfarrei Reuele [?]. Anwesend: Jean Bernadou und François Laporte, haben nicht unterschrieben. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Die erste Zeile gehört nicht dazu: Der Pfarrer begann mit „jean preuot fils de jean et de“ und brach ab. Beide Taufen, Jean Prévôt und Pierre Hermène, scheinen von der Seite davor durch. Er hat dort offenbar schon eingetragen, was er hier wiederholt."
+    personen:
+      - {nr: 1, name: "pierre hermene", vn: Pierre, nn: Hermène, rolle: kind, g: m}
+      - {nr: 2, name: "francois [hermene]", vn: "François", nn: Hermène, rolle: vater, g: m}
+      - {nr: 3, name: "toinete de souliéé", vn: Antoinette, nn: Soulié, rolle: mutter, g: w}
+      - {nr: 4, name: "pierre Rouset de st laurens", vn: Pierre, nn: Rouzet, rolle: pate, g: m, ort: "Saint-Laurent", varianten: [Rouset]}
+      - {nr: 5, name: "iaquette de Castel", vn: Jacquette, nn: Castel, rolle: patin, g: w, ort: "Reuele [?]"}
+      - {nr: 6, name: "iean Bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "francois laporte", vn: "François", nn: Laporte, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 2
+    art: heirat
+    datum: 1730-07-05
+    bild: [1]
+    rand: "mariage de antoine debernard"
+    titel: "Antoine Debernard und Jeanne Loniou"
+    original: |-
+      iay donné la Benediction Nuptiale a antoine
+      debernard et a ieanne de loniou [?] le cinq
+      iuillet 1730 apres auoir obserué les formalités
+      en tel cas requises presens iean Bernadou et
+      maffre laporte Ganille Curé susd<it>
+    uebersetzung: |-
+      Ich habe am 5. Juli 1730 Antoine Debernard und Jeanne Loniou [?] den Ehesegen erteilt, nachdem die in solchem Fall verlangten Formen beachtet worden waren. Anwesend: Jean Bernadou und Maffre Laporte. Ganille, oben genannter Pfarrer.
+    personen:
+      - {nr: 1, name: "antoine debernard", vn: Antoine, nn: Debernard, rolle: braeutigam, g: m}
+      - {nr: 2, name: "ieanne de loniou", vn: Jeanne, nn: Loniou, rolle: braut, g: w, lesung: unsicher}
+      - {nr: 3, name: "iean Bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m}
+      - {nr: 4, name: "maffre laporte", vn: Maffre, nn: Laporte, rolle: zeuge, g: m}
+  - nr: 3
+    art: taufe
+    datum: 1730-07-23
+    ereignis: 1730-07-20
+    bild: [1]
+    rand: "Baptesme de antoin<ete> ruamps"
+    titel: "Antoinette Ruamps"
+    original: |-
+      antoinete de Ruamps fille de francois et
+      de ieanne de fort est nee le 20 iuillet et a
+      este {enseuelie} <baptisee> le 23 parrin antoine sarni
+      marrine antoinete Bede presens iean bernadou
+      et maffre laporte non signés Ganille Curé susd<it>
+    uebersetzung: |-
+      Antoinette Ruamps, Tochter des François und der Jeanne Fort, ist am 20. Juli [1730] geboren und am 23. getauft worden. Pate: Antoine Sarni. Patin: Antoinette Bedé. Anwesend: Jean Bernadou und Maffre Laporte, haben nicht unterschrieben. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Der Pfarrer hatte zuerst „begraben“ geschrieben und es in „getauft“ verbessert."
+    personen:
+      - {nr: 1, name: "antoinete de Ruamps", vn: Antoinette, nn: Ruamps, rolle: kind, g: w}
+      - {nr: 2, name: "francois [Ruamps]", vn: "François", nn: Ruamps, rolle: vater, g: m}
+      - {nr: 3, name: "ieanne de fort", vn: Jeanne, nn: Fort, rolle: mutter, g: w}
+      - {nr: 4, name: "antoine sarni", vn: Antoine, nn: Sarni, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "antoinete Bede", vn: Antoinette, nn: Bedé, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "iean bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "maffre laporte", vn: Maffre, nn: Laporte, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 4
+    art: begraebnis
+    datum: 1730-08-14
+    ereignis: 1730-08-13
+    bild: [1]
+    rand: "mort destienne fraysse"
+    titel: "Etienne Fraysse, sechs oder sieben Jahre"
+    original: |-
+      estienne fraysse est mort le 13 aoust 1730
+      agé de six ou sept ans et a este enseueli le 14
+      aoust presens iean Bernadou et hugues ruamps
+      non signes Ganille Curé susd<it>
+    uebersetzung: |-
+      Etienne Fraysse starb am 13. August 1730, sechs oder sieben Jahre alt, und wurde am 14. August begraben. Anwesend: Jean Bernadou und Hugues Ruamps, haben nicht unterschrieben. Ganille, oben genannter Pfarrer.
+    personen:
+      - {nr: 1, name: "estienne fraysse", vn: Etienne, nn: Fraysse, rolle: verstorben, g: m, alter: 6}
+      - {nr: 2, name: "iean Bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "hugues ruamps", vn: Hugues, nn: Ruamps, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 5
+    art: begraebnis
+    datum: 1730-08-17
+    ereignis: 1730-08-16
+    bild: [1]
+    rand: "mors de gibert et de sa fame"
+    titel: "Gisbert Fourès und seine Frau, am selben Tag gestorben"
+    original: |-
+      Gisbert <foures> et sa fame delabelle sont morts le meme
+      iour le 16 aoust 1730 et ont este enseuelis le 17 a<pres>
+      auoir receu les sacremens presens iean Bernadou et ma<ffre>
+      laporte Ganille Curé susdit
+    uebersetzung: |-
+      Gisbert Fourès und seine Frau, geborene Delabelle, starben am selben Tag, dem 16. August 1730, und wurden am 17. begraben, nachdem sie die Sakramente empfangen hatten. Anwesend: Jean Bernadou und Maffre Laporte. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Drei Tote in vier Tagen, darunter ein Kind (Nr. 4): Das kann eine Krankheit gewesen sein. Eine Ursache nennt der Pfarrer nicht."
+      - "Der Satz am rechten Rand ist beschnitten; „apres“ und „maffre“ sind ergänzt."
+    personen:
+      - {nr: 1, name: "Gisbert foures", vn: Gisbert, nn: Fourès, rolle: verstorben, g: m, varianten: [Gibert]}
+      - {nr: 2, name: "sa fame delabelle", nn: Delabelle, rolle: ehefrau, g: w, lebt: nein, bemerkung: "am selben Tag gestorben; Vorname nicht genannt"}
+      - {nr: 3, name: "iean Bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m}
+      - {nr: 4, name: "maffre laporte", vn: Maffre, nn: Laporte, rolle: zeuge, g: m}
+    beziehungen:
+      - {von: 2, art: Ehefrau, zu: 1}
+  - nr: 6
+    art: taufe
+    datum: 1730-09-17
+    ereignis: 1730-09-14
+    bild: [1]
+    rand: "Baptesme de Louise de bories"
+    titel: "Louise Bories"
+    original: |-
+      Louise de Bories fille de <iean> bories et de marie de
+      barrieres est née le 14 7bre 1730 et a este baptisee le
+      17 parrin iean rouller [?] et marrine Louise de
+      Bories sa tante presens iean bernadou et hugues
+      Ruamps non signés pour ne scauoir Ganille pr<etre>
+    uebersetzung: |-
+      Louise Bories, Tochter des Jean Bories und der Marie Barrières, ist am 14. September 1730 geboren und am 17. getauft worden. Pate: Jean Rouller [?]. Patin: Louise Bories, ihre Tante. Anwesend: Jean Bernadou und Hugues Ruamps, haben nicht unterschrieben, weil sie es nicht können. Ganille, Priester.
+    personen:
+      - {nr: 1, name: "Louise de Bories", vn: Louise, nn: Bories, rolle: kind, g: w}
+      - {nr: 2, name: "iean bories", vn: Jean, nn: Bories, rolle: vater, g: m}
+      - {nr: 3, name: "marie de barrieres", vn: Marie, nn: Barrières, rolle: mutter, g: w}
+      - {nr: 4, name: "iean rouller", vn: Jean, nn: Rouller, rolle: pate, g: m, lesung: unsicher}
+      - {nr: 5, name: "Louise de Bories sa tante", vn: Louise, nn: Bories, rolle: patin, g: w, bemerkung: "Tante des Täuflings"}
+      - {nr: 6, name: "iean bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "hugues Ruamps", vn: Hugues, nn: Ruamps, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 5, art: Tante, zu: 1}
+  - nr: 7
+    art: taufe
+    datum: 1730-11-07
+    ereignis: 1730-11-06
+    bild: [2]
+    rand: "baptesme de <i>ean <p>ouiol <i>llegitime"
+    titel: "Jean Poujol, unehelich; die Mutter klagt vor Gericht"
+    original: |-
+      iay baptisé un garcon illegitime fils de
+      marguerite de delteil qui a accusé en justice
+      ioseph pouiol de monpesat est né le six 9bre
+      1730 et a este baptisé le 7 parrin iean Bernadou
+      marrine francoise Serres presens arnaud
+      uialars et iean cebrié [?] non signes Ganille Curé susd<it>
+    uebersetzung: |-
+      Ich habe einen unehelichen Jungen getauft, Sohn der Marguerite Delteil, die vor Gericht Joseph Poujol aus Montpezat [als Vater] angegeben hat. Er ist am 6. November 1730 geboren und am 7. getauft worden. Pate: Jean Bernadou. Patin: Françoise Serres. Anwesend: Arnaud Vialars und Jean Cebrié [?], haben nicht unterschrieben. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Unverheiratete Frauen mussten die Schwangerschaft beim Richter anzeigen („déclaration de grossesse“, seit 1556 Pflicht) und nannten dabei meist den Vater. Darauf bezieht sich der Eintrag wohl. Das Kind bekommt den Namen des Angegebenen."
+    personen:
+      - {nr: 1, name: "ean ouiol illegitime", vn: Jean, nn: Poujol, rolle: kind, g: m, bemerkung: "unehelich; Name nur am Rand"}
+      - {nr: 2, name: "marguerite de delteil", vn: Marguerite, nn: Delteil, rolle: mutter, g: w}
+      - {nr: 3, name: "ioseph pouiol de monpesat", vn: Joseph, nn: Poujol, rolle: vater, g: m, ort: "Montpezat", bemerkung: "von der Mutter vor Gericht als Vater angegeben"}
+      - {nr: 4, name: "iean Bernadou", vn: Jean, nn: Bernadou, rolle: pate, g: m}
+      - {nr: 5, name: "francoise Serres", vn: "Françoise", nn: Serres, rolle: patin, g: w}
+      - {nr: 6, name: "arnaud uialars", vn: Arnaud, nn: Vialars, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "iean cebrié", vn: Jean, nn: Cebrié, rolle: zeuge, g: m, unterschrift: nein, lesung: unsicher}
+  - nr: 8
+    art: heirat
+    datum: 1730-09-24
+    datum_unsicher: true
+    bild: [2]
+    rand: "mariage de <i>ean Costes"
+    titel: "Jean Costes und Marie Fourès"
+    original: |-
+      iean Costes et Marie de foures ont receu
+      la benediction Nuptiale apres auoir receu
+      tous les sacremens et obserué les formalités en tel
+      cas requises ce 24 7bre 1730 presens iean
+      bernadou et hugues ruamps non signes Ganille
+      Curé susd<it>
+    uebersetzung: |-
+      Jean Costes und Marie Fourès haben den Ehesegen empfangen, nachdem sie alle Sakramente empfangen hatten und die in solchem Fall verlangten Formen beachtet worden waren, am 24. September 1730. Anwesend: Jean Bernadou und Hugues Ruamps, haben nicht unterschrieben. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Das Datum passt nicht zur Reihenfolge: Der Eintrag steht zwischen dem 7. November und dem 7. Dezember. Geschrieben ist „7bre“ (September), gemeint ist vielleicht „9bre“ (November)."
+      - "Trifft der September zu, heiratet die Braut fünf Wochen nach dem Tod des Gisbert Fourès (Nr. 5). Ob sie seine Tochter war, steht nicht da."
+    personen:
+      - {nr: 1, name: "iean Costes", vn: Jean, nn: Costes, rolle: braeutigam, g: m}
+      - {nr: 2, name: "Marie de foures", vn: Marie, nn: Fourès, rolle: braut, g: w}
+      - {nr: 3, name: "iean bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "hugues ruamps", vn: Hugues, nn: Ruamps, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 9
+    art: begraebnis
+    datum: 1730-12-07
+    ereignis: 1730-12-06
+    bild: [2]
+    rand: "mort de <p>ierre Ruamps"
+    titel: "Pierre Ruamps, Sohn des Hugues"
+    original: |-
+      pierre Ruamps fils dhugues est mort le six
+      apres auoir receu les sacremens et a este enseuely le
+      sept decembre 1730 presens maffre laporte et
+      iean bernadou Ganille Curé susd<it>
+    uebersetzung: |-
+      Pierre Ruamps, Sohn des Hugues, starb am 6. [Dezember], nachdem er die Sakramente empfangen hatte, und wurde am 7. Dezember 1730 begraben. Anwesend: Maffre Laporte und Jean Bernadou. Ganille, oben genannter Pfarrer.
+    anmerkungen:
+      - "Letzter Eintrag des Jahres; der Rest der Seite ist leer."
+      - "Nicht der Pierre Ruamps, der 1735 und 1737 in Saint-Sernin Vater wird (MS1735-2, MS1737-17)."
+    personen:
+      - {nr: 1, name: "pierre Ruamps", vn: Pierre, nn: Ruamps, rolle: verstorben, g: m}
+      - {nr: 2, name: "hugues [Ruamps]", vn: Hugues, nn: Ruamps, rolle: vater, g: m}
+      - {nr: 3, name: "maffre laporte", vn: Maffre, nn: Laporte, rolle: zeuge, g: m}
+      - {nr: 4, name: "iean bernadou", vn: Jean, nn: Bernadou, rolle: zeuge, g: m}

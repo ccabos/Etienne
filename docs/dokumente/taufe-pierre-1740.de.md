@@ -1,10 +1,10 @@
-# Taufe Pierre Cabos (1740)
+# Taufe Pierre Cabos (1747)
 
 ## Das Dokument
 
-![Taufeintrag Pierre Cabos 1740](../images/1740-11-01-Geburt%20Pierre.jpg){ loading=lazy }
+![Taufeintrag Pierre Cabos 1747](../images/1740-11-01-Geburt%20Pierre.jpg){ loading=lazy }
 
-*Taufeintrag Pierre Cabos, 1. November 1740, Caussade*
+*Taufeintrag Pierre Cabos, 1. November 1747, Caussade*
 
 ---
 
@@ -13,70 +13,63 @@
 | Feld | Wert |
 |------|------|
 | **Dokumenttyp** | Kirchenbucheintrag (Taufe) |
-| **Datum** | 1. November 1740 |
+| **Datum** | 1. November 1747 (Geburt und Taufe) |
 | **Name** | Pierre Cabos |
 | **Vater** | Sieur Laurens Cabos, marchand (Kaufmann) |
-| **Mutter** | Damoiselle Marie Rey |
+| **Mutter** | Demoiselle Marie Rey |
 | **Ort** | Caussade |
-| **Pate** | Jean Delpech (?) |
-| **Patin** | Jeanne Delpech (?) |
+| **Pate** | Pierre Delpech, wohnhaft auf der Insel Grenada, vertreten durch Pierre Delpech aus Caussade |
+| **Patin** | Jeanne Delpech |
+
+!!! note "Berichtigt im Dezember 2026"
+    Früher stand hier das Jahr 1740. Im Register ist die Jahreszahl ausgeschrieben, und nach "quarante" (vierzig) folgt "sept" (sieben). Pierre wurde also 1747 geboren und war zehn Jahre jünger als Etienne, nicht drei.
 
 ---
 
 ## Transkription
 
-### Französisches Original (teilweise)
+### Französisches Original
 
-> *"Pierre Cabos fils du Sieur Laurens Cabos marchant et de Damoiselle marie Rely [Rey] de la présente ville et né le premier novembre mil sept cens quarante a esté ce dit le [jour] baptisé... parrain... Jean... Delpech... marraine Jeanne Delpech..."*
+> *"Pierre Cabos fils du sieur Laurens cabos marchand et de Demoiselle marie Rey mariés de La presente ville est né Le premier novembre Mil sept cent quarante sept et a esté Baptisé, Le même jour, parrain Le sieur pierre Delpech habitant de L'jsle de La grenade en amerique d'jcy absent L'autre S.r pierre delpech habitant de cette ville tenant sa place, et marraine demoiselle jeanne Delpech signés avec nous. pierre delpech, jeanne Delpech, Feyt curé"*
 
 ### Deutsche Übersetzung
 
-> Pierre Cabos, Sohn des Herrn **Laurens Cabos**, Kaufmann, und der Demoiselle **Marie Rey**, aus dieser Stadt [Caussade], geboren am **ersten November siebzehnhundertvierzig** [1. November 1740], wurde am selben Tag getauft. Pate: Jean Delpech (?), Patin: Jeanne Delpech (?).
+> Pierre Cabos, Sohn des Kaufmanns Sieur **Laurens Cabos** und der Demoiselle **Marie Rey**, Eheleute in hiesiger Stadt, ist am **1. November 1747** geboren und am selben Tag getauft worden. Pate: der Sieur Pierre Delpech, Einwohner der **Insel Grenada in Amerika**, hier abwesend, an dessen Stelle der andere Sieur Pierre Delpech, Einwohner dieser Stadt, trat; Patin: Demoiselle Jeanne Delpech. Sie haben mit uns unterschrieben. Pierre Delpech, Jeanne Delpech, Feyt, Pfarrer.
 
 ---
 
-## Bedeutung: Pierre - Der dritte Bruder
+## Bedeutung: Pierre - Etiennes jüngerer Bruder
 
-!!! info "Wichtige Entdeckung"
-    Mit Pierre haben wir nun den **dritten Sohn** der Familie Cabos identifiziert!
-
-### Die Söhne von Laurens Cabos und Marie Rey
+### Die bekannten Söhne von Laurens Cabos und Marie Rey
 
 | Name | Geburtsjahr | Alter relativ zu Etienne | Schicksal |
 |------|-------------|--------------------------|-----------|
-| **Jean Cabos** | vor 1737? | Älter? | †1796 Caussade |
+| **Jean Cabos** | um 1730? | wohl älter | † vor Dezember 1797, Caussade |
 | **Etienne Cabos** | 1737 | - | †1808 Berlin |
-| **Pierre Cabos** | 1740 | 3 Jahre jünger | ? |
+| **Pierre Cabos** | 1747 | 10 Jahre jünger | ? |
 
 ### War Pierre der verurteilte Bruder?
 
 Das [Bulletin von 1907](bulletin-1907.md) spricht vom **"älteren Bruder"** Etiennes, der in effigie hingerichtet wurde - also in Abwesenheit verurteilt, weil er geflohen war.
 
-**Pierre kann es NICHT gewesen sein**, denn:
-- Pierre wurde **1740** geboren
-- Etienne wurde **1737** geboren
-- Pierre war also **3 Jahre jünger** als Etienne, nicht älter
+**Pierre kann es nicht gewesen sein.** Er war zehn Jahre jünger als Etienne. Bei der Affäre Rochette im September 1761 war er 13 Jahre alt.
 
-### Konsequenz für die Forschung
-
-Wenn das Bulletin 1907 recht hat:
-- Jean (†1796) war es nicht - er starb friedlich
-- Pierre war es nicht - er war jünger, nicht älter
-- Es muss einen **vierten Bruder** gegeben haben, der **vor 1737** geboren wurde!
+Wenn der Bericht stimmt, war es am ehesten ein weiterer, vor 1737 geborener Bruder. Auch [Jean](hochzeit-jean-1760.md) lässt sich nicht völlig ausschließen.
 
 !!! question "Offene Fragen"
     - **Was wurde aus Pierre?** Gibt es weitere Dokumente über sein Leben?
-    - **Vierter Bruder?** Gab es einen älteren Bruder, der vor Etienne (1737) geboren wurde?
-    - **Paten Delpech**: Wer waren Jean und Jeanne Delpech? Verwandte?
+    - **Der Tote von Cap-Français**: Am 11. Dezember 1769 starb ein Bruder Etiennes in der Karibik. Sein Vorname ist nicht überliefert. Pierre wäre damals 22 Jahre alt gewesen.
 
 ---
 
 ## Die Familie Delpech
 
-Die Paten **Jean Delpech** und **Jeanne Delpech** sind interessant:
-- Der Name Delpech erscheint auch in anderen Einträgen auf derselben Kirchenbuchseite
-- Möglicherweise eine verwandte Familie oder enge Freunde der Familie Cabos
-- Der Name deutet auf eine etablierte Familie im Bürgertum von Caussade hin
+Die Taufpaten sind der interessanteste Teil des Eintrags:
+
+- Der Pate **Pierre Delpech** lebte auf **Grenada**, damals eine französische Kolonie in der Karibik. Er ist der früheste bekannte Kontakt der Familie Cabos nach Übersee.
+- Ein zweiter **Pierre Delpech** aus Caussade vertrat ihn. Er und die Patin **Jeanne Delpech** konnten beide unterschreiben.
+
+Wie die Delpech in das Umfeld der Familie passen, zeigt das Kapitel [Das Netzwerk](../netzwerk.md).
 
 ---
 
@@ -84,19 +77,19 @@ Die Paten **Jean Delpech** und **Jeanne Delpech** sind interessant:
 
 | Person | Rolle | Lebensdaten | Quelle |
 |--------|-------|-------------|--------|
-| **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Taufen, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feu") |
-| **Marie Rey** | Mutter | ? - ? | Hochzeit 1729, Taufen |
-| **??? Cabos** | Ältester Sohn? (in effigie verurteilt, geflohen?) | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - 1796 | Hochzeit 1760, Tod 1796 |
+| **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Taufen, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feus") |
+| **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Taufen, Heirat Anne 1771 |
+| **??? Cabos** | Ältester Sohn? | vor 1737 - ? | Bulletin 1907 |
+| **Jean Cabos** | Sohn | ca. 1730? - vor 12/1797 | [Hochzeit 1760](hochzeit-jean-1760.md) |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin |
-| **Pierre Cabos** | Sohn | 1740 - ? | Taufe 1740 |
+| **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | ca. 1742 - ? | Heirat 1771 |
 
 ---
 
 ## Quellen
 
-- Kirchenbuch Caussade, Taufeintrag 1. November 1740
+- Kirchenbuch Caussade, Taufeintrag 1. November 1747
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 
 ---

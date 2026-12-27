@@ -2,9 +2,9 @@
 
 ![Taufeintrag 1737](../images/taufe-etienne-1737.jpg){ loading=lazy }
 
-> *"Etiene cabos fils au Sieur Laurent cabos marchand et a demoiselle Marie Rey mariés de la pte ville est né le neuvienne juillet mille Sept cens trente sept et a été batisé le Lendemain parrain le sieur Etiene Prunet maitre chirurgien, marraine demoiselle Claire St Geniés soussignnés avec moy Lacroix vie Claire Saint genies Prunet Cabos"*
+> *"Etiene cabos fils au sieur Laurens cabos marchand et a demoiselle Marie Rey mariés de la p[resen]te ville est né le neuvieme juillet mille sept cens trente sept et a été batisé le Lendemain parrain le sieur Etiene prunes maitre chirurgien, marraine demoiselle claire st geniés soussignés avec moy. Lacroix vic[aire], claire sainct genies, Prunes, Cabos"*
 
-*Etiene Cabos, Sohn des Herrn Laurens Cabos, Händler, und der Dame Marie Rey, verheiratet in der genannten Stadt, wurde am neunten Juli 1737 geboren und wurde am nächsten Tag getauft. Pate war der Herr Etiene Prunet, Meisterchirurg, Patin war die Dame Claire St Geniés. Unterschrieben mit mir Lacroix Vie, Claire Saint Genies, Prunet, Cabos*
+*Etienne Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 9. Juli 1737 geboren und am folgenden Tag getauft worden. Pate: der Sieur Etienne Prunes, Meisterchirurg; Patin: Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar, Claire Sainct Genies, Prunes, Cabos*
 
 ---
 
@@ -19,8 +19,8 @@
 | **Täufling** | Etienne Cabos |
 | **Vater** | Laurens Cabos (Kaufmann) |
 | **Mutter** | Marie Rey |
-| **Pate** | Etienne Prunet (Meisterchirurg) |
-| **Patin** | Claire St. Genies |
+| **Pate** | Etienne Prunes (Meisterchirurg) |
+| **Patin** | Claire Saint-Geniès |
 
 ---
 
@@ -32,8 +32,8 @@ Am **9. Juli 1737** wurde **Etienne Cabos** als Sohn von Laurens Cabos und Marie
 
 Die Wahl der Taufpaten zeigt die gesellschaftliche Stellung der Familie:
 
-- **Etienne Prunet** - Ein Meisterchirurg, nach dem der Täufling vermutlich seinen Namen erhielt
-- **Claire St. Genies** - Eine Dame aus dem gebildeten Bürgertum
+- **Etienne Prunes** - Ein Meisterchirurg, nach dem der Täufling vermutlich seinen Namen erhielt
+- **Claire Saint-Geniès** - Eine Dame aus dem gebildeten Bürgertum
 
 Beide Namen deuten auf Verbindungen zum medizinischen Berufsstand und zum gehobenen Bürgertum der Region hin.
 
@@ -53,7 +53,7 @@ Dieser Eintrag ist das **Geburtsdokument** von Etienne Cabos und belegt:
 - Die Verbindungen zu medizinischen Berufskreisen (Pate war Chirurg)
 
 !!! info "Vollständige Registerseite"
-    Dieser Taufeintrag ist Teil einer kompletten Kirchenregister-Seite mit mehreren Einträgen aus dem Juni/Juli 1737. Die vollständige Transkription aller Einträge und eine Analyse des sozialen Kontexts (insbesondere der weit verbreiteten Analphabetismus) finden Sie auf der [Detailseite zum Kirchenregister Caussade Juli 1737](kirchenregister-caussade-juli-1737.md).
+    Alle Einträge dieser Registerseite erklärt die [Detailseite zum Kirchenregister](kirchenregister-caussade-juli-1737.md).
 
 ---
 

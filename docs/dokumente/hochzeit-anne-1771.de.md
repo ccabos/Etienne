@@ -25,8 +25,8 @@
 | **Dokumenttyp** | Kirchenbucheintrag (Heirat) |
 | **Datum** | 2. Oktober 1771 |
 | **Ort** | Pfarrkirche Saint-Jean de Réalville (bei Caussade) |
-| **Bräutigam** | Pierre Lacombe, ca. 35 Jahre, Sohn von Antoine Lacombe aus Caussade und Marthe Lafon |
-| **Braut** | Anne Cabos, ca. 29 Jahre, Tochter des **verstorbenen** ("feu") Laurens Cabos, Bürger, und der Marie Rey |
+| **Bräutigam** | Pierre Lacombe, ca. 35 Jahre, Sohn des königlichen Notars Antoine Lacombe aus Caussade und der Marthe Lafon |
+| **Braut** | Anne Cabos, ca. 29 Jahre, Tochter der **verstorbenen** ("feus") Eltern Laurens Cabos, Bürger, und Marie Rey |
 | **Besonderheit** | Dispens wegen Blutsverwandtschaft im dritten Grad, erteilt vom Bischof von Cahors |
 | **Quelle** | Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912 |
 
@@ -36,9 +36,9 @@
 
 Der lange Eintrag ist teilweise schwer zu entziffern. Die wesentlichen Passagen lauten:
 
-> *"L'an mille sept cent soixante onze et le deux[ième] jour du mois d'octobre dans l'église paroissiale de St Jean de Réalville [...] entre Mr Pierre Lacombe agé d'environ trente cinq ans, fils légitime et naturel de Mr Antoine Lacombe [...] royal de la ville de Caussade et de demoiselle Marthe Lafon mariés [...] de la d[ite] ville de Caussade d'une part; et l'autre demoiselle Anne Cabos, fille légitime et naturelle de **feu** Sr Laurent Cabos bourg[eois] et de demoiselle Marie Rey, agée d'environ vingt neuf ans [...]"*
+> *"L'an mille sept cent soixante onze et le deux[ième] jour du mois d'octobre dans l'église paroissiale de St Jean de Réalville [...] entre Mr Pierre Lacombe agé d'environ trente cinq ans, fils légitime et naturel de Me Antoine Lacombe no[tai]re royal de la ville de Caussade et de demoiselle Marthe Lafon mariés h[abit]ants de la d[ite] ville de Caussade d'une part; et entre demoiselle Anne Cabos, fille légitime et naturelle de **feus** Sr Laurent Cabos bourg[eois] et de demoiselle Marie Rey, agée d'environ vingt neuf ans h[abit]ante depuis plus d'un an de la présente ville de Réalville [...]"*
 
-*Im Jahr 1771, am zweiten Tag des Monats Oktober, in der Pfarrkirche von Saint-Jean de Réalville [...] zwischen Herrn Pierre Lacombe, etwa 35 Jahre alt, ehelicher und leiblicher Sohn des Herrn Antoine Lacombe [...] der Stadt Caussade und der Demoiselle Marthe Lafon, Eheleute aus der genannten Stadt Caussade, einerseits; und andererseits Demoiselle Anne Cabos, eheliche und leibliche Tochter des **verstorbenen** Herrn Laurent Cabos, Bürger, und der Demoiselle Marie Rey, etwa 29 Jahre alt [...]*
+*Im Jahr 1771, am zweiten Tag des Monats Oktober, in der Pfarrkirche von Saint-Jean de Réalville [...] zwischen Herrn Pierre Lacombe, etwa 35 Jahre alt, ehelicher und leiblicher Sohn des Maître Antoine Lacombe, königlichen Notars der Stadt Caussade, und der Demoiselle Marthe Lafon, Eheleute aus der genannten Stadt Caussade, einerseits; und andererseits Demoiselle Anne Cabos, eheliche und leibliche Tochter der **verstorbenen** Sieur Laurent Cabos, Bürger, und Demoiselle Marie Rey, etwa 29 Jahre alt, seit mehr als einem Jahr wohnhaft in hiesiger Stadt Réalville [...]*
 
 Der weitere Text vermerkt:
 
@@ -46,13 +46,14 @@ Der weitere Text vermerkt:
 - Ein **Ehehindernis der Blutsverwandtschaft im dritten Grad** ("empêchement dirimant du troisième au troisième degré de consanguinité"), das durch eine **Dispens des Bischofs von Cahors** ("Monseigneur l'Evêque de Cahors") aufgehoben wurde
 - Einen **Ehevertrag**, aufgenommen von Notar Larrieu in Réalville
 - Als Zeugen u.a. Géraud Lacombe, Cousin des Bräutigams
+- Unter den Unterschriften eine **"Cabos de Larrieu"**, vermutlich eine Verwandte Annes und Frau des Notars Larrieu
 
 ---
 
 ## Bedeutung: Anne Cabos - Etiennes Schwester
 
 !!! warning "Wichtige Entdeckung"
-    Dieses Dokument beweist, dass Etienne Cabos auch eine **Schwester namens Anne** hatte - und es liefert nebenbei die einzige bekannte Eingrenzung des Todesdatums von Vater Laurens Cabos!
+    Dieses Dokument beweist, dass Etienne Cabos auch eine **Schwester namens Anne** hatte - und es liefert nebenbei die einzige bekannte Eingrenzung des Todesdatums der Eltern!
 
 ### Was wir über Anne wissen
 
@@ -64,14 +65,16 @@ Der weitere Text vermerkt:
 | **Hochzeit** | 2. Oktober 1771 in Saint-Jean de Réalville |
 | **Ehemann** | Pierre Lacombe (ca. 1736), Sohn von Antoine Lacombe aus Caussade |
 
-### Der Vater war 1771 bereits tot
+### Die Eltern waren 1771 wohl beide tot
 
-Der Eintrag bezeichnet Anne als Tochter von **"feu Sr Laurent Cabos"** - des *verstorbenen* Herrn Laurent Cabos. Damit lässt sich das Todesdatum von Etiennes Vater erstmals eingrenzen:
+Der Eintrag bezeichnet Anne als Tochter von **"feus Sr Laurent Cabos [...] et de demoiselle Marie Rey"**. "Feus" heißt *verstorben* und steht in der Mehrzahl, gilt also wohl für beide Eltern. Dazu passt, dass Anne als "vollkommen freie Person" heiratet, ohne die Einwilligung der Eltern. Das Todesdatum von Etiennes Vater lässt sich damit erstmals eingrenzen:
 
 - **Februar 1760**: Laurens lebt noch - er entlässt seinen Sohn Jean im [Ehevertrag](hochzeit-jean-1760.md) aus der väterlichen Gewalt
-- **Oktober 1771**: Laurens ist tot
+- **Oktober 1771**: Laurens ist tot, Marie Rey vermutlich auch
 
-**Laurens Cabos starb also zwischen Februar 1760 und Oktober 1771.** Bemerkenswert ist die zeitliche Nähe zu Etiennes Auswanderung: Nur neun Monate nach Annes Hochzeit, im Juli 1772, heiratet Etienne in Stettin. Ob der Tod des Vaters (und eine mögliche Erbteilung) den Anstoß zur Auswanderung gab, ist nicht belegt - aber eine naheliegende Vermutung.
+Ganz sicher ist der Tod der Mutter nicht. Unter dem Eintrag steht nämlich auch die Unterschrift **"M Rey"** oder "A Rey". Sie könnte von Marie Rey selbst stammen, eher aber von Verwandten aus Réalville.
+
+**Laurens Cabos starb also zwischen Februar 1760 und Oktober 1771.** Bemerkenswert ist die zeitliche Nähe zu Etiennes Auswanderung: Nur neun Monate nach Annes Hochzeit, im Juli 1772, heiratet Etienne in Stettin. Ob der Tod der Eltern (und eine mögliche Erbteilung) den Anstoß zur Auswanderung gab, ist nicht belegt - aber eine naheliegende Vermutung.
 
 ### Die Verbindung zur Familie Lacombe
 
@@ -92,12 +95,12 @@ Anders als Bruder Jean, der 1760 "im Désert" (im Untergrund) protestantisch get
 
 | Person | Rolle | Lebensdaten | Quelle |
 |--------|-------|-------------|--------|
-| **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag 1760, Heirat Anne 1771 ("feu") |
-| **Marie Rey** | Mutter | ? - ? | Hochzeit 1729, Taufen |
+| **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag 1760, Heirat Anne 1771 ("feus") |
+| **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Taufen, Heirat Anne 1771 ("feus") |
 | **??? Cabos** | Ältester Sohn? (in effigie verurteilt, geflohen?) | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - 1796 | Hochzeit 1760, Tod 1796 |
+| **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin 1808 |
-| **Pierre Cabos** | Sohn | 1740 - ? | Taufe 1740 |
+| **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
 | **Anne Cabos** | Tochter | ca. 1742 - ? | Heirat 1771 |
 
 !!! question "Offene Fragen"

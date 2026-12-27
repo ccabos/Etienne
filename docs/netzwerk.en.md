@@ -30,10 +30,10 @@ Three things stand out:
 | Fournier | Jeanne marries Jean Cabos in 1760 | off the council in 1682 and 1717 |
 | Thuet | Antoine is the uncle of Jean's wife | merchants, letters about Etienne |
 | Palmié | Agnes is godmother to Etienne's youngest son in 1793 | emigrated from Caussade, wine merchants in Berlin |
-| Delpech | godparents of Pierre in 1747 | one branch on Grenada; a Delpech arrests Pastor Rochette in 1761 |
+| Delpech | godparents of Pierre in 1747: Jeanne and two men called Pierre | a Delpech arrests Pastor Rochette in 1761 |
 | Saint-Geniès | Claire is Etienne's godmother in 1737 | in 1761 a surgeon on the council |
 | Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; Etienne Cabos later becomes a barber and dentist |
-| Rey | family of the mother Marie, from Réalville | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
+| Rey | family of the mother Marie; "M." or "A. Rey" signs in 1771 | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
 | Larrieu | "Cabos de Larrieu" signs at Anne's wedding in 1771 | probably a relative, married to the notary Larrieu |
 
 The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Delpech, Saint-Geniès and Rey.

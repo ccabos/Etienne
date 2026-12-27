@@ -2,9 +2,9 @@
 
 ![Baptism Entry 1737](../images/taufe-etienne-1737.jpg){ loading=lazy }
 
-> *"Etiene cabos fils au Sieur Laurent cabos marchand et a demoiselle Marie Rey mariés de la pte ville est né le neuvienne juillet mille Sept cens trente sept et a été batisé le Lendemain parrain le sieur Etiene Prunet maitre chirurgien, marraine demoiselle Claire St Geniés soussignnés avec moy Lacroix vie Claire Saint genies Prunet Cabos"*
+> *"Etiene cabos fils au sieur Laurens cabos marchand et a demoiselle Marie Rey mariés de la p[resen]te ville est né le neuvieme juillet mille sept cens trente sept et a été batisé le Lendemain parrain le sieur Etiene prunes maitre chirurgien, marraine demoiselle claire st geniés soussignés avec moy. Lacroix vic[aire], claire sainct genies, Prunes, Cabos"*
 
-*Etiene Cabos, son of Mr. Laurens Cabos, merchant, and Miss Marie Rey, married in the said town, was born on the ninth of July 1737 and was baptized the next day. Godfather was Mr. Etiene Prunet, master surgeon, godmother was Miss Claire St Geniés. Signed with me Lacroix Vie, Claire Saint Genies, Prunet, Cabos*
+*Etienne Cabos, son of the merchant Sieur Laurens Cabos and Demoiselle Marie Rey, a married couple of this town, was born on 9 July 1737 and baptized the following day. Godfather: Sieur Etienne Prunes, master surgeon; godmother: Demoiselle Claire Saint-Geniès. They signed with me. Lacroix, curate, Claire Sainct Genies, Prunes, Cabos*
 
 ---
 
@@ -19,8 +19,8 @@
 | **Baptized** | Etienne Cabos |
 | **Father** | Laurens Cabos (Merchant) |
 | **Mother** | Marie Rey |
-| **Godfather** | Etienne Prunet (Master Surgeon) |
-| **Godmother** | Claire St. Genies |
+| **Godfather** | Etienne Prunes (Master Surgeon) |
+| **Godmother** | Claire Saint-Geniès |
 
 ---
 
@@ -32,8 +32,8 @@ On **July 9, 1737**, **Etienne Cabos** was born as the son of Laurens Cabos and 
 
 The choice of godparents shows the family's social standing:
 
-- **Etienne Prunet** - A master surgeon, after whom the baptized child was presumably named
-- **Claire St. Genies** - A lady from the educated bourgeoisie
+- **Etienne Prunes** - A master surgeon, after whom the baptized child was presumably named
+- **Claire Saint-Geniès** - A lady from the educated bourgeoisie
 
 Both names indicate connections to the medical profession and the upper middle class of the region.
 

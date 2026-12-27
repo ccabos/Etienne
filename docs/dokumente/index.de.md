@@ -38,11 +38,11 @@ Diese Seite bietet eine Übersicht über alle historischen Originaldokumente, di
 
     [→ Details](taufe-etienne-1737.md)
 
--   **Taufe Pierre 1740**
+-   **Taufe Pierre 1747**
 
     ---
 
-    ![Taufe Pierre 1740](../images/1740-11-01-Geburt%20Pierre.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+    ![Taufe Pierre 1747](../images/1740-11-01-Geburt%20Pierre.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
 
     Taufeintrag des jüngeren Bruders Pierre
 
@@ -52,9 +52,9 @@ Diese Seite bietet eine Übersicht über alle historischen Originaldokumente, di
 
     ---
 
-    ![Hochzeit Jean 1760](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+    ![Sterberegister 1797](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
 
-    Bruder Jean heiratet Jeanne Fournier
+    Bruder Jean heiratet Jeanne Fournier. Das Bild zeigt das Sterberegister von 1797 mit dem Tod der Witwe
 
     [→ Details](hochzeit-jean-1760.md)
 

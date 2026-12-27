@@ -69,7 +69,7 @@ Diese Passage wirft ein völlig neues Licht auf Etienne Cabos:
 | Behauptung | Bewertung | Anmerkung |
 |------------|-----------|-----------|
 | **"Deserteur"** | ⚠️ Unklar | War Etienne ein Deserteur aus der französischen Armee? Oder bezieht sich dies auf sein Verlassen Preußens? |
-| **Bruder "effigié"** | 🔄 Neu gelesen | Der Bruder wurde **in effigie** hingerichtet, d.h. **in Abwesenheit verurteilt - er war geflohen und lebte möglicherweise weiter**. Weder **[Jean](hochzeit-jean-1760.md)** (†1796 in Caussade) noch **[Pierre](taufe-pierre-1740.md)** (1740, jünger als Etienne) passen als Verurteilte; es bleibt also ein **weiterer, älterer Bruder** wahrscheinlich - aber gesucht wird nun kein Toter, sondern ein **Flüchtling** |
+| **Bruder "effigié"** | 🔄 Neu gelesen | Der Bruder wurde **in effigie** hingerichtet, d.h. **in Abwesenheit verurteilt - er war geflohen und lebte möglicherweise weiter**. **[Pierre](taufe-pierre-1740.md)** (1747 geboren, zehn Jahre jünger als Etienne) scheidet aus, **[Jean](hochzeit-jean-1760.md)** lebte vermutlich 1795 offen in Caussade; es bleibt also ein **weiterer, älterer Bruder** wahrscheinlich - aber gesucht wird nun kein Toter, sondern ein **Flüchtling** |
 | **1792 aus Holland vertrieben** | ✅ Bestätigt | Passt zum Unterhaltsvertrag vom April 1792, aber "französische Besatzungsmacht" ist anachronistisch - die Franzosen kamen erst 1795 |
 | **Habseligkeiten verloren** | ⚠️ Möglich | Passt zur finanziellen Notlage der Familie |
 | **Friseur, Zahnarzt, Parfümeur** | ✅ Teilweise bestätigt | Die Tätigkeit als Zahnarzt ist durch die Hallischen Anzeigen belegt |
@@ -166,7 +166,7 @@ Dieses Dokument ist eine der wenigen externen Quellen, die Etienne Cabos namentl
 - Die Härten der preußischen Armee erlebte
 - Trotz aller Widrigkeiten eine Familie gründete und erhielt
 
-Die Entdeckung der Brüder **[Jean Cabos](hochzeit-jean-1760.md)** (†1796 Caussade) und **[Pierre Cabos](taufe-pierre-1740.md)** (geb. 1740, jünger als Etienne) zeigt, dass keiner von beiden der in effigie verurteilte "ältere Bruder" war. Wenn die Behauptung im Bulletin stimmt, muss es einen **weiteren, älteren Bruder** gegeben haben, der vor 1737 geboren wurde - und der, da er "nur" in effigie hingerichtet wurde, **die Flucht überlebt haben dürfte**. Gesucht wird also nicht sein Grab, sondern seine Spur: eine Verurteilung par contumace in den Akten des Parlement de Toulouse und ein Lebenszeichen irgendwo im hugenottischen Refuge.
+Von den beiden bekannten Brüdern scheidet **[Pierre Cabos](taufe-pierre-1740.md)** aus, denn er wurde erst 1747 geboren. Auch **[Jean Cabos](hochzeit-jean-1760.md)** war es wahrscheinlich nicht: Ein Kaufmann Cabos, vermutlich er, lebte 1795 offen in Caussade. Wenn die Behauptung im Bulletin stimmt, gab es also am ehesten einen **weiteren, älteren Bruder**, der vor 1737 geboren wurde - und der, da er "nur" in effigie hingerichtet wurde, **die Flucht überlebt haben dürfte**. Gesucht wird also nicht sein Grab, sondern seine Spur: eine Verurteilung par contumace in den Akten des Parlement de Toulouse und ein Lebenszeichen irgendwo im hugenottischen Refuge.
 
 !!! tip "Wer war es wirklich? Drei Hypothesen und konkrete Recherche-Wege"
     Ob es sich um einen unbekannten älteren Bruder, um **Etienne selbst** (als Deserteur der französischen Armee) oder um den jüngeren Bruder Pierre handelte, wird auf der Seite **[Forschungsausblick](forschungsausblick.md)** ausführlich abgewogen - samt der genauen Datenbanken, Archive und Suchbegriffe, mit denen sich die Frage weiterverfolgen lässt.

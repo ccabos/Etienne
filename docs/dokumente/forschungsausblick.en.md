@@ -16,11 +16,11 @@ The [Bulletin of 1907](bulletin-1907.md) reports that Etienne's **older brother*
 | # | Hypothesis | For | Against |
 |---|------------|-----|---------|
 | **A** | **Another, older brother** (born before 1737, hitherto unknown) | The Bulletin sentence explicitly separates Etienne and the convict ("dont le frère aîné"); the information probably came from the well-informed Thomas Thuet of Caussade | No such brother is documented in the church registers - he would need his own baptismal entry |
-| **B** | **Etienne himself** - condemned in absentia as a deserter from the French army; the story shifted onto a "brother" in the retelling | Etienne is the family's only documented fugitive; the Bulletin explicitly introduces him as a "déserteur"; desertion was a capital crime punished in effigy; needs no unknown fifth son (Occam's razor) | Contradicts the wording, which separates Etienne and the brother |
-| **C** | The younger brother **Pierre** (b. 1740), whose trail is lost after his baptism - assuming a single error by the author (on "aîné"/older) | Pierre's later fate is entirely unknown | Pierre was younger, not older than Etienne |
+| **B** | **Etienne himself** - condemned in absentia as a deserter from the French army; the story shifted onto a "brother" in the retelling | Etienne is the family's only documented fugitive; the Bulletin explicitly introduces him as a "déserteur"; desertion was a capital crime punished in effigy; needs no further, unknown son (Occam's razor) | Contradicts the wording, which separates Etienne and the brother |
+| **C** | The younger brother **Pierre** (b. 1747), whose trail is lost after his baptism - assuming a single error by the author (on "aîné"/older) | Pierre's later fate is entirely unknown | Pierre was ten years younger, not older than Etienne |
 
 !!! info "Update 2026"
-    Hypothesis A, an elder brother still unknown, is now the most likely. Pierre (C) drops out, because according to the new reading he was not born until 1747. It is also new that a brother died in Cap-Français on 11 December 1769. He may be the condemned man. The evidence is in the chapter [Caussade in the 18th Century](../caussade.md).
+    Hypothesis A, an elder brother still unknown, is now the most likely. Pierre (C) drops out, because he was not born until 1747. It was probably not the known brother Jean either, though he cannot be ruled out entirely. It is also new that a brother died in Cap-Français on 11 December 1769. He may be the condemned man. The evidence is in the chapter [Caussade in the 18th Century](../caussade.md).
 
 ### Where to Look
 

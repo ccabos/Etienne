@@ -8,13 +8,13 @@ This page shows the genealogical connections of the Cabos family across three ge
 
 ```mermaid
 graph TD
-    A["👨 Laurens Cabos<br/>Kaufmann<br/>Caussade"] --> H1["💒 Hochzeit<br/>14. Juli 1729<br/>Caussade"]
-    B["👩 Marie Rey<br/>Caussade"] --> H1
+    A["👨 Laurens Cabos<br/>Kaufmann<br/>Caussade"] --> H1["💒 Hochzeit<br/>14. Juli 1729<br/>Réalville"]
+    B["👩 Marie Rey<br/>Réalville"] --> H1
 
     H1 --> S0["👤 ??? Cabos<br/>vor 1737-?<br/>älterer Bruder?"]
     H1 --> C["👤 Etienne Cabos<br/>1737-1808<br/>⭐ Caussade 🪦 Berlin"]
-    H1 --> S1["👦 Jean Cabos<br/>~1730-1796<br/>⭐🪦 Caussade"]
-    H1 --> S2["👦 Pierre Cabos<br/>1740-?<br/>⭐ Caussade"]
+    H1 --> S1["👦 Jean Cabos<br/>~1730 - before Dec. 1797<br/>⭐🪦 Caussade"]
+    H1 --> S2["👦 Pierre Cabos<br/>1747-?<br/>⭐ Caussade"]
     H1 --> S3["👧 Anne Cabos<br/>~1742-?<br/>⭐ Caussade"]
 
     S3 --> H4["💒 Marriage<br/>Oct 2, 1771<br/>Réalville"]
@@ -80,16 +80,17 @@ graph TD
 #### 👨 Laurens Cabos
 - **Occupation:** Merchant
 - **Residence:** Caussade, France (Quercy)
-- **Marriage:** July 14, 1729 with Marie Rey
-- **Death:** between February 1760 and October 1771 (described as "feu"/deceased in the [marriage entry of his daughter Anne, 1771](dokumente/hochzeit-anne-1771.md))
+- **Marriage:** July 14, 1729 in Réalville with Marie Rey
+- **Death:** between February 1760 and October 1771 (described as deceased in the [marriage entry of his daughter Anne, 1771](dokumente/hochzeit-anne-1771.md))
 - **Religion:** Protestant (Huguenot), married in Catholic ceremony
 - **Social Status:** Respected bourgeoisie
 
 [→ Marriage document 1729](dokumente/hochzeit-laurens-1729.md)
 
 #### 👩 Marie Rey
-- **Origin:** Caussade, France
-- **Marriage:** July 14, 1729
+- **Origin:** Réalville near Caussade, France
+- **Marriage:** July 14, 1729 in Réalville
+- **Death:** probably before October 1771
 - **Religion:** Protestant (Huguenot)
 
 ---
@@ -99,7 +100,7 @@ graph TD
 #### 👤 ??? Cabos (before 1737 - ?)
 - **Birth:** before 1737 (presumably)
 - **Status:** Unconfirmed
-- **Note:** The [Bulletin 1907](dokumente/bulletin-1907.md) reports that Etienne's "older brother" was **executed in effigy** in Caussade - i.e. condemned in absentia because he had **fled**. Neither Jean nor Pierre can be this brother. If the claim is true, there must have been another, older brother, who probably survived his flight.
+- **Note:** The [Bulletin 1907](dokumente/bulletin-1907.md) reports that Etienne's "older brother" was **executed in effigy** in Caussade - i.e. condemned in absentia because he had **fled**. Pierre is ruled out, and it was probably not Jean. If the claim is true, there was most likely another, older brother, who probably survived his flight.
 
 !!! warning "Research Needed"
     The existence of this brother is not documented by primary sources.
@@ -124,28 +125,28 @@ graph TD
 
 [→ Baptism certificate 1737](dokumente/taufe-etienne-1737.md) | [→ Death certificate 1808](dokumente/sterbeurkunde-1808.md)
 
-#### 👦 Jean Cabos (~1730-1796)
+#### 👦 Jean Cabos (~1730 - before December 1797)
 - **Birth:** ca. 1730 (estimated)
-- **Death:** November 4, 1796 in Caussade
+- **Death:** before December 19, 1797, when his wife was a widow (November 4, 1796 is given, without evidence)
 - **Marriage:** February 3/8, 1760 with Jeanne Fournier
 - **Religion:** Protestant (wedding "au Désert" by Pastor Lafond)
-- **Special Note:** Remained in Caussade, died there peacefully during the French Revolution
+- **Occupation:** Merchant, probably still in Caussade in 1795
 
-!!! success "Not the Executed Brother"
-    The death certificate from 1796 proves that Jean remained unmolested in Caussade and died there - he was not the fugitive brother condemned in effigy mentioned in the Bulletin 1907.
+!!! info "Probably Not the Condemned Brother"
+    In May 1795 a merchant Cabos is mentioned in Caussade, probably Jean. He would then have been living openly in the town and would not be the fugitive brother of the Bulletin 1907. This is not proven.
 
 [→ Marriage document 1760](dokumente/hochzeit-jean-1760.md)
 
-#### 👦 Pierre Cabos (1740-?)
-- **Birth:** November 1, 1740 in Caussade
-- **Baptism:** November 1, 1740
+#### 👦 Pierre Cabos (1747-?)
+- **Birth:** November 1, 1747 in Caussade
+- **Baptism:** November 1, 1747, godfather Pierre Delpech on Grenada
 - **Parents:** Laurens Cabos and Marie Rey
-- **Special Note:** Younger brother of Etienne (3 years younger)
+- **Special Note:** Younger brother of Etienne (10 years younger)
 
 !!! info "Not the Older Brother"
-    Pierre was born in 1740, so 3 years after Etienne - he cannot be the "older brother condemned in effigy" from the Bulletin 1907.
+    Pierre was born in 1747, so 10 years after Etienne - he cannot be the "older brother condemned in effigy" from the Bulletin 1907.
 
-[→ Baptism document 1740](dokumente/taufe-pierre-1740.md)
+[→ Baptism document 1747](dokumente/taufe-pierre-1740.md)
 
 #### 👧 Anne Cabos (~1742-?)
 - **Birth:** ca. 1742 (calculated from the age given as "about 29 years" in the marriage entry)
@@ -153,8 +154,8 @@ graph TD
 - **Husband:** Pierre Lacombe (ca. 1736), son of Antoine Lacombe of Caussade
 - **Special Note:** The marriage required an episcopal **dispensation for consanguinity in the third degree** - the Cabos and Lacombe families were therefore related
 
-!!! info "Key document for the father"
-    Anne's marriage entry describes Laurens Cabos as **"feu" (deceased)** - the only known evidence bracketing the father's death (between 1760 and 1771).
+!!! info "Key document for the parents"
+    Anne's marriage entry describes Laurens Cabos and probably also Marie Rey as **"feus" (deceased)** - the only known evidence bracketing the father's death (between 1760 and 1771).
 
 [→ Marriage document 1771](dokumente/hochzeit-anne-1771.md)
 
@@ -222,7 +223,7 @@ graph TD
 - **Age at Death:** 5 1/4 years
 - **Residence at Death:** Vissersdijk (fancy goods store)
 
-[→ To document](dokumente/begraebnisse-rotterdam.md#begrabnis-marie-christine-1784)
+[→ To document](dokumente/begraebnisse-rotterdam.md#burial-of-marie-christine-1784)
 
 ---
 
@@ -234,7 +235,7 @@ graph TD
 - **Death:** September 12, 1782
 - **Age at Death:** just under 2 years
 
-[→ Baptism](dokumente/taufen-rotterdam.md#taufe-justine-1780) | [→ Burial](dokumente/begraebnisse-rotterdam.md#begrabnis-justine-1782)
+[→ Baptism](dokumente/taufen-rotterdam.md#baptism-of-justine-1780) | [→ Burial](dokumente/begraebnisse-rotterdam.md#burial-of-justine-1782)
 
 ##### 👦 Etienne (1783-1852)
 - **Birth:** April 19, 1783 on a journey from Le Havre to Rotterdam
@@ -242,7 +243,7 @@ graph TD
 - **Death:** May 17, 1852 in Anklam
 - **Special Note:** Named after the father, extraordinary place of birth
 
-[→ To document](dokumente/taufen-rotterdam.md#taufe-etienne-1783)
+[→ To document](dokumente/taufen-rotterdam.md#baptism-of-etienne-1783)
 
 ##### 👧 Anne Elisabeth (1785-1866)
 - **Birth:** September 12, 1785
@@ -253,7 +254,7 @@ graph TD
 - **Burial:** December 24, 1866
 - **Special Note:** Last child born in Rotterdam, only child with complete documentation
 
-[→ Baptism Rotterdam](dokumente/taufen-rotterdam.md#taufe-elisabeth-1785) | [→ Marriage & Death](dokumente/hochzeit-elisabeth-1807.md)
+[→ Baptism Rotterdam](dokumente/taufen-rotterdam.md#baptism-of-elisabeth-1785) | [→ Marriage & Death](dokumente/hochzeit-elisabeth-1807.md)
 
 ---
 

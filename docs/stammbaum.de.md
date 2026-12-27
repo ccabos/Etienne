@@ -8,13 +8,13 @@ Diese Seite zeigt die genealogischen Verbindungen der Familie Cabos über drei G
 
 ```mermaid
 graph TD
-    A["👨 Laurens Cabos<br/>Kaufmann<br/>Caussade"] --> H1["💒 Hochzeit<br/>14. Juli 1729<br/>Caussade"]
-    B["👩 Marie Rey<br/>Caussade"] --> H1
+    A["👨 Laurens Cabos<br/>Kaufmann<br/>Caussade"] --> H1["💒 Hochzeit<br/>14. Juli 1729<br/>Réalville"]
+    B["👩 Marie Rey<br/>Réalville"] --> H1
 
     H1 --> S0["👤 ??? Cabos<br/>vor 1737-?<br/>älterer Bruder?"]
     H1 --> C["👤 Etienne Cabos<br/>1737-1808<br/>⭐ Caussade 🪦 Berlin"]
-    H1 --> S1["👦 Jean Cabos<br/>~1730-1796<br/>⭐🪦 Caussade"]
-    H1 --> S2["👦 Pierre Cabos<br/>1740-?<br/>⭐ Caussade"]
+    H1 --> S1["👦 Jean Cabos<br/>~1730 - vor Dez. 1797<br/>⭐🪦 Caussade"]
+    H1 --> S2["👦 Pierre Cabos<br/>1747-?<br/>⭐ Caussade"]
     H1 --> S3["👧 Anne Cabos<br/>~1742-?<br/>⭐ Caussade"]
 
     S3 --> H4["💒 Hochzeit<br/>2. Okt. 1771<br/>Réalville"]
@@ -80,16 +80,17 @@ graph TD
 #### 👨 Laurens Cabos
 - **Beruf:** Kaufmann
 - **Wohnort:** Caussade, Frankreich (Quercy)
-- **Hochzeit:** 14. Juli 1729 mit Marie Rey
-- **Tod:** zwischen Februar 1760 und Oktober 1771 (im [Heiratseintrag der Tochter Anne 1771](dokumente/hochzeit-anne-1771.md) als "feu"/verstorben bezeichnet)
+- **Hochzeit:** 14. Juli 1729 in Réalville mit Marie Rey
+- **Tod:** zwischen Februar 1760 und Oktober 1771 (im [Heiratseintrag der Tochter Anne 1771](dokumente/hochzeit-anne-1771.md) als verstorben bezeichnet)
 - **Religion:** Protestantisch (Hugenotte), katholisch getraut
 - **Sozialstand:** Angesehenes Bürgertum
 
 [→ Hochzeitsdokument 1729](dokumente/hochzeit-laurens-1729.md)
 
 #### 👩 Marie Rey
-- **Herkunft:** Caussade, Frankreich
-- **Hochzeit:** 14. Juli 1729
+- **Herkunft:** Réalville bei Caussade, Frankreich
+- **Hochzeit:** 14. Juli 1729 in Réalville
+- **Tod:** vermutlich vor Oktober 1771
 - **Religion:** Protestantisch (Hugenottin)
 
 ---
@@ -99,7 +100,7 @@ graph TD
 #### 👤 ??? Cabos (vor 1737 - ?)
 - **Geburt:** vor 1737 (vermutlich)
 - **Status:** Unbestätigt
-- **Hinweis:** Das [Bulletin 1907](dokumente/bulletin-1907.md) berichtet, Etiennes "älterer Bruder" sei in Caussade **in effigie hingerichtet** worden - also in Abwesenheit verurteilt, weil er **geflohen** war. Weder Jean noch Pierre können dieser Bruder sein. Wenn die Behauptung stimmt, muss es einen weiteren, älteren Bruder gegeben haben, der die Flucht vermutlich überlebte.
+- **Hinweis:** Das [Bulletin 1907](dokumente/bulletin-1907.md) berichtet, Etiennes "älterer Bruder" sei in Caussade **in effigie hingerichtet** worden - also in Abwesenheit verurteilt, weil er **geflohen** war. Pierre scheidet aus, Jean war es wahrscheinlich nicht. Wenn die Behauptung stimmt, gab es am ehesten einen weiteren, älteren Bruder, der die Flucht vermutlich überlebte.
 
 !!! warning "Forschungsbedarf"
     Die Existenz dieses Bruders ist nicht durch Primärquellen belegt.
@@ -124,28 +125,28 @@ graph TD
 
 [→ Taufurkunde 1737](dokumente/taufe-etienne-1737.md) | [→ Sterbeurkunde 1808](dokumente/sterbeurkunde-1808.md)
 
-#### 👦 Jean Cabos (~1730-1796)
+#### 👦 Jean Cabos (~1730 - vor Dezember 1797)
 - **Geburt:** ca. 1730 (geschätzt)
-- **Tod:** 4. November 1796 in Caussade
+- **Tod:** vor dem 19. Dezember 1797, da war seine Frau Witwe (genannt wird der 4. November 1796, ohne Beleg)
 - **Hochzeit:** 3./8. Februar 1760 mit Jeanne Fournier
 - **Religion:** Protestantisch (Trauung "au Désert" durch Pastor Lafond)
-- **Besonderheit:** Blieb in Caussade, starb dort friedlich während der Französischen Revolution
+- **Beruf:** Kaufmann, vermutlich noch 1795 in Caussade
 
-!!! success "Nicht der verurteilte Bruder"
-    Die Sterbeurkunde von 1796 beweist, dass Jean unbehelligt in Caussade blieb und dort starb - er war nicht der geflohene, in effigie verurteilte Bruder aus dem Bulletin 1907.
+!!! info "Wahrscheinlich nicht der verurteilte Bruder"
+    Im Mai 1795 wird in Caussade ein Kaufmann Cabos genannt, vermutlich Jean. Dann hätte er offen in der Stadt gelebt und wäre nicht der geflohene Bruder aus dem Bulletin 1907. Bewiesen ist das nicht.
 
 [→ Hochzeitsdokument 1760](dokumente/hochzeit-jean-1760.md)
 
-#### 👦 Pierre Cabos (1740-?)
-- **Geburt:** 1. November 1740 in Caussade
-- **Taufe:** 1. November 1740
+#### 👦 Pierre Cabos (1747-?)
+- **Geburt:** 1. November 1747 in Caussade
+- **Taufe:** 1. November 1747, Pate war Pierre Delpech auf Grenada
 - **Eltern:** Laurens Cabos und Marie Rey
-- **Besonderheit:** Jüngerer Bruder von Etienne (3 Jahre jünger)
+- **Besonderheit:** Jüngerer Bruder von Etienne (10 Jahre jünger)
 
 !!! info "Nicht der ältere Bruder"
-    Pierre wurde 1740 geboren, also 3 Jahre nach Etienne - er kann nicht der "ältere, in effigie verurteilte Bruder" aus dem Bulletin 1907 sein.
+    Pierre wurde 1747 geboren, also 10 Jahre nach Etienne - er kann nicht der "ältere, in effigie verurteilte Bruder" aus dem Bulletin 1907 sein.
 
-[→ Taufdokument 1740](dokumente/taufe-pierre-1740.md)
+[→ Taufdokument 1747](dokumente/taufe-pierre-1740.md)
 
 #### 👧 Anne Cabos (~1742-?)
 - **Geburt:** ca. 1742 (errechnet aus der Altersangabe "etwa 29 Jahre" im Heiratseintrag)
@@ -153,8 +154,8 @@ graph TD
 - **Ehemann:** Pierre Lacombe (ca. 1736), Sohn von Antoine Lacombe aus Caussade
 - **Besonderheit:** Für die Ehe war eine bischöfliche **Dispens wegen Blutsverwandtschaft im dritten Grad** nötig - die Familien Cabos und Lacombe waren also verwandt
 
-!!! info "Schlüsseldokument für den Vater"
-    Annes Heiratseintrag bezeichnet Laurens Cabos als **"feu" (verstorben)** - der einzige bekannte Beleg, der den Tod des Vaters eingrenzt (zwischen 1760 und 1771).
+!!! info "Schlüsseldokument für die Eltern"
+    Annes Heiratseintrag bezeichnet Laurens Cabos und wohl auch Marie Rey als **"feus" (verstorben)** - der einzige bekannte Beleg, der den Tod des Vaters eingrenzt (zwischen 1760 und 1771).
 
 [→ Heiratsdokument 1771](dokumente/hochzeit-anne-1771.md)
 

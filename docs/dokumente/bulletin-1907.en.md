@@ -69,7 +69,7 @@ This passage casts a completely new light on Etienne Cabos:
 | Claim | Assessment | Note |
 |------------|-----------|-----------|
 | **"Deserter"** | ⚠️ Unclear | Was Etienne a deserter from the French army? Or does this refer to his leaving Prussia? |
-| **Brother "effigié"** | 🔄 Re-read | The brother was executed **in effigy**, i.e. **condemned in absentia - he had fled and may have lived on**. Neither **[Jean](hochzeit-jean-1760.md)** (†1796 in Caussade) nor **[Pierre](taufe-pierre-1740.md)** (1740, younger than Etienne) fit as the convict; another, **older brother** remains likely - but what is sought now is not a dead man but a **fugitive** |
+| **Brother "effigié"** | 🔄 Re-read | The brother was executed **in effigy**, i.e. **condemned in absentia - he had fled and may have lived on**. **[Pierre](taufe-pierre-1740.md)** (born 1747, ten years younger than Etienne) is ruled out, and **[Jean](hochzeit-jean-1760.md)** was probably living openly in Caussade in 1795; another, **older brother** remains likely - but what is sought now is not a dead man but a **fugitive** |
 | **1792 driven from Holland** | ✅ Confirmed | Matches the maintenance contract from April 1792, but "French occupation forces" is anachronistic - the French only came in 1795 |
 | **Lost belongings** | ⚠️ Possible | Matches the family's financial distress |
 | **Barber, dentist, perfumer** | ✅ Partially confirmed | The activity as a dentist is documented in the Hallische Anzeigen |
@@ -166,7 +166,7 @@ This document is one of the few external sources that mention Etienne Cabos by n
 - Experienced the hardships of the Prussian army
 - Despite all adversities, founded and maintained a family
 
-The discovery of the brothers **[Jean Cabos](hochzeit-jean-1760.md)** (†1796 Caussade) and **[Pierre Cabos](taufe-pierre-1740.md)** (b. 1740, younger than Etienne) shows that neither of them was the "older brother" condemned in effigy. If the claim in the Bulletin is correct, there must have been another, **older brother** born before 1737 - and since he was executed "only" in effigy, **he probably survived his flight**. What is sought is therefore not his grave but his trail: a condemnation par contumace in the records of the Parlement de Toulouse and a sign of life somewhere in the Huguenot Refuge.
+Of the two known brothers, **[Pierre Cabos](taufe-pierre-1740.md)** is ruled out, since he was not born until 1747. It was probably not **[Jean Cabos](hochzeit-jean-1760.md)** either: a merchant Cabos, presumably he, was living openly in Caussade in 1795. If the claim in the Bulletin is correct, there was most likely another, **older brother** born before 1737 - and since he was executed "only" in effigy, **he probably survived his flight**. What is sought is therefore not his grave but his trail: a condemnation par contumace in the records of the Parlement de Toulouse and a sign of life somewhere in the Huguenot Refuge.
 
 !!! tip "Who was it really? Three hypotheses and concrete avenues for research"
     Whether it was an unknown older brother, **Etienne himself** (as a deserter from the French army), or the younger brother Pierre is weighed in detail on the **[Research Outlook](forschungsausblick.md)** page - together with the exact databases, archives and search terms with which the question can be pursued further.

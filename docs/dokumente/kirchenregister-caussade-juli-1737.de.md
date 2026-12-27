@@ -2,89 +2,93 @@
 
 ![Kirchenregister-Seite Juli 1737](../images/taufe-etienne-1737.jpg){ loading=lazy }
 
-Diese Seite aus dem Kirchenregister von Caussade dokumentiert das alltägliche Leben in einer französischen Kleinstadt im Sommer 1737. Sie enthält acht Einträge: drei Taufen, zwei Beerdigungen und den Beginn eines Heiratseintrags.
+Diese Seite aus dem Kirchenregister von Caussade dokumentiert das alltägliche Leben in einer französischen Kleinstadt im Sommer 1737. Sie enthält acht Einträge: fünf Taufen, zwei Beerdigungen und den Beginn eines Heiratseintrags.
+
+!!! note "Neu gelesen im Dezember 2026"
+    Beim zweiten, vollständigen Lesen der Seite wurden mehrere Namen und Berufe berichtigt. Der vollständige französische Wortlaut liegt in der Forschungssammlung auf GitHub.
 
 ---
 
-## Vollständige Transkription aller Einträge
+## Alle Einträge
 
-### 1. Beerdigung – Guillaume Messip (27. Juni 1737)
+### 1. Beerdigung – Guillaume Massip (27. Juni 1737)
 
-**Guillaume Messip**, Sohn von Jean Messip (Winzer) und Marie Aymard (verheiratet), etwa 15 Monate alt, gestorben am 27. Juni 1737, beerdigt am Folgetag auf dem Friedhof.
+**Guillaume Massip**, Sohn des Fuhrmanns („voiturier") Jean Massip und der Marie Aymard, etwa 15 Monate alt, gestorben am 27. Juni 1737, beerdigt am Folgetag auf dem Friedhof der Pfarrei.
 
-Anwesend: Jean Messip (Vater) und Pierre Messip (Onkel).
+Anwesend: Jean Massip (Vater) und Pierre Massip (Onkel).
 
 !!! note "Anmerkung"
-    „Non signés pour ne savoir" – nicht unterschrieben, weil sie nicht schreiben können.
+    „Non signés pour ne sçavoir" – nicht unterschrieben, weil sie nicht schreiben können.
 
-Unterschrift: Lacroix vic.
+Unterschrift: Lacroix, Vikar.
 
 ---
 
-### 2. Taufe – Jean Perry (Datum teilweise unleserlich)
+### 2. Taufe – Jean Perry (30. Juni 1737)
 
-**Jean Perry**, Sohn von Antoine Perry (Holzschuhmacher/„faiseur de sabots") und Catherine [Name teilweise unleserlich], verheiratet.
+**Jean Perry**, Sohn des Holzschuhmachers („faiseur de sabots") Antoine Perry und der Catherine Blau aus dem Dorf Grifolet, geboren und getauft am 30. Juni 1737.
 
-Der Eintrag nennt Geburt und Taufe „am selben Tag"; das genaue Datum sowie einzelne Orts- und Patenangaben sind auf dem Scan teilweise unleserlich.
+- **Pate:** Jean Queilles aus der Pfarrei Saint-Cirq
+- **Patin:** Catherine Pouselgues
 
 !!! note "Anmerkung"
-    „Non signés pour ne savoir" – nicht unterschrieben, weil sie nicht schreiben können.
+    „Non signés pour ne sçavoir" – nicht unterschrieben, weil sie nicht schreiben können.
 
-Unterschrift: Lacroix vic.
+Unterschrift: Lacroix, Vikar.
 
 ---
 
 ### 3. Beerdigung – Jacques Moysset (1. Juli 1737)
 
-**Jacques Moysset**, Sohn von Jacques Moysset (Schulmeister/„maître d'école") und [Vorname der Mutter unleserlich], verheiratet, etwa 3 Monate alt, gestorben am 1. Juli 1737, beerdigt am Folgetag.
+**Jacques Moysset**, Sohn des Schulmeisters („maître d'écoles") Jacques Moysset und der Marie Ailet, etwa 3 Monate alt, gestorben am 1. Juli 1737, beerdigt am Folgetag.
 
-Anwesend: der Vater und Jean [Nachname unleserlich].
+Anwesend: der Vater und Jean Delteil.
 
 !!! note "Anmerkung"
-    „Qui n'a signé pour ne savoir" – hat nicht unterschrieben, weil er nicht schreiben kann.
+    „Qui n'a signé pour ne sçavoir" – hat nicht unterschrieben, weil er nicht schreiben kann. Das steht in der Einzahl und bezieht sich auf Jean Delteil, nicht auf den Schulmeister.
 
-Unterschrift: Lacroix vic.
+Unterschrift: Lacroix, Vikar.
 
 ---
 
-### 4. Taufe – Jeanne Simon (2. Juli 1737)
+### 4. Taufe – Jeanne Linon (2. Juli 1737)
 
-**Jeanne Simon**, Tochter von Gérard Simon und Antoinette Guilley (verheiratet), geboren am 2. Juli 1737, getauft am 7. Juli.
+**Jeanne Linon**, Tochter von Geraud Linon und Antoinette Queilles, geboren am 2. Juli 1737, getauft am 7. Juli.
 
-- **Pate:** Sieur Jean Clément (Zusatzangaben zur Herkunft/Qualität sind schwer zu entziffern)
-- **Patin:** Jeanne [Nachname unleserlich], „de la pte ville" (aus der genannten Stadt)
+- **Pate:** Sieur Jean Clement aus Versailles, zu dieser Zeit Haushofmeister des Herrn de Lolmie auf Colombié
+- **Patin:** Jeanne Rousset aus Caussade
 
-Unterschriften: Clément und Lacroix vic.
+Unterschriften: Clement, Jeanne de Rousset und Feyt, Pfarrer.
 
 ---
 
-### 5. Taufe – Jeanne [Nachname unsicher, etwa „Ethi(…)quel" oder ähnlich] (5. Juli 1737)
+### 5. Taufe – Jeanne Miquel (5. Juli 1737)
 
-**Jeanne …**, Tochter von Joseph Michel (Wollkämmerer/„peigneur de laine") und Françoise Andrieu (verheiratet), geboren am 5. Juli 1737.
+**Jeanne Miquel**, Tochter des Wollkämmers („peigneur de laine") Pons Miquel und der Françoise Andrieu, geboren am 5. Juli 1737.
 
-Sie wurde zu Hause notgetauft („ondoyée à la maison") durch Élisabeth Cayrou, Hebamme, am selben Tag; die Taufzeremonien wurden am 7. Juli nachgeholt („les cérémonies du baptême sont suppléées").
+Sie wurde am selben Tag zu Hause von der Hebamme Elizabeth Cayrou notgetauft („ondoyée à la maison"). Die Taufzeremonien wurden am 7. Juli nachgeholt.
 
-- **Pate:** Antoine Cavalier (Unterschrift „Cavalier")
-- **Patin:** Jeanne Quilles
+- **Pate:** Antoine Cavalié, Schlosser
+- **Patin:** Jeanne Queilles
 
 !!! note "Anmerkung"
-    „Qui n'a signé pour ne savoir" – hat nicht unterschrieben, weil sie nicht schreiben kann.
+    „Qui n'a signé pour ne sçavoir" – hat nicht unterschrieben, weil sie nicht schreiben kann. Gemeint ist die Patin.
 
-Unterschrift: Lacroix vic.
+Unterschriften: Lacroix, Vikar, und Cavalié.
 
-!!! info "Notbaptismus"
+!!! info "Nottaufe"
     Bei gesundheitlich gefährdeten Neugeborenen wurde die Nottaufe zu Hause durch eine Hebamme vollzogen, um das Seelenheil des Kindes zu sichern. Die kirchlichen Zeremonien wurden später nachgeholt.
 
 ---
 
 ### 6. Taufe – Etienne Cabos (9. Juli 1737)
 
-**Etienne Cabos**, Sohn von Laurens Cabos (Kaufmann/„marchand") und Demoiselle Marie [Rey] (verheiratet), geboren am 9. Juli 1737, getauft am Folgetag.
+**Etienne Cabos**, Sohn des Kaufmanns („marchand") Laurens Cabos und der Demoiselle Marie Rey, geboren am 9. Juli 1737, getauft am Folgetag.
 
-- **Pate:** Sieur [Etienne Prunet], „maître chirurgien" (Meisterchirurg) – Name/Details teilweise unleserlich
-- **Patin:** Demoiselle Claire [St. Genies]
+- **Pate:** Sieur Etienne Prunes, „maître chirurgien" (Meister-Wundarzt)
+- **Patin:** Demoiselle Claire Saint-Geniès
 
-Mehrere Unterschriften sind am unteren Rand des Eintrags zu erkennen, darunter eine große Unterschrift „… Cabos" sowie Lacroix vic.
+Unterschriften: Lacroix, Vikar, Claire Sainct Genies, Prunes und Cabos.
 
 !!! success "Bedeutung"
     Dies ist der Taufeintrag von **Etienne Cabos**, dem Protagonisten dieser Familiengeschichte. [→ Detailseite zur Taufe Etienne Cabos](taufe-etienne-1737.md)
@@ -93,82 +97,58 @@ Mehrere Unterschriften sind am unteren Rand des Eintrags zu erkennen, darunter e
 
 ### 7. Taufe – Guillaume Henry Bernadou (10. Juli 1737)
 
-**Guillaume Henry Bernadou**, Sohn von Pierre Bernadou und Marie Audoy (verheiratet), geboren am 10. Juli 1737, getauft am 12. Juli.
+**Guillaume Henry Bernadou**, Sohn des Müllers Pierre Bernadou und der Marie Audouy, geboren am 10. Juli 1737, getauft am 12. Juli.
 
-- **Pate:** Noble Guillaume Henry [Qualität/Herkunft teilweise unleserlich]
-- **Patin:** Demoiselle Marguerite de Laurence (Name mit Unsicherheit gelesen)
+- **Pate:** der Edelmann Guillaume Henry Durieu, Herr von Ségadènes
+- **Patin:** Demoiselle Marguerite de Lanause
 
-Unterschriften: Lacroix vic. und eine Unterschrift, die wie „Molinie" oder „Molinié" aussieht.
+Beide kamen nicht selbst. Der Sieur Guillaume Molinié und Françoise Berbié hielten das Kind über das Taufbecken; Françoise konnte nicht unterschreiben.
+
+Unterschriften: Lacroix, Vikar, und G. Molinié.
 
 ---
 
 ### 8. Beginn eines Heiratseintrags (17. Juli 1737)
 
-Eine Zeile beginnt:
+> „Le dixseptieme juillet mille sept cens trente sept apres la publication des bans de mariage duement faite ne s'etant decouvert aucun empechement ni autre opposition…"
 
-> „Le dixseptième juillet mil sept cent trente sept, après la publication des bans de mariage dûment faite, ne s'étant découvert aucun empêchement ni autre opposition…"
+*Am 17. Juli 1737, nachdem das Aufgebot ordnungsgemäß verkündet worden war und sich weder ein Hindernis noch ein Einspruch ergeben hatte…*
 
-*Am siebzehnten Juli 1737, nach ordnungsgemäßer Verkündigung der Heiratsaufgebote, nachdem sich kein Hindernis oder anderer Einspruch ergeben hat…*
-
-Der Eintrag bricht hier ab bzw. geht auf der nächsten Seite weiter.
+Der Eintrag geht auf der nächsten Seite weiter, die uns nicht vorliegt.
 
 ---
 
-## Historischer Kontext: Analphabetismus im 18. Jahrhundert
+## Historischer Kontext: Wer konnte schreiben?
 
-### „Pour ne savoir" – weil sie nicht schreiben können
+### „Pour ne sçavoir" – weil sie es nicht können
 
-Auffällig an dieser Kirchenregister-Seite ist die **wiederholte Formulierung „non signés pour ne savoir"** bzw. „qui n'a signé pour ne savoir" bei mehreren Einträgen. Dies bedeutet wörtlich: **„nicht unterschrieben, weil sie nicht wissen (zu schreiben)"**.
+Fünf der acht Einträge enthalten eine Formel wie **„non signés pour ne sçavoir"**: nicht unterschrieben, weil sie es nicht können. Der Pfarrer hielt damit fest, warum eine Unterschrift fehlt. So lässt sich zählen, wer schreiben konnte.
 
-Diese Standardformel dokumentiert den **weit verbreiteten Analphabetismus** im ländlichen Frankreich des 18. Jahrhunderts.
+| Konnte unterschreiben | Konnte nicht unterschreiben |
+|-----------------------|-----------------------------|
+| Laurens Cabos, Kaufmann | Jean Massip, Fuhrmann |
+| Etienne Prunes, Wundarzt | Pierre Massip, Onkel des toten Kindes |
+| Claire Saint-Geniès, Demoiselle | Jean Queilles aus Saint-Cirq |
+| Jean Clement, Haushofmeister | Catherine Pouselgues |
+| Jeanne Rousset | Jean Delteil |
+| Antoine Cavalié, Schlosser | Jeanne Queilles |
+| Guillaume Molinié, Sieur | Françoise Berbié |
 
-### Wer konnte schreiben?
-
-Die Einträge zeigen deutliche soziale Unterschiede:
-
-| Sozialer Stand | Beispiel | Unterschrift? |
-|----------------|----------|---------------|
-| **Handwerker/Bauern** | Jean Messip (Winzer), Antoine Perry (Holzschuhmacher) | ❌ Nein – „pour ne savoir" |
-| **Kleine Handwerker** | Joseph Michel (Wollkämmerer) | ❌ Die Patin konnte nicht schreiben |
-| **Gebildete Berufe** | Jacques Moysset (Schulmeister!) | ❌ Konnte selbst nicht unterschreiben |
-| **Bürgerliche Elite** | Laurens Cabos (Kaufmann) | ✅ Ja – große Unterschrift |
-| **Mediziner/Akademiker** | Etienne Prunet (Chirurg), Jean Clément | ✅ Ja |
-| **Adel/Damen** | Claire St. Genies, Marguerite de Laurence | ✅ Ja |
-
-### Besonders bemerkenswert: Der Schulmeister
-
-Ein tragisches Detail: **Jacques Moysset**, der Vater des verstorbenen Kindes in Eintrag 3, wird als **„maître d'école"** (Schulmeister) bezeichnet – und doch heißt es bei der Beerdigung seines Sohnes, er habe **„nicht unterschrieben, weil er nicht schreiben kann"**.
-
-Dies zeigt:
-
-- „Schulmeister" bedeutete im 18. Jahrhundert nicht zwingend akademische Bildung
-- Auch elementare Dorfschullehrer konnten selbst Analphabet sein
-- Sie brachten Kindern eher praktische Kenntnisse und Katechismus bei als Lesen/Schreiben
-- Schreiben war ein Privileg der gebildeten und wohlhabenden Schichten
+Sieben konnten es, sieben nicht. Die Grenze verlief nicht nur zwischen Arm und Reich, denn auch ein Schlosser unterschrieb. Eine einzelne Seite ist aber keine Statistik für die ganze Stadt.
 
 ### Die Rolle der Hebamme
 
-In Eintrag 5 taucht **Élisabeth Cayrou, sage-femme** (Hebamme) auf. Sie vollzieht die Nottaufe – eine wichtige religiöse Handlung. Hebammen hatten eine **Sonderstellung**: Sie mussten von der Kirche zugelassen werden und schwören, im Notfall taufen zu können. Oft gehörten sie zu den wenigen Frauen mit medizinischem und religiösem Grundwissen.
+In Eintrag 5 taucht **Elizabeth Cayrou, sage-femme** (Hebamme) auf. Sie vollzieht die Nottaufe – eine wichtige religiöse Handlung. Hebammen hatten eine **Sonderstellung**: Sie mussten von der Kirche zugelassen werden und schwören, im Notfall taufen zu können. Oft gehörten sie zu den wenigen Frauen mit medizinischem und religiösem Grundwissen.
 
-### Die Cabos-Familie: Eine Ausnahme
+### Die Familie Cabos
 
-Der Taufeintrag von **Etienne Cabos** (Eintrag 6) zeigt einen deutlichen Kontrast:
+Bei der Taufe von **Etienne Cabos** (Eintrag 6) unterschreiben alle, die dabei waren:
 
-- **Große, selbstbewusste Unterschrift** von Laurens Cabos (Vater)
-- Pate ist ein **Meisterchirurg** (Etienne Prunet)
-- Patin ist eine **Dame** (Claire St. Genies)
-- Mutter wird als **„Demoiselle"** (Fräulein/Dame) bezeichnet – ein Ehrentitel
+- der Vater **Laurens Cabos**, mit großer Unterschrift
+- der Pate **Etienne Prunes**, ein Meister-Wundarzt
+- die Patin **Claire Saint-Geniès**
 
-Die Familie Cabos gehörte zur **gebildeten, schreibkundigen Bürgerschicht** – eine Minderheit in Caussade. Diese soziale Stellung und die Nähe zu medizinischen Berufskreisen (der Pate war Meisterchirurg) könnten erklären, warum Etienne sich Jahrzehnte später in Berlin als **Zahnarzt ("Dentiste")** etablieren konnte.
-
-### Statistik der Seite
-
-Von den 8 Einträgen auf dieser Seite:
-
-- **5 Einträge** enthalten die Formel „pour ne savoir" (nicht schreibkundig)
-- **3 Einträge** zeigen Unterschriften gebildeter Personen (Kaufmann, Chirurgen, Adlige)
-
-Dies spiegelt die Realität wider: **Schätzungsweise 70-80% der ländlichen Bevölkerung Frankreichs** konnten im 18. Jahrhundert weder lesen noch schreiben.
+Die Mutter wird als **„Demoiselle"** bezeichnet – ein Ehrentitel. Die Familie gehörte also zur **schreibkundigen Bürgerschicht** von Caussade. Die Nähe zu medizinischen Berufskreisen könnte miterklären, warum Etienne sich Jahrzehnte später in Berlin als **Zahnarzt ("Dentiste")** etablieren konnte.
 
 ---
 
@@ -176,12 +156,12 @@ Dies spiegelt die Realität wider: **Schätzungsweise 70-80% der ländlichen Bev
 
 Diese Kirchenregister-Seite dokumentiert nicht nur die Geburt von **Etienne Cabos**, sondern gibt Einblick in:
 
-1. **Das soziale Gefüge** von Caussade im Jahr 1737
+1. **Das soziale Gefüge** von Caussade im Jahr 1737, vom Holzschuhmacher bis zum Edelmann
 2. **Die hohe Kindersterblichkeit** (2 Kinderbestattungen in einer Woche)
-3. **Die Bildungsprivilegien** der Familie Cabos
+3. **Die Bildung** der Familie Cabos
 4. **Den Alltag einer französischen Kleinstadt** vor der Revolution
 
-Die Tatsache, dass Laurens Cabos schreiben konnte und ein **Meisterchirurg** die Patenschaft für seinen Sohn übernahm, zeigt die gesellschaftliche Position der Familie - ein Umfeld, das Etiennes spätere Laufbahn als **Zahnarzt** in Berlin plausibel macht. (In Preußen diente er zunächst als einfacher Soldat.)
+Wie das Leben in der Stadt insgesamt aussah, erzählt das Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
 
 ---
 
@@ -189,12 +169,11 @@ Die Tatsache, dass Laurens Cabos schreiben konnte und ein **Meisterchirurg** die
 
 | Feld | Wert |
 |------|------|
-| **Dokumenttyp** | Kirchenregister-Seite (Taufen, Beerdigungen, Heirat) |
+| **Dokumenttyp** | Kirchenregister-Seite |
 | **Zeitraum** | 27. Juni – 17. Juli 1737 |
 | **Ort** | Caussade, Tarn-et-Garonne, Frankreich |
-| **Pfarrer** | Lacroix (Vikar/„vic.") |
+| **Geistliche** | Lacroix (Vikar), Feyt (Pfarrer, Eintrag 4) |
 | **Sprache** | Französisch |
-| **Erhaltungszustand** | Gut lesbar, einige Namen/Details unleserlich |
 
 ---
 

@@ -38,11 +38,11 @@ This page provides an overview of all historical original documents that chronic
 
     [→ Details](taufe-etienne-1737.md)
 
--   **Baptism Pierre 1740**
+-   **Baptism Pierre 1747**
 
     ---
 
-    ![Baptism Pierre 1740](../images/1740-11-01-Geburt%20Pierre.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+    ![Baptism Pierre 1747](../images/1740-11-01-Geburt%20Pierre.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
 
     Baptismal record of younger brother Pierre
 
@@ -52,9 +52,9 @@ This page provides an overview of all historical original documents that chronic
 
     ---
 
-    ![Wedding Jean 1760](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+    ![Death register 1797](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
 
-    Brother Jean marries Jeanne Fournier
+    Brother Jean marries Jeanne Fournier. The picture shows the death register of 1797 with the widow's death
 
     [→ Details](hochzeit-jean-1760.md)
 

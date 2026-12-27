@@ -122,7 +122,7 @@ He may have been the same man, having saved himself by going to the Caribbean. S
 
 Thomas Thuet visited his uncle in Berlin in 1766 and returned to Caussade in December. Since Jean's wedding in 1760 the Cabos family had been related by marriage to an Antoine Thuet, probably of the same family. So Etienne may have heard at first hand how to get to Stettin and Berlin.
 
-Around 1770 there was less to keep him in Caussade than before. One brother had died in the Caribbean, both parents were dead, and his sister married in Réalville in October 1771. In July 1772 Etienne stood at the altar in Stettin.
+Around 1770 there was less to keep him in Caussade than before. One brother had died in the Caribbean, his father was dead and his mother probably too, and his sister married in Réalville in October 1771. In July 1772 Etienne stood at the altar in Stettin.
 
 !!! warning "Evidence and conjecture"
     The places, the dates and the trade routes are documented. That the merchants brought Etienne to Stettin is conjecture. The authors of 1908 hint at "less honourable motives" for his departure but do not name any.
@@ -145,7 +145,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1763 | Protestants keep their own registers | |
 | 1766 | Thomas Thuet back from Berlin | |
 | 1769 | | A brother dies in Cap-Français |
-| 1771 | | Anne marries, both parents are dead |
+| 1771 | | Anne marries; her father is dead, her mother probably too |
 | 1772 | | Etienne marries in Stettin |
 | 1787 | The Edict of Tolerance ends the ban | |
 | 1795 | Supporters of the Terror disarmed | Among them a merchant Cabos, perhaps Jean |
@@ -157,13 +157,10 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 - **Parish registers:** Réalville 1729 and 1771, Caussade 1737, 1747 and 1797
 - **Firmin Galabert and Louis Boscus:** *La Ville de Caussade*, Montauban 1908, especially pp. 166, 182-187, 227-268 and 323 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **The priest Feyt's enquiry to the Sorbonne**, 1728, edited by J. Donat
-- **Philippe Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019 (population, investments in Saint-Domingue)
+- **Catherine Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019 (population, investments in Saint-Domingue)
 - **Bulletin archéologique**, 1907: see [separate page](dokumente/bulletin-1907.md)
 
 All transcriptions, translations and references are in the [research collection on GitHub](https://github.com/ccabos/etienne/tree/main/forschung) (in German).
-
-!!! info "Differences from other pages of this book"
-    Reading the registers in full has changed some details. Pierre was baptised on 1 November 1747, not 1740. The parents married in Réalville, not in Caussade. Etienne's godfather was probably called Prunes rather than Prunet. This chapter uses the new readings.
 
 ---
 

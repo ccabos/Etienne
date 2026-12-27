@@ -7,6 +7,7 @@ import io
 import sys
 import logging
 import markdown
+from urllib.parse import quote, unquote
 from fpdf import FPDF
 from PIL import Image as PILImage
 
@@ -37,7 +38,7 @@ NAV = [
     ("Hochzeit Laurens Cabos 1729", "dokumente/hochzeit-laurens-1729.de.md"),
     ("Taufe Etienne 1737", "dokumente/taufe-etienne-1737.de.md"),
     ("Kirchenregister Caussade Juli 1737", "dokumente/kirchenregister-caussade-juli-1737.de.md"),
-    ("Taufe Pierre 1740", "dokumente/taufe-pierre-1740.de.md"),
+    ("Taufe Pierre 1747", "dokumente/taufe-pierre-1740.de.md"),
     ("Hochzeit Jean Cabos 1760", "dokumente/hochzeit-jean-1760.de.md"),
     ("Hochzeit Anne Cabos 1771", "dokumente/hochzeit-anne-1771.de.md"),
     ("Hochzeit Stettin 1772", "dokumente/hochzeit-stettin-1772.de.md"),
@@ -176,15 +177,20 @@ def clean_markdown(text, file_dir):
         path = m.group(2)
         if path.startswith('http'):
             return f'*[Bild: {alt}]*'
-        abs_path = os.path.normpath(os.path.join(file_dir, path))
+        # File names with spaces are written with %20 in the Markdown source
+        abs_path = os.path.normpath(os.path.join(file_dir, unquote(path)))
         if os.path.exists(abs_path):
-            return f'![{alt}]({abs_path})'
+            return f'![{alt}]({quote(abs_path)})'
         return f'*[Bild: {alt}]*'
     text = re.sub(r'!\[([^\]]*)\]\(([^)]+)\)', fix_image_path, text)
 
     # Remove nav links
     text = re.sub(r'\[← [^\]]*\]\([^)]*\)\s*$', '', text, flags=re.MULTILINE)
     text = re.sub(r'^\s*\[→[^\]]*\]\([^)]*\)\s*$', '', text, flags=re.MULTILINE)
+
+    # Lines that hold nothing but several such links
+    nav = r'\[[←→][^\]]*\]\([^)]*\)'
+    text = re.sub(rf'^{nav}(?:\s*\|\s*{nav})+[ \t]*$', '', text, flags=re.MULTILINE)
 
     # Convert internal links to plain text
     text = re.sub(r'\[([^\]]+)\]\([^)]*\.md[^)]*\)', r'\1', text)
@@ -458,7 +464,7 @@ class BookPDF(FPDF):
             # Check for img tag
             img_match = re.search(r'src="([^"]+)"', segment)
             if segment.strip().startswith('<img') and img_match:
-                img_path = img_match.group(1)
+                img_path = unquote(img_match.group(1))
                 alt_match = re.search(r'alt="([^"]*)"', segment)
                 alt_text = alt_match.group(1) if alt_match else ""
                 self.place_image(img_path, alt_text)

@@ -32,11 +32,11 @@ Into this turbulent time, on **July 9, 1737**, in the small town of **Caussade**
 
 Caussade, a picturesque town in white Quercy, had been a Protestant center since 1560 - once in the orbit of Montauban, the capital of the southwestern Reformed. Although the town had surrendered to the troops of Louis XIII in 1621, a quiet Protestant resistance persisted here into the 18th century.
 
-Etienne's father, **Laurens Cabos**, was a merchant and had married **Marie Rey** on July 14, 1729. The wedding was performed in the Catholic church - as the law required - but the ceremony before the Jesuit father Maisonneuve hints at the complicated religious situation of the family. The presence of high-ranking witnesses, including Raymond Rochin, the king's deputy, and Joseph Laens, a surgeon, shows that the Cabos family belonged to the respectable bourgeoisie.
+Etienne's father, **Laurens Cabos**, was a merchant and had married **Marie Rey** from nearby Réalville on July 14, 1729. The wedding took place in her home town, in the Catholic church - as the law required. But the couple had to present a certificate of confession from the Jesuit father Maisonneuve and promise to live and die as Catholics. This hints at the complicated religious situation of the family. The presence of high-ranking witnesses, including Raymond Rochin, substitute of the royal prosecutor, and Joseph Laëns, a surgeon, shows that the Cabos family belonged to the respectable bourgeoisie.
 
-The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was Etienne Prunet, a master surgeon, his godmother Claire St. Genies - both names that point to the educated bourgeoisie of the region.
+The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was Etienne Prunes, a master surgeon, his godmother Claire Saint-Geniès - both names that point to the educated bourgeoisie of the region.
 
-Etienne had at least two brothers and one sister: **Jean Cabos**, who married **Jeanne Fournier** in Caussade on February 3, 1760, and died in Caussade on November 4, 1796, **Pierre Cabos**, who was baptized on November 1, 1740 - three years after Etienne -, and **Anne Cabos** (born ca. 1742), who married **Pierre Lacombe** on October 2, 1771 in Saint-Jean de Réalville near Caussade. Jean's wedding was performed by Protestant pastor Lafond "in the Désert" (underground) - an act of religious resistance at a time when Protestantism was forbidden. Anne's marriage entry of 1771 also reveals an important detail: the father Laurens is recorded there as *"feu"* (deceased) - **he therefore died between 1760 and 1771**.
+Etienne had at least two brothers and one sister: **Jean Cabos**, who married **Jeanne Fournier** in Caussade on February 3, 1760, and died before December 1797, **Pierre Cabos**, who was baptized on November 1, 1747 - ten years after Etienne -, and **Anne Cabos** (born ca. 1742), who married **Pierre Lacombe** on October 2, 1771 in Saint-Jean de Réalville near Caussade. Jean's wedding was performed by Protestant pastor Lafond "in the Désert" (underground) - an act of religious resistance at a time when Protestantism was forbidden. Anne's marriage entry of 1771 also reveals an important detail: the father Laurens is recorded there as deceased - **he therefore died between 1760 and 1771**. The word *"feus"* is in the plural, so the mother was probably no longer alive either.
 
 !!! info "More about the town"
     How people lived in Caussade, what it meant to be a secret Protestant there, and how far the merchants' business reached is told in the chapter [Caussade in the 18th Century](caussade.md).
@@ -59,19 +59,19 @@ Etienne had at least two brothers and one sister: **Jean Cabos**, who married **
 
     [→ To the document](dokumente/taufe-etienne-1737.md)
 
--   [![Baptism Pierre 1740](images/1740-11-01-Geburt%20Pierre.jpg){ width="200" }](dokumente/taufe-pierre-1740.md)
+-   [![Baptism Pierre 1747](images/1740-11-01-Geburt%20Pierre.jpg){ width="200" }](dokumente/taufe-pierre-1740.md)
 
-    **Baptism Pierre 1740**
+    **Baptism Pierre 1747**
 
     Baptismal entry of Pierre Cabos (younger brother)
 
     [→ To the document](dokumente/taufe-pierre-1740.md)
 
--   [![Wedding Jean 1760](images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ width="200" }](dokumente/hochzeit-jean-1760.md)
+-   [![Death register 1797](images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ width="200" }](dokumente/hochzeit-jean-1760.md)
 
     **Wedding Jean 1760**
 
-    Marriage contract of Jean Cabos and Jeanne Fournier
+    Jean Cabos and Jeanne Fournier. The picture shows the death register of 1797 with the widow's death
 
     [→ To the document](dokumente/hochzeit-jean-1760.md)
 
@@ -89,9 +89,9 @@ Etienne had at least two brothers and one sister: **Jean Cabos**, who married **
 
 ## The Path to Prussia
 
-The exact circumstances that led Etienne from his southern French homeland to northern Germany lie in the darkness of history. A [French report from 1907](dokumente/bulletin-1907.md) mentions, however, that his **older brother was "effigié" in Caussade** - **executed in effigy**, for an unknown offense. Execution in effigy (the sentence was carried out in absentia on an image) applied to convicts who had **fled**: the brother was therefore not killed, but had evaded justice by flight. It was neither Jean (†1796 in Caussade) nor Pierre (born 1740, thus younger than Etienne). If the claim is true, there must have been **another, older brother**. In September 1761, the Protestant pastor Rochette was arrested in Caussade - the subsequent [Rochette Affair](dokumente/bulletin-1907.md#historischer-kontext-die-affare-rochette-1761-1762) shook the Protestant community. Whether a family tragedy drove Etienne to flee France remains speculation, but it would explain why he left his homeland forever.
+The exact circumstances that led Etienne from his southern French homeland to northern Germany lie in the darkness of history. A [French report from 1907](dokumente/bulletin-1907.md) mentions, however, that his **older brother was "effigié" in Caussade** - **executed in effigy**, for an unknown offense. Execution in effigy (the sentence was carried out in absentia on an image) applied to convicts who had **fled**: the brother was therefore not killed, but had evaded justice by flight. It cannot have been Pierre, who was ten years younger than Etienne. It was probably not Jean either: a merchant Cabos, presumably he, was living openly in Caussade in 1795. If the claim is true, there was most likely **another, older brother**. In September 1761, the Protestant pastor Rochette was arrested in Caussade - the subsequent [Rochette Affair](dokumente/bulletin-1907.md#historical-context-the-rochette-affair-1761-1762) shook the Protestant community. Whether a family tragedy drove Etienne to flee France remains speculation, but it would explain why he left his homeland forever.
 
-The temporal proximity to the father's death is also striking: Laurens Cabos died between 1760 and 1771 - at the [wedding of his sister Anne in October 1771](dokumente/hochzeit-anne-1771.md) he is already recorded as deceased. Only nine months later, Etienne married in Stettin. Perhaps the death of the father - and an associated division of the inheritance - gave the final impetus to leave home.
+The temporal proximity to the father's death is also striking: Laurens Cabos died between 1760 and 1771 - at the [wedding of his sister Anne in October 1771](dokumente/hochzeit-anne-1771.md) he is already recorded as deceased, and probably the mother too. Only nine months later, Etienne married in Stettin. Perhaps the death of the father - and an associated division of the inheritance - gave the final impetus to leave home.
 
 !!! tip "New lead: the wine merchants' route"
     Stettin, Rotterdam and Berlin were places where merchants from Caussade did business or lived. So Etienne probably did not set out into the unknown. Another brother died in the Caribbean in 1769. The evidence is in the chapters [Caussade in the 18th Century](caussade.md) and [The Network](netzwerk.md).

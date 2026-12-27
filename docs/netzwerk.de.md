@@ -30,10 +30,10 @@ Drei Dinge fallen auf:
 | Fournier | Jeanne heiratet 1760 Jean Cabos | 1682 und 1717 aus dem Rat |
 | Thuet | Antoine ist Onkel von Jeans Frau | Kaufleute, Briefe über Etienne |
 | Palmié | Agnes ist 1793 Patin von Etiennes jüngstem Sohn | Aus Caussade ausgewandert, Weinhändler in Berlin |
-| Delpech | Paten von Pierre 1747 | Ein Zweig auf Grenada; ein Delpech verhaftet 1761 Pastor Rochette |
+| Delpech | Paten von Pierre 1747: Jeanne und zwei Männer namens Pierre | Ein Delpech verhaftet 1761 Pastor Rochette |
 | Saint-Geniès | Claire ist 1737 Patin von Etienne | 1761 ein Wundarzt im Rat |
 | Prunes | Etienne Prunes ist 1737 Pate von Etienne | Wundarzt; Etienne Cabos wird später Barbier und Zahnarzt |
-| Rey | Familie der Mutter Marie, aus Réalville | 1771 leben Rey in Berlin, Onkel eines Palmié; Verwandtschaft offen |
+| Rey | Familie der Mutter Marie; "M." oder "A. Rey" unterschreibt 1771 | 1771 leben Rey in Berlin, Onkel eines Palmié; Verwandtschaft offen |
 | Larrieu | "Cabos de Larrieu" unterschreibt 1771 bei Annes Hochzeit | Wohl eine Verwandte, verheiratet mit dem Notar Larrieu |
 
 Gleicher Name heißt nicht immer gleiche Familie. In der rechten Spalte ist die Verwandtschaft bei Teulières, Fournier, Delpech, Saint-Geniès und Rey nicht belegt.

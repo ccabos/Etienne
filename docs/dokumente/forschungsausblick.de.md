@@ -16,11 +16,11 @@ Das [Bulletin von 1907](bulletin-1907.md) berichtet, Etiennes **älterer Bruder*
 | # | Hypothese | Dafür | Dagegen |
 |---|-----------|-------|---------|
 | **A** | Ein **weiterer, älterer Bruder** (vor 1737 geboren, bisher unbekannt) | Der Bulletin-Satz nennt Etienne und den Verurteilten ausdrücklich getrennt ("dont le frère aîné"); die Information stammt vermutlich vom gut informierten Thomas Thuet aus Caussade | Kein solcher Bruder ist in den Kirchenbüchern belegt - er bräuchte einen eigenen Taufeintrag |
-| **B** | **Etienne selbst** - als Deserteur der französischen Armee in Abwesenheit verurteilt; die Geschichte wäre in der Überlieferung auf einen "Bruder" verschoben worden | Etienne ist der einzige dokumentierte Flüchtling der Familie; das Bulletin führt ihn ausdrücklich als "déserteur" ein; Desertion war ein Kapitalverbrechen und wurde in effigie bestraft; braucht keinen unbekannten fünften Sohn (Ockhams Rasiermesser) | Widerspricht dem Wortlaut, der Etienne und den Bruder trennt |
-| **C** | Der jüngere Bruder **Pierre** (geb. 1740), dessen Spur nach der Taufe fehlt - bei nur *einem* Fehler des Autors (bei "aîné"/älter) | Pierres weiteres Schicksal ist völlig unbekannt | Pierre war jünger, nicht älter als Etienne |
+| **B** | **Etienne selbst** - als Deserteur der französischen Armee in Abwesenheit verurteilt; die Geschichte wäre in der Überlieferung auf einen "Bruder" verschoben worden | Etienne ist der einzige dokumentierte Flüchtling der Familie; das Bulletin führt ihn ausdrücklich als "déserteur" ein; Desertion war ein Kapitalverbrechen und wurde in effigie bestraft; braucht keinen weiteren, unbekannten Sohn (Ockhams Rasiermesser) | Widerspricht dem Wortlaut, der Etienne und den Bruder trennt |
+| **C** | Der jüngere Bruder **Pierre** (geb. 1747), dessen Spur nach der Taufe fehlt - bei nur *einem* Fehler des Autors (bei "aîné"/älter) | Pierres weiteres Schicksal ist völlig unbekannt | Pierre war zehn Jahre jünger, nicht älter als Etienne |
 
 !!! info "Neuer Stand 2026"
-    Am wahrscheinlichsten ist jetzt Hypothese A, ein noch unbekannter älterer Bruder. Pierre (C) scheidet aus, weil er nach neuer Lesung erst 1747 geboren wurde. Neu ist außerdem, dass ein Bruder am 11. Dezember 1769 in Cap-Français starb. Er könnte der Verurteilte sein. Die Belege stehen im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
+    Am wahrscheinlichsten ist jetzt Hypothese A, ein noch unbekannter älterer Bruder. Pierre (C) scheidet aus, weil er erst 1747 geboren wurde. Der bekannte Bruder Jean war es wahrscheinlich nicht, ganz ausschließen lässt er sich nicht. Neu ist außerdem, dass ein Bruder am 11. Dezember 1769 in Cap-Français starb. Er könnte der Verurteilte sein. Die Belege stehen im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
 
 ### Wo man nachschauen kann
 

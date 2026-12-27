@@ -6,13 +6,13 @@
 
 | Quelle | Beschreibung | Datum |
 |--------|--------------|-------|
-| Kirchenbuch Caussade | Heiratseintrag Laurens Cabos und Marie Rey | 14. Juli 1729 |
+| Kirchenbuch Réalville | Heiratseintrag Laurens Cabos und Marie Rey | 14. Juli 1729 |
 | Kirchenbuch Caussade | Taufeintrag Etienne Cabos | 10. Juli 1737 |
-| Kirchenbuch Caussade | Taufeintrag Pierre Cabos | 1. November 1740 |
-| Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier | 3. Februar 1760 |
+| Kirchenbuch Caussade | Taufeintrag Pierre Cabos | 1. November 1747 |
+| Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier (nur moderner Auszug) | 3. Februar 1760 |
 | Protestantisches Register Montauban (1757-1764) | Trauung Jean Cabos durch Pastor Lafond ("au Désert") | 8. Februar 1760 |
-| Kirchenregister Saint-Jean de Réalville | Heiratseintrag Anne Cabos und Pierre Lacombe (Vater Laurens als "feu"/verstorben genannt) | 2. Oktober 1771 |
-| Zivilstandsregister Commune de Caussade | Sterbeeintrag Jean Cabos (14 Brumaire An V) | 4. November 1796 |
+| Kirchenregister Saint-Jean de Réalville | Heiratseintrag Anne Cabos und Pierre Lacombe (Eltern als "feus"/verstorben genannt) | 2. Oktober 1771 |
+| Zivilstandsregister Commune de Caussade | Sterbeeintrag Jeanne Fournier, Witwe von Jean Cabos (30 Frimaire An VI) | 20. Dezember 1797 |
 
 ### Preußen (Stettin)
 
@@ -94,7 +94,7 @@
 
 - **Wikipedia (en): "Caussade"** - Geschichte der Stadt
 - **Firmin Galabert, Louis Boscus:** *La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons*, Montauban 1908 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Wichtigste Grundlage des Kapitels [Caussade im 18. Jahrhundert](caussade.md)
-- **Philippe Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
+- **Catherine Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
 - **J. Donat (Hrsg.):** Anfrage des Pfarrers Feyt aus Caussade an die Sorbonne zu den Ehen von Protestanten, 1728
 - **[Forschungssammlung zu diesem Buch](https://github.com/ccabos/etienne/tree/main/forschung)** - vollständige Abschriften und Übersetzungen der Kirchenbuchseiten, Personendatenbank und Berichte
 

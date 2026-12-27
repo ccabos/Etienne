@@ -1,42 +1,55 @@
-# Jean Cabos - Etiennes Bruder (1760-1796)
+# Jean Cabos - Etiennes Bruder (Hochzeit 1760)
 
-## Die Dokumente
-
-### Ehevertrag (Notar Lacombe, 1760)
-
-![Ehevertrag Jean Cabos 1760](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ loading=lazy }
-
-### Protestantisches Register Montauban (1760)
-
-![Protestantisches Register 1760](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier2.jpg){ loading=lazy }
-
-### Sterbeurkunde (1796)
-
-![Sterbeurkunde Jean Cabos 1796](../images/1796-11-04-Tod%20Jean.jpg){ loading=lazy }
-
-*Sterbeeintrag Jean Cabos, 4. November 1796 (14 Brumaire An V), Commune de Caussade*
-
----
+!!! warning "Berichtigt im Dezember 2026"
+    Die Bilder auf dieser Seite waren früher als Ehevertrag 1760, protestantisches Register 1760 und Sterbeurkunde von Jean 1796 beschriftet. Sie zeigen keines dieser Dokumente, sondern zwei Seiten des zivilen Sterberegisters vom Dezember 1797. Vom Ehevertrag und von der Trauung kennen wir nur einen modernen Auszug. Eine Sterbeurkunde von Jean liegt nicht vor.
 
 ## Dokumentinformationen
 
 | Feld | Wert |
 |------|------|
-| **Dokumenttyp** | Ehevertrag + Protestantisches Register + Sterbeurkunde |
-| **Datum Ehevertrag** | 3. Februar 1760 |
-| **Datum Trauung** | 8. Februar 1760 (protestantisches Register Montauban) |
+| **Ehevertrag** | 3. Februar 1760, Notar Lacombe, Caussade (moderner Auszug) |
+| **Trauung** | 8. Februar 1760, protestantisches Register Montauban (moderner Auszug) |
 | **Bräutigam** | Jean Cabos, Sohn von Laurent Cabos |
 | **Braut** | Jeanne Fournier |
-| **Ort** | Caussade |
 | **Trauung durch** | Pastor Lafond (im Untergrund/"au Désert") |
-| **Todesdatum** | 4. November 1796 (14 Brumaire An V) |
-| **Sterbeort** | Caussade |
+| **Tod der Witwe** | 19. Dezember 1797 in Caussade, etwa 67 Jahre alt (Sterberegister, Bilder unten) |
+| **Tod von Jean** | vor dem 19. Dezember 1797; nach moderner Angabe am 4. November 1796 (14 Brumaire An V), Beleg fehlt |
 
 ---
 
-## Transkription
+## Die Dokumente
+
+### Sterberegister Caussade, Dezember 1797 (Seite 1)
+
+![Sterberegister Caussade, Dezember 1797, Seite 1](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier.jpg){ loading=lazy }
+
+*Unten auf der Seite beginnt der Eintrag zum Tod von Jeanne Fournier, der Witwe von Jean Cabos.*
+
+### Sterberegister Caussade, Dezember 1797 (Seite 2)
+
+![Sterberegister Caussade, Dezember 1797, Seite 2](../images/1760-02-03-Jean%20cabos%20jeanne%20Fournier2.jpg){ loading=lazy }
+
+*Oben auf der Seite endet der Eintrag mit den Unterschriften.*
+
+---
+
+## Der Tod von Jeans Witwe 1797
 
 ### Französisches Original
+
+> *"L'an six De La Republique francaise Et Le Trentieme frimaire a neuf Du matin Dans La salle publique De La maison Commune De Caussade Depar[temen]t Du Lot par Devant nous jean pujol agent municipal De Lad Commune a Comparu Le Citoyen antoine Teulieres perruquier Domicillié aud Caussade Lequel nous a Declaré que La Citoyenne jeanne fournier sa parente veuve De jean Cabos marchand Domicilliée aud Caussade Etoit Decedée hier vingt neufvieme frimaire Courant a L'heure De onze Du matin En son Domicille agée De soixante sept ans ou Environ. De Tout quoy avons Dressé Le present acte [...] En presence Des Citoyens valentin vilhiez prop[rieta]re Et De francois mousset jnstituteur [...]"*
+
+### Deutsche Übersetzung
+
+> Im Jahr VI der Französischen Republik, am 30. Frimaire [20. Dezember 1797], um neun Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, der Bürger Antoine Teulières, Perückenmacher, wohnhaft in Caussade, der uns erklärt hat, dass die Bürgerin **Jeanne Fournier**, seine Verwandte, **Witwe des Kaufmanns Jean Cabos**, wohnhaft in Caussade, gestern, am 29. Frimaire, um elf Uhr morgens in ihrer Wohnung verstorben ist, etwa **siebenundsechzig Jahre alt**. Über all dies haben wir die vorliegende Urkunde aufgesetzt [...] in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer [...].
+
+---
+
+## Ehevertrag und Trauung 1760
+
+Dieser Text ist ein moderner Auszug. Die Originale in Caussade und Montauban sind noch nicht eingesehen.
+
+### Französischer Auszug
 
 > *„Dans le contrat de mariage reçu par Maître Lacombe, Laurent Cabos émancipe son fils Jean, lui donne 2 pièces de terre semé de blé. Jeanne Fregevise donne la boutique de la maison qu'elle habite sise en face de la halle de la ville, et le fond de la marchandise dans la boutique (elles demeureront ensemble dans la maison). Plus la jouissance de la moitié de la maison acquise du Sieur Fraysse.*
 >
@@ -46,9 +59,9 @@
 
 ### Deutsche Übersetzung
 
-> In dem von Notar Lacombe erhaltenen Ehevertrag entlässt **Laurent Cabos** seinen Sohn **Jean** aus der väterlichen Gewalt und gibt ihm **2 Stücke Land**, die mit Weizen besät sind.
+> Im Ehevertrag, den Notar Lacombe aufgenommen hat, entlässt **Laurent Cabos** seinen Sohn **Jean** aus der väterlichen Gewalt und gibt ihm **2 Stücke Land**, die mit Weizen besät sind.
 >
-> **Jeanne Fournier** (im Vertrag als Jeanne Fregevise?) gibt das Geschäft des Hauses, in dem sie wohnt, gegenüber der Stadtmarkthalle, den Warenbestand im Geschäft sowie die Nutzung der Hälfte des Hauses, das vom Herrn Fraysse erworben wurde. (Sie werden zusammen im Haus bleiben.)
+> **Jeanne Fregevise**, vermutlich die Mutter der Braut, gibt den Laden des Hauses, in dem sie wohnt, gegenüber der Stadtmarkthalle, den Warenbestand im Laden sowie die Nutzung der Hälfte des Hauses, das vom Herrn Fraysse erworben wurde. (Die beiden Frauen werden zusammen im Haus wohnen bleiben.)
 
 **Anwesende Zeugen** (alle Bewohner von Caussade):
 
@@ -62,89 +75,74 @@
 | Jean Teulières (Händler) | Cousin des Bräutigams |
 
 !!! note "Protestantische Trauung im Untergrund"
-    Die Trauung am **8. Februar 1760** wurde vom **Pastor Lafond** gesegnet und im protestantischen Register von Montauban (1757-1764) eingetragen. Da der Protestantismus seit 1685 verboten war, handelte es sich um eine illegale "Wüsten-Trauung" (mariage au Désert).
+    Die Trauung am 8. Februar 1760 wurde nach dem Auszug von Pastor Lafond gesegnet und im protestantischen Register von Montauban (1757-1764) eingetragen. Da der Protestantismus seit 1685 verboten war, handelte es sich um eine illegale "Wüsten-Trauung" (mariage au Désert).
 
 ---
 
-## Bedeutung: Jean Cabos - Etiennes Bruder
-
-!!! warning "Wichtige Entdeckung"
-    Dieses Dokument beweist, dass Etienne Cabos mindestens einen **Bruder namens Jean** hatte!
-
-### Was wir über Jean wissen
+## Was wir über Jean wissen
 
 | Fakt | Details |
 |------|---------|
-| **Name** | Jean Cabos |
 | **Vater** | Laurent Cabos (identisch mit Etiennes Vater) |
+| **Geburt** | unbekannt; vermutlich um 1730, weil seine Frau um 1730 geboren wurde |
 | **Hochzeit** | 3./8. Februar 1760 in Caussade |
-| **Ehefrau** | Jeanne Fournier |
-| **Beruf** | Vermutlich Kaufmann (erhielt Geschäft und Warenbestand) |
+| **Ehefrau** | Jeanne Fournier (um 1730 - 1797) |
+| **Beruf** | Kaufmann (marchand), so im Sterbeeintrag seiner Frau |
 | **Religion** | Protestant (Trauung durch Pastor Lafond) |
+| **Tod** | vor dem 19. Dezember 1797 |
 
 ### Zeitliche Einordnung
 
 ```
 1729    - Laurent Cabos heiratet Marie Rey
+um 1730 - Jean Cabos geboren (geschätzt)
 1737    - Etienne Cabos geboren (9. Juli)
-17??    - Jean Cabos geboren (Datum unbekannt)
 1760    - Jean Cabos heiratet Jeanne Fournier (Februar)
 1761    - Verhaftung Pastor Rochette in Caussade (September)
 1762    - Hinrichtung Rochette + Grenier-Brüder (Februar)
 1772    - Etienne taucht in Stettin auf
+1795    - Ein "Cabos, marchand" in Caussade, vermutlich Jean (Mai)
+1797    - Jeans Witwe stirbt in Caussade (19. Dezember)
 ```
 
 ---
 
-## Jean war NICHT der verurteilte Bruder
+## War Jean der verurteilte Bruder?
 
-!!! success "Neue Erkenntnis: Sterbeurkunde 1796"
-    Die Entdeckung der Sterbeurkunde vom **4. November 1796** beweist, dass Jean Cabos unbehelligt in Caussade blieb. Er lebte 36 Jahre nach seiner Hochzeit und starb friedlich in Caussade während der Französischen Revolution.
+Das [Bulletin von 1907](bulletin-1907.md) berichtet, Etiennes **"älterer Bruder"** sei in Caussade **in effigie hingerichtet** worden - in Abwesenheit verurteilt, weil er geflohen war. **Jean war es wahrscheinlich nicht. Bewiesen ist das aber nicht.**
 
-Das [Bulletin von 1907](bulletin-1907.md) berichtet, Etiennes **"älterer Bruder"** sei in Caussade **in effigie hingerichtet** worden - in Abwesenheit verurteilt, weil er geflohen war. Jean, der nachweislich in Caussade blieb, kann dieser Bruder **nicht** gewesen sein.
+- **Dagegen spricht:** Im Mai 1795 wurde in Caussade ein "Cabos, marchand" als Anhänger der Schreckensherrschaft entwaffnet. Das war vermutlich Jean, denn auch er war Kaufmann. Er hätte dann offen in der Stadt gelebt.
+- **Offen bleibt:** Der Vorname fehlt in dieser Nachricht. Außerdem könnte ein altes Urteil in den 1790er Jahren schon verjährt gewesen sein.
 
-### Jeans Lebensdaten
-
-| Ereignis | Datum | Alter (geschätzt) |
-|----------|-------|-------------------|
-| Hochzeit | 3./8. Februar 1760 | ca. 25-30 Jahre |
-| Tod | 4. November 1796 | ca. 60-65 Jahre |
-
-Jean lebte also noch **34 Jahre** nach der Affäre Rochette (1762) und starb erst während der Französischen Revolution - vermutlich eines natürlichen Todes.
-
-### Konsequenz für die Forschung
-
-Wenn das Bulletin 1907 recht hat und ein Bruder Etiennes in effigie verurteilt wurde, dann muss es sich um einen **weiteren Bruder** handeln - weder Etienne noch Jean.
+Früher stützte sich diese Seite auf eine Sterbeurkunde von 1796. Dieser Beleg entfällt, weil das Bild ein anderes Dokument zeigt.
 
 !!! question "Offene Fragen"
-    - **Dritter Bruder?**: Hatte die Familie Cabos noch weitere Söhne außer Etienne und Jean?
-    - **Geburtsdatum Jean**: Wann wurde Jean geboren? War er älter oder jünger als Etienne (geb. 1737)?
-    - **Sterbeurkunde-Details**: Was verrät die Sterbeurkunde über Jeans Leben und Familie?
-    - **Gerichtsakten**: Gibt es in den Archives du Parlement de Toulouse Akten zu einem anderen "Cabos"?
+    - **Dritter Bruder?**: Gab es einen weiteren Sohn, der vor Etienne geboren wurde?
+    - **Geburtsdatum Jean**: Wann wurde Jean geboren? War er wirklich älter als Etienne (geb. 1737)?
+    - **Sterbeeintrag Jean**: Steht unter dem 14 Brumaire An V (4. November 1796) wirklich sein Tod im Register von Caussade?
+    - **Gerichtsakten**: Gibt es in den Archives du Parlement de Toulouse Akten zu einem "Cabos"?
 
 ---
 
 ## Die Familie Cabos in Caussade
 
-Dieses Dokument erweitert unser Bild der Familie Cabos erheblich:
-
 ### Bekannte Familienmitglieder
 
 | Person | Rolle | Lebensdaten | Quelle |
 |--------|-------|-------------|--------|
-| **Laurent Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag Jean 1760, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feu") |
-| **Marie Rey** | Mutter | ? - ? | Hochzeit 1729 |
+| **Laurent Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag Jean 1760, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feus") |
+| **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Heirat Anne 1771 |
 | **??? Cabos** | "Älterer Bruder" (in effigie verurteilt, geflohen?) | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - 1796 | Hochzeit 1760, Tod Caussade 1796 |
+| **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737-1808 | Taufe 1737, Tod Berlin 1808 |
-| **[Pierre Cabos](taufe-pierre-1740.md)** | Sohn | 1740 - ? | Taufe 1740 |
+| **[Pierre Cabos](taufe-pierre-1740.md)** | Sohn | 1747 - ? | Taufe 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | ca. 1742 - ? | Heirat 1771 |
 
 ### Soziales Netzwerk
 
 Die Zeugen der Hochzeit zeigen ein Netzwerk von Kaufleuten und Bürgern:
 
-- **Teulières** - Cousins, einer als Händler (négociant)
+- **Teulières** - Cousins, einer als Händler (négociant). Noch 1797 meldet ein Teulières den Tod von Jeans Witwe.
 - **Lacombe** - Cousin, Praktiker (möglicherweise verwandt mit dem Notar)
 - **Thuet** - Onkel der Braut, Bürger
 - **Fournier** - Familie der Braut, Bürger
@@ -157,8 +155,10 @@ Auch die Familie **Lacombe** taucht erneut auf: 1771 heiratete Etiennes Schweste
 
 ## Quellen und weitere Forschung
 
-- **Ehevertrag**: Notar Lacombe, Caussade, 3. Februar 1760
-- **Protestantisches Register**: Montauban, 1757-1764 (Trauung 8. Februar 1760)
+- **Sterberegister Caussade**: 30 Frimaire An VI (20. Dezember 1797), Jeanne Fournier
+- **Ehevertrag**: Notar Lacombe, Caussade, 3. Februar 1760 (moderner Auszug)
+- **Protestantisches Register**: Montauban, 1757-1764, Trauung 8. Februar 1760 (moderner Auszug)
+- **"Cabos, marchand" 1795**: Firmin Galabert und Louis Boscus, *La Ville de Caussade*, 1908, S. 323
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 - [Bulletin 1907 - Sekundärquelle](bulletin-1907.md)
 

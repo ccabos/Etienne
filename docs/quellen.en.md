@@ -6,13 +6,13 @@
 
 | Source | Description | Date |
 |--------|-------------|------|
-| Kirchenbuch Caussade | Marriage record Laurens Cabos and Marie Rey | July 14, 1729 |
+| Kirchenbuch Réalville | Marriage record Laurens Cabos and Marie Rey | July 14, 1729 |
 | Kirchenbuch Caussade | Baptism record Etienne Cabos | July 10, 1737 |
-| Kirchenbuch Caussade | Baptism record Pierre Cabos | November 1, 1740 |
-| Notary Lacombe, Caussade | Marriage contract Jean Cabos and Jeanne Fournier | February 3, 1760 |
+| Kirchenbuch Caussade | Baptism record Pierre Cabos | November 1, 1747 |
+| Notary Lacombe, Caussade | Marriage contract Jean Cabos and Jeanne Fournier (modern extract only) | February 3, 1760 |
 | Protestant register Montauban (1757-1764) | Wedding of Jean Cabos by Pastor Lafond ("au Désert") | February 8, 1760 |
-| Church register Saint-Jean de Réalville | Marriage record Anne Cabos and Pierre Lacombe (father Laurens recorded as "feu"/deceased) | October 2, 1771 |
-| Civil register Commune de Caussade | Death record Jean Cabos (14 Brumaire An V) | November 4, 1796 |
+| Church register Saint-Jean de Réalville | Marriage record Anne Cabos and Pierre Lacombe (parents recorded as "feus"/deceased) | October 2, 1771 |
+| Civil register Commune de Caussade | Death record Jeanne Fournier, widow of Jean Cabos (30 Frimaire An VI) | December 20, 1797 |
 
 ### Prussia (Stettin)
 
@@ -94,7 +94,7 @@
 
 - **Wikipedia (en): "Caussade"** - History of the town
 - **Firmin Galabert, Louis Boscus:** *La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons*, Montauban 1908 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Main source of the chapter [Caussade in the 18th Century](caussade.md)
-- **Philippe Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
+- **Catherine Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
 - **J. Donat (ed.):** Enquiry of the priest Feyt of Caussade to the Sorbonne about marriages of Protestants, 1728
 - **[Research collection for this book](https://github.com/ccabos/etienne/tree/main/forschung)** - full transcriptions and translations of the parish register pages, database of persons and reports (in German)
 

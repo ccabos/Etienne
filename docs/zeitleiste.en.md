@@ -102,16 +102,17 @@
 Son of Laurens Cabos (merchant) and Marie Rey
 </div>
 
-<div class="timeline-item right" style="margin-top: 3px;">
-<div class="timeline-year">1740</div>
-<div class="timeline-event">👶 <a href="dokumente/taufe-pierre-1740.md">Baptism Pierre Cabos</a></div>
+<div class="timeline-item right" style="margin-top: 10px;">
+<div class="timeline-year">1747</div>
+<div class="timeline-event">👶 <a href="../dokumente/taufe-pierre-1740/">Baptism Pierre Cabos</a></div>
 <div class="timeline-location">November 1 - Caussade</div>
-Younger brother of Etienne
+Younger brother of Etienne.<br>
+The godfather lives on Grenada in the Caribbean
 </div>
 
 <div class="timeline-item left" style="margin-top: 10px;">
 <div class="timeline-year">1760</div>
-<div class="timeline-event">💒 <a href="dokumente/hochzeit-jean-1760.md">Wedding Jean Cabos</a></div>
+<div class="timeline-event">💒 <a href="../dokumente/hochzeit-jean-1760/">Wedding Jean Cabos</a></div>
 <div class="timeline-location">February 3/8 - Caussade</div>
 Brother Jean marries Jeanne Fournier.<br>
 Ceremony by Pastor Lafond (underground)
@@ -130,23 +131,23 @@ Grenier brothers captured during rescue attempt
 <div class="timeline-event">⚠️ Executions Toulouse</div>
 <div class="timeline-location">February 19 - Toulouse</div>
 Rochette + 3 Grenier brothers executed.<br>
-<em>Jean was not among them (†1796)</em>
+<em>The reports do not mention a Cabos</em>
 </div>
 
 <div class="timeline-item left" style="margin-top: 3px;">
 <div class="timeline-year">1771</div>
-<div class="timeline-event">💒 <a href="dokumente/hochzeit-anne-1771.md">Wedding Anne Cabos</a></div>
+<div class="timeline-event">💒 <a href="../dokumente/hochzeit-anne-1771/">Wedding Anne Cabos</a></div>
 <div class="timeline-location">October 2 - Réalville near Caussade</div>
 Sister Anne marries Pierre Lacombe.<br>
-<em>Father Laurens is recorded as "feu" (deceased) - he died between 1760 and 1771</em>
+<em>Father Laurens is dead (he died between 1760 and 1771), probably mother Marie Rey too</em>
 </div>
 
 <div class="timeline-item left" style="margin-top: 3px;">
 <div class="timeline-year">1796</div>
-<div class="timeline-event">✝️ Death Jean Cabos</div>
+<div class="timeline-event">✝️ Death Jean Cabos (?)</div>
 <div class="timeline-location">November 4 - Caussade</div>
-Brother Jean dies in Caussade.<br>
-<em>Thus not the brother condemned in effigy</em>
+The date is not documented.<br>
+<em>What is certain: in December 1797 Jean's wife was a widow</em>
 </div>
 
 <div class="timeline-section" style="margin-top: 50px;">🇩🇪 PRUSSIA - STETTIN (1772-1780)</div>
@@ -161,26 +162,26 @@ Soldier in Infantry Regiment No. 8 (von Hacke)
 
 <div class="timeline-item left" style="margin-top: 0px;">
 <div class="timeline-year">1772</div>
-<div class="timeline-event">👶 <a href="dokumente/geburten-stettin.md#johann-carl-abraham-1772">Johann Carl Abraham</a></div>
+<div class="timeline-event">👶 <a href="../dokumente/geburten-stettin/#johann-carl-abraham-1772">Johann Carl Abraham</a></div>
 <div class="timeline-location">November 29 - Stettin</div>
 First child born
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1774</div>
-<div class="timeline-event">👶 <a href="dokumente/geburten-stettin.md#friedrich-ludwig-abraham-isaac-1774">Friedrich Ludwig Abraham Isaac</a></div>
+<div class="timeline-event">👶 <a href="../dokumente/geburten-stettin/#friedrich-ludwig-abraham-isaac-1774">Friedrich Ludwig Abraham Isaac</a></div>
 <div class="timeline-location">April 27 - Stettin</div>
 </div>
 
 <div class="timeline-item left" style="margin-top: 3px;">
 <div class="timeline-year">1776</div>
-<div class="timeline-event">👶 <a href="dokumente/geburten-stettin.md#franz-alexander-george-carl-1776">Franz Alexander George Carl</a></div>
+<div class="timeline-event">👶 <a href="../dokumente/geburten-stettin/#franz-alexander-george-carl-1776">Franz Alexander George Carl</a></div>
 <div class="timeline-location">January 29 - Stettin</div>
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1777</div>
-<div class="timeline-event">👶 <a href="dokumente/geburten-stettin.md#henriette-charlotte-sophie-1777">Henriette Charlotte Sophie</a></div>
+<div class="timeline-event">👶 <a href="../dokumente/geburten-stettin/#henriette-charlotte-sophie-1777">Henriette Charlotte Sophie</a></div>
 <div class="timeline-location">December 29 - Stettin</div>
 </div>
 
@@ -248,7 +249,7 @@ French Revolution destabilizes Europe. "Patriots" vs. Orangists in Holland. War 
 
 <div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1792</div>
-<div class="timeline-event">📋 <a href="dokumente/unterhaltsvertrag-1792.md">Maintenance Agreement</a></div>
+<div class="timeline-event">📋 <a href="../dokumente/unterhaltsvertrag-1792/">Maintenance Agreement</a></div>
 <div class="timeline-location">April 18 - Rotterdam</div>
 250 Guilders travel money for move to Germany.<br>
 <em>Two days later France declares war on Austria!</em>
@@ -268,19 +269,19 @@ Last child. Father designated as "Dentiste"
 <div class="timeline-event">🦷 Dentist in Halle</div>
 <div class="timeline-location">Halle (Saale)</div>
 Advertisements in the Hallische Anzeigen.<br>
-According to <a href="dokumente/bulletin-1907.md">Bulletin 1907</a> also hairdresser and perfumer
+According to <a href="../dokumente/bulletin-1907/">Bulletin 1907</a> also hairdresser and perfumer
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1802</div>
 <div class="timeline-event">🏥 Hospital?</div>
 <div class="timeline-location">Berlin</div>
-According to <a href="dokumente/bulletin-1907.md">Bulletin 1907</a>: Family admitted to hospital
+According to <a href="../dokumente/bulletin-1907/">Bulletin 1907</a>: Family admitted to hospital
 </div>
 
 <div class="timeline-item left" style="margin-top: 10px;">
 <div class="timeline-year">1807</div>
-<div class="timeline-event">💒 <a href="dokumente/hochzeit-elisabeth-1807.md">Wedding Elisabeth</a></div>
+<div class="timeline-event">💒 <a href="../dokumente/hochzeit-elisabeth-1807/">Wedding Elisabeth</a></div>
 <div class="timeline-location">August 16 - Charlottenburg</div>
 Daughter Anne Elisabeth marries city surgeon Pohle
 </div>
@@ -295,7 +296,7 @@ Buried at the cemetery at Oranienburger Tor
 
 <div class="timeline-item left" style="margin-top: 3px;">
 <div class="timeline-year">1810</div>
-<div class="timeline-event">✝️ <a href="dokumente/sterbeurkunde-justine-1810.md">Death of Maria Justine</a></div>
+<div class="timeline-event">✝️ <a href="../dokumente/sterbeurkunde-justine-1810/">Death of Maria Justine</a></div>
 <div class="timeline-location">September 10 - Charlottenburg</div>
 Died of dysentery, 56 years old.<br>
 "separirte" - living separately
@@ -305,7 +306,7 @@ Died of dysentery, 56 years old.<br>
 
 <div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1866</div>
-<div class="timeline-event">✝️ <a href="dokumente/hochzeit-elisabeth-1807.md">Death Anne Elisabeth</a></div>
+<div class="timeline-event">✝️ <a href="../dokumente/hochzeit-elisabeth-1807/">Death Anne Elisabeth</a></div>
 <div class="timeline-location">December 21 - Groß Jehser</div>
 Daughter dies at 81 years old.<br>
 Burial on December 24, 1866
@@ -320,10 +321,10 @@ Burial on December 24, 1866
 | Year | Age | Event | Place |
 |------|-------|----------|-----|
 | 1737 | 0 | Birth & Baptism | Caussade, France |
-| 1740 | 3 | Brother Pierre born | Caussade |
+| 1747 | 10 | Brother Pierre born | Caussade |
 | 1760 | 23 | Brother Jean marries Jeanne Fournier | Caussade |
 | 1761-62 | 24-25 | Rochette Affair - Executions | Caussade/Toulouse |
-| 1771 | 34 | Sister Anne marries Pierre Lacombe; father Laurens already deceased | Réalville near Caussade |
+| 1771 | 34 | Sister Anne marries Pierre Lacombe; father Laurens and probably mother Marie already deceased | Réalville near Caussade |
 | 1772 | 35 | Marriage to Maria Justine Siercken | Stettin, Prussia |
 | 1772-1777 | 35-40 | Four children born | Stettin |
 | 1778-1779 | 41-42 | Potato War | Bohemia |
@@ -333,7 +334,7 @@ Burial on December 24, 1866
 | 1792 | 55 | Political Crisis - Flight to Berlin | Rotterdam → Berlin |
 | 1793 | 56 | Last child Charles Emmanuel | Berlin |
 | 1794-1798 | 57-61 | Dentist in Halle | Berlin/Halle |
-| 1796 | 59 | Brother Jean dies (was not the one condemned in effigy) | Caussade |
+| 1796 | 59 | Brother Jean dies (date not documented, certainly before December 1797) | Caussade |
 | 1802 | 65 | Family in hospital? (Bulletin 1907) | Berlin |
 | 1807 | 70 | Daughter Elisabeth marries Pohle | Charlottenburg |
 | 1808 | 71 | Death Etienne Cabos | Charlottenburg |

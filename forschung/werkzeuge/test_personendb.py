@@ -47,6 +47,11 @@ class Bestand(unittest.TestCase):
             a, b = (self.db.erw[i] for i in paar)
             self.assertIsNone(self.db.vergleiche(a, b))
 
+    def test_gleichnamige_paten_sind_zwei_personen(self):
+        von_id, zu_id = "C1747-7.5", "C1747-7.4"
+        self.assertNotEqual(self.db.person_von[von_id], self.db.person_von[zu_id])
+        self.assertIn((von_id, "vertritt bei der Taufe", zu_id, "hinweis"), self.db.bez)
+
     def test_suche_findet_falsch_gelesene_namen(self):
         for frage, erwartet in [("Etienne Prunet", "C1737-6.4"), ("Jeanne Michel", "C1737-5.1"), ("Geraud Simon", "C1737-4.2")]:
             self.assertEqual(suche(self.db, frage)[0][1].id, erwartet, frage)

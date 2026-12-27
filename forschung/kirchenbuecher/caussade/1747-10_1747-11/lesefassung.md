@@ -230,6 +230,7 @@ Feyt curé
 **Anmerkungen**
 
 - Das Jahr ist 1747, nicht 1740.
+- Der Text nennt zwei Männer namens Pierre Delpech: den abwesenden Paten auf Grenada und „den anderen“ in Caussade, der ihn vertritt.
 - Grenada war 1747 französische Kolonie. „habitant“ heißt auf den Antillen oft auch Pflanzer; sicher ist hier nur der Wohnsitz.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
@@ -237,6 +238,6 @@ Feyt curé
 | C1747-7.1 | Pierre Cabos | Kind | Caussade | Pierre Cabos |
 | C1747-7.2 | sieur Laurens cabos | Vater | marchand (Kaufmann); Sieur; Caussade | Laurens Cabos |
 | C1747-7.3 | Demoiselle marie Rey | Mutter | Demoiselle; Caussade | Marie Rey |
-| C1747-7.4 | sieur pierre Delpech, habitant de l'isle de la Grenade | Pate | Sieur; Grenada (Antillen) |  |
-| C1747-7.5 | l'autre S.r pierre delpech | Vertreter des Paten | Sieur; Caussade; unterschreibt |  |
+| C1747-7.4 | sieur pierre Delpech, habitant de l'isle de la Grenade | Pate | Sieur; Grenada (Antillen) | Pierre Delpech auf Grenada |
+| C1747-7.5 | l'autre S.r pierre delpech | Vertreter des Paten | Sieur; Caussade; unterschreibt | Pierre Delpech in Caussade |
 | C1747-7.6 | demoiselle jeanne Delpech | Patin | Demoiselle; unterschreibt |  |

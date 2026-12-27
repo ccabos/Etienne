@@ -175,6 +175,7 @@ eintraege:
       Pierre Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 1. November 1747 geboren und am selben Tag getauft worden. Pate: der Sieur Pierre Delpech, Einwohner der Insel Grenada in Amerika, hier abwesend, an dessen Stelle der andere Sieur Pierre Delpech, Einwohner dieser Stadt, trat; Patin: Demoiselle Jeanne Delpech. Sie haben mit uns unterschrieben. Pierre Delpech – Jeanne Delpech – Feyt, Pfarrer.
     anmerkungen:
       - "Das Jahr ist 1747, nicht 1740."
+      - "Der Text nennt zwei Männer namens Pierre Delpech: den abwesenden Paten auf Grenada und „den anderen“ in Caussade, der ihn vertritt."
       - "Grenada war 1747 französische Kolonie. „habitant“ heißt auf den Antillen oft auch Pflanzer; sicher ist hier nur der Wohnsitz."
     personen:
       - {nr: 1, name: "Pierre Cabos", vn: Pierre, nn: Cabos, rolle: kind, g: m, ort: Caussade}
@@ -183,3 +184,5 @@ eintraege:
       - {nr: 4, name: "sieur pierre Delpech, habitant de l'isle de la Grenade", vn: Pierre, nn: Delpech, rolle: pate, g: m, stand: Sieur, ort: "Grenada (Antillen)"}
       - {nr: 5, name: "l'autre S.r pierre delpech", vn: Pierre, nn: Delpech, rolle: pate_vertreter, g: m, stand: Sieur, ort: Caussade, unterschrift: ja}
       - {nr: 6, name: "demoiselle jeanne Delpech", vn: Jeanne, nn: Delpech, rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
+    beziehungen:
+      - {von: 5, art: "vertritt bei der Taufe", zu: 4}

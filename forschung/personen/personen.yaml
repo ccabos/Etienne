@@ -195,6 +195,26 @@ personen:
     leben: "in Réalville 1771"
     erwaehnungen:
       - {id: R1771-0.1, sicherheit: sicher}
+  pierre-delpech-grenada:
+    name: "Pierre Delpech auf Grenada"
+    kreis: Delpech
+    leben: "1747 abwesend, wohnt auf Grenada"
+    erwaehnungen:
+      - {id: C1747-7.4, sicherheit: sicher}
+  pierre-delpech-caussade:
+    name: "Pierre Delpech in Caussade"
+    kreis: Delpech
+    leben: "1747 in Caussade"
+    erwaehnungen:
+      - {id: C1747-7.5, sicherheit: sicher}
+    notiz: "Vertritt 1747 den gleichnamigen Paten. Verwandtschaft anzunehmen, aber nicht belegt."
+  rey-unterschrift-1771:
+    name: "M. oder A. Rey, unterschreibt 1771"
+    kreis: Rey
+    leben: "1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.14, sicherheit: sicher}
+    notiz: "Offen, ob es die Mutter Marie Rey ist. Dagegen spricht, dass derselbe Eintrag sie wohl als verstorben nennt („feus“ im Plural)."
 
 # Paare, die trotz ähnlicher Namen NICHT dieselbe Person sind.
 nicht_identisch:
@@ -205,4 +225,3 @@ nicht_identisch:
   - {a: S1908-9.1, b: S1907-1.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
   - {a: S1908-9.1, b: S1908-11.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
   - {a: C1747-7.1, b: S1908-11.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
-  - {a: R1771-4.14, b: R1771-4.6, grund: "Marie Rey gilt im selben Eintrag als verstorben („feus“, Lesart Plural)."}

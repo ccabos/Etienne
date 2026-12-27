@@ -1,6 +1,19 @@
-# Bericht 01: Wo die Register dem Buch widersprechen
+# Bericht 01: Wo die Register dem Buch widersprachen
 
-Stand: 27. Dezember 2026, ergänzt um Galabert/Boscus (1908). Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind. Das Buch wurde nicht geändert.
+Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind, und Galabert/Boscus (1908).
+
+**Das Buch wurde am 27. Dezember 2026 berichtigt, deutsch und englisch.** Dieser Bericht hält fest, was dort vorher stand und worauf die Berichtigung beruht. „Im Buch“ meint hier immer die alte Fassung.
+
+| Punkt | Stand |
+|---|---|
+| Pierre 1747 statt 1740 | berichtigt |
+| Bilder zu Jean Cabos | neu beschriftet, Schlussfolgerung abgeschwächt |
+| Heirat der Eltern in Réalville | berichtigt |
+| „feus“, „Cabos de larrieu“ | auf der Seite zu Anne ergänzt |
+| Lesungen Juli 1737 | berichtigt, Abschnitt über den Schulmeister entfernt |
+| Bruder in Cap-Français, Galabert/Boscus | in den Kapiteln Caussade und Netzwerk; im Diagramm des Stammbaums fehlt der Bruder noch |
+
+Zwei Dateinamen sind absichtlich gleich geblieben, damit bestehende Links weiter funktionieren: `taufe-pierre-1740.*.md` und `1740-11-01-Geburt Pierre.jpg`. Dasselbe gilt für die drei falsch benannten Bilder zu Jean. `1796-11-04-Tod Jean.jpg` wird nirgends mehr angezeigt.
 
 ## Die vier wichtigsten Punkte
 
@@ -10,7 +23,7 @@ Im Text steht ausgeschrieben „Mil sept cent quarante sept“. Auch die übrige
 
 ![Taufe Pierre Cabos](belege/1747-11-01_taufe-pierre.jpg)
 
-Betrifft im Buch: Taufe Pierre, Stammbaum, Zeitleiste, Startseite, Quellen, Heirat Anne (Geschwistertabelle). Quelle: [C1747-7](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md)
+Quelle: [C1747-7](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md)
 
 ### 2. Die Bilder zu Jean Cabos zeigen andere Dokumente
 
@@ -45,13 +58,13 @@ Quelle: [R1729-1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md)
 
 ![Unterschriften](belege/1771-10-02_unterschriften.jpg)
 
-Unsicher bleibt die Unterschrift „M Rey“ oder „A Rey“. Sie dürfte von Verwandten der Mutter stammen.
+Offen bleibt die Unterschrift „M Rey“ oder „A Rey“. Stammte sie von Marie Rey selbst, hätte die Mutter im Oktober 1771 noch gelebt. Der Text spricht dagegen, er schließt es aber nicht aus.
 
 Quelle: [R1771-4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md)
 
 ## Was Galabert und Boscus (1908) hinzufügen
 
-Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Betrifft vor allem die Seiten „Bulletin 1907“, „Forschungsausblick“ und „Stammbaum“.
+Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Im Buch stehen dazu Hinweiskästen auf den Seiten „Bulletin 1907“, „Forschungsausblick“, „Stammbaum“ und „Taufe Berlin 1793“.
 
 | Im Buch | Nach Galabert/Boscus | Vorschlag |
 |---|---|---|
@@ -74,6 +87,6 @@ Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Betrif
 | Marie Audoy | Marie Audouy | sicher |
 | drei Taufen | fünf Taufen, zwei Begräbnisse, ein Heiratsbeginn | sicher |
 
-Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ sollte im Buch entfallen. Er beruht auf dem Bezugsfehler bei Moysset.
+Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ ist im Buch entfallen. Er beruhte auf dem Bezugsfehler bei Moysset.
 
 Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md)

@@ -91,8 +91,8 @@ C1747-6.5,1747-10-01,taufe,Caussade,jeanne miche,Jeanne,Miche,patin,w,,,,,nein,,
 C1747-7.1,1747-11-01,taufe,Caussade,Pierre Cabos,Pierre,Cabos,kind,m,,,,Caussade,,,sicher,,1747,1747,pierre-cabos
 C1747-7.2,1747-11-01,taufe,Caussade,sieur Laurens cabos,Laurens,Cabos,vater,m,,marchand (Kaufmann),Sieur,Caussade,,ja,sicher,,1672,1731,laurens-cabos
 C1747-7.3,1747-11-01,taufe,Caussade,Demoiselle marie Rey,Marie,Rey,mutter,w,,,Demoiselle,Caussade,,,sicher,,1697,1732,marie-rey
-C1747-7.4,1747-11-01,taufe,Caussade,"sieur pierre Delpech, habitant de l'isle de la Grenade",Pierre,Delpech,pate,m,,,Sieur,Grenada (Antillen),,,sicher,,1662,1740,
-C1747-7.5,1747-11-01,taufe,Caussade,l'autre S.r pierre delpech,Pierre,Delpech,pate_vertreter,m,,,Sieur,Caussade,ja,,sicher,,1662,1735,
+C1747-7.4,1747-11-01,taufe,Caussade,"sieur pierre Delpech, habitant de l'isle de la Grenade",Pierre,Delpech,pate,m,,,Sieur,Grenada (Antillen),,,sicher,,1662,1740,pierre-delpech-grenada
+C1747-7.5,1747-11-01,taufe,Caussade,l'autre S.r pierre delpech,Pierre,Delpech,pate_vertreter,m,,,Sieur,Caussade,ja,,sicher,,1662,1735,pierre-delpech-caussade
 C1747-7.6,1747-11-01,taufe,Caussade,demoiselle jeanne Delpech,Jeanne,Delpech,patin,w,,,Demoiselle,,ja,,sicher,,1662,1740,
 S1760-1.1,1760-02-03,vertrag,Caussade,Jean [Cabos],Jean,Cabos,braeutigam,m,,,,Caussade,,ja,sicher,,1690,1745,jean-cabos
 S1760-1.2,1760-02-03,vertrag,Caussade,[Jeanne Fournier],Jeanne,Fournier,braut,w,,,,Caussade,,ja,sicher,,1700,1747,jeanne-fournier
@@ -164,7 +164,7 @@ R1771-4.10,1771-10-02,heirat,Réalville,pierre Larrieu,Pierre,Larrieu,zeuge,m,,n
 R1771-4.11,1771-10-02,heirat,Réalville,m.e Dominique espanel,Dominique,Espanel,zeuge,m,,curé de Sainte-Catherine (Pfarrer),,Réalville,ja,,sicher,,1681,1757,
 R1771-4.12,1771-10-02,heirat,Réalville,Cabos de larrieu,,Cabos,unterzeichner,w,,,,Réalville,ja,,sicher,,1681,1757,cabos-de-larrieu
 R1771-4.13,1771-10-02,heirat,Réalville,Jacquette Lacombe,Jacquette,Lacombe,unterzeichner,w,,,,,ja,,sicher,,1681,1757,
-R1771-4.14,1771-10-02,heirat,Réalville,M Rey,M.,Rey,unterzeichner,,,,,,ja,,unsicher,,1681,1757,
+R1771-4.14,1771-10-02,heirat,Réalville,M Rey,M.,Rey,unterzeichner,,,,,,ja,,unsicher,,1681,1757,rey-unterschrift-1771
 R1771-4.15,1771-10-02,heirat,Réalville,Marquise Delmas,Marquise,Delmas,unterzeichner,w,,,,,ja,,sicher,,1681,1757,
 R1771-4.16,1771-10-02,heirat,Réalville,M.e Coxas,,Coxas,erwaehnt,m,,vicaire (Vikar),,Caussade,,,unsicher,Covar Coxar,1681,1757,
 R1771-4.17,1771-10-02,heirat,Réalville,De Beccave,,de Beccave,erwaehnt,m,,vicaire général (Generalvikar),,Cahors,,,unsicher,,1681,1757,

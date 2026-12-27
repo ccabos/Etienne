@@ -15,7 +15,7 @@
 
 **Zur Seite**
 
-- Die beiden Bilder, die im Buch zu diesen Dokumenten gezeigt werden, sind Seiten des Sterberegisters von 1797 (siehe C1797).
+- Die beiden Bilder, die im Buch bis Dezember 2026 als diese Dokumente beschriftet waren, sind Seiten des Sterberegisters von 1797 (siehe C1797).
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

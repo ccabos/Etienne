@@ -10,9 +10,9 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Fournier / Fournié | 6 | 6 | 1682, 1717, 1760, 1795, 1797 | Fournié; Jean Fournier; Jean Pierre Fournier; Jeanne Fournier; Joseph Fournier; Pierre Fournier |
 | Thuet | 7 | 6 | 1685, 1760, 1766, 1784, 1795, 1797 | Antoine Thuet; Jacques Thuet; Jean Thuet, Kaufmann in Cap-Français; Thomas Thuet; Thomas Thuet der Jüngere, Kaufmann; Thuet |
 | Palmié | 5 | 5 | 1682, 1685, 1717, 1771, 1784 | Antoine Palmié, Apotheker in Berlin; Antoine-Thomas Palmié, Weinhändler in Berlin; Jean-Michel Palmié; Michel Palmié; Palmié |
-| Rey | 3 | 5 | 1729, 1737, 1747, 1771 | M. Rey; Marie Rey; Rey |
+| Rey | 3 | 5 | 1729, 1737, 1747, 1771 | M. oder A. Rey, unterschreibt 1771; Marie Rey; Rey |
 | Serrières | 1 | 5 | 1771 | Jean Serrières, Glöckner |
-| Delpech | 7 | 4 | 1717, 1747, 1761, 1765 | Etienne Delpech; Jean Delpech; Jeanne Delpech; Pierre Delpech; Raymond Delpech |
+| Delpech | 7 | 4 | 1717, 1747, 1761, 1765 | Etienne Delpech; Jean Delpech; Jeanne Delpech; Pierre Delpech auf Grenada; Pierre Delpech in Caussade; Raymond Delpech |
 | Queilles | 3 | 4 | 1737, 1747 | Antoinette Queilles; Jean Queilles; Jeanne Queilles |
 | Delteil | 1 | 3 | 1737, 1747 | Jean Delteil |
 | Feyt | 1 | 3 | 1728, 1737, 1747 | Jean-Joseph Feyt, Pfarrer von Caussade |

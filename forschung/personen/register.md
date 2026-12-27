@@ -223,6 +223,32 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1771-09-29 | [R1771-0.1](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | hebray vicaire / m.e jean pierre hebray | Geistlicher | vicaire (Vikar) | sicher |  |
 
+### Delpech
+
+**Pierre Delpech auf Grenada** (`pierre-delpech-grenada`) – 1747 abwesend, wohnt auf Grenada
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1747-11-01 | [C1747-7.4](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | sieur pierre Delpech, habitant de l'isle de la Grenade | Pate |  | sicher |  |
+
+**Pierre Delpech in Caussade** (`pierre-delpech-caussade`) – 1747 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1747-11-01 | [C1747-7.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | l'autre S.r pierre delpech | Vertreter des Paten |  | sicher |  |
+
+*Vertritt 1747 den gleichnamigen Paten. Verwandtschaft anzunehmen, aber nicht belegt.*
+
+### Rey
+
+**M. oder A. Rey, unterschreibt 1771** (`rey-unterschrift-1771`) – 1771 in Réalville
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1771-10-02 | [R1771-4.14](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | M Rey | unterschreibt mit |  | sicher |  |
+
+*Offen, ob es die Mutter Marie Rey ist. Dagegen spricht, dass derselbe Eintrag sie wohl als verstorben nennt („feus“ im Plural).*
+
 ## Übrige Erwähnungen
 
 | Name | wie geschrieben | Datum | Rolle | Beruf | Ort | Erwähnung |
@@ -272,8 +298,6 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delpech, Etienne | Etienne Delpech | 1765-01-01 | erwähnt | président de chambre (Kammerpräsident) | Grenada (Antillen) | [S1908-7.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Delpech, Jean | Jean Delpech | 1717-03-11 | erwähnt | conseiller politique (Stadtrat) | Caussade | [S1908-3.5](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Delpech, Jeanne | demoiselle jeanne Delpech | 1747-11-01 | Patin |  |  | [C1747-7.6](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
-| Delpech, Pierre | sieur pierre Delpech, habitant de l'isle de la Grenade | 1747-11-01 | Pate |  | Grenada (Antillen) | [C1747-7.4](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
-| Delpech, Pierre | l'autre S.r pierre delpech | 1747-11-01 | Vertreter des Paten |  | Caussade | [C1747-7.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Delpech, Raymond | Raymond Delpech Saint-Maurice | 1761-09-14 | Beamter | ancien officier (ehemaliger Offizier) | Caussade | [S1908-5.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Delpech, Raymond | Raymond Delpech | 1761-09-14 | Beamter | consul (Konsul) | Caussade | [S1908-5.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Doulet, Catherine | Catherine doulet | 1771-10-07 | Mutter |  | Borgaire? (Réalville) | [R1771-6.3](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
@@ -354,7 +378,6 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Queilles, Jean | jean queilles | 1737-06-30 | Pate |  | Saint-Cirq | [C1737-2.4](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Queilles, Jeanne | jeanne queilles | 1737-07-07 | Patin |  |  | [C1737-5.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | Rey, ? | des Rey | 1771-01-01 | erwähnt |  | Berlin | [S1908-10.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
-| Rey, M. | M Rey | 1771-10-02 | unterschreibt mit |  |  | [R1771-4.14](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Rochin, Raymond | Raymond Rochin | 1729-07-14 | Zeuge/Zeugin | substitut du Roy (Vertreter des königlichen Prokurators) |  | [R1729-1.3](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | de Romigon, ? | de Romigon | 1728-04-11 | unterschreibt mit | docteur en Sorbonne (Doktor der Theologie) | Paris | [S1728-2.2](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | Rousset, Jeanne | jeanne Rousset / jeanne de rousset | 1737-07-07 | Patin |  | Caussade | [C1737-4.5](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |

@@ -14,7 +14,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 
 | Ort | Inhalt |
 |---|---|
-| [berichte/01_abweichungen-vom-buch.md](berichte/01_abweichungen-vom-buch.md) | Wo die Register dem Buch widersprechen |
+| [berichte/01_abweichungen-vom-buch.md](berichte/01_abweichungen-vom-buch.md) | Wo die Register dem Buch widersprachen und was berichtigt wurde |
 | [berichte/02_umfeld-und-flucht.md](berichte/02_umfeld-und-flucht.md) | Alltag, Stellung der Familie, Netzwerk, Fluchthypothesen |
 | [berichte/03_suchliste.md](berichte/03_suchliste.md) | Welche Seiten als Nächstes helfen |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |

@@ -15,7 +15,7 @@
 
 **Zur Seite**
 
-- Im Buch sind diese beiden Seiten als „Ehevertrag 1760“, „Protestantisches Register 1760“ und „Sterbeurkunde Jean Cabos 1796“ beschriftet. Sie enthalten keines dieser Dokumente.
+- Bis Dezember 2026 waren diese beiden Seiten im Buch als „Ehevertrag 1760“, „Protestantisches Register 1760“ und „Sterbeurkunde Jean Cabos 1796“ beschriftet. Sie enthalten keines dieser Dokumente.
 - Seite 2 ist als „Cinquieme feuille“ gezählt und trägt die Stempel „MINUTE 6 S“ und „REP. FRA. 75 centimes“. Am Rand unten: „Ne varietur / Dourade Présid<en>t“.
 - Umrechnung: 1 frimaire an VI = 21. November 1797; 1 nivôse an VI = 21. Dezember 1797.
 

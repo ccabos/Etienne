@@ -305,7 +305,7 @@ class Datenbank:
             for b in e.get("beziehungen") or []:
                 klasse = "familie" if re.search(
                     r"onkel|tante|bruder|schw[aäi]|vetter|neffe|mutter|vater|verwandt|ehefrau|sohn|tochter",
-                    b["art"].lower()) else "beruf"
+                    b["art"].lower()) else "hinweis" if b["art"].startswith(("vertritt", "dieselbe")) else "beruf"
                 self.bez.append((f"{eid}.{b['von']}", b["art"], f"{eid}.{b['zu']}", klasse))
 
     def verwandte(self, eid):
@@ -731,7 +731,7 @@ def netzwerk(db):
     nah = {k: v for k, v in kanten.items() if ist_cabos & {k[0], k[1]}}
     dabei = {x for k in nah for x in k[:2]}
     # Beziehungen der Nachbarn untereinander, soweit sie Familie sind
-    nah.update({k: v for k, v in kanten.items() if k[0] in dabei and k[1] in dabei and v[0] in ("familie", "ehe")})
+    nah.update({k: v for k, v in kanten.items() if k[0] in dabei and k[1] in dabei and v[0] in ("familie", "ehe", "hinweis")})
     nr = {k: f"n{i}" for i, k in enumerate(sorted(dabei))}
     name = lambda k: (db.personen[k]["name"] if k in db.personen else db.erw[k].norm).replace('"', "'")
     doppelt = {n for n, z in Counter(map(name, dabei)).items() if z > 1}
@@ -758,7 +758,8 @@ def netzwerk(db):
                     key=lambda z: (0 if "Cabos" in z[:2] else 1, z[0], z[1]))
     t = ["# Netzwerk\n", "## Umkreis der Familie Cabos\n",
          "Dicke Linie: Ehe. Pfeil: Verwandtschaft. Gestrichelt: Patenschaft, Zeugnis oder Beruf. "
-         "„X → Vater → Y“ heißt: X ist Vater von Y.\n",
+         "„X → Vater → Y“ heißt: X ist Vater von Y. "
+         "Gleiche Namen in zwei Kästen sind Absicht: Entweder nennt die Quelle zwei Personen, oder die Gleichsetzung ist nicht belegt.\n",
          "```mermaid\n" + "\n".join(linien) + "\n```\n",
          "## Belege\n",
          tabelle(["Von", "Beziehung", "Zu", "Belege"],

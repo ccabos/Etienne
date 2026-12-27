@@ -199,7 +199,7 @@ Lacombe p.tre deputé   gisbert prieur
 - „feus“ steht im Plural vor beiden Elternnamen, und Anne handelt als „vollkommen freie Person“ ohne elterliche Einwilligung. Vermutlich waren also beide Eltern tot.
 - Unterschrift „Cabos de larrieu“: eine bisher unbekannte Frau namens Cabos, wohl Ehefrau des Notars Larrieu. Anne wohnte seit über einem Jahr in Réalville, möglicherweise bei ihr.
 - Dritter zu drittem Grad nach kirchlicher Zählung: gemeinsame Urgroßeltern.
-- Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Die Mutter ist es nach „feus“ eher nicht, sondern wohl jemand aus der Familie Rey in Réalville.
+- Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Ob es die Mutter Marie Rey ist, bleibt offen. Dagegen spricht der Text: „feus“ steht im Plural, und nur der Bräutigam heiratet mit Einwilligung der Eltern, Anne nicht. Dann wäre es jemand aus der Familie Rey in Réalville. Entscheiden würde der Begräbniseintrag der Mutter oder eine sichere Unterschrift von ihr.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
@@ -216,7 +216,7 @@ Lacombe p.tre deputé   gisbert prieur
 | R1771-4.11 | m.e Dominique espanel | Zeuge/Zeugin | curé de Sainte-Catherine (Pfarrer); Réalville; unterschreibt |  |
 | R1771-4.12 | Cabos de larrieu | unterschreibt mit | Réalville; unterschreibt | [Vorname unbekannt] Cabos, verh. Larrieu |
 | R1771-4.13 | Jacquette Lacombe | unterschreibt mit | unterschreibt |  |
-| R1771-4.14 | M Rey | unterschreibt mit | unterschreibt; Lesung unsicher |  |
+| R1771-4.14 | M Rey | unterschreibt mit | unterschreibt; Lesung unsicher | M. oder A. Rey, unterschreibt 1771 |
 | R1771-4.15 | Marquise Delmas | unterschreibt mit | „Marquise“ ist hier wohl Vorname, nicht Titel; unterschreibt |  |
 | R1771-4.16 | M.e Coxas | erwähnt | vicaire (Vikar); Caussade; Lesung unsicher (auch: Covar, Coxar) |  |
 | R1771-4.17 | De Beccave | erwähnt | vicaire général (Generalvikar); Cahors; Lesung unsicher |  |

@@ -54,8 +54,6 @@ C1747-6.2,Bertrand Bourdoncle,verheiratet,C1747-6.3,Marthe Sol,ehe,C1747-6
 C1747-6.3,Marthe Sol,Mutter,C1747-6.1,Pierre Bourdoncle,familie,C1747-6
 C1747-6.4,Pierre Gaifre,Pate,C1747-6.1,Pierre Bourdoncle,patenschaft,C1747-6
 C1747-6.5,Jeanne Miche,Patin,C1747-6.1,Pierre Bourdoncle,patenschaft,C1747-6
-C1747-7.4,Pierre Delpech [Grenada (Antillen)],Pate,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
-C1747-7.5,Pierre Delpech [Caussade],Pate in Vertretung,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
 C1747-7.6,Jeanne Delpech,Patin,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
 C1797-1.2,Valade,Vater,C1797-1.1,Marianne Valade,familie,C1797-1
 C1797-1.2,Valade,verheiratet,C1797-1.3,Marguerite Coudene,ehe,C1797-1
@@ -87,7 +85,6 @@ R1771-3.2,Jean Marcou,verheiratet,R1771-3.3,Marie Catherines,ehe,R1771-3
 R1771-3.3,Marie Catherines,Mutter,R1771-3.1,Raymond Marcou,familie,R1771-3
 R1771-4.11,Dominique Espanel,Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.13,Jacquette Lacombe,wohl Verwandte,pierre-lacombe,Pierre Lacombe,familie,R1771-4
-R1771-4.14,M. Rey,wohl Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 R1771-4.15,Marquise Delmas,unterschreibt mit,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.4,Marthe Lafon,Mutter,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 R1771-4.7,Jean Pierre Lacombe,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
@@ -148,9 +145,14 @@ laurens-cabos,Laurens Cabos,Vater,pierre-cabos,Pierre Cabos,familie,C1747-7
 marie-rey,Marie Rey,Mutter,anne-cabos,Anne Cabos,familie,R1771-4
 marie-rey,Marie Rey,Mutter,etienne-cabos,Etienne Cabos,familie,C1737-6
 marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos,familie,C1747-7
+pierre-delpech-caussade,Pierre Delpech in Caussade,Pate in Vertretung,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
+pierre-delpech-caussade,Pierre Delpech in Caussade,vertritt bei der Taufe,pierre-delpech-grenada,Pierre Delpech auf Grenada,hinweis,C1747-7
+pierre-delpech-grenada,Pierre Delpech auf Grenada,Pate,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
 pierre-lacombe,Pierre Lacombe,blutsverwandt im 3. zum 3. Grad,anne-cabos,Anne Cabos,familie,R1771-4
 pierre-lacombe,Pierre Lacombe,verheiratet,anne-cabos,Anne Cabos,ehe,R1771-4
 pierre-lacombe,Pierre Lacombe,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
 pierre-larrieu,"Pierre Larrieu, Notar",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",wohl Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
+rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",dieselbe? eher nicht,marie-rey,Marie Rey,hinweis,R1771-4
 thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",reiste 1766 mit,S1907-3.2,Grodait,beruf,S1907-3
 thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",Vetter,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2

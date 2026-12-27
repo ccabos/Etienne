@@ -170,7 +170,7 @@ Der Vorname fehlt. Drei Möglichkeiten:
 2. **Pierre**, damals 22 Jahre alt. Sein Pate lebte auf Grenada, und nach der Taufe fehlt jede sichere Spur von ihm. [Hypothese]
 3. Ein weiterer, unbekannter Bruder.
 
-Jean scheidet aus, wenn der Kaufmann von 1795 Jean ist oder wenn das im Buch genannte Sterbejahr 1796 stimmt.
+Jean scheidet aus, wenn der Kaufmann von 1795 Jean ist oder wenn das früher im Buch genannte Sterbejahr 1796 stimmt.
 
 ## 7. Wie kam Etienne nach Preußen?
 
@@ -183,7 +183,7 @@ Das Bulletin von 1907 zitiert einen Berliner Brief, dessen Empfänger „1766 mi
 | 1760 | Jean Cabos heiratet in die Verwandtschaft der Thuet ein |
 | Dezember 1766 | Thomas Thuet kehrt aus Berlin nach Caussade zurück |
 | 11. Dezember 1769 | ein Bruder stirbt in Cap-Français |
-| vor Oktober 1771 | beide Eltern sind tot |
+| vor Oktober 1771 | der Vater ist tot, die Mutter vermutlich auch |
 | 16. Juli 1772 | Etienne heiratet in Stettin |
 | 1793 | eine Palmié ist Patin seines jüngsten Sohnes in Berlin |
 
@@ -196,7 +196,7 @@ Etienne kann also von Thomas Thuet aus erster Hand gehört haben, wie man nach S
 
 ### Warum ging er?
 
-Die Quellen nennen keinen Grund, nur eine Andeutung: „motifs moins avouables“. Um 1770 löste sich die Familie in Caussade auf: Ein Bruder starb in der Karibik, die Eltern waren tot, Anne heiratete nach Réalville. [Schluss] Dazu kommt das Todesurteil gegen den älteren Bruder. Wann es fiel, wissen wir nicht. Es kann auch jünger sein als Etiennes Weggang.
+Die Quellen nennen keinen Grund, nur eine Andeutung: „motifs moins avouables“. Um 1770 löste sich die Familie in Caussade auf: Ein Bruder starb in der Karibik, der Vater war tot, die Mutter vermutlich auch, Anne heiratete nach Réalville. [Schluss] Dazu kommt das Todesurteil gegen den älteren Bruder. Wann es fiel, wissen wir nicht. Es kann auch jünger sein als Etiennes Weggang.
 
 ## 8. Grenzen dieser Auswertung
 

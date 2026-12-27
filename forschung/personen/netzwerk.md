@@ -4,69 +4,71 @@
 
 ## Umkreis der Familie Cabos
 
-Dicke Linie: Ehe. Pfeil: Verwandtschaft. Gestrichelt: Patenschaft, Zeugnis oder Beruf. „X → Vater → Y“ heißt: X ist Vater von Y.
+Dicke Linie: Ehe. Pfeil: Verwandtschaft. Gestrichelt: Patenschaft, Zeugnis oder Beruf. „X → Vater → Y“ heißt: X ist Vater von Y. Gleiche Namen in zwei Kästen sind Absicht: Entweder nennt die Quelle zwei Personen, oder die Gleichsetzung ist nicht belegt.
 
 ```mermaid
 graph LR
   n0["Etienne Prunes<br/><i>Meister-Wundarzt</i>"]
   n1["Claire Saint-Geniès"]
-  n2["Pierre Delpech [Grenada (Antillen)]"]
-  n3["Pierre Delpech [Caussade]"]
-  n4["Jeanne Delpech"]
-  n5["Raymond Rochin<br/><i>Vertreter des königlichen Prokurators</i>"]
-  n6["Joseph Laëns<br/><i>Wundarzt</i>"]
-  n7["Pierre Alauzet<br/><i>königlicher Notar</i>"]
-  n8["Pierre Soulié<br/><i>Kaufmann</i>"]
-  n9["Gisbert<br/><i>Prior</i>"]
-  n10["M. Rey"]
-  n11["Jean Teulières<br/><i>Großkaufmann</i>"]
-  n12["Laurens Teulières"]
-  n13["Lafond<br/><i>reformierter Pastor</i>"]
-  n14["Anne Cabos"]:::cabos
-  n15["Antoine Lacombe, königlicher Notar"]
-  n16["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
-  n17["älterer Bruder Cabos („effigié“)"]:::cabos
-  n18["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
-  n19["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
-  n20["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n21["Jeanne Fournier"]
-  n22["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n23["Marie Rey"]
-  n24["Pierre Cabos"]:::cabos
-  n25["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
-  n26["Pierre Larrieu, Notar"]
-  n0 -.->|"Pate"| n19
-  n1 -.->|"Patin"| n19
-  n2 -.->|"Pate"| n24
-  n3 -.->|"Pate in Vertretung"| n24
-  n4 -.->|"Patin"| n24
-  n5 -.-|"Zeuge"| n22
-  n6 -.-|"Zeuge"| n22
-  n7 -.-|"Zeuge"| n22
-  n8 -.-|"Zeuge"| n22
-  n9 -.-|"Geistlicher"| n22
-  n10 -->|"wohl Verwandte"| n14
-  n11 -->|"leiblicher Vetter"| n20
-  n12 -->|"Vetter"| n20
-  n13 -.-|"Geistlicher"| n20
-  n15 -.-|"Notar"| n20
-  n15 -->|"Vater"| n25
-  n16 -->|"Bruder"| n19
-  n17 -->|"älterer Bruder"| n19
-  n18 -->|"wohl nahe Verwandte"| n14
-  n18 -->|"wohl Ehefrau"| n26
-  n20 ===|"verheiratet"| n21
-  n22 -->|"Vater"| n14
-  n22 -->|"Vater"| n19
-  n22 -->|"Vater"| n20
-  n22 ===|"verheiratet"| n23
-  n22 -->|"Vater"| n24
-  n23 -->|"Mutter"| n14
-  n23 -->|"Mutter"| n19
-  n23 -->|"Mutter"| n24
-  n25 -->|"blutsverwandt im 3. zum 3. Grad"| n14
-  n25 ===|"verheiratet"| n14
-  n25 -->|"Vetter"| n20
+  n2["Jeanne Delpech"]
+  n3["Raymond Rochin<br/><i>Vertreter des königlichen Prokurators</i>"]
+  n4["Joseph Laëns<br/><i>Wundarzt</i>"]
+  n5["Pierre Alauzet<br/><i>königlicher Notar</i>"]
+  n6["Pierre Soulié<br/><i>Kaufmann</i>"]
+  n7["Gisbert<br/><i>Prior</i>"]
+  n8["Jean Teulières<br/><i>Großkaufmann</i>"]
+  n9["Laurens Teulières"]
+  n10["Lafond<br/><i>reformierter Pastor</i>"]
+  n11["Anne Cabos"]:::cabos
+  n12["Antoine Lacombe, königlicher Notar"]
+  n13["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
+  n14["älterer Bruder Cabos („effigié“)"]:::cabos
+  n15["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
+  n16["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
+  n17["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n18["Jeanne Fournier"]
+  n19["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n20["Marie Rey"]
+  n21["Pierre Cabos"]:::cabos
+  n22["Pierre Delpech in Caussade"]
+  n23["Pierre Delpech auf Grenada"]
+  n24["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
+  n25["Pierre Larrieu, Notar"]
+  n26["M. oder A. Rey, unterschreibt 1771"]
+  n0 -.->|"Pate"| n16
+  n1 -.->|"Patin"| n16
+  n2 -.->|"Patin"| n21
+  n3 -.-|"Zeuge"| n19
+  n4 -.-|"Zeuge"| n19
+  n5 -.-|"Zeuge"| n19
+  n6 -.-|"Zeuge"| n19
+  n7 -.-|"Geistlicher"| n19
+  n8 -->|"leiblicher Vetter"| n17
+  n9 -->|"Vetter"| n17
+  n10 -.-|"Geistlicher"| n17
+  n12 -.-|"Notar"| n17
+  n12 -->|"Vater"| n24
+  n13 -->|"Bruder"| n16
+  n14 -->|"älterer Bruder"| n16
+  n15 -->|"wohl nahe Verwandte"| n11
+  n15 -->|"wohl Ehefrau"| n25
+  n17 ===|"verheiratet"| n18
+  n19 -->|"Vater"| n11
+  n19 -->|"Vater"| n16
+  n19 -->|"Vater"| n17
+  n19 ===|"verheiratet"| n20
+  n19 -->|"Vater"| n21
+  n20 -->|"Mutter"| n11
+  n20 -->|"Mutter"| n16
+  n20 -->|"Mutter"| n21
+  n22 -.->|"Pate in Vertretung"| n21
+  n22 -.-|"vertritt bei der Taufe"| n23
+  n23 -.->|"Pate"| n21
+  n24 -->|"blutsverwandt im 3. zum 3. Grad"| n11
+  n24 ===|"verheiratet"| n11
+  n24 -->|"Vetter"| n17
+  n26 -->|"wohl Verwandte"| n11
+  n26 -.-|"dieselbe? eher nicht"| n20
   classDef cabos fill:#7a1f1f,color:#fff,stroke:#4a0f0f
 ```
 
@@ -90,13 +92,15 @@ graph LR
 | Laurens Cabos | verheiratet | Marie Rey | C1737-6, C1747-7, R1729-1, R1771-4 |
 | Laurens Cabos | Vater | Pierre Cabos | C1747-7 |
 | Laurens Teulières | Vetter | Jean Cabos | S1760-1 |
-| M. Rey | wohl Verwandte | Anne Cabos | R1771-4 |
+| M. oder A. Rey, unterschreibt 1771 | wohl Verwandte | Anne Cabos | R1771-4 |
+| M. oder A. Rey, unterschreibt 1771 | dieselbe? eher nicht | Marie Rey | R1771-4 |
 | Marie Rey | Mutter | Anne Cabos | R1771-4 |
 | Marie Rey | Mutter | Etienne Cabos | C1737-6 |
 | Marie Rey | Mutter | Pierre Cabos | C1747-7 |
 | Pierre Alauzet | Zeuge | Laurens Cabos | R1729-1 |
-| Pierre Delpech [Caussade] | Pate in Vertretung | Pierre Cabos | C1747-7 |
-| Pierre Delpech [Grenada (Antillen)] | Pate | Pierre Cabos | C1747-7 |
+| Pierre Delpech auf Grenada | Pate | Pierre Cabos | C1747-7 |
+| Pierre Delpech in Caussade | Pate in Vertretung | Pierre Cabos | C1747-7 |
+| Pierre Delpech in Caussade | vertritt bei der Taufe | Pierre Delpech auf Grenada | C1747-7 |
 | Pierre Lacombe | verheiratet | Anne Cabos | R1771-4 |
 | Pierre Lacombe | blutsverwandt im 3. zum 3. Grad | Anne Cabos | R1771-4 |
 | Pierre Lacombe | Vetter | Jean Cabos | S1760-1 |

@@ -157,7 +157,7 @@ eintraege:
       - "„feus“ steht im Plural vor beiden Elternnamen, und Anne handelt als „vollkommen freie Person“ ohne elterliche Einwilligung. Vermutlich waren also beide Eltern tot."
       - "Unterschrift „Cabos de larrieu“: eine bisher unbekannte Frau namens Cabos, wohl Ehefrau des Notars Larrieu. Anne wohnte seit über einem Jahr in Réalville, möglicherweise bei ihr."
       - "Dritter zu drittem Grad nach kirchlicher Zählung: gemeinsame Urgroßeltern."
-      - "Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Die Mutter ist es nach „feus“ eher nicht, sondern wohl jemand aus der Familie Rey in Réalville."
+      - "Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Ob es die Mutter Marie Rey ist, bleibt offen. Dagegen spricht der Text: „feus“ steht im Plural, und nur der Bräutigam heiratet mit Einwilligung der Eltern, Anne nicht. Dann wäre es jemand aus der Familie Rey in Réalville. Entscheiden würde der Begräbniseintrag der Mutter oder eine sichere Unterschrift von ihr."
     personen:
       - {nr: 1, name: "M.r pierre Lacombe", vn: Pierre, nn: Lacombe, rolle: braeutigam, g: m, alter: 35, stand: Monsieur, ort: Caussade, unterschrift: ja}
       - {nr: 2, name: "Dem.lle anne Cabos", vn: Anne, nn: Cabos, rolle: braut, g: w, alter: 29, stand: Demoiselle, ort: Réalville, unterschrift: ja}
@@ -184,6 +184,7 @@ eintraege:
       - {von: 12, art: "wohl nahe Verwandte", zu: 2}
       - {von: 13, art: "wohl Verwandte", zu: 1}
       - {von: 14, art: "wohl Verwandte", zu: 2}
+      - {von: 14, art: "dieselbe? eher nicht", zu: 6}
   - nr: 5
     art: begraebnis
     datum: 1771-10-07

@@ -1,0 +1,66 @@
+seite:
+  id: S1907
+  titel: "„Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144)"
+  ort: Berlin / Caussade
+  quellenart: Sekundärquelle (Aufsatz mit Briefauszügen)
+  jahr: 1786
+  datierung: "Der Aufsatz erschien 1907, die zitierten Briefe stammen aus den Jahren 1781–1786 und später."
+  sprache: Französisch
+  schreiber: "Verfasser im vorliegenden Auszug nicht genannt"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/bulletin-1907.jpg"}
+  archiv: "Bulletin archéologique et historique de la Société archéologique de Tarn-et-Garonne, Tome 35, 1907 (Gallica)"
+  signatur: "ark:/12148/bpt6k5663511j"
+  link: "https://gallica.bnf.fr/ark:/12148/bpt6k5663511j"
+  status: "Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch"
+  bemerkungen:
+    - "Im Repo liegen nur drei Seiten des Aufsatzes (sources/). Der Anfang vor S. 142 und das Ende nach S. 144 sollten bei Gallica geholt werden: Dort dürfte stehen, wer die Adressaten der Briefe waren."
+eintraege:
+  - nr: 1
+    art: nachricht
+    datum: 1802-01-01
+    datum_unsicher: true
+    titel: "Etienne Cabos und sein „effigierter“ älterer Bruder"
+    original: |-
+      L'un de ces déserteurs, Etienne Cabos, dont le frère aîné avait été effigié à Caussade pour je ne sais quel méfait, avait été chassé de Hollande par l'occupation française en 1792 ; dans sa fuite précipitée, il avait perdu ses hardes. Cet aventurier se fit tour à tour barbier, dentiste, parfumeur, engagé au régiment dé Brévern ; il reçut force coups de schlague pour apprendre l'exercice à la prussienne. Sa femme, après avoir capté la succession d'un officier, était, avec son mari et ses enfants, réduite à l'hôpital en 1802.
+    uebersetzung: |-
+      Einer dieser Deserteure, Etienne Cabos, dessen älterer Bruder in Caussade wegen irgendeiner Missetat im Bildnis hingerichtet worden war, war 1792 durch die französische Besatzung aus Holland vertrieben worden; bei seiner überstürzten Flucht hatte er seine Habe verloren. Dieser Abenteurer wurde nacheinander Barbier, Zahnarzt, Parfümeur und ließ sich beim Regiment de Brévern anwerben; er bekam kräftig Stockschläge, um das preußische Exerzieren zu lernen. Seine Frau war, nachdem sie die Erbschaft eines Offiziers an sich gebracht hatte, 1802 mit ihrem Mann und ihren Kindern auf das Hospital angewiesen.
+    personen:
+      - {nr: 1, name: "Etienne Cabos", vn: Etienne, nn: Cabos, rolle: erwaehnt, g: m, beruf: "barbier, dentiste, parfumeur (Barbier, Zahnarzt, Parfümeur)", ort: Berlin, lebt: ja}
+      - {nr: 2, name: "le frère aîné", nn: Cabos, rolle: erwaehnt, g: m, ort: Caussade, geburt: [1729, 1737], bemerkung: "Vorname nicht genannt; Geburtsspanne erschlossen aus der Heirat der Eltern 1729 und der Geburt Etiennes 1737"}
+    beziehungen:
+      - {von: 2, art: älterer Bruder, zu: 1}
+  - nr: 2
+    art: nachricht
+    datum: 1784-12-28
+    titel: "Thomas Thuet fragt nach Berlin"
+    original: |-
+      Dans une lettre du 28 décembre 1784, on voit que Thomas Thuet consultait son cousin, J.-M. Palmié, sur un projet d'envoyer son frère, Jean Thuet, en Allemagne pour y lever une boutique d'apothicaire.
+    uebersetzung: |-
+      Aus einem Brief vom 28. Dezember 1784 geht hervor, dass Thomas Thuet seinen Vetter J.-M. Palmié über den Plan befragte, seinen Bruder Jean Thuet nach Deutschland zu schicken, um dort eine Apotheke zu eröffnen.
+    personen:
+      - {nr: 1, name: "Thomas Thuet", vn: Thomas, nn: Thuet, rolle: erwaehnt, g: m, lebt: ja}
+      - {nr: 2, name: "J.-M. Palmié", vn: "Jean-M.", nn: Palmié, rolle: erwaehnt, g: m, beruf: "marchand de vin (Weinhändler)", ort: Berlin, lebt: ja}
+      - {nr: 3, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, beruf: "apothicaire (Apotheker, geplant)", lebt: ja}
+      - {nr: 4, name: "Antoine Palmié", vn: Antoine, nn: Palmié, rolle: erwaehnt, g: m, beruf: "apothicaire (Apotheker)", ort: Berlin, lebt: nein}
+    beziehungen:
+      - {von: 1, art: Vetter, zu: 2}
+      - {von: 3, art: Bruder, zu: 1}
+      - {von: 4, art: Onkel, zu: 2}
+  - nr: 3
+    art: nachricht
+    datum: 1786-11-21
+    titel: "Gemeinsame Reise des Adressaten mit „directeur Grodait“ im Jahr 1766"
+    original: |-
+      M. de Launay, chef de la régie, a son congé, le directeur Grodait, avec lequel vous avez voyagé en 1766, a été congédié;
+    uebersetzung: |-
+      Herr de Launay, der Leiter der Regie, hat seinen Abschied bekommen; Direktor Grodait, mit dem Sie 1766 gereist sind, ist entlassen worden.
+    anmerkungen:
+      - "Der Adressat ist im Auszug nicht namentlich genannt. Unmittelbar davor ist von Palmiés „cousin“ die Rede, was zu Thuet passen würde."
+      - "1766 richtete Friedrich II. seine französisch geführte Zollverwaltung (Régie) unter de Launay ein. Der Adressat war also genau zu dieser Zeit mit einem späteren Direktor unterwegs."
+    personen:
+      - {nr: 1, name: "vous (Adressat, Palmiés Vetter)", rolle: erwaehnt, g: m, lebt: ja, bemerkung: "vielleicht Thuet"}
+      - {nr: 2, name: "directeur Grodait", nn: Grodait, rolle: erwaehnt, g: m, beruf: "directeur de la régie (Direktor der Zollverwaltung)", ort: Preußen, lebt: ja}
+      - {nr: 3, name: "M. de Launay", nn: "de Launay", rolle: erwaehnt, g: m, beruf: "chef de la régie (Leiter der Zollverwaltung)", ort: Berlin, lebt: ja}
+    beziehungen:
+      - {von: 1, art: "reiste 1766 mit", zu: 2}

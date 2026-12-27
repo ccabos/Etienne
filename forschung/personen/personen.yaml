@@ -1,0 +1,160 @@
+# Personen = von Hand geprüfte Gleichsetzungen von Erwähnungen.
+# Eine Erwähnung (z. B. C1737-6.2 = Seite C1737, Eintrag 6, Person 2) wird nie überschrieben;
+# hier steht nur, wer mit wem dieselbe Person ist, wie sicher das ist und warum.
+# sicherheit: sicher | wahrscheinlich | möglich
+personen:
+  laurens-cabos:
+    name: Laurens Cabos
+    kreis: Kernfamilie Cabos
+    leben: "† zwischen 3. Februar 1760 und 2. Oktober 1771"
+    erwaehnungen:
+      - {id: R1729-1.1, sicherheit: sicher}
+      - {id: C1737-6.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau"}
+      - {id: C1747-7.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau"}
+      - {id: S1760-1.3, sicherheit: wahrscheinlich, grund: "Name und Ort; das Original des Vertrags fehlt"}
+      - {id: R1771-4.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+    notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771), ein sozialer Aufstieg."
+  marie-rey:
+    name: Marie Rey
+    kreis: Kernfamilie Cabos
+    leben: "aus Réalville; † vermutlich vor dem 2. Oktober 1771"
+    erwaehnungen:
+      - {id: R1729-1.2, sicherheit: sicher}
+      - {id: C1737-6.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1747-7.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: R1771-4.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  etienne-cabos:
+    name: Etienne Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* 9. Juli 1737 Caussade, † 1808 Berlin (laut Buch)"
+    erwaehnungen:
+      - {id: C1737-6.1, sicherheit: sicher}
+      - {id: S1907-1.1, sicherheit: sicher, grund: "Herkunft Caussade, Holland, Zahnarzt, Berlin"}
+  pierre-cabos:
+    name: Pierre Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* 1. November 1747 Caussade"
+    erwaehnungen:
+      - {id: C1747-7.1, sicherheit: sicher}
+    notiz: "1761 erst 13 Jahre alt; scheidet als „frère aîné“ aus."
+  anne-cabos:
+    name: Anne Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* um 1742"
+    erwaehnungen:
+      - {id: R1771-4.2, sicherheit: sicher}
+  jean-cabos:
+    name: Jean Cabos
+    kreis: Kernfamilie Cabos
+    leben: "† zwischen Februar 1760 und 19. Dezember 1797; das Buch nennt den 4. November 1796 ohne sichtbaren Beleg"
+    erwaehnungen:
+      - {id: S1760-1.1, sicherheit: sicher}
+      - {id: S1760-2.1, sicherheit: sicher}
+      - {id: C1797-4.3, sicherheit: sicher, grund: "Ehefrau Jeanne Fournier, Kaufmann, Verwandtschaft Teulières"}
+  bruder-effigie:
+    name: "älterer Bruder Cabos („effigié“)"
+    kreis: Kernfamilie Cabos
+    leben: "älter als Etienne, also * vor Juli 1737"
+    erwaehnungen:
+      - {id: S1907-1.2, sicherheit: sicher}
+    notiz: "Könnte mit Jean Cabos identisch sein. Bewusst nicht zusammengelegt, siehe Bericht 02."
+  cabos-de-larrieu:
+    name: "[Vorname unbekannt] Cabos, verh. Larrieu"
+    kreis: Kernfamilie Cabos
+    leben: "1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.12, sicherheit: sicher}
+    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit Notar Larrieu sollte in den Büchern von Réalville oder Caussade stehen."
+  jeanne-fournier:
+    name: Jeanne Fournier
+    kreis: Fournier
+    leben: "* um 1730, † 19. Dezember 1797 Caussade"
+    erwaehnungen:
+      - {id: S1760-1.2, sicherheit: sicher}
+      - {id: S1760-2.2, sicherheit: sicher}
+      - {id: C1797-4.1, sicherheit: sicher, grund: "Name und Ehemann"}
+  pierre-lacombe:
+    name: Pierre Lacombe
+    kreis: Lacombe
+    leben: "* um 1736"
+    erwaehnungen:
+      - {id: R1771-4.1, sicherheit: sicher}
+      - {id: S1760-1.7, sicherheit: möglich, grund: "1760 etwa 24 Jahre alt und „praticien“, passend für einen Notarssohn; Vetter des Jean Cabos, was zum Ehehindernis von 1771 passt"}
+  antoine-lacombe:
+    name: Antoine Lacombe, königlicher Notar
+    kreis: Lacombe
+    leben: "lebte 1771"
+    erwaehnungen:
+      - {id: R1771-4.3, sicherheit: sicher}
+      - {id: S1760-1.5, sicherheit: wahrscheinlich, grund: "gleiches Amt, gleicher Ort, elf Jahre Abstand"}
+  pierre-larrieu:
+    name: Pierre Larrieu, Notar
+    kreis: Larrieu
+    leben: "lebte 1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.10, sicherheit: sicher}
+  geraud-linon:
+    name: Géraud Linon, Schneider
+    kreis: Linon
+    leben: "in Caussade 1737–1747"
+    erwaehnungen:
+      - {id: C1737-4.2, sicherheit: sicher}
+      - {id: C1747-1.2, sicherheit: sicher, grund: "seltener Name und dieselbe Ehefrau"}
+  antoinette-queilles:
+    name: Antoinette Queilles
+    kreis: Queilles
+    leben: "in Caussade 1737–1747"
+    erwaehnungen:
+      - {id: C1737-4.3, sicherheit: sicher}
+      - {id: C1747-1.3, sicherheit: sicher, grund: "seltener Name und derselbe Ehemann"}
+  jean-delteil:
+    name: Jean Delteil
+    kreis: Ortspersonal
+    leben: "in Caussade 1737–1747, vielleicht Totengräber oder Küster"
+    erwaehnungen:
+      - {id: C1737-3.4, sicherheit: sicher}
+      - {id: C1747-4.5, sicherheit: wahrscheinlich, grund: "gleiche Rolle (Begräbniszeuge), beide Male schreibunkundig"}
+      - {id: C1747-5.3, sicherheit: wahrscheinlich, grund: "wie C1747-4.5"}
+  antoine-bosc:
+    name: Antoine Bosc
+    kreis: Ortspersonal
+    leben: "in Caussade 1747"
+    erwaehnungen:
+      - {id: C1747-4.4, sicherheit: sicher}
+      - {id: C1747-5.2, sicherheit: sicher, grund: "gleicher Tag, gleiche Rolle"}
+  jean-serrieres:
+    name: Jean Serrières, Glöckner
+    kreis: Ortspersonal
+    leben: "in Réalville 1771"
+    erwaehnungen:
+      - {id: R1771-1.2, sicherheit: sicher}
+      - {id: R1771-2.4, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-3.4, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-5.5, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-6.6, sicherheit: sicher, grund: "Beruf genannt"}
+  lacroix-vikar:
+    name: "Lacroix, Vikar in Caussade, später Pfarrer von Floyrac"
+    kreis: Geistliche
+    leben: "1737–1747"
+    erwaehnungen:
+      - {id: C1737-0.1, sicherheit: sicher}
+      - {id: C1747-0.2, sicherheit: wahrscheinlich, grund: "gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig"}
+  seyt-pfarrer:
+    name: "Seyt oder Feyt, Pfarrer von Caussade"
+    kreis: Geistliche
+    leben: "1737–1747"
+    erwaehnungen:
+      - {id: C1737-0.2, sicherheit: sicher}
+      - {id: C1747-0.1, sicherheit: sicher, grund: "gleiches Amt, gleiche Unterschrift"}
+  hebray-vikar:
+    name: Jean Pierre Hebray, Vikar
+    kreis: Geistliche
+    leben: "in Réalville 1771"
+    erwaehnungen:
+      - {id: R1771-0.1, sicherheit: sicher}
+
+# Paare, die trotz ähnlicher Namen NICHT dieselbe Person sind.
+nicht_identisch:
+  - {a: C1747-7.4, b: C1747-7.5, grund: "Der Text unterscheidet ausdrücklich den Paten auf Grenada vom „anderen“ Pierre Delpech in Caussade."}
+  - {a: C1747-7.1, b: S1907-1.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
+  - {a: R1771-4.14, b: R1771-4.6, grund: "Marie Rey gilt im selben Eintrag als verstorben („feus“, Lesart Plural)."}

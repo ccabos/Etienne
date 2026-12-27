@@ -1,0 +1,185 @@
+seite:
+  id: C1747
+  titel: "Caussade, Oktober–November 1747"
+  ort: Caussade
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1747
+  datierung: "Das Jahr ist in fünf Einträgen ausgeschrieben („mil sept cens quarante sept“)."
+  sprache: Französisch
+  schreiber: "Pfarrer Seyt/Feyt (1, 7), Lacroix, Pfarrer von Floyrac (2, 3), Vikar Montaignes (4–6)"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/1740-11-01-Geburt Pierre.jpg (Dateiname nennt irrtümlich 1740)"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "Gegenseite: nur einzelne Randvermerke sichtbar."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1747-10-18
+    titel: "Geistliche der Seite"
+    personen:
+      - {nr: 1, name: "Seyt Curé", nn: Seyt, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: Caussade, unterschrift: ja, lesung: unsicher, varianten: [Feyt]}
+      - {nr: 2, name: "Lacroix curé de floyrac", nn: Lacroix, rolle: priester, g: m, beruf: "curé de Floyrac (Pfarrer von Floyrac)", ort: Floyrac, unterschrift: ja}
+      - {nr: 3, name: "Montaignes vic", nn: Montaignes, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: taufe
+    datum: 1747-10-18
+    ereignis: 1747-10-15
+    rand: "Bat."
+    titel: "Marie Linon"
+    original: |-
+      Marie Linon, fille de geraud Linon tailleur d'habitz et d'antoinette queilles —
+      mariés de la présente ville, est née le quinziéme octobre mil sept cents quarante
+      sept, et a été batisée le dixhuitiéme desd. mois et an. parrein jean antoine Caors, —
+      et marreine jeanne Marie linon signés,
+      marie linon   caors
+      Seyt [Feyt?] Curé
+    uebersetzung: |-
+      Marie Linon, Tochter des Schneiders Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 15. Oktober 1747 geboren und am 18. desselben Monats und Jahres getauft worden. Pate: Jean Antoine Caors; Patin: Jeanne Marie Linon. Sie haben unterschrieben: Marie Linon – Caors – Seyt [Feyt?], Pfarrer.
+    personen:
+      - {nr: 1, name: "Marie Linon", vn: Marie, nn: Linon, rolle: kind, g: w, ort: Caussade}
+      - {nr: 2, name: "geraud Linon", vn: Géraud, nn: Linon, rolle: vater, g: m, beruf: "tailleur d'habits (Schneider)", ort: Caussade}
+      - {nr: 3, name: "antoinette queilles", vn: Antoinette, nn: Queilles, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "jean antoine Caors", vn: "Jean Antoine", nn: Caors, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "jeanne Marie linon / marie linon", vn: "Jeanne Marie", nn: Linon, rolle: patin, g: w, unterschrift: ja}
+  - nr: 2
+    art: taufe
+    datum: 1747-10-22
+    ereignis: 1747-10-21
+    rand: "Bat."
+    titel: "Jean Marcilhac"
+    original: |-
+      jean Marcilhac fils de jacques marcilhac serger et de jeanne
+      martin mariés de cette ville est né Le vingtuniéme octobre mil sept
+      cens quarante sept et a été baptisé Le Lendemain, parrain jean
+      marcilhac tailleur son oncle de La par<oisse> d'auty, marreine jeanne
+      grimal de martin non signés pour ne sçavoir.
+      Lacroix curé de floyrac.
+    uebersetzung: |-
+      Jean Marcilhac, Sohn des Sergewebers Jacques Marcilhac und der Jeanne Martin, Eheleute in dieser Stadt, ist am 21. Oktober 1747 geboren und am folgenden Tag getauft worden. Pate: sein Onkel Jean Marcilhac, Schneider aus der Pfarrei Auty; Patin: Jeanne Grimal, Ehefrau Martin. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Pfarrer von Floyrac.
+    personen:
+      - {nr: 1, name: "jean Marcilhac", vn: Jean, nn: Marcilhac, rolle: kind, g: m, ort: Caussade}
+      - {nr: 2, name: "jacques marcilhac", vn: Jacques, nn: Marcilhac, rolle: vater, g: m, beruf: "serger (Sergeweber)", ort: Caussade}
+      - {nr: 3, name: "jeanne martin", vn: Jeanne, nn: Martin, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "jean marcilhac", vn: Jean, nn: Marcilhac, rolle: pate, g: m, beruf: "tailleur (Schneider)", ort: Auty, unterschrift: nein}
+      - {nr: 5, name: "jeanne grimal de martin", vn: Jeanne, nn: Grimal, nn_alt: [Martin], rolle: patin, g: w, unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: Onkel, zu: 1}
+      - {von: 5, art: "angeheiratete Verwandte (Familie Martin)", zu: 3}
+  - nr: 3
+    art: taufe
+    datum: 1747-10-22
+    ereignis: 1747-10-20
+    rand: "Bat."
+    titel: "Jeanne Courtés"
+    original: |-
+      jeanne courtés fille de jean courtés tisseran et de catheri<ne>
+      claret mariés de cette ville est née le vingtiéme octobre mil sept
+      cens quarante sept et a été baptisée le vingt deux du meme mois et
+      an, parrain Antoine bourrel travailleur, marreine jeanne
+      bayol de courtés sa grande mere qui n'ont signé pour ne sçavoi<r>
+      Lacroix curé de floyrac.
+    uebersetzung: |-
+      Jeanne Courtés, Tochter des Webers Jean Courtés und der Catherine Claret, Eheleute in dieser Stadt, ist am 20. Oktober 1747 geboren und am 22. desselben Monats und Jahres getauft worden. Pate: der Tagelöhner Antoine Bourrel; Patin: ihre Großmutter Jeanne Bayol, Ehefrau Courtés. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Pfarrer von Floyrac.
+    personen:
+      - {nr: 1, name: "jeanne courtés", vn: Jeanne, nn: Courtés, rolle: kind, g: w, ort: Caussade}
+      - {nr: 2, name: "jean courtés", vn: Jean, nn: Courtés, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: Caussade}
+      - {nr: 3, name: "catherine claret", vn: Catherine, nn: Claret, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "Antoine bourrel", vn: Antoine, nn: Bourrel, rolle: pate, g: m, beruf: "travailleur (Tagelöhner)", unterschrift: nein}
+      - {nr: 5, name: "jeanne bayol de courtés", vn: Jeanne, nn: Bayol, nn_alt: [Courtés], rolle: patin, g: w, unterschrift: nein}
+    beziehungen:
+      - {von: 5, art: Großmutter, zu: 1}
+      - {von: 5, art: Mutter, zu: 2}
+  - nr: 4
+    art: begraebnis
+    datum: 1747-10-29
+    ereignis: 1747-10-28
+    rand: "Sep"
+    titel: "Marguerite Bonet"
+    original: |-
+      margueritte bonet fille a jean cordier, et a guillalme fontalbe agée de deux
+      ans mourut le vingt huit octobre mil sept cens quarante sept et feut enseveli<e>
+      le lendemain dans le cymetiere de cette ville presans antoine bosc et jean delteil
+      non signes pour ne sçavoir.
+      Montaignes vic<aire>
+    uebersetzung: |-
+      Marguerite Bonet, Tochter des Seilers Jean [Bonet] und der Guillalme Fontalbe, zwei Jahre alt, starb am 28. Oktober 1747 und wurde am folgenden Tag auf dem Friedhof dieser Stadt begraben. Anwesend: Antoine Bosc und Jean Delteil, die nicht unterschrieben haben, weil sie es nicht können. Montaignes, Vikar.
+    anmerkungen:
+      - "„jean cordier“ wird als Berufsangabe (cordier = Seiler) gelesen. Möglich wäre auch ein Familienname Cordier."
+    personen:
+      - {nr: 1, name: "margueritte bonet", vn: Marguerite, nn: Bonet, rolle: verstorben, g: w, alter: 2, ort: Caussade}
+      - {nr: 2, name: "jean [bonet] cordier", vn: Jean, nn: Bonet, nn_alt: [Cordier], rolle: vater, g: m, beruf: "cordier (Seiler)", ort: Caussade}
+      - {nr: 3, name: "guillalme fontalbe", vn: Guillalme, nn: Fontalbe, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "antoine bosc", vn: Antoine, nn: Bosc, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 5
+    art: begraebnis
+    datum: 1747-10-29
+    ereignis: 1747-10-28
+    rand: "Sep"
+    titel: "Jeanne Prunes, Müllerin"
+    original: |-
+      jeanne prunes [Ende verschmiert] muniere de m<...> [moulin? mr?] jaquot agée d'environ soixante cinq ans mourut
+      le vingt huit octobre mil sept cens quarante sept et feut ensevelie le lendemain
+      dans le cymetiere de cette ville, presans antoine bosc et jean delteil non signés
+      pour ne sçavoir.
+      Montaignes vic<aire>
+    uebersetzung: |-
+      Jeanne Prunes, Müllerin [der Mühle?] Jaquot, etwa fünfundsechzig Jahre alt, starb am 28. Oktober 1747 und wurde am folgenden Tag auf dem Friedhof dieser Stadt begraben. Anwesend: Antoine Bosc und Jean Delteil, die nicht unterschrieben haben, weil sie es nicht können. Montaignes, Vikar.
+    personen:
+      - {nr: 1, name: "jeanne prunes", vn: Jeanne, nn: Prunes, rolle: verstorben, g: w, alter: 65, beruf: "meunière (Müllerin)", ort: Caussade, lesung: unsicher}
+      - {nr: 2, name: "antoine bosc", vn: Antoine, nn: Bosc, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 6
+    art: taufe
+    datum: 1747-10-01
+    ereignis: 1747-09-30
+    rand: "Sep [sic, der Text ist eine Taufe]"
+    titel: "Pierre Bourdoncle"
+    original: |-
+      pierre bourdoncle fils legitime a bertrand travailleur, et a marthe sol mariés
+      de grifoulet p<rese>nte p<ar>oiss<e> né le trente septambre a eté baptisé le premier octobre
+      de la meme année parrain pierre gaifre [gaisse?], marraine jeanne miche [micla?] non signé
+      pour ne sçavoir:
+      Montaignes vic<aire>
+    uebersetzung: |-
+      Pierre Bourdoncle, ehelicher Sohn des Tagelöhners Bertrand [Bourdoncle] und der Marthe Sol, Eheleute aus Grifoulet in hiesiger Pfarrei, geboren am 30. September, ist am 1. Oktober desselben Jahres getauft worden. Pate: Pierre Gaifre [Gaisse?]; Patin: Jeanne Miche [Micla?]. Nicht unterschrieben, weil sie es nicht können. Montaignes, Vikar.
+    anmerkungen:
+      - "Nachtrag: Die Taufe vom 1. Oktober steht hinter Einträgen von Ende Oktober."
+    personen:
+      - {nr: 1, name: "pierre bourdoncle", vn: Pierre, nn: Bourdoncle, rolle: kind, g: m, ort: "Grifolet (Caussade)"}
+      - {nr: 2, name: "bertrand [bourdoncle]", vn: Bertrand, nn: Bourdoncle, rolle: vater, g: m, beruf: "travailleur (Tagelöhner)", ort: "Grifolet (Caussade)"}
+      - {nr: 3, name: "marthe sol", vn: Marthe, nn: Sol, rolle: mutter, g: w, ort: "Grifolet (Caussade)"}
+      - {nr: 4, name: "pierre gaifre", vn: Pierre, nn: Gaifre, rolle: pate, g: m, unterschrift: nein, lesung: unsicher, varianten: [Gaisse]}
+      - {nr: 5, name: "jeanne miche", vn: Jeanne, nn: Miche, rolle: patin, g: w, unterschrift: nein, lesung: unsicher, varianten: [Micla]}
+  - nr: 7
+    art: taufe
+    datum: 1747-11-01
+    ereignis: 1747-11-01
+    rand: "Bat."
+    titel: "Pierre Cabos"
+    original: |-
+      Pierre Cabos fils du sieur Laurens cabos marchand et de
+      Demoiselle marie Rey mariés de La presente ville est né Le premier
+      novembre Mil sept cent quarante sept et a esté Baptisé, Le
+      même jour, parrain Le sieur pierre Delpech habitant de L'jsle de
+      La grenade en amerique d'jcy absent L'autre S.r pierre delpech —
+      habitant de cette ville tenant sa place, et marraine demoiselle
+      jeanne Delpech signés avec nous
+      pierre delpech   jeanne Delpech
+      Seyt [Feyt?] curé
+    uebersetzung: |-
+      Pierre Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 1. November 1747 geboren und am selben Tag getauft worden. Pate: der Sieur Pierre Delpech, Einwohner der Insel Grenada in Amerika, hier abwesend, an dessen Stelle der andere Sieur Pierre Delpech, Einwohner dieser Stadt, trat; Patin: Demoiselle Jeanne Delpech. Sie haben mit uns unterschrieben. Pierre Delpech – Jeanne Delpech – Seyt [Feyt?], Pfarrer.
+    anmerkungen:
+      - "Das Jahr ist 1747, nicht 1740."
+      - "Grenada war 1747 französische Kolonie. „habitant“ heißt auf den Antillen oft auch Pflanzer; sicher ist hier nur der Wohnsitz."
+    personen:
+      - {nr: 1, name: "Pierre Cabos", vn: Pierre, nn: Cabos, rolle: kind, g: m, ort: Caussade}
+      - {nr: 2, name: "sieur Laurens cabos", vn: Laurens, nn: Cabos, rolle: vater, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Demoiselle marie Rey", vn: Marie, nn: Rey, rolle: mutter, g: w, stand: Demoiselle, ort: Caussade}
+      - {nr: 4, name: "sieur pierre Delpech, habitant de l'isle de la Grenade", vn: Pierre, nn: Delpech, rolle: pate, g: m, stand: Sieur, ort: "Grenada (Antillen)"}
+      - {nr: 5, name: "l'autre S.r pierre delpech", vn: Pierre, nn: Delpech, rolle: pate_vertreter, g: m, stand: Sieur, ort: Caussade, unterschrift: ja}
+      - {nr: 6, name: "demoiselle jeanne Delpech", vn: Jeanne, nn: Delpech, rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}

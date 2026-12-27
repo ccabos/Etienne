@@ -1,0 +1,67 @@
+# Bericht 01: Wo die Register dem Buch widersprechen
+
+Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind. Das Buch wurde nicht geändert.
+
+## Die vier wichtigsten Punkte
+
+### 1. Pierre Cabos wurde 1747 geboren, nicht 1740
+
+Im Text steht ausgeschrieben „Mil sept cent quarante sept“. Auch die übrigen Einträge der Seite stammen von 1747. Der Pate heißt Pierre Delpech und lebt auf **Grenada in Amerika**. Bei der Taufe vertrat ihn ein zweiter Pierre Delpech aus Caussade.
+
+![Taufe Pierre Cabos](belege/1747-11-01_taufe-pierre.jpg)
+
+Betrifft im Buch: Taufe Pierre, Stammbaum, Zeitleiste, Startseite, Quellen, Heirat Anne (Geschwistertabelle). Quelle: [C1747-7](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md)
+
+### 2. Die Bilder zu Jean Cabos zeigen andere Dokumente
+
+Das Buch zeigt drei Bilder als „Ehevertrag 1760“, „Protestantisches Register 1760“ und „Sterbeurkunde Jean 1796“. Tatsächlich sind es zwei aufeinanderfolgende Seiten des **zivilen Sterberegisters vom Dezember 1797**. Zwei der drei Dateien sind sogar bytegleich.
+
+Auf diesen Seiten steht der Tod von **Jeans Witwe Jeanne Fournier** am 19. Dezember 1797, etwa 67 Jahre alt.
+
+![Tod Jeanne Fournier](belege/1797-12-20_tod-jeanne-fournier.jpg)
+
+Das hat Folgen:
+
+- Belegt ist nur, dass Jean **vor dem 19. Dezember 1797** starb. Für den 4. November 1796 fehlt der sichtbare Beleg.
+- Der Text des Ehevertrags und die protestantische Trauung beruhen auf einem modernen Auszug. Das Original kennen wir nicht.
+- Das Buch schließt aus der „Sterbeurkunde 1796“, Jean habe unbehelligt in Caussade gelebt und sei deshalb nicht der verurteilte Bruder. **Dieser Schluss ist nicht gedeckt.** Zwischen 1760 und 1797 ist über Jean nichts belegt.
+
+Quelle: [C1797-4](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)
+
+### 3. Die Eltern heirateten 1729 in Réalville, nicht in Caussade
+
+Getraut hat Gisbert, Prior von Réalville, „in der Kirche des hiesigen Ortes“. Der Jesuit Maisonneuve hat nicht getraut, er bescheinigte nur die Beichte. Marie Rey war aus Réalville. Auch die eigene Ahnentafel (`etienne1737_compact.pdf`) nennt Réalville.
+
+![Heirat 1729](belege/1729-07-14_heirat-realville.jpg)
+
+Quelle: [R1729-1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md)
+
+### 4. Eine unbekannte Cabos und zwei tote Eltern im Jahr 1771
+
+- Bei Annes Hochzeit unterschreibt eine **„Cabos de larrieu“**, vermutlich die Frau des Notars Pierre Larrieu. Sie fehlt im Stammbaum.
+- Vor den Namen der Eltern steht „**feus**“ im Plural. Das Buch liest „feu“ und bezieht es nur auf den Vater. Anne handelt außerdem als „vollkommen freie Person“. Vermutlich war also auch **Marie Rey vor Oktober 1771 tot**.
+
+![feus](belege/1771-10-02_feus-laurent-cabos.jpg)
+
+![Unterschriften](belege/1771-10-02_unterschriften.jpg)
+
+Unsicher bleibt die Unterschrift „M Rey“ oder „A Rey“. Sie dürfte von Verwandten der Mutter stammen.
+
+Quelle: [R1771-4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md)
+
+## Einzelne Lesungen auf der Seite von Juli 1737
+
+| Im Buch | Im Register | Sicherheit |
+|---|---|---|
+| Pate Etienne **Prunet** | Etienne **Prunes** (Text und Unterschrift) | sicher |
+| Messip, Winzer | Massip, voiturier = Fuhrmann | sicher |
+| Jean Perry, Datum unleserlich | geboren und getauft am 30. Juni 1737 in Grifolet, Mutter Catherine Blau | sicher |
+| Schulmeister Moysset konnte nicht schreiben | „qui n'a signé“ steht im Singular nach **Jean Delteil**; über Moysset sagt der Text nichts | sicher |
+| Jeanne Simon, Mutter Guilley | Jeanne **Linon**, Mutter Antoinette **Queilles** | sicher |
+| Kind Jeanne …, Vater Joseph Michel | Jeanne **Miquel**, Vater **Pons** Miquel | sicher |
+| Marie Audoy | Marie Audouy | sicher |
+| drei Taufen | fünf Taufen, zwei Begräbnisse, ein Heiratsbeginn | sicher |
+
+Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ sollte im Buch entfallen. Er beruht auf dem Bezugsfehler bei Moysset.
+
+Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md)

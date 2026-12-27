@@ -16,6 +16,7 @@
 
 **Zur Seite**
 
+- Ganzer Aufsatz: [PDF, 6 Seiten](donat_consultation-en-sorbonne.pdf). Gemeinfrei, denn Jean Donat starb am 3. November 1944. Digitalisat: Société des Amis du Vieux Saint-Antonin.
 - Wiedergegeben sind die für Caussade wichtigen Stellen. Auslassungen stehen als [ausgelassen].
 - Donat nennt als Zufluchtsorte der Calvinisten aus Caussade unter anderem die Schweiz, London, Dublin, Leiden, Hameln, Berlin, Königsberg und Amerika.
 

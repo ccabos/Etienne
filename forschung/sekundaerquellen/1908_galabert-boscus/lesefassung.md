@@ -17,7 +17,7 @@
 
 **Zur Seite**
 
-- Das Buch ist gemeinfrei.
+- Ganzes Buch: [PDF, 464 Seiten, 18 MB](galabert-boscus_1908_la-ville-de-caussade.pdf). Buchseite = PDF-Seite minus 28. Gemeinfrei; Quelle: gallica.bnf.fr / Bibliothèque nationale de France, nicht kommerzielle Nutzung mit dieser Angabe frei.
 - Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 323. Verlesene Formen wurden mitgesucht.
 - Die Stellen auf S. 258 und 263 stützen sich auf den Briefwechsel Thuet–Palmié (1750–1811), damals im Besitz von Mme Valmary, geb. Thuet. Auf denselben Briefen beruht der Aufsatz von 1907 (S1907). Beide Texte sind also keine unabhängigen Zeugen.
 - Für örtliche Ereignisse nutzen die Verfasser die ungedruckten „Mémoires des Lacombe“: Notare der Familie Lacombe schrieben 150 Jahre lang die Stadtereignisse zwischen ihre Urkunden (S. 175, Fußnote 3; damals Notariat Granié in Caussade).

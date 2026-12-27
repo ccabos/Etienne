@@ -17,6 +17,7 @@
 
 **Zur Seite**
 
+- Das PDF liegt nicht im Repository: Der Aufsatz ist urheberrechtlich geschützt und das Repository öffentlich. Er ist über den Link oben frei lesbar. Prüfsumme der ausgewerteten Datei (SHA-256): 3455ede7416b359f763f9d50f8cccf43a227ff0b89c191cec818ab87ae57e7ee.
 - Der Name Cabos kommt im Aufsatz nicht vor.
 - Eine ausführlichere Fassung mit Bevölkerungszahlen steht im Bulletin de la SMERP Nr. 25 (2019).
 - Zitierte Registersignaturen: AD 82, ac037-gg9 (1729–1739) und ac037-gg15 (1779–1786, protestantisch).

@@ -1,6 +1,12 @@
 # Hintergrundforschung: Caussade und die Familie Cabos
 
-Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der Webseite noch im PDF veröffentlicht. Das GitHub-Repository ist aber öffentlich, der Ordner also für jeden einsehbar. Urheberrechtlich geschützte Aufsätze deshalb nicht hier ablegen, nur auswerten und verlinken.
+Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der Webseite noch im PDF veröffentlicht. Das GitHub-Repository ist aber öffentlich, der Ordner also für jeden einsehbar. Urheberrechtlich geschützte Aufsätze deshalb nicht hier ablegen, nur auswerten und verlinken. Gemeinfreie Quellen liegen als PDF neben ihrer Auswertung.
+
+| Hochgeladene Quelle | Ablage |
+|---|---|
+| Galabert/Boscus, La Ville de Caussade (1908) | [PDF](sekundaerquellen/1908_galabert-boscus/galabert-boscus_1908_la-ville-de-caussade.pdf), gemeinfrei |
+| Jean Donat († 1944), Consultation en Sorbonne | [PDF](sekundaerquellen/1728_anfrage-an-die-sorbonne/donat_consultation-en-sorbonne.pdf), gemeinfrei |
+| Catherine Lenglet, A Caussade, la résurgence des antagonismes (2019) | geschützt, nur [Auswertung](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) und [Link](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) |
 
 **Leitfragen:** Wie lebte man in Caussade im 18. Jahrhundert? Welchen Platz hatte die Familie Cabos? Warum ging Etienne fort?
 

@@ -56,6 +56,9 @@ Die Taufpaten zeigen, dass die Familie trotz ihrer schwierigen Vergangenheit Ver
 !!! info "Die Patin Palmié und das Bulletin von 1907"
     Die Patin stammt aus der Berliner Hugenottenfamilie **Palmié** - genau jener Familie, deren Briefwechsel das [Bulletin von 1907](bulletin-1907.md) auswertet, in dem Etienne Cabos namentlich erwähnt wird. Die Patenschaft von 1793 erklärt also vermutlich, **warum** Cabos in der Palmié-Korrespondenz auftaucht: Die Familien kannten sich persönlich. Die Korrespondenz verband Berlin zudem mit Etiennes Herkunftsregion - die Palmiés schrieben u.a. an Thomas Thuet, und die Familie Thuet war bereits 1760 beim [Ehevertrag von Etiennes Bruder Jean](hochzeit-jean-1760.md) in Caussade als Verwandtschaft der Braut vertreten.
 
+!!! info "Die Palmié kamen selbst aus Caussade"
+    Die Stadtgeschichte von 1908 belegt, dass die Berliner Weinhändler Palmié aus Caussade stammten. Etiennes jüngster Sohn hatte also sehr wahrscheinlich eine Patin aus einer Familie seiner Heimatstadt. Wer mit wem verbunden war, zeigt das Kapitel [Das Netzwerk](../netzwerk.md).
+
 ---
 
 ## Die Friedrichstadtkirche

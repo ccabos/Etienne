@@ -78,7 +78,8 @@ mkdocs build                  # Build static site to /site
 
 Separate from the book: transcribed parish registers, a person database and reports. Not published by MkDocs and not part of the PDF.
 
-- Do not change the book (`docs/`, PDF) as part of research work; deviations go into `forschung/berichte/01_abweichungen-vom-buch.md`
+- Research results enter the book through two chapters: `docs/caussade.*.md` and `docs/netzwerk.*.md` (chart: `generate_network.py`, German and English)
+- Do not silently correct other book pages; deviations go into `forschung/berichte/01_abweichungen-vom-buch.md`
 - One folder per register section: images + `eintraege.yaml` (source of truth) + generated `lesefassung.md`
 - Identity decisions live in `forschung/personen/personen.yaml`; never alter mentions to make them match
 - After every change run `python3 forschung/werkzeuge/personendb.py bauen` and `python3 -m unittest discover -s forschung/werkzeuge`

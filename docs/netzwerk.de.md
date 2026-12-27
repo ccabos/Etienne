@@ -1,0 +1,63 @@
+# Das Netzwerk der Familie Cabos
+
+Wer gehörte zum Umkreis der Familie Cabos? Kirchenbücher und Briefe nennen immer wieder dieselben Familien als Paten, Trauzeugen, Vettern und Handelspartner. Die Grafik zeigt den heutigen Stand. Online vergrößert sie ein Klick.
+
+![Die Familie Cabos und ihr Umfeld, 1686 bis 1793](images/netzwerk-caussade.png)
+
+---
+
+## So liest man die Grafik
+
+- **Von links nach rechts** liegen die Orte: Karibik, Caussade und Réalville, Holland und Preußen.
+- **Von oben nach unten** vergeht die Zeit. Jeder steht bei dem Jahr, in dem er in den Quellen wichtig wird.
+- **Die rote Linie** ist die Familie Cabos. Etiennes Weg zweigt nach rechts ab.
+- **Gestrichelte Linien** sind Vermutungen.
+
+Drei Dinge fallen auf:
+
+1. **Die Familie hatte Verbindungen nach beiden Seiten.** Ein Pate lebte auf Grenada, ein Bruder starb in Cap-Français, Etienne ging nach Stettin.
+2. **Die Familie Thuet verbindet beide Seiten.** Ein Bruder handelte in der Karibik, der andere mit Berlin. Ein Thuet war Onkel von Jeans Frau.
+3. **Am Ende schließt sich der Kreis.** 1793 war eine Palmié aus Berlin Patin von Etiennes jüngstem Sohn. Die Weinhändler Palmié stammten aus Caussade.
+
+---
+
+## Die Familien und ihre Verbindung zu den Cabos
+
+| Familie | Verbindung zu den Cabos | Was wir sonst wissen |
+|---------|-------------------------|----------------------|
+| Lacombe | Vettern; Notar des Ehevertrags 1760; Pierre heiratet 1771 Anne Cabos | Notare in Caussade über mehrere Generationen |
+| Teulières | Vettern, Zeugen 1760; Antoine meldet 1797 den Tod von Jeans Witwe | 1717 ein Teulières als "Neubekehrter" aus dem Rat geworfen |
+| Fournier | Jeanne heiratet 1760 Jean Cabos | 1682 und 1717 aus dem Rat |
+| Thuet | Antoine ist Onkel von Jeans Frau | Kaufleute, Briefe über Etienne |
+| Palmié | Agnes ist 1793 Patin von Etiennes jüngstem Sohn | Aus Caussade ausgewandert, Weinhändler in Berlin |
+| Delpech | Paten von Pierre 1747 | Ein Zweig auf Grenada; ein Delpech verhaftet 1761 Pastor Rochette |
+| Saint-Geniès | Claire ist 1737 Patin von Etienne | 1761 ein Wundarzt im Rat |
+| Prunes | Etienne Prunes ist 1737 Pate von Etienne | Wundarzt; Etienne Cabos wird später Barbier und Zahnarzt |
+| Rey | Familie der Mutter Marie, aus Réalville | 1771 leben Rey in Berlin, Onkel eines Palmié; Verwandtschaft offen |
+| Larrieu | "Cabos de Larrieu" unterschreibt 1771 bei Annes Hochzeit | Wohl eine Verwandte, verheiratet mit dem Notar Larrieu |
+
+Gleicher Name heißt nicht immer gleiche Familie. In der rechten Spalte ist die Verwandtschaft bei Teulières, Fournier, Delpech, Saint-Geniès und Rey nicht belegt.
+
+---
+
+## Wie sicher ist das?
+
+**Belegt** durch Kirchenbuch oder Vertrag sind die Paten, die Trauzeugen und die Hochzeiten. Von Jeans protestantischer Trauung 1760 liegt bisher nur ein moderner Auszug vor.
+
+**Nur aus einer Quelle** kennen wir den Tod des Bruders in Cap-Français und die Hinrichtung im Bildnis. Beides stammt aus den Briefen der Familien Thuet und Palmié. Die Texte von 1907 und 1908 haben dieselben Briefe benutzt und zählen deshalb als ein Zeuge.
+
+**Vermutet** sind vier Verbindungen:
+
+- Der verurteilte ältere Bruder und der Tote von Cap-Français könnten derselbe Mann sein.
+- Antoine Thuet und Thomas Thuet waren wahrscheinlich verwandt.
+- Agnes Palmié gehörte wahrscheinlich zur Weinhändlerfamilie aus Caussade.
+- "Cabos de Larrieu" war wahrscheinlich eine Schwester oder Tante Etiennes.
+
+!!! tip "Was das Netzwerk vervollständigen würde"
+    Am meisten versprechen die Taufen in Caussade von 1729 bis 1737, die den älteren Bruder nennen könnten, die protestantischen Register ab 1763 und die Sterbeeinträge von Cap-Français vom Dezember 1769.
+
+---
+
+[← Zurück: Caussade im 18. Jahrhundert](caussade.md)
+
+[→ Zum Stammbaum](stammbaum.md)

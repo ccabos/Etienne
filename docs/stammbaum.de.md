@@ -68,6 +68,11 @@ graph TD
 
 ---
 
+!!! info "Über die Familie hinaus"
+    Paten, Trauzeugen, Vettern und Handelspartner der Familie zeigt das Kapitel [Das Netzwerk](netzwerk.md). Dort steht auch der Bruder, der 1769 in Cap-Français starb und in diesem Stammbaum noch fehlt.
+
+---
+
 ## Familienmitglieder im Detail
 
 ### Generation I: Die Eltern von Etienne
@@ -363,6 +368,8 @@ Dieses Dokument zeigt die vollständige Nachkommenschaft von Etienne Cabos und M
 
 ## Weiterführende Informationen
 
+- [→ Caussade im 18. Jahrhundert](caussade.md)
+- [→ Das Netzwerk der Familie](netzwerk.md)
 - [→ Zur Zeitleiste](zeitleiste.md)
 - [→ Zu den Dokumenten](dokumente/index.md)
 - [→ Zu den Quellen](quellen.md)

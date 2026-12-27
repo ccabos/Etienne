@@ -401,3 +401,70 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 | S1908-13.1 | Joseph Fournier | erwähnt | propriétaire (Grundbesitzer); Caussade |  |
 | S1908-13.2 | Cabos | erwähnt | marchand (Kaufmann); Caussade | Jean Cabos |
 | S1908-13.3 | Jacques Thuet, de la Placette | erwähnt | Caussade |  |
+
+
+## S1908-14 · Nachricht · Waren, Wege und Märkte (S. 245–248)
+
+**Eintrag:** 1.1.1733 (geschätzt)
+
+**Original**
+
+> Toutes étaient indépendantes des marchés qui étaient tenus le lundi et le jeudi de chaque semaine. [ausgelassen] En 1733, il y en avait dix [ausgelassen]
+>
+> la grande route nationale de Paris à Toulouse ne fut ouverte qu'en 1743 [ausgelassen]
+>
+> la ville de Caussade avait à Cayrac, au bord de l'Aveyron, au lieu dit Cabarrot, un quai et des docks où étaient déposés les balles de farine, les barils de prunes, les safrans, etc. Ces marchandises arrivées à Bordeaux, étaient embarquées pour la Hollande, la Prusse, l'Angleterre et le Canada.
+>
+> Au retour, on portait le sel, le poisson de mer, le sucre, le café, etc.
+
+**Übersetzung**
+
+> Alle [Jahrmärkte] waren unabhängig von den Märkten, die jede Woche montags und donnerstags stattfanden. [ausgelassen] 1733 gab es zehn davon [ausgelassen]
+>
+> die große Nationalstraße von Paris nach Toulouse wurde erst 1743 eröffnet [ausgelassen]
+>
+> Die Stadt Caussade hatte in Cayrac am Ufer des Aveyron, an der Stelle namens Cabarrot, einen Kai und Lagerhäuser, in denen Mehlballen, Fässer mit Pflaumen, Safran usw. lagen. In Bordeaux angekommen, wurden diese Waren nach Holland, Preußen, England und Kanada verschifft.
+>
+> Zurück brachte man Salz, Seefisch, Zucker, Kaffee usw.
+
+**Anmerkungen**
+
+- Die Kopfsteuer betrug in Caussade 12 Livres 11 Sous im Mittel bei 835 Steuerpflichtigen, in den Nachbarstädten 8 bis 9 Livres (S. 248).
+
+
+## S1908-15 · Nachricht · Begräbnisse ohne Priester (S. 187)
+
+**Eintrag:** 1.1.1736 (geschätzt)
+
+**Original**
+
+> Ces déconfès [ausgelassen] étaient, en vertu d'une ordonnance royale de 1736, enterrés à la brune, sans les honneurs de la sépulture ecclésiastique. [ausgelassen] on allait déposer leur dépouille mortelle dans un coin de leurs domaines, au pied de cyprès [ausgelassen]
+>
+> [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu [ausgelassen] celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
+
+**Übersetzung**
+
+> Diese ohne Beichte Verstorbenen [ausgelassen] wurden aufgrund einer königlichen Verordnung von 1736 in der Dämmerung begraben, ohne die Ehren eines kirchlichen Begräbnisses. [ausgelassen] Man legte ihre sterbliche Hülle in einen Winkel ihrer Güter, am Fuß von Zypressen [ausgelassen]
+>
+> [Fußnote:] Das Grab der Familie Palmié liegt auf dem Gut Campieu [ausgelassen], das der Thuet auf dem Gut Gouzes, das der Familie Fournier in La Rengade.
+
+**Anmerkungen**
+
+- 1743 wurde unter anderen ein Advokat Jean Teuillères so begraben.
+
+
+## S1908-16 · Nachricht · Wie viele Protestanten? (S. 241)
+
+**Eintrag:** 1.1.1787 (geschätzt)
+
+**Original**
+
+> La population qui, en 1612, était protestante dans la proportion des trois quarts, ainsi que le démontrent les contrats de mariage et les testaments de l'époque, ne comprenait pas plus de 700 protestants en 1787, lors du recensement ordonné par l'intendant
+
+**Übersetzung**
+
+> Die Bevölkerung, die 1612 zu drei Vierteln protestantisch war, wie die Eheverträge und Testamente jener Zeit zeigen, umfasste 1787 bei der vom Intendanten angeordneten Zählung nicht mehr als 700 Protestanten.
+
+**Anmerkungen**
+
+- Die Zahl für 1787 ist aus 27 Geburten hochgerechnet (27 mal 25, also rund 675).

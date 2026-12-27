@@ -68,6 +68,11 @@ graph TD
 
 ---
 
+!!! info "Beyond the family"
+    The chapter [The Network](netzwerk.md) shows the godparents, witnesses, cousins and business partners of the family. It also includes the brother who died in Cap-Français in 1769 and is still missing from this family tree.
+
+---
+
 ## Family Members in Detail
 
 ### Generation I: The Parents of Etienne
@@ -363,6 +368,8 @@ This document shows the complete descendancy of Etienne Cabos and Maria Justine 
 
 ## Further Information
 
+- [→ Caussade in the 18th century](caussade.md)
+- [→ The network of the family](netzwerk.md)
 - [→ To the timeline](zeitleiste.md)
 - [→ To the documents](dokumente/index.md)
 - [→ To the sources](quellen.md)

@@ -19,6 +19,9 @@ The [Bulletin of 1907](bulletin-1907.md) reports that Etienne's **older brother*
 | **B** | **Etienne himself** - condemned in absentia as a deserter from the French army; the story shifted onto a "brother" in the retelling | Etienne is the family's only documented fugitive; the Bulletin explicitly introduces him as a "déserteur"; desertion was a capital crime punished in effigy; needs no unknown fifth son (Occam's razor) | Contradicts the wording, which separates Etienne and the brother |
 | **C** | The younger brother **Pierre** (b. 1740), whose trail is lost after his baptism - assuming a single error by the author (on "aîné"/older) | Pierre's later fate is entirely unknown | Pierre was younger, not older than Etienne |
 
+!!! info "Update 2026"
+    Hypothesis A, an elder brother still unknown, is now the most likely. Pierre (C) drops out, because according to the new reading he was not born until 1747. It is also new that a brother died in Cap-Français on 11 December 1769. He may be the condemned man. The evidence is in the chapter [Caussade in the 18th Century](../caussade.md).
+
 ### Where to Look
 
 - **Judgment registers of the Parlement de Toulouse (Série B)** - this is where the actual condemnation in absentia and its execution "in effigy" would be recorded. These registers are largely **not yet digitized** and must be consulted in the reading room in Toulouse.

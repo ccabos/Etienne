@@ -32,6 +32,8 @@ nav:
   - Startseite: index.md
   - Zeitleiste: zeitleiste.md
   - Stammbaum: stammbaum.md
+  - Caussade im 18. Jahrhundert: caussade.md
+  - Das Netzwerk: netzwerk.md
   - Historische Dokumente:
     - Übersicht: dokumente/index.md
     - Historische Karten: dokumente/karte-1777.md
@@ -99,6 +101,8 @@ plugins:
             Startseite: Home
             Zeitleiste: Timeline
             Stammbaum: Family Tree
+            Caussade im 18. Jahrhundert: Caussade in the 18th Century
+            Das Netzwerk: The Network
             Historische Dokumente: Historical Documents
             Übersicht: Overview
             Historische Karten: Historical Maps

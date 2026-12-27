@@ -93,6 +93,10 @@
 ### Ortsgeschichte
 
 - **Wikipedia (en): "Caussade"** - Geschichte der Stadt
+- **Firmin Galabert, Louis Boscus:** *La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons*, Montauban 1908 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Wichtigste Grundlage des Kapitels [Caussade im 18. Jahrhundert](caussade.md)
+- **Philippe Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
+- **J. Donat (Hrsg.):** Anfrage des Pfarrers Feyt aus Caussade an die Sorbonne zu den Ehen von Protestanten, 1728
+- **[Forschungssammlung zu diesem Buch](https://github.com/ccabos/etienne/tree/main/forschung)** - vollständige Abschriften und Übersetzungen der Kirchenbuchseiten, Personendatenbank und Berichte
 
 ### Karten
 

@@ -30,6 +30,8 @@ NAV = [
     ("Startseite", "index.de.md"),
     ("Zeitleiste", "zeitleiste.de.md"),
     ("Stammbaum", "stammbaum.de.md"),
+    ("Caussade im 18. Jahrhundert", "caussade.de.md"),
+    ("Das Netzwerk", "netzwerk.de.md"),
     ("Historische Dokumente", "dokumente/index.de.md"),
     ("Historische Karten", "dokumente/karte-1777.de.md"),
     ("Hochzeit Laurens Cabos 1729", "dokumente/hochzeit-laurens-1729.de.md"),
@@ -508,7 +510,8 @@ class BookPDF(FPDF):
 
 def load_sections():
     """Load all section content."""
-    main_sections = {"index.de.md", "zeitleiste.de.md", "stammbaum.de.md", "quellen.de.md"}
+    main_sections = {"index.de.md", "zeitleiste.de.md", "stammbaum.de.md",
+                     "caussade.de.md", "netzwerk.de.md", "quellen.de.md"}
     sections = []
     for nav_title, filename in NAV:
         filepath = os.path.join(DOCS_DIR, filename)
@@ -549,11 +552,11 @@ def main():
     print("\nPass 1: Measuring page layout...")
     pdf1 = build_pdf(sections)
 
-    # The TOC will take ~1 page (26 entries). Account for this offset.
+    # The TOC will take ~1 page (30 entries). Account for this offset.
     # Pass 1 has: title(1 page) + content pages
     # Pass 2 will have: title(1 page) + TOC(1 page) + content pages
     # So all content page numbers shift by +1
-    toc_pages_needed = 1  # 26 entries at 7mm each = 182mm, fits on 1 page
+    toc_pages_needed = 1  # 30 entries at 7mm each = 210mm, fits on 1 page
     adjusted_toc = [
         (title, page_num + toc_pages_needed, is_doc)
         for title, page_num, is_doc in pdf1.toc_entries

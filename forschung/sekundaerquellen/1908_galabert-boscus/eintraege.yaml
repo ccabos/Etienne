@@ -263,3 +263,47 @@ eintraege:
       - {nr: 1, name: "Joseph Fournier", vn: Joseph, nn: Fournier, rolle: erwaehnt, g: m, beruf: "propriétaire (Grundbesitzer)", ort: Caussade, lebt: ja}
       - {nr: 2, name: "Cabos", nn: Cabos, rolle: erwaehnt, g: m, beruf: "marchand (Kaufmann)", ort: Caussade, lebt: ja}
       - {nr: 3, name: "Jacques Thuet, de la Placette", vn: Jacques, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
+  - nr: 14
+    art: nachricht
+    datum: 1733-01-01
+    datum_unsicher: true
+    titel: "Waren, Wege und Märkte (S. 245–248)"
+    original: |-
+      Toutes étaient indépendantes des marchés qui étaient tenus le lundi et le jeudi de chaque semaine. [ausgelassen] En 1733, il y en avait dix [ausgelassen]
+      la grande route nationale de Paris à Toulouse ne fut ouverte qu'en 1743 [ausgelassen]
+      la ville de Caussade avait à Cayrac, au bord de l'Aveyron, au lieu dit Cabarrot, un quai et des docks où étaient déposés les balles de farine, les barils de prunes, les safrans, etc. Ces marchandises arrivées à Bordeaux, étaient embarquées pour la Hollande, la Prusse, l'Angleterre et le Canada.
+      Au retour, on portait le sel, le poisson de mer, le sucre, le café, etc.
+    uebersetzung: |-
+      Alle [Jahrmärkte] waren unabhängig von den Märkten, die jede Woche montags und donnerstags stattfanden. [ausgelassen] 1733 gab es zehn davon [ausgelassen]
+      die große Nationalstraße von Paris nach Toulouse wurde erst 1743 eröffnet [ausgelassen]
+      Die Stadt Caussade hatte in Cayrac am Ufer des Aveyron, an der Stelle namens Cabarrot, einen Kai und Lagerhäuser, in denen Mehlballen, Fässer mit Pflaumen, Safran usw. lagen. In Bordeaux angekommen, wurden diese Waren nach Holland, Preußen, England und Kanada verschifft.
+      Zurück brachte man Salz, Seefisch, Zucker, Kaffee usw.
+    anmerkungen:
+      - "Die Kopfsteuer betrug in Caussade 12 Livres 11 Sous im Mittel bei 835 Steuerpflichtigen, in den Nachbarstädten 8 bis 9 Livres (S. 248)."
+    personen: []
+  - nr: 15
+    art: nachricht
+    datum: 1736-01-01
+    datum_unsicher: true
+    titel: "Begräbnisse ohne Priester (S. 187)"
+    original: |-
+      Ces déconfès [ausgelassen] étaient, en vertu d'une ordonnance royale de 1736, enterrés à la brune, sans les honneurs de la sépulture ecclésiastique. [ausgelassen] on allait déposer leur dépouille mortelle dans un coin de leurs domaines, au pied de cyprès [ausgelassen]
+      [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu [ausgelassen] celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
+    uebersetzung: |-
+      Diese ohne Beichte Verstorbenen [ausgelassen] wurden aufgrund einer königlichen Verordnung von 1736 in der Dämmerung begraben, ohne die Ehren eines kirchlichen Begräbnisses. [ausgelassen] Man legte ihre sterbliche Hülle in einen Winkel ihrer Güter, am Fuß von Zypressen [ausgelassen]
+      [Fußnote:] Das Grab der Familie Palmié liegt auf dem Gut Campieu [ausgelassen], das der Thuet auf dem Gut Gouzes, das der Familie Fournier in La Rengade.
+    anmerkungen:
+      - "1743 wurde unter anderen ein Advokat Jean Teuillères so begraben."
+    personen: []
+  - nr: 16
+    art: nachricht
+    datum: 1787-01-01
+    datum_unsicher: true
+    titel: "Wie viele Protestanten? (S. 241)"
+    original: |-
+      La population qui, en 1612, était protestante dans la proportion des trois quarts, ainsi que le démontrent les contrats de mariage et les testaments de l'époque, ne comprenait pas plus de 700 protestants en 1787, lors du recensement ordonné par l'intendant
+    uebersetzung: |-
+      Die Bevölkerung, die 1612 zu drei Vierteln protestantisch war, wie die Eheverträge und Testamente jener Zeit zeigen, umfasste 1787 bei der vom Intendanten angeordneten Zählung nicht mehr als 700 Protestanten.
+    anmerkungen:
+      - "Die Zahl für 1787 ist aus 27 Geburten hochgerechnet (27 mal 25, also rund 675)."
+    personen: []

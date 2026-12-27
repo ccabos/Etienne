@@ -130,6 +130,9 @@ Daraus ergeben sich mehrere Deutungen:
 2. **Verwechslung**: Der Autor von 1907 könnte Informationen über andere Verurteilte der Region mit der Familie Cabos vermischt haben
 3. **Fluchtgrund für Etienne**: Die Verfolgungswelle könnte auch Etienne selbst zur Auswanderung bewogen haben - ein in effigie hingerichteter Bruder hätte die Familie als "vorbestraft" gebrandmarkt
 
+!!! info "Neuer Stand 2026: Verbindung zu Rochette weniger wahrscheinlich"
+    Die Stadtgeschichte von Galabert und Boscus (1908) beruht auf denselben Briefen und sagt deutlicher, dass der ältere Bruder im Bildnis gehängt wurde. Sie schildert die Affäre Rochette genau, nennt aber keinen Cabos und stellt keine Verbindung her. Ausgeschlossen ist sie nicht. Mehr dazu im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
+
 !!! warning "Forschungsbedarf"
     Eine Suche in den [Archives du Parlement de Toulouse](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110) (sacs à procès) und den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) könnte weitere Hinweise liefern.
 

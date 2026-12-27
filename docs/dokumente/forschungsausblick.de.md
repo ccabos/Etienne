@@ -19,6 +19,9 @@ Das [Bulletin von 1907](bulletin-1907.md) berichtet, Etiennes **älterer Bruder*
 | **B** | **Etienne selbst** - als Deserteur der französischen Armee in Abwesenheit verurteilt; die Geschichte wäre in der Überlieferung auf einen "Bruder" verschoben worden | Etienne ist der einzige dokumentierte Flüchtling der Familie; das Bulletin führt ihn ausdrücklich als "déserteur" ein; Desertion war ein Kapitalverbrechen und wurde in effigie bestraft; braucht keinen unbekannten fünften Sohn (Ockhams Rasiermesser) | Widerspricht dem Wortlaut, der Etienne und den Bruder trennt |
 | **C** | Der jüngere Bruder **Pierre** (geb. 1740), dessen Spur nach der Taufe fehlt - bei nur *einem* Fehler des Autors (bei "aîné"/älter) | Pierres weiteres Schicksal ist völlig unbekannt | Pierre war jünger, nicht älter als Etienne |
 
+!!! info "Neuer Stand 2026"
+    Am wahrscheinlichsten ist jetzt Hypothese A, ein noch unbekannter älterer Bruder. Pierre (C) scheidet aus, weil er nach neuer Lesung erst 1747 geboren wurde. Neu ist außerdem, dass ein Bruder am 11. Dezember 1769 in Cap-Français starb. Er könnte der Verurteilte sein. Die Belege stehen im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
+
 ### Wo man nachschauen kann
 
 - **Urteilsregister des Parlement de Toulouse (Série B)** - hier stünde das eigentliche Contumaz-Urteil samt Vollstreckung "en effigie". Diese Register sind größtenteils **noch nicht digitalisiert** und im Lesesaal in Toulouse einzusehen.

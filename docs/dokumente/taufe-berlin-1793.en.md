@@ -56,6 +56,9 @@ The godparents show that the family had connections to higher circles despite th
 !!! info "The godmother Palmié and the Bulletin of 1907"
     The godmother comes from the Berlin Huguenot family **Palmié** - the very family whose correspondence is evaluated in the [Bulletin of 1907](bulletin-1907.md), in which Etienne Cabos is mentioned by name. The godparenthood of 1793 thus presumably explains **why** Cabos appears in the Palmié correspondence: the families knew each other personally. The correspondence also connected Berlin with Etienne's region of origin - the Palmiés wrote, among others, to Thomas Thuet, and the Thuet family was already represented as relatives of the bride at the [marriage contract of Etienne's brother Jean](hochzeit-jean-1760.md) in Caussade in 1760.
 
+!!! info "The Palmié themselves came from Caussade"
+    The town history of 1908 shows that the Palmié, wine merchants in Berlin, came from Caussade. So the godmother of Etienne's youngest son very probably belonged to a family from his home town. The chapter [The Network](../netzwerk.md) shows who was connected with whom.
+
 ---
 
 ## The Friedrichstadt Church

@@ -130,6 +130,9 @@ Several interpretations follow:
 2. **Confusion**: The author of 1907 might have mixed information about other convicts of the region with the Cabos family
 3. **Reason for Etienne's flight**: The wave of persecution could also have motivated Etienne himself to emigrate - a brother executed in effigy would have branded the family as "convicted"
 
+!!! info "Update 2026: a link to Rochette is less likely"
+    The town history by Galabert and Boscus (1908) is based on the same letters and says more clearly that the elder brother was hanged in effigy. It describes the Rochette affair in detail, but names no Cabos and makes no connection. A link is not ruled out. See the chapter [Caussade in the 18th Century](../caussade.md).
+
 !!! warning "Research Needed"
     A search in the [Archives du Parlement de Toulouse](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110) (sacs à procès) and the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) could provide further clues.
 

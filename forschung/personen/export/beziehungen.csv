@@ -1,0 +1,156 @@
+von,von_name,beziehung,zu,zu_name,klasse,belege
+C1737-1.2,Jean Massip,Vater,C1737-1.1,Guillaume Massip,familie,C1737-1
+C1737-1.2,Jean Massip,verheiratet,C1737-1.3,Marie Aymard,ehe,C1737-1
+C1737-1.3,Marie Aymard,Mutter,C1737-1.1,Guillaume Massip,familie,C1737-1
+C1737-1.4,Pierre Massip,Onkel,C1737-1.1,Guillaume Massip,familie,C1737-1
+C1737-1.4,Pierre Massip,Bruder/Schwager,C1737-1.2,Jean Massip,familie,C1737-1
+C1737-2.2,Antoine Perry,Vater,C1737-2.1,Jean Perry,familie,C1737-2
+C1737-2.2,Antoine Perry,verheiratet,C1737-2.3,Catherine Blau,ehe,C1737-2
+C1737-2.3,Catherine Blau,Mutter,C1737-2.1,Jean Perry,familie,C1737-2
+C1737-2.4,Jean Queilles,Pate,C1737-2.1,Jean Perry,patenschaft,C1737-2
+C1737-2.5,Catherine Pouselgues,Patin,C1737-2.1,Jean Perry,patenschaft,C1737-2
+C1737-3.2,Jacques Moysset,Vater,C1737-3.1,Jacques Moysset,familie,C1737-3
+C1737-3.2,Jacques Moysset,verheiratet,C1737-3.3,Marie Ailet,ehe,C1737-3
+C1737-3.3,Marie Ailet,Mutter,C1737-3.1,Jacques Moysset,familie,C1737-3
+C1737-4.4,Jean Clement,Pate,C1737-4.1,Jeanne Linon,patenschaft,C1737-4
+C1737-4.4,Jean Clement,Haushofmeister,C1737-4.6,de Lolmie,beruf,C1737-4
+C1737-4.5,Jeanne Rousset,Patin,C1737-4.1,Jeanne Linon,patenschaft,C1737-4
+C1737-5.2,Pons Miquel,Vater,C1737-5.1,Jeanne Miquel,familie,C1737-5
+C1737-5.2,Pons Miquel,verheiratet,C1737-5.3,Françoise Andrieu,ehe,C1737-5
+C1737-5.3,Françoise Andrieu,Mutter,C1737-5.1,Jeanne Miquel,familie,C1737-5
+C1737-5.4,Antoine Cavalié,Pate,C1737-5.1,Jeanne Miquel,patenschaft,C1737-5
+C1737-5.5,Jeanne Queilles,Patin,C1737-5.1,Jeanne Miquel,patenschaft,C1737-5
+C1737-5.6,Elisabeth Cayrou,Hebamme,C1737-5.1,Jeanne Miquel,zeugnis,C1737-5
+C1737-6.4,Etienne Prunes,Pate,etienne-cabos,Etienne Cabos,patenschaft,C1737-6
+C1737-6.5,Claire Saint-Geniès,Patin,etienne-cabos,Etienne Cabos,patenschaft,C1737-6
+C1737-7.2,Pierre Bernadou,Vater,C1737-7.1,Guillaume Henry Bernadou,familie,C1737-7
+C1737-7.2,Pierre Bernadou,verheiratet,C1737-7.3,Marie Audouy,ehe,C1737-7
+C1737-7.3,Marie Audouy,Mutter,C1737-7.1,Guillaume Henry Bernadou,familie,C1737-7
+C1737-7.4,Guillaume Henry Durieu,Pate,C1737-7.1,Guillaume Henry Bernadou,patenschaft,C1737-7
+C1737-7.5,Marguerite de Lanause,Patin,C1737-7.1,Guillaume Henry Bernadou,patenschaft,C1737-7
+C1737-7.6,Guillaume Molinié,Pate in Vertretung,C1737-7.1,Guillaume Henry Bernadou,patenschaft,C1737-7
+C1737-7.7,Françoise Berbié,Patin in Vertretung,C1737-7.1,Guillaume Henry Bernadou,patenschaft,C1737-7
+C1747-1.4,Jean Antoine Caors,Pate,C1747-1.1,Marie Linon,patenschaft,C1747-1
+C1747-1.5,Jeanne Marie Linon,Patin,C1747-1.1,Marie Linon,patenschaft,C1747-1
+C1747-2.2,Jacques Marcilhac,Vater,C1747-2.1,Jean Marcilhac,familie,C1747-2
+C1747-2.2,Jacques Marcilhac,verheiratet,C1747-2.3,Jeanne Martin,ehe,C1747-2
+C1747-2.3,Jeanne Martin,Mutter,C1747-2.1,Jean Marcilhac,familie,C1747-2
+C1747-2.4,Jean Marcilhac,Onkel,C1747-2.1,Jean Marcilhac,familie,C1747-2
+C1747-2.4,Jean Marcilhac,Pate,C1747-2.1,Jean Marcilhac,patenschaft,C1747-2
+C1747-2.5,Jeanne Grimal,Patin,C1747-2.1,Jean Marcilhac,patenschaft,C1747-2
+C1747-2.5,Jeanne Grimal,angeheiratete Verwandte (Familie Martin),C1747-2.3,Jeanne Martin,familie,C1747-2
+C1747-3.2,Jean Courtés,Vater,C1747-3.1,Jeanne Courtés,familie,C1747-3
+C1747-3.2,Jean Courtés,verheiratet,C1747-3.3,Catherine Claret,ehe,C1747-3
+C1747-3.3,Catherine Claret,Mutter,C1747-3.1,Jeanne Courtés,familie,C1747-3
+C1747-3.4,Antoine Bourrel,Pate,C1747-3.1,Jeanne Courtés,patenschaft,C1747-3
+C1747-3.5,Jeanne Bayol,Großmutter,C1747-3.1,Jeanne Courtés,familie,C1747-3
+C1747-3.5,Jeanne Bayol,Patin,C1747-3.1,Jeanne Courtés,patenschaft,C1747-3
+C1747-3.5,Jeanne Bayol,Mutter,C1747-3.2,Jean Courtés,familie,C1747-3
+C1747-4.2,Jean Bonet,Vater,C1747-4.1,Marguerite Bonet,familie,C1747-4
+C1747-4.2,Jean Bonet,verheiratet,C1747-4.3,Guillalme Fontalbe,ehe,C1747-4
+C1747-4.3,Guillalme Fontalbe,Mutter,C1747-4.1,Marguerite Bonet,familie,C1747-4
+C1747-6.2,Bertrand Bourdoncle,Vater,C1747-6.1,Pierre Bourdoncle,familie,C1747-6
+C1747-6.2,Bertrand Bourdoncle,verheiratet,C1747-6.3,Marthe Sol,ehe,C1747-6
+C1747-6.3,Marthe Sol,Mutter,C1747-6.1,Pierre Bourdoncle,familie,C1747-6
+C1747-6.4,Pierre Gaifre,Pate,C1747-6.1,Pierre Bourdoncle,patenschaft,C1747-6
+C1747-6.5,Jeanne Miche,Patin,C1747-6.1,Pierre Bourdoncle,patenschaft,C1747-6
+C1747-7.4,Pierre Delpech [Grenada (Antillen)],Pate,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
+C1747-7.5,Pierre Delpech [Caussade],Pate in Vertretung,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
+C1747-7.6,Jeanne Delpech,Patin,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
+C1797-1.2,Valade,Vater,C1797-1.1,Marianne Valade,familie,C1797-1
+C1797-1.2,Valade,verheiratet,C1797-1.3,Marguerite Coudene,ehe,C1797-1
+C1797-1.3,Marguerite Coudene,Mutter,C1797-1.1,Marianne Valade,familie,C1797-1
+C1797-2.2,Antoine Calvet,Neffe,C1797-2.1,Antoinette Calvet,familie,C1797-2
+C1797-2.2,Antoine Calvet,Pächter,C1797-2.3,Thuet,beruf,C1797-2
+C1797-3.2,Pierre Souloumiac,Vater,C1797-3.1,Jacques Souloumiac,familie,C1797-3
+C1797-3.2,Pierre Souloumiac,verheiratet,C1797-3.3,Catherine Lescot,ehe,C1797-3
+C1797-3.3,Catherine Lescot,Mutter,C1797-3.1,Jacques Souloumiac,familie,C1797-3
+C1797-4.2,Antoine Teulières,Verwandter,jeanne-fournier,Jeanne Fournier,familie,C1797-4
+C1797-5.2,Antoine Guibert,Schwiegersohn,C1797-5.1,Jean Baptiste Conte,familie,C1797-5
+C1797-6.2,Jean Hugues Lonjou,Schwager,C1797-6.1,Jean Alguié,familie,C1797-6
+R1729-1.3,Raymond Rochin,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+R1729-1.4,Joseph Laëns,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+R1729-1.5,Pierre Alauzet,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+R1729-1.6,Pierre Soulié,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+R1729-1.7,Gisbert,Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+R1729-2.2,Jacques Cayla,Vater,R1729-2.1,Catherine Cayla,familie,R1729-2
+R1729-2.2,Jacques Cayla,verheiratet,R1729-2.3,Jeanne Gaujeran,ehe,R1729-2
+R1729-2.3,Jeanne Gaujeran,Mutter,R1729-2.1,Catherine Cayla,familie,R1729-2
+R1729-2.4,Antoine Cayla,Pate,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
+R1729-2.5,Catherine Mercadié,Patin,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
+R1771-2.2,Jean Souillé,Vater,R1771-2.1,Suzanne Souillé,familie,R1771-2
+R1771-2.2,Jean Souillé,verheiratet,R1771-2.3,Jeanne Loubradou,ehe,R1771-2
+R1771-2.3,Jeanne Loubradou,Mutter,R1771-2.1,Suzanne Souillé,familie,R1771-2
+R1771-2.5,Jean Couffignal,Zeuge,R1771-2.1,Suzanne Souillé,zeugnis,R1771-2
+R1771-3.2,Jean Marcou,Vater,R1771-3.1,Raymond Marcou,familie,R1771-3
+R1771-3.2,Jean Marcou,verheiratet,R1771-3.3,Marie Catherines,ehe,R1771-3
+R1771-3.3,Marie Catherines,Mutter,R1771-3.1,Raymond Marcou,familie,R1771-3
+R1771-4.11,Dominique Espanel,Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+R1771-4.13,Jacquette Lacombe,wohl Verwandte,pierre-lacombe,Pierre Lacombe,familie,R1771-4
+R1771-4.14,M. Rey,wohl Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
+R1771-4.15,Marquise Delmas,unterschreibt mit,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+R1771-4.4,Marthe Lafon,Mutter,pierre-lacombe,Pierre Lacombe,familie,R1771-4
+R1771-4.7,Jean Pierre Lacombe,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+R1771-4.8,Antoine Gisbert,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+R1771-4.9,Géraud Lacombe,leiblicher Vetter,pierre-lacombe,Pierre Lacombe,familie,R1771-4
+R1771-5.2,Jean Lacoste,Vater,R1771-5.1,Marie Lacoste,familie,R1771-5
+R1771-5.2,Jean Lacoste,verheiratet,R1771-5.3,Marie Delbrel,ehe,R1771-5
+R1771-5.3,Marie Delbrel,Mutter,R1771-5.1,Marie Lacoste,familie,R1771-5
+R1771-5.4,Pierre Loubradou,Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
+R1771-6.2,Raymond Petillan,Vater,R1771-6.1,Jean Petillan,familie,R1771-6
+R1771-6.2,Raymond Petillan,verheiratet,R1771-6.3,Catherine Doulet,ehe,R1771-6
+R1771-6.3,Catherine Doulet,Mutter,R1771-6.1,Jean Petillan,familie,R1771-6
+R1771-6.4,Jean Carrel,Pate,R1771-6.1,Jean Petillan,patenschaft,R1771-6
+R1771-6.4,Jean Carrel,angeheirateter Onkel,R1771-6.1,Jean Petillan,familie,R1771-6
+R1771-6.5,Marie Doulet,Patin,R1771-6.1,Jean Petillan,patenschaft,R1771-6
+R1771-6.5,Marie Doulet,angeheiratete Tante,R1771-6.1,Jean Petillan,familie,R1771-6
+S1760-1.10,Pierre Fournier,leiblicher Vetter,jeanne-fournier,Jeanne Fournier,familie,S1760-1
+S1760-1.11,Jean Teulières,leiblicher Vetter,jean-cabos,Jean Cabos,familie,S1760-1
+S1760-1.4,Jeanne Fregevise,Mutter,jeanne-fournier,Jeanne Fournier,familie,S1760-1
+S1760-1.6,Laurens Teulières,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
+S1760-1.8,Jean Pierre Fournier,Onkel,jeanne-fournier,Jeanne Fournier,familie,S1760-1
+S1760-1.9,Antoine Thuet,Onkel,jeanne-fournier,Jeanne Fournier,familie,S1760-1
+S1760-2.3,Lafond,Geistlicher,jean-cabos,Jean Cabos,zeugnis,S1760-2
+S1908-10.1,Rey,Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1908-10
+S1908-2.3,Thomas Thuet,Schwager,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
+S1908-7.1,Marie-Anne Vigois,Ehe,S1908-7.2,Etienne Delpech,beruf,S1908-7
+S1908-8.3,Jacques Thuet,Vetter,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1908-8
+antoine-bosc,Antoine Bosc,Zeuge,C1747-4.1,Marguerite Bonet,zeugnis,C1747-4
+antoine-bosc,Antoine Bosc,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",verheiratet,R1771-4.4,Marthe Lafon,ehe,R1771-4
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,S1760-1
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
+antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
+antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2
+antoinette-queilles,Antoinette Queilles,Mutter,C1737-4.1,Jeanne Linon,familie,C1737-4
+antoinette-queilles,Antoinette Queilles,Mutter,C1747-1.1,Marie Linon,familie,C1747-1
+bruder-cap,"[Vorname unbekannt] Cabos, † Cap-Français",Bruder,etienne-cabos,Etienne Cabos,familie,S1908-9
+bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos,familie,S1907-1 S1908-11
+cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
+cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
+geraud-linon,"Géraud Linon, Schneider",Vater,C1737-4.1,Jeanne Linon,familie,C1737-4
+geraud-linon,"Géraud Linon, Schneider",Vater,C1747-1.1,Marie Linon,familie,C1747-1
+geraud-linon,"Géraud Linon, Schneider",verheiratet,antoinette-queilles,Antoinette Queilles,ehe,C1737-4 C1747-1
+jean-cabos,Jean Cabos,verheiratet,jeanne-fournier,Jeanne Fournier,ehe,C1797-4 S1760-1 S1760-2
+jean-delteil,Jean Delteil,Zeuge,C1737-3.1,Jacques Moysset,zeugnis,C1737-3
+jean-delteil,Jean Delteil,Zeuge,C1747-4.1,Marguerite Bonet,zeugnis,C1747-4
+jean-delteil,Jean Delteil,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-2.1,Suzanne Souillé,zeugnis,R1771-2
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-3.1,Raymond Marcou,zeugnis,R1771-3
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-6.1,Jean Petillan,zeugnis,R1771-6
+jean-thuet,"Jean Thuet, Kaufmann in Cap-Français",Bruder,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1907-2 S1908-8
+laurens-cabos,Laurens Cabos,Vater,anne-cabos,Anne Cabos,familie,R1771-4
+laurens-cabos,Laurens Cabos,Vater,etienne-cabos,Etienne Cabos,familie,C1737-6
+laurens-cabos,Laurens Cabos,Vater,jean-cabos,Jean Cabos,familie,S1760-1
+laurens-cabos,Laurens Cabos,verheiratet,marie-rey,Marie Rey,ehe,C1737-6 C1747-7 R1729-1 R1771-4
+laurens-cabos,Laurens Cabos,Vater,pierre-cabos,Pierre Cabos,familie,C1747-7
+marie-rey,Marie Rey,Mutter,anne-cabos,Anne Cabos,familie,R1771-4
+marie-rey,Marie Rey,Mutter,etienne-cabos,Etienne Cabos,familie,C1737-6
+marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos,familie,C1747-7
+pierre-lacombe,Pierre Lacombe,blutsverwandt im 3. zum 3. Grad,anne-cabos,Anne Cabos,familie,R1771-4
+pierre-lacombe,Pierre Lacombe,verheiratet,anne-cabos,Anne Cabos,ehe,R1771-4
+pierre-lacombe,Pierre Lacombe,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
+pierre-larrieu,"Pierre Larrieu, Notar",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",reiste 1766 mit,S1907-3.2,Grodait,beruf,S1907-3
+thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",Vetter,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2

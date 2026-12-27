@@ -1,0 +1,209 @@
+# Bericht 02: Umfeld, Rolle der Familie und die Flucht
+
+Stand: 27. Dezember 2026, dritte Fassung mit der Stadtgeschichte von Galabert und Boscus (1908). Grundlage: 31 Registereinträge auf acht Aufnahmen und fünf Sekundärquellen. Das ist eine kleine Stichprobe; Aussagen über „die“ Bewohner von Caussade sind vorläufig.
+
+Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
+
+## 1. Kurzfassung
+
+- Die Cabos gehörten zur lesenden, handelnden Oberschicht der Kleinstadt. Ihr Umfeld bestand aus Kaufleuten, Notaren, einem Advokaten und Wundärzten.
+- **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Das Paar galt der Kirche also wahrscheinlich als verdächtig.
+- Die Vorfahren lebten zwischen zwei Welten: 1729 nach außen katholisch, 1760 eine protestantische Trauung, 1771 wieder eine katholische.
+- **Ein Bruder Etiennes starb am 11. Dezember 1769 im Hospital von Cap-Français** in der Karibik (heute Cap-Haïtien, Haiti).
+- **Der ältere Bruder wurde in Caussade „pendu en effigie“, im Bildnis gehängt.** Er war also zum Tod verurteilt. Den Grund kannten auch die Verfasser von 1908 nicht. Ob er der Tote von 1769 ist, ist offen.
+- **Etienne ging vermutlich nicht ins Unbekannte.** Kaufleute aus Caussade lieferten Wein über Stettin nach Berlin, und in Rotterdam saßen Landsleute. Stettin, Rotterdam und Berlin sind genau seine Stationen.
+- Ein Zusammenhang mit der Affäre Rochette von 1761 ist **weniger wahrscheinlich** geworden.
+- Jean Cabos als verurteilter Bruder ist ebenfalls unwahrscheinlicher geworden, aber nicht ausgeschlossen.
+
+## 2. Wie man lebte
+
+**Schnell getauft.** Bei neun von zwölf Taufen lagen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
+
+**Früh gestorben.** Unter den 15 Verstorbenen der Stichprobe sind acht Kinder, sieben davon höchstens drei Jahre alt. [Beleg]
+
+**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Textil und Handwerk prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. [Beleg]
+
+**Schreiben trennt die Schichten.** Auf den Seiten von 1737 und 1747 ist für 25 Laien vermerkt, ob sie unterschreiben: 11 können es, 14 nicht. Im Umkreis der Cabos unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
+
+**Ort des Grabes als Rang.** Die Tochter des ersten Schöffen von Réalville wurde 1771 in der Kirche begraben, die übrigen Toten auf dem Friedhof (R1771-2). [Beleg]
+
+## 3. Die Rolle der Familie Cabos
+
+| Jahr | Bezeichnung des Vaters Laurens | Umfeld |
+|---|---|---|
+| 1729 | marchand, „Sieur“ | Trauzeugen: Vertreter des königlichen Prokurators, königlicher Notar, Wundarzt, Kaufmann |
+| 1737 | marchand, „Sieur“ | Pate: Meister-Wundarzt Etienne Prunes |
+| 1747 | marchand, „Sieur“ | Pate: Pierre Delpech auf Grenada |
+| 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
+| 1771 | **bourgeois**, verstorben | Tochter heiratet den Sohn eines königlichen Notars |
+
+Die Familie stieg also vom Händler zum „bourgeois“ auf und heiratete in die Notarsfamilie Lacombe ein. [Schluss]
+
+Zum Landadel der Umgebung (Durieu de Ségadènes, de Lolmie auf Colombié) zeigen die Seiten bisher keine Verbindung der Cabos. [Beleg für diese Seiten]
+
+## 4. Protestanten unter Beobachtung
+
+### Cabos war hier schon im 17. Jahrhundert ein protestantischer Name
+
+Im Dezember 1658 trat der angesehene Protestant de Lolmie zum Katholizismus über. Bald folgte ihm **Isaac Cabos**, vermutlich Advokat (S. 166). [Beleg] Ob Laurens von ihm abstammt, wissen wir nicht. Der Vorname Isaac und der Übertritt zeigen aber, dass es im Raum Caussade eine gebildete protestantische Familie dieses Namens gab.
+
+### Das nächste Umfeld der Cabos stand auf der protestantischen Seite
+
+1717 warf der Intendant dreizehn „Neubekehrte“ aus dem Stadtrat, weil sie ihre katholischen Pflichten nicht erfüllten. Darunter sind ein **Teuillères** (Vettern der Cabos), ein **Fournier** (Familie von Jeans Frau) und ein **Palmié** (S. 186). Als Altkatholiken blieben nur der Syndikus und drei Räte übrig, darunter ein **Delpech** und ein **Soulié**. Diese beiden Namen tragen auch Pate und Trauzeuge der Cabos. Die Familie hatte also Verbindungen in beide Lager. [Schluss aus Namen, Verwandtschaft nicht belegt]
+
+Dieselbe Seite erklärt, warum Protestanten ihre Kinder katholisch taufen ließen: „pour jouir des avantages de l'état-civil et éviter la confiscation des biens“, also wegen des Personenstands und um ihren Besitz nicht zu verlieren.
+
+### Der Pfarrer der Cabos traute seinen Leuten nicht
+
+Am 1. Februar 1728 schrieb **Joseph Feyt**, neuer Pfarrer von Caussade, an die Sorbonne ([S1728](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md)). Er schätzt, die Stadt zähle ebenso viele Reformierte wie Katholiken. Zur Messe kämen sie nur, wenn eine Hochzeit bevorstehe:
+
+> „Man braucht ihnen nur zu sagen, dass sie beichten und kommunizieren müssen; sie sind stets bereit, alles zu tun, was man verlangt […] Aber diese Fügsamkeit dauert kaum länger als bis zum Trausegen.“
+
+Feyt war der Pfarrer der Familie Cabos. 1747 unterschreibt er die Taufe von Pierre (C1747-7).
+
+### Die Heirat von 1729 liest sich wie die Antwort der Sorbonne
+
+| Sorbonne, 11. April 1728 | Heirat Cabos und Rey, 14. Juli 1729 |
+|---|---|
+| sorgfältig unterweisen | „assiduité aux offices divins **et instructions**“ |
+| zur Beichte führen, die Kommunion aber nicht verlangen | Beichtzettel des Jesuiten Maisonneuve; **keine Kommunion erwähnt** |
+| zum Besuch der Gottesdienste anhalten | „assiduité aux **offices divins**“ |
+| schwören lassen, katholisch „vivre et mourir“ | „avoir promis […] de **vivre et mourir dans la Religion C. A. et Romaine**“ |
+
+Diese Auflagen galten laut Sorbonne für „Personen, deren Glaube ihm verdächtig ist“. Alle vier Punkte finden sich im Eintrag wieder, dazu der Sonderauftrag des Generalvikars. Wahrscheinlich galt also mindestens einer der beiden als heimlicher Protestant. [Schluss, gut gestützt]
+
+Drei Einschränkungen:
+
+- Das Glaubensversprechen allein beweist nichts. Die Sorbonne schreibt selbst, in Paris verlange man es „sogar bei Katholiken“. Erst die Häufung der Auflagen spricht für einen Verdacht.
+- Getraut hat nicht Feyt, sondern Prior Gisbert in Réalville. Ob er die Antwort der Sorbonne kannte, ist unbekannt; ähnliche Vorschriften können in der ganzen Diözese gegolten haben.
+- **Der beste Test steht noch aus:** Tragen andere Heiraten in Réalville um 1729 dieselben Auflagen? Wenn fast alle sie haben, war es dort nur die übliche Formel.
+
+### Drei Hochzeiten, drei Wege
+
+| Jahr | Paar | Weg |
+|---|---|---|
+| 1729 | Laurens Cabos und Marie Rey | katholisch, mit allen Auflagen |
+| 1760 | Jean Cabos und Jeanne Fournier | Vertrag beim Notar, fünf Tage später Segen eines reformierten Pastors (nur als Auszug belegt) |
+| 1771 | Anne Cabos und Pierre Lacombe | katholisch, mit Dispens des Bischofs |
+
+Wenn der Auszug stimmt, verweigerte sich Jean dem Kompromiss, den sein Vater noch eingegangen war. Feyt beschreibt diese Haltung schon 1728: Die Reformierten hielten sich allein durch den Vertrag für verheiratet. Der Preis war hoch. Ohne katholische Trauung fehlte der gültige Personenstand, der für Erbschaften nötig war. Von den bekannten Geschwistern ist Jean damit derjenige, der dem Gesetz am offensten widersprach, anderthalb Jahre vor der Verhaftung Rochettes. [Schluss]
+
+### Weitere Hinweise
+
+1. 1742 ließen sich Protestanten aus Montauban, Nègrepelisse, Caussade und Réalville bei einem Pfarrer Cazal in Sainte-Catherine heimlich trauen ([Darstellung der Affäre](https://frph.pagesperso-orange.fr/mariage-protestant1742.htm), nur als Suchauszug). Zu Annes Hochzeit 1771 kommt ein Pfarrer von „Ste Catherine“. Ob es dieselbe Pfarrei ist, muss geprüft werden.
+2. In den Kreisen von Macht und Reichtum waren Protestanten und Neubekehrte in Caussade überdurchschnittlich vertreten ([S2019](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md)). Dazu passt der Rang der Cabos.
+
+Etiennes Taufe durch einen katholischen Vikar widerspricht dem nicht. Ohne katholische Taufe gab es keinen gültigen Personenstand, und eine reformierte Synode im Languedoc erkannte sie 1718 als gültig an (Donat, S. 132).
+
+## 5. Das Netzwerk
+
+Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
+
+| Familie | Verbindung zu den Cabos | Warum wichtig |
+|---|---|---|
+| **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
+| **Larrieu** | „Cabos de Larrieu“ unterschreibt 1771 | unbekannte Schwester oder Tante; Notariatsakten Réalville |
+| **Teulières** | Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über fast 40 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen |
+| **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
+| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde |
+| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet |
+| **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
+| **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
+| **Prunes** | Etiennes Pate, Wundarzt | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
+
+### Die Handelsstraße der Leute aus Caussade
+
+| Ort | Wer aus Caussade dort war | Etienne |
+|---|---|---|
+| **Stettin** | Hafen für den Wein aus der Gegend von Cahors nach Berlin; den Zoll führte eine französische Verwaltung (S. 265) | Heirat 1772 |
+| **Rotterdam** | 1753 der Kaufmann Boudet, die Vettern Dumas und Cazabon (S. 263) | Bürger 1780 |
+| **Berlin** | die Weinhändler Palmié, Onkel von Thomas Thuet (S. 183); 1771 auch Träger des Namens **Rey**, Onkel des Antoine-Thomas Palmié (S. 184) | ab 1792 |
+| **Cap-Français** | Jean Thuet mit einem Laden ab 1764, viele weitere (S. 254–262) | sein Bruder stirbt dort 1769 |
+
+Nur Isenburg fällt aus dieser Reihe. [Schluss: Das Muster ist auffällig, eine Vermittlung durch die Kaufleute ist nicht belegt.]
+
+Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie, dann wäre Etienne mit den Berliner Palmié verschwägert gewesen. [Hypothese]
+
+### Woher der Wohlstand kam
+
+Ein Teil des Reichtums von Caussade stammte aus dem Kolonialhandel und aus dem **Sklavenhandel**; das schreiben schon die Verfasser von 1908 (S. 248). Thomas Thuet fuhr als junger Mann auf zwei Sklavenschiffen mit, bei der zweiten Fahrt kaufte der Kapitän 307 Gefangene (S. 250–253). Eine Beteiligung der Cabos ist nicht belegt. Ihr Patenkreis und ein Sohn der Familie hatten aber mit den Karibikinseln zu tun.
+
+## 6. Was geschah mit den Brüdern?
+
+Zwei Stellen in Galabert/Boscus gehören hierher:
+
+> „Le 11 décembre 1769, mourait à l'hôpital du Cap un Cabos, frère d'un autre que nous verrons mener à Stettin une vie d'aventures.“ (S. 258)
+
+> „Etienne Cabos qui alla échouer à Stettin vers 1775, et dont le frère aîné avait été **pendu en effigie** à Caussade nous ne savons pour quel méfait.“ (S. 263)
+
+### Was das Recht dazu sagt
+
+- Die Strafprozessordnung von 1670 (Titel XVII, Art. 16) ließ **nur Todesurteile** im Bildnis vollstrecken. Galeeren, Verbannung oder Auspeitschung wurden lediglich auf eine Tafel geschrieben ([Text der Ordonnance](https://fr.wikisource.org/wiki/Ordonnance_criminelle_de_1670)). Dazu passt „pendu“. [Beleg]
+- Ein vollstrecktes Abwesenheitsurteil verjährte erst nach **30 Jahren**, und die verlorenen bürgerlichen Rechte kamen nicht zurück ([Encyclopédie, „Contumace“](https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/CONTUMACE)). Eine moderne Darstellung nennt 20 Jahre. [Beleg, mit Widerspruch]
+
+### Hatte es mit Pastor Rochette zu tun?
+
+Eher nicht. [Schluss]
+
+- Das Buch schildert die Affäre über mehrere Seiten, nennt die zehn Gefangenen und die Urteile. **Ein Cabos kommt nicht vor**, Urteile in Abwesenheit auch nicht (S. 227–234).
+- Dieselben Verfasser schreiben 30 Seiten später, sie wüssten den Grund der Verurteilung nicht. Sie sehen also keinen Zusammenhang.
+- Sie zählen Etienne zu den Protestanten, die aus „weniger rühmlichen“ Gründen gingen. Das klingt nicht nach Verfolgung wegen des Glaubens.
+
+Ausgeschlossen ist es nicht. Nach dem Gefecht vom September 1761 flohen viele Bewaffnete, deren Namen das Buch nicht nennt (S. 232). Und die Verfasser schreiben selbst, die Briefe seien „absichtlich rätselhaft“.
+
+### Wer war der ältere Bruder?
+
+| | Hypothese | Dafür | Dagegen | Was sie entscheiden würde |
+|---|---|---|---|---|
+| **A** | **Ein weiterer, noch unbekannter Bruder** (jetzt am wahrscheinlichsten) | Beide Texte unterscheiden ihn klar von Etienne; Jean passt schlechter als bisher gedacht | Seine Taufe ist nicht gefunden | Taufen Caussade und Réalville 1729–1737 |
+| B | Etienne selbst, Überlieferung verwechselt | Das Bulletin nennt ihn „déserteur“ | Beide Texte unterscheiden die Brüder | Militärakten in Vincennes |
+| C | Pierre | – | 1747 geboren, also zehn Jahre jünger; scheidet aus | erledigt |
+| D | Jean | Einziger bekannter Bruder, der älter sein kann; 1760 offen protestantisch getraut | 1795 wird ein „**Cabos, marchand**“ in Caussade als Anhänger der Schreckensherrschaft entwaffnet, neben einem Fournier und einem Thuet (S. 323). Das ist eher Jean als Pierre; dann lebte er dort offen | Kinder des Paares im protestantischen Register ab 1763 (GG 18) |
+
+Zu D: Der Vorname fehlt 1795, es könnte auch Pierre sein. Ein altes Urteil hätte nach der 30-Jahre-Regel in den 1790er Jahren verjährt sein können. Deshalb ist D geschwächt, aber nicht erledigt.
+
+### Wer starb in Cap-Français?
+
+Der Vorname fehlt. Drei Möglichkeiten:
+
+1. **Der verurteilte ältere Bruder.** Er wäre über Bordeaux in die Kolonie geflohen, wo viele Landsleute lebten. Das passt gut, aber die Verfasser stellen die Verbindung nicht her. [Hypothese]
+2. **Pierre**, damals 22 Jahre alt. Sein Pate lebte auf Grenada, und nach der Taufe fehlt jede sichere Spur von ihm. [Hypothese]
+3. Ein weiterer, unbekannter Bruder.
+
+Jean scheidet aus, wenn der Kaufmann von 1795 Jean ist oder wenn das im Buch genannte Sterbejahr 1796 stimmt.
+
+## 7. Wie kam Etienne nach Preußen?
+
+### Der wahrscheinlichste Weg: über die Weinhändler
+
+Das Bulletin von 1907 zitiert einen Berliner Brief, dessen Empfänger „1766 mit Direktor Grodait gereist“ war. Jetzt ist klar, wer das sehr wahrscheinlich war: **Thomas Thuet**. Er besuchte 1766 seinen Onkel Palmié in Berlin und kam im Dezember nach Caussade zurück (S. 254). Im selben Jahr baute Friedrich II. seine französische Zollverwaltung auf.
+
+| Zeit | Ereignis |
+|---|---|
+| 1760 | Jean Cabos heiratet in die Verwandtschaft der Thuet ein |
+| Dezember 1766 | Thomas Thuet kehrt aus Berlin nach Caussade zurück |
+| 11. Dezember 1769 | ein Bruder stirbt in Cap-Français |
+| vor Oktober 1771 | beide Eltern sind tot |
+| 16. Juli 1772 | Etienne heiratet in Stettin |
+| 1793 | eine Palmié ist Patin seines jüngsten Sohnes in Berlin |
+
+Etienne kann also von Thomas Thuet aus erster Hand gehört haben, wie man nach Stettin und Berlin kommt, vielleicht mit einer Empfehlung. [Hypothese, durch das Muster der Orte gestützt]
+
+### Die anderen Wege
+
+- **Mit der preußischen Zollverwaltung.** Stettins Zoll lag in französischer Hand (S. 265), und die Thuet kannten einen ihrer Direktoren. Eine Anstellung Etiennes ist nicht belegt.
+- **Als angeworbener Soldat.** Dafür sprechen „déserteur“ im Bulletin und sein Dienst im preußischen Heer. Das schließt den ersten Weg nicht aus.
+
+### Warum ging er?
+
+Die Quellen nennen keinen Grund, nur eine Andeutung: „motifs moins avouables“. Um 1770 löste sich die Familie in Caussade auf: Ein Bruder starb in der Karibik, die Eltern waren tot, Anne heiratete nach Réalville. [Schluss] Dazu kommt das Todesurteil gegen den älteren Bruder. Wann es fiel, wissen wir nicht. Es kann auch jünger sein als Etiennes Weggang.
+
+## 8. Grenzen dieser Auswertung
+
+- **Die Texte von 1907 und 1908 schöpfen aus denselben Briefen.** Zwei gedruckte Fassungen sind also nur ein Zeuge. Die Briefe lagen 1908 bei einer Mme Valmary, geb. Thuet; wo sie heute sind, ist unbekannt.
+- Die Verfasser sind bei Jahreszahlen ungenau. Etienne war schon 1772 in Stettin, nicht erst „vers 1775“. Holland wurde 1795 von Frankreich besetzt, nicht 1791 oder 1792.
+- Wertungen wie „Abenteurer“ stammen von den Verfassern oder den Briefschreibern und sind keine Tatsachen.
+- Das Jahr 1729 der Heirat steht nicht auf der Seite, sondern stammt aus Buch und Ahnentafel.
+- Der Ehevertrag von 1760 und die protestantische Trauung sind nur als moderner Auszug bekannt.
+- Feyt schätzt 1728 die Hälfte der Stadt als protestantisch; Lenglet errechnet aus den Registern um 1780 höchstens 14 %. Beides kann stimmen, wenn viele nach außen katholisch lebten.
+- Einige Fachtexte waren nur über Suchauszüge zugänglich; sie sind oben gekennzeichnet.

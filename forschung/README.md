@@ -1,0 +1,67 @@
+# Hintergrundforschung: Caussade und die Familie Cabos
+
+Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der Webseite noch im PDF veröffentlicht. Das GitHub-Repository ist aber öffentlich, der Ordner also für jeden einsehbar. Urheberrechtlich geschützte Aufsätze deshalb nicht hier ablegen, nur auswerten und verlinken. Gemeinfreie Quellen liegen als PDF neben ihrer Auswertung.
+
+| Hochgeladene Quelle | Ablage |
+|---|---|
+| Galabert/Boscus, La Ville de Caussade (1908) | [PDF](sekundaerquellen/1908_galabert-boscus/galabert-boscus_1908_la-ville-de-caussade.pdf), gemeinfrei |
+| Jean Donat († 1944), Consultation en Sorbonne | [PDF](sekundaerquellen/1728_anfrage-an-die-sorbonne/donat_consultation-en-sorbonne.pdf), gemeinfrei |
+| Catherine Lenglet, A Caussade, la résurgence des antagonismes (2019) | geschützt, nur [Auswertung](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) und [Link](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) |
+
+**Leitfragen:** Wie lebte man in Caussade im 18. Jahrhundert? Welchen Platz hatte die Familie Cabos? Warum ging Etienne fort?
+
+## Was liegt wo?
+
+| Ort | Inhalt |
+|---|---|
+| [berichte/01_abweichungen-vom-buch.md](berichte/01_abweichungen-vom-buch.md) | Wo die Register dem Buch widersprechen |
+| [berichte/02_umfeld-und-flucht.md](berichte/02_umfeld-und-flucht.md) | Alltag, Stellung der Familie, Netzwerk, Fluchthypothesen |
+| [berichte/03_suchliste.md](berichte/03_suchliste.md) | Welche Seiten als Nächstes helfen |
+| [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
+| [personen/register.md](personen/register.md) | Personenregister |
+| [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |
+| [personen/familiennamen.md](personen/familiennamen.md) | Namen, die mehrfach vorkommen |
+| [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
+| `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
+| `sekundaerquellen/` | Ausgewertete Aufsätze und Bücher; Auszüge, deren Original fehlt |
+| `eingang/` | Ablage für neue, noch unbearbeitete Bilder |
+
+## Neue Seiten beitragen
+
+Bilder im Chat hochladen oder in `eingang/` legen. Hilfreich dazu:
+
+- Ort und Pfarrei, Art des Registers, Jahr
+- Signatur und Bildnummer im Archiv (z. B. „Vue 37/212“), wenn möglich der Link
+- am besten ganze Doppelseiten und auch die Seite davor und danach, weil Einträge oft umbrechen
+
+Seiten ohne den Namen Cabos sind ebenso willkommen. Paten, Zeugen und Nachbarn ergeben erst über viele Seiten ein Netzwerk.
+
+## Wie die Personendatenbank mit Unsicherheit umgeht
+
+1. **Erwähnung.** Jede Nennung bleibt so stehen, wie sie im Register steht, mit eigener Kennung: `C1737-6.4` ist Seite C1737, Eintrag 6, Person 4. Unsichere Lesungen und andere mögliche Lesarten werden mitgespeichert.
+2. **Person.** In `personen/personen.yaml` steht, welche Erwähnungen dieselbe Person sind: *sicher*, *wahrscheinlich* oder *möglich*, jeweils mit Grund. Irrtümer lassen sich dort korrigieren, ohne die Quelle anzutasten.
+3. **Vorschlag.** Das Programm sucht weitere Übereinstimmungen. Es kennt typische Lesefehler (n/u, s/t, L/S), Lautformen, Namensvarianten (Etienne/Etiene, Miquel/Michel) und prüft Alter, Lebensdaten, Beruf, Ort und Verwandte. Es legt nie selbst Personen zusammen.
+
+## Bedienung
+
+```bash
+python3 forschung/werkzeuge/personendb.py suche "Etienne Prunet"          # findet Prunes
+python3 forschung/werkzeuge/personendb.py suche "Thuet" --jahr 1780
+python3 forschung/werkzeuge/personendb.py bauen                           # prüft und erzeugt alles neu
+python3 -m unittest discover -s forschung/werkzeuge                       # Tests
+```
+
+Benötigt Python 3 und PyYAML. Von Hand gepflegt werden nur `eintraege.yaml`, `personen/personen.yaml`, `personen/namen.yaml`, `personen/familien.yaml` und die Berichte. Alles andere wird überschrieben.
+
+## Umschrift
+
+| Zeichen | Bedeutung |
+|---|---|
+| `[...]` | unleserlich |
+| `[wort?]` | unsichere Lesung oder Alternative |
+| `<...>` | aufgelöste Abkürzung (in der Lesefassung `‹...›`) |
+| `{...}` | im Original gestrichen |
+| `[sic]` | Schreibung steht wirklich so da |
+| `\|\|` | Seitenwechsel |
+
+Schreibung und Zeilenumbrüche folgen dem Original. Alle Seiten sind bisher einmal maschinengestützt gelesen und in den Kernstellen ein zweites Mal geprüft. Eine Durchsicht durch eine geübte Person steht aus.

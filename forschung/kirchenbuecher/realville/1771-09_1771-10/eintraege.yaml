@@ -1,0 +1,241 @@
+seite:
+  id: R1771
+  titel: "Réalville, Saint-Jean, September–Oktober 1771"
+  ort: Réalville
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1771
+  sprache: Französisch
+  schreiber: "Vikar Jean Pierre Hebray; Heirat Cabos/Lacombe vermutlich vom deputierten Priester Lacombe"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/hochzeit-anne-1771-1.jpg"}
+    - {datei: seite-2.jpg, herkunft: "docs/images/hochzeit-anne-1771-2.jpg"}
+    - {datei: seite-3.jpg, herkunft: "docs/images/hochzeit-anne-1771-3.jpg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Réalville"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "Seite 2 trägt den Papierstempel der Généralité de Montauban (deux sols)."
+    - "Gegenseite von Seite 3, nur Randvermerke: „M[...] de M[...] jean La[...]“, „B. de jeann[...] née le jou[r]“, „M. de fran[çois] Cuqu[...]“, „femm[e?]... charro[n] la prés[ente] ville“, „M. de mar[...] plegue“."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1771-09-29
+    titel: "Geistliche der Seiten"
+    personen:
+      - {nr: 1, name: "hebray vicaire / m.e jean pierre hebray", vn: "Jean Pierre", nn: Hebray, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: Réalville, unterschrift: ja}
+  - nr: 1
+    art: taufe
+    datum: 1771-09-29
+    datum_unsicher: true
+    bild: [1]
+    titel: "Taufe, nur das Ende"
+    unvollstaendig: true
+    original: |-
+      [Anfang auf der vorhergehenden Seite, nicht vorhanden]
+      […]armene du même Lieu. ont assisté a ce Baptême Le
+      parrein, et jean Serrieres Carrilloneur qui, Requis de
+      signer ont dit ne savoir. hebray vicaire
+    uebersetzung: |-
+      […]armene vom selben Ort. Dieser Taufe wohnten der Pate und der Glöckner Jean Serrieres bei, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Hebray, Vikar.
+    personen:
+      - {nr: 1, name: "[…]armene", nn: "[…]armene", rolle: erwaehnt, ort: Réalville, lesung: unsicher, bemerkung: "wohl die Patin; Name unvollständig"}
+      - {nr: 2, name: "jean Serrieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 2
+    art: begraebnis
+    datum: 1771-09-29
+    ereignis: 1771-09-28
+    bild: [1]
+    rand: "M de dlle Susanne Souillé"
+    titel: "Suzanne Souillé, in der Kirche begraben"
+    original: |-
+      L'an mil-sept-cent soixante onze, et Le vingt-neuf
+      du mois de septembre, par nous vicaire sou-signé
+      dans L'eglise de St jean de Réalville, a été enterrée dlle
+      Suzanne Souille fille a jean Souille premier echevain
+      de La présente ville, et a jeanne Loubradou mariés.
+      elle avoit environ douze ans, et etoit decedée Le jour
+      d'hier. L'enterrement a été fait en présence de jean
+      Serrieres Carrilloneur, et de jean Couffignal qui, Requis
+      de signer, ont dit ne savoir. hebray vicaire
+    uebersetzung: |-
+      Im Jahr 1771, am 29. September, ist durch uns, den unterzeichneten Vikar, in der Kirche Saint-Jean von Réalville Demoiselle Suzanne Souillé begraben worden, Tochter des Jean Souillé, ersten Schöffen hiesiger Stadt, und der Jeanne Loubradou, Eheleute. Sie war etwa zwölf Jahre alt und am gestrigen Tag verstorben. Das Begräbnis fand in Gegenwart des Glöckners Jean Serrieres und des Jean Couffignal statt, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Hebray, Vikar.
+    anmerkungen:
+      - "Begräbnis IN der Kirche, ein Vorrecht der Honoratioren. Der Vater ist erster Schöffe der Stadt."
+    personen:
+      - {nr: 1, name: "dlle Suzanne Souille", vn: Suzanne, nn: Souillé, rolle: verstorben, g: w, alter: 12, stand: Demoiselle, ort: Réalville}
+      - {nr: 2, name: "jean Souille", vn: Jean, nn: Souillé, rolle: vater, g: m, beruf: "premier échevin (erster Schöffe)", ort: Réalville}
+      - {nr: 3, name: "jeanne Loubradou", vn: Jeanne, nn: Loubradou, rolle: mutter, g: w, ort: Réalville}
+      - {nr: 4, name: "jean Serrieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+      - {nr: 5, name: "jean Couffignal", vn: Jean, nn: Couffignal, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 3
+    art: begraebnis
+    datum: 1771-09-30
+    ereignis: 1771-09-29
+    bild: [1]
+    rand: "M de Raimond marcou"
+    titel: "Raimond Marcou"
+    original: |-
+      L'an mil-sept-cent soixante onze, et Le
+      trentième du mois de septembre dans Le cimetiere
+      de St jean de Réalville, a été enterré Raimond
+      marcou, fils a jean marcou tysseran, et a marie
+      Catherines [?] mariés h<abi>tants du présent Lieu. il etoit
+      agé de onze jours, et decedé Le jour d'hier. ont été
+      présents aud. enterrement jean marcou son pére,
+      et jean Serrieres Carrilloneur qui, Requis de signer,
+      ont dit ne savoir. hebray vicaire
+    uebersetzung: |-
+      Im Jahr 1771, am 30. September, ist auf dem Friedhof Saint-Jean von Réalville Raimond Marcou begraben worden, Sohn des Webers Jean Marcou und der Marie Catherines [?], Eheleute, Einwohner des hiesigen Ortes. Er war elf Tage alt und am gestrigen Tag verstorben. Anwesend waren sein Vater Jean Marcou und der Glöckner Jean Serrieres, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Hebray, Vikar.
+    personen:
+      - {nr: 1, name: "Raimond marcou", vn: Raymond, nn: Marcou, rolle: verstorben, g: m, alter: 0.03, ort: Réalville}
+      - {nr: 2, name: "jean marcou", vn: Jean, nn: Marcou, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: Réalville, unterschrift: nein, lebt: ja}
+      - {nr: 3, name: "marie Catherines", vn: Marie, nn: Catherines, rolle: mutter, g: w, ort: Réalville, lesung: unsicher}
+      - {nr: 4, name: "jean Serrieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 4
+    art: heirat
+    datum: 1771-10-02
+    bild: [1, 2, 3]
+    rand: "Mari. de mr pierre Lacombe et dlle anne Cabos"
+    titel: "Pierre Lacombe und Anne Cabos"
+    original: |-
+      L'an Mil sept Cent soixante onze et Le Deux jour du
+      mois D'octobre Dans L'eglise parroissialle de St jean de Realville
+      Les Bans De Mariage Entre M.r pierre Lacombe agé D'environ
+      trente Cinq ans fils Legitime Et naturel De M.e antoine
+      Lacombe no<tai>re Royal De la ville De Caussade Et De Dem.lle
+      marthe Lafon mariés h<abit>ants de lad ville de Caussade —
+      D'une part, Et Entre Dem.lle anne Cabos fille legitime
+      Et nature<lle> De feus S.r Laurent Cabos Bourg<eois>. Et De Dem.lle
+      marie Rey agée D'environ vingt neuf ans h<abit>ante —
+      ||
+      Depuis plus d'un an de la pre<se>nte ville de Realville
+      D'autre part ayant Eté publiés a notre messe
+      De par<oiss>e pendant trois jours de dimanche ou
+      De fette Consecutifs, scavoir le onze, Le quinse Et le
+      Dix huit Du Mois d'aoust der<nie>r, Et a pareils jours au prone
+      De la messe de par<oiss>e De L'eglise de Caussade, Comme il Conste
+      par Le Certifficat de M.e Coxas [Covar? Coxar?] p<res>tre Et vicaire dud Caussade
+      a nous Remis En Datte Du jour d'hier signé Coxas ptre vic<ai>re de
+      Caussade, Lesd. publications ayant Eté faittes sans —
+      opposition, Et ayant Decouvert {a la faveur d'icelles qu'il y}
+      qu'il y avoit entre les susd parties un empechement dirimant
+      du troisieme au troisieme degré de Consanguinitté, veu La —
+      Dispense dudit empechement accordée par Monseigneur
+      L'eveque de Caors attachée a L'autre Registre, En datte Du
+      susd. mois D'aoust. signée De Beccave [?] vic. gen. Contresignée
+      par gignoux sec<retai>re. Touttes les autres formalités De
+      L'eglise notre sainte mere Requises en pareil Cas ayant
+      Eté duement observées, M.r pierre Lacombe agissant Du
+      Consantement de Ses pere Et mere, Et Laditte dem.lle anne
+      Cabos En personne parfaitement Libre, Comme il Conste
+      par Leur Contrat De Mariage Retteneu par M.r M.e Larrieu
+      no<tai>re Dud Realville, {ainsi} Comme il nous a lui meme attesté
+      Nous jean pierre Lacombe ptre obituaire Dud Caussade y
+      Residant Du Consentement Exprés de M.r M.e antoine gisbert
+      prieur Curé de Cette par<oiss>e ici present, avons Receu Le
+      mutuel Consantement desd susd parties par parolles de
+      present Et leur avons donné La Benediction nuptiale en
+      presence De M.e geraud Lacombe a<voca>t en parlement h<abit>ant
+      Dud Caussade Cousin germain du nouveau marié, Et
+      ||
+      Du susd pierre Larrieu no<tai>re, De m.e Dominique espanel Curé
+      De Ste Catherine, Et de m.e jean pierre hebray vic. de Cette
+      par<oiss>e h<abit>ants dud Realville Signés avec les parties Et nous
+      p<res>tre Deputé Et autres parents presents aud Mariage Et le susd
+      m.e gisbert prieur Curé.
+      [Unterschriften:]
+      anne. cabos   PLacombe
+      Lacombe   espanel curé   hebray
+      Larrieu   Cabos de larrieu
+      Jacquette Lacombe   M Rey [ARey?]   Marquise Delmas
+      Lacombe p.tre deputé   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1771, am 2. Oktober, in der Pfarrkirche Saint-Jean von Réalville. Das Aufgebot zwischen Herrn Pierre Lacombe, etwa fünfunddreißig Jahre alt, ehelichem und leiblichem Sohn des Maître Antoine Lacombe, königlichen Notars der Stadt Caussade, und der Demoiselle Marthe Lafon, Eheleute und Einwohner der genannten Stadt Caussade, einerseits, und Demoiselle Anne Cabos, ehelicher und leiblicher Tochter der verstorbenen Sieur Laurent Cabos, Bürger, und Demoiselle Marie Rey, etwa neunundzwanzig Jahre alt, wohnhaft seit mehr als einem Jahr in hiesiger Stadt Réalville, andererseits, ist in unserer Pfarrmesse an drei aufeinanderfolgenden Sonn- oder Feiertagen verkündet worden, nämlich am 11., 15. und 18. des vergangenen Monats August, und an denselben Tagen in der Predigt der Pfarrmesse der Kirche von Caussade, wie aus der Bescheinigung des Maître Coxas [?], Priester und Vikar von Caussade, hervorgeht, die uns mit Datum des gestrigen Tages übergeben wurde. Diese Verkündigungen blieben ohne Einspruch. Es hat sich aber herausgestellt, dass zwischen den Parteien ein trennendes Ehehindernis der Blutsverwandtschaft im dritten zum dritten Grad bestand. Angesichts des Dispenses von diesem Hindernis, den der Herr Bischof von Cahors erteilt hat und der dem anderen Register beigeheftet ist, datiert vom genannten Monat August, unterzeichnet De Beccave [?], Generalvikar, gegengezeichnet von Sekretär Gignoux, und nachdem alle anderen Förmlichkeiten, die unsere heilige Mutter Kirche in solchem Fall verlangt, ordnungsgemäß beachtet wurden, wobei Herr Pierre Lacombe mit Einwilligung seines Vaters und seiner Mutter handelte und die genannte Demoiselle Anne Cabos als vollkommen freie Person, wie aus ihrem Ehevertrag hervorgeht, den Maître Larrieu, Notar in Réalville, aufgenommen und uns selbst bestätigt hat, haben wir, Jean Pierre Lacombe, Obituarpriester in Caussade und dort wohnhaft, mit ausdrücklicher Zustimmung des hier anwesenden Maître Antoine Gisbert, Prior und Pfarrer dieser Pfarrei, das gegenseitige Jawort der genannten Parteien in Worten der Gegenwart entgegengenommen und ihnen den Trausegen erteilt, in Gegenwart des Maître Geraud Lacombe, Advokat am Parlament, Einwohner von Caussade, leiblicher Vetter des Bräutigams, und des genannten Notars Pierre Larrieu, des Maître Dominique Espanel, Pfarrer von Sainte-Catherine, und des Maître Jean Pierre Hebray, Vikar dieser Pfarrei, Einwohner von Réalville, die mit den Parteien, uns, dem deputierten Priester, und weiteren bei der Trauung anwesenden Verwandten sowie dem genannten Prior und Pfarrer Gisbert unterschrieben haben.
+      [Unterschriften:] Anne Cabos – P. Lacombe – Lacombe – Espanel, Pfarrer – Hebray – Larrieu – Cabos de Larrieu – Jacquette Lacombe – M. Rey – Marquise Delmas – Lacombe, deputierter Priester – Gisbert, Prior.
+    anmerkungen:
+      - "„feus“ steht im Plural vor beiden Elternnamen, und Anne handelt als „vollkommen freie Person“ ohne elterliche Einwilligung. Vermutlich waren also beide Eltern tot."
+      - "Unterschrift „Cabos de larrieu“: eine bisher unbekannte Frau namens Cabos, wohl Ehefrau des Notars Larrieu. Anne wohnte seit über einem Jahr in Réalville, möglicherweise bei ihr."
+      - "Dritter zu drittem Grad nach kirchlicher Zählung: gemeinsame Urgroßeltern."
+      - "Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Die Mutter ist es nach „feus“ eher nicht, sondern wohl jemand aus der Familie Rey in Réalville."
+    personen:
+      - {nr: 1, name: "M.r pierre Lacombe", vn: Pierre, nn: Lacombe, rolle: braeutigam, g: m, alter: 35, stand: Monsieur, ort: Caussade, unterschrift: ja}
+      - {nr: 2, name: "Dem.lle anne Cabos", vn: Anne, nn: Cabos, rolle: braut, g: w, alter: 29, stand: Demoiselle, ort: Réalville, unterschrift: ja}
+      - {nr: 3, name: "M.e antoine Lacombe", vn: Antoine, nn: Lacombe, rolle: vater_braeutigam, g: m, beruf: "notaire royal (königlicher Notar)", stand: Maître, ort: Caussade, lebt: ja}
+      - {nr: 4, name: "Dem.lle marthe Lafon", vn: Marthe, nn: Lafon, rolle: mutter_braeutigam, g: w, stand: Demoiselle, ort: Caussade, lebt: ja}
+      - {nr: 5, name: "feus S.r Laurent Cabos", vn: Laurens, nn: Cabos, rolle: vater_braut, g: m, beruf: "bourgeois (Bürger)", stand: Sieur, lebt: nein}
+      - {nr: 6, name: "Dem.lle marie Rey", vn: Marie, nn: Rey, rolle: mutter_braut, g: w, stand: Demoiselle, lebt: vermutlich nein}
+      - {nr: 7, name: "jean pierre Lacombe", vn: "Jean Pierre", nn: Lacombe, rolle: priester, g: m, beruf: "prêtre obituaire (Obituarpriester)", ort: Caussade, unterschrift: ja}
+      - {nr: 8, name: "M.e antoine gisbert", vn: Antoine, nn: Gisbert, rolle: priester, g: m, beruf: "prieur curé de Réalville (Prior)", ort: Réalville, unterschrift: ja}
+      - {nr: 9, name: "M.e geraud Lacombe", vn: Géraud, nn: Lacombe, rolle: zeuge, g: m, beruf: "avocat en parlement (Advokat)", stand: Maître, ort: Caussade, unterschrift: ja}
+      - {nr: 10, name: "pierre Larrieu", vn: Pierre, nn: Larrieu, rolle: zeuge, g: m, beruf: "notaire (Notar)", ort: Réalville, unterschrift: ja}
+      - {nr: 11, name: "m.e Dominique espanel", vn: Dominique, nn: Espanel, rolle: zeuge, g: m, beruf: "curé de Sainte-Catherine (Pfarrer)", ort: Réalville, unterschrift: ja}
+      - {nr: 12, name: "Cabos de larrieu", nn: Cabos, nn_alt: [Larrieu], rolle: unterzeichner, g: w, unterschrift: ja, ort: Réalville}
+      - {nr: 13, name: "Jacquette Lacombe", vn: Jacquette, nn: Lacombe, rolle: unterzeichner, g: w, unterschrift: ja}
+      - {nr: 14, name: "M Rey", vn: "M.", nn: Rey, rolle: unterzeichner, unterschrift: ja, lesung: unsicher}
+      - {nr: 15, name: "Marquise Delmas", vn: Marquise, nn: Delmas, rolle: unterzeichner, g: w, unterschrift: ja, bemerkung: "„Marquise“ ist hier wohl Vorname, nicht Titel"}
+      - {nr: 16, name: "M.e Coxas", nn: Coxas, rolle: erwaehnt, g: m, beruf: "vicaire (Vikar)", ort: Caussade, lesung: unsicher, varianten: [Covar, Coxar]}
+      - {nr: 17, name: "De Beccave", nn: "de Beccave", rolle: erwaehnt, g: m, beruf: "vicaire général (Generalvikar)", ort: Cahors, lesung: unsicher}
+      - {nr: 18, name: "gignoux", nn: Gignoux, rolle: erwaehnt, g: m, beruf: "secrétaire (Sekretär)", ort: Cahors}
+    beziehungen:
+      - {von: 9, art: leiblicher Vetter, zu: 1}
+      - {von: 1, art: "blutsverwandt im 3. zum 3. Grad", zu: 2}
+      - {von: 12, art: "wohl Ehefrau", zu: 10}
+      - {von: 12, art: "wohl nahe Verwandte", zu: 2}
+      - {von: 13, art: "wohl Verwandte", zu: 1}
+      - {von: 14, art: "wohl Verwandte", zu: 2}
+  - nr: 5
+    art: begraebnis
+    datum: 1771-10-07
+    ereignis: 1771-10-06
+    bild: [3]
+    rand: "M. de marie Lacoste"
+    titel: "Marie Lacoste"
+    original: |-
+      L'an mil-sept-cent soixante onze, et Le septieme du
+      mois d'octobre, par nous vicaire sou-signé dans le cimetiere
+      De L'eglise de St jean De Réalville, a été enterrée marie Lacoste
+      fille a jean, et a marie delbrel mariés h<abi>tants du présent Lieu,
+      décedée Le jour d'hier, et agée d'environ deux ans. ont été
+      présents a son enterrement pierre Loubradou, et jean
+      Serrieres Carrilloneur de La présente ville qui, Requis de
+      signer, ont dit ne savoir. hebray vicaire
+    uebersetzung: |-
+      Im Jahr 1771, am 7. Oktober, ist durch uns, den unterzeichneten Vikar, auf dem Friedhof der Kirche Saint-Jean von Réalville Marie Lacoste begraben worden, Tochter des Jean [Lacoste] und der Marie Delbrel, Eheleute, Einwohner des hiesigen Ortes, am gestrigen Tag verstorben und etwa zwei Jahre alt. Bei ihrem Begräbnis waren Pierre Loubradou und der Glöckner dieser Stadt Jean Serrieres anwesend, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Hebray, Vikar.
+    personen:
+      - {nr: 1, name: "marie Lacoste", vn: Marie, nn: Lacoste, rolle: verstorben, g: w, alter: 2, ort: Réalville}
+      - {nr: 2, name: "jean [Lacoste]", vn: Jean, nn: Lacoste, rolle: vater, g: m, ort: Réalville}
+      - {nr: 3, name: "marie delbrel", vn: Marie, nn: Delbrel, rolle: mutter, g: w, ort: Réalville}
+      - {nr: 4, name: "pierre Loubradou", vn: Pierre, nn: Loubradou, rolle: zeuge, g: m, ort: Réalville, unterschrift: nein}
+      - {nr: 5, name: "jean Serrieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 6
+    art: taufe
+    datum: 1771-10-07
+    ereignis: 1771-10-05
+    bild: [3]
+    rand: "Bapt. de jean petillan"
+    titel: "Jean Petillan"
+    original: |-
+      L'an mil-sept cent soixante onze, et Le septiém<e>
+      du mois d'octobre, par nous vicaire sou-signé dans
+      L'eglise parroissialle De St jean de Réalville, a été
+      Baptisé jean petillan fils legitime et naturel a Raimond et
+      a Catherine doulet mariés h<abi>tants du masage de Borgaire [?]
+      présente parroisse. il etoit né davant hier. son parrain a
+      été jean Carrel son oncle maternel par alliance, et sa
+      marraine marie doulet sa tante maternelle aussi par
+      alliance. ont été présents aud. Baptême Le parrain, et
+      jean Serrieres Carrilloneur. tous, Requis de signer, ont di<t>
+      ne savoir. hebray vicaire.
+    uebersetzung: |-
+      Im Jahr 1771, am 7. Oktober, ist durch uns, den unterzeichneten Vikar, in der Pfarrkirche Saint-Jean von Réalville Jean Petillan getauft worden, ehelicher und leiblicher Sohn des Raimond [Petillan] und der Catherine Doulet, Eheleute, Einwohner des Weilers Borgaire [?] in hiesiger Pfarrei. Er war vorgestern geboren. Sein Pate war Jean Carrel, sein angeheirateter Onkel mütterlicherseits, und seine Patin Marie Doulet, seine Tante mütterlicherseits, ebenfalls angeheiratet. Bei dieser Taufe waren der Pate und der Glöckner Jean Serrieres anwesend. Alle erklärten auf die Aufforderung zu unterschreiben, es nicht zu können. Hebray, Vikar.
+    personen:
+      - {nr: 1, name: "jean petillan", vn: Jean, nn: Petillan, rolle: kind, g: m, ort: "Borgaire? (Réalville)"}
+      - {nr: 2, name: "Raimond [petillan]", vn: Raymond, nn: Petillan, rolle: vater, g: m, ort: "Borgaire? (Réalville)"}
+      - {nr: 3, name: "Catherine doulet", vn: Catherine, nn: Doulet, rolle: mutter, g: w, ort: "Borgaire? (Réalville)"}
+      - {nr: 4, name: "jean Carrel", vn: Jean, nn: Carrel, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie doulet", vn: Marie, nn: Doulet, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "jean Serrieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: angeheirateter Onkel, zu: 1}
+      - {von: 5, art: angeheiratete Tante, zu: 1}

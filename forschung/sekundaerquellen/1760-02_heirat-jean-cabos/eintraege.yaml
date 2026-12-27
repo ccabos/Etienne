@@ -1,0 +1,63 @@
+seite:
+  id: S1760
+  titel: "Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert)"
+  ort: Caussade
+  quellenart: Sekundärquelle (moderner Auszug)
+  jahr: 1760
+  sprache: Französisch
+  schreiber: "unbekannt; moderner genealogischer Auszug, zitiert auf der Buchseite hochzeit-jean-1760"
+  bilder: []
+  archiv: "Original gesucht: Notariat Lacombe (Caussade), 3. Februar 1760; protestantisches Register Montauban 1757–1764"
+  signatur: null
+  link: null
+  status: "Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen"
+  bemerkungen:
+    - "Die beiden Bilder, die im Buch zu diesen Dokumenten gezeigt werden, sind Seiten des Sterberegisters von 1797 (siehe C1797)."
+eintraege:
+  - nr: 1
+    art: vertrag
+    datum: 1760-02-03
+    titel: "Ehevertrag vor Maître Lacombe"
+    original: |-
+      Dans le contrat de mariage reçu par Maître Lacombe, Laurent Cabos émancipe son fils Jean, lui donne 2 pièces de terre semé de blé. Jeanne Fregevise donne la boutique de la maison qu'elle habite sise en face de la halle de la ville, et le fond de la marchandise dans la boutique (elles demeureront ensemble dans la maison). Plus la jouissance de la moitié de la maison acquise du Sieur Fraysse.
+      Présents: Laurent Teulières, Pierre Lacombe praticien, cousins du futur époux, Jean Pierre Fournier, oncle de la future, Antoine Thuet aussi bourgeois, oncle de la demoiselle, Pierre Fournier bourgeois, cousin germain de la demoiselle, Jean Teulières, négociant cousin germain du futur, tous habitants de Caussade.
+    uebersetzung: |-
+      Im Ehevertrag, den Maître Lacombe aufgenommen hat, entlässt Laurent Cabos seinen Sohn Jean aus der väterlichen Gewalt und gibt ihm zwei mit Weizen besäte Stücke Land. Jeanne Fregevise gibt den Laden des Hauses, das sie bewohnt, gegenüber der Markthalle der Stadt, und den Warenbestand im Laden (sie werden gemeinsam im Haus wohnen bleiben), dazu die Nutzung der Hälfte des vom Sieur Fraysse erworbenen Hauses.
+      Anwesend: Laurent Teulières und Pierre Lacombe, Praktiker, Vettern des künftigen Ehemanns; Jean Pierre Fournier, Onkel der Braut; Antoine Thuet, ebenfalls Bürger, Onkel der Braut; Pierre Fournier, Bürger, leiblicher Vetter der Braut; Jean Teulières, Kaufmann, leiblicher Vetter des Bräutigams; alle Einwohner von Caussade.
+    anmerkungen:
+      - "„elles demeureront ensemble“ steht im weiblichen Plural: Jeanne Fregevise ist vermutlich die Mutter der Braut, nicht die Braut selbst."
+      - "„praticien“ bezeichnet einen Rechtskundigen ohne Amt, oft einen angehenden Notar."
+    personen:
+      - {nr: 1, name: "Jean [Cabos]", vn: Jean, nn: Cabos, rolle: braeutigam, g: m, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "[Jeanne Fournier]", vn: Jeanne, nn: Fournier, rolle: braut, g: w, ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Laurent Cabos", vn: Laurens, nn: Cabos, rolle: vater_braeutigam, g: m, ort: Caussade, lebt: ja}
+      - {nr: 4, name: "Jeanne Fregevise", vn: Jeanne, nn: Fregevise, rolle: mutter_braut, g: w, ort: Caussade, lebt: ja, bemerkung: "als Mutter erschlossen"}
+      - {nr: 5, name: "Maître Lacombe", nn: Lacombe, rolle: notar, g: m, beruf: "notaire (Notar)", stand: Maître, ort: Caussade}
+      - {nr: 6, name: "Laurent Teulières", vn: Laurens, nn: Teulières, rolle: zeuge, g: m, ort: Caussade}
+      - {nr: 7, name: "Pierre Lacombe praticien", vn: Pierre, nn: Lacombe, rolle: zeuge, g: m, beruf: "praticien (Rechtskundiger)", ort: Caussade}
+      - {nr: 8, name: "Jean Pierre Fournier", vn: "Jean Pierre", nn: Fournier, rolle: zeuge, g: m, stand: bourgeois, ort: Caussade}
+      - {nr: 9, name: "Antoine Thuet", vn: Antoine, nn: Thuet, rolle: zeuge, g: m, stand: bourgeois, ort: Caussade}
+      - {nr: 10, name: "Pierre Fournier", vn: Pierre, nn: Fournier, rolle: zeuge, g: m, stand: bourgeois, ort: Caussade}
+      - {nr: 11, name: "Jean Teulières", vn: Jean, nn: Teulières, rolle: zeuge, g: m, beruf: "négociant (Großkaufmann)", ort: Caussade}
+      - {nr: 12, name: "Sieur Fraysse", nn: Fraysse, rolle: erwaehnt, g: m, stand: Sieur, ort: Caussade}
+    beziehungen:
+      - {von: 6, art: Vetter, zu: 1}
+      - {von: 7, art: Vetter, zu: 1}
+      - {von: 8, art: Onkel, zu: 2}
+      - {von: 9, art: Onkel, zu: 2}
+      - {von: 10, art: leiblicher Vetter, zu: 2}
+      - {von: 11, art: leiblicher Vetter, zu: 1}
+  - nr: 2
+    art: heirat
+    datum: 1760-02-08
+    titel: "Protestantische Trauung"
+    original: |-
+      Dans le registre protestant de Montauban (1757-1764), la date du mariage est le 8! Mariage béni par le pasteur Lafond.
+    uebersetzung: |-
+      Im protestantischen Register von Montauban (1757–1764) ist als Heiratsdatum der 8. [Februar 1760] angegeben! Die Ehe wurde von Pastor Lafond gesegnet.
+    anmerkungen:
+      - "Falls das Original dies bestätigt, ist es der klarste Beleg, dass die Familie im Untergrund reformiert lebte."
+    personen:
+      - {nr: 1, name: "[Jean Cabos]", vn: Jean, nn: Cabos, rolle: braeutigam, g: m, lebt: ja}
+      - {nr: 2, name: "[Jeanne Fournier]", vn: Jeanne, nn: Fournier, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "pasteur Lafond", nn: Lafond, rolle: priester, g: m, beruf: "pasteur (reformierter Pastor)", ort: Montauban}

@@ -1,0 +1,202 @@
+seite:
+  id: C1737
+  titel: "Caussade, Juni–Juli 1737"
+  ort: Caussade
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1737
+  sprache: Französisch
+  schreiber: "Vikar Lacroix (Einträge 1–3, 5–7), Pfarrer Joseph Feyt (Eintrag 4)"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/taufe-etienne-1737.jpg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
+  signatur: "vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019, am Digitalisat zu prüfen"
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "Gegenseite: nur Randvermerke „mari.“, „sep.“, „sep.“, „mari.“, „mari.“"
+    - "Auf der Seite stehen 5 Taufen, 2 Begräbnisse und der Beginn einer Heirat."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1737-07-01
+    titel: "Geistliche der Seite"
+    personen:
+      - {nr: 1, name: "Lacroix vic", nn: Lacroix, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: Caussade, unterschrift: ja}
+      - {nr: 2, name: "Feyt Curé", nn: Feyt, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: Caussade, unterschrift: ja, bemerkung: "Lesung gesichert durch S1728"}
+  - nr: 1
+    art: begraebnis
+    datum: 1737-06-28
+    ereignis: 1737-06-27
+    rand: "sep."
+    titel: "Guillaume Massip"
+    original: |-
+      guillaume massip fils a Jean massis [sic] voiturier et a marie Aymard mariés de la p<resen>te
+      ville agé de quinse mois ou environ est decedé le vingtseptieme juin 1737 et a été enseveli
+      le Lendemain dans le cimetiere de cette par<oisse> en presence de jean massip son pere et de pierre
+      massip son oncle non signés pour ne sçavoir.
+      Lacroix vic<aire>
+    uebersetzung: |-
+      Guillaume Massip, Sohn des Fuhrmanns Jean Massip und der Marie Aymard, Eheleute in hiesiger Stadt, etwa fünfzehn Monate alt, ist am 27. Juni 1737 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart seines Vaters Jean Massip und seines Onkels Pierre Massip, die nicht unterschrieben haben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "guillaume massip", vn: Guillaume, nn: Massip, rolle: verstorben, g: m, alter: 1.25, ort: Caussade}
+      - {nr: 2, name: "Jean massis / jean massip", vn: Jean, nn: Massip, rolle: vater, g: m, beruf: "voiturier (Fuhrmann)", ort: Caussade, unterschrift: nein, lebt: ja}
+      - {nr: 3, name: "marie Aymard", vn: Marie, nn: Aymard, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "pierre massip", vn: Pierre, nn: Massip, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: Onkel, zu: 1}
+      - {von: 4, art: Bruder/Schwager, zu: 2}
+  - nr: 2
+    art: taufe
+    datum: 1737-06-30
+    ereignis: 1737-06-30
+    rand: "Bat"
+    titel: "Jean Perry"
+    original: |-
+      Jean perry fils a Antoine perry faiseur de sabots et a catherine blau mariés
+      au village du grifolet p<resen>te par<oisse> est né le trentieme juin mille sept cens trente sept et
+      a été batisé le meme jour, parrain jean queilles de la par<oisse> de st cirq, marraine —
+      catherine pouselgues de cette par<oisse> non signés pour ne sçavoir.
+      Lacroix vic<aire>
+    uebersetzung: |-
+      Jean Perry, Sohn des Holzschuhmachers Antoine Perry und der Catherine Blau, Eheleute im Dorf Grifolet in hiesiger Pfarrei, ist am 30. Juni 1737 geboren und am selben Tag getauft worden. Pate: Jean Queilles aus der Pfarrei Saint-Cirq; Patin: Catherine Pouselgues aus dieser Pfarrei. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean perry", vn: Jean, nn: Perry, rolle: kind, g: m, ort: "Grifolet (Caussade)"}
+      - {nr: 2, name: "Antoine perry", vn: Antoine, nn: Perry, rolle: vater, g: m, beruf: "faiseur de sabots (Holzschuhmacher)", ort: "Grifolet (Caussade)"}
+      - {nr: 3, name: "catherine blau", vn: Catherine, nn: Blau, rolle: mutter, g: w, ort: "Grifolet (Caussade)"}
+      - {nr: 4, name: "jean queilles", vn: Jean, nn: Queilles, rolle: pate, g: m, ort: "Saint-Cirq", unterschrift: nein}
+      - {nr: 5, name: "catherine pouselgues", vn: Catherine, nn: Pouselgues, rolle: patin, g: w, ort: Caussade, unterschrift: nein}
+  - nr: 3
+    art: begraebnis
+    datum: 1737-07-02
+    ereignis: 1737-07-01
+    rand: "sep."
+    titel: "Jacques Moysset (Kind)"
+    original: |-
+      Jacques moysset fils au sieur jacques moysset maitre d'écoles et a marie —
+      Ailet mariés de la p<resen>te ville agé de trois mois ou environ est decedé le premier juillet
+      1737 et a été enterré le Lendemain dans le cimetiere de cette par<oisse> en presence de jacques
+      moysset son pere et de jean delteil qui n'a signé pour ne sçavoir.
+      Lacroix vic<aire>
+    uebersetzung: |-
+      Jacques Moysset, Sohn des Schulmeisters Sieur Jacques Moysset und der Marie Ailet, Eheleute in hiesiger Stadt, etwa drei Monate alt, ist am 1. Juli 1737 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart seines Vaters Jacques Moysset und des Jean Delteil, der nicht unterschrieben hat, weil er es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "„qui n'a signé“ steht im Singular und bezieht sich auf Jean Delteil. Dass der Schulmeister nicht schreiben konnte, gibt der Text nicht her."
+    personen:
+      - {nr: 1, name: "Jacques moysset", vn: Jacques, nn: Moysset, rolle: verstorben, g: m, alter: 0.25, ort: Caussade}
+      - {nr: 2, name: "sieur jacques moysset", vn: Jacques, nn: Moysset, rolle: vater, g: m, beruf: "maître d'écoles (Schulmeister)", stand: Sieur, ort: Caussade, lebt: ja}
+      - {nr: 3, name: "marie Ailet", vn: Marie, nn: Ailet, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 4
+    art: taufe
+    datum: 1737-07-07
+    ereignis: 1737-07-02
+    rand: "Bat"
+    titel: "Jeanne Linon"
+    original: |-
+      jeanne Linon fille de geraud Linon, et d'antoinette queilles mariés de la p<rese>nte
+      ville est née le deuxieme juillet mil sept cents trente sept, et a eté baptisée
+      Le septieme dud mois et an. parrain Le S.r jean Clement de la ville de versailles
+      actuellement M.e d'autel [sic, = maître d'hôtel] de M.r de L'olmie au colombié, et marraine jeanne
+      Rousset de la p<rese>nte ville signés avec moy. Clement
+      jeanne de rousset
+      Feyt Curé
+    uebersetzung: |-
+      Jeanne Linon, Tochter des Geraud Linon und der Antoinette Queilles, Eheleute in hiesiger Stadt, ist am 2. Juli 1737 geboren und am 7. desselben Monats und Jahres getauft worden. Pate: der Sieur Jean Clement aus der Stadt Versailles, gegenwärtig Haushofmeister des Herrn de Lolmie auf Colombié; Patin: Jeanne Rousset aus hiesiger Stadt. Sie haben mit mir unterschrieben. Clement – Jeanne de Rousset – Feyt, Pfarrer.
+    anmerkungen:
+      - "Ein Haushofmeister aus Versailles als Pate eines Schneiderkindes: Der Landadel um Caussade hatte Personal aus dem Umfeld des Hofes."
+    personen:
+      - {nr: 1, name: "jeanne Linon", vn: Jeanne, nn: Linon, rolle: kind, g: w, ort: Caussade}
+      - {nr: 2, name: "geraud Linon", vn: Géraud, nn: Linon, rolle: vater, g: m, ort: Caussade}
+      - {nr: 3, name: "antoinette queilles", vn: Antoinette, nn: Queilles, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "S.r jean Clement", vn: Jean, nn: Clement, rolle: pate, g: m, beruf: "maître d'hôtel (Haushofmeister)", stand: Sieur, ort: "Versailles / Colombié", unterschrift: ja}
+      - {nr: 5, name: "jeanne Rousset / jeanne de rousset", vn: Jeanne, nn: Rousset, rolle: patin, g: w, ort: Caussade, unterschrift: ja}
+      - {nr: 6, name: "M.r de L'olmie", nn: "de Lolmie", rolle: erwaehnt, g: m, stand: Adel, ort: "Colombié (Caussade)"}
+    beziehungen:
+      - {von: 4, art: Haushofmeister, zu: 6}
+  - nr: 5
+    art: taufe
+    datum: 1737-07-07
+    ereignis: 1737-07-05
+    rand: "Bat"
+    titel: "Jeanne Miquel"
+    original: |-
+      Jeanne Miquel fille a pons Miquel peigneur de Laine et a françoise Andrieu
+      mariés de la p<resen>te ville est née le cinquieme juillet mille sept cens trente sept et a été
+      ondoyee a la maison par Elizabeth cayrou sage femme le meme jour, les seremonies du
+      bateme lui furent suppléées le septieme du meme mois et an parrain Antoine cavalié
+      serurier, marraine jeanne queilles qui n'a signé pour ne sçavoir.
+      Lacroix vic<aire>
+      cavalié
+    uebersetzung: |-
+      Jeanne Miquel, Tochter des Wollkämmers Pons Miquel und der Françoise Andrieu, Eheleute in hiesiger Stadt, ist am 5. Juli 1737 geboren und am selben Tag zu Hause von der Hebamme Elizabeth Cayrou notgetauft worden. Die Taufzeremonien wurden am 7. desselben Monats und Jahres nachgeholt. Pate: der Schlosser Antoine Cavalié; Patin: Jeanne Queilles, die nicht unterschrieben hat, weil sie es nicht kann. Lacroix, Vikar – Cavalié.
+    personen:
+      - {nr: 1, name: "Jeanne Miquel", vn: Jeanne, nn: Miquel, rolle: kind, g: w, ort: Caussade}
+      - {nr: 2, name: "pons Miquel", vn: Pons, nn: Miquel, rolle: vater, g: m, beruf: "peigneur de laine (Wollkämmer)", ort: Caussade}
+      - {nr: 3, name: "françoise Andrieu", vn: Françoise, nn: Andrieu, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "Antoine cavalié", vn: Antoine, nn: Cavalié, rolle: pate, g: m, beruf: "serrurier (Schlosser)", unterschrift: ja}
+      - {nr: 5, name: "jeanne queilles", vn: Jeanne, nn: Queilles, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "Elizabeth cayrou", vn: Elisabeth, nn: Cayrou, rolle: hebamme, g: w, beruf: "sage-femme (Hebamme)", ort: Caussade}
+  - nr: 6
+    art: taufe
+    datum: 1737-07-10
+    ereignis: 1737-07-09
+    rand: "Bat"
+    titel: "Etienne Cabos"
+    original: |-
+      Etiene cabos fils au sieur Laurens cabos marchand et a demoiselle Marie Rey
+      mariés de la p<resen>te ville est né le neuvieme juillet mille sept cens trente sept et a été
+      batisé le Lendemain parrain le sieur Etiene prunes maitre chirurgien, marraine
+      demoiselle claire st geniés soussignés avec moy.
+      Lacroix vic<aire>
+      claire sainct genies
+      Prunes
+      Cabos
+    uebersetzung: |-
+      Etienne Cabos, Sohn des Kaufmanns Sieur Laurens Cabos und der Demoiselle Marie Rey, Eheleute in hiesiger Stadt, ist am 9. Juli 1737 geboren und am folgenden Tag getauft worden. Pate: der Sieur Etienne Prunes, Meister-Wundarzt; Patin: Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar – Claire Sainct Genies – Prunes – Cabos.
+    anmerkungen:
+      - "Der Pate heißt in Text und Unterschrift PRUNES, nicht Prunet."
+      - "Vater, Pate und Patin unterschreiben eigenhändig. Auf dieser Seite kann das sonst nur ein kleiner Teil der Beteiligten."
+    personen:
+      - {nr: 1, name: "Etiene cabos", vn: Etienne, nn: Cabos, rolle: kind, g: m, ort: Caussade}
+      - {nr: 2, name: "sieur Laurens cabos", vn: Laurens, nn: Cabos, rolle: vater, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade, unterschrift: ja, lebt: ja}
+      - {nr: 3, name: "demoiselle Marie Rey", vn: Marie, nn: Rey, rolle: mutter, g: w, stand: Demoiselle, ort: Caussade}
+      - {nr: 4, name: "sieur Etiene prunes", vn: Etienne, nn: Prunes, rolle: pate, g: m, beruf: "maître chirurgien (Meister-Wundarzt)", stand: Sieur, unterschrift: ja}
+      - {nr: 5, name: "claire st geniés / claire sainct genies", vn: Claire, nn: "Saint-Geniès", rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
+  - nr: 7
+    art: taufe
+    datum: 1737-07-12
+    ereignis: 1737-07-10
+    rand: "Bat"
+    titel: "Guillaume Henry Bernadou"
+    original: |-
+      guillaume henry bernadou fils a pierre bernadou munier et a marie Audouy
+      mariés de la p<resen>te ville est né le dixieme juillet mille sept cens trente sept et a été batisé
+      le dousieme du meme mois et an parrain noble guillaume henry durieu seigneur
+      de segadenes marraine {...} demoiselle marguerite de Lanause et a été presenté aux
+      fonds baptismaux par le sieur guillaume Molinié et françoise berbié qui n'a sçu signer
+      Lacroix vic<aire>
+      G Molinié
+    uebersetzung: |-
+      Guillaume Henry Bernadou, Sohn des Müllers Pierre Bernadou und der Marie Audouy, Eheleute in hiesiger Stadt, ist am 10. Juli 1737 geboren und am 12. desselben Monats und Jahres getauft worden. Pate: der Edelmann Guillaume Henry Durieu, Herr von Ségadènes; Patin: Demoiselle Marguerite de Lanause. Über das Taufbecken gehalten wurde das Kind vom Sieur Guillaume Molinié und von Françoise Berbié, die nicht unterschreiben konnte. Lacroix, Vikar – G. Molinié.
+    anmerkungen:
+      - "Adlige Paten ließen sich bei einem Müllerkind vertreten. Vermutlich war Bernadou Müller auf ihrem Besitz (Vermutung, steht nicht im Text)."
+    personen:
+      - {nr: 1, name: "guillaume henry bernadou", vn: "Guillaume Henry", nn: Bernadou, rolle: kind, g: m, ort: Caussade}
+      - {nr: 2, name: "pierre bernadou", vn: Pierre, nn: Bernadou, rolle: vater, g: m, beruf: "meunier (Müller)", ort: Caussade}
+      - {nr: 3, name: "marie Audouy", vn: Marie, nn: Audouy, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "noble guillaume henry durieu", vn: "Guillaume Henry", nn: Durieu, rolle: pate, g: m, stand: "Adel, seigneur de Ségadènes"}
+      - {nr: 5, name: "demoiselle marguerite de Lanause", vn: Marguerite, nn: "de Lanause", rolle: patin, g: w, stand: "Adel, Demoiselle"}
+      - {nr: 6, name: "sieur guillaume Molinié", vn: Guillaume, nn: Molinié, rolle: pate_vertreter, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 7, name: "françoise berbié", vn: Françoise, nn: Berbié, rolle: patin_vertreterin, g: w, unterschrift: nein}
+  - nr: 8
+    art: heirat
+    datum: 1737-07-17
+    titel: "Heirat, nur der Anfang (Namen auf der nächsten Seite)"
+    unvollstaendig: true
+    original: |-
+      Le dixseptieme juillet mille sept cens trente sept apres la publication des bans de
+      mariage duement faite ne s'etant decouvert aucun empechement ni autre opposition
+      [Fortsetzung auf der nächsten Seite, nicht vorhanden]
+    uebersetzung: |-
+      Am 17. Juli 1737, nachdem das Aufgebot ordnungsgemäß verkündet worden war und sich weder ein Hindernis noch ein Einspruch ergeben hatte, [Fortsetzung fehlt]
+    personen: []

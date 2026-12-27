@@ -1,0 +1,59 @@
+seite:
+  id: S2019
+  titel: "Catherine Lenglet: Protestanten und Katholiken in Caussade (2019)"
+  ort: Caussade
+  quellenart: Sekundärquelle (Fachaufsatz)
+  jahr: 1789
+  datierung: "Erschienen 2019; behandelt Caussade vor allem von 1682 bis 1815."
+  sprache: Französisch
+  schreiber: "Catherine Lenglet"
+  bilder: []
+  archiv: "„Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution“, Bulletin de la Société des amis du vieux Saint-Antonin 2019, S. 45–52"
+  signatur: null
+  link: "https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf"
+  status: "vollständig gelesen; hier nur kurze Zitate, weil der Text geschützt ist"
+  bemerkungen:
+    - "Das PDF liegt nicht im Repository: Der Aufsatz ist urheberrechtlich geschützt und das Repository öffentlich. Er ist über den Link oben frei lesbar. Prüfsumme der ausgewerteten Datei (SHA-256): 3455ede7416b359f763f9d50f8cccf43a227ff0b89c191cec818ab87ae57e7ee."
+    - "Der Name Cabos kommt im Aufsatz nicht vor."
+    - "Eine ausführlichere Fassung mit Bevölkerungszahlen steht im Bulletin de la SMERP Nr. 25 (2019)."
+    - "Zitierte Registersignaturen: AD 82, ac037-gg9 (1729–1739) und ac037-gg15 (1779–1786, protestantisch)."
+    - "Caussade hatte um 1780 etwa 4000 Einwohner, je zur Hälfte in Stadt und Umland. Protestantisch registriert waren höchstens etwa 14 %, in den Kreisen von Macht und Reichtum aber deutlich mehr."
+eintraege:
+  - nr: 1
+    art: nachricht
+    datum: 1682-01-01
+    datum_unsicher: true
+    titel: "Drei protestantische Konsuln abgesetzt"
+    original: |-
+      Les six consuls étaient pour moitié protestants jusqu'en 1682, où les trois protestants sont évincés: Boudet, Palmié et Fournié.
+    uebersetzung: |-
+      Von den sechs Konsuln war bis 1682 die Hälfte protestantisch. In diesem Jahr wurden die drei Protestanten verdrängt: Boudet, Palmié und Fournié.
+    anmerkungen:
+      - "Lenglet stützt sich auf Galabert/Boscus, La Ville de Caussade, S. 174."
+      - "Zwei der drei Namen tauchen im Umkreis der Cabos wieder auf: Palmié in Berlin und Fournier bei Jeans Frau."
+    personen:
+      - {nr: 1, name: "Boudet", nn: Boudet, rolle: erwaehnt, g: m, beruf: "consul (Ratsherr)", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Palmié", nn: Palmié, rolle: erwaehnt, g: m, beruf: "consul (Ratsherr)", ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Fournié", nn: Fournié, rolle: erwaehnt, g: m, beruf: "consul (Ratsherr)", ort: Caussade, lebt: ja}
+  - nr: 2
+    art: nachricht
+    datum: 1789-01-01
+    datum_unsicher: true
+    titel: "Die Thuet blieben protestantisch"
+    original: |-
+      Ils sont demeurés protestants comme les Thuet (alliés familiaux).
+    uebersetzung: |-
+      Sie [die Maleville und Boudet] sind protestantisch geblieben wie die [mit ihnen] verschwägerten Thuet.
+    personen: []
+  - nr: 3
+    art: nachricht
+    datum: 1789-01-01
+    datum_unsicher: true
+    titel: "Handel mit dem Norden, Geld in der Karibik"
+    original: |-
+      Certains Caussadais s'exilent définitivement après 1685, et leurs parents développent le commerce avec les pays du Nord parvenant pour certains à la richesse. [ausgelassen]
+      Ses élites (une dizaine de familles) ont investi à Saint-Domingue.
+    uebersetzung: |-
+      Einige Einwohner von Caussade gehen nach 1685 endgültig ins Exil, und ihre Verwandten bauen den Handel mit den Ländern des Nordens aus, manche werden dabei reich. [ausgelassen]
+      Seine Oberschicht (etwa zehn Familien) hat in Saint-Domingue investiert.
+    personen: []

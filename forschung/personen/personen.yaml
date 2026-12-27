@@ -1,0 +1,208 @@
+# Personen = von Hand geprüfte Gleichsetzungen von Erwähnungen.
+# Eine Erwähnung (z. B. C1737-6.2 = Seite C1737, Eintrag 6, Person 2) wird nie überschrieben;
+# hier steht nur, wer mit wem dieselbe Person ist, wie sicher das ist und warum.
+# sicherheit: sicher | wahrscheinlich | möglich
+personen:
+  laurens-cabos:
+    name: Laurens Cabos
+    kreis: Kernfamilie Cabos
+    leben: "† zwischen 3. Februar 1760 und 2. Oktober 1771"
+    erwaehnungen:
+      - {id: R1729-1.1, sicherheit: sicher}
+      - {id: C1737-6.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau"}
+      - {id: C1747-7.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau"}
+      - {id: S1760-1.3, sicherheit: wahrscheinlich, grund: "Name und Ort; das Original des Vertrags fehlt"}
+      - {id: R1771-4.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+    notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771), ein sozialer Aufstieg."
+  marie-rey:
+    name: Marie Rey
+    kreis: Kernfamilie Cabos
+    leben: "aus Réalville; † vermutlich vor dem 2. Oktober 1771"
+    erwaehnungen:
+      - {id: R1729-1.2, sicherheit: sicher}
+      - {id: C1737-6.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1747-7.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: R1771-4.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  etienne-cabos:
+    name: Etienne Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* 9. Juli 1737 Caussade, † 1808 Berlin (laut Buch)"
+    erwaehnungen:
+      - {id: C1737-6.1, sicherheit: sicher}
+      - {id: S1907-1.1, sicherheit: sicher, grund: "Herkunft Caussade, Holland, Zahnarzt, Berlin"}
+      - {id: S1908-9.2, sicherheit: sicher, grund: "„Stettin“, „vie d'aventures“; Rückverweis auf S. 263"}
+      - {id: S1908-11.1, sicherheit: sicher, grund: "gleicher Lebenslauf wie S1907-1"}
+  pierre-cabos:
+    name: Pierre Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* 1. November 1747 Caussade"
+    erwaehnungen:
+      - {id: C1747-7.1, sicherheit: sicher}
+    notiz: "1761 erst 13 Jahre alt; scheidet als „frère aîné“ aus."
+  anne-cabos:
+    name: Anne Cabos
+    kreis: Kernfamilie Cabos
+    leben: "* um 1742"
+    erwaehnungen:
+      - {id: R1771-4.2, sicherheit: sicher}
+  jean-cabos:
+    name: Jean Cabos
+    kreis: Kernfamilie Cabos
+    leben: "† zwischen Februar 1760 und 19. Dezember 1797; das Buch nennt den 4. November 1796 ohne sichtbaren Beleg"
+    erwaehnungen:
+      - {id: S1760-1.1, sicherheit: sicher}
+      - {id: S1760-2.1, sicherheit: sicher}
+      - {id: C1797-4.3, sicherheit: sicher, grund: "Ehefrau Jeanne Fournier, Kaufmann, Verwandtschaft Teulières"}
+      - {id: S1908-13.2, sicherheit: möglich, grund: "„Cabos, marchand“ 1795 neben einem Fournier und einem Thuet; der Vorname fehlt, es kann auch Pierre sein"}
+  bruder-effigie:
+    name: "älterer Bruder Cabos („effigié“)"
+    kreis: Kernfamilie Cabos
+    leben: "älter als Etienne, also * vor Juli 1737"
+    erwaehnungen:
+      - {id: S1907-1.2, sicherheit: sicher}
+      - {id: S1908-11.2, sicherheit: sicher, grund: "dieselbe Nachricht aus denselben Briefen"}
+    notiz: "„Pendu en effigie“, also im Bildnis gehängt. Könnte der 1769 in Cap-Français gestorbene Bruder sein, vielleicht auch Jean. Bewusst nicht zusammengelegt, siehe Bericht 02."
+  bruder-cap:
+    name: "[Vorname unbekannt] Cabos, † Cap-Français"
+    kreis: Kernfamilie Cabos
+    leben: "† 11. Dezember 1769 im Hospital von Cap-Français, Saint-Domingue"
+    erwaehnungen:
+      - {id: S1908-9.1, sicherheit: sicher}
+    notiz: "Bruder Etiennes. In Frage kommen der „effigierte“ ältere Bruder, Pierre oder ein weiterer Bruder."
+  cabos-de-larrieu:
+    name: "[Vorname unbekannt] Cabos, verh. Larrieu"
+    kreis: Kernfamilie Cabos
+    leben: "1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.12, sicherheit: sicher}
+    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit Notar Larrieu sollte in den Büchern von Réalville oder Caussade stehen."
+  jeanne-fournier:
+    name: Jeanne Fournier
+    kreis: Fournier
+    leben: "* um 1730, † 19. Dezember 1797 Caussade"
+    erwaehnungen:
+      - {id: S1760-1.2, sicherheit: sicher}
+      - {id: S1760-2.2, sicherheit: sicher}
+      - {id: C1797-4.1, sicherheit: sicher, grund: "Name und Ehemann"}
+  pierre-lacombe:
+    name: Pierre Lacombe
+    kreis: Lacombe
+    leben: "* um 1736"
+    erwaehnungen:
+      - {id: R1771-4.1, sicherheit: sicher}
+      - {id: S1760-1.7, sicherheit: möglich, grund: "1760 etwa 24 Jahre alt und „praticien“, passend für einen Notarssohn; Vetter des Jean Cabos, was zum Ehehindernis von 1771 passt"}
+  antoine-lacombe:
+    name: Antoine Lacombe, königlicher Notar
+    kreis: Lacombe
+    leben: "lebte 1771"
+    erwaehnungen:
+      - {id: R1771-4.3, sicherheit: sicher}
+      - {id: S1760-1.5, sicherheit: wahrscheinlich, grund: "gleiches Amt, gleicher Ort, elf Jahre Abstand"}
+  thomas-thuet:
+    name: "Thomas Thuet der Jüngere, Kaufmann"
+    kreis: Thuet und Palmié
+    leben: "1751 Lotsenlehrling, 1766 in Berlin, 1792 noch Weinhändler in Caussade"
+    erwaehnungen:
+      - {id: S1908-8.1, sicherheit: sicher}
+      - {id: S1907-2.1, sicherheit: sicher, grund: "gleiche Briefpartner, Bruder Jean Thuet"}
+      - {id: S1907-3.1, sicherheit: wahrscheinlich, grund: "der Empfänger reiste 1766; Thomas Thuet war 1766 in Berlin"}
+    notiz: "Seine Briefe sind die Quelle für alles, was 1907 und 1908 über Etienne gedruckt wurde."
+  jean-thuet:
+    name: "Jean Thuet, Kaufmann in Cap-Français"
+    kreis: Thuet und Palmié
+    leben: "ab 1764 in Cap-Français, mindestens bis 1767"
+    erwaehnungen:
+      - {id: S1908-8.2, sicherheit: sicher}
+      - {id: S1907-2.3, sicherheit: wahrscheinlich, grund: "ebenfalls Bruder des Thomas Thuet"}
+  antoine-thomas-palmie:
+    name: "Antoine-Thomas Palmié, Weinhändler in Berlin"
+    kreis: Thuet und Palmié
+    leben: "† 1811 Berlin"
+    erwaehnungen:
+      - {id: S1908-10.2, sicherheit: sicher}
+      - {id: S1907-2.2, sicherheit: wahrscheinlich, grund: "Jean-Michel starb 1771; die Firma hieß „Jean Michel et fils“, der Briefpartner von 1784 ist der Sohn"}
+  antoine-palmie:
+    name: "Antoine Palmié, Apotheker in Berlin"
+    kreis: Thuet und Palmié
+    leben: "aus Caussade, seit 1686 in Berlin"
+    erwaehnungen:
+      - {id: S1908-2.1, sicherheit: sicher}
+      - {id: S1907-2.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
+  pierre-larrieu:
+    name: Pierre Larrieu, Notar
+    kreis: Larrieu
+    leben: "lebte 1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.10, sicherheit: sicher}
+  geraud-linon:
+    name: Géraud Linon, Schneider
+    kreis: Linon
+    leben: "in Caussade 1737–1747"
+    erwaehnungen:
+      - {id: C1737-4.2, sicherheit: sicher}
+      - {id: C1747-1.2, sicherheit: sicher, grund: "seltener Name und dieselbe Ehefrau"}
+  antoinette-queilles:
+    name: Antoinette Queilles
+    kreis: Queilles
+    leben: "in Caussade 1737–1747"
+    erwaehnungen:
+      - {id: C1737-4.3, sicherheit: sicher}
+      - {id: C1747-1.3, sicherheit: sicher, grund: "seltener Name und derselbe Ehemann"}
+  jean-delteil:
+    name: Jean Delteil
+    kreis: Ortspersonal
+    leben: "in Caussade 1737–1747, vielleicht Totengräber oder Küster"
+    erwaehnungen:
+      - {id: C1737-3.4, sicherheit: sicher}
+      - {id: C1747-4.5, sicherheit: wahrscheinlich, grund: "gleiche Rolle (Begräbniszeuge), beide Male schreibunkundig"}
+      - {id: C1747-5.3, sicherheit: wahrscheinlich, grund: "wie C1747-4.5"}
+  antoine-bosc:
+    name: Antoine Bosc
+    kreis: Ortspersonal
+    leben: "in Caussade 1747"
+    erwaehnungen:
+      - {id: C1747-4.4, sicherheit: sicher}
+      - {id: C1747-5.2, sicherheit: sicher, grund: "gleicher Tag, gleiche Rolle"}
+  jean-serrieres:
+    name: Jean Serrières, Glöckner
+    kreis: Ortspersonal
+    leben: "in Réalville 1771"
+    erwaehnungen:
+      - {id: R1771-1.2, sicherheit: sicher}
+      - {id: R1771-2.4, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-3.4, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-5.5, sicherheit: sicher, grund: "Beruf genannt"}
+      - {id: R1771-6.6, sicherheit: sicher, grund: "Beruf genannt"}
+  lacroix-vikar:
+    name: "Lacroix, Vikar in Caussade, später Pfarrer von Floyrac"
+    kreis: Geistliche
+    leben: "1737–1747"
+    erwaehnungen:
+      - {id: C1737-0.1, sicherheit: sicher}
+      - {id: C1747-0.2, sicherheit: wahrscheinlich, grund: "gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig"}
+  joseph-feyt:
+    name: "Jean-Joseph Feyt, Pfarrer von Caussade"
+    kreis: Geistliche
+    leben: "Pfarrer spätestens ab Februar 1728, noch im August 1751; Nachfolger Jean Bonnassié (vor 1759), dann Pierre Lavastrou (1761)"
+    erwaehnungen:
+      - {id: S1728-1.1, sicherheit: sicher, grund: "voller Name und Amt"}
+      - {id: C1737-0.2, sicherheit: sicher}
+      - {id: C1747-0.1, sicherheit: sicher, grund: "gleiches Amt, gleiche Unterschrift"}
+    notiz: "Fragte 1728 die Sorbonne, ob er Protestanten trauen dürfe, die sich nur zum Schein bekehren."
+  hebray-vikar:
+    name: Jean Pierre Hebray, Vikar
+    kreis: Geistliche
+    leben: "in Réalville 1771"
+    erwaehnungen:
+      - {id: R1771-0.1, sicherheit: sicher}
+
+# Paare, die trotz ähnlicher Namen NICHT dieselbe Person sind.
+nicht_identisch:
+  - {a: C1747-7.4, b: C1747-7.5, grund: "Der Text unterscheidet ausdrücklich den Paten auf Grenada vom „anderen“ Pierre Delpech in Caussade."}
+  - {a: C1747-7.1, b: S1907-1.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
+  - {a: S1908-2.2, b: S1907-2.2, grund: "Jean-Michel Palmié starb im Februar 1771, der Briefpartner lebte 1784."}
+  - {a: S1908-9.1, b: S1908-13.2, grund: "Der eine starb 1769, der andere lebte 1795."}
+  - {a: S1908-9.1, b: S1907-1.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
+  - {a: S1908-9.1, b: S1908-11.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
+  - {a: C1747-7.1, b: S1908-11.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
+  - {a: R1771-4.14, b: R1771-4.6, grund: "Marie Rey gilt im selben Eintrag als verstorben („feus“, Lesart Plural)."}

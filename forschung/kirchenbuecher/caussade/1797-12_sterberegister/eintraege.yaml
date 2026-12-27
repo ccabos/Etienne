@@ -1,0 +1,214 @@
+seite:
+  id: C1797
+  titel: "Caussade, ziviles Sterberegister, Dezember 1797 (Frimaire–Nivôse an VI)"
+  ort: Caussade
+  quellenart: Zivilstandsregister (kein Kirchenbuch)
+  jahr: 1797
+  sprache: Französisch
+  schreiber: "Kanzlei der Commune, unterzeichnet Jean Pujol, agent municipal"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/1760-02-03-Jean cabos jeanne Fournier.jpg; bytegleich mit docs/images/1796-11-04-Tod Jean.jpg"}
+    - {datei: seite-2.jpg, herkunft: "docs/images/1760-02-03-Jean cabos jeanne Fournier2.jpg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "Im Buch sind diese beiden Seiten als „Ehevertrag 1760“, „Protestantisches Register 1760“ und „Sterbeurkunde Jean Cabos 1796“ beschriftet. Sie enthalten keines dieser Dokumente."
+    - "Seite 2 ist als „Cinquieme feuille“ gezählt und trägt die Stempel „MINUTE 6 S“ und „REP. FRA. 75 centimes“. Am Rand unten: „Ne varietur / Dourade Présid<en>t“."
+    - "Umrechnung: 1 frimaire an VI = 21. November 1797; 1 nivôse an VI = 21. Dezember 1797."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1797-12-05
+    titel: "Beamter und ständige Zeugen aller Einträge"
+    personen:
+      - {nr: 1, name: "jean pujol", vn: Jean, nn: Pujol, rolle: beamter, g: m, beruf: "agent municipal (Gemeindebeamter)", ort: Caussade, unterschrift: ja}
+      - {nr: 2, name: "valentin vilhiez", vn: Valentin, nn: Vilhiez, rolle: zeuge, g: m, beruf: "propriétaire (Grundbesitzer)", ort: Caussade, unterschrift: ja, lesung: unsicher, varianten: [Vilhier]}
+      - {nr: 3, name: "francois mousset", vn: François, nn: Mousset, rolle: zeuge, g: m, beruf: "instituteur (Lehrer)", ort: Caussade, unterschrift: ja}
+      - {nr: 4, name: "Dourade", nn: Dourade, rolle: beamter, g: m, beruf: "président (Präsident, wohl der Gemeindeverwaltung)", unterschrift: ja}
+  - nr: 1
+    art: tod
+    datum: 1797-12-05
+    ereignis: 1797-12-04
+    bild: [1]
+    rand: "marianne valade"
+    titel: "Marianne Valade"
+    unvollstaendig: true
+    original: |-
+      [Anfang auf der vorhergehenden Seite, nicht vorhanden]
+      section De La Benechie Commune De Caussade Lequel nous a Declaré que
+      marianne valade sa fille Et De marguerite Coudene [Couderc?] son Epouse Etoit decedée
+      hier quatorse frimaire Courant a L'heure De midy En son Domicille agée De
+      Trois ans De Tout quoy avons Dressé Le present acte prealablement nous Etre
+      Transporté au Domicille De La Decedée que nous avons signé En presence Des
+      Citoyens valentin vilhiez prop<rieta>re Et De francois mousset jnstituteur majeurs
+      Et Domicilliés aud Caussade soussignés avec nous non Le Comparant pour
+      pour [sic] ne savoir Dece Requis
+      Vilhiez   Mousset
+      Pujol agent m<unicip>al
+    uebersetzung: |-
+      [Anfang fehlt: Es erschien … Valade, wohnhaft …] Sektion La Bénéchie, Gemeinde Caussade, der uns erklärt hat, dass Marianne Valade, seine Tochter und die seiner Ehefrau Marguerite Coudene [Couderc?], gestern, am 14. Frimaire [4. Dezember 1797], um zwölf Uhr mittags in ihrer Wohnung verstorben ist, drei Jahre alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung der Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns unterzeichnet haben, nicht aber der Erschienene, der es auf Aufforderung nicht konnte. Vilhiez – Mousset – Pujol, Gemeindebeamter.
+    personen:
+      - {nr: 1, name: "marianne valade", vn: Marianne, nn: Valade, rolle: verstorben, g: w, alter: 3, ort: "La Bénéchie (Caussade)"}
+      - {nr: 2, name: "[…] valade", nn: Valade, rolle: vater, g: m, ort: "La Bénéchie (Caussade)", unterschrift: nein, lebt: ja}
+      - {nr: 3, name: "marguerite Coudene", vn: Marguerite, nn: Coudene, rolle: mutter, g: w, ort: "La Bénéchie (Caussade)", lesung: unsicher, varianten: [Couderc]}
+  - nr: 2
+    art: tod
+    datum: 1797-12-08
+    ereignis: 1797-12-07
+    bild: [1]
+    rand: "antoinette Calvet"
+    titel: "Antoinette Calvet"
+    original: |-
+      L'an six De La Republique francaise Et Le Dixhuitieme frimaire a neuf
+      heures Du matin Dans La salle publique De La maison Commune De Caussade
+      Depar<temen>t Du Lot par Devant nous jean pujol agent municipal De Lad.
+      Commune
+      a Comparu antoine Calvet Bordier Du Citoyen Thuet au Lieu De Combet [Combel?]
+      Commune De Caussade Lequel nous a Declaré qu'antoinette Calvet sa tante
+      Domicilliée au Lieu De jouancou [Jouanicou?] En Cette Commune Etoit Decedée hier
+      Dixsept frimaire Courant a L'heure De onze Du soir En son Domicille agée
+      De soixante ans ou Environ De Tout quoy avons Dressé Le present acte
+      prealablement nous Etre Transporté au Domicille De La Decedée que nous
+      avons signé En presence Des Citoyens valentin vilhiez prop<rieta>re Et De
+      francois mousset jnstituteur majeurs Et Domicilliés aud Caussade soussign<és>
+      avec nous non Le Comparant pour ne savoir Dece Requis
+      Vilhiez   Mousset   Pujol agent m<unicip>al
+    uebersetzung: |-
+      Im Jahr VI der Französischen Republik, am 18. Frimaire [8. Dezember 1797], um neun Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, Antoine Calvet, Pächter des Bürgers Thuet am Ort Combet [Combel?], Gemeinde Caussade, der uns erklärt hat, dass seine Tante Antoinette Calvet, wohnhaft am Ort Jouancou [Jouanicou?] in dieser Gemeinde, gestern, am 17. Frimaire, um elf Uhr abends in ihrer Wohnung verstorben ist, etwa sechzig Jahre alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung der Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns unterzeichnet haben, nicht aber der Erschienene, der es auf Aufforderung nicht konnte. Vilhiez – Mousset – Pujol, Gemeindebeamter.
+    anmerkungen:
+      - "„Citoyen Thuet“ besitzt 1797 ein verpachtetes Gut. Die Familie Thuet ist 1760 mit den Fournier verwandt und steht in den 1780er Jahren mit Berlin im Briefwechsel."
+    personen:
+      - {nr: 1, name: "antoinette Calvet", vn: Antoinette, nn: Calvet, rolle: verstorben, g: w, alter: 60, ort: "Jouancou (Caussade)"}
+      - {nr: 2, name: "antoine Calvet", vn: Antoine, nn: Calvet, rolle: anzeigender, g: m, beruf: "bordier (Pächter)", ort: "Combet (Caussade)", unterschrift: nein}
+      - {nr: 3, name: "Citoyen Thuet", nn: Thuet, rolle: erwaehnt, g: m, beruf: "Grundbesitzer (erschlossen)", ort: Caussade}
+    beziehungen:
+      - {von: 2, art: Neffe, zu: 1}
+      - {von: 2, art: Pächter, zu: 3}
+  - nr: 3
+    art: tod
+    datum: 1797-12-12
+    ereignis: 1797-12-11
+    bild: [1]
+    rand: "Jacques souloumiac"
+    titel: "Jacques Souloumiac"
+    original: |-
+      L'an six De La Republique francaise Et Le vingt Deuxieme frimaire
+      a onze heures Du matin Dans La salle publique De La maison Commune
+      De Caussade Depar<temen>t Du Lot par Devant nous jean pujol agent municipal
+      De Lad Commune
+      a Comparu pierre souloumiac Tisserand Domicillié a Caussade
+      Lequel nous a Declaré que jacques souloumiac son fils Et De Catherine
+      Lescot [?] son Epouze Etoit Decedé hier vingt un frimaire Courant
+      a L'heure De neuf Du soir En son Domicille agé De huit mois ou Environ
+      De Tout quoy avons Dressé Le present acte prealablement nous Etre Transporté
+      au Domicille Du Decedé que nous avons signé prealablement nous Etre
+      Transporté au Domicille Du Decedé que nous avons signé [sic, doppelt] En presence Des
+      Citoyens valentin vilhiez prop<rieta>re Et De francois mousset jnstituteur majeu<rs>
+      Et Domicilliés aud Caussade soussignés avec nous non Le Comparant
+      pour ne savoir Dece Requis
+      Vilhiez   Mousset   Pujol agent m<unicip>al
+    uebersetzung: |-
+      Im Jahr VI der Französischen Republik, am 22. Frimaire [12. Dezember 1797], um elf Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, der Weber Pierre Souloumiac, wohnhaft in Caussade, der uns erklärt hat, dass Jacques Souloumiac, sein Sohn und der seiner Ehefrau Catherine Lescot [?], gestern, am 21. Frimaire, um neun Uhr abends in seiner Wohnung verstorben ist, etwa acht Monate alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung des Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns unterzeichnet haben, nicht aber der Erschienene, der es auf Aufforderung nicht konnte. Vilhiez – Mousset – Pujol, Gemeindebeamter.
+    personen:
+      - {nr: 1, name: "jacques souloumiac", vn: Jacques, nn: Souloumiac, rolle: verstorben, g: m, alter: 0.7, ort: Caussade}
+      - {nr: 2, name: "pierre souloumiac", vn: Pierre, nn: Souloumiac, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: Caussade, unterschrift: nein, lebt: ja}
+      - {nr: 3, name: "Catherine Lescot", vn: Catherine, nn: Lescot, rolle: mutter, g: w, ort: Caussade, lesung: unsicher}
+  - nr: 4
+    art: tod
+    datum: 1797-12-20
+    ereignis: 1797-12-19
+    bild: [1, 2]
+    rand: "Jeanne fournier"
+    titel: "Jeanne Fournier, Witwe des Jean Cabos"
+    original: |-
+      L'an six De La Republique francaise Et Le Trentieme frimaire a neuf
+      Du matin Dans La salle publique De La maison Commune De Caussade Depar<temen>t
+      Du Lot par Devant nous jean pujol agent municipal De Lad Commune
+      a Comparu Le Citoyen antoine Teulieres perruquier Domicillié
+      aud Caussade Lequel nous a Declaré que La Citoyenne jeanne fournier
+      sa parente veuve De jean Cabos marchand Domicilliée aud Caussade
+      Etoit Decedée hier vingt neufvieme frimaire Courant a L'heure De
+      onze Du matin En son Domicille agée De soixante sept ans ou Environ
+      ||
+      De Tout quoy avons Dressé Le present acte prealablement
+      nous Etre Transporté au Domicille De La Decedée que
+      nous avons signé En presence Des Citoyens valentin
+      vilhiez prop<rieta>re Et De francois mousset jnstituteur majeurs Et Domicilliés
+      aud Caussade soussignés avec nous Et Le Comparant   Teulieres
+      Mousset   Vilhiez   Pujol agent m<unicip>al
+    uebersetzung: |-
+      Im Jahr VI der Französischen Republik, am 30. Frimaire [20. Dezember 1797], um neun Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, der Bürger Antoine Teulieres, Perückenmacher, wohnhaft in Caussade, der uns erklärt hat, dass die Bürgerin Jeanne Fournier, seine Verwandte, Witwe des Kaufmanns Jean Cabos, wohnhaft in Caussade, gestern, am 29. Frimaire, um elf Uhr morgens in ihrer Wohnung verstorben ist, etwa siebenundsechzig Jahre alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung der Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns und dem Erschienenen unterzeichnet haben. Teulieres – Mousset – Vilhiez – Pujol, Gemeindebeamter.
+    anmerkungen:
+      - "Belegt: Jean Cabos war Kaufmann und starb vor dem 19. Dezember 1797. Ein Todesdatum nennt der Text nicht."
+      - "Jeanne Fournier wurde um 1730 geboren. Als Ehemann ist ein ähnlich alter, also vor Etienne (1737) geborener Jean plausibel."
+      - "Angezeigt hat den Tod ein Verwandter, kein Kind. Das spricht dafür, dass 1797 keine erwachsenen Kinder am Ort waren (Indiz, kein Beweis)."
+    personen:
+      - {nr: 1, name: "Citoyenne jeanne fournier", vn: Jeanne, nn: Fournier, rolle: verstorben, g: w, alter: 67, ort: Caussade}
+      - {nr: 2, name: "Citoyen antoine Teulieres", vn: Antoine, nn: Teulières, rolle: anzeigender, g: m, beruf: "perruquier (Perückenmacher)", ort: Caussade, unterschrift: ja}
+      - {nr: 3, name: "jean Cabos", vn: Jean, nn: Cabos, rolle: ehemann, g: m, beruf: "marchand (Kaufmann)", ort: Caussade, lebt: nein}
+    beziehungen:
+      - {von: 2, art: Verwandter, zu: 1}
+  - nr: 5
+    art: tod
+    datum: 1797-12-23
+    ereignis: 1797-12-22
+    bild: [2]
+    rand: "Jean Baptiste Conte"
+    titel: "Jean Baptiste Conte"
+    original: |-
+      L'an six De La Republique francaise Et Le Troisieme nivose a neuf
+      heures Du matin Dans La salle publique De La maison Commune
+      De Caussade Depar<temen>t Du Lot par Devant nous jean pujol agent
+      municipal De Lad Commune
+      a Comparu antoine guibert Travailleur Domicillié au Lieu
+      D'hugau section Du Colombier Commune Dud Caussade Lequel nous
+      a Declaré que jean Baptiste Conte son Beau pere jardinier Domicillié
+      aud Lieu D'hugau susd. Commune Etoit Decedé hier Deux nivose
+      Courant a L'heure De onze Du matin En son Domicille agé De soixante
+      Dix ans De tout quoy avons Dressé Le present acte prealablement
+      nous Etre Transporté au Domicille Du Decedé que nous avons signé
+      En presence Des Citoyens valentin vilhiez prop<rieta>re Et De françois mousset
+      jnstituteur majeurs Et Domicilliés aud Caussade soussignés avec nous
+      non Le Comparant pour ne savoir Dece Requis
+      Vilhiez   Pujol agent m<unicip>al   Mousset
+    uebersetzung: |-
+      Im Jahr VI der Französischen Republik, am 3. Nivôse [23. Dezember 1797], um neun Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, der Tagelöhner Antoine Guibert, wohnhaft am Ort Hugau, Sektion Colombier, Gemeinde Caussade, der uns erklärt hat, dass sein Schwiegervater Jean Baptiste Conte, Gärtner, wohnhaft am genannten Ort Hugau, gestern, am 2. Nivôse, um elf Uhr morgens in seiner Wohnung verstorben ist, siebzig Jahre alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung des Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns unterzeichnet haben, nicht aber der Erschienene, der es auf Aufforderung nicht konnte. Vilhiez – Pujol, Gemeindebeamter – Mousset.
+    personen:
+      - {nr: 1, name: "jean Baptiste Conte", vn: "Jean Baptiste", nn: Conte, rolle: verstorben, g: m, alter: 70, beruf: "jardinier (Gärtner)", ort: "Hugau / Colombier (Caussade)"}
+      - {nr: 2, name: "antoine guibert", vn: Antoine, nn: Guibert, rolle: anzeigender, g: m, beruf: "travailleur (Tagelöhner)", ort: "Hugau / Colombier (Caussade)", unterschrift: nein}
+    beziehungen:
+      - {von: 2, art: Schwiegersohn, zu: 1}
+  - nr: 6
+    art: tod
+    datum: 1797-12-29
+    ereignis: 1797-12-28
+    bild: [2]
+    rand: "Jean alguié"
+    titel: "Jean Alguié"
+    original: |-
+      L'an six De La Republique francaise Et Le neufvieme
+      nivose a onze heures Du matin Dans La salle publique
+      De La maison Commune De Caussade Depar<temen>t Du Lot par Devant
+      nous jean pujol agent municipal De Lad Commune
+      a Comparu jean hugues Lonjou Laboureur Domicillié
+      au Lieu De poujole Commune De Caussade Lequel nous a Declaré
+      que jean alguié son beau frere aussi Laboureur Domicillié au
+      Lieu Du poujoula aussi Commune Dud Caussade Etoit Decedé hier
+      huit nivose Courant a L'heure De huit Du matin En son Domicille
+      aud. Lieu De poujoula agée [sic] De quarante Deux ans De tout quoy
+      avons Dressé Le present acte prealablement nous Etre Transporte
+      au Domicille Du Decedé que nous avons signé En presence Des
+      Citoyens valentin vilhiez prop<rieta>re Et De francois mousset jnstituteur
+      majeurs Et Domicilliés aud Caussade soussignés avec nous Et
+      Le Comparant
+      Vilhiez   Mousset   Lonjou [Lonjous?]
+      Pujol agent m<unicip>al
+    uebersetzung: |-
+      Im Jahr VI der Französischen Republik, am 9. Nivôse [29. Dezember 1797], um elf Uhr morgens, erschien im öffentlichen Saal des Gemeindehauses von Caussade, Département Lot, vor uns, Jean Pujol, Gemeindebeamter, der Bauer Jean Hugues Lonjou, wohnhaft am Ort Poujole, Gemeinde Caussade, der uns erklärt hat, dass sein Schwager Jean Alguié, ebenfalls Bauer, wohnhaft am Ort Poujoula, ebenfalls Gemeinde Caussade, gestern, am 8. Nivôse, um acht Uhr morgens in seiner Wohnung am genannten Ort Poujoula verstorben ist, zweiundvierzig Jahre alt. Über all dies haben wir die vorliegende Urkunde aufgesetzt, nachdem wir uns zuvor in die Wohnung des Verstorbenen begeben hatten, und sie unterschrieben in Gegenwart der Bürger Valentin Vilhiez, Grundbesitzer, und François Mousset, Lehrer, beide volljährig und in Caussade wohnhaft, die mit uns und dem Erschienenen unterzeichnet haben. Vilhiez – Mousset – Lonjou – Pujol, Gemeindebeamter.
+    personen:
+      - {nr: 1, name: "jean alguié", vn: Jean, nn: Alguié, rolle: verstorben, g: m, alter: 42, beruf: "laboureur (Bauer)", ort: "Poujoula (Caussade)"}
+      - {nr: 2, name: "jean hugues Lonjou", vn: "Jean Hugues", nn: Lonjou, rolle: anzeigender, g: m, beruf: "laboureur (Bauer)", ort: "Poujole (Caussade)", unterschrift: ja, varianten: [Lonjous]}
+    beziehungen:
+      - {von: 2, art: Schwager, zu: 1}

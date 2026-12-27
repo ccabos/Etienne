@@ -1,0 +1,114 @@
+seite:
+  id: R1729
+  titel: "Réalville, Juli–August 1729 („Sixieme page“)"
+  ort: Réalville
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1729
+  datierung: "Das Jahr steht NICHT auf der Seite. 1729 ist aus dem Buch und der Ahnentafel übernommen."
+  jahr_sicher: false
+  sprache: Französisch
+  schreiber: "Gisbert, Priester und Prior von Réalville"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "docs/images/hochzeit-laurens-1729.jpg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Réalville"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "Kopf der Seite: „Sixieme page“ mit Paraphe. Unten links Paraphe „[Allard?] juge“, also ein amtlich paginiertes Register."
+    - "Auf der Gegenseite und am linken Rand nur Randvermerke sichtbar: „Septie[me page]“, „bapt“, „Mortu[aire]“, „mort“, „bap“, „Bap“, „bap“."
+eintraege:
+  - nr: 1
+    art: heirat
+    datum: 1729-07-14
+    rand: "Mariage"
+    titel: "Laurens Cabos und Marie Rey"
+    original: |-
+      Le Sieur Laurens Cabos marchant h<abita>nt de Caussade
+      et demoiselle Marie Rey h<abitan>te de la p<resen>te ville ont receu
+      la benediction nuptialle de moy soussigné dans l'eglise
+      du p<rese>nt lieu le 14.e Juillet après la deüe publication
+      des bans pendant trois dimanches, sans opposition ny
+      empechement, après une assiduité aux offices divins
+      et instructions; avoir promis en face de l'eglise de
+      vivre et mourir dans la Religion C. A. et Romaine
+      et de n'en reconnoître ny professer d'autre que celle
+      la; s'être præsentés a confesse comme il conste par
+      le certificat du R. P. Maisonneuve Jesuite signé,
+      et par ma declaration: et après avoir eté commis
+      par Mr. l'abbé de la Luzerne official et vicaire g<ener>al
+      de la leur donner, et cella en præsence de Mrs
+      Raymond Rochin substitut du Roy, Joseph Laëns chirurgien
+      Pierre Alauzet [Alauzel?] n<otai>re Royal Pierre Soulié marchant et
+      autres soussignez avec nous. Gisbert p<res>tre Prieur de
+      Realville
+      [Unterschriften:] =Rochiné [?]   J. Laëns
+    uebersetzung: |-
+      Der Sieur Laurens Cabos, Kaufmann, wohnhaft in Caussade, und Demoiselle Marie Rey, wohnhaft in hiesiger Stadt, haben von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes am 14. Juli den Trausegen empfangen, nachdem das Aufgebot ordnungsgemäß an drei Sonntagen verkündet worden war, ohne Einspruch oder Hindernis; nachdem sie eifrig an Gottesdiensten und Unterweisungen teilgenommen hatten; nachdem sie im Angesicht der Kirche versprochen hatten, in der katholischen, apostolischen und römischen Religion zu leben und zu sterben und keine andere als diese anzuerkennen oder zu bekennen; nachdem sie zur Beichte erschienen waren, wie aus der unterschriebenen Bescheinigung des ehrwürdigen Paters Maisonneuve, Jesuit, und aus meiner eigenen Erklärung hervorgeht; und nachdem ich von Herrn Abbé de la Luzerne, Offizial und Generalvikar, beauftragt worden war, ihnen den Segen zu erteilen. Dies geschah in Gegenwart der Herren Raymond Rochin, Substitut des Königs, Joseph Laëns, Wundarzt, Pierre Alauzet, königlicher Notar, Pierre Soulié, Kaufmann, und anderer, die mit uns unterzeichnet haben. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Die Trauung fand in Réalville statt („dans l'eglise du present lieu“), nicht in Caussade."
+      - "Getraut hat Prior Gisbert. Der Jesuit Maisonneuve stellte nur den Beichtzettel aus."
+      - "Unterweisung, Beichtzettel, Glaubensversprechen und Sonderauftrag des Generalvikars gehören nicht zur üblichen Trauformel. Es sind genau die Auflagen, die die Sorbonne im April 1728 dem Pfarrer von Caussade für Eheleute „von verdächtigem Glauben“ empfahl (S1728-2). Die Kommunion fehlt hier wie dort. Einschränkung: Das Glaubensversprechen wurde in Paris auch von Katholiken verlangt."
+    personen:
+      - {nr: 1, name: "Laurens Cabos", vn: Laurens, nn: Cabos, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade}
+      - {nr: 2, name: "Marie Rey", vn: Marie, nn: Rey, rolle: braut, g: w, stand: Demoiselle, ort: Réalville}
+      - {nr: 3, name: "Raymond Rochin", vn: Raymond, nn: Rochin, rolle: zeuge, g: m, beruf: "substitut du Roy (Vertreter des königlichen Prokurators)", unterschrift: ja, lesung: unsicher, varianten: [Rochiné, Rochine]}
+      - {nr: 4, name: "Joseph Laëns", vn: Joseph, nn: Laëns, rolle: zeuge, g: m, beruf: "chirurgien (Wundarzt)", unterschrift: ja}
+      - {nr: 5, name: "Pierre Alauzet", vn: Pierre, nn: Alauzet, rolle: zeuge, g: m, beruf: "notaire royal (königlicher Notar)", lesung: unsicher, varianten: [Alauzel]}
+      - {nr: 6, name: "Pierre Soulié", vn: Pierre, nn: Soulié, rolle: zeuge, g: m, beruf: "marchand (Kaufmann)"}
+      - {nr: 7, name: "Gisbert", nn: Gisbert, rolle: priester, g: m, beruf: "prêtre, prieur de Réalville (Prior)", ort: Réalville, unterschrift: ja}
+      - {nr: 8, name: "R. P. Maisonneuve", nn: Maisonneuve, rolle: erwaehnt, g: m, beruf: "jésuite (Jesuit)"}
+      - {nr: 9, name: "l'abbé de la Luzerne", nn: "de la Luzerne", rolle: erwaehnt, g: m, beruf: "official et vicaire général (Offizial und Generalvikar)"}
+  - nr: 2
+    art: taufe
+    datum: 1729-08-14
+    ereignis: 1729-08-10
+    rand: "Bapt"
+    titel: "Catherine de Cayla"
+    original: |-
+      Catherine de cayla fille de Jaques [verbessert, unsicher] et de Jeanne
+      gaujeran mariez du mazage de ratié p<resen>te Parroisse
+      née le 10.e aoust a eté baptisée par moy soussigné dans
+      l'eglise du p<rese>nt lieu le 14.e dud. Parrain, anthoine
+      Cayla marraine catherine de mercadié non signez
+      pour ne sçavoir. Gisbert prieur de Realville
+    uebersetzung: |-
+      Catherine de Cayla, Tochter des Jacques und der Jeanne Gaujeran, Eheleute aus dem Weiler Ratié in hiesiger Pfarrei, geboren am 10. August, ist von mir, dem Unterzeichneten, am 14. desselben Monats in der Kirche des hiesigen Ortes getauft worden. Pate: Anthoine Cayla; Patin: Catherine de Mercadié. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Catherine de cayla", vn: Catherine, nn: Cayla, rolle: kind, g: w, ort: "Ratié (Réalville)"}
+      - {nr: 2, name: "Jaques [de cayla]", vn: Jacques, nn: Cayla, rolle: vater, g: m, ort: "Ratié (Réalville)", lesung: unsicher}
+      - {nr: 3, name: "Jeanne gaujeran", vn: Jeanne, nn: Gaujeran, rolle: mutter, g: w, ort: "Ratié (Réalville)"}
+      - {nr: 4, name: "anthoine Cayla", vn: Antoine, nn: Cayla, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "catherine de mercadié", vn: Catherine, nn: Mercadié, rolle: patin, g: w, unterschrift: nein}
+  - nr: 3
+    art: begraebnis
+    datum: 1729-08-14
+    ereignis: 1729-08-13
+    rand: "Mortuaire"
+    titel: "Peyronne Gary"
+    original: |-
+      Peyronne [Tintenfleck: de?] gary - aagée d'environ quarante ans
+      deceda dans la communion de l'eglise munie des
+      sacrements le 13.e aoust et a eté enterrée dans le
+      cimetiere du p<rese>nt lieu le 14.e [15?] dudit par nous
+      Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Peyronne [de?] Gary, etwa vierzig Jahre alt, verstarb in der Gemeinschaft der Kirche, versehen mit den Sakramenten, am 13. August und wurde am 14. [15.?] desselben Monats auf dem Friedhof des hiesigen Ortes begraben, durch uns, Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Peyronne gary", vn: Peyronne, nn: Gary, rolle: verstorben, g: w, alter: 40, ort: Réalville}
+  - nr: 4
+    art: begraebnis
+    datum: 1729-08-25
+    ereignis: 1729-08-24
+    rand: "Mortuaire"
+    titel: "Anthoine Auzet, genannt Jojouse"
+    original: |-
+      Anthoine auzet dit Jojouse [Josouse? Tolouse?] aagée [sic] de soixante ans —
+      deceda dans la communion de l'Eglise le 24.e aoust après
+      avoir receu les sacrements de l'eglise, et a eté enterré
+      dans le cimetiere du p<rese>nt lieu le 25.e dud. par moy
+      Gisbert p<res>tre Prieur de Real<ville>.
+    uebersetzung: |-
+      Anthoine Auzet, genannt Jojouse, sechzig Jahre alt, verstarb am 24. August in der Gemeinschaft der Kirche, nachdem er die Sakramente der Kirche empfangen hatte, und wurde am 25. desselben Monats auf dem Friedhof des hiesigen Ortes begraben, durch mich, Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Anthoine auzet dit Jojouse", vn: Antoine, nn: Auzet, rolle: verstorben, g: m, alter: 60, ort: Réalville, beiname: "dit Jojouse [Josouse? Tolouse?]"}

@@ -13,6 +13,7 @@ personen:
       - {id: C1747-7.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau"}
       - {id: S1760-1.3, sicherheit: wahrscheinlich, grund: "Name und Ort; das Original des Vertrags fehlt"}
       - {id: R1771-4.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: MS1732-21.6, sicherheit: möglich, grund: "„Sr Cabos“, 1734 Besitzer eines Pachthofs; Titel und Zeit passen, 1760 verschenkt Laurens Weizenfelder; der Vorname fehlt, auch sein Vater oder ein Bruder kommt in Frage"}
     notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771), ein sozialer Aufstieg."
   marie-rey:
     name: Marie Rey
@@ -144,6 +145,13 @@ personen:
     erwaehnungen:
       - {id: S1908-21.1, sicherheit: sicher}
       - {id: S1908-24.1, sicherheit: wahrscheinlich, grund: "gleicher Name, gleiche Stadt; 1764 „schöner Greis“"}
+  thomas-palmie-arzt:
+    name: "Thomas Palmié, Arzt in Caussade"
+    kreis: Thuet und Palmié
+    leben: "kauft 1733 das Gut Campieu von seinem Bruder Etienne"
+    erwaehnungen:
+      - {id: S1908-21.2, sicherheit: sicher}
+      - {id: MS1732-13.6, sicherheit: möglich, grund: "„sieur Palmié“ mit Pachthof, sieben Monate nach dem Kauf von Campieu; der Vorname fehlt, und ob Campieu in der Pfarrei lag, ist offen"}
   jacques-thuet-forst:
     name: "Jacques Thuet, Einnehmer der Forstverwaltung"
     kreis: Thuet und Palmié
@@ -353,7 +361,7 @@ personen:
   gisbert:
     name: "Gisbert, Prior von Réalville"
     kreis: Geistliche
-    leben: "1729–1731 Prior, 1771 vielleicht noch im Amt"
+    leben: "1729–1734 Prior, 1771 vielleicht noch im Amt"
     erwaehnungen:
       - {id: R1729-1.7, sicherheit: sicher}
       - {id: R1729b-0.1, sicherheit: sicher, grund: "Name und Amt"}
@@ -361,6 +369,8 @@ personen:
       - {id: R1730-29.7, sicherheit: sicher, grund: "Name und Amt"}
       - {id: R1731-0.1, sicherheit: sicher, grund: "Name und Amt"}
       - {id: R1771-4.8, sicherheit: möglich, grund: "gleicher Name, gleiches Amt; dazwischen liegen 42 Jahre, es kann auch ein Neffe sein"}
+      - {id: MS1732-1.3, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: MS1732-26.6, sicherheit: sicher, grund: "Name und Amt"}
     notiz: "Traute Laurens Cabos und Marie Rey und 1730 Marie de Cabos und Pierre Anglas."
   decurton:
     name: "Decurton, Vikar"
@@ -378,6 +388,7 @@ personen:
       - {id: R1730-0.3, sicherheit: sicher}
       - {id: R1731-0.2, sicherheit: sicher, grund: "Name und Amt"}
       - {id: C1737a-38.11, sicherheit: wahrscheinlich, grund: "Name; „vicaire de Réalville“"}
+      - {id: MS1732-18.2, sicherheit: sicher, grund: "Name und Amt"}
   jean-tissandie:
     name: "Jean Tissandié"
     kreis: Umkreis der Zeugen
@@ -464,9 +475,11 @@ personen:
   jean-teulieres-avocat:
     name: "Jean Teulières, Advokat"
     kreis: Cabos in Caussade
-    leben: "1737 Advokat in Caussade, 1743 ohne kirchliche Ehren begraben"
+    leben: "1733 bis 1737 Advokat in Caussade, 1743 ohne kirchliche Ehren begraben"
     erwaehnungen:
       - {id: C1737a-21.2, sicherheit: sicher}
+      - {id: MS1732-16.6, sicherheit: wahrscheinlich, grund: "Name und Beruf, vier Jahre Abstand; der Vorname fehlt"}
+      - {id: MS1732-25.6, sicherheit: möglich, grund: "Name und Pfarrei seines Pachthofs; heißt hier nur „bourgeois“"}
       - {id: S1908-17.1, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ort; sechs Jahre Abstand"}
       - {id: S1908-3.1, sicherheit: möglich, grund: "Name und Ort; 1717 als „Neubekehrter“ aus dem Stadtrat geworfen, kann auch der Vater sein"}
     notiz: "Verheiratet mit Jeanne Cabos. Der Großkaufmann Jean Teulières, 1760 leiblicher Vetter des Jean Cabos (S1760-1.11), könnte sein Sohn sein. Wer so begraben wurde wie er 1743, hatte die Sakramente bis zuletzt abgelehnt oder nicht bekommen."
@@ -511,10 +524,11 @@ personen:
   raymond-liausu:
     name: "Raymond Liausu, Richter von Caussade"
     kreis: Oberschicht von Caussade
-    leben: "1737 königlicher Rat und Richter"
+    leben: "1733 bis 1737 königlicher Richter"
     erwaehnungen:
       - {id: C1737a-0.3, sicherheit: wahrscheinlich, grund: "Die Unterschrift „Liausu juge“ steht auf jeder Seite; den Vornamen nennt C1737a-72"}
       - {id: C1737a-72.9, sicherheit: sicher}
+      - {id: MS1732-0.2, sicherheit: wahrscheinlich, grund: "Name und Amt, drei Jahre Abstand; der Vorname fehlt"}
   jean-saleles:
     name: "Jean Salèles, Gerber und Händler"
     kreis: Kaufleute in Caussade
@@ -627,6 +641,91 @@ personen:
       - {id: C1737a-39.9, sicherheit: sicher, grund: "Trauzeuge der Philippe Marciel aus demselben Weiler"}
       - {id: C1737a-37.6, sicherheit: wahrscheinlich, grund: "Name; Trauzeuge am selben Tag"}
       - {id: C1737a-38.9, sicherheit: wahrscheinlich, grund: "Name; Trauzeuge am selben Tag"}
+  # Saint-Sernin de Montevols, 1732 bis 1734
+  gerlie-nicolas:
+    name: "[Nicolas?] Gerlié, Pfarrer von Saint-Sernin"
+    kreis: Geistliche
+    leben: "1732–1734 Pfarrer von Saint-Sernin de Montevols, 1761 wohl im Ruhestand"
+    erwaehnungen:
+      - {id: MS1732-0.1, sicherheit: sicher}
+      - {id: S1908-28.2, sicherheit: wahrscheinlich, grund: "1761 „ehemaliger Pfarrer“ derselben Pfarrei, neben seinem Nachfolger François Gerlié"}
+    notiz: "Führt das Kirchenbuch, in dem 1734 der Pachthof des Sieur Cabos steht. 1761 gießt Nicolas Gerlié Kugeln gegen die Protestanten, die Pastor Rochette befreien wollen."
+  gerlie-francois:
+    name: "François Gerlié, Pfarrer von Saint-Sernin"
+    kreis: Geistliche
+    leben: "1761 Pfarrer von Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: S1908-28.1, sicherheit: sicher}
+      - {id: MS1787-0.2, sicherheit: wahrscheinlich, grund: "Name und Amt; 1787 lässt sich der Pfarrer schon vertreten"}
+      - {id: C1737a-26.6, sicherheit: möglich, grund: "Name und Amt; die Schrift ist eine andere als die des Gerlié von 1732–1734, also vielleicht schon der Nachfolger"}
+  du-valada-gouzes:
+    name: "du Valada, Gutsbesitzer in Gouzes"
+    kreis: Saint-Sernin de Montevols
+    leben: "besitzt 1733 einen Pachthof in Gouzes"
+    erwaehnungen:
+      - {id: MS1732-4.6, sicherheit: sicher}
+      - {id: MS1732-8.2, sicherheit: sicher, grund: "Name; derselbe Halbpächter"}
+  bernard-longueville:
+    name: "Bernard Longueville, Halbpächter"
+    kreis: Saint-Sernin de Montevols
+    leben: "* um 1683, † 20. März 1733"
+    erwaehnungen:
+      - {id: MS1732-4.2, sicherheit: sicher}
+      - {id: MS1732-8.1, sicherheit: sicher, grund: "Name und derselbe Gutsbesitzer"}
+    notiz: "Stirbt elf Wochen nach der Geburt seines Sohnes Joseph."
+  jean-combettes:
+    name: "Jean Combettes in Montevols"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte 1733 und 1734 in Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1732-26.5, sicherheit: sicher}
+      - {id: MS1732-7.4, sicherheit: wahrscheinlich, grund: "Name; beide Male Trauzeuge, der nicht schreiben kann"}
+      - {id: MS1732-14.4, sicherheit: möglich, grund: "Name; im Februar 1733 gibt es aber zwei erwachsene Männer dieses Namens (MS1732-6)"}
+      - {id: MS1732-20.4, sicherheit: möglich, grund: "Name; Pate beim Kind eines Jean Bec, bei dessen Trauung ein Jean Combettes Zeuge war"}
+  jeanne-bede:
+    name: "Jeanne Bedé"
+    kreis: Saint-Sernin de Montevols
+    leben: "lebte 1733 und 1734 in oder bei Saint-Sernin de Montevols"
+    erwaehnungen:
+      - {id: MS1732-14.5, sicherheit: sicher}
+      - {id: MS1732-21.5, sicherheit: wahrscheinlich, grund: "Name, Pfarrei und Rolle; fünf Monate Abstand"}
+    notiz: "Patin in Gouzes und beim Kind der Halbpächter des Sieur Cabos."
+  jean-bec:
+    name: "Jean Bec"
+    kreis: Saint-Sernin de Montevols
+    leben: "heiratet am 17. Februar 1733"
+    erwaehnungen:
+      - {id: MS1732-7.1, sicherheit: sicher}
+      - {id: MS1732-20.2, sicherheit: wahrscheinlich, grund: "Name, Pfarrei und Vorname der Frau; Kind vierzehn Monate nach der Trauung"}
+  francoise-barthe:
+    name: "Françoise Barthe, verh. Bec"
+    kreis: Saint-Sernin de Montevols
+    leben: "aus Caussade, heiratet am 17. Februar 1733"
+    erwaehnungen:
+      - {id: MS1732-7.2, sicherheit: sicher}
+      - {id: MS1732-20.3, sicherheit: möglich, grund: "Vorname und Ehemann; der Nachname liest sich 1734 eher „barrés“"}
+  bernard-gary:
+    name: "Bernard Gary"
+    kreis: Saint-Sernin de Montevols
+    leben: "1730 Pate in Réalville, 1733 in Saint-Sernin"
+    erwaehnungen:
+      - {id: R1730-4.7, sicherheit: sicher}
+      - {id: MS1732-15.4, sicherheit: wahrscheinlich, grund: "Name; beide Male zusammen mit einer Catherine und einer Jeanne Gary"}
+  catherine-gary:
+    name: "Catherine Gary, verh. Cagnac"
+    kreis: Saint-Sernin de Montevols
+    leben: "1730 Patin in Réalville, 1733 in Gouzes verheiratet"
+    erwaehnungen:
+      - {id: MS1732-15.3, sicherheit: sicher}
+      - {id: R1730-4.9, sicherheit: wahrscheinlich, grund: "Name; beide Male zusammen mit einem Bernard und einer Jeanne Gary"}
+  jeanne-gary:
+    name: "Jeanne Gary, verh. Mieulet"
+    kreis: Saint-Sernin de Montevols
+    leben: "1730 in Dougayrac (Réalville), 1733 Patin in Saint-Sernin"
+    erwaehnungen:
+      - {id: R1730-4.4, sicherheit: sicher}
+      - {id: MS1732-15.5, sicherheit: wahrscheinlich, grund: "Name; beide Male zusammen mit einem Bernard und einer Catherine Gary"}
+    notiz: "Bernard, Catherine und Jeanne sind wohl Geschwister: Sie sind wechselseitig Paten ihrer Kinder."
   # Saint-Sernin de Montevols, 1787 bis 1789
   francois-borrel:
     name: "François Borrel"
@@ -791,4 +890,6 @@ nicht_identisch:
   - {a: R1730-14.3, b: R1731-35.3, grund: "Zwei Frauen mit verschiedenen Ehemännern und Wohnorten."}
   - {a: C1737a-35.3, b: C1737a-21.3, grund: "Zwei Frauen mit verschiedenen Vornamen und Ehemännern, beide 1737 in Caussade."}
   - {a: C1737a-21.2, b: MS1787-42.2, grund: "Der eine ist 1737 Advokat, der andere 1789 Ziegelbrenner."}
+  - {a: MS1732-6.2, b: MS1732-6.4, grund: "Vater und Pate desselben Kindes, beide Jean Combettes."}
+  - {a: MS1732-13.6, b: MS1787-15.2, grund: "Der eine ist 1733 „sieur“ und Gutsbesitzer, der andere kann 1788 nicht schreiben."}
   - {a: C1737a-41.1, b: R1771-4.14, grund: "Tochter eines Webers; die Unterschrift von 1771 gehört in den Umkreis der Mutter Marie Rey."}

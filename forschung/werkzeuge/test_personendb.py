@@ -64,6 +64,11 @@ class Bestand(unittest.TestCase):
         db.vermutet = [{"von": "X9999-1.1", "art": "wohl Bruder", "zu": "C1737-6.2"}]
         self.assertTrue(any("X9999-1.1" in f for f in db.pruefen()[0]))
 
+    def test_nur_moegliche_zuordnung_ist_im_netz_als_unsicher_markiert(self):
+        """„Sr Cabos“ von 1734 hat keinen Vornamen; dass es Laurens war, ist nur möglich."""
+        netz = (self.db.basis / "personen/netzwerk.md").read_text(encoding="utf-8")
+        self.assertIn("| Jean Olieu | Halbpächter (Person unsicher) | Laurens Cabos | MS1732-21 |", netz)
+
     def test_verlobte_eltern_gelten_nicht_als_verheiratet(self):
         self.assertIn(("C1737a-71.2", "verlobt", "C1737a-71.3", "ehe"), self.db.bez)
         self.assertNotIn(("C1737a-71.2", "verheiratet", "C1737a-71.3", "ehe"), self.db.bez)

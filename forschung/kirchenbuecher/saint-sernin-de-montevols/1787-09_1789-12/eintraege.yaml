@@ -226,7 +226,7 @@ eintraege:
     uebersetzung: |-
       Am 30. November 1787 wurde von Maître Combarieu, Priester und Vikar von Saint-Vincent, auf Bitten des Herrn Pfarrers von Saint-Sernin de Montevols Pierre Carbonnel getauft, geboren am 29. desselben Monats aus der rechtmäßigen Ehe des Jean Carbonnel, Tagelöhner, und der Raymonde Lombrat, Eheleute aus Gouzes in hiesiger Pfarrei. Pate: sein Onkel mütterlicherseits Pierre Lombrat, Bäcker in der Pfarrei Caussade. Patin: seine Großmutter väterlicherseits Jeanne Benech, Ehefrau des Pierre Carbonnel aus der Pfarrei Saint-Martin de Lastours. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer; Combarieu, Vikar. [Kopfüber, Rückseite des Hefts:] Eingereicht am 6. Februar 1788. 1787, Saint-Sernin de Montevols.
     anmerkungen:
-      - "Der Pfarrer Gerlié unterschreibt noch selbst, lässt sich aber vertreten. 1737 war schon ein Gerlié Pfarrer von Saint-Sernin; nach fünfzig Jahren ist das wohl ein anderer."
+      - "Der Pfarrer Gerlié unterschreibt noch selbst, lässt sich aber vertreten. 1737 war schon ein Gerlié Pfarrer von Saint-Sernin; nach fünfzig Jahren ist das wohl ein anderer. 1761 sind François Gerlié Pfarrer und Nicolas Gerlié ehemaliger Pfarrer (S1908-28); hier unterschreibt also vermutlich François."
     personen:
       - {nr: 1, name: "pierre carbonel", vn: Pierre, nn: Carbonnel, rolle: kind, g: m, ort: "Gouzes (Saint-Sernin)"}
       - {nr: 2, name: "jean carbonel brassier [?]", vn: Jean, nn: Carbonnel, rolle: vater, g: m, beruf: "brassier? (Tagelöhner?)", ort: "Gouzes (Saint-Sernin)"}
@@ -854,7 +854,7 @@ eintraege:
     uebersetzung: |-
       Am 31. Mai 1789 starb in der hiesigen Pfarrei François Gaben, genannt Marot, gebürtig aus Saint-Pierre de Lherm, Tagelöhner auf dem kleinen Pachthof des Herrn Teulières, etwa fünfundzwanzig Jahre alt, Sohn des Pierre Gaben, genannt Marot, und der Marie Boudou, Eheleute. Er wurde am folgenden Tag von uns, dem Unterzeichneten, auf dem Friedhof der Pfarrei begraben, in Gegenwart seines Vaters Pierre Gaben und des Glöckners Jean Gautier. Sie haben auf Befragen nicht unterschrieben, weil sie es nicht können. Bosc, Pfarrer.
     anmerkungen:
-      - "Ein Herr Teulières besitzt hier einen Pachthof. Er gehört wohl zu der Juristenfamilie aus Caussade, die mit den Cabos verschwägert war. Belegt ist das nicht."
+      - "Ein Herr Teulières besitzt hier einen Pachthof. Schon 1733 hat hier der Advokat Teulières Halbpächter (MS1732-16), sehr wahrscheinlich der Mann der Jeanne Cabos. Dass der Hof derselbe ist, ist nicht belegt."
     personen:
       - {nr: 1, name: "françois gaben marot", vn: François, nn: Gaben, rolle: verstorben, g: m, beruf: "brassier (Tagelöhner)", ort: "Saint-Sernin", alter: 25, beiname: "dit Marot", bemerkung: "Beiname auch „Marat“ lesbar"}
       - {nr: 2, name: "pierre gaben marot", vn: Pierre, nn: Gaben, rolle: vater, g: m, beiname: "dit Marot", unterschrift: nein, bemerkung: "Beiname auch „Marat“ lesbar"}

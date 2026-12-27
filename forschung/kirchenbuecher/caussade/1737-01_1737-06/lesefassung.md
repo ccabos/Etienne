@@ -822,7 +822,7 @@ qui na sçû signé. par moy   combarrieu   Gerlié curé de S‹ain›t Sernin
 | C1737a-26.3 | jeanne delpech | Mutter | Caussade |  |
 | C1737a-26.4 | jean combarrieu | Pate | unterschreibt |  |
 | C1737a-26.5 | antoinette perri | Patin | kann nicht unterschreiben |  |
-| C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt |  |
+| C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | François Gerlié, Pfarrer von Saint-Sernin |
 
 
 ## C1737a-27 · Taufe · Antoinette Fonlongue

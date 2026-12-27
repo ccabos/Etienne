@@ -3,19 +3,19 @@
 familien:
   - name: Cabos
     konfession: nach außen katholisch, protestantischer Hintergrund
-    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt; 1737 leben in Caussade auch Jeanne Cabos, Frau des Advokaten Jean Teulières, und Marie Cabos, Frau des Färbers Hugues Bribes"
-    vorbehalt: "Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt; Jeanne ist wahrscheinlich Laurens’ Schwester, bei Marie ist es offen"
-    belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35]
+    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1734 besitzt ein Sieur Cabos einen Pachthof in Saint-Sernin de Montevols; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt; 1737 leben in Caussade auch Jeanne Cabos, Frau des Advokaten Jean Teulières, und Marie Cabos, Frau des Färbers Hugues Bribes"
+    vorbehalt: "Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt; Jeanne ist wahrscheinlich Laurens’ Schwester, bei Marie ist es offen; beim Gutsbesitzer von 1734 fehlt der Vorname"
+    belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35, MS1732-21]
   - name: Thuet
     konfession: protestantisch, Kinder katholisch getauft
     bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville; 1455 und 1505 als Tuet in Caussade, im 17. Jahrhundert Jacques als Chronist der Religionskriege; Familiengrab in Gouzes"
-    vorbehalt: "Durchgehende Abstammung seit 1455 nicht belegt. In den gelesenen Kirchenbuchseiten nur 1797 als Grundbesitzer genannt, 1760 als Onkel von Jeanne Fournier (Abschrift)"
+    vorbehalt: "1733/34 kommt der Name im Kirchenbuch von Gouzes nicht vor. Durchgehende Abstammung seit 1455 nicht belegt. In den gelesenen Kirchenbuchseiten nur 1797 als Grundbesitzer genannt, 1760 als Onkel von Jeanne Fournier (Abschrift)"
     belege: [S1908-8, S2019-2, S1907-2, S1908-18, S1908-22, S1908-25, S1760-1, C1797-2]
   - name: Palmié
     konfession: protestantisch, ein Zweig später katholisch
-    bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; 1782 Bruch zwischen Berlin und Campieu"
+    bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; im selben Jahr hat ein Sieur Palmié einen Halbpächter in Saint-Sernin de Montevols; 1782 Bruch zwischen Berlin und Campieu"
     vorbehalt: "Pierre Palmié in Malmary (Montevols, 1788) kann nicht schreiben; eine Verwandtschaft mit den Kaufleuten ist nicht belegt"
-    belege: [S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1787-15]
+    belege: [S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1732-13, MS1787-15]
   - name: Fournier
     konfession: neubekehrt, protestantischer Hintergrund
     bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade"
@@ -23,9 +23,9 @@ familien:
     belege: [S2019-1, S1908-3, S1760-2, C1737a-49]
   - name: Teulières
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
+    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1733 hat der Advokat Teulières Halbpächter in Saint-Sernin de Montevols; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
     vorbehalt: "Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; die Bauern und Ziegelbrenner Teulières in Saint-Sernin de Montevols (1787–1789) sind eine andere Schicht"
-    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, MS1787-42]
+    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, MS1732-16, MS1787-32, MS1787-42]
   - name: Delpech
     konfession: überwiegend katholisch
     bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“"
@@ -71,8 +71,8 @@ familien:
     belege: [S1760-1]
   - name: de Lolmie
     konfession: seit 1658 katholisch
-    bekannt: "alter Militäradel; trat 1658 über und zog Isaac Cabos nach sich; 1737 sitzt ein Herr de Lolmie auf Colombié"
-    belege: [S1908-1, C1737-4]
+    bekannt: "alter Militäradel; trat 1658 über und zog Isaac Cabos nach sich; 1734 ist Jeanne de Lolmie du Colombié Patin eines Molinié; 1737 sitzt ein Herr de Lolmie auf Colombié"
+    belege: [S1908-1, C1737-4, MS1732-25]
   - name: Cavalié
     konfession: protestantisch (1788)
     bekannt: "Joseph Cavalié war 1788 ein reicher, offen protestantischer Pflanzer"
@@ -98,3 +98,17 @@ familien:
     bekannt: "Jean, Bürger und Kaufmann, und Renée Pomiés verlieren 1737 eine Tochter; 1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade"
     vorbehalt: "Verwandtschaft nicht belegt"
     belege: [C1737a-24, C1737a-65, S1908-4]
+  - name: Lhospital
+    konfession: protestantisch (1794)
+    bekannt: "1734 lässt Sieur Pierre Lhospital in Saint-Sernin de Montevols einen Sohn taufen, Pate ist der Sieur Aliès; 1789 hat ein „Lhospital cadet“ Pächter in Gouzes; 1794 bekennt sich ein Lhospital de Gouzes als Protestant; 1795 wird Pierre Lhospital der Jüngere mit einem Cabos, einem Fournier und einem Thuet entwaffnet"
+    vorbehalt: "Verwandtschaft zwischen den Generationen naheliegend, aber nicht belegt"
+    belege: [MS1732-19, MS1787-30, S1908-29, S1908-13]
+  - name: Valada
+    konfession: ursprünglich protestantisch, ein Zweig später katholisch
+    bekannt: "Joseph floh 1685 nach Flandern und London; 1733 besitzt ein Sieur du Valada einen Pachthof in Gouzes"
+    vorbehalt: "Verwandtschaft zwischen beiden naheliegend, aber nicht belegt"
+    belege: [S1908-30, MS1732-4, MS1732-8]
+  - name: Gerlié
+    konfession: katholisch
+    bekannt: "stellt über mindestens 55 Jahre die Pfarrer von Saint-Sernin de Montevols (1732–1787); 1761 gießen François und Nicolas Gerlié Kugeln gegen die Befreier Rochettes"
+    belege: [MS1732-0, C1737a-26, S1908-28, MS1787-7]

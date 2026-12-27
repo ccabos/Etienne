@@ -37,6 +37,10 @@ seite:
     - {datei: seite-307.png, herkunft: "Buchseite 307 (PDF-Seite 335), Gallica/BnF"}
     - {datei: seite-337.png, herkunft: "Buchseite 337 (PDF-Seite 367), Gallica/BnF"}
     - {datei: seite-387.png, herkunft: "Buchseite 387 (PDF-Seite 419), Gallica/BnF"}
+    - {datei: seite-228.png, herkunft: "Buchseite 228 (PDF-Seite 256), Gallica/BnF"}
+    - {datei: seite-230.png, herkunft: "Buchseite 230 (PDF-Seite 258), Gallica/BnF"}
+    - {datei: seite-294.png, herkunft: "Buchseite 294 (PDF-Seite 322), Gallica/BnF"}
+    - {datei: seite-295.png, herkunft: "Buchseite 295 (PDF-Seite 323), Gallica/BnF"}
   archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
   signatur: "ark:/12148/bpt6k378588t"
   link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
@@ -313,7 +317,7 @@ eintraege:
       [Fußnote:] Das Grab der Familie Palmié liegt auf dem Gut Campieu, das der Pomiés jenseits des Traversié nahe der Straße nach Labénèche unter drei jahrhundertealten Ulmen, das der Thuet auf dem Gut Gouzes, das der Familie Fournier in La Rengade.
     anmerkungen:
       - "Wen das 1743 traf, steht in S1908-17."
-      - "Gouzes liegt nach dem Kirchenbuch von 1788/89 in der Nachbarpfarrei Saint-Sernin de Montevols (MS1787-8)."
+      - "Gouzes liegt nach den Kirchenbüchern in der Nachbarpfarrei Saint-Sernin de Montevols (MS1732-4, MS1787-8)."
     personen: []
   - nr: 16
     art: nachricht
@@ -532,3 +536,59 @@ eintraege:
     personen:
       - {nr: 1, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
       - {nr: 2, name: "Jean-Agricole Raquin", vn: "Jean-Agricole", nn: Raquin, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
+  - nr: 28
+    art: nachricht
+    datum: 1761-09-14
+    bild: [30, 31]
+    titel: "Rochette in Gouzes, und zwei Pfarrer gießen Kugeln (S. 228, 230)"
+    original: |-
+      [S. 228:] Le ministre vint au lieu de Gouzes, et, sur le minuit, se rendit au Truc, à quelques centaines de pas de la ville.
+      [S. 230:] les deux prêtres François et Nicolas Gerlié, curé et ancien curé de Saint-Sernin de Montevols, fondirent des balles
+    uebersetzung: |-
+      [S. 228:] Der Pastor kam nach Gouzes und begab sich gegen Mitternacht zum Truc, einige hundert Schritte vor der Stadt.
+      [S. 230:] Die beiden Priester François und Nicolas Gerlié, Pfarrer und ehemaliger Pfarrer von Saint-Sernin de Montevols, gossen Kugeln.
+    anmerkungen:
+      - "Gouzes war die letzte Station von Pastor Rochette vor seiner Verhaftung. Der Weiler liegt in der Pfarrei Saint-Sernin de Montevols (MS1732-4), wo 1734 auch ein Sieur Cabos einen Pachthof hatte (MS1732-21)."
+      - "Wen Rochette in Gouzes aufsuchte, sagt das Buch nicht. Von den Cabos ist in diesem Kapitel nirgends die Rede."
+      - "Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1732 bis 1734 das Kirchenbuch führte."
+    personen:
+      - {nr: 1, name: "François Gerlié", vn: "François", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", lebt: ja}
+      - {nr: 2, name: "Nicolas Gerlié", vn: Nicolas, nn: Gerlié, rolle: priester, g: m, beruf: "ancien curé (ehemaliger Pfarrer)", ort: "Saint-Sernin", lebt: ja}
+  - nr: 29
+    art: nachricht
+    datum: 1794-06-01
+    datum_unsicher: true
+    bild: [32, 33]
+    titel: "Lhospital de Gouzes und die Rache der Protestanten (S. 294–295)"
+    original: |-
+      Pendant la Terreur en juin 1794, passait sur la route de Paris un convoi de prêtres enchaînés, escortés par la gendarmerie : « Tu les vois ceux-là ? dit Lhospital de Gouzes à Pionche, son métayer catholique ; tu vois qu'on les fait descendre ; on les y passera. Nous autres, protestants, nous avons été fort maltraités par vous, à présent nous avons notre revanche. »
+    uebersetzung: |-
+      Während der Schreckensherrschaft, im Juni 1794, zog auf der Straße nach Paris ein Zug gefesselter Priester vorbei, bewacht von der Gendarmerie. „Siehst du die da?“, sagte Lhospital de Gouzes zu Pionche, seinem katholischen Halbpächter. „Du siehst, man lässt sie absteigen; sie kommen auch noch dran. Wir Protestanten sind von euch sehr schlecht behandelt worden, jetzt haben wir unsere Revanche.“
+    anmerkungen:
+      - "Als Quelle nennt das Buch das Ratsregister von Caussade vom 19. Frimaire III (9. Dezember 1794), also ein halbes Jahr später, nach dem Ende der Schreckensherrschaft."
+      - "Eine Familie Lhospital ist schon 1734 in dieser Pfarrei fassbar (MS1732-19) und 1789 in Gouzes (MS1787-30)."
+      - "Ein Pierre Lhospital der Jüngere wird 1795 zusammen mit einem Cabos, einem Fournier und einem Thuet entwaffnet (S1908-13)."
+    personen:
+      - {nr: 1, name: "Lhospital de Gouzes", nn: Lhospital, rolle: erwaehnt, g: m, ort: "Gouzes (Saint-Sernin)", lebt: ja, bemerkung: "bezeichnet sich als Protestant"}
+      - {nr: 2, name: "Pionche, son métayer catholique", nn: Pionche, rolle: erwaehnt, g: m, beruf: "métayer (Halbpächter)", ort: "Gouzes (Saint-Sernin)", lebt: ja}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 1}
+  - nr: 30
+    art: nachricht
+    datum: 1685-01-01
+    datum_unsicher: true
+    bild: [19]
+    titel: "Die Flucht der du Valada (S. 181)"
+    original: |-
+      Joseph Du Valada s'était réfugié, en 1685, en Flandre, où sa femme Aldonce de Rigail, alla le rejoindre. Allèrent le retrouver aussi son fils et trois filles, ainsi que Marguerite Du Valada, sa cousine germaine, fille de Du Valada-Dupuy. [ausgelassen] Il était à Londres en 1716.
+    uebersetzung: |-
+      Joseph Du Valada war 1685 nach Flandern geflohen, wohin ihm seine Frau Aldonce de Rigail folgte. Auch sein Sohn und drei Töchter kamen zu ihm, ebenso Marguerite Du Valada, seine leibliche Cousine, Tochter des Du Valada-Dupuy. [ausgelassen] 1716 war er in London.
+    anmerkungen:
+      - "Ein Teil der Familie blieb und wurde katholisch: 1686 schwor Marie du Valada ab (S. 179), 1710 stellt ein Joseph de Valada im Stadtrat einen Antrag (S. 210). 1733 gehört einem Sieur du Valada ein Pachthof in Gouzes (MS1732-4)."
+    personen:
+      - {nr: 1, name: "Joseph Du Valada", vn: Joseph, nn: Valada, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Aldonce de Rigail", vn: Aldonce, nn: Rigail, rolle: ehefrau, g: w, lebt: ja}
+      - {nr: 3, name: "Marguerite Du Valada", vn: Marguerite, nn: Valada, rolle: erwaehnt, g: w, lebt: ja}
+    beziehungen:
+      - {von: 2, art: Ehefrau, zu: 1}
+      - {von: 3, art: "leibliche Cousine", zu: 1}

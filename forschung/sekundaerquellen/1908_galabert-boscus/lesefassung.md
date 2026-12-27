@@ -138,6 +138,22 @@
 
 *Bild 29: seite-387.png, Herkunft: Buchseite 387 (PDF-Seite 419), Gallica/BnF*
 
+![Seite 30](seite-228.png)
+
+*Bild 30: seite-228.png, Herkunft: Buchseite 228 (PDF-Seite 256), Gallica/BnF*
+
+![Seite 31](seite-230.png)
+
+*Bild 31: seite-230.png, Herkunft: Buchseite 230 (PDF-Seite 258), Gallica/BnF*
+
+![Seite 32](seite-294.png)
+
+*Bild 32: seite-294.png, Herkunft: Buchseite 294 (PDF-Seite 322), Gallica/BnF*
+
+![Seite 33](seite-295.png)
+
+*Bild 33: seite-295.png, Herkunft: Buchseite 295 (PDF-Seite 323), Gallica/BnF*
+
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
@@ -517,7 +533,7 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 **Anmerkungen**
 
 - Wen das 1743 traf, steht in S1908-17.
-- Gouzes liegt nach dem Kirchenbuch von 1788/89 in der Nachbarpfarrei Saint-Sernin de Montevols (MS1787-8).
+- Gouzes liegt nach den Kirchenbüchern in der Nachbarpfarrei Saint-Sernin de Montevols (MS1732-4, MS1787-8).
 
 
 ## S1908-16 · Nachricht · Wie viele Protestanten? (S. 241)
@@ -668,7 +684,7 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | S1908-21.1 | Etienne Palmié | erwähnt | négociant (Großkaufmann); La Rochelle | Etienne Palmié, Kaufmann in La Rochelle |
-| S1908-21.2 | Thomas Palmié | erwähnt | médecin (Arzt); Caussade |  |
+| S1908-21.2 | Thomas Palmié | erwähnt | médecin (Arzt); Caussade | Thomas Palmié, Arzt in Caussade |
 | S1908-21.3 | Pomiès | erwähnt |  |  |
 
 
@@ -820,3 +836,79 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 |---|---|---|---|---|
 | S1908-27.1 | Jean Thuet | erwähnt | Caussade |  |
 | S1908-27.2 | Jean-Agricole Raquin | erwähnt | Caussade |  |
+
+
+## S1908-28 · Nachricht · Rochette in Gouzes, und zwei Pfarrer gießen Kugeln (S. 228, 230)
+
+**Eintrag:** 14.9.1761 · **Bild:** 30, 31
+
+**Original**
+
+```text
+[S. 228:] Le ministre vint au lieu de Gouzes, et, sur le minuit, se rendit au Truc, à quelques centaines de pas de la ville.
+[S. 230:] les deux prêtres François et Nicolas Gerlié, curé et ancien curé de Saint-Sernin de Montevols, fondirent des balles
+```
+
+**Übersetzung**
+
+> [S. 228:] Der Pastor kam nach Gouzes und begab sich gegen Mitternacht zum Truc, einige hundert Schritte vor der Stadt.
+>
+> [S. 230:] Die beiden Priester François und Nicolas Gerlié, Pfarrer und ehemaliger Pfarrer von Saint-Sernin de Montevols, gossen Kugeln.
+
+**Anmerkungen**
+
+- Gouzes war die letzte Station von Pastor Rochette vor seiner Verhaftung. Der Weiler liegt in der Pfarrei Saint-Sernin de Montevols (MS1732-4), wo 1734 auch ein Sieur Cabos einen Pachthof hatte (MS1732-21).
+- Wen Rochette in Gouzes aufsuchte, sagt das Buch nicht. Von den Cabos ist in diesem Kapitel nirgends die Rede.
+- Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1732 bis 1734 das Kirchenbuch führte.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-28.1 | François Gerlié | Geistlicher | curé (Pfarrer); Saint-Sernin | François Gerlié, Pfarrer von Saint-Sernin |
+| S1908-28.2 | Nicolas Gerlié | Geistlicher | ancien curé (ehemaliger Pfarrer); Saint-Sernin | [Nicolas?] Gerlié, Pfarrer von Saint-Sernin |
+
+
+## S1908-29 · Nachricht · Lhospital de Gouzes und die Rache der Protestanten (S. 294–295)
+
+**Eintrag:** 1.6.1794 (geschätzt) · **Bild:** 32, 33
+
+**Original**
+
+> Pendant la Terreur en juin 1794, passait sur la route de Paris un convoi de prêtres enchaînés, escortés par la gendarmerie : « Tu les vois ceux-là ? dit Lhospital de Gouzes à Pionche, son métayer catholique ; tu vois qu'on les fait descendre ; on les y passera. Nous autres, protestants, nous avons été fort maltraités par vous, à présent nous avons notre revanche. »
+
+**Übersetzung**
+
+> Während der Schreckensherrschaft, im Juni 1794, zog auf der Straße nach Paris ein Zug gefesselter Priester vorbei, bewacht von der Gendarmerie. „Siehst du die da?“, sagte Lhospital de Gouzes zu Pionche, seinem katholischen Halbpächter. „Du siehst, man lässt sie absteigen; sie kommen auch noch dran. Wir Protestanten sind von euch sehr schlecht behandelt worden, jetzt haben wir unsere Revanche.“
+
+**Anmerkungen**
+
+- Als Quelle nennt das Buch das Ratsregister von Caussade vom 19. Frimaire III (9. Dezember 1794), also ein halbes Jahr später, nach dem Ende der Schreckensherrschaft.
+- Eine Familie Lhospital ist schon 1734 in dieser Pfarrei fassbar (MS1732-19) und 1789 in Gouzes (MS1787-30).
+- Ein Pierre Lhospital der Jüngere wird 1795 zusammen mit einem Cabos, einem Fournier und einem Thuet entwaffnet (S1908-13).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-29.1 | Lhospital de Gouzes | erwähnt | Gouzes (Saint-Sernin); bezeichnet sich als Protestant |  |
+| S1908-29.2 | Pionche, son métayer catholique | erwähnt | métayer (Halbpächter); Gouzes (Saint-Sernin) |  |
+
+
+## S1908-30 · Nachricht · Die Flucht der du Valada (S. 181)
+
+**Eintrag:** 1.1.1685 (geschätzt) · **Bild:** 19
+
+**Original**
+
+> Joseph Du Valada s'était réfugié, en 1685, en Flandre, où sa femme Aldonce de Rigail, alla le rejoindre. Allèrent le retrouver aussi son fils et trois filles, ainsi que Marguerite Du Valada, sa cousine germaine, fille de Du Valada-Dupuy. [ausgelassen] Il était à Londres en 1716.
+
+**Übersetzung**
+
+> Joseph Du Valada war 1685 nach Flandern geflohen, wohin ihm seine Frau Aldonce de Rigail folgte. Auch sein Sohn und drei Töchter kamen zu ihm, ebenso Marguerite Du Valada, seine leibliche Cousine, Tochter des Du Valada-Dupuy. [ausgelassen] 1716 war er in London.
+
+**Anmerkungen**
+
+- Ein Teil der Familie blieb und wurde katholisch: 1686 schwor Marie du Valada ab (S. 179), 1710 stellt ein Joseph de Valada im Stadtrat einen Antrag (S. 210). 1733 gehört einem Sieur du Valada ein Pachthof in Gouzes (MS1732-4).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-30.1 | Joseph Du Valada | erwähnt | Caussade |  |
+| S1908-30.2 | Aldonce de Rigail | Ehefrau |  |  |
+| S1908-30.3 | Marguerite Du Valada | erwähnt |  |  |

@@ -1,6 +1,6 @@
 # Bericht 02: Umfeld, Rolle der Familie und die Flucht
 
-Stand: 27. Dezember 2026, fünfte Fassung, ergänzt um Caussade Januar bis Juni 1737. Grundlage: 266 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md).
+Stand: 27. Dezember 2026, sechste Fassung, ergänzt um Saint-Sernin de Montevols 1732–1734. Grundlage: 292 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md), die aus Saint-Sernin 1732–1734 [Bericht 06](06_saint-sernin-1732-1734.md).
 
 Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
@@ -9,6 +9,7 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 - Die Cabos gehörten zur lesenden, handelnden Oberschicht der Kleinstadt. Ihr Umfeld bestand aus Kaufleuten, Notaren, einem Advokaten und Wundärzten.
 - **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Der Vergleich mit elf weiteren Paaren in Réalville zeigt: Diese Auflagen waren die Ausnahme. Das Paar galt der Kirche also als verdächtig.
 - **Auch die nächste Verwandtschaft hielt am protestantischen Glauben fest.** Der Advokat Jean Teulières, Mann einer Jeanne Cabos, wurde 1743 sehr wahrscheinlich ohne kirchliche Ehren begraben.
+- **Ein Sieur Cabos, am ehesten Laurens, besaß 1734 einen Pachthof** in der Nachbarpfarrei Saint-Sernin. Dort hatten auch ein Sieur Palmié und der Advokat Teulières Höfe.
 - Die Vorfahren lebten zwischen zwei Welten: 1729 nach außen katholisch, 1760 eine protestantische Trauung, 1771 wieder eine katholische.
 - **Ein Bruder Etiennes starb am 11. Dezember 1769 im Hospital von Cap-Français** in der Karibik (heute Cap-Haïtien, Haiti).
 - **Der ältere Bruder wurde in Caussade „pendu en effigie“, im Bildnis gehängt.** Er war also zum Tod verurteilt. Den Grund kannten auch die Verfasser von 1908 nicht. Ob er der Tote von 1769 ist, ist offen.
@@ -33,6 +34,7 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 | Jahr | Bezeichnung des Vaters Laurens | Umfeld |
 |---|---|---|
 | 1729 | marchand, „Sieur“ | Trauzeugen: Vertreter des königlichen Prokurators, königlicher Notar, Wundarzt, Kaufmann |
+| 1734 | „Sr Cabos“, Vorname fehlt, also nur **möglicherweise** Laurens | Besitzer eines Pachthofs in Saint-Sernin; weitere Besitzer dort: Palmié, Teulières, du Valada (MS1732-21) |
 | 1737 | marchand, „Sieur“ | Pate: Meister-Wundarzt Etienne Prunes |
 | 1747 | marchand, „Sieur“ | Pate: Pierre Delpech auf Grenada |
 | 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
@@ -135,11 +137,12 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
-**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1787–1789):
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1732–1734, 1787–1789):
 
 | Name | Fund | Einordnung |
 |---|---|---|
 | Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
+| Palmié | 1733 ein „sieur palmié“ als Besitzer eines Pachthofs in Saint-Sernin ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) | sehr wahrscheinlich die Kaufmannsfamilie, vielleicht der Arzt Thomas; Vorname fehlt |
 | Palmié | 1788 Pierre Palmié und Marie Serres in Malmary, Taufe und Tod der Tochter Jeanne Marie ([MS1787-15 und 18](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md)) | der Vater kann nicht schreiben; Verwandtschaft mit den Kaufleuten nicht belegt |
 
 Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevertrags (S1760-1, nur als Abschrift bekannt).
@@ -160,7 +163,7 @@ Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevert
 | 1782 | der Berliner Palmié bricht mit dem Vetter in Campieu, dessen Tochter Ordensschwester wird (S. 241) | |
 | 1793 | | Jean übernimmt Nationalgut in Saint-Sernin (S. 337) |
 
-**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor.
+**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor. Eine frühere Berührung gibt es aber: 1733/34 hatten ein Sieur Palmié und ein Sieur Cabos Pachthöfe in derselben kleinen Pfarrei ([Bericht 06](06_saint-sernin-1732-1734.md)).
 
 ### Woher der Wohlstand kam
 
@@ -187,7 +190,7 @@ Eher nicht. [Schluss]
 - Dieselben Verfasser schreiben 30 Seiten später, sie wüssten den Grund der Verurteilung nicht. Sie sehen also keinen Zusammenhang.
 - Sie zählen Etienne zu den Protestanten, die aus „weniger rühmlichen“ Gründen gingen. Das klingt nicht nach Verfolgung wegen des Glaubens.
 
-Ausgeschlossen ist es nicht. Nach dem Gefecht vom September 1761 flohen viele Bewaffnete, deren Namen das Buch nicht nennt (S. 232). Und die Verfasser schreiben selbst, die Briefe seien „absichtlich rätselhaft“.
+Ausgeschlossen ist es nicht. Rochettes letzte Station vor der Verhaftung war Gouzes (S. 228), ein Weiler der Pfarrei, in der 1734 ein Sieur Cabos einen Pachthof hatte; das belegt aber nur räumliche Nähe. Nach dem Gefecht vom September 1761 flohen viele Bewaffnete, deren Namen das Buch nicht nennt (S. 232). Und die Verfasser schreiben selbst, die Briefe seien „absichtlich rätselhaft“.
 
 ### Wer war der ältere Bruder?
 

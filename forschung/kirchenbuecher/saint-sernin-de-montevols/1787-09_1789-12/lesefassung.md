@@ -70,7 +70,7 @@
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1787-0.1 | Bosc vic. reg. / Bosc curé | Geistlicher | curé (Pfarrer); Saint-Sernin; 1787 noch vicaire régent (Pfarrverweser); unterschreibt |  |
-| MS1787-0.2 | Gerlié curé | Geistlicher | curé (Pfarrer); Saint-Sernin; nur am 30. November 1787; unterschreibt |  |
+| MS1787-0.2 | Gerlié curé | Geistlicher | curé (Pfarrer); Saint-Sernin; nur am 30. November 1787; unterschreibt | François Gerlié, Pfarrer von Saint-Sernin |
 | MS1787-0.3 | jean Liausu juge | Beamter | conseiller du roi, juge (königlicher Rat und Richter von Caussade); Caussade; unterschreibt |  |
 
 
@@ -305,7 +305,7 @@ sa grand mere paternelle, non signés pour ne sçavoir de ce requis   Gerlié Cu
 
 **Anmerkungen**
 
-- Der Pfarrer Gerlié unterschreibt noch selbst, lässt sich aber vertreten. 1737 war schon ein Gerlié Pfarrer von Saint-Sernin; nach fünfzig Jahren ist das wohl ein anderer.
+- Der Pfarrer Gerlié unterschreibt noch selbst, lässt sich aber vertreten. 1737 war schon ein Gerlié Pfarrer von Saint-Sernin; nach fünfzig Jahren ist das wohl ein anderer. 1761 sind François Gerlié Pfarrer und Nicolas Gerlié ehemaliger Pfarrer (S1908-28); hier unterschreibt also vermutlich François.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
@@ -1093,7 +1093,7 @@ pour ne sçavoir de ce requis   Bosc curé
 
 **Anmerkungen**
 
-- Ein Herr Teulières besitzt hier einen Pachthof. Er gehört wohl zu der Juristenfamilie aus Caussade, die mit den Cabos verschwägert war. Belegt ist das nicht.
+- Ein Herr Teulières besitzt hier einen Pachthof. Schon 1733 hat hier der Advokat Teulières Halbpächter (MS1732-16), sehr wahrscheinlich der Mann der Jeanne Cabos. Dass der Hof derselbe ist, ist nicht belegt.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|

@@ -182,12 +182,12 @@ Decurton vicaire
 | R1730-4.1 | Antoine mieulet | Kind | Dougayrac (Réalville) |  |
 | R1730-4.2 | bernard mieulet | Kind | Dougayrac (Réalville) |  |
 | R1730-4.3 | etienne [mieulet] | Vater | Dougayrac (Réalville) |  |
-| R1730-4.4 | jeanne gary | Mutter | Dougayrac (Réalville) |  |
+| R1730-4.4 | jeanne gary | Mutter | Dougayrac (Réalville) | Jeanne Gary, verh. Mieulet |
 | R1730-4.5 | antoine miramon | Pate | Pate von Antoine; kann nicht unterschreiben |  |
 | R1730-4.6 | guillaumette miramon | Patin | Patin von Antoine; kann nicht unterschreiben |  |
-| R1730-4.7 | bernard gary | Pate | Pate von Bernard, abwesend |  |
+| R1730-4.7 | bernard gary | Pate | Pate von Bernard, abwesend | Bernard Gary |
 | R1730-4.8 | jean bourrel | Vertreter des Paten | für Bernard Gary; kann nicht unterschreiben |  |
-| R1730-4.9 | catherine gary | Patin | Patin von Bernard; kann nicht unterschreiben |  |
+| R1730-4.9 | catherine gary | Patin | Patin von Bernard; kann nicht unterschreiben | Catherine Gary, verh. Cagnac |
 
 
 ## R1730-5 · Begräbnis · Antoine Soulié, genannt Laboulbène

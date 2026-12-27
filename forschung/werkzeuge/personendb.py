@@ -741,14 +741,21 @@ def familiennamen(db):
     schreibe(db.basis / "personen/familiennamen.md", "\n".join(t))
 
 
+UNSICHER = " (Person unsicher)"
+
+
 def netzwerk(db):
     """Zwei Diagramme: Umkreis der Cabos (Personen) und Verflechtung der Familien."""
     key = lambda i: db.person_von.get(i, i)
+    unsicher = {z["id"] for p in db.personen.values() for z in p["erwaehnungen"] if z["sicherheit"] == "möglich"}
     kanten = {}
-    for von, art, zu, klasse in db.bez:
+    for von, art, zu, klasse in sorted(db.bez, key=lambda k: bool(unsicher & {k[0], k[2]})):   # sichere zuerst
         a, b = key(von), key(zu)
-        if a != b:
-            kanten.setdefault((a, b, art), (klasse, []))[1].append(db.erw[von].eintrag_id)
+        if a == b:
+            continue
+        if unsicher & {von, zu} and (a, b, art) not in kanten:
+            art += UNSICHER
+        kanten.setdefault((a, b, art), (klasse, []))[1].append(db.erw[von].eintrag_id)
     ist_cabos = {key(e.id) for e in db.erw.values() if e.nn == "Cabos"}
     kern = ist_cabos | {key(e.id) for e in db.erw.values() if "Cabos" in e.roh.get("nn_alt", [])}   # Ehefrauen
     nah = {k: v for k, v in kanten.items() if kern & {k[0], k[1]}}
@@ -782,6 +789,7 @@ def netzwerk(db):
     t = ["# Netzwerk\n", "## Umkreis der Familie Cabos\n",
          "Dicke Linie: Ehe. Pfeil: Verwandtschaft. Gestrichelt: Patenschaft, Zeugnis oder Beruf. "
          "„X → Vater → Y“ heißt: X ist Vater von Y. "
+         "„(Person unsicher)“ heißt: Die Beziehung steht in der Quelle, aber wer dort gemeint ist, ist nur möglich. "
          "Gleiche Namen in zwei Kästen sind Absicht: Entweder nennt die Quelle zwei Personen, oder die Gleichsetzung ist nicht belegt.\n",
          "```mermaid\n" + "\n".join(linien) + "\n```\n",
          "## Belege\n",

@@ -11,11 +11,12 @@
 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | Réalville, September–Dezember 1729 (Seite 7–10 des Registers) | Kirchenbuch (katholisch) | 4 | 17 | vollständig gelesen, zweite Lesung offen |
 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | Réalville, Januar–Dezember 1730 (vollständiger Jahrgang) | Kirchenbuch (katholisch) | 11 | 57 | vollständig gelesen, zweite Lesung offen |
 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | Réalville, Januar–Juni 1731 (Seite 1–6 des Registers) | Kirchenbuch (katholisch) | 6 | 35 | vollständig gelesen, zweite Lesung offen |
+| [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | Saint-Sernin de Montevols, Herbst 1732 bis September 1734 | Kirchenbuch (katholisch) | 7 | 26 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [C1737](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Caussade, Juni–Juli 1737 | Kirchenbuch (katholisch) | 1 | 8 | vollständig gelesen, zweite Lesung offen |
 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Caussade, Januar–Juni 1737 (Anfang des Registers bis zur Seite vor Etiennes Taufe) | Kirchenbuch (katholisch) | 11 | 83 | vollständig gelesen, zweite Lesung offen |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
-| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 29 | 27 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
+| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 33 | 30 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
@@ -30,6 +31,7 @@
 | 1588-07-08 | Caussade | Nachricht | Palmié in Caussade, 1588 und um 1669 (S. 133, 160) | [S1908-19](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1658 | Caussade | Nachricht | Isaac Cabos tritt zum Katholizismus über (S. 166) | [S1908-1](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1682 | Caussade | Nachricht | Drei protestantische Konsuln abgesetzt | [S2019-1](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
+| um 1685 | Caussade | Nachricht | Die Flucht der du Valada (S. 181) | [S1908-30](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1685-02-11 | Caussade | Nachricht | Die Berliner Palmié kommen aus Caussade (S. 182–183, 265) | [S1908-2](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1706-08-30 | Caussade | Nachricht | Ein Pate im Exil: Sohn des Michel Palmié (S. 181–182) | [S1908-20](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1717-03-11 | Caussade | Nachricht | Dreizehn „Neubekehrte“ aus dem Stadtrat geworfen (S. 186) | [S1908-3](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -148,9 +150,35 @@
 | 1731-05-13 | Réalville | Taufe | Jean Quercy | [R1731-32](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-05-20 | Réalville | Taufe | Jean Resseguié | [R1731-33](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-06-03 | Réalville | Taufe | Jean Bébin | [R1731-34](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| um 1732 | Saint-Sernin de Montevols (bei Caussade) | Taufe | [Name fehlt], Kind aus der Pfarrei Réalville | [MS1732-1](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| um 1732 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoine Moulet | [MS1732-3](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1732-10-18 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Crabié | [MS1732-2](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| um 1733 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Bernard Longueville, Halbpächter | [MS1732-8](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | um 1733 | Caussade | Nachricht | Waren, Wege und Märkte (S. 245–248) | [S1908-14](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1733-01-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Joseph Longueville, vom Pachthof des Sieur du Valada in Gouzes | [MS1732-4](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-02-07 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Lafite | [MS1732-5](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-02-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Combettes | [MS1732-6](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-02-17 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jean Bec und Françoise Barthe | [MS1732-7](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | 1733-02-17 | Caussade | Nachricht | Etienne Palmié verkauft Campieu an seinen Bruder (S. 239) | [S1908-21](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1733-02-18 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoinette Roumigié, vom Pachthof des Advokaten Teulières | [MS1732-16](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-07-12 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoine Carbonnel | [MS1732-9](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-08-03 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Flourens | [MS1732-10](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-08-16 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jacques Maynard | [MS1732-11](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-09-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Dolet | [MS1732-12](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-09-20 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Couderc, vom Pachthof des Sieur Palmié | [MS1732-13](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-12-13 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Rousset | [MS1732-14](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1733-12-20 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Bernard Cagnac | [MS1732-15](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| um 1734 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Bec | [MS1732-20](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | um 1734 | Caussade | Nachricht | Die Thuet lassen katholisch taufen, aber nicht katholisch begraben (S. 240) | [S1908-22](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1734-01-10 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Besio | [MS1732-17](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-01-22 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Catherine Lugan | [MS1732-18](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-04-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jacques Lhospital | [MS1732-19](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-05-25 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Hugues Olieu, vom Pachthof des Sieur Cabos | [MS1732-21](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-05-30 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Lacombe | [MS1732-22](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-06-05 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jean Andrieu | [MS1732-23](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-07-14 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Prévôt, Sohn eines nur verlobten Paares | [MS1732-24](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-08-14 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Victor Molinié | [MS1732-25](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| 1734-09-16 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Bernard Soulié und Marie Mestre | [MS1732-26](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | um 1736 | Caussade | Nachricht | Begräbnisse ohne Priester (S. 187) | [S1908-15](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Marguerite Cassaignes | [C1737a-4](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Antoinette Cavaillé | [C1737a-26](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -256,6 +284,7 @@
 | 1760-02-03 | Caussade | Vertrag | Ehevertrag vor Maître Lacombe | [S1760-1](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1760-02-08 | Caussade | Heirat | Protestantische Trauung | [S1760-2](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1761-09-14 | Caussade | Nachricht | Wer Pastor Rochette verhaftete und wer verurteilt wurde (S. 228–233) | [S1908-5](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1761-09-14 | Caussade | Nachricht | Rochette in Gouzes, und zwei Pfarrer gießen Kugeln (S. 228, 230) | [S1908-28](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1763 | Caussade | Nachricht | Eigene Register der Protestanten ab 1763 (S. 238) | [S1908-6](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1764 | Caussade | Nachricht | Die Kolonie aus Caussade in La Rochelle (S. 259–260) | [S1908-24](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1765 | Caussade | Nachricht | Witwe Delpech kehrt aus Grenada zurück (S. 268) | [S1908-7](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -321,6 +350,7 @@
 | 1789-12-23 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoinette Teulières | [MS1787-42](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | 1789-12-25 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Louis Delpech | [MS1787-43](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | 1793-04-13 | Caussade | Nachricht | Jean Thuet übernimmt Nationalgut in Saint-Sernin (S. 337) | [S1908-27](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1794 | Caussade | Nachricht | Lhospital de Gouzes und die Rache der Protestanten (S. 294–295) | [S1908-29](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1795-05-31 | Caussade | Nachricht | „Cabos, marchand“ als Terrorist entwaffnet (S. 321) | [S1908-13](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1797-12-05 | Caussade | Sterbefall (zivil) | Marianne Valade | [C1797-1](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-08 | Caussade | Sterbefall (zivil) | Antoinette Calvet | [C1797-2](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |

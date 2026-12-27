@@ -12,22 +12,22 @@ seite:
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 398; Bildschirmfoto IMG_0551, zugeschnitten"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 399; Bildschirmfoto IMG_0550, zugeschnitten"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 400; Bildschirmfoto IMG_0549, zugeschnitten"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 401; Bildschirmfoto IMG_0548, zugeschnitten"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 402; Bildschirmfoto IMG_0547, zugeschnitten"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 403; Bildschirmfoto IMG_0546, zugeschnitten"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 404; Bildschirmfoto IMG_0545, zugeschnitten"}
-    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 405; Bildschirmfoto IMG_0544, zugeschnitten"}
-    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 406; Bildschirmfoto IMG_0543, zugeschnitten"}
-    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 407; Bildschirmfoto IMG_0542, zugeschnitten"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 398; Bildschirmfoto IMG_0551, zugeschnitten"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 399; Bildschirmfoto IMG_0550, zugeschnitten"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 400; Bildschirmfoto IMG_0549, zugeschnitten"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 401; Bildschirmfoto IMG_0548, zugeschnitten"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 402; Bildschirmfoto IMG_0547, zugeschnitten"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 403; Bildschirmfoto IMG_0546, zugeschnitten"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 404; Bildschirmfoto IMG_0545, zugeschnitten"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 405; Bildschirmfoto IMG_0544, zugeschnitten"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 406; Bildschirmfoto IMG_0543, zugeschnitten"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 407; Bildschirmfoto IMG_0542, zugeschnitten"}
   bemerkungen:
     - "Nachbarpfarrei im Gerichtsbezirk von Caussade. Die Seiten liegen im Film unmittelbar vor dem Register von Caussade 1737."
     - "Der Kopf von 1788 und der von 1789 sagen es ausdrücklich: Der Richter von Caussade, Jean Liausu, nummeriert und zeichnet die Blätter ab."
     - "Auf den Heften steht, wann sie abgeliefert wurden: 6. Februar 1788, 27. Januar 1789, 30. Januar 1790."
     - "Der Pfarrer schreibt den Ort „Montevols“, „Montebols“, „Montebouls“ und „Montevouls“."
-    - "Bildnummer 398 ist abgelesen, die übrigen sind gezählt."
+    - "Bildnummer 398 ist abgelesen, die übrigen sind gezählt. Es ist derselbe Film wie bei Etiennes Taufe, i1686357."
 eintraege:
   - nr: 0
     art: amtspersonen

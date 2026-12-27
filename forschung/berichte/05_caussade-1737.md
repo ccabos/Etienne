@@ -94,7 +94,7 @@ Eine königliche Erklärung vom 9. April 1736 verlangte zwei gleichwertige Regis
 Das passt zu diesem Film: Direkt vor Januar 1737 stehen Seiten aus Montevols von 1789, nicht Caussade 1736. [Schluss] Allgemein gilt es in dieser Gegend aber nicht: In Le Colombier gibt es schon 1730 zwei Ausfertigungen ([Bericht 07](07_saint-sernin-1737-1755_le-colombier.md)).
 
 - **Zurückblättern hilft in diesem Film also vermutlich nicht.** Die Jahre 1729 bis 1736 liegen in der Serie der Gemeinde, Signatur AD 82, ac037-gg9.
-- **Vorwärtsblättern lohnt sich dagegen.** Der Film hat 500 Bilder, Etiennes Taufe steht gezählt auf Bild 419. Bleibt er bei Caussade, reicht er bis etwa Anfang 1741. Dort können jüngere Geschwister stehen. **Achtung:** Es ist nicht der Film i1687280 mit Saint-Sernin 1731–1755. Die Nummer dieses Films ist noch nicht notiert; sie steht in der Adresszeile bei Etiennes Taufe.
+- **Vorwärtsblättern lohnt sich dagegen.** Der Film hat 500 Bilder, Etiennes Taufe steht gezählt auf Bild 419. Bleibt er bei Caussade, reicht er bis etwa Anfang 1741. Dort können jüngere Geschwister stehen. Der Film hat die Nummer **i1686357** ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)). Es ist nicht der Film i1687280 mit Saint-Sernin 1731–1755.
 
 Dieselbe Erklärung könnte auch erklären, warum tote Kinder in Caussade 1737 eingetragen werden, in Réalville 1730 aber nicht. [Hypothese]
 

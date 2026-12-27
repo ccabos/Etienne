@@ -20,47 +20,47 @@
 - Der Kopf von 1788 und der von 1789 sagen es ausdrücklich: Der Richter von Caussade, Jean Liausu, nummeriert und zeichnet die Blätter ab.
 - Auf den Heften steht, wann sie abgeliefert wurden: 6. Februar 1788, 27. Januar 1789, 30. Januar 1790.
 - Der Pfarrer schreibt den Ort „Montevols“, „Montebols“, „Montebouls“ und „Montevouls“.
-- Bildnummer 398 ist abgelesen, die übrigen sind gezählt.
+- Bildnummer 398 ist abgelesen, die übrigen sind gezählt. Es ist derselbe Film wie bei Etiennes Taufe, i1686357.
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 398; Bildschirmfoto IMG_0551, zugeschnitten*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 398; Bildschirmfoto IMG_0551, zugeschnitten*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 399; Bildschirmfoto IMG_0550, zugeschnitten*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 399; Bildschirmfoto IMG_0550, zugeschnitten*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 400; Bildschirmfoto IMG_0549, zugeschnitten*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 400; Bildschirmfoto IMG_0549, zugeschnitten*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 401; Bildschirmfoto IMG_0548, zugeschnitten*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 401; Bildschirmfoto IMG_0548, zugeschnitten*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Bild 402; Bildschirmfoto IMG_0547, zugeschnitten*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 402; Bildschirmfoto IMG_0547, zugeschnitten*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Bild 403; Bildschirmfoto IMG_0546, zugeschnitten*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 403; Bildschirmfoto IMG_0546, zugeschnitten*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Bild 404; Bildschirmfoto IMG_0545, zugeschnitten*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 404; Bildschirmfoto IMG_0545, zugeschnitten*
 
 ![Seite 8](seite-8.jpg)
 
-*Bild 8: seite-8.jpg, Herkunft: Ancestry, Bild 405; Bildschirmfoto IMG_0544, zugeschnitten*
+*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 405; Bildschirmfoto IMG_0544, zugeschnitten*
 
 ![Seite 9](seite-9.jpg)
 
-*Bild 9: seite-9.jpg, Herkunft: Ancestry, Bild 406; Bildschirmfoto IMG_0543, zugeschnitten*
+*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 406; Bildschirmfoto IMG_0543, zugeschnitten*
 
 ![Seite 10](seite-10.jpg)
 
-*Bild 10: seite-10.jpg, Herkunft: Ancestry, Bild 407; Bildschirmfoto IMG_0542, zugeschnitten*
+*Bild 10: seite-10.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 407; Bildschirmfoto IMG_0542, zugeschnitten*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

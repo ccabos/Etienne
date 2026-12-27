@@ -9,25 +9,25 @@ seite:
   schreiber: "Vikar Lacroix, einige Taufen und Trauungen Pfarrer Feyt"
   archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“)"
   signatur: null
-  link: null
+  link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715"
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 408; Bildschirmfoto IMG_0541, zugeschnitten"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 409; Bildschirmfoto IMG_0540, zugeschnitten"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 410; Bildschirmfoto IMG_0539, zugeschnitten"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 411; Bildschirmfoto IMG_0538, zugeschnitten"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 412; Bildschirmfoto IMG_0537, zugeschnitten"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 413; Bildschirmfoto IMG_0536, zugeschnitten"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 414; Bildschirmfoto IMG_0535, zugeschnitten"}
-    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 415; Bildschirmfoto IMG_0534, zugeschnitten"}
-    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 416; Bildschirmfoto IMG_0533, zugeschnitten"}
-    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 417; Bildschirmfoto IMG_0532, zugeschnitten"}
-    - {datei: seite-11.jpg, herkunft: "Ancestry, Bild 418; Bildschirmfoto IMG_0531, zugeschnitten"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 408; Bildschirmfoto IMG_0541, zugeschnitten"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 409; Bildschirmfoto IMG_0540, zugeschnitten"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 410; Bildschirmfoto IMG_0539, zugeschnitten"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 411; Bildschirmfoto IMG_0538, zugeschnitten"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 412; Bildschirmfoto IMG_0537, zugeschnitten"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 413; Bildschirmfoto IMG_0536, zugeschnitten"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 414; Bildschirmfoto IMG_0535, zugeschnitten"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 415; Bildschirmfoto IMG_0534, zugeschnitten"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 416; Bildschirmfoto IMG_0533, zugeschnitten"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 417; Bildschirmfoto IMG_0532, zugeschnitten"}
+    - {datei: seite-11.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 418; Bildschirmfoto IMG_0531, zugeschnitten"}
   bemerkungen:
     - "Elf Seiten ohne Lücke vom 3. Januar bis zum 27. Juni 1737. Die nächste Seite ist C1737 mit Etiennes Taufe."
     - "Der Richter Raymond Liausu zeichnet jedes Blatt mit „ne varietur“ ab."
     - "Das Papier trägt den Stempel der Generalität Montauban zu sechzehn Deniers (Stempelpapier)."
-    - "Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen."
+    - "Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Der Link zeigt auf 00418 desselben Films; die Zählung in der Adresse kann um eins abweichen."
 eintraege:
   - nr: 0
     art: amtspersonen

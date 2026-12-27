@@ -7,10 +7,10 @@ seite:
   sprache: Französisch
   schreiber: "Vikar Lacroix (Einträge 1–3, 5–7), Pfarrer Joseph Feyt (Eintrag 4)"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "docs/images/taufe-etienne-1737.jpg"}
+    - {datei: seite-1.jpg, herkunft: "docs/images/taufe-etienne-1737.jpg; Ancestry, Sammlung 62342, Film i1686357"}
   archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Caussade"
   signatur: "vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019; es kann auch das Doppel für das Gericht sein, siehe Bericht 05"
-  link: null
+  link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715"
   status: "vollständig gelesen, zweite Lesung offen"
   bemerkungen:
     - "Die Seite davor ist C1737a-83 (seite-11.jpg dort); beide schließen ohne Lücke aneinander an."

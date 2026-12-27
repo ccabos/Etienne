@@ -12,6 +12,7 @@
 | Schreiber | Vikar Lacroix, einige Taufen und Trauungen Pfarrer Feyt |
 | Archiv | Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“) |
 | Signatur | fehlt noch |
+| Link | https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715 |
 | Stand | vollständig gelesen, zweite Lesung offen |
 
 **Zur Seite**
@@ -19,51 +20,51 @@
 - Elf Seiten ohne Lücke vom 3. Januar bis zum 27. Juni 1737. Die nächste Seite ist C1737 mit Etiennes Taufe.
 - Der Richter Raymond Liausu zeichnet jedes Blatt mit „ne varietur“ ab.
 - Das Papier trägt den Stempel der Generalität Montauban zu sechzehn Deniers (Stempelpapier).
-- Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen.
+- Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Der Link zeigt auf 00418 desselben Films; die Zählung in der Adresse kann um eins abweichen.
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 408; Bildschirmfoto IMG_0541, zugeschnitten*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 408; Bildschirmfoto IMG_0541, zugeschnitten*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 409; Bildschirmfoto IMG_0540, zugeschnitten*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 409; Bildschirmfoto IMG_0540, zugeschnitten*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 410; Bildschirmfoto IMG_0539, zugeschnitten*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 410; Bildschirmfoto IMG_0539, zugeschnitten*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 411; Bildschirmfoto IMG_0538, zugeschnitten*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 411; Bildschirmfoto IMG_0538, zugeschnitten*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Bild 412; Bildschirmfoto IMG_0537, zugeschnitten*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 412; Bildschirmfoto IMG_0537, zugeschnitten*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Bild 413; Bildschirmfoto IMG_0536, zugeschnitten*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 413; Bildschirmfoto IMG_0536, zugeschnitten*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Bild 414; Bildschirmfoto IMG_0535, zugeschnitten*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 414; Bildschirmfoto IMG_0535, zugeschnitten*
 
 ![Seite 8](seite-8.jpg)
 
-*Bild 8: seite-8.jpg, Herkunft: Ancestry, Bild 415; Bildschirmfoto IMG_0534, zugeschnitten*
+*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 415; Bildschirmfoto IMG_0534, zugeschnitten*
 
 ![Seite 9](seite-9.jpg)
 
-*Bild 9: seite-9.jpg, Herkunft: Ancestry, Bild 416; Bildschirmfoto IMG_0533, zugeschnitten*
+*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 416; Bildschirmfoto IMG_0533, zugeschnitten*
 
 ![Seite 10](seite-10.jpg)
 
-*Bild 10: seite-10.jpg, Herkunft: Ancestry, Bild 417; Bildschirmfoto IMG_0532, zugeschnitten*
+*Bild 10: seite-10.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 417; Bildschirmfoto IMG_0532, zugeschnitten*
 
 ![Seite 11](seite-11.jpg)
 
-*Bild 11: seite-11.jpg, Herkunft: Ancestry, Bild 418; Bildschirmfoto IMG_0531, zugeschnitten*
+*Bild 11: seite-11.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 418; Bildschirmfoto IMG_0531, zugeschnitten*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

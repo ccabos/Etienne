@@ -97,11 +97,11 @@ In früheren Hinweisen habe ich angenommen, Etiennes Taufe stehe im selben Ances
 | **i1687279** | Le Colombier: Bilder 180–187 = 1730, ab 188 = 1731 |
 | **i1687280** | Saint-Sernin: Bilder 300–319 = 1731–1736, 320 = Januar 1737, 324 = Januar 1738, 426 = Januar 1755 |
 | **i1687281** | Bilder 431–432: eine [Landpfarrei, Name noch unbekannt](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md), Juni bis Dezember 1730, Pfarrer Ganille. Auf Bild 430 dürfte der Kopf des Hefts mit dem Namen stehen |
-| **Nummer nicht notiert, vielleicht ebenfalls i1687281** | Saint-Sernin 1787–1789 (Bilder 398–407), danach Caussade ab Januar 1737 (408–418) und Etiennes Taufe (419) |
+| **i1686357** | Der Film mit Etiennes Taufe ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)): Saint-Sernin 1787–1789 (Bilder 398–407), danach Caussade ab Januar 1737 (408–418) und Etiennes Taufe (419). Diese Nummern sind gezählt; in der Adresszeile können sie um eins kleiner sein |
 
-Die Nummer des Films mit Etiennes Taufe steht in der Adresszeile des Browsers, sobald die Taufseite geöffnet ist: `…/images/i…-00419`.
+Die Nummer i1686357 hat sich am 27. Dezember 2026 aus dem Link zu Etiennes Buch ergeben. Die Vermutung, es könne i1687281 sein, ist damit widerlegt.
 
-**Könnte es i1687281 sein?** Möglich, aber nicht belegt. Caussade brauchte für Januar bis Juni 1737 elf Bilder (408–418). Juli bis Dezember würden also auf die Bilder 419 bis 429 passen, und mit Bild 430 beginnt im Film i1687281 tatsächlich eine andere Pfarrei. Trifft das zu, enthält dieser Film von Caussade nach Etiennes Taufe nur noch das halbe Jahr bis Dezember 1737. Jüngere Geschwister stünden dann anderswo. [Hypothese; Bild 419 oder 420 entscheidet es]
+Elf Bilder für ein halbes Jahr heißt: Die Bilder 420 bis 500 reichen ungefähr bis Anfang 1741, falls der Film bei Caussade bleibt. [Schluss] Ob danach der Film i1686358 weiterführt, ist offen.
 
 Im Film i1687280 braucht ein Jahr etwa sechs Bilder. Der **September 1761** mit der Verhaftung Rochettes müsste also ungefähr auf den Bildern 460 bis 470 stehen. [Schluss]
 

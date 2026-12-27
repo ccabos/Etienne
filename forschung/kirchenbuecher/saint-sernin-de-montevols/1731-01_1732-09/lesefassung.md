@@ -469,7 +469,7 @@ Gerlié Curé
 **Original**
 
 ```text
-Jeanne maynard dit [Candal?] fille à Jean, Et à Jeanne
+Jeanne maynard dit [Caudat?] fille à Jean, Et à Jeanne
 blau Mariés de la p‹resen›te parroisse est Née le 21.‹e›me dud‹it›
 Mois, baptisée le 24.‹e›me parrain Jean queilles, M‹ar›r‹ai›ne
 Jeanne [autine?], par Moy.   Gerlié Curé
@@ -477,17 +477,17 @@ Jeanne [autine?], par Moy.   Gerlié Curé
 
 **Übersetzung**
 
-> Jeanne Maynard, genannt [Candal?], Tochter des Jean und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, ist am 21. desselben Monats [Februar 1732] geboren und am 24. getauft worden. Pate: Jean Queilles. Patin: Jeanne [Autine?]. Durch mich, Gerlié, Pfarrer.
+> Jeanne Maynard, genannt [Caudat?], Tochter des Jean und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, ist am 21. desselben Monats [Februar 1732] geboren und am 24. getauft worden. Pate: Jean Queilles. Patin: Jeanne [Autine?]. Durch mich, Gerlié, Pfarrer.
 
 **Anmerkungen**
 
-- Der Vater heißt hier Jean. Im August 1733 hat eine Jeanne Blau ein Kind von Raymond Maynard, Ziegler (MS1732-11). Es sind zwei Frauen gleichen Namens oder ein Versehen des Pfarrers.
+- Der Vater heißt hier Jean. Im August 1733 hat eine Jeanne Blau ein Kind von Raymond Maynard, Ziegler (MS1732-11). Es sind zwei Frauen gleichen Namens oder ein Versehen des Pfarrers. Für das Versehen spricht der Beiname: 1737 stirbt ein Jean Maynard „dit caudat“, Sohn des Raymond (MS1737-7).
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1731-14.1 | Jeanne maynard dit Candal | Kind | Saint-Sernin; Beiname der Familie, unsicher gelesen |  |
+| MS1731-14.1 | Jeanne maynard dit Caudat | Kind | Saint-Sernin; Beiname der Familie, unsicher gelesen |  |
 | MS1731-14.2 | Jean [maynard] | Vater | Saint-Sernin |  |
-| MS1731-14.3 | Jeanne blau | Mutter | Saint-Sernin |  |
+| MS1731-14.3 | Jeanne blau | Mutter | Saint-Sernin | Jeanne Blau, verh. Maynard |
 | MS1731-14.4 | Jean queilles | Pate |  |  |
 | MS1731-14.5 | Jeanne autine | Patin | Nachname unsicher gelesen |  |
 
@@ -522,8 +522,8 @@ parroissien en foy de Ce   Gerlié Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1731-15.1 | pierre laffite bourrut | Bräutigam | Saint-Sernin; Beiname „bourrut“ nach dem Weiler |  |
-| MS1731-15.2 | Jeanne savi | Braut | Saint-Martin de Cesquières |  |
+| MS1731-15.1 | pierre laffite bourrut | Bräutigam | Saint-Sernin; Beiname „bourrut“ nach dem Weiler | Pierre Lafite, genannt Bourrut |
+| MS1731-15.2 | Jeanne savi | Braut | Saint-Martin de Cesquières | Jeanne Savi, verh. Lafite |
 | MS1731-15.3 | Jean savi pere à l'Epouse | Vater der Braut |  |  |
 | MS1731-15.4 | pierre laffite frere à l'Epous | Zeuge/Zeugin | Bruder des Bräutigams |  |
 | MS1731-15.5 | Jean combettes Mon parroissien | Zeuge/Zeugin | Saint-Sernin | Jean Combettes in Montevols |

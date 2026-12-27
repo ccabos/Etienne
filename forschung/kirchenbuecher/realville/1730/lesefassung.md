@@ -470,8 +470,8 @@ Gisbert p‹res›tre Prieur de Re‹alville›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | R1730-14.1 | susanne cambou | Kind | Grézel (Réalville) |  |
-| R1730-14.2 | jean [cambou] | Vater | Grézel (Réalville) |  |
-| R1730-14.3 | jeanne burgieres | Mutter | Grézel (Réalville) |  |
+| R1730-14.2 | jean [cambou] | Vater | Grézel (Réalville) | Jean Cambou |
+| R1730-14.3 | jeanne burgieres | Mutter | Grézel (Réalville) | Jeanne Burgères, verh. Cambou |
 | R1730-14.4 | antoine burgeres | Pate | kann nicht unterschreiben |  |
 | R1730-14.5 | susanne viala | Patin | kann nicht unterschreiben |  |
 

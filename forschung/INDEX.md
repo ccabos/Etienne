@@ -9,6 +9,7 @@
 | [S1728](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) | Pfarrer Feyt von Caussade fragt die Sorbonne, 1728 | Sekundärquelle (Druck eines Archivstücks) | 0 | 2 | am Druckbild gelesen, Auszug; das Original liegt nicht vor |
 | [R1729](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) | Réalville, Juli–August 1729 („Sixieme page“) | Kirchenbuch (katholisch) | 1 | 4 | vollständig gelesen, zweite Lesung offen |
 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | Réalville, September–Dezember 1729 (Seite 7–10 des Registers) | Kirchenbuch (katholisch) | 4 | 17 | vollständig gelesen, zweite Lesung offen |
+| [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | Le Colombier, 1730 und Anfang 1731 | Kirchenbuch (katholisch) | 9 | 26 | vollständig gelesen, beide Ausfertigungen Zeile für Zeile verglichen |
 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | Réalville, Januar–Dezember 1730 (vollständiger Jahrgang) | Kirchenbuch (katholisch) | 11 | 57 | vollständig gelesen, zweite Lesung offen |
 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | Saint-Sernin de Montevols, Januar 1731 bis September 1732 | Kirchenbuch (katholisch) | 6 | 21 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | Réalville, Januar–Juni 1731 (Seite 1–6 des Registers) | Kirchenbuch (katholisch) | 6 | 35 | vollständig gelesen, zweite Lesung offen |
@@ -16,9 +17,11 @@
 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | Saint-Sernin de Montevols, 1735 und 1736 | Kirchenbuch (katholisch) | 7 | 27 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [C1737](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Caussade, Juni–Juli 1737 | Kirchenbuch (katholisch) | 1 | 8 | vollständig gelesen, zweite Lesung offen |
 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Caussade, Januar–Juni 1737 (Anfang des Registers bis zur Seite vor Etiennes Taufe) | Kirchenbuch (katholisch) | 11 | 83 | vollständig gelesen, zweite Lesung offen |
+| [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | Saint-Sernin de Montevols, 1737 und Anfang 1738 | Kirchenbuch (katholisch) | 6 | 26 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
+| [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Saint-Sernin de Montevols, Januar bis September 1755 | Kirchenbuch (katholisch) | 3 | 9 | vollständig gelesen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
-| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 34 | 31 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
+| [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 36 | 32 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
@@ -38,6 +41,7 @@
 | um 1699 | Caussade | Nachricht | Der Schulmeister Ségur (S. 197) | [S1908-31](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1706-08-30 | Caussade | Nachricht | Ein Pate im Exil: Sohn des Michel Palmié (S. 181–182) | [S1908-20](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1717-03-11 | Caussade | Nachricht | Dreizehn „Neubekehrte“ aus dem Stadtrat geworfen (S. 186) | [S1908-3](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1717-03-22 | Caussade | Nachricht | Die Herren von Le Colombier: Rouzet und de Lolmie (S. 132, 206) | [S1908-32](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1728-02-01 | Caussade | Nachricht | Anfrage: Darf ich Scheinbekehrte trauen? | [S1728-1](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | 1728-04-11 | Caussade | Nachricht | Antwort der Sorbonne: vier Bedingungen | [S1728-2](sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | 1729-07-14 | Réalville | Heirat | Laurens Cabos und Marie Rey | [R1729-1](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
@@ -64,8 +68,10 @@
 | um 1730 | Réalville | Taufe | Catherine Lagarde | [R1730-48](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-01-01 | Réalville | Taufe | Jean Lafite | [R1730-1](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-01-02 | Réalville | Begräbnis | Pierre Loubradou | [R1730-2](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-01-03 | Le Colombier (bei Caussade) | Begräbnis | Jean Terrieu, genannt Coucharlet | [LC1730-1](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-01-07 | Réalville | Begräbnis | Pierre Latubarie | [R1730-3](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-01-11 | Réalville | Taufe | Antoine Mieulet und Bernard Mieulet | [R1730-4](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-01-19 | Le Colombier (bei Caussade) | Taufe | Antoine Bedé aus Perri | [LC1730-2](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-02-04 | Réalville | Begräbnis | Antoine Soulié, genannt Laboulbène | [R1730-5](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-05 | Réalville | Taufe | Marguerite Guy | [R1730-6](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-08 | Réalville | Taufe | Marguerite Couffinhal | [R1730-8](kirchenbuecher/realville/1730/lesefassung.md) |
@@ -73,20 +79,28 @@
 | 1730-02-12 | Réalville | Taufe | Jeanne Tissandié | [R1730-9](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-12 | Réalville | Taufe | Marguerite Marmiesse | [R1730-10](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-12 | Réalville | Taufe | Jeanne Prunet | [R1730-11](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-02-14 | Le Colombier (bei Caussade) | Heirat | Pierre Burgères und Catherine Sarramégane, Witwe | [LC1730-3](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1730-02-18 | Le Colombier (bei Caussade) | Heirat | Pierre Dumas und Anne Secoundat | [LC1730-4](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-02-19 | Réalville | Taufe | Claire Bourrel | [R1730-12](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-02-21 | Le Colombier (bei Caussade) | Heirat | Jean Amiel und Marie Prévôt | [LC1730-5](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-02-21 | Réalville | Heirat | Jean Cabos und Anne Loubradou | [R1730-13](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-26 | Réalville | Taufe | Suzanne Cambou | [R1730-14](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-26 | Réalville | Taufe | Pierre Lengou | [R1730-15](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-02-26 | Réalville | Taufe | Pierre Cuquel | [R1730-16](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-03-11 | Réalville | Begräbnis | Pierre Vizaret | [R1730-17](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-03-24 | Le Colombier (bei Caussade) | Begräbnis | Jean Bedé, 38 Jahre | [LC1730-6](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1730-03-25 | Le Colombier (bei Caussade) | Taufe | Jeanne Durou | [LC1730-7](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-04-01 | Réalville | Taufe | Barthélemy Soubry | [R1730-18](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-04-02 | Réalville | Taufe | Jean Sahuc | [R1730-19](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-04-06 | Réalville | Begräbnis | Antoine Girma | [R1730-32](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-04-16 | Réalville | Taufe | Marguerite Périé | [R1730-20](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-04-21 | Le Colombier (bei Caussade) | Taufe | Marie Viguié, getauft vom Prior von Saint-Pierre | [LC1730-8](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1730-04-21 | Le Colombier (bei Caussade) | Begräbnis | Antoine Bedé, Sohn des Jean Bedé Barbe | [LC1730-9](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-04-23 | Réalville | Taufe | Antoine Grimal | [R1730-21](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-04-27 | Réalville | Taufe | Jean Loubradou | [R1730-22](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-04-30 | Réalville | Taufe | Jeanne Picou | [R1730-23](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-05-02 | Réalville | Taufe | Marie Natalis | [R1730-24](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-05-03 | Le Colombier (bei Caussade) | Begräbnis | Françoise de Rouzet, Frau des Henry de Lolmie, Herrn von Le Colombier | [LC1730-10](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-05-06 | Réalville | Taufe | Anne Fleurette Bribes | [R1730-25](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-05-08 | Réalville | Taufe | Marie Grimal | [R1730-26](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-05-12 | Réalville | Heirat | Jean Seguy und Guillaumette Teulières | [R1730-28](kirchenbuecher/realville/1730/lesefassung.md) |
@@ -98,28 +112,41 @@
 | 1730-07-07 | Réalville | Begräbnis | Raymond Vierge | [R1730-34](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-07-09 | Réalville | Taufe | Antoinette Resseguié | [R1730-35](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-07-20 | Réalville | Taufe | Marie Soulié | [R1730-36](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-07-24 | Le Colombier (bei Caussade) | Taufe | Raymonde Courtés | [LC1730-11](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-07-30 | Réalville | Taufe | Jean Raymond Rochin | [R1730-37](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-08-10 | Le Colombier (bei Caussade) | Taufe | Marguerite Fau | [LC1730-12](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-08-13 | Réalville | Taufe | Hugues Bousquet | [R1730-38](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-08-13 | Réalville | Taufe | Jean Pierre Mounié | [R1730-39](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-08-15 | Réalville | Taufe | Suzanne Loubradou | [R1730-40](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-09-03 | Réalville | Taufe | Marie Grelou | [R1730-41](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-09-05 | Réalville | Taufe | Antoinette Esclabissat und Marguerite Esclabissat | [R1730-42](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-09-17 | Le Colombier (bei Caussade) | Begräbnis | Françoise Perbosc, 80 Jahre | [LC1730-13](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-09-22 | Réalville | Taufe | Arnaud Roucou | [R1730-43](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-09-30 | Le Colombier (bei Caussade) | Begräbnis | Marie Catusse, Frau des Pierre Dejean | [LC1730-14](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-10-01 | Réalville | Taufe | Catherine Pouzelgues | [R1730-44](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-10-08 | Réalville | Taufe | Anne Lafon | [R1730-45](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-10-15 | Le Colombier (bei Caussade) | Taufe | Antoine Serni; der Pate heißt „Papistou“ | [LC1730-15](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-10-22 | Réalville | Taufe | Jeanne Berbié | [R1730-46](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-11-12 | Réalville | Taufe | Pierre Resseguié | [R1730-49](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-11-26 | Le Colombier (bei Caussade) | Begräbnis | Antoinette Lytar aus Le Pouget | [LC1730-16](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-11-26 | Réalville | Taufe | Antoinette Portal | [R1730-50](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-11-26 | Réalville | Taufe | Anne Gardes | [R1730-51](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-11-28 | Le Colombier (bei Caussade) | Taufe | Jean Durou | [LC1730-17](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-11-29 | Réalville | Begräbnis | Marguerite | [R1730-47](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-12-10 | Le Colombier (bei Caussade) | Begräbnis | Guillaume Saiset, genannt Courbau | [LC1730-18](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-12-10 | Réalville | Taufe | Marie Bedé | [R1730-52](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-12-10 | Réalville | Taufe | Marguerite Couffinhal | [R1730-53](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-12-13 | Réalville | Taufe | Catherine Cabos | [R1730-54](kirchenbuecher/realville/1730/lesefassung.md) |
 | 1730-12-15 | Réalville | Taufe | Jean Joseph Rousseau | [R1730-55](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-12-17 | Le Colombier (bei Caussade) | Taufe | Pierre Delmas | [LC1730-19](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-12-18 | Réalville | Begräbnis | Raymond Delbau | [R1730-56](kirchenbuecher/realville/1730/lesefassung.md) |
+| 1730-12-22 | Le Colombier (bei Caussade) | Begräbnis | Marguerite Delpech, 24 Jahre | [LC1730-20](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1730-12-24 | Le Colombier (bei Caussade) | Taufe | Marguerite Dumas | [LC1730-21](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1730-12-31 | Réalville | Begräbnis | Anne Clauzel | [R1730-57](kirchenbuecher/realville/1730/lesefassung.md) |
 | um 1731 | Réalville | Taufe | Marie Fouissac | [R1731-35](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-01-02 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Pierre Marcou aus Bourrut | [MS1731-1](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
+| 1731-01-04 | Le Colombier (bei Caussade) | Begräbnis | Jeanne Bedé, Tochter des Maffre, 90 Jahre | [LC1730-22](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| 1731-01-10 | Le Colombier (bei Caussade) | Begräbnis | François Perbosc, 80 Jahre | [LC1730-23](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1731-01-14 | Réalville | Begräbnis | Pierre Soulié | [R1731-1](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-01-14 | Réalville | Taufe | Guillaume Serres | [R1731-2](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-01-23 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Pierre Besio und Françoise Soulié | [MS1731-2](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
@@ -129,7 +156,9 @@
 | 1731-01-27 | Réalville | Taufe | Jean Soulié | [R1731-7](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-01-28 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Berbié | [MS1731-3](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | 1731-01-28 | Réalville | Taufe | Jeanne Benech | [R1731-5](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| 1731-01-29 | Le Colombier (bei Caussade) | Begräbnis | Jeanne Dasan aus Lavaurette, 90 Jahre | [LC1730-24](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1731-01-29 | Réalville | Taufe | Jean Boissy | [R1731-8](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| 1731-01-30 | Le Colombier (bei Caussade) | Taufe | Jeanne Basse | [LC1730-25](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1731-01-30 | Réalville | Begräbnis | Françoise Loubradou | [R1731-9](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-02-01 | Réalville | Heirat | Pierre Lafon und Anne Mercadier; Pierre Viales und Anne Capy | [R1731-10](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-02-05 | Réalville | Heirat | Pierre Narbes und Marguerite Delpech; Pierre Alba und Jeanne Soulié; Jean Soulié, genannt Coutens und Jeanne Andrieu | [R1731-11](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -142,6 +171,7 @@
 | 1731-02-18 | Réalville | Taufe | Marguerite Garrigues | [R1731-17](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-02-24 | Réalville | Taufe | Jean Lafite | [R1731-18](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-02-25 | Réalville | Taufe | Jean Loubradou | [R1731-19](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| 1731-02-27 | Le Colombier (bei Caussade) | Begräbnis | Pierre Miquel, Halbpächter des Monsieur de Lolmie | [LC1730-26](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | 1731-03-02 | Réalville | Begräbnis | Antoine Miramon, genannt Gaillard | [R1731-20](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-03-04 | Réalville | Taufe | Pierre Mieulet | [R1731-21](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | 1731-03-04 | Réalville | Begräbnis | Jeanne Fort | [R1731-22](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -235,8 +265,11 @@
 | um 1737 | Caussade | Taufe | Antoinette Cavaillé | [C1737a-26](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-01-03 | Caussade | Taufe | Marie Grieumard | [C1737a-1](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-01-04 | Caussade | Taufe | Jean Gabert Bouyssou | [C1737a-2](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-06 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoine Fargues | [MS1737-1](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-01-07 | Caussade | Taufe | Antoine Ailet | [C1737a-3](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-08 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Delpech | [MS1737-2](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-01-09 | Caussade | Taufe | Jacques David | [C1737a-5](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-01-10 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jean Cauly aus Gouzes und Anne Grimal | [MS1737-3](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-01-13 | Caussade | Taufe | Françoise Crantelle | [C1737a-6](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-01-15 | Caussade | Heirat | Jean Donadieu und Catherine Martin | [C1737a-7](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-01-15 | Caussade | Heirat | Jean Bedé und Françoise Cas | [C1737a-8](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -263,6 +296,7 @@
 | 1737-02-17 | Caussade | Taufe | Marie Caubain | [C1737a-30](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-02-20 | Caussade | Taufe | Jean Belcastel | [C1737a-31](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-02-26 | Caussade | Heirat | Pierre Perry und Jeanne Courdesse | [C1737a-32](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-02-27 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jean Cavaillou und Isabeau Lombral | [MS1737-4](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-02-28 | Caussade | Taufe | François Molinié | [C1737a-33](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-03-03 | Caussade | Taufe | Joseph Per | [C1737a-34](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-03-04 | Caussade | Taufe | Jean Bribes | [C1737a-35](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -289,6 +323,7 @@
 | 1737-04-29 | Caussade | Taufe | Jean Aurel | [C1737a-56](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-04-29 | Caussade | Taufe | Jean Pierre Aurel | [C1737a-57](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-05-10 | Caussade | Taufe | Pierre Ladoux | [C1737a-58](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-05-12 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Bertrand Longagne aus Bourrut | [MS1737-5](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-05-14 | Caussade | Heirat | Jean Rival und Jeanne Miquel | [C1737a-59](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-05-16 | Caussade | Taufe | Antoinette Miquel | [C1737a-60](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-05-16 | Caussade | Begräbnis | Jeanne Bucays | [C1737a-61](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -297,6 +332,8 @@
 | 1737-05-30 | Caussade | Taufe | Jean Gibert | [C1737a-64](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-05-30 | Caussade | Taufe | Marie Anne Auteserre | [C1737a-65](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-01 | Caussade | Taufe | Jean Bedenes | [C1737a-66](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| 1737-06-06 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jean Maynard, genannt Caudat, Sohn eines Zieglers | [MS1737-7](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-06-07 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Anne Cambou aus Griesels, Réalville | [MS1737-6](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-06-08 | Caussade | Begräbnis | Antoine Brandoui | [C1737a-67](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-08 | Caussade | Begräbnis | Laurent Delpech | [C1737a-68](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-09 | Caussade | Begräbnis | Pierre Darquier | [C1737a-69](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -321,7 +358,26 @@
 | 1737-07-07 | Caussade | Taufe | Jeanne Miquel | [C1737-5](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-07-10 | Caussade | Taufe | Etienne Cabos | [C1737-6](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
 | 1737-07-12 | Caussade | Taufe | Guillaume Henry Bernadou | [C1737-7](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| 1737-07-14 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Besio aus Gouzes | [MS1737-8](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-07-17 | Caussade | Heirat | Heirat, nur der Anfang (Namen auf der nächsten Seite) | [C1737-8](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| 1737-07-17 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jean Bec, 17 Jahre | [MS1737-9](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marguerite Soulié | [MS1737-10](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-07 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoine Carbonnel, Kind des Paares von 1732 | [MS1737-11](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-11 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jeanne Marie Laval aus Réalville, „nach altem Brauch“ | [MS1737-12](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Guillaume Cagnac, genannt Manjarel | [MS1737-13](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-09-11 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Teulières, Sohn eines Zieglers; Zeuge ist der Advokat Teulières | [MS1737-14](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-09-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Arnaud Dolet | [MS1737-15](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-09-15 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Pierre Lagarde, 60 Jahre, aus der Gegend von Lauzerte | [MS1737-16](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-09-26 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Ruamps aus Gouzes, jetzt ehelich | [MS1737-17](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-11-25 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Lafite | [MS1737-18](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| um 1738 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Moulet aus Griffoulet (bricht ab) | [MS1737-26](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-01-04 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marguerite Cartel, Frau des Jean Ricaud | [MS1737-19](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-01-23 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoinette Maynard, Tochter eines Zieglers | [MS1737-20](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-02-02 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Griumard, genannt Magrescaux | [MS1737-21](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-02-03 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Lhospital aus Gouzes; die Magd ist Patin | [MS1737-22](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-02-18 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Jean Lafite und Marie Berbié, getraut in Caussade | [MS1737-23](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-02-19 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Griumard, 17 Tage alt | [MS1737-24](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1738-02-23 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Cayla; zwei Pachthöfe Teulières | [MS1737-25](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | um 1743 | Caussade | Nachricht | Drei Advokaten ohne kirchliche Ehren begraben (S. 187) | [S1908-17](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1747-10-01 | Caussade | Taufe | Pierre Bourdoncle | [C1747-6](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-10-18 | Caussade | Taufe | Marie Linon | [C1747-1](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
@@ -331,6 +387,15 @@
 | 1747-10-29 | Caussade | Begräbnis | Jeanne Prunes, Müllerin | [C1747-5](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-11-01 | Caussade | Taufe | Pierre Cabos | [C1747-7](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1753-04-10 | Caussade | Nachricht | Leute aus dem Raum Caussade in Rotterdam (S. 263) | [S1908-4](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1755-01-22 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Périès, „im Grab ihrer Vorfahren“ | [MS1755-1](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-01-29 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Antoine Lafargue und Antoinette Galan | [MS1755-2](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-02-26 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Cavaillou | [MS1755-3](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-03-09 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marie Prévôt d'Ambres | [MS1755-4](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-06-08 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Etienne Massip aus Cartel | [MS1755-5](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-06-13 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Lafite aus Bourrut | [MS1755-6](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-06-18 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Guillaume Ailet, Müllerknecht, und Jeanne Teulières | [MS1755-7](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-07-13 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Brouliounesque aus Grézel, Réalville | [MS1755-8](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-09-11 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Pierre Lafite aus Bourrut und Marguerite Magrescaux (bricht ab) | [MS1755-9](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | 1756-02-18 | Caussade | Nachricht | Ein Brief aus Cap-Français an Jean Palmié (S. 236) | [S1908-23](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1760-02-03 | Caussade | Vertrag | Ehevertrag vor Maître Lacombe | [S1760-1](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1760-02-08 | Caussade | Heirat | Protestantische Trauung | [S1760-2](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |

@@ -148,7 +148,7 @@ Feyt Curé
 | C1737-4.3 | antoinette queilles | Mutter | Caussade | Antoinette Queilles |
 | C1737-4.4 | S.r jean Clement | Pate | maître d'hôtel (Haushofmeister); Sieur; Versailles / Colombié; unterschreibt |  |
 | C1737-4.5 | jeanne Rousset / jeanne de rousset | Patin | Caussade; unterschreibt |  |
-| C1737-4.6 | M.r de L'olmie | erwähnt | Adel; Colombié (Caussade) |  |
+| C1737-4.6 | M.r de L'olmie | erwähnt | Adel; Colombié (Caussade) | Henry de Lolmie, Herr von Le Colombier |
 
 
 ## C1737-5 · Taufe · Jeanne Miquel

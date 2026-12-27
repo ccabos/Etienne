@@ -23,14 +23,14 @@ familien:
     belege: [S2019-1, S1908-3, S1760-2, C1737a-49]
   - name: Teulières
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1731 und 1733 hat der Advokat Teulières Halbpächter in Saint-Sernin de Montevols; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
-    vorbehalt: "Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; die Bauern und Ziegelbrenner Teulières in Saint-Sernin de Montevols (1787–1789) sind eine andere Schicht"
-    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, MS1731-7, MS1732-16, MS1787-32, MS1787-42]
+    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1731 und 1733 hat der Advokat Teulières Halbpächter in Saint-Sernin de Montevols; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen; im September 1737 unterschreibt er in Saint-Sernin als Taufzeuge; 1738 haben dort der Advokat und ein Notar Teulières je einen Pachthof; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
+    vorbehalt: "Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; wie Notar und Advokat verwandt waren, ist offen; die Bauern und Ziegler Teulières in Saint-Sernin de Montevols (1737, 1755, 1787–1789) sind eine andere Schicht"
+    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, MS1731-7, MS1732-16, MS1737-14, MS1737-25, MS1787-32, MS1787-42]
   - name: Delpech
     konfession: überwiegend katholisch
-    bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“"
-    vorbehalt: "Mehrere Zweige; zu welchem die Paten von 1747 gehören, ist offen"
-    belege: [S1908-3, S1908-5, S1908-7, C1747-7, C1737a-76]
+    bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“; 1738 ist der Bürger Jean Delpech in Saint-Sernin Zeuge beim Sohn des Lhospital in Gouzes"
+    vorbehalt: "Mehrere Zweige; zu welchem die Paten von 1747 gehören, ist offen; die Bauern Delpech sind eine andere Schicht"
+    belege: [S1908-3, S1908-5, S1908-7, C1747-7, C1737a-76, MS1737-22]
   - name: Saint-Geniès
     konfession: nicht genannt
     bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde; 1737 ist ein Wundarzt Etienne Saint-Geniès Trauzeuge eines Kaufmanns"
@@ -71,8 +71,12 @@ familien:
     belege: [S1760-1]
   - name: de Lolmie
     konfession: seit 1658 katholisch
-    bekannt: "alter Militäradel; trat 1658 über und zog Isaac Cabos nach sich; 1734 ist Jeanne de Lolmie du Colombié Patin eines Molinié; 1737 sitzt ein Herr de Lolmie auf Colombié"
-    belege: [S1908-1, C1737-4, MS1732-25]
+    bekannt: "alter Militäradel; trat 1658 über und zog Isaac Cabos nach sich; 1734 ist Jeanne de Lolmie du Colombié Patin eines Molinié; 1730 wird Françoise de Rouzet, die Frau des Henry de Lolmie, in der Kirche von Le Colombier begraben; 1737 sitzt ein Herr de Lolmie auf Colombié"
+    belege: [S1908-1, S1908-32, C1737-4, MS1732-25, LC1730-10, LC1730-26]
+  - name: de Rouzet
+    konfession: zeitweise protestantisch, 1730 katholisch
+    bekannt: "alte Herren von Le Colombier; 1613 will Lucrèce de Cahuzac, Dame von Le Colombier, nach reformierter Form begraben werden; über Françoise kam die Herrschaft an die de Lolmie"
+    belege: [S1908-32, LC1730-10]
   - name: Cavalié
     konfession: protestantisch (1788)
     bekannt: "Joseph Cavalié war 1788 ein reicher, offen protestantischer Pflanzer"
@@ -90,9 +94,9 @@ familien:
     belege: [C1737-6, C1737a-58]
   - name: Liausu
     konfession: nicht genannt
-    bekannt: "stellt den königlichen Richter, der die Kirchenbücher von Caussade abzeichnet: 1737 Raymond, 1788/89 Jean"
+    bekannt: "stellt den königlichen Richter, der die Kirchenbücher von Caussade abzeichnet: 1737 Raymond, 1788/89 Jean; ein Liausu ohne Vornamen zeichnet schon 1730 und noch 1755 ab"
     vorbehalt: "Verwandtschaft zwischen beiden nicht belegt"
-    belege: [C1737a-72, C1737a-4, C1737a-23]
+    belege: [C1737a-72, C1737a-4, C1737a-23, LC1730-0, MS1755-0]
   - name: Dumas
     konfession: nicht genannt
     bekannt: "Jean, Bürger und Kaufmann, und Renée Pomiés verlieren 1737 eine Tochter; 1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade"
@@ -100,9 +104,9 @@ familien:
     belege: [C1737a-24, C1737a-65, S1908-4]
   - name: Lhospital
     konfession: protestantisch (1794)
-    bekannt: "1734 lässt Sieur Pierre Lhospital in Saint-Sernin de Montevols einen Sohn taufen, Pate ist der Sieur Aliès; 1789 hat ein „Lhospital cadet“ Pächter in Gouzes; 1794 bekennt sich ein Lhospital de Gouzes als Protestant; 1795 wird Pierre Lhospital der Jüngere mit einem Cabos, einem Fournier und einem Thuet entwaffnet"
+    bekannt: "1734 lässt Sieur Pierre Lhospital in Saint-Sernin de Montevols einen Sohn taufen, Pate ist der Sieur Aliès; 1738 wohnt er in Gouzes, Paten sind jetzt ein Bauer und seine Magd; 1789 hat ein „Lhospital cadet“ Pächter in Gouzes; 1794 bekennt sich ein Lhospital de Gouzes als Protestant; 1795 wird Pierre Lhospital der Jüngere mit einem Cabos, einem Fournier und einem Thuet entwaffnet"
     vorbehalt: "Verwandtschaft zwischen den Generationen naheliegend, aber nicht belegt"
-    belege: [MS1732-19, MS1787-30, S1908-29, S1908-13]
+    belege: [MS1732-19, MS1737-22, MS1787-30, S1908-29, S1908-13]
   - name: Valada
     konfession: ursprünglich protestantisch, ein Zweig später katholisch
     bekannt: "Joseph floh 1685 nach Flandern und London; 1731 und 1733 besitzt ein Sieur du Valada einen Pachthof in Gouzes, 1735 eine Madame de Valada"

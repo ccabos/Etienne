@@ -151,8 +151,8 @@ Sernin
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-3.1 | antoine Moulet | Kind | Griffoulet (Saint-Sernin) |  |
-| MS1732-3.2 | estienne [Moulet] | Vater | Griffoulet (Saint-Sernin) |  |
-| MS1732-3.3 | bernade olié | Mutter | Griffoulet (Saint-Sernin) |  |
+| MS1732-3.2 | estienne [Moulet] | Vater | Griffoulet (Saint-Sernin) | Etienne Moulet in Griffoulet |
+| MS1732-3.3 | bernade olié | Mutter | Griffoulet (Saint-Sernin) | Bernarde Delrieu, verh. Moulet |
 | MS1732-3.4 | antoine catusse | Pate |  |  |
 | MS1732-3.5 | Jeanne olié | Patin |  |  |
 
@@ -404,8 +404,8 @@ Marraine [Lücke]   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-11.1 | Jacques Maynard | Kind | Saint-Sernin |  |
-| MS1732-11.2 | Raymond [Maynard] tuilier | Vater | tuilier (Ziegelbrenner); Saint-Sernin |  |
-| MS1732-11.3 | Jeanne blau | Mutter | Saint-Sernin |  |
+| MS1732-11.2 | Raymond [Maynard] tuilier | Vater | tuilier (Ziegelbrenner); Saint-Sernin | Raymond Maynard, Ziegler |
+| MS1732-11.3 | Jeanne blau | Mutter | Saint-Sernin | Jeanne Blau, verh. Maynard |
 | MS1732-11.4 | iaques longou | Pate |  |  |
 
 
@@ -656,8 +656,8 @@ Jeanne sabatié. par Moy   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-19.1 | Jacques l'hopital | Kind | Saint-Sernin |  |
-| MS1732-19.2 | Sr pierre [l'hopital] bourgeois | Vater | Sieur, bourgeois (Bürger) |  |
-| MS1732-19.3 | delle Jeanetton Jaquot | Mutter | Demoiselle; Rufname „Jeanetton“ |  |
+| MS1732-19.2 | Sr pierre [l'hopital] bourgeois | Vater | Sieur, bourgeois (Bürger) | Pierre Lhospital, Bürger in Gouzes |
+| MS1732-19.3 | delle Jeanetton Jaquot | Mutter | Demoiselle; Rufname „Jeanetton“ | Jeanne Jaquot, verh. Lhospital |
 | MS1732-19.4 | sieur aliés bourgeois de Caussade | Pate | Sieur, bourgeois (Bürger); Caussade |  |
 | MS1732-19.5 | demoiselle anne l'hopital | Patin | Demoiselle |  |
 | MS1732-19.6 | Jacques breilliac | Vertreter des Paten |  |  |
@@ -891,8 +891,8 @@ fin de 1734
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1732-26.1 | bernard rousse soulié | Bräutigam | Gouzes (Saint-Sernin); Beiname „rousse“ |  |
-| MS1732-26.2 | Marie Mestre | Braut | Réalville |  |
+| MS1732-26.1 | bernard rousse soulié | Bräutigam | Gouzes (Saint-Sernin); Beiname „rousse“ | Bernard Soulié, genannt Rousse |
+| MS1732-26.2 | Marie Mestre | Braut | Réalville | Marie Mestre, verh. Soulié |
 | MS1732-26.3 | Jean rousse soulié pere à l'Epoux | Vater des Bräutigams | Gouzes (Saint-Sernin); Beiname „rousse“; kann nicht unterschreiben | Jean Soulié, genannt Rousse |
 | MS1732-26.4 | Jean Massipou oncle à l'Epouse | Zeuge/Zeugin | Onkel der Braut; kann nicht unterschreiben |  |
 | MS1732-26.5 | Jean Combettes Nostre parroissien | Zeuge/Zeugin | Saint-Sernin; kann nicht unterschreiben | Jean Combettes in Montevols |

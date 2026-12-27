@@ -350,16 +350,16 @@ eintraege:
     rand: "Bap"
     titel: "Jeanne Maynard"
     original: |-
-      Jeanne maynard dit [Candal?] fille à Jean, Et à Jeanne
+      Jeanne maynard dit [Caudat?] fille à Jean, Et à Jeanne
       blau Mariés de la p<resen>te parroisse est Née le 21.<e>me dud<it>
       Mois, baptisée le 24.<e>me parrain Jean queilles, M<ar>r<ai>ne
       Jeanne [autine?], par Moy.   Gerlié Curé
     uebersetzung: |-
-      Jeanne Maynard, genannt [Candal?], Tochter des Jean und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, ist am 21. desselben Monats [Februar 1732] geboren und am 24. getauft worden. Pate: Jean Queilles. Patin: Jeanne [Autine?]. Durch mich, Gerlié, Pfarrer.
+      Jeanne Maynard, genannt [Caudat?], Tochter des Jean und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, ist am 21. desselben Monats [Februar 1732] geboren und am 24. getauft worden. Pate: Jean Queilles. Patin: Jeanne [Autine?]. Durch mich, Gerlié, Pfarrer.
     anmerkungen:
-      - "Der Vater heißt hier Jean. Im August 1733 hat eine Jeanne Blau ein Kind von Raymond Maynard, Ziegler (MS1732-11). Es sind zwei Frauen gleichen Namens oder ein Versehen des Pfarrers."
+      - "Der Vater heißt hier Jean. Im August 1733 hat eine Jeanne Blau ein Kind von Raymond Maynard, Ziegler (MS1732-11). Es sind zwei Frauen gleichen Namens oder ein Versehen des Pfarrers. Für das Versehen spricht der Beiname: 1737 stirbt ein Jean Maynard „dit caudat“, Sohn des Raymond (MS1737-7)."
     personen:
-      - {nr: 1, name: "Jeanne maynard dit Candal", vn: Jeanne, nn: Maynard, rolle: kind, g: w, ort: "Saint-Sernin", bemerkung: "Beiname der Familie, unsicher gelesen"}
+      - {nr: 1, name: "Jeanne maynard dit Caudat", vn: Jeanne, nn: Maynard, rolle: kind, g: w, ort: "Saint-Sernin", bemerkung: "Beiname der Familie, unsicher gelesen"}
       - {nr: 2, name: "Jean [maynard]", vn: Jean, nn: Maynard, rolle: vater, g: m, ort: "Saint-Sernin"}
       - {nr: 3, name: "Jeanne blau", vn: Jeanne, nn: Blau, rolle: mutter, g: w, ort: "Saint-Sernin"}
       - {nr: 4, name: "Jean queilles", vn: Jean, nn: Queilles, rolle: pate, g: m}

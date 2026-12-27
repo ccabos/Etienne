@@ -1,0 +1,326 @@
+seite:
+  id: MS1755
+  titel: "Saint-Sernin de Montevols, Januar bis September 1755"
+  ort: "Saint-Sernin de Montevols (bei Caussade)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1755
+  datierung: "Sicher: Der Kopf des Hefts nennt 1755."
+  sprache: Französisch
+  schreiber: "Gerlié der Jüngere, Pfarrer von Saint-Sernin"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 426"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 427"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 428"}
+  bemerkungen:
+    - "Drei Seiten aus der Zeit, in der Etienne Cabos 18 Jahre alt war. Er kommt nicht vor, auch sonst kein Cabos."
+    - "Die Trauung Nr. 9 bricht am Seitenende ab; die Fortsetzung folgt auf Bild 429 des Films."
+    - "Zwischen 1738 und 1755 fehlen noch die Bilder 326 bis 425."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1755-01-01
+    datum_unsicher: true
+    bild: [1]
+    titel: "Amtspersonen: Pfarrer Gerlié und Richter Liausu"
+    original: |-
+      pour servir de registres a la paroisse s<ain>t sernin de
+      montebouls jur<idicti>on de caussade pour lannee mil
+      sept cens cinquante cinq par nous juge royal de
+      caussade et commissaire soussigné
+      Liausu commissaire
+      premiere feuille
+      […]
+      ne varietur Liausu commissaire
+    uebersetzung: |-
+      Um der Pfarrei Saint-Sernin de Montevols, Gerichtsbezirk Caussade, als Register für das Jahr 1755 zu dienen, durch uns, den unterzeichneten königlichen Richter von Caussade und Kommissar. Liausu, Kommissar. Erstes Blatt. […] Damit nichts geändert werde. Liausu, Kommissar.
+    personen:
+      - {nr: 1, name: "Gerlié Curé", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", unterschrift: ja}
+      - {nr: 2, name: "Liausu commissaire", nn: Liausu, rolle: beamter, g: m, beruf: "juge royal et commissaire (königlicher Richter von Caussade und Kommissar)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: begraebnis
+    datum: 1755-01-22
+    ereignis: 1755-01-21
+    bild: [1]
+    rand: "Mortu<aire>"
+    titel: "Marie Périès, „im Grab ihrer Vorfahren“"
+    original: |-
+      Marie periès Epouse de pierre Carbonel laboureur h<abita>nt du lieu
+      de gamarre p<aroi>sse de Realville, agée d'environ trente ans, Est
+      decedée dans la Com<muni>on de L'eglise le vingt un janvier de la p<rése>nte
+      année mil sept cents Cinquante Cinq apres avoir Receu les sacrements,
+      a Eté inhumée dans le Cimetiere de Cette p<aroi>sse au tombeau de ses
+      ancettres le vingt deux dud<it>. p<rése>nts aymeric laval laboureur h<abita>nt
+      aud<it> lieu et jean Cavaillou de la p<rése>nte p<aroi>sse. Non signés
+      pour Ne sçavoir de Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Marie Périès, Ehefrau des Bauern Pierre Carbonnel, wohnhaft in Gamarre, Pfarrei Réalville, ungefähr dreißig Jahre alt, ist am 21. Januar 1755 in der Gemeinschaft der Kirche verschieden, nachdem sie die Sakramente empfangen hatte, und wurde am 22. auf dem Friedhof hiesiger Pfarrei im Grab ihrer Vorfahren beigesetzt. Anwesend: Aymeric Laval, Bauer, wohnhaft am genannten Ort, und Jean Cavaillou aus hiesiger Pfarrei; sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Der Pfarrer betont „dans la communion de l'eglise“, in der Gemeinschaft der Kirche. In dieser Gegend war das nicht selbstverständlich."
+      - "1737 begründet er ein solches Begräbnis aus Réalville mit dem „alten Brauch“ (MS1737-12); schon damals hieß die Familie Laval."
+    personen:
+      - {nr: 1, name: "Marie periès", vn: Marie, nn: Périé, rolle: verstorben, g: w, ort: "Gamarre (Réalville)", alter: 30, varianten: [Periès]}
+      - {nr: 2, name: "pierre Carbonel laboureur", vn: Pierre, nn: Carbonnel, rolle: ehemann, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Gamarre (Réalville)", lebt: ja}
+      - {nr: 3, name: "aymeric laval laboureur", vn: Aymeric, nn: Laval, rolle: zeuge, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Gamarre (Réalville)", unterschrift: nein}
+      - {nr: 4, name: "jean Cavaillou", vn: Jean, nn: Cavaillou, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 2
+    art: heirat
+    datum: 1755-01-29
+    bild: [1]
+    rand: "Mariage"
+    titel: "Antoine Lafargue und Antoinette Galan"
+    original: |-
+      antoine lafargue laboureur fils a feu autre antoine Et
+      a jeanne gleye h<abita>nt de Cette p<aroi>sse, Et antoinette galan fille
+      a feu bernard galan laboureur Et a jeanne biargues de la
+      p<aroi>sse de septfons. ont Cejourd'huy vingt neuvieme janvier
+      reçeu la benediction Nuptiale de Nous soussigné dans L'eglise
+      de la p<rése>nte p<aroi>sse apres la dëue publications des bans dans les
+      deux p<aroi>sses Comme il M'a parëu par le Certificat de M<onsieu>r
+      Caors vicaire, Et apres s'y etre disposés par la reception des sacrements.
+      p<rése>nts jean louis galan soussigné Et barthelemi galan Non signé
+      pour Ne scavoir, freres a L'epouse h<abita>nts de la susd<ite> p<aroi>sse, bernard
+      gleye germain de L'epoux soussigné h<abita>nt de la beneche, Et
+      jean teulieres tuillier h<abita>nt de p<rése>nte beaufrere a lepoux Non signé
+      de Meme que L'epouse pour Ne sçavoir de Ce Requis.
+      Louis Galan     BGleye     LaFargue
+      Gerlié Curé
+    uebersetzung: |-
+      Der Bauer Antoine Lafargue, Sohn eines verstorbenen anderen Antoine und der Jeanne Gleye, wohnhaft in hiesiger Pfarrei, und Antoinette Galan, Tochter des verstorbenen Bauern Bernard Galan und der Jeanne Biargues aus der Pfarrei Septfonds, haben heute, am 29. Januar [1755], von uns, dem Unterzeichneten, in der Kirche hiesiger Pfarrei den Ehesegen empfangen, nach ordnungsgemäßem Aufgebot in beiden Pfarreien, wie mir das Zertifikat von Monsieur Caors, Vikar, gezeigt hat, und nachdem sie sich durch den Empfang der Sakramente vorbereitet hatten. Anwesend: Jean Louis Galan, der unterschrieben hat, und Barthélemy Galan, der es nicht kann, Brüder der Braut, wohnhaft in der genannten Pfarrei; Bernard Gleye, leiblicher Vetter des Bräutigams, wohnhaft in La Bénèche, der unterschrieben hat; und Jean Teulières, Ziegler, wohnhaft in hiesiger Pfarrei, Schwager des Bräutigams, der nicht unterschrieben hat, ebenso wenig wie die Braut, weil sie es nicht können.
+      [Unterschriften:] Louis Galan, B. Gleye, Lafargue. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Der Bräutigam könnte das Kind sein, das im Januar 1737 getauft wurde (MS1737-1). Er wäre dann erst 18 Jahre alt; es kann auch ein älterer Bruder sein."
+    personen:
+      - {nr: 1, name: "antoine lafargue laboureur", vn: Antoine, nn: Lafargue, rolle: braeutigam, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Sernin", unterschrift: ja, bemerkung: "unterschreibt „LaFargue“"}
+      - {nr: 2, name: "antoinette galan", vn: Antoinette, nn: Galan, rolle: braut, g: w, ort: "Septfonds", unterschrift: nein}
+      - {nr: 3, name: "feu autre antoine [lafargue]", vn: Antoine, nn: Lafargue, rolle: vater_braeutigam, g: m, ort: "Saint-Sernin", lebt: nein}
+      - {nr: 4, name: "jeanne gleye", vn: Jeanne, nn: Gleye, rolle: mutter_braeutigam, g: w, ort: "Saint-Sernin"}
+      - {nr: 5, name: "feu bernard galan laboureur", vn: Bernard, nn: Galan, rolle: vater_braut, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Septfonds", lebt: nein}
+      - {nr: 6, name: "jeanne biargues", vn: Jeanne, nn: Biargues, rolle: mutter_braut, g: w, ort: "Septfonds"}
+      - {nr: 7, name: "jean louis galan", vn: "Jean Louis", nn: Galan, rolle: zeuge, g: m, ort: "Septfonds", unterschrift: ja, bemerkung: "Bruder der Braut; unterschreibt „Louis Galan“"}
+      - {nr: 8, name: "barthelemi galan", vn: "Barthélemy", nn: Galan, rolle: zeuge, g: m, ort: "Septfonds", unterschrift: nein, bemerkung: "Bruder der Braut"}
+      - {nr: 9, name: "bernard gleye", vn: Bernard, nn: Gleye, rolle: zeuge, g: m, ort: "La Bénèche", unterschrift: ja, bemerkung: "Vetter des Bräutigams"}
+      - {nr: 10, name: "jean teulieres tuillier", vn: Jean, nn: Teulières, rolle: zeuge, g: m, beruf: "tuilier (Ziegler)", ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Schwager des Bräutigams"}
+      - {nr: 11, name: "Mr Caors vicaire", nn: Caors, rolle: erwaehnt, g: m, beruf: "vicaire (Vikar)", stand: "Monsieur", ort: "Septfonds", lebt: ja}
+    beziehungen:
+      - {von: 7, art: Bruder, zu: 2}
+      - {von: 8, art: Bruder, zu: 2}
+      - {von: 9, art: "leiblicher Vetter", zu: 1}
+      - {von: 10, art: Schwager, zu: 1}
+  - nr: 3
+    art: taufe
+    datum: 1755-02-26
+    ereignis: 1755-02-23
+    bild: [2]
+    rand: "Baptem<e>"
+    titel: "Jean Cavaillou"
+    original: |-
+      Jean Cavaillou fils legitime Et Naturel a autre jean Cavaillou
+      laboureur, Et a Elizabeth lombral Mariés h<abita>nts de Cette p<aroi>sse
+      Est Né le vingt trois fevrier, a Eté baptisé par Nous soussigné
+      le vingt six dud<it>. parrain Raymond Cavaillou son frere
+      Marraine Catherine loubradou sa Cousine germaine h<abita>nte
+      de Realville Non signés pour Ne scavoir de Ce Requis
+      Gerlié Curé
+    uebersetzung: |-
+      Jean Cavaillou, ehelicher und leiblicher Sohn des Bauern Jean Cavaillou und der Elisabeth Lombral, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 23. Februar [1755] geboren und am 26. von uns, dem Unterzeichneten, getauft worden. Pate: Raymond Cavaillou, sein Bruder. Patin: Catherine Loubradou, seine leibliche Cousine, wohnhaft in Réalville. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Die Eltern hat derselbe Pfarrer 1737 getraut (MS1737-4). Damals war der Vater Sohn eines Tagelöhners, jetzt heißt er „laboureur“."
+    personen:
+      - {nr: 1, name: "Jean Cavaillou", vn: Jean, nn: Cavaillou, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "autre jean Cavaillou laboureur", vn: Jean, nn: Cavaillou, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "Elizabeth lombral", vn: Elisabeth, nn: Lombral, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Raymond Cavaillou son frere", vn: Raymond, nn: Cavaillou, rolle: pate, g: m, unterschrift: nein, bemerkung: "Bruder des Täuflings"}
+      - {nr: 5, name: "Catherine loubradou sa Cousine germaine", vn: Catherine, nn: Loubradou, rolle: patin, g: w, ort: "Réalville", unterschrift: nein, bemerkung: "Cousine des Täuflings"}
+    beziehungen:
+      - {von: 4, art: Bruder, zu: 1}
+      - {von: 5, art: "leibliche Cousine", zu: 1}
+  - nr: 4
+    art: taufe
+    datum: 1755-03-09
+    ereignis: 1755-03-06
+    bild: [2]
+    rand: "Baptem<e>"
+    titel: "Marie Prévôt d'Ambres"
+    original: |-
+      Marie prevost fille legitime Et Naturelle, a pierre prevost
+      dambres brassier Et a Marguerite Capelle Mariés h<abita>nts
+      de Cette p<aroi>sse Est Née le sixieme Mars, a Eté baptisée
+      par Nous soussigné le Neuvieme dud<it>. parrain jean pierre
+      lafitte, Marraine Marie Rieucau Epouse de pierre verbié
+      h<abita>nts de Cette p<aroi>sse. Non signés pour Ne scavoir de Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Marie Prévôt, eheliche und leibliche Tochter des Tagelöhners Pierre Prévôt d'Ambres und der Marguerite Capelle, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 6. März [1755] geboren und am 9. von uns, dem Unterzeichneten, getauft worden. Pate: Jean Pierre Lafite. Patin: Marie Rieucau, Ehefrau des Pierre Berbié, wohnhaft in hiesiger Pfarrei. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Marie prevost", vn: Marie, nn: Prévôt, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "pierre prevost dambres brassier", vn: Pierre, nn: Prévôt, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Saint-Sernin", bemerkung: "Beiname „d'ambres“"}
+      - {nr: 3, name: "Marguerite Capelle", vn: Marguerite, nn: Capelle, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean pierre lafitte", vn: "Jean Pierre", nn: Lafite, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Marie Rieucau Epouse de pierre verbié", vn: Marie, nn: Rieucau, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 6, name: "pierre verbié", vn: Pierre, nn: Berbié, rolle: ehemann, g: m, ort: "Saint-Sernin", varianten: [Verbié]}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 6}
+  - nr: 5
+    art: taufe
+    datum: 1755-06-08
+    ereignis: 1755-06-05
+    bild: [2]
+    rand: "Bapt."
+    titel: "Etienne Massip aus Cartel"
+    original: |-
+      Estienne Massip fils legitime Et Naturel a pierre Massip
+      laboureur Et a susanne lagentié Mariés h<abita>nts au lieu de
+      Cartel p<rése>nte p<aroi>sse Est Né le Cinquieme juin, a Eté baptisé
+      par Nous soussigné le huictieme dudit parrain Etienne
+      Massip Charpentier h<abita>nt de Cayrieh oncle paternel Marraine
+      jeanne pern Epouse de pierre bosc h<abita>nte de Cette p<aroi>sse. Non
+      signés pour Ne scavoir de Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Etienne Massip, ehelicher und leiblicher Sohn des Bauern Pierre Massip und der Suzanne Lagentié, Eheleute, wohnhaft in Cartel, hiesige Pfarrei, ist am 5. Juni [1755] geboren und am 8. von uns, dem Unterzeichneten, getauft worden. Pate: Etienne Massip, Zimmermann, wohnhaft in Cayriech, Onkel väterlicherseits. Patin: Jeanne Pern, Ehefrau des Pierre Bosc, wohnhaft in hiesiger Pfarrei. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Estienne Massip", vn: Etienne, nn: Massip, rolle: kind, g: m, ort: "Cartel (Saint-Sernin)"}
+      - {nr: 2, name: "pierre Massip laboureur", vn: Pierre, nn: Massip, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Cartel (Saint-Sernin)"}
+      - {nr: 3, name: "susanne lagentié", vn: Suzanne, nn: Lagentié, rolle: mutter, g: w, ort: "Cartel (Saint-Sernin)"}
+      - {nr: 4, name: "Etienne Massip Charpentier", vn: Etienne, nn: Massip, rolle: pate, g: m, beruf: "charpentier (Zimmermann)", ort: "Cayriech", unterschrift: nein, bemerkung: "Onkel des Täuflings"}
+      - {nr: 5, name: "jeanne pern Epouse de pierre bosc", vn: Jeanne, nn: Pern, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 6, name: "pierre bosc", vn: Pierre, nn: Bosc, rolle: ehemann, g: m, ort: "Saint-Sernin"}
+    beziehungen:
+      - {von: 4, art: Onkel, zu: 1}
+      - {von: 5, art: Ehefrau, zu: 6}
+  - nr: 6
+    art: taufe
+    datum: 1755-06-13
+    ereignis: 1755-06-12
+    bild: [2]
+    rand: "Baptem<e>"
+    titel: "Jean Lafite aus Bourrut"
+    original: |-
+      Jean lafitte fils legitime Et Naturel a autre jean lafitte
+      laboureur Et a Marguerite sicard Mariés h<abita>nts du lieu du
+      bourrut p<rése>nte p<aroi>sse Est Né le douse juin, a Eté baptisé par
+      Nous le treise dudit parrain jean lafitte {oncle} grand
+      oncle paternel, Marraine Marie sicard tante Maternelle
+      Non signés pour Ne sçavoir de Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Jean Lafite, ehelicher und leiblicher Sohn des Bauern Jean Lafite und der Marguerite Sicard, Eheleute, wohnhaft in Bourrut, hiesige Pfarrei, ist am 12. Juni [1755] geboren und am 13. von uns getauft worden. Pate: Jean Lafite, Großonkel väterlicherseits. Patin: Marie Sicard, Tante mütterlicherseits. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Jean lafitte", vn: Jean, nn: Lafite, rolle: kind, g: m, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 2, name: "autre jean lafitte laboureur", vn: Jean, nn: Lafite, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 3, name: "Marguerite sicard", vn: Marguerite, nn: Sicard, rolle: mutter, g: w, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 4, name: "jean lafitte grand oncle paternel", vn: Jean, nn: Lafite, rolle: pate, g: m, unterschrift: nein, bemerkung: "Großonkel des Täuflings"}
+      - {nr: 5, name: "Marie sicard tante Maternelle", vn: Marie, nn: Sicard, rolle: patin, g: w, unterschrift: nein, bemerkung: "Tante des Täuflings"}
+    beziehungen:
+      - {von: 4, art: "Großonkel", zu: 1}
+      - {von: 5, art: Tante, zu: 1}
+  - nr: 7
+    art: heirat
+    datum: 1755-06-18
+    bild: [2, 3]
+    rand: "Mariage"
+    titel: "Guillaume Ailet, Müllerknecht, und Jeanne Teulières"
+    original: |-
+      guillaume ailhet dit Rauzas Valet Munier h<abita>nt de Caussade
+      fils a feu jean ailhet et a fëue Marie beulaigue Et jeanne
+      teulieres fille a guillaume teulieres Metayer et a fëue
+      Magdelaine sissou h<abita>nte de la p<rése>nte p<aroi>sse ont Cejourdhuy
+      dixhuictieme juin Reçeu la benediction Nuptiale
+      || de Nous soussigné dans L'eglise de la p<rése>nte p<aroi>sse
+      apres la dëue publication dans les deux parroisses
+      respectives Comme il nous a parëu par le Certificat de
+      M<onsieu>r godeaux Vicaire dud<it> caussade Et apres s'y etre disposés
+      par la reception des sacrements p<rése>nts antoine ailhet
+      Charpentier frere de L'epoux, antoine bedé Meunier, pierre
+      pages Et jean barrau Meuniers h<abita>nts de la p<aroi>sse de Caussade
+      Non signés de Meme que les parties pour Ne scavoir de
+      Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Guillaume Ailet, genannt Rauzas, Müllerknecht, wohnhaft in Caussade, Sohn des verstorbenen Jean Ailet und der verstorbenen Marie Beulaigue, und Jeanne Teulières, Tochter des Halbpächters Guillaume Teulières und der verstorbenen Madeleine Sissou, wohnhaft in hiesiger Pfarrei, haben heute, am 18. Juni [1755], von uns, dem Unterzeichneten, in der Kirche hiesiger Pfarrei den Ehesegen empfangen, nach ordnungsgemäßem Aufgebot in beiden Pfarreien, wie uns das Zertifikat von Monsieur Godeaux, Vikar in Caussade, gezeigt hat, und nachdem sie sich durch den Empfang der Sakramente vorbereitet hatten. Anwesend: Antoine Ailet, Zimmermann, Bruder des Bräutigams, der Müller Antoine Bedé sowie die Müller Pierre Pagès und Jean Barrau, wohnhaft in der Pfarrei Caussade. Sie haben nicht unterschrieben, ebenso wenig wie das Brautpaar, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Drei Müller aus Caussade begleiten den Knecht zur Trauung aufs Land."
+    personen:
+      - {nr: 1, name: "guillaume ailhet dit Rauzas", vn: Guillaume, nn: Ailet, rolle: braeutigam, g: m, beruf: "valet meunier (Müllerknecht)", ort: Caussade, unterschrift: nein, bemerkung: "Beiname „rauzas“", varianten: [Ailhet]}
+      - {nr: 2, name: "jeanne teulieres", vn: Jeanne, nn: Teulières, rolle: braut, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 3, name: "feu jean ailhet", vn: Jean, nn: Ailet, rolle: vater_braeutigam, g: m, lebt: nein, varianten: [Ailhet]}
+      - {nr: 4, name: "fëue Marie beulaigue", vn: Marie, nn: Beulaigue, rolle: mutter_braeutigam, g: w, lebt: nein}
+      - {nr: 5, name: "guillaume teulieres Metayer", vn: Guillaume, nn: Teulières, rolle: vater_braut, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin"}
+      - {nr: 6, name: "fëue Magdelaine sissou", vn: Madeleine, nn: Sissou, rolle: mutter_braut, g: w, lebt: nein}
+      - {nr: 7, name: "antoine ailhet Charpentier", vn: Antoine, nn: Ailet, rolle: zeuge, g: m, beruf: "charpentier (Zimmermann)", ort: Caussade, unterschrift: nein, bemerkung: "Bruder des Bräutigams", varianten: [Ailhet]}
+      - {nr: 8, name: "antoine bedé Meunier", vn: Antoine, nn: Bedé, rolle: zeuge, g: m, beruf: "meunier (Müller)", ort: Caussade, unterschrift: nein}
+      - {nr: 9, name: "pierre pages", vn: Pierre, nn: Pagès, rolle: zeuge, g: m, beruf: "meunier (Müller)", ort: Caussade, unterschrift: nein}
+      - {nr: 10, name: "jean barrau", vn: Jean, nn: Barreau, rolle: zeuge, g: m, beruf: "meunier (Müller)", ort: Caussade, unterschrift: nein, varianten: [Barrau]}
+      - {nr: 11, name: "Mr godeaux Vicaire dud caussade", nn: Godeaux, rolle: erwaehnt, g: m, beruf: "vicaire (Vikar von Caussade)", stand: "Monsieur", ort: Caussade, lebt: ja}
+    beziehungen:
+      - {von: 7, art: Bruder, zu: 1}
+  - nr: 8
+    art: taufe
+    datum: 1755-07-13
+    ereignis: 1755-07-11
+    bild: [3]
+    rand: "Bapteme"
+    titel: "Pierre Brouliounesque aus Grézel, Réalville"
+    original: |-
+      pierre brouliounesque fils legitime Et Naturel a raymond
+      brouliounesques brassier et a toinette bru Mariés h<abita>nts du lieu
+      de grezel p<aroi>sse de Realville Est Né le onsieme juillet a Eté
+      baptisé par Nous soussigné dans leglise de p<rése>nte p<aroi>sse le
+      treiseeme dudit. parrain pierre brouliounesque brassier ayeul
+      paternel h<abita>nt de la p<aroi>sse de Monteils, Marraine Marguerite
+      teulieres Epouse de florens bru ayeule Maternelle, qui a
+      substitué Marie bru sa fille Non signés pour Ne scavoir
+      de Ce Requis.
+      Gerlié Curé
+    uebersetzung: |-
+      Pierre Brouliounesque, ehelicher und leiblicher Sohn des Tagelöhners Raymond Brouliounesque und der Antoinette Bru, Eheleute, wohnhaft in Grézel, Pfarrei Réalville, ist am 11. Juli [1755] geboren und am 13. von uns, dem Unterzeichneten, in der Kirche hiesiger Pfarrei getauft worden. Pate: Pierre Brouliounesque, Tagelöhner, Großvater väterlicherseits, wohnhaft in der Pfarrei Monteils. Patin: Marguerite Teulières, Ehefrau des Florens Bru, Großmutter mütterlicherseits, die sich durch ihre Tochter Marie Bru vertreten ließ. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Grézel ist wohl derselbe Weiler wie „Griesels“ (MS1737-6): Er gehörte zu Réalville, ging aber in Saint-Sernin zur Kirche."
+    personen:
+      - {nr: 1, name: "pierre brouliounesque", vn: Pierre, nn: Brouliounesque, rolle: kind, g: m, ort: "Grezel (Réalville)"}
+      - {nr: 2, name: "raymond brouliounesques brassier", vn: Raymond, nn: Brouliounesque, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Grezel (Réalville)"}
+      - {nr: 3, name: "toinette bru", vn: Antoinette, nn: Bru, rolle: mutter, g: w, ort: "Grezel (Réalville)"}
+      - {nr: 4, name: "pierre brouliounesque brassier ayeul paternel", vn: Pierre, nn: Brouliounesque, rolle: pate, g: m, beruf: "brassier (Tagelöhner)", ort: "Monteils", unterschrift: nein, bemerkung: "Großvater des Täuflings"}
+      - {nr: 5, name: "Marguerite teulieres Epouse de florens bru", vn: Marguerite, nn: Teulières, rolle: patin, g: w, bemerkung: "Großmutter des Täuflings, vertreten"}
+      - {nr: 6, name: "Marie bru sa fille", vn: Marie, nn: Bru, rolle: patin_vertreterin, g: w, unterschrift: nein}
+      - {nr: 7, name: "florens bru", vn: Florens, nn: Bru, rolle: ehemann, g: m}
+    beziehungen:
+      - {von: 4, art: "Großvater", zu: 1}
+      - {von: 5, art: "Großmutter", zu: 1}
+      - {von: 5, art: Ehefrau, zu: 7}
+      - {von: 6, art: "vertritt", zu: 5}
+      - {von: 6, art: Tochter, zu: 5}
+  - nr: 9
+    art: heirat
+    datum: 1755-09-11
+    bild: [3]
+    rand: "Mariage"
+    titel: "Pierre Lafite aus Bourrut und Marguerite Magrescaux (bricht ab)"
+    original: |-
+      pierre lafitte laboureur fils a feu autre, et a Marie Massip
+      du lieu delbourrut p<rése>nte p<aroi>sse, Et Marguerite Magrescaux
+      fille d'antoine Magrescaux brassier et de Marie anduran
+      h<abita>nte du susd<it> lieu p<rése>nte p<aroi>sse ont Cejourdhuy onsieme
+      septembre Reçëu la benediction Nuptiale de Nous
+      soussigné dans L'eglise de la p<rése>nte p<aroi>sse apres la dëue
+      publication des bans Et s'y etre disposés par la reception
+      des sacrements p<rése>nts guillaume Miramon laboureur
+      [Fortsetzung auf der nächsten Seite, Bild 429 des Films]
+    uebersetzung: |-
+      Der Bauer Pierre Lafite, Sohn eines verstorbenen anderen [Pierre] und der Marie Massip, aus Bourrut, hiesige Pfarrei, und Marguerite Magrescaux, Tochter des Tagelöhners Antoine Magrescaux und der Marie Anduran, wohnhaft am selben Ort, haben heute, am 11. September [1755], von uns, dem Unterzeichneten, in der Kirche hiesiger Pfarrei den Ehesegen empfangen, nach ordnungsgemäßem Aufgebot und nachdem sie sich durch den Empfang der Sakramente vorbereitet hatten. Anwesend: Guillaume Miramon, Bauer […]
+    anmerkungen:
+      - "Marie Massip, Witwe eines Pierre Lafite, heiratete im Januar 1736 wieder (MS1735-17). Der Bräutigam ist wohl ihr Sohn aus erster Ehe, also mindestens 19 Jahre alt."
+      - "Der Brautvater heißt 1738 „antoine griumard dit magrescaux“ und war „laboureur“ (MS1737-21), jetzt ist er „brassier“."
+    personen:
+      - {nr: 1, name: "pierre lafitte laboureur", vn: Pierre, nn: Lafite, rolle: braeutigam, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 2, name: "Marguerite Magrescaux", vn: Marguerite, nn: Griumard, rolle: braut, g: w, ort: "Bourrut (Saint-Sernin)", varianten: [Magrescaux]}
+      - {nr: 3, name: "feu autre [pierre lafitte]", vn: Pierre, nn: Lafite, rolle: vater_braeutigam, g: m, ort: "Bourrut (Saint-Sernin)", lebt: nein}
+      - {nr: 4, name: "Marie Massip", vn: Marie, nn: Massip, rolle: mutter_braeutigam, g: w, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 5, name: "antoine Magrescaux brassier", vn: Antoine, nn: Griumard, rolle: vater_braut, g: m, beruf: "brassier (Tagelöhner)", ort: "Bourrut (Saint-Sernin)", varianten: [Magrescaux], bemerkung: "der Beiname von 1738 ist hier Familienname"}
+      - {nr: 6, name: "Marie anduran", vn: Marie, nn: Durand, rolle: mutter_braut, g: w, ort: "Bourrut (Saint-Sernin)", varianten: [Anduran]}
+      - {nr: 7, name: "guillaume Miramon laboureur", vn: Guillaume, nn: Miramon, rolle: zeuge, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)"}

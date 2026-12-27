@@ -6,6 +6,8 @@ Stand: 27. Dezember 2026, zweite Fassung. Grundlage sind zwanzig Seiten aus dem 
 - [Oktober 1732 bis September 1734](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) (MS1732)
 - [Januar 1735 bis Dezember 1736](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) (MS1735, neu)
 
+Die Fortsetzung ab 1737 steht in [Bericht 07](07_saint-sernin-1737-1755_le-colombier.md).
+
 Dazu kommen vier Stellen aus der Stadtgeschichte von 1908 ([S1908-28 bis 31](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
 **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist offen. „S. 230“ meint Galabert/Boscus.
@@ -148,11 +150,11 @@ Der alte Pfarrer ist also wahrscheinlich Nicolas, der neue François. [Schluss] 
 
 | Frage | Wo die Antwort liegen könnte |
 |---|---|
-| Welcher Cabos besaß den Hof, und wie hieß der Hof? | Dieselbe Pfarrei ab 1737 (Bild 320 und folgende) und vor 1731 (Bild 299 und davor) |
+| Welcher Cabos besaß den Hof, und wie hieß der Hof? | Dieselbe Pfarrei ab Februar 1738 (Bild 326 und folgende) und vor 1731 (Bild 299 und davor); 1737 steht kein Cabos im Buch (Bericht 07) |
 | Steht die Taufe Olieu auch im Register von Caussade? | Caussade, 25. Mai 1734 (AD 82, ac037-gg9) |
 | Wie groß war der Besitz? | Grundsteuerbuch („compoix“ oder „cadastre“) von Caussade, Stadtarchiv oder Archives départementales |
 | Lag Campieu wirklich in dieser Pfarrei? | alte Karten, Kataster; eine „Rue Campieu“ gibt es in Caussade noch |
-| Seit wann hatten die Thuet Land in Gouzes? | dieselbe Pfarrei, 1737–1787 |
+| Seit wann hatten die Thuet Land in Gouzes? | dieselbe Pfarrei, 1738–1787 |
 
 ## 10. Wie sicher die Lesung ist
 

@@ -1,0 +1,866 @@
+seite:
+  id: LC1730
+  titel: "Le Colombier, 1730 und Anfang 1731"
+  ort: "Le Colombier (bei Caussade)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1730
+  datierung: "Sicher: Die Köpfe der Hefte nennen 1730 und 1731, jeder Eintrag nennt das Jahr noch einmal in Worten."
+  sprache: Französisch
+  schreiber: "Tressens, Priester und Vikar von Le Colombier"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, beide Ausfertigungen Zeile für Zeile verglichen"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 180"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 181"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 182"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 183"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 184"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 185"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 186"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 187"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 188"}
+  bemerkungen:
+    - "Das Jahr 1730 liegt in zwei Ausfertigungen vor: die eine auf den Bildern 1, 2, 7 und 8, die andere auf den Bildern 3 bis 6. Jeder Eintrag steht deshalb zweimal da. Hier ist er einmal aufgenommen; beide Texte stehen untereinander, Abweichungen in den Anmerkungen."
+    - "1730 ist vollständig: 9 Taufen, 9 Begräbnisse, 3 Trauungen. Bild 9 beginnt 1731 und reicht bis zum 27. Februar; die Fortsetzung folgt auf Bild 189 des Films."
+    - "Der Priester schreibt u für v und i für j („feurier“, „iean“) und oft nach dem Gehör („ount ressu“, „couloumbie“). Das steht in der Abschrift so, wie er es schreibt."
+    - "Frauen nennt er mit einem „de“ vor dem Namen des Vaters: „ianne de durou“, „ieanne de pierre massip“. Das ist kein Adelszeichen."
+    - "Der Name Cabos kommt nicht vor."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1730-01-01
+    datum_unsicher: true
+    bild: [1, 3, 9]
+    titel: "Amtspersonen: Vikar Tressens und Richter Liausu"
+    original: |-
+      veu pour seruir de regestre a la paroisse du
+      colombier pour mille septcens trente
+      Liausu juge royal de Caussade
+      premier fueille
+      […]
+      ne varietur Liausu juge
+      [Zweite Ausfertigung, Bild 3:]
+      veu pour servir de regestre a la parroisse du
+      colombier pour mille septcens trente
+      Liausu juge royal de caussade
+      premiere fueille
+      […]
+      ne varietur Liausu
+      [Kopf des Jahres 1731, Bild 9:]
+      veu pour servir de registre a leglise du colombier
+      pour l'année mil sept cens trente un par
+      nous juge royal de caussade soussigné
+      Liausu
+      fueille unique
+      […]
+      ne varietur Liausu
+    uebersetzung: |-
+      Gesehen, um der Pfarrei Le Colombier als Register für 1730 zu dienen. Liausu, königlicher Richter von Caussade. Erstes Blatt. […] Damit nichts geändert werde. Liausu, Richter.
+      [Zweite Ausfertigung, Bild 3:] gleicher Wortlaut.
+      [Kopf des Jahres 1731, Bild 9:] Gesehen, um der Kirche Le Colombier als Register für das Jahr 1731 zu dienen, durch uns, den unterzeichneten königlichen Richter von Caussade. Liausu. Einziges Blatt.
+    anmerkungen:
+      - "Gestempeltes Papier der Generalität Montauban zu „un sol 4 den[iers]“, also 16 Deniers. 1737 steht auf dem Stempel „seize deni[ers]“ (MS1737): derselbe Preis."
+      - "Schon 1730 wurden also in einer Nachbarpfarrei von Caussade zwei gleiche Register geführt. Das verlangte die Verordnung von 1667: ein Exemplar für die Pfarrei, eines für das Gericht."
+      - "Le Colombier war eine der Landpfarreien im Gebiet der Stadt Caussade, wie Saint-Sernin de Montevols."
+    personen:
+      - {nr: 1, name: "Tressens ptre et vre", nn: Tressens, rolle: priester, g: m, beruf: "prêtre et vicaire (Priester und Vikar)", ort: "Le Colombier", unterschrift: ja}
+      - {nr: 2, name: "Liausu juge royal de Caussade", nn: Liausu, rolle: beamter, g: m, beruf: "juge royal (königlicher Richter von Caussade)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: begraebnis
+    datum: 1730-01-03
+    ereignis: 1730-01-02
+    bild: [1, 3]
+    rand: "mort"
+    titel: "Jean Terrieu, genannt Coucharlet"
+    original: |-
+      Le secound de ianuier mille sept cents trante mourut iean
+      terrieu coucharlet apres auoir reseu tous les sacremens
+      et feut enterre le troisieme du meme mois dans le
+      simetiere du columbie presans pierre miquel et iean
+      amiel non signes Tressens p<res>tre.
+      [Zweite Ausfertigung, Bild 3:]
+      Le deusieme de ianuier mille sept cents trante
+      mourut iean terriu coucharlet apres auoir resu
+      tous les sacremans et feut enterre le troisieme
+      du meme mois dans le semitiere du couloumbie
+      presans pierre miquel et iean amiel non signes
+      pour ne sauoir Tressens v<icai>re
+    uebersetzung: |-
+      Am 2. Januar 1730 starb Jean Terrieu [genannt] Coucharlet, nachdem er alle Sakramente empfangen hatte, und wurde am 3. auf dem Friedhof von Le Colombier begraben. Anwesend: Pierre Miquel und Jean Amiel; sie haben nicht unterschrieben [zweite Ausfertigung: weil sie es nicht können]. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "iean terrieu coucharlet", vn: Jean, nn: Terrieu, rolle: verstorben, g: m, ort: "Le Colombier", bemerkung: "Beiname „coucharlet“", varianten: [Terriu]}
+      - {nr: 2, name: "pierre miquel", vn: Pierre, nn: Miquel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "iean amiel", vn: Jean, nn: Amiel, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 2
+    art: taufe
+    datum: 1730-01-19
+    ereignis: 1730-01-19
+    bild: [1, 3]
+    rand: "bapt"
+    titel: "Antoine Bedé aus Perri"
+    original: |-
+      Le dix et neufhieme ianuier mille sept cents trante naquit
+      antoine bede fils a autre antoine et a elene de
+      bouie maries et fut baptise le meme iour dans leglise
+      du columbie par moy sousigne eut pour parrin iean
+      bouie pour marrine marie de chalone epouse darnaud
+      delmas tegmoins raimon uaissiere iean bede non signe<s>
+      Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 3:]
+      antoine bede fils a antoine bede du masage de
+      perri et a alene de bouie naquit le dix et neuf
+      hieme ianuier mille sept cents trante et
+      fut baptise le meme iour dans leglise du columbier
+      eut pour parrin {ramon} iean bouie marrine
+      marie de chalone epouse darnaud delmas presents
+      ramond uaissiere iean bede non signes
+      Tressens p<res>tre
+    uebersetzung: |-
+      Am 19. Januar 1730 wurde Antoine Bedé geboren, Sohn eines anderen Antoine [zweite Ausfertigung: aus dem Weiler Perri] und der Hélène Bouyé, Eheleute, und am selben Tag in der Kirche von Le Colombier durch mich, den Unterzeichneten, getauft. Pate: Jean Bouyé. Patin: Marie Chalone, Ehefrau des Arnaud Delmas. Zeugen: Raymond Vaissière und Jean Bedé; sie haben nicht unterschrieben. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "antoine bede", vn: Antoine, nn: Bedé, rolle: kind, g: m, ort: "Perri (Le Colombier)"}
+      - {nr: 2, name: "autre antoine [bede]", vn: Antoine, nn: Bedé, rolle: vater, g: m, ort: "Perri (Le Colombier)"}
+      - {nr: 3, name: "elene de bouie", vn: "Hélène", nn: Bouyé, rolle: mutter, g: w, ort: "Perri (Le Colombier)", varianten: [Bouie]}
+      - {nr: 4, name: "iean bouie", vn: Jean, nn: Bouyé, rolle: pate, g: m, varianten: [Bouie]}
+      - {nr: 5, name: "marie de chalone epouse darnaud delmas", vn: Marie, nn: Chalone, rolle: patin, g: w}
+      - {nr: 6, name: "raimon uaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "iean bede", vn: Jean, nn: Bedé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 8, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: ehemann, g: m, lebt: ja}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 8}
+  - nr: 3
+    art: heirat
+    datum: 1730-02-14
+    bild: [1, 3]
+    rand: "maria / mariage"
+    titel: "Pierre Burgères und Catherine Sarramégane, Witwe"
+    original: |-
+      Le quatorsieme feurier mille sept cents trante pierre
+      burgeres laboureur habitant des baraquets paroisse
+      du columbie et catherine de saramegane ueuue de
+      fransois monimoutou habitante del mouninal paroisse
+      de la bouluene ount ressu la benediction nuptiale
+      mar moy soussigne dans leglise du columbie tegmoins
+      antoine turie iean lagarde ramond lagarde iean massip
+      non signes Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 3:]
+      le quatorsieme feurier mille sept cents trante pierre burgeres
+      laboureur habitant des baraquets paroisse du couloumbie et catherine
+      de sarrameganes ueuue de fransois monmoutou habitante del
+      mouninal parroisse de la bolbene ont ressu la bendiction nuptiale
+      par moy soussigne dans leglise du coulombie presants antoine
+      turie iean lagarde ramond lagarde iean massip non signes pour
+      ne sauoir Tressens v<icai>re
+    uebersetzung: |-
+      Am 14. Februar 1730 haben Pierre Burgères, Bauer, wohnhaft in Les Baraquets, Pfarrei Le Colombier, und Catherine Sarramégane, Witwe des François Monmoutou, wohnhaft in Mouninal, Pfarrei La Boulvène, durch mich, den Unterzeichneten, in der Kirche von Le Colombier den Ehesegen empfangen. Zeugen: Antoine Turié, Jean Lagarde, Raymond Lagarde und Jean Massip; sie haben nicht unterschrieben, weil sie es nicht können. Tressens, Priester.
+    anmerkungen:
+      - "„mar moy“ ist ein Schreibfehler für „par moy“."
+      - "La Boulvène war eine Pfarrei bei Puylaroque. Die Stadtgeschichte nennt sie neben Le Colombier (S1908, S. 164)."
+    personen:
+      - {nr: 1, name: "pierre burgeres", vn: Pierre, nn: Burgères, rolle: braeutigam, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Les Baraquets (Le Colombier)"}
+      - {nr: 2, name: "catherine de saramegane", vn: Catherine, nn: Sarramégane, rolle: braut, g: w, ort: "Mouninal (La Boulvène)", bemerkung: Witwe, varianten: [Sarrameganes]}
+      - {nr: 3, name: "fransois monimoutou", vn: "François", nn: Monmoutou, rolle: erwaehnt, g: m, lebt: nein, bemerkung: "verstorbener erster Mann der Braut", varianten: [Monimoutou]}
+      - {nr: 4, name: "antoine turie", vn: Antoine, nn: Turié, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "iean lagarde", vn: Jean, nn: Lagarde, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "ramond lagarde", vn: Raymond, nn: Lagarde, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "iean massip", vn: Jean, nn: Massip, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 2, art: Witwe, zu: 3}
+  - nr: 4
+    art: heirat
+    datum: 1730-02-18
+    bild: [1, 3]
+    rand: "maria"
+    titel: "Pierre Dumas und Anne Secoundat"
+    original: |-
+      Le dix et huitieme feurier mille sept cents trante pierre
+      dumas laboureur de la paroisse de st iulien des doux
+      et anne de secoundat habitante du masage des
+      baraquets paroisse du columbie ount ressu la
+      benediction nuptiale par moy soussigne dans leglise
+      du columbie tegmoins bartelemi dumas ramond
+      dumas iean laporte non signes Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 3:]
+      Le dix et huitieme feurier mille sept cents trante pierre dumas
+      laboureur de la paroisse de st iulien des doux et anne de
+      secondat habitante du lieu des baraquets paroisse du columbie
+      ount ressu la benediction nuptiale dans leglise du couloumbie
+      par moy soussigne tegmoins bartelemi dumas ramond dumas
+      iean laporte iean lagarde tous non signes pour ne sauoir
+      Tressens v<icai>re
+    uebersetzung: |-
+      Am 18. Februar 1730 haben Pierre Dumas, Bauer aus der Pfarrei Saint-Julien des Doux, und Anne Secoundat, wohnhaft im Weiler Les Baraquets, Pfarrei Le Colombier, durch mich, den Unterzeichneten, in der Kirche von Le Colombier den Ehesegen empfangen. Zeugen: Barthélemy Dumas, Raymond Dumas, Jean Laporte [zweite Ausfertigung: und Jean Lagarde]; alle können nicht unterschreiben. Tressens, Priester.
+    anmerkungen:
+      - "Im Dezember heißt die Frau bei der Taufe der Tochter „Susanne“ (LC1730-21)."
+      - "Ein Zusammenhang mit den Dumas in Rotterdam ist nicht zu erkennen: Der Name ist häufig, und dieser Bauer kann nicht schreiben."
+    personen:
+      - {nr: 1, name: "pierre dumas", vn: Pierre, nn: Dumas, rolle: braeutigam, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Julien des Doux", unterschrift: nein}
+      - {nr: 2, name: "anne de secoundat", vn: Anne, nn: Secoundat, rolle: braut, g: w, ort: "Les Baraquets (Le Colombier)", unterschrift: nein, varianten: [Secondat, Secundat]}
+      - {nr: 3, name: "bartelemi dumas", vn: "Barthélemy", nn: Dumas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "ramond dumas", vn: Raymond, nn: Dumas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "iean laporte", vn: Jean, nn: Laporte, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "iean lagarde", vn: Jean, nn: Lagarde, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "nur in der zweiten Ausfertigung"}
+  - nr: 5
+    art: heirat
+    datum: 1730-02-21
+    bild: [2, 4]
+    rand: "maria / mari."
+    titel: "Jean Amiel und Marie Prévôt"
+    original: |-
+      Le vint et unieme feurier mille sept cents trante iean amiel
+      habitant du masage de roches et marie de preuot
+      habitante du masage de peri tous deux de la paroisse
+      du columbie ount reseu dans la dite eglise par moy
+      soussigne la benediction nuptiale tegmoins iean amiel
+      pere ramond amiel iean amiel, et piere baldie non
+      signes Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 4:]
+      Le vint et unieme feurier mil sept cents trante iean
+      amiel habitant du masage de roches et marie de
+      preuost habitante du mazage de peri tous deux
+      de la paroisse du couloumbie ont resu dans la dite
+      eglise par moy soussigne la benedition subsiale
+      presans iean amiel <pere> ramond amiel, iean amiel et
+      pierre baldie tous non signes pour ne sauoir
+      Tressens v<icai>re
+    uebersetzung: |-
+      Am 21. Februar 1730 haben Jean Amiel, wohnhaft im Weiler Roches, und Marie Prévôt, wohnhaft im Weiler Perri, beide aus der Pfarrei Le Colombier, in dieser Kirche durch mich, den Unterzeichneten, den Ehesegen empfangen. Zeugen: Jean Amiel, der Vater, Raymond Amiel, Jean Amiel und Pierre Baldié; alle können nicht unterschreiben. Tressens, Priester.
+    anmerkungen:
+      - "„benedition subsiale“ in der zweiten Ausfertigung ist verschrieben für „benediction nuptiale“."
+    personen:
+      - {nr: 1, name: "iean amiel", vn: Jean, nn: Amiel, rolle: braeutigam, g: m, ort: "Roches (Le Colombier)", unterschrift: nein}
+      - {nr: 2, name: "marie de preuot", vn: Marie, nn: Prévôt, rolle: braut, g: w, ort: "Perri (Le Colombier)", unterschrift: nein}
+      - {nr: 3, name: "iean amiel pere", vn: Jean, nn: Amiel, rolle: vater_braeutigam, g: m, unterschrift: nein, lebt: ja}
+      - {nr: 4, name: "ramond amiel", vn: Raymond, nn: Amiel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "iean amiel", vn: Jean, nn: Amiel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "piere baldie", vn: Pierre, nn: Baldié, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 6
+    art: begraebnis
+    datum: 1730-03-24
+    ereignis: 1730-03-23
+    bild: [2, 4]
+    rand: "mort"
+    titel: "Jean Bedé, 38 Jahre"
+    original: |-
+      Le vint et troisieme mars mille sept cents trante moureut
+      iean bede age de trante et huit ans ou enuiron apres
+      auoir reseu tous les sacremans et feut enterre le
+      vint et quatrieme du meme mois dans le simetiere
+      du columbie presants arnaud delmas et raimond
+      vaissiere non signes Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 4:]
+      le uint et troishieme mars mille sept cents trante mourut
+      iean bede age de trante et huit ou enuiron apres auoir
+      reseu tous les sacrements et feut enterre le uint et quatri<eme>
+      du meme mois dans le simetiere du couloumbie presents
+      arnaud delmas et ramond uaissiere non signes pour ne
+      sauoir Tressens v<icai>re
+    uebersetzung: |-
+      Am 23. März 1730 starb Jean Bedé, ungefähr 38 Jahre alt, nachdem er alle Sakramente empfangen hatte, und wurde am 24. auf dem Friedhof von Le Colombier begraben. Anwesend: Arnaud Delmas und Raymond Vaissière; sie können nicht unterschreiben. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "iean bede", vn: Jean, nn: Bedé, rolle: verstorben, g: m, ort: "Le Colombier", alter: 38}
+      - {nr: 2, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "raimond vaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 7
+    art: taufe
+    datum: 1730-03-25
+    ereignis: 1730-03-23
+    bild: [2, 4]
+    rand: "bapt / batte"
+    titel: "Jeanne Durou"
+    original: |-
+      Le vint et troisieme mars mille sept cents trante naquit ianne
+      de durou fille a iean et a ianete de delpon maries et feut
+      baptisee par moy sousigne le uint et cinquieme du mem<e>
+      mois dans leglise du columbie et eut pour parrin
+      guillaume delpon pour marrine ianetoun de quari
+      tegmoins arnaud delmas ramond uaissiere non sign<es>
+      Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 4:]
+      Le uint et troishieme mars mille sept cents trante naqu<it>
+      ienne de iean duru fille a iean duru et a ieanne
+      de delpon maries et feut baptisee dans leglise
+      du columbie le uint et cinquieme du meme mois
+      et eut pour parrin guillaume delpon pour marrin<e>
+      ieanne de gari tegmoins arnaud delmas ramond
+      vaissiere non signes pour ne sauoir. Tressens v<icai>re
+    uebersetzung: |-
+      Am 23. März 1730 wurde Jeanne Durou geboren, Tochter des Jean und der Jeanne Delpon, Eheleute, und am 25. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Guillaume Delpon. Patin: Jeanne Gary. Zeugen: Arnaud Delmas und Raymond Vaissière; sie können nicht unterschreiben. Tressens, Priester.
+    anmerkungen:
+      - "Die beiden Ausfertigungen zeigen, wie frei der Priester Namen schreibt: „ianete“ und „ieanne“ für die Mutter, „ianetoun de quari“ und „ieanne de gari“ für die Patin, „durou“ und „duru“ für den Vater."
+    personen:
+      - {nr: 1, name: "ianne de durou", vn: Jeanne, nn: Durou, rolle: kind, g: w, ort: "Le Colombier", varianten: [Duru]}
+      - {nr: 2, name: "iean [durou]", vn: Jean, nn: Durou, rolle: vater, g: m, ort: "Le Colombier", varianten: [Duru]}
+      - {nr: 3, name: "ianete de delpon", vn: Jeanne, nn: Delpon, rolle: mutter, g: w, ort: "Le Colombier", bemerkung: "Rufname „ianete“"}
+      - {nr: 4, name: "guillaume delpon", vn: Guillaume, nn: Delpon, rolle: pate, g: m}
+      - {nr: 5, name: "ianetoun de quari", vn: Jeanne, nn: Gary, rolle: patin, g: w, bemerkung: "Rufname „ianetoun“", varianten: [Quari, Gari]}
+      - {nr: 6, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "ramond uaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 8
+    art: taufe
+    datum: 1730-04-21
+    ereignis: 1730-04-19
+    bild: [2, 4]
+    rand: "bapt"
+    titel: "Marie Viguié, getauft vom Prior von Saint-Pierre"
+    original: |-
+      Le dix et neufhieme auril mille sept cents trante
+      naquit marie de uiguie fille a iean et a ianetoun
+      de delpeh maries feut baptisee le uint et unieme
+      du meme mois par monsieur quandh [?] prieur de
+      st pierre dans leglise du columbie et transcrit
+      par moy sousigne eut pour parrin pierre viguie
+      pour marrine marie de delpeh tegmoins iean delpe<h>
+      et iean viguie Tressens p<res>tre.
+      [Zweite Ausfertigung, Bild 4:]
+      marie de uigue fille a ienne de delpeh et a iean uiguie
+      maries naquit le dix et neufhieme du mois dauril
+      mille sept cents trante et feut baptisee le 21<e>me du me<me>
+      mois et eut pour parrin pierre uigue marrine
+      marie de delpeh presents iean delpeh et iean uigue
+      sous signe. le present bapteme a este fait par monsieur
+      le prieur de st pierre et transcrit par moy
+      Tressens v<icai>re     jean viguié
+    uebersetzung: |-
+      Am 19. April 1730 wurde Marie Viguié geboren, Tochter des Jean und der Jeanne Delpech, Eheleute, und am 21. von Monsieur Quandh [?], Prior von Saint-Pierre, in der Kirche von Le Colombier getauft; eingetragen durch mich, den Unterzeichneten. Pate: Pierre Viguié. Patin: Marie Delpech. Zeugen: Jean Delpech und Jean Viguié. Tressens, Priester.
+      [Die zweite Ausfertigung trägt die eigenhändige Unterschrift „jean viguié“.]
+    anmerkungen:
+      - "Jean Viguié ist der Einzige, der auf diesen neun Seiten außer Priester und Richter unterschreibt. Die Ausfertigung mit seiner Unterschrift ist also das Original, die andere die Abschrift für das Gericht oder die Pfarrei."
+      - "Saint-Pierre ist wohl Saint-Pierre de Milhac bei Caussade."
+    personen:
+      - {nr: 1, name: "marie de uiguie", vn: Marie, nn: Viguié, rolle: kind, g: w, ort: "Le Colombier"}
+      - {nr: 2, name: "iean [uiguie]", vn: Jean, nn: Viguié, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "ianetoun de delpeh", vn: Jeanne, nn: Delpech, rolle: mutter, g: w, ort: "Le Colombier", bemerkung: "Rufname „ianetoun“", varianten: [Delpeh]}
+      - {nr: 4, name: "pierre viguie", vn: Pierre, nn: Viguié, rolle: pate, g: m}
+      - {nr: 5, name: "marie de delpeh", vn: Marie, nn: Delpech, rolle: patin, g: w, varianten: [Delpeh]}
+      - {nr: 6, name: "iean delpeh", vn: Jean, nn: Delpech, rolle: zeuge, g: m, varianten: [Delpeh]}
+      - {nr: 7, name: "iean viguie", vn: Jean, nn: Viguié, rolle: zeuge, g: m, unterschrift: ja, bemerkung: "unterschreibt „jean viguié“"}
+      - {nr: 8, name: "monsieur quandh prieur de st pierre", nn: Quandh, rolle: priester, g: m, beruf: "prieur (Prior)", ort: "Saint-Pierre [de Milhac]", lesung: unsicher}
+  - nr: 9
+    art: begraebnis
+    datum: 1730-04-21
+    ereignis: 1730-04-20
+    bild: [2, 4]
+    rand: "mort"
+    titel: "Antoine Bedé, Sohn des Jean Bedé Barbe"
+    original: |-
+      antoine bede fils a iean bede barbe age de uint ans
+      ou enuiroun moureut le uinthieme auril mille sept
+      cents trante et feut enterre le uint et unieme du mem<e>
+      mois dans le simetiere du columbie tegmoins
+      arnaud delmas et antoine bede Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 4:]
+      antoine bede <fils de iean bede barbe> age denuiron uint ans moureut le uinthie<me>
+      auril mille sept cents trante et feut enterre le
+      uintetunihieme du meme mois dans le simetiere
+      du couloumbie presens arnaud delmas et antoine
+      bede non signes Tressens v<icai>re
+    uebersetzung: |-
+      Antoine Bedé, Sohn des Jean Bedé [genannt] Barbe, ungefähr zwanzig Jahre alt, starb am 20. April 1730 und wurde am 21. auf dem Friedhof von Le Colombier begraben. Zeugen: Arnaud Delmas und Antoine Bedé; sie haben nicht unterschrieben. Tressens, Priester.
+    anmerkungen:
+      - "Anders als sonst steht hier nichts von Sakramenten."
+    personen:
+      - {nr: 1, name: "antoine bede", vn: Antoine, nn: Bedé, rolle: verstorben, g: m, ort: "Le Colombier", alter: 20}
+      - {nr: 2, name: "iean bede barbe", vn: Jean, nn: Bedé, rolle: vater, g: m, bemerkung: "Beiname „barbe“"}
+      - {nr: 3, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "antoine bede", vn: Antoine, nn: Bedé, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 10
+    art: begraebnis
+    datum: 1730-05-03
+    ereignis: 1730-05-02
+    bild: [2, 5]
+    rand: "mort"
+    titel: "Françoise de Rouzet, Frau des Henry de Lolmie, Herrn von Le Colombier"
+    original: |-
+      Noble dame fransoise de rouzet epouse de noble hanry
+      de lolmie segnieur du columbie est decedee le second
+      du mois de may de lannee mille sept cents trante
+      feut enterre le troisieme du meme mois {…} dans
+      leglise du columbie tegmoins raimond vaissiere
+      arnaud delmas Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      noble damme fransoise de rouzet epouse de
+      noble hanry de lolmie segnieur du columbie
+      Lieutenan Colorlen [sic] du regimen de borbone est decedee
+      le second du mois de may de lannee mil sept cents
+      trante et feut enterree le troisieme du meme
+      mois. presens raimond vaissiere arnaud delmas
+      non signes Tressens p<res>tre
+    uebersetzung: |-
+      Die adlige Dame Françoise de Rouzet, Ehefrau des adligen Henry de Lolmie, Herrn von Le Colombier [zweite Ausfertigung: Oberstleutnant im Regiment Bourbon], ist am 2. Mai 1730 verschieden und wurde am 3. in der Kirche von Le Colombier begraben. Zeugen: Raymond Vaissière und Arnaud Delmas; sie haben nicht unterschrieben. Tressens, Priester.
+    anmerkungen:
+      - "Die Rouzet waren die alten Herren von Le Colombier (1562, 1582 und 1644, S1908, S. 132 und 209), zeitweise Protestanten: 1613 wollte Lucrèce de Cahuzac, die Dame von Le Colombier, nach der Form der reformierten Religion begraben werden (S. 132). Durch diese Ehe kam die Herrschaft wohl an die de Lolmie. 1717 machten beide ihr Testament (S1908-32)."
+      - "Die de Lolmie traten 1658 zum Katholizismus über; bald darauf folgte ihnen Isaac Cabos (S1908-1)."
+      - "Kein Wort von Sakramenten. Die Dame liegt aber in der Kirche, wie es Herrschaften zustand."
+    personen:
+      - {nr: 1, name: "Noble dame fransoise de rouzet", vn: "Françoise", nn: "de Rouzet", rolle: verstorben, g: w, stand: "Noble dame (adlig)", ort: "Le Colombier"}
+      - {nr: 2, name: "noble hanry de lolmie segnieur du columbie", vn: Henry, nn: "de Lolmie", rolle: ehemann, g: m, beruf: "lieutenant-colonel im Regiment „borbone“ (Oberstleutnant)", stand: "Noble, seigneur du Colombier (Grundherr)", ort: "Le Colombier", lebt: ja}
+      - {nr: 3, name: "raimond vaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 11
+    art: taufe
+    datum: 1730-07-24
+    ereignis: 1730-07-23
+    bild: [7, 5]
+    rand: "bapt"
+    titel: "Raymonde Courtés"
+    original: |-
+      Le vint et trois iuliet mille sept cents trante naquit
+      raimonde courtes fille a guillaume et a ieanne de
+      delpex maries feut baptisee par moy soussigne le
+      vint et quatre du meme mois dans leglise du columbie
+      eut pour parrin arnaud courtes pour marrine
+      raimonde delpex tegmoins iean lagarde et fransois
+      bede Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      Le vint et troishieme iuliet mille sept cents trante
+      naquit ramonde de guillaume courtes fille a guillaume
+      courtes et a ianne dantoine delpeh maries fut baptisee
+      <dans leglise du couloumbie> le uint quatre du meme mois eut pour parrin
+      arnaud courtes pour marrine ramonde delpeh
+      tegmoins iean lagarde et fransois bede Tressens p<res>tre
+    uebersetzung: |-
+      Am 23. Juli 1730 wurde Raymonde Courtés geboren, Tochter des Guillaume und der Jeanne Delpech [zweite Ausfertigung: Tochter des Antoine], Eheleute, und am 24. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Arnaud Courtés. Patin: Raymonde Delpech. Zeugen: Jean Lagarde und François Bedé. Tressens, Priester.
+    anmerkungen:
+      - "Einmal schreibt der Priester „delpex“, einmal „delpeh“: Beides ist der Name Delpech."
+    personen:
+      - {nr: 1, name: "raimonde courtes", vn: Raymonde, nn: Courtés, rolle: kind, g: w, ort: "Le Colombier"}
+      - {nr: 2, name: "guillaume [courtes]", vn: Guillaume, nn: Courtés, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "ieanne de delpex", vn: Jeanne, nn: Delpech, rolle: mutter, g: w, ort: "Le Colombier", bemerkung: "Tochter des Antoine Delpech", varianten: [Delpex, Delpeh]}
+      - {nr: 4, name: "arnaud courtes", vn: Arnaud, nn: Courtés, rolle: pate, g: m}
+      - {nr: 5, name: "raimonde delpex", vn: Raymonde, nn: Delpech, rolle: patin, g: w, varianten: [Delpex, Delpeh]}
+      - {nr: 6, name: "iean lagarde", vn: Jean, nn: Lagarde, rolle: zeuge, g: m}
+      - {nr: 7, name: "fransois bede", vn: "François", nn: Bedé, rolle: zeuge, g: m}
+  - nr: 12
+    art: taufe
+    datum: 1730-08-10
+    ereignis: 1730-08-08
+    bild: [7, 5]
+    rand: "bapt"
+    titel: "Marguerite Fau"
+    original: |-
+      Le huishieme aust mille sept cents trante naquit marguerite
+      de iean fau fille a iean et a ianetoun de duranfort
+      maries feut baptisee le dix du meme mois par
+      moy sousigne dans leglise du columbie eut pour
+      parrin pierre delmas marrine marguerite de
+      guillou tegmoins antoine bede et arnaud delmas
+      Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      Le huihieme aust mille sept cents trante naquit marguerite
+      de iean fau fille a iean fau et a ianne de duranfort
+      maries et feut baptisee dans leglise du columbie le
+      dix du meme mois mar moy soussigne eut pour parrin
+      pierre delmas marrine marguerite de guillou de
+      la paroisse de puilaroque tegmoins. antoine bede
+      et arnaud delmas non signes pour ne sauoir
+      Tressens p<res>tre
+    uebersetzung: |-
+      Am 8. August 1730 wurde Marguerite Fau geboren, Tochter des Jean und der Jeanne Duranfort, Eheleute, und am 10. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Pierre Delmas. Patin: Marguerite Guillou [zweite Ausfertigung: aus der Pfarrei Puylaroque]. Zeugen: Antoine Bedé und Arnaud Delmas; sie können nicht unterschreiben. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "marguerite de iean fau", vn: Marguerite, nn: Fau, rolle: kind, g: w, ort: "Le Colombier"}
+      - {nr: 2, name: "iean [fau]", vn: Jean, nn: Fau, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "ianetoun de duranfort", vn: Jeanne, nn: Duranfort, rolle: mutter, g: w, ort: "Le Colombier", bemerkung: "Rufname „ianetoun“"}
+      - {nr: 4, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: pate, g: m}
+      - {nr: 5, name: "marguerite de guillou", vn: Marguerite, nn: Guillou, rolle: patin, g: w, ort: "Puylaroque"}
+      - {nr: 6, name: "antoine bede", vn: Antoine, nn: Bedé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 13
+    art: begraebnis
+    datum: 1730-09-17
+    ereignis: 1730-09-16
+    bild: [7, 5]
+    rand: "mort"
+    titel: "Françoise Perbosc, 80 Jahre"
+    original: |-
+      Le sesieme septembre mille sept cents trante
+      moureut fransoise de perbosc agee de quatreuints
+      ans apres auoir reseu tous les sacremans et feut
+      enterre le dix et sept du meme mois dans le simetiere
+      du columbie par monsieur martin pretre tegmoins
+      alexandre batut et henriy delmas Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      Le sesieme septembre mille sept cents trante moureut
+      fransoise de perbosc agee de quatre uints ans feut anterree
+      le dix et cept du meme mois dans le simetiere du columbie
+      par monsieur martin p<res>tre en presance de alexandre
+      batut et enric delmas Tressens p<res>tre et v<icai>re
+    uebersetzung: |-
+      Am 16. September 1730 starb Françoise Perbosc, achtzig Jahre alt, nachdem sie alle Sakramente empfangen hatte, und wurde am 17. auf dem Friedhof von Le Colombier durch Monsieur Martin, Priester, begraben. Zeugen: Alexandre Batut und Henry Delmas. Tressens, Priester [zweite Ausfertigung: und Vikar].
+    personen:
+      - {nr: 1, name: "fransoise de perbosc", vn: "Françoise", nn: Perbosc, rolle: verstorben, g: w, ort: "Le Colombier", alter: 80}
+      - {nr: 2, name: "alexandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m}
+      - {nr: 3, name: "henriy delmas", vn: Henry, nn: Delmas, rolle: zeuge, g: m, bemerkung: "in der zweiten Ausfertigung „enric“"}
+      - {nr: 4, name: "monsieur martin pretre", nn: Martin, rolle: priester, g: m, beruf: "prêtre (Priester)"}
+  - nr: 14
+    art: begraebnis
+    datum: 1730-09-30
+    ereignis: 1730-09-29
+    bild: [7, 5]
+    rand: "mort"
+    titel: "Marie Catusse, Frau des Pierre Dejean"
+    original: |-
+      marie de catusse fame a piere deian du masage
+      de mauri moureut le uint et neuf septembre
+      mill. sept cents trante apres auoir reseu tous les
+      sacremans feut enterre par moy soussigne le
+      trante du meme mois dans le simetiere du columbie
+      age de soisante ans; tegmoins robert rigual
+      et pierre delmas Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      marie de catusse fame a pierre deiean du masage
+      de mauris moureut apres auoir reseu tous les sacremen<s>
+      agee de soisante ans le uint et neuf septembre mille
+      sept cents trante et feut enterree le trante du meme
+      mois dans le simetiere du columbie par moy p<res>tre
+      et v<icai>re du columbie tegmoins robert rigal pierre delmas
+      Tressens p<res>tre v<icaire>
+    uebersetzung: |-
+      Marie Catusse, Frau des Pierre Dejean aus dem Weiler Mauris, starb am 29. September 1730, nachdem sie alle Sakramente empfangen hatte, sechzig Jahre alt, und wurde am 30. durch mich, den Unterzeichneten [zweite Ausfertigung: Priester und Vikar von Le Colombier], auf dem Friedhof von Le Colombier begraben. Zeugen: Robert Rigal und Pierre Delmas. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "marie de catusse", vn: Marie, nn: Catusse, rolle: verstorben, g: w, ort: "Mauris (Le Colombier)", alter: 60}
+      - {nr: 2, name: "piere deian", vn: Pierre, nn: Dejean, rolle: ehemann, g: m, ort: "Mauris (Le Colombier)", varianten: [Deiean, Deian]}
+      - {nr: 3, name: "robert rigual", vn: Robert, nn: Rigal, rolle: zeuge, g: m, varianten: [Rigual]}
+      - {nr: 4, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: zeuge, g: m}
+  - nr: 15
+    art: taufe
+    datum: 1730-10-15
+    ereignis: 1730-10-11
+    bild: [7, 5]
+    rand: "bapt"
+    titel: "Antoine Serni; der Pate heißt „Papistou“"
+    original: |-
+      Le ounsieme octobre mille sept cents trante naquit
+      antoine serni fils a fransois et a caterine dandrieu maries
+      feut baptise le quinse du meme mois par moy sousigne
+      dans leglise du columbie eut pour parrin antoine andrieu
+      papistou marrine ieanne de barte tegmoins arnaud
+      delmas pierre endrieu breu Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 5:]
+      Le ounzieme octobre mille sept cents trante naquit antoine
+      serni fils a fransois et a caterine dandrieu maries et
+      fut baptise le quinse du me<me> mois par moy soussigne
+      dans leglise du columbie parrin antoine andrieu
+      papistou marrine ieanne de barte tegmoins arnaud delmas
+      pierre andrieu breu Tressens v<icai>re
+    uebersetzung: |-
+      Am 11. Oktober 1730 wurde Antoine Serni geboren, Sohn des François und der Catherine Andrieu, Eheleute, und am 15. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Antoine Andrieu [genannt] Papistou. Patin: Jeanne Barthe. Zeugen: Arnaud Delmas und Pierre Andrieu [genannt] Breu. Tressens, Priester.
+    anmerkungen:
+      - "„Papistou“ heißt auf Okzitanisch wohl „kleiner Papist“. Solch ein Spitzname ergibt nur Sinn, wo Katholiken nicht selbstverständlich waren. Das ist eine Deutung, der Eintrag erklärt den Namen nicht."
+    personen:
+      - {nr: 1, name: "antoine serni", vn: Antoine, nn: Serni, rolle: kind, g: m, ort: "Le Colombier"}
+      - {nr: 2, name: "fransois [serni]", vn: "François", nn: Serni, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "caterine dandrieu", vn: Catherine, nn: Andrieu, rolle: mutter, g: w, ort: "Le Colombier"}
+      - {nr: 4, name: "antoine andrieu papistou", vn: Antoine, nn: Andrieu, rolle: pate, g: m, bemerkung: "Beiname „papistou“"}
+      - {nr: 5, name: "ieanne de barte", vn: Jeanne, nn: Barthe, rolle: patin, g: w}
+      - {nr: 6, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m}
+      - {nr: 7, name: "pierre endrieu breu", vn: Pierre, nn: Andrieu, rolle: zeuge, g: m, bemerkung: "Beiname „breu“", varianten: [Endrieu]}
+  - nr: 16
+    art: begraebnis
+    datum: 1730-11-26
+    ereignis: 1730-11-25
+    bild: [7, 8, 6]
+    rand: "mort"
+    titel: "Antoinette Lytar aus Le Pouget"
+    original: |-
+      Le vint et cinquieme nouembre mill sept cents trante
+      moureut toinete de lytar [?] fame a louis marieu
+      du masage du pouiet paroisse de montels agee
+      de cinquante ans apres auoir reseu tous les
+      || sacremans feut enterree le uint et six du meme
+      mois par moy sousigne dans le simetiere du
+      columbie tegmoins iean bosc et pierre lytar non
+      signes Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 6:]
+      Le uint et singuieme nouembre mille sept cents
+      trante mourut toinete de etiene lytar famme
+      a louis marrieu du masage du pouget paroisse
+      de montels agee de cinquante ans ou enuiroun
+      apres auoir reseu tous les sacremans et feut
+      enterree le uint et six du meme mois dans
+      le simetiere du columbie en presanse de
+      iean bosc et pierre lytar non signes pour
+      ne sauoir Tressens p<res>tre et v<icai>re
+    uebersetzung: |-
+      Am 25. November 1730 starb Antoinette Lytar [?] [zweite Ausfertigung: Tochter des Etienne], Frau des Louis Marrieu, aus dem Weiler Le Pouget, Pfarrei Monteils, ungefähr fünfzig Jahre alt, nachdem sie alle Sakramente empfangen hatte, und wurde am 26. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Zeugen: Jean Bosc und Pierre Lytar; sie können nicht unterschreiben. Tressens, Priester.
+    anmerkungen:
+      - "Eine Frau aus der Pfarrei Monteils wird in Le Colombier begraben, im Januar noch eine aus demselben Weiler (LC1730-22). Einen Grund nennt der Eintrag nicht."
+    personen:
+      - {nr: 1, name: "toinete de lytar", vn: Antoinette, nn: Lytar, rolle: verstorben, g: w, ort: "Le Pouget (Monteils)", alter: 50, lesung: unsicher}
+      - {nr: 2, name: "louis marieu", vn: Louis, nn: Marrieu, rolle: ehemann, g: m, ort: "Le Pouget (Monteils)", varianten: [Marieu]}
+      - {nr: 3, name: "etiene lytar", vn: Etienne, nn: Lytar, rolle: vater, g: m, lesung: unsicher, bemerkung: "nur in der zweiten Ausfertigung"}
+      - {nr: 4, name: "iean bosc", vn: Jean, nn: Bosc, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "pierre lytar", vn: Pierre, nn: Lytar, rolle: zeuge, g: m, unterschrift: nein, lesung: unsicher}
+  - nr: 17
+    art: taufe
+    datum: 1730-11-28
+    ereignis: 1730-11-27
+    bild: [8, 6]
+    rand: "bapt"
+    titel: "Jean Durou"
+    original: |-
+      Le vint et sept nouembre mille sept cents trante naquit
+      iean durou fils a antoine et a marguerite marsiel marie<s>
+      feut baptise dans leglise du columbie par moy soussigne
+      le uint et huitieme du meme mois eut pour parrin iean
+      durou pour marrine fransoise de caualie tegmoins
+      guillaume delpon et pierre rascoussie non signes Tressens
+      p<res>tre
+      [Zweite Ausfertigung, Bild 6:]
+      Le uint et sept nouembre mille sept cents trante naquit
+      iean duru fils a antoine et a marguerite marsiel marie<s>
+      feut baptise dans leglise du columbie par moy sous signe
+      le uint et huithieme du meme mois eut pour parrin
+      iean duru pour marrine fransoise de caualie tegmoins
+      guillaume delpon et pierre rascousie non signes pour
+      ne sauoir Tressens p<res>tre et v<icai>re
+    uebersetzung: |-
+      Am 27. November 1730 wurde Jean Durou geboren, Sohn des Antoine und der Marguerite Marciel, Eheleute, und am 28. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Jean Durou. Patin: Françoise Cavalié. Zeugen: Guillaume Delpon und Pierre Rascoussié; sie können nicht unterschreiben. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "iean durou", vn: Jean, nn: Durou, rolle: kind, g: m, ort: "Le Colombier", varianten: [Duru]}
+      - {nr: 2, name: "antoine [durou]", vn: Antoine, nn: Durou, rolle: vater, g: m, ort: "Le Colombier", varianten: [Duru]}
+      - {nr: 3, name: "marguerite marsiel", vn: Marguerite, nn: Marciel, rolle: mutter, g: w, ort: "Le Colombier", varianten: [Marsiel]}
+      - {nr: 4, name: "iean durou", vn: Jean, nn: Durou, rolle: pate, g: m, varianten: [Duru]}
+      - {nr: 5, name: "fransoise de caualie", vn: "Françoise", nn: "Cavalié", rolle: patin, g: w}
+      - {nr: 6, name: "guillaume delpon", vn: Guillaume, nn: Delpon, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "pierre rascoussie", vn: Pierre, nn: Rascoussié, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 18
+    art: begraebnis
+    datum: 1730-12-10
+    ereignis: 1730-12-09
+    bild: [8, 6]
+    rand: "mort"
+    titel: "Guillaume Saiset, genannt Courbau"
+    original: |-
+      Le neufhieme decembre mille sept cents trante moureut
+      guillaume saiset dit courbau age de soisante et sinc ans
+      apres auoir reseu tous les sacremans et feut enterr<e>
+      par moy sous signe le dix du meme mois dans le
+      simetiere du columbie tegmoins arnaud delmas et
+      pierre delmas Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 6:]
+      Le neufhieme decembre mille sept cents trante mourut
+      guillaume saiset dit courbau age de {…} <soisante> et
+      sinq ans ou enuiron apres auoir reseu tous les
+      sacremans et feut enterre le dix du meme mois
+      par moy sousigne dans {leglise} <le simetiere> du columbie tegmoin<s>
+      arnaud delmas et pierre delmas non signes Tressens
+      p<res>tre
+    uebersetzung: |-
+      Am 9. Dezember 1730 starb Guillaume Saiset, genannt Courbau, ungefähr 65 Jahre alt, nachdem er alle Sakramente empfangen hatte, und wurde am 10. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Zeugen: Arnaud Delmas und Pierre Delmas; sie haben nicht unterschrieben. Tressens, Priester.
+    anmerkungen:
+      - "In der zweiten Ausfertigung ist das Alter überschrieben, und „in der Kirche“ ist zu „auf dem Friedhof“ berichtigt."
+    personen:
+      - {nr: 1, name: "guillaume saiset dit courbau", vn: Guillaume, nn: Saiset, rolle: verstorben, g: m, ort: "Le Colombier", alter: 65, bemerkung: "Beiname „courbau“"}
+      - {nr: 2, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 19
+    art: taufe
+    datum: 1730-12-17
+    ereignis: 1730-12-14
+    bild: [8, 6]
+    rand: "bapt"
+    titel: "Pierre Delmas"
+    original: |-
+      Le quatorzieme de decembre mille sept cents trante naq<uit>
+      pierre delmas fils a pierre et a marguerite de
+      petit maries feut baptise par moy soussigne dans
+      leglise du columbie le dix et septhieme du meme mois
+      eut pour parrin pierre delmas et marrine marie
+      de petit tegmoins arnaud delmas alexandre
+      batut Tressens p<res>tre.
+      [Zweite Ausfertigung, Bild 6:]
+      Le quatorsieme du mois de decembre mille sept cents
+      trante naquit pierre delmas fils a autre pierre
+      et a marguerite de petit maries feut baptisse par moy
+      soussigne dans leglise du columbie le dix et septhieme
+      du meme mois eut pour parrin pierre delmas et
+      marrine marie de petit tegmoins arnaud delmas
+      et alexandre batut non signes Tressens p<res>tre
+    uebersetzung: |-
+      Am 14. Dezember 1730 wurde Pierre Delmas geboren, Sohn eines anderen Pierre und der Marguerite Petit, Eheleute, und am 17. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Pierre Delmas. Patin: Marie Petit. Zeugen: Arnaud Delmas und Alexandre Batut; sie haben nicht unterschrieben. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: kind, g: m, ort: "Le Colombier"}
+      - {nr: 2, name: "pierre [delmas]", vn: Pierre, nn: Delmas, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "marguerite de petit", vn: Marguerite, nn: Petit, rolle: mutter, g: w, ort: "Le Colombier"}
+      - {nr: 4, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: pate, g: m}
+      - {nr: 5, name: "marie de petit", vn: Marie, nn: Petit, rolle: patin, g: w}
+      - {nr: 6, name: "arnaud delmas", vn: Arnaud, nn: Delmas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "alexandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 20
+    art: begraebnis
+    datum: 1730-12-22
+    ereignis: 1730-12-21
+    bild: [8, 6]
+    rand: "mort"
+    titel: "Marguerite Delpech, 24 Jahre"
+    original: |-
+      Le vint et unhieme decembre mille sept cents trante
+      moureut marguerite de delpex agee de uint et quatre
+      ans apres auoir reseu tous les sacremans et feut
+      enterre par moy sousigne le uint et deux du meme
+      mois dans le simetiere du columbie tegmoins fransoi<s>
+      baudou et iean delpex Tressens p<res>tre.
+      [Zweite Ausfertigung, Bild 6:]
+      Le uint et unieme decembre mille sept cents trante moure<ut>
+      marguerite de delpex agee de uint et quatre ans apre<s>
+      auoir reseu tous les sacremans et feut anterre par
+      moy soussigne dans le simetiere du columbie le
+      uint et deux du meme mois presants fransois baudou
+      et iean delpex. Tressens p<res>tre
+    uebersetzung: |-
+      Am 21. Dezember 1730 starb Marguerite Delpech, 24 Jahre alt, nachdem sie alle Sakramente empfangen hatte, und wurde am 22. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Zeugen: François Baudou und Jean Delpech. Tressens, Priester.
+    personen:
+      - {nr: 1, name: "marguerite de delpex", vn: Marguerite, nn: Delpech, rolle: verstorben, g: w, ort: "Le Colombier", alter: 24, varianten: [Delpex]}
+      - {nr: 2, name: "fransois baudou", vn: "François", nn: Baudou, rolle: zeuge, g: m}
+      - {nr: 3, name: "iean delpex", vn: Jean, nn: Delpech, rolle: zeuge, g: m, varianten: [Delpex]}
+  - nr: 21
+    art: taufe
+    datum: 1730-12-24
+    ereignis: 1730-12-23
+    bild: [8, 6]
+    rand: "bapt"
+    titel: "Marguerite Dumas"
+    original: |-
+      Le vint et trois decembre mille sept cents trante naqui<t>
+      marguerite dumas fille a pierre et a susanne de
+      secundat maries feut baptisee par moy soussigne
+      le uint et quatre du meme mois eut pour parrin
+      bartelemi dumas marrine marguerite eches
+      tegmoins iean andrieu alexandre batut.
+      Tressens p<res>tre
+      [Zweite Ausfertigung, Bild 6:]
+      Le uint et trois decembre mille sept cents trante naqui<t>
+      marguerite dumas fille a pierre dumas et a susann<e>
+      de secundat maries et feut baptisee par moy sousigne le
+      uint et quatre du meme mois dans leglise du colum<bie>
+      <parrin bartelemi dumas marrine marguerite eches>
+      tegmoins iean andrieu alexandre batut Tressens p<res>tre
+    uebersetzung: |-
+      Am 23. Dezember 1730 wurde Marguerite Dumas geboren, Tochter des Pierre und der Suzanne Secoundat, Eheleute, und am 24. durch mich, den Unterzeichneten, [zweite Ausfertigung: in der Kirche von Le Colombier] getauft. Pate: Barthélemy Dumas. Patin: Marguerite Eches [?]. Zeugen: Jean Andrieu und Alexandre Batut. Tressens, Priester.
+    anmerkungen:
+      - "Zehn Monate nach der Trauung vom 18. Februar. Dort heißt die Braut in beiden Ausfertigungen „anne“, hier in beiden „susanne“. Gemeint ist wohl dieselbe Frau: Nachname, Ehemann und der Pate Barthélemy Dumas stimmen."
+    personen:
+      - {nr: 1, name: "marguerite dumas", vn: Marguerite, nn: Dumas, rolle: kind, g: w, ort: "Le Colombier"}
+      - {nr: 2, name: "pierre [dumas]", vn: Pierre, nn: Dumas, rolle: vater, g: m, ort: "Le Colombier"}
+      - {nr: 3, name: "susanne de secundat", vn: Suzanne, nn: Secoundat, rolle: mutter, g: w, ort: "Le Colombier", varianten: [Secundat]}
+      - {nr: 4, name: "bartelemi dumas", vn: "Barthélemy", nn: Dumas, rolle: pate, g: m}
+      - {nr: 5, name: "marguerite eches", vn: Marguerite, nn: Eches, rolle: patin, g: w, lesung: unsicher}
+      - {nr: 6, name: "iean andrieu", vn: Jean, nn: Andrieu, rolle: zeuge, g: m}
+      - {nr: 7, name: "alexandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m}
+  - nr: 22
+    art: begraebnis
+    datum: 1731-01-04
+    ereignis: 1731-01-03
+    bild: [9]
+    rand: "mort jeanne maffre"
+    titel: "Jeanne Bedé, Tochter des Maffre, 90 Jahre"
+    original: |-
+      Le troisieme ianuier mille sept cents trante un moureut
+      ieanne de maffre bede du masage du pouiet paroisse de
+      montels agee de quatra uins dix ans appres auoir reseu
+      les sacremans et feut enterree le catrieme du meme mois
+      dans le simetiere du columbie par moy sous signe
+      tegmoins raimound uaissiere et alexandre batut
+      Tressens v<icai>re
+    uebersetzung: |-
+      Am 3. Januar 1731 starb Jeanne, [Tochter] des Maffre Bedé, aus dem Weiler Le Pouget, Pfarrei Monteils, neunzig Jahre alt, nachdem sie die Sakramente empfangen hatte, und wurde am 4. auf dem Friedhof von Le Colombier durch mich, den Unterzeichneten, begraben. Zeugen: Raymond Vaissière und Alexandre Batut. Tressens, Vikar.
+    anmerkungen:
+      - "„ieanne de maffre bede“ kann „Jeanne, Tochter des Maffre Bedé“ heißen oder „Jeanne Maffre, Frau Bedé“. Am Rand steht nur „jeanne maffre“."
+    personen:
+      - {nr: 1, name: "ieanne de maffre bede", vn: Jeanne, nn: Bedé, rolle: verstorben, g: w, ort: "Le Pouget (Monteils)", alter: 90, varianten: [Maffre], bemerkung: "oder Jeanne Maffre, verheiratete Bedé"}
+      - {nr: 2, name: "raimound uaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m}
+      - {nr: 3, name: "alexandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m}
+  - nr: 23
+    art: begraebnis
+    datum: 1731-01-10
+    ereignis: 1731-01-09
+    bild: [9]
+    rand: "mort francois perbosc"
+    titel: "François Perbosc, 80 Jahre"
+    original: |-
+      Le neufhieme ianuier mil sept cents trante un moureut
+      fransois perbosc de cette paroisse age de quatre uints ans
+      et feut enterre par moy soussigne le dix du meme mois dans
+      le simetiere du columbie tegmoins etiene ramounichou
+      et louis bru Tressens v<icai>re.
+    uebersetzung: |-
+      Am 9. Januar 1731 starb François Perbosc aus hiesiger Pfarrei, achtzig Jahre alt, und wurde am 10. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Zeugen: Etienne Ramounichou und Louis Bru. Tressens, Vikar.
+    anmerkungen:
+      - "Im September 1730 starb Françoise Perbosc, ebenfalls mit achtzig Jahren (LC1730-13). Ob die beiden verwandt waren, steht nicht da."
+      - "Kein Wort von Sakramenten."
+    personen:
+      - {nr: 1, name: "fransois perbosc", vn: "François", nn: Perbosc, rolle: verstorben, g: m, ort: "Le Colombier", alter: 80}
+      - {nr: 2, name: "etiene ramounichou", vn: Etienne, nn: Ramounichou, rolle: zeuge, g: m, bemerkung: "vielleicht ein Beiname"}
+      - {nr: 3, name: "louis bru", vn: Louis, nn: Bru, rolle: zeuge, g: m}
+  - nr: 24
+    art: begraebnis
+    datum: 1731-01-29
+    ereignis: 1731-01-28
+    bild: [9]
+    rand: "mort jeanne dasan"
+    titel: "Jeanne Dasan aus Lavaurette, 90 Jahre"
+    original: |-
+      Le vint et huit ianuier mil sept cens trante un moureut ieanne
+      de dasan de la paroisse de la uaurete agee de quatreuins dix
+      ans appres auoir reseu tous les sacremans et feut enterre
+      par moy soussigne dans le simetiere du columbie le
+      uint et neuf du meme mois tegmoins pierre delmas
+      et alecxandre batut Tressens v<icai>re
+    uebersetzung: |-
+      Am 28. Januar 1731 starb Jeanne Dasan aus der Pfarrei Lavaurette, neunzig Jahre alt, nachdem sie alle Sakramente empfangen hatte, und wurde am 29. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Zeugen: Pierre Delmas und Alexandre Batut. Tressens, Vikar.
+    personen:
+      - {nr: 1, name: "ieanne de dasan", vn: Jeanne, nn: Dasan, rolle: verstorben, g: w, ort: "Lavaurette", alter: 90}
+      - {nr: 2, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: zeuge, g: m}
+      - {nr: 3, name: "alecxandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m}
+  - nr: 25
+    art: taufe
+    datum: 1731-01-30
+    ereignis: 1731-01-28
+    bild: [9]
+    rand: "bapt jeanne besse"
+    titel: "Jeanne Basse"
+    original: |-
+      Le uint et huit ianuier mil sept cens trante un naquit ieanne
+      basse fille a fransois et a ieanne de pierre massip maries
+      fut baptisee par moy sousigne le trantieme du meme
+      mois dans leglise du columbie parrin iean massip
+      marrine marie de pierre endrieu presans iean
+      massip et alexandre batut Tressens v<icai>re
+    uebersetzung: |-
+      Am 28. Januar 1731 wurde Jeanne Basse [am Rand: Besse] geboren, Tochter des François und der Jeanne, [Tochter] des Pierre Massip, Eheleute, und am 30. durch mich, den Unterzeichneten, in der Kirche von Le Colombier getauft. Pate: Jean Massip. Patin: Marie, [Tochter] des Pierre Andrieu. Anwesend: Jean Massip und Alexandre Batut. Tressens, Vikar.
+    personen:
+      - {nr: 1, name: "ieanne basse", vn: Jeanne, nn: Basse, rolle: kind, g: w, ort: "Le Colombier", varianten: [Besse]}
+      - {nr: 2, name: "fransois [basse]", vn: "François", nn: Basse, rolle: vater, g: m, ort: "Le Colombier", varianten: [Besse]}
+      - {nr: 3, name: "ieanne de pierre massip", vn: Jeanne, nn: Massip, rolle: mutter, g: w, ort: "Le Colombier", bemerkung: "Tochter des Pierre Massip"}
+      - {nr: 4, name: "iean massip", vn: Jean, nn: Massip, rolle: pate, g: m}
+      - {nr: 5, name: "marie de pierre endrieu", vn: Marie, nn: Andrieu, rolle: patin, g: w, bemerkung: "Tochter des Pierre Andrieu", varianten: [Endrieu]}
+      - {nr: 6, name: "iean massip", vn: Jean, nn: Massip, rolle: zeuge, g: m}
+      - {nr: 7, name: "alexandre batut", vn: Alexandre, nn: Batut, rolle: zeuge, g: m}
+  - nr: 26
+    art: begraebnis
+    datum: 1731-02-27
+    ereignis: 1731-02-26
+    bild: [9]
+    rand: "mort pierre miquel"
+    titel: "Pierre Miquel, Halbpächter des Monsieur de Lolmie"
+    original: |-
+      Le vint et six feurier mil sept cens trante un moureut
+      pierre miquel metaier du monsieur de lolmie age cinquante
+      et sinq ans apres auoir reseu tous les sacremans et feut
+      enterre le uint et sept du meme mois par moy soussigne
+      dans le simetiere du columbier presants raimound
+      uaissiere pierre delmas Tressens v<icai>re
+    uebersetzung: |-
+      Am 26. Februar 1731 starb Pierre Miquel, Halbpächter des Monsieur de Lolmie, 55 Jahre alt, nachdem er alle Sakramente empfangen hatte, und wurde am 27. durch mich, den Unterzeichneten, auf dem Friedhof von Le Colombier begraben. Anwesend: Raymond Vaissière und Pierre Delmas. Tressens, Vikar.
+    anmerkungen:
+      - "Letzter Eintrag auf dem letzten vorliegenden Bild."
+    personen:
+      - {nr: 1, name: "pierre miquel", vn: Pierre, nn: Miquel, rolle: verstorben, g: m, beruf: "métayer (Halbpächter)", ort: "Le Colombier", alter: 55}
+      - {nr: 2, name: "monsieur de lolmie", nn: "de Lolmie", rolle: erwaehnt, g: m, stand: "Monsieur", ort: "Le Colombier", lebt: ja, bemerkung: "Besitzer eines Pachthofs"}
+      - {nr: 3, name: "raimound uaissiere", vn: Raymond, nn: Vaissière, rolle: zeuge, g: m}
+      - {nr: 4, name: "pierre delmas", vn: Pierre, nn: Delmas, rolle: zeuge, g: m}
+    beziehungen:
+      - {von: 1, art: "Halbpächter", zu: 2}

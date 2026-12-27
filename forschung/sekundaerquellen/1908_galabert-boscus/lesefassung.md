@@ -158,6 +158,14 @@
 
 *Bild 34: seite-197.png, Herkunft: Buchseite 197 (PDF-Seite 225), Gallica/BnF*
 
+![Seite 35](seite-132.png)
+
+*Bild 35: seite-132.png, Herkunft: Buchseite 132 (PDF-Seite 160), Gallica/BnF*
+
+![Seite 36](seite-206.png)
+
+*Bild 36: seite-206.png, Herkunft: Buchseite 206 (PDF-Seite 234), Gallica/BnF*
+
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
@@ -939,3 +947,31 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 |---|---|---|---|---|
 | S1908-31.1 | le régent Ségur | erwähnt | régent (Schulmeister); Caussade | Jean Ségur, Schulmeister von Caussade |
 | S1908-31.2 | le sieur Gourlat | erwähnt | régent (Schulmeister); Sieur; Caussade |  |
+
+
+## S1908-32 · Nachricht · Die Herren von Le Colombier: Rouzet und de Lolmie (S. 132, 206)
+
+**Eintrag:** 22.3.1717 · **Bild:** 35, 36
+
+**Original**
+
+> [S. 132:] Il semble cependant que la famille passa plus tard à la Réforme, car le 1er mars 1613 Lucrèce de Cahuzac de Saint-Michel, dame de Colombier, voulut être enterrée à la forme de la R. P. R., laissant ses biens à ses enfants Françoise, Jacquette et Gédéon de Rouzet.
+>
+> [S. 206, Fußnote:] Le 22 mars 1717 testèrent de même M. de Lolmic [sic], seigneur de Lapenche, et dame Françoise du Rouget [sic], du Colombier, son épouse.
+
+**Übersetzung**
+
+> [S. 132:] Es scheint jedoch, dass die Familie [Rouzet] später zur Reformation überging, denn am 1. März 1613 wollte Lucrèce de Cahuzac de Saint-Michel, Dame von Le Colombier, nach der Form der „vorgeblich reformierten Religion“ begraben werden. Sie hinterließ ihren Besitz ihren Kindern Françoise, Jacquette und Gédéon de Rouzet.
+>
+> [S. 206, Fußnote:] Am 22. März 1717 machten ebenso M. de Lolmie, Herr von Lapenche, und Dame Françoise de Rouzet aus Le Colombier, seine Ehefrau, ihr Testament.
+
+**Anmerkungen**
+
+- „Lolmic“ und „Rouget“ sind Druck- oder Lesefehler für Lolmie und Rouzet: Im Mai 1730 wird in Le Colombier Françoise de Rouzet begraben, Ehefrau des Henry de Lolmie (LC1730-10).
+- Die Françoise von 1613 kann nicht die Frau von 1717 sein, dazwischen liegen über hundert Jahre.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-32.1 | M. de Lolmic, seigneur de Lapenche | erwähnt | Seigneur de Lapenche (Grundherr); Le Colombier | Henry de Lolmie, Herr von Le Colombier |
+| S1908-32.2 | dame Françoise du Rouget, du Colombier | Ehefrau | Dame; Le Colombier | Françoise de Rouzet, verh. de Lolmie |
+| S1908-32.3 | Lucrèce de Cahuzac de Saint-Michel, dame de Colombier | erwähnt | Dame du Colombier (Grundherrin); Le Colombier; 1613, Protestantin |  |

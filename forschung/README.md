@@ -20,6 +20,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/04_realville-1729-1731.md](berichte/04_realville-1729-1731.md) | Réalville nach der Hochzeit der Eltern: Cabos, Larrieu, Trauzeugen, Alltag in Zahlen |
 | [berichte/05_caussade-1737.md](berichte/05_caussade-1737.md) | Caussade im halben Jahr vor Etiennes Geburt: Jeanne Cabos und der Advokat Teulières, Alltag in Zahlen |
 | [berichte/06_saint-sernin-1731-1736.md](berichte/06_saint-sernin-1731-1736.md) | Der Pachthof des Sieur Cabos 1734 und seine Nachbarn, der Arzt Palmié, der Advokat Teulières und die Valada; eine Hochzeit nach Abschwörung; Gouzes und Pastor Rochette |
+| [berichte/07_saint-sernin-1737-1755_le-colombier.md](berichte/07_saint-sernin-1737-1755_le-colombier.md) | Der Advokat Teulières persönlich in Saint-Sernin, die Lhospital in Gouzes, die Herren von Le Colombier; welcher Ancestry-Film was enthält |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |

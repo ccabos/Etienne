@@ -42,6 +42,8 @@ seite:
     - {datei: seite-294.png, herkunft: "Buchseite 294 (PDF-Seite 322), Gallica/BnF"}
     - {datei: seite-295.png, herkunft: "Buchseite 295 (PDF-Seite 323), Gallica/BnF"}
     - {datei: seite-197.png, herkunft: "Buchseite 197 (PDF-Seite 225), Gallica/BnF"}
+    - {datei: seite-132.png, herkunft: "Buchseite 132 (PDF-Seite 160), Gallica/BnF"}
+    - {datei: seite-206.png, herkunft: "Buchseite 206 (PDF-Seite 234), Gallica/BnF"}
   archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
   signatur: "ark:/12148/bpt6k378588t"
   link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
@@ -609,3 +611,23 @@ eintraege:
     personen:
       - {nr: 1, name: "le régent Ségur", nn: "Ségur", rolle: erwaehnt, g: m, beruf: "régent (Schulmeister)", ort: Caussade, lebt: ja}
       - {nr: 2, name: "le sieur Gourlat", nn: Gourlat, rolle: erwaehnt, g: m, beruf: "régent (Schulmeister)", stand: "Sieur", ort: Caussade, lebt: ja}
+  - nr: 32
+    art: nachricht
+    datum: 1717-03-22
+    bild: [35, 36]
+    titel: "Die Herren von Le Colombier: Rouzet und de Lolmie (S. 132, 206)"
+    original: |-
+      [S. 132:] Il semble cependant que la famille passa plus tard à la Réforme, car le 1er mars 1613 Lucrèce de Cahuzac de Saint-Michel, dame de Colombier, voulut être enterrée à la forme de la R. P. R., laissant ses biens à ses enfants Françoise, Jacquette et Gédéon de Rouzet.
+      [S. 206, Fußnote:] Le 22 mars 1717 testèrent de même M. de Lolmic [sic], seigneur de Lapenche, et dame Françoise du Rouget [sic], du Colombier, son épouse.
+    uebersetzung: |-
+      [S. 132:] Es scheint jedoch, dass die Familie [Rouzet] später zur Reformation überging, denn am 1. März 1613 wollte Lucrèce de Cahuzac de Saint-Michel, Dame von Le Colombier, nach der Form der „vorgeblich reformierten Religion“ begraben werden. Sie hinterließ ihren Besitz ihren Kindern Françoise, Jacquette und Gédéon de Rouzet.
+      [S. 206, Fußnote:] Am 22. März 1717 machten ebenso M. de Lolmie, Herr von Lapenche, und Dame Françoise de Rouzet aus Le Colombier, seine Ehefrau, ihr Testament.
+    anmerkungen:
+      - "„Lolmic“ und „Rouget“ sind Druck- oder Lesefehler für Lolmie und Rouzet: Im Mai 1730 wird in Le Colombier Françoise de Rouzet begraben, Ehefrau des Henry de Lolmie (LC1730-10)."
+      - "Die Françoise von 1613 kann nicht die Frau von 1717 sein, dazwischen liegen über hundert Jahre."
+    personen:
+      - {nr: 1, name: "M. de Lolmic, seigneur de Lapenche", nn: "de Lolmie", rolle: erwaehnt, g: m, stand: "Seigneur de Lapenche (Grundherr)", ort: "Le Colombier", lebt: ja}
+      - {nr: 2, name: "dame Françoise du Rouget, du Colombier", vn: "Françoise", nn: "de Rouzet", rolle: ehefrau, g: w, stand: "Dame", ort: "Le Colombier", lebt: ja}
+      - {nr: 3, name: "Lucrèce de Cahuzac de Saint-Michel, dame de Colombier", vn: Lucrèce, nn: "de Cahuzac", rolle: erwaehnt, g: w, stand: "Dame du Colombier (Grundherrin)", ort: "Le Colombier", bemerkung: "1613, Protestantin"}
+    beziehungen:
+      - {von: 2, art: Ehefrau, zu: 1}

@@ -1,0 +1,769 @@
+seite:
+  id: MS1737
+  titel: "Saint-Sernin de Montevols, 1737 und Anfang 1738"
+  ort: "Saint-Sernin de Montevols (bei Caussade)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1737
+  datierung: "Sicher: Die Köpfe der Hefte nennen 1737 und 1738."
+  sprache: Französisch
+  schreiber: "Gerlié der Jüngere, Pfarrer von Saint-Sernin; die Trauung Nr. 23 hat eine andere Hand geschrieben"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, Kernstellen zweimal geprüft"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 320"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 321"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 322"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 323"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 324"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 325"}
+  bemerkungen:
+    - "Schließt lückenlos an das Heft 1735/36 an (Bild 319). 1737 ist vollständig: 10 Taufen, 6 Begräbnisse, 2 Trauungen."
+    - "1738 reicht bis zur Taufe vom 24. Februar, die am Seitenende abbricht; die Fortsetzung folgt auf Bild 326 des Films."
+    - "Der junge Pfarrer schreibt mehr auf als sein Vorgänger: auch Kinderbegräbnisse, Zeugen bei der Taufe, wer unterschreiben kann und ob der Vater fehlte."
+    - "„Fils naturel“ heißt hier „leibliches Kind“, nicht „uneheliches Kind“: Die Eltern stehen jedes Mal als verheiratet da."
+    - "Der Name Cabos kommt nicht vor, auch nicht das Halbpächterpaar Olieu und Labro von 1734."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1737-01-01
+    datum_unsicher: true
+    bild: [1, 5]
+    titel: "Amtspersonen: Pfarrer Gerlié und Richter Liausu"
+    original: |-
+      veu pour servir de registre pour l'eglise
+      de s<ain>t sernin de montebouls de
+      nostre jur<idicti>on pour l'an mil sept cens
+      trente sept
+      Liausu juge royal de caussade
+      […]
+      ne varietur Liausu
+      [Kopf des Jahres 1738, Bild 5:]
+      veu et paraffé par nous juge royal de
+      caussade et commissaire pour servir de
+      registre a leglise de s<ain>t sernin de
+      montebouls pour lannée mil sept cens trente
+      huit Liausu juge et commissaire
+      premiere fueille
+      […]
+      ne varietur Liausu juge et commissaire
+    uebersetzung: |-
+      Gesehen, um der Kirche Saint-Sernin de Montevols in unserem Gerichtsbezirk als Register für das Jahr 1737 zu dienen. Liausu, königlicher Richter von Caussade. […] Damit nichts geändert werde. Liausu.
+      [Kopf des Jahres 1738:] Gesehen und mit Namenszug versehen durch uns, königlichen Richter von Caussade und Kommissar, um der Kirche Saint-Sernin de Montevols als Register für das Jahr 1738 zu dienen. Liausu, Richter und Kommissar. Erstes Blatt.
+    anmerkungen:
+      - "Der Richter schreibt „montebouls“, der Pfarrer „montevols“."
+    personen:
+      - {nr: 1, name: "Gerlié curé de St Sernin", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", unterschrift: ja}
+      - {nr: 2, name: "Liausu juge royal de caussade", nn: Liausu, rolle: beamter, g: m, beruf: "juge royal et commissaire (königlicher Richter von Caussade und Kommissar)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: taufe
+    datum: 1737-01-06
+    ereignis: 1737-01-05
+    bild: [1]
+    rand: "B."
+    titel: "Antoine Fargues"
+    original: |-
+      antoine fargues fils a antoine et a jeanne gleye mariés de la presente
+      parroisse est né le cinquieme <janvier>, baptisé le 6<e>me du dit mois <et an> parrain guillaume
+      bourriquet dit miramon, marraine antoinette fargues sa soeur, par moy
+      Gerlié curé du dit S<ain>t Sernin
+    uebersetzung: |-
+      Antoine Fargues, Sohn des Antoine und der Jeanne Gleye, Eheleute aus hiesiger Pfarrei, ist am 5. Januar [1737] geboren und am 6. getauft worden. Pate: Guillaume Bourriquet, genannt Miramon. Patin: Antoinette Fargues, seine Schwester. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "1755 heiratet hier Antoine Lafargue, Sohn eines verstorbenen Antoine und der Jeanne Gleye (MS1755-2)."
+    personen:
+      - {nr: 1, name: "antoine fargues", vn: Antoine, nn: Lafargue, rolle: kind, g: m, ort: "Saint-Sernin", varianten: [Fargues]}
+      - {nr: 2, name: "antoine [fargues]", vn: Antoine, nn: Lafargue, rolle: vater, g: m, ort: "Saint-Sernin", varianten: [Fargues]}
+      - {nr: 3, name: "jeanne gleye", vn: Jeanne, nn: Gleye, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "guillaume bourriquet dit miramon", vn: Guillaume, nn: Bourriquet, rolle: pate, g: m, bemerkung: "Beiname „miramon“", varianten: [Miramon]}
+      - {nr: 5, name: "antoinette fargues sa soeur", vn: Antoinette, nn: Lafargue, rolle: patin, g: w, varianten: [Fargues], bemerkung: "Schwester des Täuflings"}
+    beziehungen:
+      - {von: 5, art: Schwester, zu: 1}
+  - nr: 2
+    art: taufe
+    datum: 1737-01-08
+    ereignis: 1737-01-07
+    bild: [1]
+    rand: "B."
+    titel: "Jean Delpech"
+    original: |-
+      jean delpech fils a raymond, et a anne teulet {est ne le} maries de la presente
+      parroisse est ne le 7<e>me [?] janvier 1737 baptisé le 8.<e>me du memme mois, et an
+      parrain jean gynouliac, marraine marie delpech son epouse. par moy
+      Gerlié curé de S<ain>t Sernin
+    uebersetzung: |-
+      Jean Delpech, Sohn des Raymond und der Anne Teulet, Eheleute aus hiesiger Pfarrei, ist am 7. [?] Januar 1737 geboren und am 8. getauft worden. Pate: Jean Ginouilhac. Patin: Marie Delpech, seine Frau. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "Die Ziffer des Geburtstags ist überschrieben, wohl 5 zu 7."
+      - "1738 lebt ein Raymond Delpech auf dem Pachthof des Advokaten Teulières (MS1737-25)."
+    personen:
+      - {nr: 1, name: "jean delpech", vn: Jean, nn: Delpech, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "raymond [delpech]", vn: Raymond, nn: Delpech, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "anne teulet", vn: Anne, nn: Teulet, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jean gynouliac", vn: Jean, nn: Ginouilhac, rolle: pate, g: m, varianten: [Gynouliac]}
+      - {nr: 5, name: "marie delpech son epouse", vn: Marie, nn: Delpech, rolle: patin, g: w}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 4}
+  - nr: 3
+    art: heirat
+    datum: 1737-01-10
+    bild: [1]
+    rand: "M"
+    titel: "Jean Cauly aus Gouzes und Anne Grimal"
+    original: |-
+      le dixieme janvier mille sept cents trente sept jay epouse dans mon eglise de s<ain>t
+      sernin de montevols jean cauly fils de pierre, et de marguerite de falby habitans
+      du lieu de gouzes presente parroisse, et anne grimal fille de jean grimal brassier, et
+      de marguerite palis habitans du lieu de truc de la derruane parroisse de caussade,
+      touttes les formalités observées. presents pierre cauly, jean grimal, antoine bourrel,
+      jaques cayla, raymond delpech, jean attié et antoine durand fils en foy de quoy
+      Gerlié curé de S<ain>t Sernin
+    uebersetzung: |-
+      Am 10. Januar 1737 habe ich in meiner Kirche Saint-Sernin de Montevols Jean Cauly, Sohn des Pierre und der Marguerite Falby, wohnhaft in Gouzes, hiesige Pfarrei, und Anne Grimal, Tochter des Tagelöhners Jean Grimal und der Marguerite Palis, wohnhaft in Truc de la Derruane, Pfarrei Caussade, getraut, unter Beachtung aller Formen. Anwesend: Pierre Cauly, Jean Grimal, Antoine Bourrel, Jacques Cayla, Raymond Delpech, Jean Attié und Antoine Durand Sohn. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "„Le Truc“ heißt auch die Stelle bei Caussade, zu der Pastor Rochette in der Nacht seiner Verhaftung 1761 von Gouzes aus ging (S1908, S. 228). Ob derselbe Ort gemeint ist, sagt der Eintrag nicht."
+    personen:
+      - {nr: 1, name: "jean cauly", vn: Jean, nn: Cauly, rolle: braeutigam, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "anne grimal", vn: Anne, nn: Grimal, rolle: braut, g: w, ort: "Truc de la Derruane (Caussade)"}
+      - {nr: 3, name: "pierre [cauly]", vn: Pierre, nn: Cauly, rolle: vater_braeutigam, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "marguerite de falby", vn: Marguerite, nn: Falby, rolle: mutter_braeutigam, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 5, name: "jean grimal brassier", vn: Jean, nn: Grimal, rolle: vater_braut, g: m, beruf: "brassier (Tagelöhner)", ort: "Truc de la Derruane (Caussade)"}
+      - {nr: 6, name: "marguerite palis", vn: Marguerite, nn: Palis, rolle: mutter_braut, g: w, ort: "Truc de la Derruane (Caussade)"}
+      - {nr: 7, name: "pierre cauly", vn: Pierre, nn: Cauly, rolle: zeuge, g: m}
+      - {nr: 8, name: "jean grimal", vn: Jean, nn: Grimal, rolle: zeuge, g: m}
+      - {nr: 9, name: "antoine bourrel", vn: Antoine, nn: Bourrel, rolle: zeuge, g: m}
+      - {nr: 10, name: "jaques cayla", vn: Jacques, nn: Cayla, rolle: zeuge, g: m}
+      - {nr: 11, name: "raymond delpech", vn: Raymond, nn: Delpech, rolle: zeuge, g: m}
+      - {nr: 12, name: "jean attié", vn: Jean, nn: Attié, rolle: zeuge, g: m}
+      - {nr: 13, name: "antoine durand fils", vn: Antoine, nn: Durand, rolle: zeuge, g: m}
+  - nr: 4
+    art: heirat
+    datum: 1737-02-27
+    bild: [1]
+    rand: "M."
+    titel: "Jean Cavaillou und Isabeau Lombral"
+    original: |-
+      le vingt septieme fevrier mille septcens trente sept jay epousé dans mon eglise de s<ain>t
+      sernin de montevols jean cavaliou fils a feu pierre cavaliou brassier, et de jeanne
+      moulis habitant de ma parroisse, et isabeau lombrail fille de jean lombrail
+      travailleur et de catherine miquel, habitante du lieu de contines parroisse de
+      realville, touttes les formalités observées, presens jean lombrail pere de la fille,
+      arnaud miquel, jean peyret moulis, jean miramon qui nont pas signé pour ne
+      sçavoir. en foy de ce
+      Gerlié curé de S<ain>t Sernin
+    uebersetzung: |-
+      Am 27. Februar 1737 habe ich in meiner Kirche Saint-Sernin de Montevols Jean Cavaillou, Sohn des verstorbenen Tagelöhners Pierre Cavaillou und der Jeanne Moulis, wohnhaft in meiner Pfarrei, und Isabeau Lombral, Tochter des Arbeiters Jean Lombral und der Catherine Miquel, wohnhaft in Contines, Pfarrei Réalville, getraut, unter Beachtung aller Formen. Anwesend: Jean Lombral, Vater der Braut, Arnaud Miquel, Jean Peyret Moulis und Jean Miramon; sie haben nicht unterschrieben, weil sie es nicht können. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "Dasselbe Paar lässt 1755 einen Sohn Jean taufen (MS1755-3)."
+    personen:
+      - {nr: 1, name: "jean cavaliou", vn: Jean, nn: Cavaillou, rolle: braeutigam, g: m, ort: "Saint-Sernin", varianten: [Cavaliou]}
+      - {nr: 2, name: "isabeau lombrail", vn: Isabeau, nn: Lombral, rolle: braut, g: w, ort: "Contines (Réalville)", varianten: [Lombrail]}
+      - {nr: 3, name: "feu pierre cavaliou brassier", vn: Pierre, nn: Cavaillou, rolle: vater_braeutigam, g: m, beruf: "brassier (Tagelöhner)", lebt: nein, varianten: [Cavaliou]}
+      - {nr: 4, name: "jeanne moulis", vn: Jeanne, nn: Moulis, rolle: mutter_braeutigam, g: w}
+      - {nr: 5, name: "jean lombrail travailleur", vn: Jean, nn: Lombral, rolle: vater_braut, g: m, beruf: "travailleur (Arbeiter)", ort: "Contines (Réalville)", lebt: ja, unterschrift: nein, varianten: [Lombrail]}
+      - {nr: 6, name: "catherine miquel", vn: Catherine, nn: Miquel, rolle: mutter_braut, g: w, ort: "Contines (Réalville)"}
+      - {nr: 7, name: "arnaud miquel", vn: Arnaud, nn: Miquel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 8, name: "jean peyret moulis", vn: Jean, nn: Moulis, rolle: zeuge, g: m, unterschrift: nein, varianten: [Peyret], bemerkung: "„peyret“ ist wohl ein Rufname (kleiner Pierre)"}
+      - {nr: 9, name: "jean miramon", vn: Jean, nn: Miramon, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 5
+    art: taufe
+    datum: 1737-05-12
+    ereignis: 1737-05-11
+    bild: [2]
+    rand: "B. bap."
+    titel: "Bertrand Longagne aus Bourrut"
+    original: |-
+      Bertrand longagne fils naturel a arnaud longagne natif de la parroisse
+      de caussade, et de marie paumech de la parroisse de castanede, mariés, et
+      habitans de cette parroisse du lieu du bourrut est ne le onzieme may de
+      lannée mille septcens trente sept, a été baptisé le lendemain douzieme may
+      mille septcens trente sept parrain bertrand lafitte de {la} <cette> parroisse, marraine
+      Margueritte riviere epouse darnaud longagne de la parroisse de caussade, prese<ns>
+      pierre lafitte, pierre lafitte freres, guillaume miramon et raymond delpech
+      qui requis de signer avec le {temoin} parrain, et marraine ne lont fait pour
+      ne scavoir, et le pere a cause de son absence, en foy de ce
+      Gerlié curé de s<ain>t sernin
+    uebersetzung: |-
+      Bertrand Longagne, leiblicher Sohn des Arnaud Longagne, gebürtig aus der Pfarrei Caussade, und der Marie Paumech aus der Pfarrei Castanède, Eheleute, wohnhaft in hiesiger Pfarrei im Weiler Bourrut, ist am 11. Mai 1737 geboren und am 12. getauft worden. Pate: Bertrand Lafite aus hiesiger Pfarrei. Patin: Marguerite Rivière, Ehefrau des Arnaud Longagne aus der Pfarrei Caussade. Anwesend: Pierre Lafite und Pierre Lafite, Brüder, Guillaume Miramon und Raymond Delpech; sie haben auf Aufforderung nicht unterschrieben, ebenso Pate und Patin, weil sie es nicht können, und der Vater nicht, weil er abwesend war. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "Im Januar 1736 heiratet hier ein Arnaud Longagne aus Caussade die Marie Massip, Witwe des Pierre Lafite (MS1735-17). Der Weiler Bourrut und die Lafite als Zeugen passen dazu, der Nachname der Mutter nicht. „Paumech“ könnte ein Beiname sein; es können auch zwei Männer sein, denn die Patin ist mit einem weiteren Arnaud Longagne verheiratet."
+      - "Zwei Brüder Lafite heißen beide Pierre. So steht es schon 1732 (MS1731-15)."
+    personen:
+      - {nr: 1, name: "Bertrand longagne", vn: Bertrand, nn: Longagne, rolle: kind, g: m, ort: "Bourrut (Saint-Sernin)"}
+      - {nr: 2, name: "arnaud longagne", vn: Arnaud, nn: Longagne, rolle: vater, g: m, ort: "Bourrut (Saint-Sernin)", bemerkung: "aus Caussade gebürtig, bei der Taufe abwesend"}
+      - {nr: 3, name: "marie paumech", vn: Marie, nn: Paumech, rolle: mutter, g: w, ort: "Bourrut (Saint-Sernin)", bemerkung: "aus Castanède"}
+      - {nr: 4, name: "bertrand lafitte", vn: Bertrand, nn: Lafite, rolle: pate, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 5, name: "Margueritte riviere epouse darnaud longagne", vn: Marguerite, nn: Rivière, rolle: patin, g: w, ort: Caussade, unterschrift: nein}
+      - {nr: 6, name: "pierre lafitte", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "pierre lafitte", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Bruder des anderen Pierre Lafite"}
+      - {nr: 8, name: "guillaume miramon", vn: Guillaume, nn: Miramon, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 9, name: "raymond delpech", vn: Raymond, nn: Delpech, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 10, name: "arnaud longagne de la parroisse de caussade", vn: Arnaud, nn: Longagne, rolle: ehemann, g: m, ort: Caussade}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 10}
+      - {von: 6, art: Bruder, zu: 7}
+  - nr: 6
+    art: begraebnis
+    datum: 1737-06-07
+    ereignis: 1737-06-06
+    bild: [2]
+    rand: "M"
+    titel: "Anne Cambou aus Griesels, Réalville"
+    original: |-
+      anne cambou fille legitime de jean cambou {habitant de la} et de jeanne
+      bergeres <mariés> habitans de la parroisse de realville du lieu de griesels est morte
+      le sixieme du mois de {juin} juin, de lannée mille septcens trente sept
+      et ensevelie le lendemain dans le {parroisse de s<ain>t sernin} cimetiere de
+      la presente parroisse <assistée de ses pere et mere> par moy
+      Gerlié curé de S<ain>t Sernin de montevols
+    uebersetzung: |-
+      Anne Cambou, eheliche Tochter des Jean Cambou und der Jeanne Bergères, Eheleute, wohnhaft in der Pfarrei Réalville im Weiler Griesels, starb am 6. Juni 1737 und wurde am folgenden Tag im Beisein ihrer Eltern auf dem Friedhof hiesiger Pfarrei begraben. Durch mich, Gerlié, Pfarrer von Saint-Sernin de Montevols.
+    personen:
+      - {nr: 1, name: "anne cambou", vn: Anne, nn: Cambou, rolle: verstorben, g: w, ort: "Grezel (Réalville)"}
+      - {nr: 2, name: "jean cambou", vn: Jean, nn: Cambou, rolle: vater, g: m, ort: "Grezel (Réalville)", lebt: ja}
+      - {nr: 3, name: "jeanne bergeres", vn: Jeanne, nn: Burgères, rolle: mutter, g: w, ort: "Grezel (Réalville)", lebt: ja, varianten: [Bergères]}
+  - nr: 7
+    art: begraebnis
+    datum: 1737-06-06
+    ereignis: 1737-06-05
+    bild: [2]
+    rand: "M"
+    titel: "Jean Maynard, genannt Caudat, Sohn eines Zieglers"
+    original: |-
+      jean maynard dit caudat fils legitime de raymond maynard <tuilier> et de jeanne
+      blaux [?] maries habitans de la presente parroisse est mort le cinquieme
+      du mois {de juin} de juin de lannée mille septcens trente sept, a
+      été enseveli le lendemain dans le cimetiere de cette eglise {par moy}
+      assisté de ses pere et mere, par moy
+      Gerlié curé de s<ain>t sernin de montevols
+    uebersetzung: |-
+      Jean Maynard, genannt Caudat, ehelicher Sohn des Zieglers Raymond Maynard und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, starb am 5. Juni 1737 und wurde am folgenden Tag im Beisein seiner Eltern auf dem Friedhof dieser Kirche begraben. Durch mich, Gerlié, Pfarrer von Saint-Sernin de Montevols.
+    anmerkungen:
+      - "Der Nachname der Mutter ist überschrieben. 1732 und 1733 heißt sie „blau“, 1735 „blanc“ (MS1731-14, MS1732-11, MS1735-14)."
+      - "Den Beinamen trägt die Familie schon 1732 (MS1731-14)."
+    personen:
+      - {nr: 1, name: "jean maynard dit caudat", vn: Jean, nn: Maynard, rolle: verstorben, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „caudat“"}
+      - {nr: 2, name: "raymond maynard tuilier", vn: Raymond, nn: Maynard, rolle: vater, g: m, beruf: "tuilier (Ziegler)", ort: "Saint-Sernin", lebt: ja}
+      - {nr: 3, name: "jeanne blaux", vn: Jeanne, nn: Blau, lesung: unsicher, varianten: [Blaux, Blanc], rolle: mutter, g: w, ort: "Saint-Sernin", lebt: ja}
+  - nr: 8
+    art: taufe
+    datum: 1737-07-14
+    ereignis: 1737-07-07
+    bild: [2]
+    rand: "B"
+    titel: "Jean Besio aus Gouzes"
+    original: |-
+      jean besio fils naturel de pierre besio, et de françoise soulié
+      mariés du Masage de gouzes presente parroisse est ne le sept<ieme>
+      du mois de juillet, baptisé le quatorzieme du memme mois. parr<ain>
+      pierre ruans de cette parroisse, marraine marie delriu la
+      fille habitante du lieu de massal parroisse de caussade. prese<ns>
+      jean lafite, et jean verbier qui requis de signer ne lont {scav} fait p<our>
+      ne scavoir, en foy de ce
+      Gerlié curé de s<ain>t sernin
+    uebersetzung: |-
+      Jean Besio, leiblicher Sohn des Pierre Besio und der Françoise Soulié, Eheleute aus dem Weiler Gouzes, hiesige Pfarrei, ist am 7. Juli [1737] geboren und am 14. getauft worden. Pate: Pierre Ruamps aus hiesiger Pfarrei. Patin: Marie Delrieu die Tochter, wohnhaft in Massal, Pfarrei Caussade. Anwesend: Jean Lafite und Jean Verbier; sie haben auf Aufforderung nicht unterschrieben, weil sie es nicht können. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "Der Geburtstag steht am beschnittenen Rand: „sept[ieme]“. Zwischen Geburt und Taufe liegt eine Woche, das ist hier ungewöhnlich lang."
+    personen:
+      - {nr: 1, name: "jean besio", vn: Jean, nn: Besio, rolle: kind, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 2, name: "pierre besio", vn: Pierre, nn: Besio, rolle: vater, g: m, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 3, name: "françoise soulié", vn: "Françoise", nn: Soulié, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "pierre ruans", vn: Pierre, nn: Ruamps, rolle: pate, g: m, ort: "Saint-Sernin", varianten: [Ruans]}
+      - {nr: 5, name: "marie delriu la fille", vn: Marie, nn: Delrieu, rolle: patin, g: w, ort: "Massal (Caussade)", varianten: [Delriu]}
+      - {nr: 6, name: "jean lafite", vn: Jean, nn: Lafite, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "jean verbier", vn: Jean, nn: Berbié, rolle: zeuge, g: m, unterschrift: nein, varianten: [Verbier]}
+  - nr: 9
+    art: begraebnis
+    datum: 1737-07-17
+    ereignis: 1737-07-17
+    bild: [3]
+    rand: "M"
+    titel: "Jean Bec, 17 Jahre"
+    original: |-
+      jean bec fils a raymond bec et f<eu>e marie treilles habitans
+      de la parroisse de s<ain>t sernin de montevols est mort le dix septieme
+      {juillet} juillet de la presente année, a eté enseveli le memme jour <dans le cimetiere de la parroisse>
+      agé denviron dix sept ans et apres avoir receu tous les sacremens
+      en foy de quoy
+      Gerlié curé de s<ain>t sernin
+    uebersetzung: |-
+      Jean Bec, Sohn des Raymond Bec und der verstorbenen Marie Treilles, wohnhaft in der Pfarrei Saint-Sernin de Montevols, starb am 17. Juli [1737], ungefähr 17 Jahre alt, nachdem er alle Sakramente empfangen hatte, und wurde am selben Tag auf dem Friedhof der Pfarrei begraben. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    personen:
+      - {nr: 1, name: "jean bec", vn: Jean, nn: Bec, rolle: verstorben, g: m, ort: "Saint-Sernin", alter: 17}
+      - {nr: 2, name: "raymond bec", vn: Raymond, nn: Bec, rolle: vater, g: m, ort: "Saint-Sernin", lebt: ja}
+      - {nr: 3, name: "feue marie treilles", vn: Marie, nn: Treilles, rolle: mutter, g: w, ort: "Saint-Sernin", lebt: nein}
+  - nr: 10
+    art: taufe
+    datum: 1737-08-04
+    ereignis: 1737-08-02
+    bild: [3]
+    rand: "B."
+    titel: "Marguerite Soulié"
+    original: |-
+      Marguerite soulié fille de bernard soulié <de cette parroisse>, et de marie {Marie} Mestre de
+      la parroisse de realville Mariés et habitans de cette parroisse est née
+      le second du mois daoust de la presente année a eté baptisée le quatrieme
+      du memme mois. parrain jean Massip du lieu de mariu [?] parroisse de
+      realville. Marraine Marguerite {soulie} reynal veuve de jean soulié
+      habitante de cette parroisse. presens jean combettes, et jean cavaillou
+      qui nont signé avec le parrain, et marraine pour ne scavoir. le pere
+      etant absent. en foy de ce
+      Gerlié curé de s<ain>t sernin
+    uebersetzung: |-
+      Marguerite Soulié, Tochter des Bernard Soulié aus hiesiger Pfarrei und der Marie Mestre aus der Pfarrei Réalville, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 2. August [1737] geboren und am 4. getauft worden. Pate: Jean Massip aus Mariu [?], Pfarrei Réalville. Patin: Marguerite Raynal, Witwe des Jean Soulié, wohnhaft in hiesiger Pfarrei. Anwesend: Jean Combettes und Jean Cavaillou; sie haben nicht unterschrieben, ebenso Pate und Patin, weil sie es nicht können. Der Vater war abwesend. Dies bezeugt Gerlié, Pfarrer von Saint-Sernin.
+    personen:
+      - {nr: 1, name: "Marguerite soulié", vn: Marguerite, nn: Soulié, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "bernard soulié", vn: Bernard, nn: Soulié, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "bei der Taufe abwesend"}
+      - {nr: 3, name: "marie Mestre", vn: Marie, nn: Mestre, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "aus Réalville"}
+      - {nr: 4, name: "jean Massip", vn: Jean, nn: Massip, rolle: pate, g: m, ort: "Mariu [?] (Réalville)", unterschrift: nein}
+      - {nr: 5, name: "Marguerite reynal veuve de jean soulié", vn: Marguerite, nn: Raynal, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein, bemerkung: Witwe, varianten: [Reynal]}
+      - {nr: 6, name: "jean combettes", vn: Jean, nn: Combettes, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "jean cavaillou", vn: Jean, nn: Cavaillou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 8, name: "jean soulié", vn: Jean, nn: Soulié, rolle: ehemann, g: m, lebt: nein}
+    beziehungen:
+      - {von: 5, art: Witwe, zu: 8}
+  - nr: 11
+    art: begraebnis
+    datum: 1737-08-07
+    ereignis: 1737-08-07
+    bild: [3]
+    rand: "Mt"
+    titel: "Antoine Carbonnel, Kind des Paares von 1732"
+    original: |-
+      antoine carbounel fils a jean carbounel, et a catherine bec <mariés de cette parroisse> est decedé
+      le septieme aoust de la presente année, et a eté enseveli le memme
+      jour dans le cimetiere de la presente parroisse, par moy
+      Gerlié curé
+    uebersetzung: |-
+      Antoine Carbonnel, Sohn des Jean Carbonnel und der Catherine Bec, Eheleute aus hiesiger Pfarrei, verschied am 7. August [1737] und wurde am selben Tag auf dem Friedhof hiesiger Pfarrei begraben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Die Eltern mussten 1732 vor der Trauung öffentlich abschwören (MS1731-21). Ein Sohn Antoine wurde im Juli 1733 getauft (MS1732-9); er wäre jetzt vier Jahre alt."
+    personen:
+      - {nr: 1, name: "antoine carbounel", vn: Antoine, nn: Carbonnel, rolle: verstorben, g: m, ort: "Saint-Sernin", varianten: [Carbounel]}
+      - {nr: 2, name: "jean carbounel", vn: Jean, nn: Carbonnel, rolle: vater, g: m, ort: "Saint-Sernin", lebt: ja, varianten: [Carbounel]}
+      - {nr: 3, name: "catherine bec", vn: Catherine, nn: Bec, rolle: mutter, g: w, ort: "Saint-Sernin", lebt: ja}
+  - nr: 12
+    art: begraebnis
+    datum: 1737-08-11
+    ereignis: 1737-08-10
+    bild: [3]
+    rand: "Mt"
+    titel: "Jeanne Marie Laval aus Réalville, „nach altem Brauch“"
+    original: |-
+      jeanne marie laval fille de jean, et de marie bedé Mariés de la
+      parroisse de realville, et habitans est decedée le dixieme du mois
+      daoust {a} été ensevelie le lendemain dans le cimetiere de s<ain>t sernin
+      conformement a lencien usage. par moy
+      Gerlié curé
+    uebersetzung: |-
+      Jeanne Marie Laval, Tochter des Jean und der Marie Bedé, Eheleute aus der Pfarrei Réalville und dort wohnhaft, verschied am 10. August [1737] und wurde am folgenden Tag nach altem Brauch auf dem Friedhof von Saint-Sernin begraben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Einige Weiler der Pfarrei Réalville begruben ihre Toten also seit jeher in Saint-Sernin; Beispiele gibt es schon 1734 und 1735 (MS1732-18, MS1735-4). 1755 wird eine Frau aus Gamarre (Réalville) hier „im Grab ihrer Vorfahren“ beigesetzt (MS1755-1)."
+    personen:
+      - {nr: 1, name: "jeanne marie laval", vn: "Jeanne Marie", nn: Laval, rolle: verstorben, g: w, ort: "Réalville"}
+      - {nr: 2, name: "jean [laval]", vn: Jean, nn: Laval, rolle: vater, g: m, ort: "Réalville", lebt: ja}
+      - {nr: 3, name: "marie bedé", vn: Marie, nn: Bedé, rolle: mutter, g: w, ort: "Réalville", lebt: ja}
+  - nr: 13
+    art: taufe
+    datum: 1737-08-15
+    ereignis: 1737-08-12
+    bild: [3]
+    rand: "B."
+    titel: "Guillaume Cagnac, genannt Manjarel"
+    original: |-
+      guillaume caignac dit Manjarel fils de pierre <de cette parroisse>, et de caterine
+      gari de la parroisse de realville Mariés, et habitans de la presente
+      parroisse est né le douzieme du mois daoust a ete baptisé le quinze
+      du memme mois. parrain pierre ruans de cette parroisse, marraine
+      marie grimal de caussade epouse de pierre carbounel tisseran habitans
+      de cette parroisse. presens jean combettes, et jean savi qui requis de
+      signer avec le parrain, et marraine ne lont fait pour ne scavoir. le
+      pere absent par moy
+      Gerlié curé
+    uebersetzung: |-
+      Guillaume Cagnac, genannt Manjarel, Sohn des Pierre aus hiesiger Pfarrei und der Catherine Gary aus der Pfarrei Réalville, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 12. August [1737] geboren und am 15. getauft worden. Pate: Pierre Ruamps aus hiesiger Pfarrei. Patin: Marie Grimal aus Caussade, Ehefrau des Webers Pierre Carbonnel, wohnhaft in hiesiger Pfarrei. Anwesend: Jean Combettes und Jean Savi; sie haben auf Aufforderung nicht unterschrieben, ebenso Pate und Patin, weil sie es nicht können. Der Vater war abwesend. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Dieser Pate Pierre Ruamps kann nicht schreiben. Der Pierre Ruamps von 1735 und sein Vater können es (MS1735-2, MS1737-17). Es gab also wohl mindestens zwei Männer dieses Namens."
+    personen:
+      - {nr: 1, name: "guillaume caignac dit Manjarel", vn: Guillaume, nn: Cagnac, rolle: kind, g: m, ort: "Saint-Sernin", bemerkung: "Beiname der Familie „manjarel“", varianten: [Caignac]}
+      - {nr: 2, name: "pierre [caignac]", vn: Pierre, nn: Cagnac, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "bei der Taufe abwesend", varianten: [Caignac]}
+      - {nr: 3, name: "caterine gari", vn: Catherine, nn: Gary, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "aus Réalville", varianten: [Gari]}
+      - {nr: 4, name: "pierre ruans", vn: Pierre, nn: Ruamps, rolle: pate, g: m, ort: "Saint-Sernin", unterschrift: nein, varianten: [Ruans]}
+      - {nr: 5, name: "marie grimal epouse de pierre carbounel", vn: Marie, nn: Grimal, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "aus Caussade"}
+      - {nr: 6, name: "jean combettes", vn: Jean, nn: Combettes, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "jean savi", vn: Jean, nn: Savi, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 8, name: "pierre carbounel tisseran", vn: Pierre, nn: Carbonnel, rolle: ehemann, g: m, beruf: "tisserand (Weber)", ort: "Saint-Sernin", varianten: [Carbounel]}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 8}
+  - nr: 14
+    art: taufe
+    datum: 1737-09-11
+    ereignis: 1737-09-08
+    bild: [4]
+    rand: "B."
+    titel: "Jean Teulières, Sohn eines Zieglers; Zeuge ist der Advokat Teulières"
+    original: |-
+      jean teullieres fils a antoine teullieres tuillier natif de cette parroisse, et
+      habitant et a marie de condi de la parroisse de cairac {habitans} mariés, et
+      habitans de cette parroisse est né le huitieme septembre, baptisé le onzieme
+      du memme mois de la presente année, parrain jean verbier de cette parroisse
+      Marraine Marie tuillieres habitante aussi de cette parroisse. presens {jean}
+      Monsieur jean teullieres avocat, et jean teuillieres {son ayeul} <tuillier>. le parrain
+      et la marraine ne scachant signer. par moy
+      Gerlié curé de S<ain>t Sernin
+      Teulieres     jean teulieres
+    uebersetzung: |-
+      Jean Teulières, Sohn des Zieglers Antoine Teulières, gebürtig aus hiesiger Pfarrei und dort wohnhaft, und der Marie de Condi aus der Pfarrei Cayrac, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 8. September [1737] geboren und am 11. getauft worden. Pate: Jean Berbié aus hiesiger Pfarrei. Patin: Marie Teulières, ebenfalls wohnhaft in hiesiger Pfarrei. Anwesend: Monsieur Jean Teulières, Advokat, und Jean Teulières {sein Großvater}, Ziegler. Pate und Patin können nicht unterschreiben. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+      [Unterschriften:] Teulières [mit Schnörkel], Jean Teulières.
+    anmerkungen:
+      - "Der Advokat Jean Teulières aus Caussade ist hier selbst anwesend und unterschreibt. Er ist mit Jeanne Cabos verheiratet (C1737a-21). Neun Wochen zuvor, am 10. Juli, wurde Etienne Cabos in Caussade getauft."
+      - "Der Advokat steht „Monsieur“ und mit Schnörkel neben einem Ziegler gleichen Namens, der ungelenk mit vollem Namen unterschreibt. Pate wird er nicht. Ob die beiden Familien verwandt sind, steht nicht da."
+      - "„Son ayeul“ (sein Großvater) ist gestrichen und durch „tuillier“ (Ziegler) ersetzt."
+    personen:
+      - {nr: 1, name: "jean teullieres", vn: Jean, nn: Teulières, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "antoine teullieres tuillier", vn: Antoine, nn: Teulières, rolle: vater, g: m, beruf: "tuilier (Ziegler)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "marie de condi", vn: Marie, nn: Condi, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "aus Cayrac"}
+      - {nr: 4, name: "jean verbier", vn: Jean, nn: Berbié, rolle: pate, g: m, ort: "Saint-Sernin", unterschrift: nein, varianten: [Verbier]}
+      - {nr: 5, name: "Marie tuillieres", vn: Marie, nn: Teulières, rolle: patin, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 6, name: "Monsieur jean teullieres avocat", vn: Jean, nn: Teulières, rolle: zeuge, g: m, beruf: "avocat (Advokat)", stand: "Monsieur", unterschrift: ja, bemerkung: "unterschreibt „Teulieres“ mit Schnörkel"}
+      - {nr: 7, name: "jean teuillieres tuillier", vn: Jean, nn: Teulières, rolle: zeuge, g: m, beruf: "tuilier (Ziegler)", ort: "Saint-Sernin", unterschrift: ja, bemerkung: "zuerst als Großvater bezeichnet, dann gestrichen; unterschreibt „jean teulieres“"}
+  - nr: 15
+    art: taufe
+    datum: 1737-09-15
+    ereignis: 1737-09-14
+    bild: [4]
+    rand: "B."
+    titel: "Arnaud Dolet"
+    original: |-
+      arnaud doulet fils dantoine doulet et danne gardes maries et habitans
+      de cette parroisse est né le quatorzieme septembre mille septcents trente
+      sept, a eté baptisé le quinzieme du memme mois parrain arnaud longagne
+      habitant de cette parroisse, marraine guillelme miquel de la parroisse
+      de bioule presens jean carbounel, et pierre lafite qui ont dit ne
+      sçavoir signer, par moy
+      Gerlié curé de S<ain>t Sernin
+    uebersetzung: |-
+      Arnaud Dolet, Sohn des Antoine Dolet und der Anne Gardes, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 14. September 1737 geboren und am 15. getauft worden. Pate: Arnaud Longagne, wohnhaft in hiesiger Pfarrei. Patin: Guillaumette Miquel aus der Pfarrei Bioule. Anwesend: Jean Carbonnel und Pierre Lafite; sie sagten, sie könnten nicht unterschreiben. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    personen:
+      - {nr: 1, name: "arnaud doulet", vn: Arnaud, nn: Dolet, rolle: kind, g: m, ort: "Saint-Sernin", varianten: [Doulet]}
+      - {nr: 2, name: "antoine doulet", vn: Antoine, nn: Dolet, rolle: vater, g: m, ort: "Saint-Sernin", varianten: [Doulet]}
+      - {nr: 3, name: "anne gardes", vn: Anne, nn: Gardes, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "arnaud longagne", vn: Arnaud, nn: Longagne, rolle: pate, g: m, ort: "Saint-Sernin"}
+      - {nr: 5, name: "guillelme miquel", vn: Guillaumette, nn: Miquel, rolle: patin, g: w, ort: "Bioule"}
+      - {nr: 6, name: "jean carbounel", vn: Jean, nn: Carbonnel, rolle: zeuge, g: m, unterschrift: nein, varianten: [Carbounel]}
+      - {nr: 7, name: "pierre lafite", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 16
+    art: begraebnis
+    datum: 1737-09-15
+    ereignis: 1737-09-14
+    bild: [4]
+    rand: "Mt"
+    titel: "Pierre Lagarde, 60 Jahre, aus der Gegend von Lauzerte"
+    original: |-
+      pierre lagarde <agé denviron soixante ans> {de} Natif de la parroisse de s<ain>t urcisse jurisdiction
+      de lauzerte est decedé le quatorzieme du mois de septembre mille sept cents
+      trente sept, et a eté inhumé le lendemain dans le cimetiere de cette parroisse
+      apres avoir receu tous les sacremens. il etoit assisté de denis golse metayer
+      de M<onsieu>r seriés [?], et dantoine golse, par moy
+      Gerlié curé de s<ain>t sernin
+    uebersetzung: |-
+      Pierre Lagarde, ungefähr sechzig Jahre alt, gebürtig aus der Pfarrei Saint-Urcisse, Gerichtsbezirk Lauzerte, verschied am 14. September 1737 und wurde am folgenden Tag auf dem Friedhof hiesiger Pfarrei begraben, nachdem er alle Sakramente empfangen hatte. Dabei waren Denis Golse, Halbpächter des Monsieur Seriés [?], und Antoine Golse. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    personen:
+      - {nr: 1, name: "pierre lagarde", vn: Pierre, nn: Lagarde, rolle: verstorben, g: m, alter: 60, bemerkung: "aus Saint-Urcisse bei Lauzerte"}
+      - {nr: 2, name: "denis golse metayer", vn: Denis, nn: Golse, rolle: zeuge, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "Mr seriés", nn: "Sériès", rolle: erwaehnt, g: m, stand: "Monsieur", lebt: ja, lesung: unsicher, bemerkung: "Besitzer eines Pachthofs"}
+      - {nr: 4, name: "antoine golse", vn: Antoine, nn: Golse, rolle: zeuge, g: m}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 3}
+  - nr: 17
+    art: taufe
+    datum: 1737-09-26
+    ereignis: 1737-09-23
+    bild: [4]
+    rand: "B"
+    titel: "Pierre Ruamps aus Gouzes, jetzt ehelich"
+    original: |-
+      pierre ruans fils legitime de pierre ruans et de jeanne bedé Mariés, et habitans
+      de cette parroisse du lieu de gouzes est né {le} le vingt trois septembre de lan
+      mille septcents trente sept et baptisé {le baptisé} le vingt sixieme du memme mois et
+      année, parrain pierre ruans <fils faisant pour son pere> habitant de cette parroisse, marraine marthe
+      lalauze de la parroisse de sapiac faubourg et annexe de montauban. presens
+      jaques bac qui na sçu signer de memme que la marraine et pierre ruans pere
+      de lenfant {sous}signé avec moy avec le parrain. par moy
+      Gerlié curé
+    uebersetzung: |-
+      Pierre Ruamps, ehelicher Sohn des Pierre Ruamps und der Jeanne Bedé, Eheleute, wohnhaft in hiesiger Pfarrei im Weiler Gouzes, ist am 23. September 1737 geboren und am 26. getauft worden. Pate: Pierre Ruamps Sohn, der für seinen Vater eintritt, wohnhaft in hiesiger Pfarrei. Patin: Marthe Lalauze aus der Pfarrei Sapiac, Vorstadt und Filiale von Montauban. Anwesend: Jacques Bac, der nicht unterschreiben kann, ebenso wenig wie die Patin. Pierre Ruamps, der Vater des Kindes, hat mit mir und dem Paten unterschrieben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Im Januar 1735 hatte dasselbe Paar ein uneheliches Kind (MS1735-2). Jetzt sind die beiden verheiratet, und der Pfarrer schreibt ausdrücklich „fils legitime“. Die Trauung steht nicht in den vorliegenden Heften."
+      - "Der Text kündigt die Unterschriften des Vaters und des Paten an, auf dem Blatt sind sie nicht zu sehen."
+      - "Jeanne Bedé war 1734 Patin beim Kind der Halbpächter des Sieur Cabos (MS1732-21)."
+    personen:
+      - {nr: 1, name: "pierre ruans", vn: Pierre, nn: Ruamps, rolle: kind, g: m, ort: "Gouzes (Saint-Sernin)", varianten: [Ruans]}
+      - {nr: 2, name: "pierre ruans", vn: Pierre, nn: Ruamps, rolle: vater, g: m, ort: "Gouzes (Saint-Sernin)", varianten: [Ruans], bemerkung: "soll unterschrieben haben, die Unterschrift fehlt"}
+      - {nr: 3, name: "jeanne bedé", vn: Jeanne, nn: Bedé, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)"}
+      - {nr: 4, name: "pierre ruans son pere", vn: Pierre, nn: Ruamps, rolle: pate, g: m, varianten: [Ruans], bemerkung: "lässt sich durch seinen Sohn vertreten"}
+      - {nr: 5, name: "marthe lalauze", vn: Marthe, nn: Lalauze, rolle: patin, g: w, ort: "Sapiac (Montauban)", unterschrift: nein}
+      - {nr: 6, name: "pierre ruans fils", vn: Pierre, nn: Ruamps, rolle: pate_vertreter, g: m, ort: "Saint-Sernin", varianten: [Ruans]}
+      - {nr: 7, name: "jaques bac", vn: Jacques, nn: Bac, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 6, art: Sohn, zu: 4}
+      - {von: 6, art: "vertritt", zu: 4}
+  - nr: 18
+    art: taufe
+    datum: 1737-11-25
+    ereignis: 1737-11-24
+    bild: [4]
+    rand: "B"
+    titel: "Pierre Lafite"
+    original: |-
+      pierre fils naturel de pierre lafitte laboureur, et de jeanne savi mariés, et
+      habitans de cette parroisse est ne le vingtquatrieme novembre mil septcents
+      trente sept, et baptisé le lendemain parrain pierre lafitte tailleur marraine
+      marie savi la fille de la parroisse de s<ain>t martin de cesquieres qui nont
+      signé pour ne scavoir
+      Gerlié curé
+    uebersetzung: |-
+      Pierre, leiblicher Sohn des Bauern Pierre Lafite und der Jeanne Savi, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 24. November 1737 geboren und am folgenden Tag getauft worden. Pate: Pierre Lafite, Schneider. Patin: Marie Savi die Tochter, aus der Pfarrei Saint-Martin de Cesquières. Sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Die Eltern heirateten im Februar 1732 (MS1731-15)."
+    personen:
+      - {nr: 1, name: "pierre [lafitte]", vn: Pierre, nn: Lafite, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "pierre lafitte laboureur", vn: Pierre, nn: Lafite, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "jeanne savi", vn: Jeanne, nn: Savi, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "pierre lafitte tailleur", vn: Pierre, nn: Lafite, rolle: pate, g: m, beruf: "tailleur (Schneider)", unterschrift: nein}
+      - {nr: 5, name: "marie savi la fille", vn: Marie, nn: Savi, rolle: patin, g: w, ort: "Saint-Martin de Cesquières", unterschrift: nein}
+  - nr: 19
+    art: begraebnis
+    datum: 1738-01-04
+    ereignis: 1738-01-03
+    bild: [5]
+    rand: "Mort"
+    titel: "Marguerite Cartel, Frau des Jean Ricaud"
+    original: |-
+      Marguerite cartel [?] epouse de jean ricaud dit gamnax de cette parroisse
+      est decedée le troisieme janvier mille septcens trente huit agée denviron
+      soixante et dix ans apres avoir receu tous les sacremens, a été inhumée
+      le lendemain dans le cimetiere de cette parroisse. presens pierre prevot
+      dambres, et arnaud longagne habitans de cette parroisse qui requis de
+      signer ont dit ne sçavoir. par moy
+      Gerlié curé
+    uebersetzung: |-
+      Marguerite Cartel [?], Ehefrau des Jean Ricaud, genannt Gannat, aus hiesiger Pfarrei, verschied am 3. Januar 1738, ungefähr siebzig Jahre alt, nachdem sie alle Sakramente empfangen hatte, und wurde am folgenden Tag auf dem Friedhof hiesiger Pfarrei begraben. Anwesend: Pierre Prévôt d'Ambres und Arnaud Longagne, wohnhaft in hiesiger Pfarrei; sie sagten auf Aufforderung, sie könnten nicht unterschreiben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Einen Ort „Cartel“ gibt es 1755 in der Pfarrei (MS1755-5); der Name der Frau könnte daher kommen."
+    personen:
+      - {nr: 1, name: "Marguerite cartel", vn: Marguerite, nn: Cartel, rolle: verstorben, g: w, ort: "Saint-Sernin", alter: 70, lesung: unsicher, varianten: [Castel]}
+      - {nr: 2, name: "jean ricaud dit gamnax", vn: Jean, nn: Ricaud, rolle: ehemann, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „gamnax“, später „gannat“"}
+      - {nr: 3, name: "pierre prevot dambres", vn: Pierre, nn: Prévôt, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Beiname „d'ambres“"}
+      - {nr: 4, name: "arnaud longagne", vn: Arnaud, nn: Longagne, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+  - nr: 20
+    art: taufe
+    datum: 1738-01-23
+    ereignis: 1738-01-20
+    bild: [5]
+    rand: "bap."
+    titel: "Antoinette Maynard, Tochter eines Zieglers"
+    original: |-
+      antoinette Maynard fille naturelle de raymond Maynard tuillier, et
+      de jeanne blaux [?] Mariés, et habitans de cette parroisse est née le
+      vingtieme janvier de lan susdit baptisée le vingt troisieme du memme
+      mois. parrin jaques maynard son frere, Marraine Marguerite Maynard
+      de la parroisse de s<ain>t martin. presens pierre lafon et jean lalegre
+      qui ont dit ne scavoir signer de memme que le parrin, et la marraine
+      de ce requis. le pere absent. par moy
+      Gerlié curé
+    uebersetzung: |-
+      Antoinette Maynard, leibliche Tochter des Zieglers Raymond Maynard und der Jeanne Blau, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 20. Januar [1738] geboren und am 23. getauft worden. Pate: Jacques Maynard, ihr Bruder. Patin: Marguerite Maynard aus der Pfarrei Saint-Martin. Anwesend: Pierre Lafon und Jean Lalegre; sie sagten, sie könnten nicht unterschreiben, ebenso Pate und Patin. Der Vater war abwesend. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Ein Jacques Maynard, Sohn derselben Eltern, wurde im August 1733 getauft (MS1732-11). Ist er der Pate, dann war er vier Jahre alt."
+    personen:
+      - {nr: 1, name: "antoinette Maynard", vn: Antoinette, nn: Maynard, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "raymond Maynard tuillier", vn: Raymond, nn: Maynard, rolle: vater, g: m, beruf: "tuilier (Ziegler)", ort: "Saint-Sernin", bemerkung: "bei der Taufe abwesend"}
+      - {nr: 3, name: "jeanne blaux", vn: Jeanne, nn: Blau, lesung: unsicher, varianten: [Blaux, Blanc], rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "jaques maynard son frere", vn: Jacques, nn: Maynard, rolle: pate, g: m, unterschrift: nein, bemerkung: "Bruder des Täuflings"}
+      - {nr: 5, name: "Marguerite Maynard", vn: Marguerite, nn: Maynard, rolle: patin, g: w, ort: "Saint-Martin", unterschrift: nein}
+      - {nr: 6, name: "pierre lafon", vn: Pierre, nn: Lafon, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "jean lalegre", vn: Jean, nn: Lalegre, rolle: zeuge, g: m, unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: Bruder, zu: 1}
+  - nr: 21
+    art: taufe
+    datum: 1738-02-02
+    ereignis: 1738-02-01
+    bild: [5]
+    rand: "bap."
+    titel: "Marie Griumard, genannt Magrescaux"
+    original: |-
+      Marie griumard fille dantoine griumard dit magrescaux laboureur, et
+      natif de la parroisse de negrepelisse, et de marie durand de caussade,
+      Mariés, et habitans de cette parroisse est née le premier fevrier de la
+      presente année baptisée le lendemain. parrin jean sicue [?] dit lambert
+      charpentier de caussade; marraine Marie duran{d} de caussade qui ont dit
+      ne scavoir signer. presents bertrand lafitte qui na sçu signer de memme
+      que le pere de la fille; et claude {brisol} <espanel> sousigné avec moy. par moy.
+      Gerlié curé de S<ain>t Sernin
+      Claude espanel
+    uebersetzung: |-
+      Marie Griumard, Tochter des Antoine Griumard, genannt Magrescaux, Bauer, gebürtig aus der Pfarrei Nègrepelisse, und der Marie Durand aus Caussade, Eheleute, wohnhaft in hiesiger Pfarrei, ist am 1. Februar [1738] geboren und am folgenden Tag getauft worden. Pate: Jean Sicue [?], genannt Lambert, Zimmermann in Caussade. Patin: Marie Durand aus Caussade. Sie sagten, sie könnten nicht unterschreiben. Anwesend: Bertrand Lafite, der nicht unterschreiben kann, ebenso wenig wie der Vater des Mädchens, und Claude Espanel, der mit mir unterschreibt. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+      [Unterschrift:] Claude Espanel.
+    anmerkungen:
+      - "1755 heiratet eine Marguerite Magrescaux, Tochter des Antoine Magrescaux und der Marie Anduran (MS1755-9). Der Beiname des Vaters ist da zum Familiennamen geworden."
+      - "Das Kind stirbt nach siebzehn Tagen (MS1737-24)."
+    personen:
+      - {nr: 1, name: "Marie griumard", vn: Marie, nn: Griumard, rolle: kind, g: w, ort: "Saint-Sernin", varianten: [Magrescaux]}
+      - {nr: 2, name: "antoine griumard dit magrescaux laboureur", vn: Antoine, nn: Griumard, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Beiname „magrescaux“; aus Nègrepelisse", varianten: [Magrescaux]}
+      - {nr: 3, name: "marie durand", vn: Marie, nn: Durand, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "aus Caussade", varianten: [Anduran]}
+      - {nr: 4, name: "jean sicue dit lambert", vn: Jean, nn: Sicue, rolle: pate, g: m, beruf: "charpentier (Zimmermann)", ort: Caussade, unterschrift: nein, lesung: unsicher, bemerkung: "Beiname „lambert“"}
+      - {nr: 5, name: "Marie duran", vn: Marie, nn: Durand, rolle: patin, g: w, ort: Caussade, unterschrift: nein}
+      - {nr: 6, name: "bertrand lafitte", vn: Bertrand, nn: Lafite, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 7, name: "claude espanel", vn: Claude, nn: Espanel, rolle: zeuge, g: m, unterschrift: ja}
+  - nr: 22
+    art: taufe
+    datum: 1738-02-03
+    ereignis: 1738-01-31
+    bild: [5, 6]
+    rand: "bap."
+    titel: "Pierre Lhospital aus Gouzes; die Magd ist Patin"
+    original: |-
+      pierre lhopital fils de pierre lhopital bourgeois et de jeanne jaquet
+      mariés, et habitans de cette parroisse du lieu de gouzes est né le trente
+      unieme janvier mille septcens trente huit, baptisé le troisieme fevrier
+      de la memme année, parrain pierre lafitte habitant de cette parroisse
+      || du lieu du bourrut, Marraine Marie vidal combettes <de cette parroisse> servante
+      du sieur lhopital pere de lenfant qui ont dit ne scavoir signer presens
+      Monsieur jean delpech, {et claude espanel} bourgeois de caussade, et
+      claude espanel laboureur de cette parroisse soussignés, par moy
+      Gerlié curé de S<ain>t Sernin
+      Delpech     Claude espanel
+    uebersetzung: |-
+      Pierre Lhospital, Sohn des Pierre Lhospital, Bürger, und der Jeanne Jaquot, Eheleute, wohnhaft in hiesiger Pfarrei im Weiler Gouzes, ist am 31. Januar 1738 geboren und am 3. Februar getauft worden. Pate: Pierre Lafite, wohnhaft in hiesiger Pfarrei im Weiler Bourrut. Patin: Marie Vidal Combettes aus hiesiger Pfarrei, Magd des Sieur Lhospital, des Vaters des Kindes. Sie sagten, sie könnten nicht unterschreiben. Anwesend: Monsieur Jean Delpech, Bürger von Caussade, und Claude Espanel, Bauer in hiesiger Pfarrei; beide haben unterschrieben. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+      [Unterschriften:] Delpech, Claude Espanel.
+    anmerkungen:
+      - "1734 hatte die Familie noch standesgemäße Paten: den Sieur Aliès, Bürger von Caussade, und die Demoiselle Anne Lhospital (MS1732-19). Jetzt sind es ein Bauer und die eigene Magd; der Standesgenosse Jean Delpech ist nur als Zeuge da."
+      - "Auch der Advokat Teulières und Jeanne Cabos nehmen im Februar 1737 einen Tagelöhner und eine Frau ohne Rang als Paten (C1737a-21). Paten mussten katholisch sein. Wer in der eigenen, heimlich protestantischen Verwandtschaft keine fand oder keine wollte, konnte so verfahren. Das ist eine Vermutung; ein „Lhospital de Gouzes“ bekennt sich aber 1794 als Protestant (S1908-29)."
+      - "Die Familie wohnt nun ausdrücklich in Gouzes."
+    personen:
+      - {nr: 1, name: "pierre lhopital", vn: Pierre, nn: Lhospital, rolle: kind, g: m, ort: "Gouzes (Saint-Sernin)", varianten: [Lhopital]}
+      - {nr: 2, name: "pierre lhopital bourgeois", vn: Pierre, nn: Lhospital, rolle: vater, g: m, stand: "Sieur, bourgeois (Bürger)", ort: "Gouzes (Saint-Sernin)", varianten: [Lhopital]}
+      - {nr: 3, name: "jeanne jaquet", vn: Jeanne, nn: Jaquot, rolle: mutter, g: w, ort: "Gouzes (Saint-Sernin)", varianten: [Jaquet]}
+      - {nr: 4, name: "pierre lafitte", vn: Pierre, nn: Lafite, rolle: pate, g: m, ort: "Bourrut (Saint-Sernin)", unterschrift: nein}
+      - {nr: 5, name: "Marie vidal combettes servante", vn: Marie, nn: Combettes, rolle: patin, g: w, beruf: "servante (Magd)", ort: "Gouzes (Saint-Sernin)", unterschrift: nein, varianten: [Vidal]}
+      - {nr: 6, name: "Monsieur jean delpech bourgeois de caussade", vn: Jean, nn: Delpech, rolle: zeuge, g: m, stand: "Monsieur, bourgeois (Bürger)", ort: Caussade, unterschrift: ja}
+      - {nr: 7, name: "claude espanel laboureur", vn: Claude, nn: Espanel, rolle: zeuge, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Saint-Sernin", unterschrift: ja}
+    beziehungen:
+      - {von: 5, art: "Magd", zu: 2}
+  - nr: 23
+    art: heirat
+    datum: 1738-02-18
+    bild: [6]
+    rand: "Mar."
+    titel: "Jean Lafite und Marie Berbié, getraut in Caussade"
+    original: |-
+      Le dix huitieme fevrier mille septcens trente huit aprés la publication
+      des bans de mariage deuement faite ne s'etant decouvert aucun empechement
+      canonique ni autre opposition la benediction nuptiale a été donnée dans L
+      l'eglise parroissielle de la ville de caussade a jean lafite brassier fils a feu
+      pierre lafite aussi brassier et a marie lafite mariés de la par<roisse> de s<ain>t
+      sernin et habitant depuis trois ans de la par<roisse> de la beneche, et a marie
+      berbié fille a feu guillaume berbié et de <feue> margueritte vidal aussi mariés
+      habitante de la susdite par<roisse> de s<ain>t sernin veu par ecrit le consentement de m<onsieu>r
+      delpech curé de la susdite par<roisse> de la beneche, presents jean ricaud dit
+      gannat, jean berbié, pierre lafite et autre pierre lafite de la par<roisse> de
+      s<ain>t sernin non signés pour ne sçavoir.
+      Gerlié curé
+    uebersetzung: |-
+      Am 18. Februar 1738 ist, nach ordnungsgemäßem Aufgebot und ohne dass ein kirchliches Hindernis oder ein Einspruch bekannt wurde, in der Pfarrkirche der Stadt Caussade der Ehesegen erteilt worden: dem Tagelöhner Jean Lafite, Sohn des verstorbenen Tagelöhners Pierre Lafite und der Marie Lafite, Eheleute aus der Pfarrei Saint-Sernin, seit drei Jahren wohnhaft in der Pfarrei La Bénèche, und der Marie Berbié, Tochter des verstorbenen Guillaume Berbié und der verstorbenen Marguerite Vidal, ebenfalls Eheleute, wohnhaft in der genannten Pfarrei Saint-Sernin. Die schriftliche Zustimmung von Monsieur Delpech, Pfarrer von La Bénèche, lag vor. Anwesend: Jean Ricaud, genannt Gannat, Jean Berbié, Pierre Lafite und ein anderer Pierre Lafite aus der Pfarrei Saint-Sernin; sie haben nicht unterschrieben, weil sie es nicht können. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Die einzige Trauung in diesen Heften, die in der Kirche von Caussade stattfand. Der Text stammt von anderer Hand, Gerlié hat nur unterschrieben."
+    personen:
+      - {nr: 1, name: "jean lafite brassier", vn: Jean, nn: Lafite, rolle: braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: "La Bénèche", unterschrift: nein}
+      - {nr: 2, name: "marie berbié", vn: Marie, nn: Berbié, rolle: braut, g: w, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 3, name: "feu pierre lafite", vn: Pierre, nn: Lafite, rolle: vater_braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: "Saint-Sernin", lebt: nein}
+      - {nr: 4, name: "marie lafite", vn: Marie, nn: Lafite, rolle: mutter_braeutigam, g: w, ort: "Saint-Sernin"}
+      - {nr: 5, name: "feu guillaume berbié", vn: Guillaume, nn: Berbié, rolle: vater_braut, g: m, ort: "Saint-Sernin", lebt: nein}
+      - {nr: 6, name: "feue margueritte vidal", vn: Marguerite, nn: Vidal, rolle: mutter_braut, g: w, ort: "Saint-Sernin", lebt: nein}
+      - {nr: 7, name: "jean ricaud dit gannat", vn: Jean, nn: Ricaud, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein, bemerkung: "Beiname „gannat“"}
+      - {nr: 8, name: "jean berbié", vn: Jean, nn: Berbié, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 9, name: "pierre lafite", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 10, name: "autre pierre lafite", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 11, name: "mr delpech curé de la beneche", nn: Delpech, rolle: erwaehnt, g: m, beruf: "curé de La Bénèche (Pfarrer)", stand: "Monsieur", ort: "La Bénèche", lebt: ja}
+  - nr: 24
+    art: begraebnis
+    datum: 1738-02-19
+    ereignis: 1738-02-18
+    bild: [6]
+    rand: "Mort."
+    titel: "Marie Griumard, 17 Tage alt"
+    original: |-
+      Marie griumard fille dantoine, griumard de negrepelisse, et de
+      marie durand de caussade mariés et habitans de cette parroisse est decedée
+      le {dixhuit} dixhuitieme fevrier de la presente année mille septcens trente
+      huit a été inhumée le lendemain presens antoine griumard pere de la fille
+      et jean ricaud dit gannax qui ont dit ne scavoir signer. par moy
+      Gerlié curé
+    uebersetzung: |-
+      Marie Griumard, Tochter des Antoine Griumard aus Nègrepelisse und der Marie Durand aus Caussade, Eheleute, wohnhaft in hiesiger Pfarrei, verschied am 18. Februar 1738 und wurde am folgenden Tag begraben. Anwesend: Antoine Griumard, der Vater des Mädchens, und Jean Ricaud, genannt Gannat; sie sagten, sie könnten nicht unterschreiben. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Marie griumard", vn: Marie, nn: Griumard, rolle: verstorben, g: w, ort: "Saint-Sernin", alter: 0.05, varianten: [Magrescaux]}
+      - {nr: 2, name: "antoine griumard", vn: Antoine, nn: Griumard, rolle: vater, g: m, ort: "Saint-Sernin", unterschrift: nein, lebt: ja, varianten: [Magrescaux], bemerkung: "aus Nègrepelisse"}
+      - {nr: 3, name: "marie durand", vn: Marie, nn: Durand, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "aus Caussade"}
+      - {nr: 4, name: "jean ricaud dit gannax", vn: Jean, nn: Ricaud, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Beiname „gannax“"}
+  - nr: 25
+    art: taufe
+    datum: 1738-02-23
+    ereignis: 1738-02-22
+    bild: [6]
+    rand: "bapt."
+    titel: "Marie Cayla; zwei Pachthöfe Teulières"
+    original: |-
+      Marie cayla fille de jaques cayla et de jeanne gaugerans maries
+      et habitans de cette parroisse a la meterie de m<ait>re teullieres notaire
+      est née le vingtdeuxieme <fevrier> de cette année mille septcens trente huit, a été
+      baptisée le lendemain. parrain raymond delpech habitant de cette
+      parroisse a la maiterie du sieur teullieres avocat de caussade, marraine
+      marie mercadier habitante du lieu de joanicou parroisse de caussade
+      presens jean combettes de cette parroisse, et jean lafitte de la
+      parroisse de realville touttes parties ont dit ne scavoir signer
+      Gerlié curé
+    uebersetzung: |-
+      Marie Cayla, Tochter des Jacques Cayla und der Jeanne Gaugerans, Eheleute, wohnhaft in hiesiger Pfarrei auf dem Pachthof des Maître Teulières, Notar, ist am 22. Februar 1738 geboren und am folgenden Tag getauft worden. Pate: Raymond Delpech, wohnhaft in hiesiger Pfarrei auf dem Pachthof des Sieur Teulières, Advokat in Caussade. Patin: Marie Mercadier, wohnhaft in Joanicou, Pfarrei Caussade. Anwesend: Jean Combettes aus hiesiger Pfarrei und Jean Lafite aus der Pfarrei Réalville. Alle sagten, sie könnten nicht unterschreiben. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Zwei Teulières mit je einem Pachthof in derselben Pfarrei: der Notar und der Advokat. Ihre Halbpächter stehen einander Pate."
+      - "Der Hof des Advokaten ist hier schon 1731 und 1733 belegt (MS1731-7, MS1732-16)."
+    personen:
+      - {nr: 1, name: "Marie cayla", vn: Marie, nn: Cayla, rolle: kind, g: w, ort: "Pachthof des Notars Teulières (Saint-Sernin)"}
+      - {nr: 2, name: "jaques cayla", vn: Jacques, nn: Cayla, rolle: vater, g: m, beruf: "métayer (Halbpächter)", ort: "Pachthof des Notars Teulières (Saint-Sernin)", unterschrift: nein}
+      - {nr: 3, name: "jeanne gaugerans", vn: Jeanne, nn: Gaugerans, rolle: mutter, g: w, ort: "Pachthof des Notars Teulières (Saint-Sernin)", varianten: [Gaujeran]}
+      - {nr: 4, name: "raymond delpech", vn: Raymond, nn: Delpech, rolle: pate, g: m, beruf: "métayer (Halbpächter)", ort: "Pachthof des Advokaten Teulières (Saint-Sernin)", unterschrift: nein}
+      - {nr: 5, name: "marie mercadier", vn: Marie, nn: Mercadier, rolle: patin, g: w, ort: "Joanicou (Caussade)", unterschrift: nein}
+      - {nr: 6, name: "jean combettes", vn: Jean, nn: Combettes, rolle: zeuge, g: m, ort: "Saint-Sernin", unterschrift: nein}
+      - {nr: 7, name: "jean lafitte", vn: Jean, nn: Lafite, rolle: zeuge, g: m, ort: "Réalville", unterschrift: nein}
+      - {nr: 8, name: "mre teullieres notaire", nn: Teulières, rolle: erwaehnt, g: m, beruf: "notaire (Notar)", stand: "Maître", lebt: ja, bemerkung: "Besitzer eines Pachthofs"}
+      - {nr: 9, name: "sieur teullieres avocat de caussade", nn: Teulières, rolle: erwaehnt, g: m, beruf: "avocat (Advokat)", stand: "Sieur", ort: Caussade, lebt: ja, bemerkung: "Besitzer eines Pachthofs"}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 8}
+      - {von: 4, art: "Halbpächter", zu: 9}
+  - nr: 26
+    art: taufe
+    datum: 1738-02-25
+    datum_unsicher: true
+    ereignis: 1738-02-24
+    bild: [6]
+    rand: ""
+    titel: "Marie Moulet aus Griffoulet (bricht ab)"
+    original: |-
+      Marie moulet fille a etienne moulet laboureur et a bernarde
+      delrieu mariés au village de grifoulet de cette parroisse est née
+      le vingtquatrieme fevrier mille septcens trente huit a eté baptisée
+      [Fortsetzung auf der nächsten Seite, Bild 326 des Films]
+    uebersetzung: |-
+      Marie Moulet, Tochter des Bauern Etienne Moulet und der Bernarde Delrieu, Eheleute im Dorf Griffoulet, hiesige Pfarrei, ist am 24. Februar 1738 geboren und getauft worden […]
+    anmerkungen:
+      - "Im Dezember 1732 heißt die Mutter „bernade olié“ (MS1732-3). Der alte Pfarrer hat „Delrieu“ vielleicht als „Olié“ verstanden; Ehemann, Vorname und Dorf stimmen."
+      - "Der Tauftag steht erst auf der nächsten Seite."
+    personen:
+      - {nr: 1, name: "Marie moulet", vn: Marie, nn: Moulet, rolle: kind, g: w, ort: "Griffoulet (Saint-Sernin)"}
+      - {nr: 2, name: "etienne moulet laboureur", vn: Etienne, nn: Moulet, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Griffoulet (Saint-Sernin)"}
+      - {nr: 3, name: "bernarde delrieu", vn: Bernarde, nn: Delrieu, rolle: mutter, g: w, ort: "Griffoulet (Saint-Sernin)"}

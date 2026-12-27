@@ -99,8 +99,8 @@ pour ne sçavoir. Gisbert prieur de Realville
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | R1729-2.1 | Catherine de cayla | Kind | Ratié (Réalville) |  |
-| R1729-2.2 | Jaques [de cayla] | Vater | Ratié (Réalville); Lesung unsicher |  |
-| R1729-2.3 | Jeanne gaujeran | Mutter | Ratié (Réalville) |  |
+| R1729-2.2 | Jaques [de cayla] | Vater | Ratié (Réalville); Lesung unsicher | Jacques Cayla, Halbpächter des Notars Teulières |
+| R1729-2.3 | Jeanne gaujeran | Mutter | Ratié (Réalville) | Jeanne Gaujeran, verh. Cayla |
 | R1729-2.4 | anthoine Cayla | Pate | kann nicht unterschreiben |  |
 | R1729-2.5 | catherine de mercadié | Patin | kann nicht unterschreiben |  |
 

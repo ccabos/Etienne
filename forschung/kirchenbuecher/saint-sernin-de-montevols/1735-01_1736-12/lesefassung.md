@@ -501,7 +501,7 @@ M‹ar›r‹ai›ne Margueritte peyroutou. par Moy   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1735-14.1 | Margueritte maynard | Kind | Saint-Sernin |  |
-| MS1735-14.2 | Jeanne blanc | Mutter | Saint-Sernin |  |
+| MS1735-14.2 | Jeanne blanc | Mutter | Saint-Sernin | Jeanne Blau, verh. Maynard |
 | MS1735-14.3 | pierre coustou dit perry | Pate | Beiname „perry“ |  |
 | MS1735-14.4 | Margueritte peyroutou | Patin |  |  |
 
@@ -605,8 +605,8 @@ Gerlié Curé dud‹it› S‹ain›t Sernin
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1735-17.1 | arnaud longagne | Bräutigam | Caussade |  |
-| MS1735-17.2 | Marie Massip | Braut | Saint-Sernin; Witwe |  |
+| MS1735-17.1 | arnaud longagne | Bräutigam | Caussade | Arnaud Longagne |
+| MS1735-17.2 | Marie Massip | Braut | Saint-Sernin; Witwe | Marie Massip in Bourrut |
 | MS1735-17.3 | pierre laffite | erwähnt | verstorbener erster Mann der Braut |  |
 | MS1735-17.4 | Jean Massip frere à l'epouse | Zeuge/Zeugin | Bruder der Braut |  |
 | MS1735-17.5 | . . . . longagne pere a l'Epous | Vater des Bräutigams | Vorname im Eintrag offen gelassen |  |

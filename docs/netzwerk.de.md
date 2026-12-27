@@ -47,7 +47,7 @@ Gleicher Name heißt nicht immer gleiche Familie. In der rechten Spalte ist die 
 
 **Belegt** durch Kirchenbuch oder Vertrag sind die Paten, die Trauzeugen und die Hochzeiten. Von Jeans protestantischer Trauung 1760 liegt bisher nur ein moderner Auszug vor.
 
-**Nur aus einer Quelle** kennen wir den Tod des Bruders in Cap-Français und die Hinrichtung im Bildnis. Beides stammt aus den Briefen der Familien Thuet und Palmié. Die Texte von 1907 und 1908 haben dieselben Briefe benutzt und zählen deshalb als ein Zeuge.
+**Nur aus einer Quelle** kennen wir den Tod des Bruders in Cap-Français und die Hinrichtung im Bildnis. Die Hinrichtung steht in den Briefen der Familien Thuet und Palmié. Für den Todesfall nennt die Stadtgeschichte von 1908 keinen Beleg (S. 258), wahrscheinlich stammt er aus denselben Briefen. Die Texte von 1907 und 1908 haben dieselben Briefe benutzt und zählen deshalb als ein Zeuge.
 
 **Vermutet** sind sieben Verbindungen:
 

@@ -140,8 +140,15 @@ The most detailed account names no Cabos. That the family had once had a farm in
 
 ### Two Brothers
 
-- **One brother died on 11 December 1769** in the hospital of Cap-Français. His first name is missing.
-- **The elder brother was hanged in effigy in Caussade.** This was done only when someone was sentenced to death in absence, so he had escaped. The authors of 1908 already no longer knew the reason.
+**One brother died on 11 December 1769** in the hospital of Cap-Français. All we know about it is one sentence in the town history by Galabert and Boscus:
+
+![The sentence on the brother's death, Galabert and Boscus 1908, p. 258](images/bruder-cap-francais-1908.png)
+
+*On 11 December 1769 a Cabos died in the hospital of Cap-Français, the brother of another whom we shall see leading a life of adventure in Stettin. (La Ville de Caussade, 1908, p. 258, [Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))*
+
+The other is Etienne: on p. 263 the authors give his full name. The dead man's first name is missing, and they give no source. It was probably the correspondence of the Thuet family, merchants who had a shop in Cap-Français. We have not yet found the death record.
+
+**The elder brother was hanged in effigy in Caussade** (p. 263). This was done only when someone was sentenced to death in absence, so he had escaped. The authors of 1908 already no longer knew the reason.
 
 He may have been the same man, having saved himself by going to the Caribbean. So far this cannot be proven. The sentence probably had nothing to do with Rochette: the same authors describe that affair in detail and make no connection.
 

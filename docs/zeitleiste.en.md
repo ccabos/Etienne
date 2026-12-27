@@ -138,7 +138,8 @@ Rochette + 3 Grenier brothers executed.<br>
 <div class="timeline-year">1769</div>
 <div class="timeline-event">✝️ Death of a brother</div>
 <div class="timeline-location">December 11 - Cap-Français, Caribbean</div>
-The source does not give his first name.
+The source does not give his first name.<br>
+<em>Galabert and Boscus 1908, p. 258</em>
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">

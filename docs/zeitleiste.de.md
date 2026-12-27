@@ -138,7 +138,8 @@ Rochette + 3 Grenier-Brüder hingerichtet.<br>
 <div class="timeline-year">1769</div>
 <div class="timeline-event">✝️ Tod eines Bruders</div>
 <div class="timeline-location">11. Dezember - Cap-Français, Karibik</div>
-Der Vorname fehlt in der Quelle.
+Der Vorname fehlt in der Quelle.<br>
+<em>Galabert und Boscus 1908, S. 258</em>
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">

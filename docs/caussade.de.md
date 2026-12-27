@@ -140,8 +140,15 @@ Der ausführlichste Bericht nennt keinen Cabos. Dass die Familie in dieser Pfarr
 
 ### Zwei Brüder
 
-- **Ein Bruder starb am 11. Dezember 1769** im Hospital von Cap-Français. Sein Vorname fehlt.
-- **Der ältere Bruder wurde in Caussade im Bildnis gehängt.** Das geschah nur bei Todesurteilen gegen Abwesende, er war also entkommen. Den Grund kannten schon die Verfasser von 1908 nicht mehr.
+**Ein Bruder starb am 11. Dezember 1769** im Hospital von Cap-Français. Alles, was wir darüber wissen, ist ein Satz in der Stadtgeschichte von Galabert und Boscus:
+
+![Der Satz über den Tod des Bruders, Galabert und Boscus 1908, S. 258](images/bruder-cap-francais-1908.png)
+
+*Am 11. Dezember 1769 starb im Hospital von Cap-Français ein Cabos, Bruder eines anderen, den wir in Stettin ein abenteuerliches Leben führen sehen werden. (La Ville de Caussade, 1908, S. 258, [Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))*
+
+Mit dem anderen ist Etienne gemeint: Auf S. 263 nennen ihn die Verfasser mit vollem Namen. Der Vorname des Toten fehlt, und eine Quelle geben sie nicht an. Wahrscheinlich war es der Briefwechsel der Kaufleute Thuet, die in Cap-Français einen Laden hatten. Den Sterbeeintrag haben wir noch nicht gefunden.
+
+**Der ältere Bruder wurde in Caussade im Bildnis gehängt** (S. 263). Das geschah nur bei Todesurteilen gegen Abwesende, er war also entkommen. Den Grund kannten schon die Verfasser von 1908 nicht mehr.
 
 Es kann derselbe Mann gewesen sein, der sich in die Karibik gerettet hatte. Beweisen lässt es sich bisher nicht. Mit Rochette hatte das Urteil eher nichts zu tun: Dieselben Verfasser schildern die Affäre genau und stellen keine Verbindung her.
 

@@ -47,7 +47,7 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Documented** by a parish register or a contract are the godparents, the witnesses and the marriages. For Jean's Protestant wedding in 1760, only a modern extract is available so far.
 
-**Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. Both come from the letters of the Thuet and Palmié families. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
+**Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. The hanging in effigy comes from the letters of the Thuet and Palmié families. For the death the town history of 1908 gives no reference (p. 258); it probably comes from the same letters. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
 **Conjecture** applies to seven links:
 

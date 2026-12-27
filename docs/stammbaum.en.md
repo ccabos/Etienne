@@ -154,7 +154,7 @@ graph TD
 
 #### 👤 ??? Cabos (? - 1769)
 - **Death:** December 11, 1769 in the hospital of Cap-Français, Saint-Domingue (today Haiti)
-- **Source:** letters of the Thuet and Palmié families, used by Galabert and Boscus in 1908. The first name is missing.
+- **Source:** Galabert and Boscus 1908, p. 258, probably based on letters of the Thuet family. The first name is missing.
 - **Who was he?** Perhaps the elder brother hanged in effigy, perhaps Pierre. It was probably not Jean, because a merchant Cabos, presumably Jean, was still living in Caussade in 1795.
 
 [→ Caussade in the 18th Century](caussade.md)

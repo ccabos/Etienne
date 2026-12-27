@@ -1578,6 +1578,40 @@ U1730-8.4,Hugues Ruamps,Zeuge,U1730-8.1,Jean Costes,zeugnis,U1730-8
 U1730-9.2,Hugues Ruamps,Vater,U1730-9.1,Pierre Ruamps,familie,U1730-9
 U1730-9.3,Maffre Laporte,Zeuge,U1730-9.1,Pierre Ruamps,zeugnis,U1730-9
 U1730-9.4,Jean Bernadou,Zeuge,U1730-9.1,Pierre Ruamps,zeugnis,U1730-9
+U1771-10.2,Dominique Rouzet,Zeuge,U1771-10.1,Dominique,zeugnis,U1771-10
+U1771-10.3,Bernard Ruans,Zeuge,U1771-10.1,Dominique,zeugnis,U1771-10
+U1771-11.3,Pierre Coudi,Zeuge,U1771-11.1,Antoine Nouailles,zeugnis,U1771-11
+U1771-11.4,Pierre Laujou,Zeuge,U1771-11.1,Antoine Nouailles,zeugnis,U1771-11
+U1771-12.2,Jean Auguié,Vater,U1771-12.1,Thomase Auguié,familie,U1771-12
+U1771-12.2,Jean Auguié,verheiratet,U1771-12.3,Marie,ehe,U1771-12
+U1771-12.3,Marie,Mutter,U1771-12.1,Thomase Auguié,familie,U1771-12
+U1771-2.2,Pierre Laparra,Vater,U1771-2.1,Charlotte Laparra,familie,U1771-2
+U1771-2.2,Pierre Laparra,verheiratet,U1771-2.3,Anne Lacoste,ehe,U1771-2
+U1771-2.3,Anne Lacoste,Mutter,U1771-2.1,Charlotte Laparra,familie,U1771-2
+U1771-2.4,Joseph Marty,Stiefvater,U1771-2.3,Anne Lacoste,familie,U1771-2
+U1771-3.4,Pierre Rouquier,Pate,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",patenschaft,U1771-3
+U1771-4.2,Pierre Fachélange,Vater,U1771-4.1,Raymond Fachélange,familie,U1771-4
+U1771-4.2,Pierre Fachélange,verheiratet,U1771-4.3,Antoinette Feuillières,ehe,U1771-4
+U1771-4.3,Antoinette Feuillières,Mutter,U1771-4.1,Raymond Fachélange,familie,U1771-4
+U1771-4.5,Joseph Nouailles,Zeuge,U1771-4.1,Raymond Fachélange,zeugnis,U1771-4
+U1771-5.5,Guillaume Prévôt,Zeuge,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",zeugnis,U1771-5
+U1771-6.2,Guillaume Jordy,Schwager,U1771-6.1,Jean Bouyssières,familie,U1771-6
+U1771-6.3,Jean Bouyssou,Zeuge,U1771-6.1,Jean Bouyssières,zeugnis,U1771-6
+U1771-7.2,Guillaume Boyé,Vater,U1771-7.1,Marie Boyé,familie,U1771-7
+U1771-7.2,Guillaume Boyé,verheiratet,U1771-7.3,Marie Fauré,ehe,U1771-7
+U1771-7.3,Marie Fauré,Mutter,U1771-7.1,Marie Boyé,familie,U1771-7
+U1771-7.4,Géraud Fauré,Pate,U1771-7.1,Marie Boyé,patenschaft,U1771-7
+U1771-7.5,Marie Souloumiac,Patin,U1771-7.1,Marie Boyé,patenschaft,U1771-7
+U1771-7.5,Marie Souloumiac,Ehefrau,U1771-7.6,Pierre Suy,familie,U1771-7
+U1771-8.2,Pierre Souloumiac,Vater,U1771-8.1,François Souloumiac,familie,U1771-8
+U1771-8.2,Pierre Souloumiac,verheiratet,U1771-8.3,Françoise Claire Boscus,ehe,U1771-8
+U1771-8.3,Françoise Claire Boscus,Mutter,U1771-8.1,François Souloumiac,familie,U1771-8
+U1771-8.4,François Rouquier,Pate,U1771-8.1,François Souloumiac,patenschaft,U1771-8
+U1771-8.5,Marie Bresangis,Patin,U1771-8.1,François Souloumiac,patenschaft,U1771-8
+U1771-9.2,Hugues Roulre,Vater,U1771-9.1,Pierre Roulre,familie,U1771-9
+U1771-9.2,Hugues Roulre,verheiratet,U1771-9.3,Madeleine Grieumard,ehe,U1771-9
+U1771-9.3,Madeleine Grieumard,Mutter,U1771-9.1,Pierre Roulre,familie,U1771-9
+U1771-9.4,Joseph Nouailles,Zeuge,U1771-9.1,Pierre Roulre,zeugnis,U1771-9
 alexandre-batut,Alexandre Batut,Zeuge,LC1730-13.1,Françoise Perbosc,zeugnis,LC1730-13
 alexandre-batut,Alexandre Batut,Zeuge,LC1730-19.1,Pierre Delmas,zeugnis,LC1730-19
 alexandre-batut,Alexandre Batut,Zeuge,LC1730-21.1,Marguerite Dumas,zeugnis,LC1730-21
@@ -1711,6 +1745,10 @@ gerlie-francois,"François Gerlié, der jüngere Pfarrer von Saint-Sernin",Geist
 gisbert,"Gisbert, Prior von Réalville",Geistlicher,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 gisbert,"Gisbert, Prior von Réalville",Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 gisbert,"Gisbert, Prior von Réalville",Geistlicher (Person unsicher),pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,U1771-2.1,Charlotte Laparra,zeugnis,U1771-2
+guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,U1771-4.1,Raymond Fachélange,zeugnis,U1771-4
+guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,U1771-9.1,Pierre Roulre,zeugnis,U1771-9
+guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",zeugnis,U1771-5
 guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Vater,MS1735-7.1,Marie Bedé,familie,MS1735-7
 guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Halbpächter,MS1735-7.4,Valada,beruf,MS1735-7
 guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Vater,R1730-52.1,Marie Bedé,familie,R1730-52
@@ -1755,6 +1793,8 @@ jean-bonnet-seiler,"Jean Bonnet, Seiler",Vater,C1737a-73.1,Jean Bonnet,familie,C
 jean-bonnet-seiler,"Jean Bonnet, Seiler",Vater,C1747-4.1,Marguerite Bonet,familie,C1747-4
 jean-bonnet-seiler,"Jean Bonnet, Seiler",verheiratet,guillaumette-fontalba,"Guillaumette Fontalba, verh. Bonnet",ehe,C1737a-73 C1747-4
 jean-cabos,Jean Cabos,verheiratet,jeanne-fournier,Jeanne Fournier,ehe,C1797-4 S1760-1 S1760-2
+jean-cabos-paechter,"Jean Cabos, Pächter in Britdou",verheiratet,jeanne-sudre-cabos,"Jeanne Sudré, verh. Cabos",ehe,U1771-3 U1771-5
+jean-cabos-paechter,"Jean Cabos, Pächter in Britdou",Vater,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",familie,U1771-3 U1771-5
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Pate,R1730-22.1,Jean Loubradou,patenschaft,R1730-22
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Zeuge (Person unsicher),R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Vater,R1730-54.1,Catherine Cabos,familie,R1730-54
@@ -1913,6 +1953,7 @@ jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",Patin in Vertretung (Person unsi
 jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",Mutter,MS1735-19.1,Anne Soulié,familie,MS1735-19
 jeanne-savi-lafite,"Jeanne Savi, verh. Lafite",Mutter,MS1737-18.1,Pierre Lafite,familie,MS1737-18
 jeanne-segond-cabos,"Jeanne Segond, verh. Cabos",Mutter,pierre-cabos-1735,"Pierre Cabos, Sohn des Webers",familie,C1737-22
+jeanne-sudre-cabos,"Jeanne Sudré, verh. Cabos",Mutter,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",familie,U1771-3 U1771-5
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-31.1,Jean Belcastel,zeugnis,C1737a-31
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-34.1,Joseph Per,zeugnis,C1737a-34
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-58.1,Pierre Ladoux,zeugnis,C1737a-58
@@ -1931,6 +1972,10 @@ louis-delpech-ms,Louis Delpech,Vater,MS1787-22.1,Marie Delpech,familie,MS1787-22
 louis-delpech-ms,Louis Delpech,verheiratet,marie-laffite-ms,"Marie Laffite, verh. Delpech",ehe,MS1787-22
 louis-lacau,"Louis Lacau, Schmied",Zeuge,C1737-10.1,Marie Golse,zeugnis,C1737-10
 louis-lacau,"Louis Lacau, Schmied",Zeuge,C1737a-74.1,Etienne Calvet,zeugnis,C1737a-74
+marguerite-cabos-marciel,"Marguerite Cabos, verh. Marciel",Ehefrau,U1771-3.6,Marciel,familie,U1771-3
+marguerite-cabos-marciel,"Marguerite Cabos, verh. Marciel",Schwester,jean-cabos-paechter,"Jean Cabos, Pächter in Britdou",familie,U1771-3
+marguerite-cabos-marciel,"Marguerite Cabos, verh. Marciel",Patin,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",patenschaft,U1771-3
+marguerite-cabos-marciel,"Marguerite Cabos, verh. Marciel",Tante,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",familie,U1771-3
 marguerite-de-cure,Marguerite de Cure,Patin,R1730-55.1,Jean Joseph Rousseau,patenschaft,R1730-55
 marguerite-de-cure,Marguerite de Cure,Patin,R1730-6.1,Marguerite Guy,patenschaft,R1730-6
 marguerite-ouvrie,Marguerite Ouvrié,Patin,C1737a-66.1,Jean Bedenes,patenschaft,C1737a-66

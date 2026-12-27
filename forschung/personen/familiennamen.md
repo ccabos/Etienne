@@ -7,58 +7,58 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Name | Personen | Einträge | Jahre | Wer |
 |---|---|---|---|---|
 | Soulié | 41 | 30 | 1717, 1729, 1730, 1731, 1732, 1733, 1734, 1735, 1736, 1737 | Anne Soulié; Antoine Soulié; Antoinette Soulié; Bernard Soulié; Bernard Soulié, genannt Rousse; Catherine Soulié; Françoise Soulié, verh. Besio; Gaillarde Soulié; Guillaume Soulié; Hugues Soulié; Jean Soulié; Jean Soulié, genannt Pionche; Jean Soulié, genannt Rousse; Jeanne Soulié; Marguerite Soulié; Marie Soulié; Pierre Soulié |
+| Cabos | 23 | 27 | 1658, 1729, 1730, 1734, 1737, 1747, 1760, 1769, 1771, 1775, 1795, 1797, 1802 | Anne Cabos; Catherine Cabos; Etienne Cabos; Françoise Cabos; Isaac Cabos; Jean Cabos; Jean Cabos, Pächter in Britdou; Jean Cabos, Sergeweber; Jeanne Cabos, verh. Teulières; Laurens Cabos; Marguerite Cabos, verh. Marciel; Marianne Larrieu, verh. Cabos; Marie Cabos; Marie Cabos, verh. Bribes; Pierre Cabos; Pierre Cabos, Schuhmacher; Pierre Cabos, Sohn des Pächters; Pierre Cabos, Sohn des Webers; Pierre Cabos, Weber; [Vorname unbekannt] Cabos, verh. Larrieu; [Vorname unbekannt] Cabos, † Cap-Français; älterer Bruder Cabos („effigié“) |
 | Delpech | 33 | 27 | 1717, 1730, 1731, 1732, 1734, 1735, 1737, 1738, 1747, 1761, 1765, 1788, 1789 | Antoinette Delpech; Delpech, Pfarrer von Labenèche (Saint-Pierre de Lherm); Elisabeth Delpech; Etienne Delpech; François Delpech; Jean Delpech; Jeanne Delpech; Laurent Delpech; Louis Delpech; Marguerite Delpech; Marianne Delpech; Marie Delpech; Michel Delpech; Pierre Delpech; Pierre Delpech auf Grenada; Pierre Delpech in Caussade; Raymond Delpech; Raymond Delpech, Halbpächter des Advokaten Teulières; Raymonde Delpech |
 | Laffite / Lafite | 44 | 27 | 1729, 1730, 1731, 1732, 1733, 1735, 1736, 1737, 1738, 1755, 1788, 1789 | Antoinette Lafite; Bertrand Lafite; Guillaume Lafite; Guillaumette Lafite; Jean Lafite; Jean Lafite aus Grézel; Jean Pierre Lafite; Jeanne Laffite; Marie Laffite, verh. Delpech; Marie Lafite; Pierre Lafite; Pierre Lafite, genannt Bourrut |
-| Cabos | 20 | 25 | 1658, 1729, 1730, 1734, 1737, 1747, 1760, 1769, 1771, 1775, 1795, 1797, 1802 | Anne Cabos; Catherine Cabos; Etienne Cabos; Françoise Cabos; Isaac Cabos; Jean Cabos; Jean Cabos, Sergeweber; Jeanne Cabos, verh. Teulières; Laurens Cabos; Marianne Larrieu, verh. Cabos; Marie Cabos; Marie Cabos, verh. Bribes; Pierre Cabos; Pierre Cabos, Schuhmacher; Pierre Cabos, Sohn des Webers; Pierre Cabos, Weber; [Vorname unbekannt] Cabos, verh. Larrieu; [Vorname unbekannt] Cabos, † Cap-Français; älterer Bruder Cabos („effigié“) |
 | Bedé | 29 | 23 | 1730, 1731, 1733, 1734, 1735, 1737, 1755, 1787, 1788, 1789 | Anne Bedé; Antoine Bedé; Antoinette Bedé; François Bedé; Guillaume Bedé, Halbpächter der Madame de Valada; Jean Bedé; Jeanne Bedé; Jeanne Bedé, Tochter des Müllers von Treillou; Marie Bedé |
 | Teulières | 26 | 23 | 1717, 1730, 1731, 1733, 1734, 1735, 1737, 1738, 1743, 1755, 1760, 1788, 1789, 1797 | Antoine Teulières; Antoinette Teulières, verh. Lacoste; Guillaume Teulières; Guillaumette Teulières; Hugues Teulières; Jean Teulières; Jean Teulières, Advokat; Jeanne Teulières; Laurens Teulières; Marguerite Teulières; Marie Teulières; Pierre Teulières; Teulières |
 | Delteil | 7 | 20 | 1730, 1731, 1737, 1747 | Catherine Delteil; Françoise Delteil; Jacques Delteil; Jean Delteil; Marguerite Delteil; Marie Delteil |
+| Lacoste / Lacau | 22 | 17 | 1737, 1743, 1771, 1787, 1788, 1789 | Anne Lacoste; Antoine Lacoste; Arnaud Lacoste; Guillaume Lacoste; Hugues Daniel Lacoste; Jean Lacoste; Jean Lacoste, Schneider; Louis Lacau, Schmied; Marie Lacoste; Marie Lacoste, verh. Descousis; Pierre Lacoste; Thomas Lacoste |
 | Bec | 16 | 16 | 1732, 1733, 1734, 1735, 1736, 1737, 1788 | Antoine Bec; Catherine Bec, verh. Carbonnel, Neukatholikin; Elisabeth Bec; Françoise Bec; Jean Bec; Jean Bec in Gouzes; Joseph Bec; Marguerite Bec; Marie Bec; Pierre Bec; Raymond Bec |
 | Combettes | 13 | 16 | 1732, 1733, 1734, 1735, 1737, 1738, 1787, 1788, 1789 | Antoinette Combettes; Catherine Combettes; Jean Combettes; Jean Combettes in Montevols; Jean Combettes, verh. mit Marthe Massip; Jean Vital Combettes; Marie Combettes; Pierre Combettes; Pierre Vital Combettes |
 | Massip | 23 | 16 | 1730, 1731, 1733, 1735, 1736, 1737, 1755, 1788 | Antoine Massip; Elisabeth Massip; Etienne Massip; Guillaume Massip; Guillaume Massip, Sergeweber; Jean Massip; Jeanne Massip; Marie Massip; Marie Massip in Bourrut; Marthe Massip, verh. Combettes; Pierre Massip |
 | Palmié | 15 | 16 | 1588, 1682, 1685, 1706, 1717, 1731, 1733, 1736, 1756, 1764, 1771, 1782, 1784, 1788 | Antoine Palmié, Apotheker in Berlin; Antoine-Thomas Palmié, Weinhändler in Berlin; Etienne Palmié, Kaufmann in La Rochelle; Henriette Palmié; Jean Palmié; Jean-Michel Palmié; Jeanne Marie Palmié (Kind, * 1788); Michel Palmié, Stadtrat; Palmié; Paul Palmié; Pierre Palmié in Montevols; Thomas Palmié; Thomas Palmié, Arzt in Caussade |
 | Gautier | 12 | 15 | 1729, 1788, 1789 | Antoine Gautier; Elisabeth Gautier; Jean Gautier; Jean Gautier, Glöckner; Jeanne Gautier; Joseph Gautier |
 | Gisbert | 7 | 15 | 1729, 1730, 1731, 1732, 1734, 1771, 1788, 1789 | Etienne Gisbert; Gisbert, Prior von Réalville; Jean Gisbert; Jean Pierre Gisbert; Pierre Gisbert; Sébastien Gisbert |
-| Lacoste / Lacau | 20 | 15 | 1737, 1743, 1771, 1787, 1788, 1789 | Anne Lacoste; Antoine Lacoste; Arnaud Lacoste; Hugues Daniel Lacoste; Jean Lacoste; Jean Lacoste, Schneider; Louis Lacau, Schmied; Marie Lacoste; Marie Lacoste, verh. Descousis; Pierre Lacoste; Thomas Lacoste |
 | Loubradou | 19 | 15 | 1730, 1731, 1755, 1771 | Anne Loubradou; Antoine Loubradou; Catherine Loubradou; Françoise Loubradou; Jean Loubradou; Jeanne Loubradou; Pierre Loubradou; Suzanne Loubradou; Thomas Loubradou |
 | Delmas | 12 | 14 | 1730, 1731, 1771 | Arnaud Delmas; Henry Delmas; Marquise Delmas; Pierre Delmas |
 | Grimal | 21 | 14 | 1730, 1731, 1737, 1747 | Anne Grimal; Antoine Grimal; Catherine Grimal; François Grimal; Françoise Grimal; Jean Grimal; Jeanne Grimal; Marie Grimal; Perrette Grimal; Peyronne Grimal; Pierre Grimal |
 | Michel / Miquel | 21 | 14 | 1730, 1731, 1732, 1734, 1736, 1737 | Anne Miquel; Antoine Michel; Antoinette Miquel; Arnaud Miquel; Catherine Miquel; Guillaumette Miquel; Jacques Miquel; Jean Miquel; Jeanne Miquel; Marguerite Miquel; Pierre Miquel; Pons Miquel; Raymond Miquel |
+| Barthe / Barré / Barrés | 8 | 12 | 1730, 1733, 1734, 1736, 1737, 1771 | Anne Barthe; Françoise Barthe oder Barrés, verh. Bec; Guillaume Barré, genannt Balso, Glöckner; Géraud Barthe; Jean Barthe; Jeanne Barthe; Marie Barthe |
 | Carbonnel / Carbonel | 13 | 12 | 1730, 1731, 1732, 1733, 1735, 1736, 1737, 1755, 1787 | Antoine Carbonnel; Catherine Carbonnel, verh. Bedé; Jean Carbonnel; Jean Carbonnel, Neukatholik; Jeanne Carbonnel; Pierre Carbonnel |
+| Ruamps / Ruans | 16 | 12 | 1730, 1735, 1736, 1737, 1771 | Anne Ruamps; Antoinette Ruamps; Bernard Ruans; François Ruamps; Hugues Ruamps; Jean Ruamps; Pierre Ruamps |
 | Andrieu | 19 | 11 | 1729, 1730, 1731, 1734, 1737 | Antoine Andrieu; Catherine Andrieu; Françoise Andrieu; Guillaume Andrieu; Jacques Andrieu; Jean Andrieu; Jeanne Andrieu; Marie Andrieu; Pierre Andrieu; Raymond Andrieu |
 | Bernadou | 12 | 11 | 1730, 1737 | Antoinette Bernadou; Guillaume Henry Bernadou; Jean Bernadou; Pierre Bernadou |
 | Gerlié | 3 | 11 | 1731, 1733, 1735, 1736, 1737, 1755, 1761, 1787 | Arnaud Gerlié, Kaufmann; François Gerlié, der jüngere Pfarrer von Saint-Sernin; [Nicolas?] Gerlié, der alte Pfarrer von Saint-Sernin |
 | Liausu | 4 | 11 | 1730, 1731, 1733, 1735, 1737, 1755, 1787 | Jean Liausu; Marguerite Liausu; Marie Liausu; Raymond Liausu, Richter von Caussade |
-| Ruamps | 15 | 11 | 1730, 1735, 1736, 1737 | Anne Ruamps; Antoinette Ruamps; François Ruamps; Hugues Ruamps; Jean Ruamps; Pierre Ruamps |
+| Prévôt | 11 | 11 | 1730, 1734, 1735, 1737, 1738, 1755, 1771, 1776 | François Prévôt; Guillaume Prévôt; Jean Prévôt; Jean-Jacques Prévôt, Bürger von Caussade; Marie Prévôt; Pierre Prévôt, genannt d’Ambres |
 | Lafon / Lafond / Lafont | 13 | 10 | 1730, 1731, 1735, 1737, 1738, 1760, 1771 | Anne Lafon; Antoine Lafon; Jean Lafon; Jeannette Lafon; Lafond; Lafont; Marguerite Lafon; Marthe Lafon; Pierre Lafon; Suzanne Lafon |
 | Martin | 15 | 10 | 1730, 1737, 1747 | Catherine Martin; Georges Martin; Jean Martin; Jeanne Grimal; Jeanne Martin; Marie Martin; Martin; Pierre Martin |
 | Miramon / Miramond | 14 | 10 | 1730, 1731, 1732, 1737, 1755, 1788 | Anne Miramon; Antoine Miramon; Catherine Miramon; Guillaume Bourriquet, genannt Miramon; Guillaumette Miramon; Jacques Miramon; Jean Miramon; Jean Miramond; Marie Miramon; Marie Miramond |
-| Prévôt | 10 | 10 | 1730, 1734, 1735, 1737, 1738, 1755, 1776 | François Prévôt; Jean Prévôt; Jean-Jacques Prévôt, Bürger von Caussade; Marie Prévôt; Pierre Prévôt, genannt d’Ambres |
 | Thuet | 13 | 10 | 1455, 1685, 1734, 1760, 1765, 1766, 1784, 1793, 1795, 1797 | Antoine Thuet; Jacques Thuet; Jacques Thuet, Einnehmer der Forstverwaltung; Jean Thuet; Jean Thuet, Kaufmann in Cap-Français; Laurent Thuet; Louis Thuet; Thomas Thuet; Thomas Thuet der Jüngere, Kaufmann; Thuet |
 | Benech | 13 | 9 | 1729, 1731, 1737, 1787, 1788 | Guillaume Benech; Jean Benech; Jeanne Benech; Jeanne Benech (Kind, * 1787); Marie Benech; Pierre Benech; Samuel Benech |
 | Berbié | 14 | 9 | 1730, 1731, 1734, 1737, 1738, 1755 | Françoise Berbié; Guillaume Berbié; Jean Berbié; Jeanne Berbié; Marie Berbié; Pierre Berbié; Raymond Berbié |
 | Feyt | 1 | 9 | 1728, 1737, 1747 | Jean-Joseph Feyt, Pfarrer von Caussade |
 | Fournier / Fournié | 11 | 9 | 1682, 1717, 1737, 1760, 1764, 1795, 1797 | Antoine Fournié; Antoinette Fournié; Catherine Fournié; Fournier; Fournié; Jean Fournier; Jean Pierre Fournier; Jeanne Fournier; Joseph Fournier; Pierre Fournier; Pierre Fournié |
+| Grieumard | 15 | 9 | 1737, 1771 | Catherine Grieumard; Françoise Grieumard; Guillaume Grieumard; Jean Grieumard; Jean Pierre Grieumard; Jean Pierre Grieumard, Tischler; Jeanne Grieumard; Madeleine Grieumard; Marie Grieumard; Pierre Grieumard |
 | Portal | 14 | 9 | 1730, 1731, 1737, 1788 | Antoine Portal; Antoinette Portal; Barthélemy Portal; Bernard Portal; Blaise Portal; Catherine Portal; Jeanne Portal; Marie Portal |
 | Pouzelgues / Pouzergues / Pouselgues | 13 | 9 | 1729, 1730, 1731, 1734, 1737, 1788 | Antoine Pouzelgues; Catherine Pouselgues; Catherine Pouzelgues; Hugues Pouzelgues; Hugues Pouzergues; Marie Pouzergues; Pierre Pouzergues |
 | Savi | 12 | 9 | 1732, 1735, 1737, 1787, 1789 | Anne Savi; Jean Savi; Jeanne Savi; Jeanne Savi, verh. Lafite; Marguerite Savi; Marie Savi; Marie Savi, verh. Verbière |
-| Grieumard | 14 | 8 | 1737 | Catherine Grieumard; Françoise Grieumard; Guillaume Grieumard; Jean Grieumard; Jean Pierre Grieumard; Jean Pierre Grieumard, Tischler; Jeanne Grieumard; Marie Grieumard; Pierre Grieumard |
+| Lacombe | 9 | 8 | 1734, 1737, 1760, 1771 | Antoine Lacombe, königlicher Notar; Guillaume Lacombe; Géraud Lacombe; Jacquette Lacombe; Jean Lacombe; Jean Pierre Lacombe; Jeanne Lacombe; Lacombe; Pierre Lacombe |
 | Lagarde | 12 | 8 | 1729, 1730, 1731, 1737 | Antoine Lagarde; Catherine Lagarde; Jacques Lagarde; Jean Lagarde; Lagarde; Marie Lagarde; Pierre Lagarde; Raymond Lagarde |
+| Marciel | 9 | 8 | 1730, 1737, 1771 | Antoine Marciel; Jean Marciel; Marciel; Marguerite Marciel; Marie Marciel; Philippe Marciel; Raymond Marciel |
 | Périé / Perry | 17 | 8 | 1730, 1737, 1755, 1788 | Antoine Perry; Antoinette Perry; Guillaume Périé; Hugues Périé; Jean Perry; Jean Périé; Marguerite Périé; Marie Périé; Pierre Perry |
 | Rey | 9 | 8 | 1729, 1730, 1731, 1737, 1747, 1771 | Antoine Rey; Jeanne Rey; M. oder A. Rey, unterschreibt 1771; Marie Rey; Pierre Rey; Rey; Thomas Rey |
-| Barthe / Barrés | 7 | 7 | 1730, 1733, 1734, 1736, 1737 | Anne Barthe; Françoise Barthe oder Barrés, verh. Bec; Géraud Barthe; Jean Barthe; Jeanne Barthe; Marie Barthe |
+| Rousset / Rouzet / de Rouzet / Roux | 8 | 8 | 1717, 1730, 1731, 1733, 1737, 1771 | Dominique Rouzet; Françoise de Rouzet, verh. de Lolmie; Jean Rousset; Jeanne Rousset; Jeanne Roux, verh. Couderc; Pierre Roux; Pierre Rouzet |
 | Burgères | 7 | 7 | 1729, 1730, 1731, 1737, 1787 | Anne Burgères; Antoine Burgères; Guillaumette Burgères; Jean Burgères; Jeanne Burgères, verh. Cambou; Jeanne Burgères, verh. Fouissac; Pierre Burgères |
 | Caors | 3 | 7 | 1730, 1731, 1734, 1735, 1737, 1747, 1755 | Caors; Caors, Vikar; Jean Antoine Caors |
 | Courtés / Courdesse | 13 | 7 | 1730, 1737, 1747, 1788 | Antoine Courtés; Antoinette Courtés; Arnaud Courtés; Guillaume Courdesse; Guillaume Courtés; Jean Courtés; Jeanne Bayol; Jeanne Courdesse; Jeanne Courtés; Marguerite Courdesse; Raymonde Courtés |
 | Gardes | 10 | 7 | 1730, 1732, 1733, 1735, 1737, 1787 | Anne Gardes; Anne Gardes, verh. Dolet; Antoine Gardes; Catherine Gardes; Guillaumette Gardes; Jean Gardes; Jeanne Gardes |
 | Gary | 6 | 7 | 1729, 1730, 1731, 1733, 1737 | Bernard Gary; Catherine Gary, verh. Cagnac; Jean Gary; Jeanne Gary; Jeanne Gary, verh. Mieulet; Peyronne Gary |
-| Lacombe | 8 | 7 | 1734, 1737, 1760, 1771 | Antoine Lacombe, königlicher Notar; Guillaume Lacombe; Géraud Lacombe; Jacquette Lacombe; Jean Lacombe; Jean Pierre Lacombe; Jeanne Lacombe; Pierre Lacombe |
 | Laporte | 7 | 7 | 1730, 1789 | François Laporte; Jean Laporte; Maffre Laporte; Suzanne Laporte |
 | Laëns | 4 | 7 | 1729, 1730 | Joseph Laëns, Wundarzt; Marie Laëns; Marion Laëns |
 | Lombral / Lombrat | 8 | 7 | 1729, 1730, 1731, 1737, 1755, 1787 | Guillaumette Lombral; Isabeau oder Elisabeth Lombral, verh. Cavaillou; Jean Lombral; Marie Lombral; Pierre Lombrat; Raymonde Lombrat; Suzanne Lombral |
-| Marciel | 8 | 7 | 1730, 1737 | Antoine Marciel; Jean Marciel; Marguerite Marciel; Marie Marciel; Philippe Marciel; Raymond Marciel |
 | Maynard / Meynard | 12 | 7 | 1732, 1733, 1735, 1737, 1738, 1788 | Antoine Maynard; Antoinette Maynard; Jacques Maynard; Jean Maynard; Jeanne Maynard; Marguerite Maynard; Marguerite Meynard; Raymond Maynard, Ziegler |
-| Rousset / Roux / Rouzet / de Rouzet | 7 | 7 | 1717, 1730, 1731, 1733, 1737 | Françoise de Rouzet, verh. de Lolmie; Jean Rousset; Jeanne Rousset; Jeanne Roux, verh. Couderc; Pierre Roux; Pierre Rouzet |
 | Valès / Valette | 8 | 7 | 1729, 1731, 1788, 1789 | Catherine Valès; Françoise Valès; Guillaume Valès; Jean Valès; Jeanne Valette; Marie Valette; Marie Valès |
 | Alauzet | 6 | 6 | 1729, 1731 | Hugues Alauzet; Jeanne Alauzet; Joseph Alauzet; Marie Alauzet; Pierre Alauzet, Notar |
 | Batut | 1 | 6 | 1730, 1731 | Alexandre Batut |
@@ -104,6 +104,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | de Lolmie | 2 | 5 | 1717, 1730, 1731, 1734, 1737 | Henry de Lolmie, Herr von Le Colombier; Jeanne de Lolmie |
 | Ailet | 6 | 4 | 1737, 1755 | Antoine Ailet; Guillaume Ailet; Jean Ailet; Marie Ailet, verh. Moysset |
 | Alard | 2 | 4 | 1729, 1731, 1737 | Honoré Alard, Richter; Marie Alard |
+| Audouy | 4 | 4 | 1737, 1771 | Bernard Audouy; Marie Audouy |
 | Bosq | 4 | 4 | 1737 | Jean Bosq; Jean Pierre Bosq |
 | Castel / Cartel | 4 | 4 | 1730, 1731, 1738 | Jacquette Castel; Jean Castel; Marguerite Cartel; Pierre Castel |
 | Catusse | 5 | 4 | 1730, 1732, 1737 | Antoine Catusse; Antoinette Catusse; Jacquette Catusse; Marie Catusse |
@@ -141,6 +142,8 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Bonet / Bonnet | 4 | 3 | 1737, 1747, 1788 | Jean Bonnet; Jean Bonnet, Seiler; Marguerite Bonet; Pierre Bonnet |
 | Bories | 6 | 3 | 1730, 1732, 1733 | Jean Bories; Joseph Bories; Louise Bories; Marguerite Bories |
 | Boudou / Baudou | 4 | 3 | 1730, 1731, 1789 | François Baudou; Françoise Boudou; Jean Boudou; Marie Boudou |
+| Bouyssou / Bouissou | 4 | 3 | 1735, 1737, 1771 | Françoise Bouissou; Jean Bouyssou; Jean Gabert Bouyssou; Pierre Bouyssou |
+| Boyé | 5 | 3 | 1730, 1731, 1771 | Antoinette Boyé; Guillaume Boyé; Jeanne Boyé; Marie Boyé |
 | Brandoui | 4 | 3 | 1734, 1737 | Antoine Brandoui; Jean Brandoui; Marie Brandoui; Raymond Brandoui |
 | Bribes / Brives | 8 | 3 | 1730, 1737 | Anne Bribes; Anne Fleurette Bribes; Etienne Bribes; Etienne Brives; Géraud Bribes; Hugues Bribes, Färber; Jean Bribes |
 | Castagné / Cassagne | 4 | 3 | 1730, 1736 | Françoise Castagné; Jean Cassagne; Jean Castagné |
@@ -152,6 +155,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Decurton | 1 | 3 | 1729, 1730 | Decurton, Vikar |
 | Descousis | 5 | 3 | 1737, 1788, 1789 | Antoinette Descousis; Jean Descousis; Jeanne Descousis; Michel Descousis |
 | Donnedieu / Donadieu | 6 | 3 | 1737 | Donnedieu; Jean Donadieu; Jean Donnedieu; Marguerite Donnedieu |
+| Fauré / Fort | 4 | 3 | 1730, 1731, 1771 | Géraud Fauré; Jeanne Fort; Marie Fauré |
 | Fourtet / Fourès | 4 | 3 | 1730, 1788 | Françoise Fourtet; Gisbert Fourès; Jean Fourtet; Marie Fourès |
 | Frigoul | 2 | 3 | 1788, 1789 | Antoinette Frigoul, verh. Borrel; Hugues Frigoul |
 | Garrigues | 6 | 3 | 1730, 1731, 1737 | Catherine Livie Garrigues; Claire Garrigues; Jeanne Garrigues; Marguerite Garrigues; Paul Garrigues; Philippe Garrigues |
@@ -163,6 +167,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Marcou | 4 | 3 | 1730, 1731, 1771 | Antoinette Marcou; Jean Marcou; Pierre Marcou; Raymond Marcou |
 | Marnières | 3 | 3 | 1730, 1737 | Antoinette Marnières; Jeanne Marnières |
 | Moulis | 4 | 3 | 1730, 1736, 1737 | Jean Moulis; Jeanne Moulis |
+| Nouailles | 3 | 3 | 1771 | Antoine Nouailles; Joseph Nouailles |
 | Ouvrié | 3 | 3 | 1737 | Jean Ouvrié; Marguerite Ouvrié |
 | Per | 8 | 3 | 1737, 1787, 1788 | Bernard Per; Catherine Per; François Per; Gabrielle Per; Jean Per; Jeanne Per; Joseph Per |
 | Porramon | 4 | 3 | 1730, 1731 | Anne Porramon; Antoine Porramon; Jean Porramon; Jeanne Porramon |
@@ -175,14 +180,14 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Sahuc | 5 | 3 | 1729, 1730, 1731 | Arnaud Sahuc; Jean Sahuc; Jeanne Sahuc; Pierre Sahuc |
 | Saint-Geniès | 2 | 3 | 1737, 1761 | Claire Saint-Geniès; Etienne Saint-Geniès, Wundarzt |
 | Secoundat | 2 | 3 | 1730, 1731 | Anne oder Suzanne Secoundat, verh. Dumas; Jacques Secoundat |
+| Souloumiac | 5 | 3 | 1771, 1797 | François Souloumiac; Jacques Souloumiac; Marie Souloumiac; Pierre Souloumiac |
+| Sudre / Sudré | 2 | 3 | 1737, 1771 | Jeanne Sudre; Jeanne Sudré, verh. Cabos |
 | Tissandié | 4 | 3 | 1729, 1730 | Denis Tissandié; Jean Tissandié; Jeanne Tissandié; Pierre Tissandié |
 | Virac | 1 | 3 | 1737 | Jean Virac, Wagner |
 | Alba | 3 | 2 | 1731, 1788 | Françoise Alba; Jean Alba; Pierre Alba |
-| Audouy | 2 | 2 | 1737 | Marie Audouy |
 | Aybrède / Hebray | 2 | 2 | 1731, 1771 | Jean Pierre Hebray, Vikar; Jeanne Aybrède |
 | Barrières | 2 | 2 | 1730, 1737 | Antoinette Barrières; Marie Barrières |
-| Bouyssou / Bouissou | 3 | 2 | 1735, 1737 | Françoise Bouissou; Jean Gabert Bouyssou; Pierre Bouyssou |
-| Boyé | 3 | 2 | 1730, 1731 | Antoinette Boyé; Jeanne Boyé |
+| Basse / Bessé | 3 | 2 | 1731, 1771 | Bessé; François Basse; Jeanne Basse |
 | Bru | 4 | 2 | 1731, 1755 | Antoinette Bru; Florens Bru; Louis Bru; Marie Bru |
 | Cambou | 3 | 2 | 1730, 1737 | Anne Cambou; Jean Cambou; Suzanne Cambou |
 | Capy | 2 | 2 | 1731 | Anne Capy; Antoinette Capy |
@@ -192,6 +197,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Cavaillé | 5 | 2 | 1737, 1788 | Antoine Cavaillé; Antoinette Cavaillé; Joseph Cavaillé |
 | Clamans / Clamens | 3 | 2 | 1731, 1737 | Jean Clamans; Jeanne Clamans; Marie Clamens |
 | Clemens / Clement | 2 | 2 | 1729, 1737 | Jean Clement; Marie Clemens |
+| Condi / Coudi | 2 | 2 | 1737, 1771 | Marie Condi; Pierre Coudi |
 | Crabillac | 2 | 2 | 1730 | Guillaumette Crabillac; Marie Crabillac |
 | Cros | 3 | 2 | 1737 | Anne Cros; Jean Cros |
 | Cuquel | 2 | 2 | 1730 | Antoine Cuquel; Pierre Cuquel |
@@ -204,7 +210,6 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Durade | 3 | 2 | 1729, 1730 | Durade; Esther Durade; Louise Françoise Durade |
 | Durou | 5 | 2 | 1730 | Antoine Durou; Jean Durou; Jeanne Durou |
 | Firme | 1 | 2 | 1729 | Jeanne Firme |
-| Fort | 2 | 2 | 1730, 1731 | Jeanne Fort |
 | Fouissac | 3 | 2 | 1729, 1731 | Isaac Fouissac; Jean Fouissac; Marie Fouissac |
 | Froun | 4 | 2 | 1729, 1731 | Arnaud Froun; Jean Froun; Jeanne Froun; Pierre Froun |
 | Fuzié | 3 | 2 | 1730 | Marguerite Fuzié; Marthe Fuzié |
@@ -225,6 +230,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Longueville | 2 | 2 | 1733 | Bernard Longueville, Halbpächter; Joseph Longueville |
 | Loniou / Lonjou | 2 | 2 | 1730, 1797 | Jean Hugues Lonjou; Jeanne Loniou |
 | Marcilhac / Marcillac | 4 | 2 | 1737, 1747 | Jacques Marcilhac; Jean Marcilhac; Jean Marcillac |
+| Marty | 3 | 2 | 1730, 1771 | Bernard Marty; Joseph Marty; Marguerite Marty |
 | Massieye | 3 | 2 | 1737 | Barthélemy Massieye; Jacques Massieye, Kaufmann aus der Dauphiné; Joseph Massieye |
 | Mestre | 1 | 2 | 1734, 1737 | Marie Mestre, verh. Soulié |
 | Montet | 3 | 2 | 1730, 1737 | Antoinette Montet; Joseph Montet; Pierre Montet |
@@ -240,6 +246,7 @@ Gleicher Name heißt nicht gleiche Familie. Die Liste zeigt, wo sich das Weiters
 | Richard | 3 | 2 | 1737 | Arnaud Richard; Jean Richard; Jeanne Richard |
 | Rigal | 2 | 2 | 1730, 1737 | Marguerite Rigal; Robert Rigal |
 | Rivière / Rivières | 2 | 2 | 1737 | Elisabeth Rivières; Marguerite Rivière |
+| Rouquier | 2 | 2 | 1771 | François Rouquier; Pierre Rouquier |
 | Sabès / Sales | 2 | 2 | 1730, 1737 | Marguerite Sales; Marie Sabès |
 | Salvi | 3 | 2 | 1737 | Jean Salvi; Jeanne Salvi; Marguerite Salvi |
 | Serni / Sarni | 3 | 2 | 1730 | Antoine Sarni; Antoine Serni; François Serni |

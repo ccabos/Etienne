@@ -24,6 +24,7 @@
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
 | [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 36 | 32 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
+| [U1771](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) | Pfarrei bei Nègrepelisse und Bioule, Name noch unbekannt, November und Dezember 1771 | Kirchenbuch (katholisch) | 1 | 12 | vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft |
 | [S1907](sekundaerquellen/1907_bulletin/lesefassung.md) | „Une correspondance berlinoise de fils de réfugiés“ (Bulletin 1907, S. 142–144) | Sekundärquelle (Aufsatz mit Briefauszügen) | 1 | 3 | Auszug S. 142–144 aus dem gedruckten Text; der Anfang des Aufsatzes fehlt noch |
 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
 | [S2019](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) | Catherine Lenglet: Protestanten und Katholiken in Caussade (2019) | Sekundärquelle (Fachaufsatz) | 0 | 3 | vollständig gelesen; hier nur kurze Zitate, weil der Text geschützt ist |
@@ -438,11 +439,23 @@
 | 1769-12-11 | Caussade | Nachricht | Ein Bruder Etiennes stirbt im Hospital von Cap-Français (S. 258) | [S1908-9](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1771 | Caussade | Nachricht | Rey in Berlin, Onkel des Antoine-Thomas Palmié (S. 184) | [S1908-10](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1771 | Réalville | Taufe | Taufe, nur das Ende | [R1771-1](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
+| um 1771 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Unbekannte Person, nur der Schluss des Eintrags | [U1771-1](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
 | 1771-09-29 | Réalville | Begräbnis | Suzanne Souillé, in der Kirche begraben | [R1771-2](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | 1771-09-30 | Réalville | Begräbnis | Raimond Marcou | [R1771-3](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | 1771-10-02 | Réalville | Heirat | Pierre Lacombe und Anne Cabos | [R1771-4](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | 1771-10-07 | Réalville | Begräbnis | Marie Lacoste | [R1771-5](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | 1771-10-07 | Réalville | Taufe | Jean Petillan | [R1771-6](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
+| 1771-11-03 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Charlotte Laparra, sieben Wochen | [U1771-2](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-07 | unbekannte Pfarrei (Vikar Faydel) | Taufe | Pierre Cabos, Sohn eines Pächters | [U1771-3](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-10 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Raymond Fachélange, zwei Jahre | [U1771-4](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-14 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Pierre Cabos, eine Woche alt | [U1771-5](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-14 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Jean Bouyssières, genannt Peyrot, siebzig Jahre | [U1771-6](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-17 | unbekannte Pfarrei (Vikar Faydel) | Taufe | Marie Boyé | [U1771-7](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-20 | unbekannte Pfarrei (Vikar Faydel) | Taufe | François Souloumiac | [U1771-8](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-21 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Pierre Roulre [?], zwanzig Tage | [U1771-9](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-11-23 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Dominique, ein armer Durchreisender, zwanzig Jahre | [U1771-10](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-12-01 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Antoine Nouailles, vierzig Jahre | [U1771-11](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
+| 1771-12-08 | unbekannte Pfarrei (Vikar Faydel) | Begräbnis | Thomase Auguié, fünf Wochen | [U1771-12](kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md) |
 | um 1775 | Caussade | Nachricht | Etienne Cabos in Stettin, sein Bruder „pendu en effigie“ (S. 263) | [S1908-11](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1776 | Caussade | Nachricht | Stettin als Hafen für den Weinhandel aus Caussade (S. 264–265) | [S1908-12](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1782-09-10 | Caussade | Nachricht | Der Berliner Palmié sagt sich vom Vetter in Campieu los (S. 241, 307) | [S1908-26](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |

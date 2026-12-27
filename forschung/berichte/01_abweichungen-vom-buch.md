@@ -100,6 +100,10 @@ Sie fielen beim Abgleich aller Seiten auf und sind berichtigt.
 | Raymond Rochin 1729 vielleicht von Amts wegen dabei ([Bericht 08, Abschnitt 3](08_caussade-juli-august-1737.md)) | im Kapitel Caussade als offene Frage ergänzt |
 | Der Schuhmacher und der Weber Pierre Cabos | bleibt nur hier im Forschungsteil |
 
+## Noch offen: die Quelle für den Tod in Cap-Français
+
+Das Buch sagt auf den Seiten Netzwerk und Stammbaum, die Nachricht vom Tod des Bruders 1769 stamme aus den Briefen der Familien Thuet und Palmié. Galabert und Boscus belegen aber nur die Stelle über Etienne und den im Bildnis gehängten Bruder mit diesen Briefen (S. 263, Fußnote 2). Für den Tod auf S. 258 nennen sie keine Quelle. Richtig wäre: „wahrscheinlich aus denselben Briefen“. Im Buch ist das noch nicht geändert.
+
 ## Einzelne Lesungen auf der Seite von Juli 1737
 
 | Im Buch | Im Register | Sicherheit |

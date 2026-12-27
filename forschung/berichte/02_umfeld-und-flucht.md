@@ -133,7 +133,7 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche |
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
-| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde; in Caussade seit 1455 genannt (S. 387) |
+| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für das, was über Etienne gedruckt wurde (S. 263); in Caussade seit 1455 genannt (S. 387) |
 | **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
 | **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |

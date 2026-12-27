@@ -19,11 +19,13 @@ Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher lieg
 
 Die Seiten zu Nr. 2 und 5 kann ich von hier aus nicht öffnen.
 
+**Geprüft und ausgeschieden:** Ancestry bietet einen Pierre Cabos an (`i1687216-00017`, [November 1771](../kirchenbuecher/unbekannte-pfarrei/1771-11_1771-12/lesefassung.md)). Es ist nicht Etiennes Bruder, sondern ein Säugling: am 7. November 1771 geboren, am 14. begraben. Seine Eltern sind der Pächter Jean Cabos und Jeanne Sudré aus dem Weiler Britdou, wohl nahe Nègrepelisse. Auch der Vater ist nicht Etiennes Bruder Jean, denn der war mit Jeanne Fournier verheiratet.
+
 Erledigt: Saint-Sernin de Montevols 1731 bis 1736 ([Bericht 06](06_saint-sernin-1731-1736.md)), 1737 bis Februar 1738 und Januar bis September 1755, dazu Le Colombier 1730 ([Bericht 07](07_saint-sernin-1737-1755_le-colombier.md)). Caussade Januar bis Juni 1737 ([Bericht 05](05_caussade-1737.md)) und bis 18. August 1737 ([Bericht 08](08_caussade-juli-august-1737.md)). Réalville September 1729 bis Juni 1731 ([Bericht 04](04_realville-1729-1731.md)); damit sind das Hochzeitsjahr und die Frage nach der üblichen Trauformel geklärt. Außerdem [Galabert/Boscus](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) (Stadtgeschichte), [Donat](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) (Anfrage an die Sorbonne) und [Lenglet](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) (Protestanten in Caussade).
 
 ### Die wichtigste Spur: die Briefe der Familie Thuet
 
-Alles, was 1907 und 1908 über Etienne und seine Brüder gedruckt wurde, stammt aus dem Briefwechsel zwischen Thomas Thuet in Caussade und den Palmié in Berlin (1750–1811). 1908 gehörte er Mme Valmary, geb. Thuet. Im Original könnte stehen, wie der ältere Bruder hieß, was er getan hat und wie Etienne nach Stettin kam.
+Was 1907 und 1908 über Etienne und den im Bildnis gehängten Bruder gedruckt wurde, stammt aus dem Briefwechsel zwischen Thomas Thuet in Caussade und den Palmié in Berlin (1750–1811). Für den Tod des Bruders 1769 nennt das Buch von 1908 keine Quelle (S. 258); wahrscheinlich ist es derselbe Briefwechsel. 1908 gehörte er Mme Valmary, geb. Thuet. Im Original könnte stehen, wie der ältere Bruder hieß, was er getan hat und wie Etienne nach Stettin kam.
 
 Fragen kann man bei diesen Stellen:
 

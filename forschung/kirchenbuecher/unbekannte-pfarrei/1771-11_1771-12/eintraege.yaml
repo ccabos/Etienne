@@ -1,0 +1,328 @@
+seite:
+  id: U1771
+  titel: "Pfarrei bei Nègrepelisse und Bioule, Name noch unbekannt, November und Dezember 1771"
+  ort: "unbekannte Pfarrei (Vikar Faydel)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1771
+  datierung: "Sicher: Jeder Eintrag nennt 1771."
+  sprache: Französisch
+  schreiber: "Vikar Faydel und ein Pfarrer, dessen Unterschrift nicht sicher lesbar ist (Dellac?)"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687216, Bild 17", original: "i1687216-00017.jpg"}
+  bemerkungen:
+    - "**Der Pierre Cabos auf dieser Seite ist nicht Etiennes Bruder.** Er wird am 7. November 1771 geboren und eine Woche später begraben. Seine Eltern sind der Pächter Jean Cabos und Jeanne Sudré."
+    - "Der Name der Pfarrei steht nicht auf der Seite. Genannt werden der Müller von Nègrepelisse, die Pfarrei „revel“ und der „doyen de Bioulle“, der hier aushilft. Bioule selbst ist es also wohl nicht. In der Pfarrei liegt ein Weiler „Britdou“. Bei Montricoux gibt es einen Ort Brétou; Montricoux ist deshalb möglich, aber nicht belegt."
+    - "Es gibt eine Vorstadt („fauxbourg“) und einen Glöckner („carrilloneur“). Der Ort ist also ein Städtchen, kein Dorf."
+    - "Blattzahl rechts oben 315. Auf der rechten Seite schlägt die Tinte der Rückseite durch."
+    - "Randvermerke: „B.“ für Taufe, „M.“ für Begräbnis (mort)."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1771-11-03
+    bild: [1]
+    titel: "Geistliche der Seite"
+    original: |-
+      Faydel vic<aire>
+      Dellac [?] curé
+      [Devernet?] ptre doyen
+    uebersetzung: |-
+      Faydel, Vikar. Dellac [?], Pfarrer. [Devernet?], Priester und Dekan.
+    personen:
+      - {nr: 1, name: "Faydel vic", nn: Faydel, rolle: priester, g: m, beruf: "vicaire (Vikar)", unterschrift: ja}
+      - {nr: 2, name: "Dellac curé", nn: Dellac, rolle: priester, g: m, beruf: "curé (Pfarrer)", unterschrift: ja, lesung: unsicher}
+      - {nr: 3, name: "Devernet ptre doyen", nn: Devernet, rolle: priester, g: m, ort: Bioule, beruf: "doyen (Dekan)", unterschrift: ja, lesung: unsicher, bemerkung: "Begräbt am 21. November einen Säugling (Nr. 9)"}
+  - nr: 1
+    art: begraebnis
+    datum: 1771-11-02
+    datum_unsicher: true
+    bild: [1]
+    titel: "Unbekannte Person, nur der Schluss des Eintrags"
+    original: |-
+      en presence de guillaume lacoste metayer dud<it> s<ieu>r brenguier au britdou et de
+      guillaume barré carrilloneur et habitant du fauxbourg lesquels requis de signer
+      ont dit ne scavoir
+      Faydel vic<aire>
+    uebersetzung: |-
+      [...] in Gegenwart des Guillaume Lacoste, Pächter des genannten Sieur Brenguier in Britdou, und des Glöckners Guillaume Barré, wohnhaft in der Vorstadt. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Faydel, Vikar.
+    anmerkungen:
+      - "Der Anfang steht auf der Seite davor. Der Eintrag liegt vor dem 3. November; das Datum ist geschätzt."
+    personen:
+      - {nr: 1, name: "guillaume lacoste", vn: Guillaume, nn: Lacoste, rolle: zeuge, g: m, ort: Britdou, beruf: "métayer (Halbpächter)", unterschrift: nein}
+      - {nr: 2, name: "s.r brenguier", nn: Brenguier, rolle: erwaehnt, g: m, stand: Sieur, bemerkung: "Besitzer eines Hofs in Britdou"}
+      - {nr: 3, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
+  - nr: 2
+    art: begraebnis
+    datum: 1771-11-03
+    bild: [1]
+    rand: "M."
+    titel: "Charlotte Laparra, sieben Wochen"
+    original: |-
+      L'an mille sept cents soixante onse et le troisieme novembre le corps de charlotte
+      Laparra née le dousieme septembre dernier du legitime mariage de pierre
+      Laparra metayer aux alegres et d'anne lacoste son epouse de cette parroisse
+      decedée a lad<ite> meterie des alegres, a été inhumé par moy curé soussigné dans le
+      cimetiere de cette parroisse en presence de joseph marty paratre de lad<ite> anne lacoste
+      et habitant aud<it> lieu des alegres et de guillaume barré carrilloneur habitant du
+      fauxbourg lesquels requis de signer ont dit ne scavoir
+      Dellac [?] curé
+    uebersetzung: |-
+      Am 3. November 1771 ist Charlotte Laparra von mir, dem unterzeichneten Pfarrer, auf dem Friedhof dieser Pfarrei begraben worden. Sie wurde am vergangenen 12. September in rechtmäßiger Ehe geboren als Tochter des Pierre Laparra, Pächter in Les Alègres, und der Anne Lacoste, seiner Frau, aus dieser Pfarrei, und starb auf dem genannten Pachthof. Anwesend: Joseph Marty, Stiefvater der Anne Lacoste, wohnhaft in Les Alègres, und der Glöckner Guillaume Barré aus der Vorstadt. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Dellac [?], Pfarrer.
+    personen:
+      - {nr: 1, name: "charlotte Laparra", vn: Charlotte, nn: Laparra, rolle: verstorben, g: w, alter: 0.1}
+      - {nr: 2, name: "pierre Laparra", vn: Pierre, nn: Laparra, rolle: vater, g: m, ort: "Les Alègres", beruf: "métayer (Halbpächter)"}
+      - {nr: 3, name: "anne lacoste", vn: Anne, nn: Lacoste, rolle: mutter, g: w, ort: "Les Alègres"}
+      - {nr: 4, name: "joseph marty", vn: Joseph, nn: Marty, rolle: zeuge, g: m, ort: "Les Alègres", unterschrift: nein}
+      - {nr: 5, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
+    beziehungen:
+      - {von: 4, art: Stiefvater, zu: 3}
+  - nr: 3
+    art: taufe
+    datum: 1771-11-07
+    ereignis: 1771-11-07
+    bild: [1]
+    rand: "B."
+    titel: "Pierre Cabos, Sohn eines Pächters"
+    original: |-
+      L'an mil sept cents soixante onze et Le septieme novembre a ete Baptizé par
+      moy vicaire soussigné pierre cabos né ce matin du Legitime mariage de jean
+      cabos metayer du munier de negrepelisse au britdou et de jeanne sudré son epouse
+      de cette parroisse, il a eu pour parrein pierre rouquier travailleur du present lieu
+      et pour marreine marguerite cabos epose du nommé marciel habitante du faubourg
+      sa tente {mater} paternelle, Le pere absent Le parrein et La marreine requis de signer
+      ont dit ne savoir.
+      Faydel vic<aire>
+    uebersetzung: |-
+      Am 7. November 1771 ist von mir, dem unterzeichneten Vikar, Pierre Cabos getauft worden, heute Morgen in rechtmäßiger Ehe geboren als Sohn des Jean Cabos, Pächter des Müllers von Nègrepelisse in Britdou, und der Jeanne Sudré, seiner Frau, aus dieser Pfarrei. Pate war Pierre Rouquier, Tagelöhner in hiesigem Ort, Patin Marguerite Cabos, Frau des genannten Marciel, wohnhaft in der Vorstadt, seine Tante väterlicherseits. Der Vater war abwesend. Pate und Patin sagten auf Nachfrage, dass sie nicht unterschreiben können. Faydel, Vikar.
+    anmerkungen:
+      - "**Nicht Etiennes Bruder Pierre**, der 1747 in Caussade geboren wurde."
+      - "Auch der Vater ist nicht Etiennes Bruder Jean: Der war seit 1760 mit Jeanne Fournier verheiratet, und sie starb erst 1797 als seine Witwe. Jean Cabos ist hier ein Pächter mit einer anderen Frau."
+      - "Die Patin ist die Schwester des Vaters. Der Vikar schrieb zuerst „mater[nelle]“ und strich es."
+    personen:
+      - {nr: 1, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: kind, g: m, ort: Britdou}
+      - {nr: 2, name: "jean cabos", vn: Jean, nn: Cabos, rolle: vater, g: m, ort: Britdou, beruf: "métayer (Halbpächter)"}
+      - {nr: 3, name: "jeanne sudré", vn: Jeanne, nn: "Sudré", rolle: mutter, g: w, ort: Britdou}
+      - {nr: 4, name: "pierre rouquier", vn: Pierre, nn: Rouquier, rolle: pate, g: m, beruf: "travailleur (Tagelöhner)", unterschrift: nein}
+      - {nr: 5, name: "marguerite cabos", vn: Marguerite, nn: Cabos, rolle: patin, g: w, ort: "Vorstadt der Pfarrei", unterschrift: nein, bemerkung: "Frau eines Marciel"}
+      - {nr: 6, name: "le nommé marciel", nn: Marciel, rolle: erwaehnt, g: m, ort: "Vorstadt der Pfarrei"}
+      - {nr: 7, name: "le munier de negrepelisse", vn: Bernard, nn: Audouy, rolle: erwaehnt, g: m, ort: "Nègrepelisse", beruf: "meunier (Müller)", bemerkung: "Name aus Nr. 5 ergänzt"}
+    beziehungen:
+      - {von: 5, art: Tante, zu: 1}
+      - {von: 5, art: Schwester, zu: 2}
+      - {von: 5, art: Ehefrau, zu: 6}
+  - nr: 4
+    art: begraebnis
+    datum: 1771-11-10
+    bild: [1]
+    rand: "M."
+    titel: "Raymond Fachélange, zwei Jahre"
+    original: |-
+      L'an mille sept cents soixante onse et le dixieme novembre le corps de
+      raymond faché lange fils de pierre faché lange laboureur et d'antoinette
+      feullieres habitans du lieu de la bouffiere dans cette parroisse né le
+      quinsieme aoust de l'an mille sept cents soixante neuf et baptisé le meme
+      jour et an, comme il conste par un certificat qu'on nous a remis en datte
+      dud<it> quinsieme aoust mille sept cents soixante neuf signé de grenier
+      dit murat, a été inhumé par moy curé soussigné dans le cimetiere
+      de cette parroisse en presence de joseph nouailhe tysserant dud<it> lieu
+      de la bouffiere et de guillaume barré dit balso carrilloneur habitant au
+      fauxbourg lesquels requis de signer ont dit ne scavoir
+      Dellac [?] curé
+    uebersetzung: |-
+      Am 10. November 1771 ist Raymond Fachélange von mir, dem unterzeichneten Pfarrer, auf dem Friedhof dieser Pfarrei begraben worden, Sohn des Bauern Pierre Fachélange und der Antoinette Feuillières, wohnhaft im Weiler La Bouffière in dieser Pfarrei. Er wurde am 15. August 1769 geboren und am selben Tag getauft, wie eine uns übergebene Bescheinigung von diesem Tag zeigt, unterschrieben von „de Grenier dit Murat“. Anwesend: der Weber Joseph Nouailhe aus La Bouffière und der Glöckner Guillaume Barré, genannt Balso, aus der Vorstadt. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Dellac [?], Pfarrer.
+    anmerkungen:
+      - "La Bouffière gehört zur Pfarrei, doch die Kinder werden offenbar anderswo getauft (siehe auch Nr. 9). Die Eltern müssen die Taufe hier mit einer Bescheinigung nachweisen."
+    personen:
+      - {nr: 1, name: "raymond faché lange", vn: Raymond, nn: "Fachélange", rolle: verstorben, g: m, ort: "La Bouffière", alter: 2.2}
+      - {nr: 2, name: "pierre faché lange", vn: Pierre, nn: "Fachélange", rolle: vater, g: m, ort: "La Bouffière", beruf: "laboureur (Bauer)"}
+      - {nr: 3, name: "antoinette feullieres", vn: Antoinette, nn: "Feuillières", rolle: mutter, g: w, ort: "La Bouffière"}
+      - {nr: 4, name: "de grenier dit murat", nn: "de Grenier", rolle: erwaehnt, g: m, beiname: Murat, bemerkung: "Unterschrieb 1769 die Taufbescheinigung"}
+      - {nr: 5, name: "joseph nouailhe", vn: Joseph, nn: Nouailles, rolle: zeuge, g: m, ort: "La Bouffière", beruf: "tisserand (Weber)", unterschrift: nein, varianten: [Nouailhe]}
+      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
+  - nr: 5
+    art: begraebnis
+    datum: 1771-11-14
+    bild: [1]
+    rand: "M."
+    titel: "Pierre Cabos, eine Woche alt"
+    original: |-
+      L'an mille sept cents soixante onse et le quatorsieme novembre le corps de
+      pierre cabos né le septieme du courant du legitime mariage de jean cabos metayer
+      de bernard audouy munier de negrepelisse au britdou, et de jeanne sudré son
+      epouse de cette parroisse a été inhumé par moy curé soussigné dans le cimetiere de
+      cette parroisse en presence de guillaume prevot travailleur dud<it> lieu du britdou
+      et de guillaume barré dit balso carrilloneur habitant au fauxbourg lesquels
+      requis de signer ont dit ne scavoir
+      Dellac [?] curé
+    uebersetzung: |-
+      Am 14. November 1771 ist Pierre Cabos von mir, dem unterzeichneten Pfarrer, auf dem Friedhof dieser Pfarrei begraben worden. Er wurde am 7. dieses Monats in rechtmäßiger Ehe geboren als Sohn des Jean Cabos, Pächter des Bernard Audouy, Müller von Nègrepelisse, in Britdou, und der Jeanne Sudré, seiner Frau, aus dieser Pfarrei. Anwesend: der Tagelöhner Guillaume Prévôt aus Britdou und der Glöckner Guillaume Barré, genannt Balso, aus der Vorstadt. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Dellac [?], Pfarrer.
+    personen:
+      - {nr: 1, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: verstorben, g: m, ort: Britdou, alter: 0}
+      - {nr: 2, name: "jean cabos", vn: Jean, nn: Cabos, rolle: vater, g: m, ort: Britdou, beruf: "métayer (Halbpächter)"}
+      - {nr: 3, name: "jeanne sudré", vn: Jeanne, nn: "Sudré", rolle: mutter, g: w, ort: Britdou}
+      - {nr: 4, name: "bernard audouy", vn: Bernard, nn: Audouy, rolle: erwaehnt, g: m, ort: "Nègrepelisse", beruf: "meunier (Müller)"}
+      - {nr: 5, name: "guillaume prevot", vn: Guillaume, nn: "Prévôt", rolle: zeuge, g: m, ort: Britdou, beruf: "travailleur (Tagelöhner)", unterschrift: nein}
+      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
+  - nr: 6
+    art: begraebnis
+    datum: 1771-11-14
+    bild: [1]
+    rand: "M."
+    titel: "Jean Bouyssières, genannt Peyrot, siebzig Jahre"
+    original: |-
+      L'an mille sept cents soixante onse et le quatorsieme novembre le corps de jean
+      bouyssieres dit peyrot agé d'environ soixante dix ans travailleur decedé au lieu
+      des julios de cette parroisse muni des sacremens de l'église, a été inhumé par
+      moy curé soussigné dans le cimetiere de cette parroisse en presence de
+      guillaume jordy son beaufrere tysserant de la parroisse de revel et de jean ||
+      bouyssou valet de m<onsieu>r le curé lesquels requis de signer ont dit ne scavoir
+      Dellac [?] curé
+    uebersetzung: |-
+      Am 14. November 1771 ist Jean Bouyssières, genannt Peyrot, etwa siebzig Jahre alt, Tagelöhner, von mir, dem unterzeichneten Pfarrer, auf dem Friedhof dieser Pfarrei begraben worden. Er starb im Weiler Les Julios in dieser Pfarrei, versehen mit den Sakramenten der Kirche. Anwesend: sein Schwager Guillaume Jordy, Weber aus der Pfarrei Revel, und Jean Bouyssou, Knecht des Pfarrers. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Dellac [?], Pfarrer.
+    personen:
+      - {nr: 1, name: "jean bouyssieres dit peyrot", vn: Jean, nn: "Bouyssières", rolle: verstorben, g: m, ort: "Les Julios", beruf: "travailleur (Tagelöhner)", alter: 70, beiname: Peyrot}
+      - {nr: 2, name: "guillaume jordy", vn: Guillaume, nn: Jordy, rolle: zeuge, g: m, ort: Revel, beruf: "tisserand (Weber)", unterschrift: nein}
+      - {nr: 3, name: "jean bouyssou", vn: Jean, nn: Bouyssou, rolle: zeuge, g: m, beruf: "valet (Knecht) des Pfarrers", unterschrift: nein}
+    beziehungen:
+      - {von: 2, art: Schwager, zu: 1}
+  - nr: 7
+    art: taufe
+    datum: 1771-11-17
+    ereignis: 1771-11-16
+    bild: [1]
+    rand: "B."
+    titel: "Marie Boyé"
+    original: |-
+      L'an mille sept cents soixante onse et le dix et septieme novembre a eté baptisée
+      par moy curé soussigné marie boyé née hier au soir du legitime mariage
+      de guillaume boyé travailleur du lieu des crosés et de marie fauré son epouse
+      de cette parroisse elle a eu pour parrein geraud fauré laboureur du lieu du
+      britdou et pour marreine marie souloumiac epouse de pierre suy [?] tailleur du
+      fauxbourg l'un et l'autre de cette parroisse le pere absent, le parrein et la
+      marreine requis de signer ont dit ne scavoir
+      Dellac [?] curé
+    uebersetzung: |-
+      Am 17. November 1771 ist von mir, dem unterzeichneten Pfarrer, Marie Boyé getauft worden, gestern Abend in rechtmäßiger Ehe geboren als Tochter des Tagelöhners Guillaume Boyé aus Les Crosés und der Marie Fauré, seiner Frau, aus dieser Pfarrei. Pate war der Bauer Géraud Fauré aus Britdou, Patin Marie Souloumiac, Frau des Schneiders Pierre Suy [?] aus der Vorstadt, beide aus dieser Pfarrei. Der Vater war abwesend. Pate und Patin sagten auf Nachfrage, dass sie nicht unterschreiben können. Dellac [?], Pfarrer.
+    personen:
+      - {nr: 1, name: "marie boyé", vn: Marie, nn: "Boyé", rolle: kind, g: w}
+      - {nr: 2, name: "guillaume boyé", vn: Guillaume, nn: "Boyé", rolle: vater, g: m, ort: "Les Crosés", beruf: "travailleur (Tagelöhner)"}
+      - {nr: 3, name: "marie fauré", vn: Marie, nn: "Fauré", rolle: mutter, g: w, ort: "Les Crosés"}
+      - {nr: 4, name: "geraud fauré", vn: "Géraud", nn: "Fauré", rolle: pate, g: m, ort: Britdou, beruf: "laboureur (Bauer)", unterschrift: nein}
+      - {nr: 5, name: "marie souloumiac", vn: Marie, nn: Souloumiac, rolle: patin, g: w, ort: "Vorstadt der Pfarrei", unterschrift: nein}
+      - {nr: 6, name: "pierre suy", vn: Pierre, nn: Suy, rolle: erwaehnt, g: m, ort: "Vorstadt der Pfarrei", beruf: "tailleur (Schneider)", lesung: unsicher}
+    beziehungen:
+      - {von: 5, art: Ehefrau, zu: 6}
+  - nr: 8
+    art: taufe
+    datum: 1771-11-20
+    ereignis: 1771-11-19
+    bild: [1]
+    rand: "B."
+    titel: "François Souloumiac"
+    original: |-
+      L'an mil sept cents soixante onze et Le vingtieme novembre a été Baptizé
+      par moy vicaire soussigné françois souloumiac né hier au soir du Legitime
+      mariage de pierre souloumiac {et} sabodier du present Lieu et de francoise
+      claire boscus son epouse, il a eu pour parrein françois rouquier forgeron et
+      pour marreine marie bresangis [?] L'un et L'autre du present Lieu Les quels Le
+      pere absent requis de signer ont dit ne savoir
+      Faydel vic<aire>
+    uebersetzung: |-
+      Am 20. November 1771 ist von mir, dem unterzeichneten Vikar, François Souloumiac getauft worden, gestern Abend in rechtmäßiger Ehe geboren als Sohn des Holzschuhmachers Pierre Souloumiac aus hiesigem Ort und der Françoise Claire Boscus, seiner Frau. Pate war der Schmied François Rouquier, Patin Marie Bresangis [?], beide aus hiesigem Ort. Der Vater war abwesend. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Faydel, Vikar.
+    personen:
+      - {nr: 1, name: "françois souloumiac", vn: "François", nn: Souloumiac, rolle: kind, g: m}
+      - {nr: 2, name: "pierre souloumiac", vn: Pierre, nn: Souloumiac, rolle: vater, g: m, beruf: "sabotier (Holzschuhmacher)"}
+      - {nr: 3, name: "francoise claire boscus", vn: "Françoise Claire", nn: Boscus, rolle: mutter, g: w}
+      - {nr: 4, name: "françois rouquier", vn: "François", nn: Rouquier, rolle: pate, g: m, beruf: "forgeron (Schmied)", unterschrift: nein}
+      - {nr: 5, name: "marie bresangis", vn: Marie, nn: Bresangis, rolle: patin, g: w, unterschrift: nein, lesung: unsicher}
+  - nr: 9
+    art: begraebnis
+    datum: 1771-11-21
+    bild: [1]
+    rand: "M."
+    titel: "Pierre Roulre [?], zwanzig Tage"
+    original: |-
+      L'an mil sept cent soixante onze et Le vingt et unieme novembre Le corps de
+      pierre roulre [?] agé d'environ vingt jours fils de hugues roulre [?] et de madeleine
+      grieumard de La bouffiere Baptizé le trois du courant comm'il conste par un
+      certificat qu'on nous a remis en datte du trois du courant present année signé
+      [...] a été inhumé par moy {vicaire} soussigné doyen de bioulle dans Le cimetiere
+      en presence de joseph nouailles travailleur dud<it> Lieu et de guillaume barré d<it> balso
+      carrilloneur Lesquels requis de signer ont dit ne savoir
+      [Devernet?] ptre doyen   Faydel
+    uebersetzung: |-
+      Am 21. November 1771 ist Pierre Roulre [?], etwa zwanzig Tage alt, von mir, dem unterzeichneten Dekan von Bioule, auf dem Friedhof begraben worden, Sohn des Hugues Roulre [?] und der Madeleine Grieumard aus La Bouffière. Er wurde am 3. dieses Monats getauft, wie eine uns übergebene Bescheinigung von diesem Tag zeigt, unterschrieben von [...]. Anwesend: der Tagelöhner Joseph Nouailles aus La Bouffière und der Glöckner Guillaume Barré, genannt Balso. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. [Devernet?], Priester und Dekan. Faydel.
+    anmerkungen:
+      - "Geschrieben hat Vikar Faydel. Das Wort „vicaire“ ist gestrichen, weil der Dekan von Bioule das Begräbnis hielt."
+      - "Der Name des Kindes ist durch die durchschlagende Tinte schwer lesbar, vielleicht Roulié."
+    personen:
+      - {nr: 1, name: "pierre roulre", vn: Pierre, nn: Roulre, rolle: verstorben, g: m, ort: "La Bouffière", alter: 0, lesung: unsicher, varianten: ["Roulié"]}
+      - {nr: 2, name: "hugues roulre", vn: Hugues, nn: Roulre, rolle: vater, g: m, ort: "La Bouffière", lesung: unsicher, varianten: ["Roulié"]}
+      - {nr: 3, name: "madeleine grieumard", vn: Madeleine, nn: Grieumard, rolle: mutter, g: w, ort: "La Bouffière"}
+      - {nr: 4, name: "joseph nouailles", vn: Joseph, nn: Nouailles, rolle: zeuge, g: m, ort: "La Bouffière", beruf: "travailleur (Tagelöhner)", unterschrift: nein}
+      - {nr: 5, name: "guillaume barré d. balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
+  - nr: 10
+    art: begraebnis
+    datum: 1771-11-23
+    bild: [1]
+    rand: "M."
+    titel: "Dominique, ein armer Durchreisender, zwanzig Jahre"
+    original: |-
+      L'an mil sept cents soixante onze et vingt et troisieme novembre a été
+      inhumé par moy vicaire soussigné Le corps d'un pauvre passant agé d'environ
+      vingt ans, qu'on nous a dit originaire du Lieu de La guepie pres de s<ain>t antonin
+      dioceze de rodez, et s'apeller dominique, presents dominique rouset tailleur du
+      present Lieu et bernard ruans [?] travailleur Lesquels requis de signer ont dit
+      ne savoir
+      Faydel vic<aire>
+    uebersetzung: |-
+      Am 23. November 1771 ist von mir, dem unterzeichneten Vikar, ein armer Durchreisender begraben worden, etwa zwanzig Jahre alt. Man sagte uns, er stamme aus Laguépie bei Saint-Antonin in der Diözese Rodez und heiße Dominique. Anwesend: der Schneider Dominique Rouset aus hiesigem Ort und der Tagelöhner Bernard Ruans [?]. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Faydel, Vikar.
+    personen:
+      - {nr: 1, name: "dominique", vn: Dominique, rolle: verstorben, g: m, ort: "Laguépie", alter: 20, bemerkung: "Familienname unbekannt"}
+      - {nr: 2, name: "dominique rouset", vn: Dominique, nn: Rouzet, rolle: zeuge, g: m, beruf: "tailleur (Schneider)", unterschrift: nein, varianten: [Rouset]}
+      - {nr: 3, name: "bernard ruans", vn: Bernard, nn: Ruans, rolle: zeuge, g: m, beruf: "travailleur (Tagelöhner)", unterschrift: nein, lesung: unsicher}
+  - nr: 11
+    art: begraebnis
+    datum: 1771-12-01
+    bild: [1]
+    rand: "M."
+    titel: "Antoine Nouailles, vierzig Jahre"
+    original: |-
+      L'an mil sept cents soixante onze et Le premier decembre Le corps d'antoine
+      nouailles agé d'environ quarante ans decedé a La metairie de Mr. mila [?]
+      au fauborg muni des sacrements de L'eglise a été inhumé par moy vicaire
+      soussigné dans Le cimetiere en presence de pierre coudi [?] dit sansou et pierre
+      laujou brassier de Mr. Lacombe de La mole Lesquels requis de signer ont dit
+      ne savoir
+      Faydel vic<aire>
+    uebersetzung: |-
+      Am 1. Dezember 1771 ist Antoine Nouailles, etwa vierzig Jahre alt, von mir, dem unterzeichneten Vikar, auf dem Friedhof begraben worden. Er starb auf dem Pachthof des Herrn Mila [?] in der Vorstadt, versehen mit den Sakramenten der Kirche. Anwesend: Pierre Coudi [?], genannt Sansou, und Pierre Laujou, Tagelöhner des Herrn Lacombe de La Mole. Sie sagten auf Nachfrage, dass sie nicht unterschreiben können. Faydel, Vikar.
+    anmerkungen:
+      - "Ob dieser Lacombe mit der Familie Lacombe aus Réalville und Caussade verwandt ist, steht nicht da."
+    personen:
+      - {nr: 1, name: "antoine nouailles", vn: Antoine, nn: Nouailles, rolle: verstorben, g: m, ort: "Vorstadt der Pfarrei", alter: 40}
+      - {nr: 2, name: "Mr. mila", nn: Mila, rolle: erwaehnt, g: m, stand: Monsieur, lesung: unsicher, bemerkung: "Besitzer eines Pachthofs in der Vorstadt"}
+      - {nr: 3, name: "pierre coudi dit sansou", vn: Pierre, nn: Coudi, rolle: zeuge, g: m, unterschrift: nein, lesung: unsicher, beiname: Sansou}
+      - {nr: 4, name: "pierre laujou", vn: Pierre, nn: Laujou, rolle: zeuge, g: m, beruf: "brassier (Tagelöhner)", unterschrift: nein}
+      - {nr: 5, name: "Mr. Lacombe de La mole", nn: Lacombe, rolle: erwaehnt, g: m, stand: Monsieur, beiname: "de La Mole"}
+  - nr: 12
+    art: begraebnis
+    datum: 1771-12-08
+    bild: [1]
+    rand: "M."
+    titel: "Thomase Auguié, fünf Wochen"
+    original: |-
+      L'an mil sept cents soixante onze et Le huitieme decembre Le corps de
+      thomase auguié née Le trente octobre dernier du Legitime mariage de
+      jean auguié metayer de d<emoise>lle bessé {me} aux fustiés [?] et de marie
+      [weiter auf der nächsten Seite]
+    uebersetzung: |-
+      Am 8. Dezember 1771 [ist] Thomase Auguié [begraben worden], geboren am vergangenen 30. Oktober in rechtmäßiger Ehe als Tochter des Jean Auguié, Pächter der Demoiselle Bessé in Les Fustiés [?], und der Marie [...]
+    personen:
+      - {nr: 1, name: "thomase auguié", vn: Thomase, nn: "Auguié", rolle: verstorben, g: w, alter: 0.1}
+      - {nr: 2, name: "jean auguié", vn: Jean, nn: "Auguié", rolle: vater, g: m, ort: "Les Fustiés", beruf: "métayer (Halbpächter)"}
+      - {nr: 3, name: "marie [...]", vn: Marie, rolle: mutter, g: w}
+      - {nr: 4, name: "dlle bessé", nn: "Bessé", rolle: erwaehnt, g: w, stand: Demoiselle}

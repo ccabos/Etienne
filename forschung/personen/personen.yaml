@@ -1532,12 +1532,59 @@ personen:
       - {id: C1737a-82.5, sicherheit: sicher}
       - {id: C1737-17.3, sicherheit: wahrscheinlich, grund: "Name und Weiler; die Tote ist seine Mutter, fünf Wochen nach der Hochzeit seiner Tochter"}
 
+  jean-cabos-paechter:
+    name: "Jean Cabos, Pächter in Britdou"
+    kreis: Cabos in der Umgebung
+    leben: "lebte 1771 in Britdou, verheiratet mit Jeanne Sudré"
+    erwaehnungen:
+      - {id: U1771-3.2, sicherheit: sicher}
+      - {id: U1771-5.2, sicherheit: sicher, grund: "Name, Beruf, Hof und Ehefrau; eine Woche später"}
+    notiz: "Nicht Etiennes Bruder Jean, der mit Jeanne Fournier verheiratet war. Verwandtschaft mit Laurens Cabos nicht belegt."
+
+  jeanne-sudre-cabos:
+    name: "Jeanne Sudré, verh. Cabos"
+    kreis: Cabos in der Umgebung
+    leben: "lebte 1771 in Britdou"
+    erwaehnungen:
+      - {id: U1771-3.3, sicherheit: sicher}
+      - {id: U1771-5.3, sicherheit: sicher, grund: "Name, Hof und Ehemann"}
+
+  pierre-cabos-1771:
+    name: "Pierre Cabos, Sohn des Pächters"
+    kreis: Cabos in der Umgebung
+    leben: "* 7. November 1771, begraben 14. November 1771"
+    erwaehnungen:
+      - {id: U1771-3.1, sicherheit: sicher}
+      - {id: U1771-5.1, sicherheit: sicher, grund: "Eltern und Geburtstag stimmen überein"}
+    notiz: "Nicht Etiennes Bruder Pierre, der 1747 geboren wurde."
+
+  marguerite-cabos-marciel:
+    name: "Marguerite Cabos, verh. Marciel"
+    kreis: Cabos in der Umgebung
+    leben: "1771 in der Vorstadt derselben Pfarrei"
+    erwaehnungen:
+      - {id: U1771-3.5, sicherheit: sicher}
+    notiz: "Schwester des Pächters Jean Cabos."
+
+  guillaume-barre-balso:
+    name: "Guillaume Barré, genannt Balso, Glöckner"
+    kreis: Ortspersonal
+    leben: "1771 in der Pfarrei U1771"
+    erwaehnungen:
+      - {id: U1771-1.3, sicherheit: sicher}
+      - {id: U1771-2.5, sicherheit: sicher, grund: "Name, Beruf und Wohnort"}
+      - {id: U1771-4.6, sicherheit: sicher, grund: "Name, Beruf und Wohnort"}
+      - {id: U1771-5.6, sicherheit: sicher, grund: "Name, Beruf und Wohnort"}
+      - {id: U1771-9.5, sicherheit: sicher, grund: "Name, Beiname und Beruf"}
+
 # Verwandtschaft, die aus mehreren Einträgen erschlossen ist. „wohl“ und „vielleicht“ gehören in die Art.
 vermutet:
   - {von: C1737a-21.3, art: "wohl Schwester", zu: C1737-6.2, grund: "Jean Teulières ist 1760 leiblicher Vetter des Jean Cabos (S1760-1)"}
   - {von: C1737a-21.2, art: "vielleicht Vater", zu: S1760-1.11, grund: "gleicher Name; der Advokat war mit einer Cabos verheiratet"}
 
 nicht_identisch:
+  - {a: U1771-3.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
+  - {a: U1771-5.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
   - {a: C1737-11.10, b: C1737-22.2, grund: "Der eine ist Schuhmacher, der andere Weber."}
   - {a: C1737-11.10, b: C1737-22.4, grund: "Der Schuhmacher unterschreibt, der Zeuge beim Begräbnis kann es nicht."}
   - {a: C1737-12.10, b: C1737-22.2, grund: "Der eine ist Schuhmacher, der andere Weber."}

@@ -2027,6 +2027,67 @@ R1771-6.3,1771-10-07,taufe,Réalville,Catherine doulet,Catherine,Doulet,mutter,w
 R1771-6.4,1771-10-07,taufe,Réalville,jean Carrel,Jean,Carrel,pate,m,,,,,nein,,sicher,,1686,1764,
 R1771-6.5,1771-10-07,taufe,Réalville,marie doulet,Marie,Doulet,patin,w,,,,,nein,,sicher,,1686,1764,
 R1771-6.6,1771-10-07,taufe,Réalville,jean Serrieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1681,1757,jean-serrieres
+U1771-0.1,1771-11-03,amtspersonen,unbekannte Pfarrei (Vikar Faydel),Faydel vic,,Faydel,priester,m,,vicaire (Vikar),,,ja,,sicher,,1683,1747,
+U1771-0.2,1771-11-03,amtspersonen,unbekannte Pfarrei (Vikar Faydel),Dellac curé,,Dellac,priester,m,,curé (Pfarrer),,,ja,,unsicher,,1683,1747,
+U1771-0.3,1771-11-03,amtspersonen,unbekannte Pfarrei (Vikar Faydel),Devernet ptre doyen,,Devernet,priester,m,,doyen (Dekan),,Bioule,ja,,unsicher,,1683,1747,
+U1771-1.1,1771-11-02,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume lacoste,Guillaume,Lacoste,zeuge,m,,métayer (Halbpächter),,Britdou,nein,,sicher,,1681,1757,
+U1771-1.2,1771-11-02,begraebnis,unbekannte Pfarrei (Vikar Faydel),s.r brenguier,,Brenguier,erwaehnt,m,,,Sieur,,,,sicher,,1681,1757,
+U1771-1.3,1771-11-02,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume barré,Guillaume,Barré,zeuge,m,,carrillonneur (Glöckner),,Vorstadt der Pfarrei,nein,,sicher,,1681,1757,guillaume-barre-balso
+U1771-2.1,1771-11-03,begraebnis,unbekannte Pfarrei (Vikar Faydel),charlotte Laparra,Charlotte,Laparra,verstorben,w,0.1,,,,,,sicher,,1769,1772,
+U1771-2.2,1771-11-03,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre Laparra,Pierre,Laparra,vater,m,,métayer (Halbpächter),,Les Alègres,,,sicher,,1696,1755,
+U1771-2.3,1771-11-03,begraebnis,unbekannte Pfarrei (Vikar Faydel),anne lacoste,Anne,Lacoste,mutter,w,,,,Les Alègres,,,sicher,,1721,1756,
+U1771-2.4,1771-11-03,begraebnis,unbekannte Pfarrei (Vikar Faydel),joseph marty,Joseph,Marty,zeuge,m,,,,Les Alègres,nein,,sicher,,1681,1757,
+U1771-2.5,1771-11-03,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume barré,Guillaume,Barré,zeuge,m,,carrillonneur (Glöckner),,Vorstadt der Pfarrei,nein,,sicher,,1681,1757,guillaume-barre-balso
+U1771-3.1,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),pierre cabos,Pierre,Cabos,kind,m,,,,Britdou,,,sicher,,1771,1771,pierre-cabos-1771
+U1771-3.2,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),jean cabos,Jean,Cabos,vater,m,,métayer (Halbpächter),,Britdou,,,sicher,,1696,1755,jean-cabos-paechter
+U1771-3.3,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),jeanne sudré,Jeanne,Sudré,mutter,w,,,,Britdou,,,sicher,,1721,1756,jeanne-sudre-cabos
+U1771-3.4,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),pierre rouquier,Pierre,Rouquier,pate,m,,travailleur (Tagelöhner),,,nein,,sicher,,1686,1764,
+U1771-3.5,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),marguerite cabos,Marguerite,Cabos,patin,w,,,,Vorstadt der Pfarrei,nein,,sicher,,1686,1764,marguerite-cabos-marciel
+U1771-3.6,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),le nommé marciel,,Marciel,erwaehnt,m,,,,Vorstadt der Pfarrei,,,sicher,,1681,1757,
+U1771-3.7,1771-11-07,taufe,unbekannte Pfarrei (Vikar Faydel),le munier de negrepelisse,Bernard,Audouy,erwaehnt,m,,meunier (Müller),,Nègrepelisse,,,sicher,,1681,1757,
+U1771-4.1,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),raymond faché lange,Raymond,Fachélange,verstorben,m,2.2,,,La Bouffière,,,sicher,,1767,1770,
+U1771-4.2,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre faché lange,Pierre,Fachélange,vater,m,,laboureur (Bauer),,La Bouffière,,,sicher,,1696,1755,
+U1771-4.3,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),antoinette feullieres,Antoinette,Feuillières,mutter,w,,,,La Bouffière,,,sicher,,1721,1756,
+U1771-4.4,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),de grenier dit murat,,de Grenier,erwaehnt,m,,,,,,,sicher,,1681,1757,
+U1771-4.5,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),joseph nouailhe,Joseph,Nouailles,zeuge,m,,tisserand (Weber),,La Bouffière,nein,,sicher,Nouailhe,1681,1757,
+U1771-4.6,1771-11-10,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume barré dit balso,Guillaume,Barré,zeuge,m,,carrillonneur (Glöckner),,Vorstadt der Pfarrei,nein,,sicher,,1681,1757,guillaume-barre-balso
+U1771-5.1,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre cabos,Pierre,Cabos,verstorben,m,0,,,Britdou,,,sicher,,1770,1772,pierre-cabos-1771
+U1771-5.2,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),jean cabos,Jean,Cabos,vater,m,,métayer (Halbpächter),,Britdou,,,sicher,,1696,1755,jean-cabos-paechter
+U1771-5.3,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),jeanne sudré,Jeanne,Sudré,mutter,w,,,,Britdou,,,sicher,,1721,1756,jeanne-sudre-cabos
+U1771-5.4,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),bernard audouy,Bernard,Audouy,erwaehnt,m,,meunier (Müller),,Nègrepelisse,,,sicher,,1681,1757,
+U1771-5.5,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume prevot,Guillaume,Prévôt,zeuge,m,,travailleur (Tagelöhner),,Britdou,nein,,sicher,,1681,1757,
+U1771-5.6,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume barré dit balso,Guillaume,Barré,zeuge,m,,carrillonneur (Glöckner),,Vorstadt der Pfarrei,nein,,sicher,,1681,1757,guillaume-barre-balso
+U1771-6.1,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),jean bouyssieres dit peyrot,Jean,Bouyssières,verstorben,m,70,travailleur (Tagelöhner),,Les Julios,,,sicher,,1692,1710,
+U1771-6.2,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume jordy,Guillaume,Jordy,zeuge,m,,tisserand (Weber),,Revel,nein,,sicher,,1681,1757,
+U1771-6.3,1771-11-14,begraebnis,unbekannte Pfarrei (Vikar Faydel),jean bouyssou,Jean,Bouyssou,zeuge,m,,valet (Knecht) des Pfarrers,,,nein,,sicher,,1681,1757,
+U1771-7.1,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),marie boyé,Marie,Boyé,kind,w,,,,,,,sicher,,1771,1771,
+U1771-7.2,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),guillaume boyé,Guillaume,Boyé,vater,m,,travailleur (Tagelöhner),,Les Crosés,,,sicher,,1696,1755,
+U1771-7.3,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),marie fauré,Marie,Fauré,mutter,w,,,,Les Crosés,,,sicher,,1721,1756,
+U1771-7.4,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),geraud fauré,Géraud,Fauré,pate,m,,laboureur (Bauer),,Britdou,nein,,sicher,,1686,1764,
+U1771-7.5,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),marie souloumiac,Marie,Souloumiac,patin,w,,,,Vorstadt der Pfarrei,nein,,sicher,,1686,1764,
+U1771-7.6,1771-11-17,taufe,unbekannte Pfarrei (Vikar Faydel),pierre suy,Pierre,Suy,erwaehnt,m,,tailleur (Schneider),,Vorstadt der Pfarrei,,,unsicher,,1681,1757,
+U1771-8.1,1771-11-20,taufe,unbekannte Pfarrei (Vikar Faydel),françois souloumiac,François,Souloumiac,kind,m,,,,,,,sicher,,1771,1771,
+U1771-8.2,1771-11-20,taufe,unbekannte Pfarrei (Vikar Faydel),pierre souloumiac,Pierre,Souloumiac,vater,m,,sabotier (Holzschuhmacher),,,,,sicher,,1696,1755,
+U1771-8.3,1771-11-20,taufe,unbekannte Pfarrei (Vikar Faydel),francoise claire boscus,Françoise Claire,Boscus,mutter,w,,,,,,,sicher,,1721,1756,
+U1771-8.4,1771-11-20,taufe,unbekannte Pfarrei (Vikar Faydel),françois rouquier,François,Rouquier,pate,m,,forgeron (Schmied),,,nein,,sicher,,1686,1764,
+U1771-8.5,1771-11-20,taufe,unbekannte Pfarrei (Vikar Faydel),marie bresangis,Marie,Bresangis,patin,w,,,,,nein,,unsicher,,1686,1764,
+U1771-9.1,1771-11-21,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre roulre,Pierre,Roulre,verstorben,m,0,,,La Bouffière,,,unsicher,Roulié,1770,1772,
+U1771-9.2,1771-11-21,begraebnis,unbekannte Pfarrei (Vikar Faydel),hugues roulre,Hugues,Roulre,vater,m,,,,La Bouffière,,,unsicher,Roulié,1696,1755,
+U1771-9.3,1771-11-21,begraebnis,unbekannte Pfarrei (Vikar Faydel),madeleine grieumard,Madeleine,Grieumard,mutter,w,,,,La Bouffière,,,sicher,,1721,1756,
+U1771-9.4,1771-11-21,begraebnis,unbekannte Pfarrei (Vikar Faydel),joseph nouailles,Joseph,Nouailles,zeuge,m,,travailleur (Tagelöhner),,La Bouffière,nein,,sicher,,1681,1757,
+U1771-9.5,1771-11-21,begraebnis,unbekannte Pfarrei (Vikar Faydel),guillaume barré d. balso,Guillaume,Barré,zeuge,m,,carrillonneur (Glöckner),,,nein,,sicher,,1681,1757,guillaume-barre-balso
+U1771-10.1,1771-11-23,begraebnis,unbekannte Pfarrei (Vikar Faydel),dominique,Dominique,,verstorben,m,20,,,Laguépie,,,sicher,,1748,1754,
+U1771-10.2,1771-11-23,begraebnis,unbekannte Pfarrei (Vikar Faydel),dominique rouset,Dominique,Rouzet,zeuge,m,,tailleur (Schneider),,,nein,,sicher,Rouset,1681,1757,
+U1771-10.3,1771-11-23,begraebnis,unbekannte Pfarrei (Vikar Faydel),bernard ruans,Bernard,Ruans,zeuge,m,,travailleur (Tagelöhner),,,nein,,unsicher,,1681,1757,
+U1771-11.1,1771-12-01,begraebnis,unbekannte Pfarrei (Vikar Faydel),antoine nouailles,Antoine,Nouailles,verstorben,m,40,,,Vorstadt der Pfarrei,,,sicher,,1726,1736,
+U1771-11.2,1771-12-01,begraebnis,unbekannte Pfarrei (Vikar Faydel),Mr. mila,,Mila,erwaehnt,m,,,Monsieur,,,,unsicher,,1681,1757,
+U1771-11.3,1771-12-01,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre coudi dit sansou,Pierre,Coudi,zeuge,m,,,,,nein,,unsicher,,1681,1757,
+U1771-11.4,1771-12-01,begraebnis,unbekannte Pfarrei (Vikar Faydel),pierre laujou,Pierre,Laujou,zeuge,m,,brassier (Tagelöhner),,,nein,,sicher,,1681,1757,
+U1771-11.5,1771-12-01,begraebnis,unbekannte Pfarrei (Vikar Faydel),Mr. Lacombe de La mole,,Lacombe,erwaehnt,m,,,Monsieur,,,,sicher,,1681,1757,
+U1771-12.1,1771-12-08,begraebnis,unbekannte Pfarrei (Vikar Faydel),thomase auguié,Thomase,Auguié,verstorben,w,0.1,,,,,,sicher,,1769,1772,
+U1771-12.2,1771-12-08,begraebnis,unbekannte Pfarrei (Vikar Faydel),jean auguié,Jean,Auguié,vater,m,,métayer (Halbpächter),,Les Fustiés,,,sicher,,1696,1755,
+U1771-12.3,1771-12-08,begraebnis,unbekannte Pfarrei (Vikar Faydel),marie [...],Marie,,mutter,w,,,,,,,sicher,,1721,1756,
+U1771-12.4,1771-12-08,begraebnis,unbekannte Pfarrei (Vikar Faydel),dlle bessé,,Bessé,erwaehnt,w,,,Demoiselle,,,,sicher,,1681,1757,
 S1907-1.1,1802-01-01,nachricht,Berlin / Caussade,Etienne Cabos,Etienne,Cabos,erwaehnt,m,,"barbier, dentiste, parfumeur (Barbier, Zahnarzt, Parfümeur)",,Berlin,,ja,sicher,,1712,1788,etienne-cabos
 S1907-1.2,1802-01-01,nachricht,Berlin / Caussade,le frère aîné,,Cabos,erwaehnt,m,,,,Caussade,,,sicher,,1729,1737,bruder-effigie
 S1907-2.1,1784-12-28,nachricht,Berlin / Caussade,Thomas Thuet,Thomas,Thuet,erwaehnt,m,,,,,,ja,sicher,,1694,1770,thomas-thuet

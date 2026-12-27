@@ -4,8 +4,7 @@ seite:
   ort: Réalville
   quellenart: Kirchenbuch (katholisch)
   jahr: 1729
-  datierung: "Das Jahr steht NICHT auf der Seite. 1729 ist aus dem Buch und der Ahnentafel übernommen."
-  jahr_sicher: false
+  datierung: "Sicher 1729. Das Jahr steht nicht auf dieser Seite, aber die folgenden Seiten 7–10 (R1729b) führen dasselbe Register weiter, und das nächste Register (R1730) beginnt mit einer Geburt vom 26. Dezember 1729 und einer Taufe vom 1. Januar 1730."
   sprache: Französisch
   schreiber: "Gisbert, Priester und Prior von Réalville"
   bilder:
@@ -15,8 +14,8 @@ seite:
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bemerkungen:
-    - "Kopf der Seite: „Sixieme page“ mit Paraphe. Unten links Paraphe „[Allard?] juge“, also ein amtlich paginiertes Register."
-    - "Auf der Gegenseite und am linken Rand nur Randvermerke sichtbar: „Septie[me page]“, „bapt“, „Mortu[aire]“, „mort“, „bap“, „Bap“, „bap“."
+    - "Kopf der Seite: „Sixieme page“ mit Paraphe. Unten links „Alard juge“: Honoré Alard, königlicher Rat und Richter von Réalville, zeichnet jede Seite ab."
+    - "Auf der Gegenseite und am linken Rand nur Randvermerke sichtbar: „Septie[me page]“, „bapt“, „Mortu[aire]“, „mort“, „bap“, „Bap“, „bap“. Diese Seite liegt jetzt vor: R1729b, Bild 1."
 eintraege:
   - nr: 1
     art: heirat
@@ -42,7 +41,7 @@ eintraege:
       Pierre Alauzet [Alauzel?] n<otai>re Royal Pierre Soulié marchant et
       autres soussignez avec nous. Gisbert p<res>tre Prieur de
       Realville
-      [Unterschriften:] =Rochiné [?]   J. Laëns
+      [Unterschriften:] Rochin   J. Laëns
     uebersetzung: |-
       Der Sieur Laurens Cabos, Kaufmann, wohnhaft in Caussade, und Demoiselle Marie Rey, wohnhaft in hiesiger Stadt, haben von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes am 14. Juli den Trausegen empfangen, nachdem das Aufgebot ordnungsgemäß an drei Sonntagen verkündet worden war, ohne Einspruch oder Hindernis; nachdem sie eifrig an Gottesdiensten und Unterweisungen teilgenommen hatten; nachdem sie im Angesicht der Kirche versprochen hatten, in der katholischen, apostolischen und römischen Religion zu leben und zu sterben und keine andere als diese anzuerkennen oder zu bekennen; nachdem sie zur Beichte erschienen waren, wie aus der unterschriebenen Bescheinigung des ehrwürdigen Paters Maisonneuve, Jesuit, und aus meiner eigenen Erklärung hervorgeht; und nachdem ich von Herrn Abbé de la Luzerne, Offizial und Generalvikar, beauftragt worden war, ihnen den Segen zu erteilen. Dies geschah in Gegenwart der Herren Raymond Rochin, Substitut des Königs, Joseph Laëns, Wundarzt, Pierre Alauzet, königlicher Notar, Pierre Soulié, Kaufmann, und anderer, die mit uns unterzeichnet haben. Gisbert, Priester, Prior von Réalville.
     anmerkungen:
@@ -52,9 +51,9 @@ eintraege:
     personen:
       - {nr: 1, name: "Laurens Cabos", vn: Laurens, nn: Cabos, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade}
       - {nr: 2, name: "Marie Rey", vn: Marie, nn: Rey, rolle: braut, g: w, stand: Demoiselle, ort: Réalville}
-      - {nr: 3, name: "Raymond Rochin", vn: Raymond, nn: Rochin, rolle: zeuge, g: m, beruf: "substitut du Roy (Vertreter des königlichen Prokurators)", unterschrift: ja, lesung: unsicher, varianten: [Rochiné, Rochine]}
+      - {nr: 3, name: "Raymond Rochin", vn: Raymond, nn: Rochin, rolle: zeuge, g: m, beruf: "substitut du Roy (Vertreter des königlichen Prokurators)", unterschrift: ja, varianten: [Rochiné, Rochine], bemerkung: "Lesung durch R1730-18 und R1730-37 gesichert"}
       - {nr: 4, name: "Joseph Laëns", vn: Joseph, nn: Laëns, rolle: zeuge, g: m, beruf: "chirurgien (Wundarzt)", unterschrift: ja}
-      - {nr: 5, name: "Pierre Alauzet", vn: Pierre, nn: Alauzet, rolle: zeuge, g: m, beruf: "notaire royal (königlicher Notar)", lesung: unsicher, varianten: [Alauzel]}
+      - {nr: 5, name: "Pierre Alauzet", vn: Pierre, nn: Alauzet, rolle: zeuge, g: m, beruf: "notaire royal (königlicher Notar)", varianten: [Alauzel], bemerkung: "Lesung durch R1731-6 gesichert"}
       - {nr: 6, name: "Pierre Soulié", vn: Pierre, nn: Soulié, rolle: zeuge, g: m, beruf: "marchand (Kaufmann)"}
       - {nr: 7, name: "Gisbert", nn: Gisbert, rolle: priester, g: m, beruf: "prêtre, prieur de Réalville (Prior)", ort: Réalville, unterschrift: ja}
       - {nr: 8, name: "R. P. Maisonneuve", nn: Maisonneuve, rolle: erwaehnt, g: m, beruf: "jésuite (Jesuit)"}

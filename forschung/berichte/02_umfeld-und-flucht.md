@@ -1,13 +1,13 @@
 # Bericht 02: Umfeld, Rolle der Familie und die Flucht
 
-Stand: 27. Dezember 2026, dritte Fassung mit der Stadtgeschichte von Galabert und Boscus (1908). Grundlage: 31 Registereinträge auf acht Aufnahmen und fünf Sekundärquellen. Das ist eine kleine Stichprobe; Aussagen über „die“ Bewohner von Caussade sind vorläufig.
+Stand: 27. Dezember 2026, vierte Fassung, ergänzt um Réalville 1729–1731. Grundlage: 140 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es erst 21 Einträge; Aussagen über „die“ Bewohner der Stadt sind vorläufig. Die neuen Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus.
 
 Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
 ## 1. Kurzfassung
 
 - Die Cabos gehörten zur lesenden, handelnden Oberschicht der Kleinstadt. Ihr Umfeld bestand aus Kaufleuten, Notaren, einem Advokaten und Wundärzten.
-- **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Das Paar galt der Kirche also wahrscheinlich als verdächtig.
+- **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Der Vergleich mit elf weiteren Paaren in Réalville zeigt: Diese Auflagen waren die Ausnahme. Das Paar galt der Kirche also als verdächtig.
 - Die Vorfahren lebten zwischen zwei Welten: 1729 nach außen katholisch, 1760 eine protestantische Trauung, 1771 wieder eine katholische.
 - **Ein Bruder Etiennes starb am 11. Dezember 1769 im Hospital von Cap-Français** in der Karibik (heute Cap-Haïtien, Haiti).
 - **Der ältere Bruder wurde in Caussade „pendu en effigie“, im Bildnis gehängt.** Er war also zum Tod verurteilt. Den Grund kannten auch die Verfasser von 1908 nicht. Ob er der Tote von 1769 ist, ist offen.
@@ -17,9 +17,9 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 
 ## 2. Wie man lebte
 
-**Schnell getauft.** Bei neun von zwölf Taufen lagen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
+**Schnell getauft.** In Caussade lagen bei neun von zwölf Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
 
-**Früh gestorben.** Unter den 15 Verstorbenen der Stichprobe sind acht Kinder, sieben davon höchstens drei Jahre alt. [Beleg]
+**Früh gestorben.** Unter den 15 Verstorbenen der ersten acht Aufnahmen sind acht Kinder, sieben davon höchstens drei Jahre alt. In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
 
 **Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Textil und Handwerk prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. [Beleg]
 
@@ -72,11 +72,13 @@ Feyt war der Pfarrer der Familie Cabos. 1747 unterschreibt er die Taufe von Pier
 
 Diese Auflagen galten laut Sorbonne für „Personen, deren Glaube ihm verdächtig ist“. Alle vier Punkte finden sich im Eintrag wieder, dazu der Sonderauftrag des Generalvikars. Wahrscheinlich galt also mindestens einer der beiden als heimlicher Protestant. [Schluss, gut gestützt]
 
-Drei Einschränkungen:
+Einschränkungen:
 
 - Das Glaubensversprechen allein beweist nichts. Die Sorbonne schreibt selbst, in Paris verlange man es „sogar bei Katholiken“. Erst die Häufung der Auflagen spricht für einen Verdacht.
 - Getraut hat nicht Feyt, sondern Prior Gisbert in Réalville. Ob er die Antwort der Sorbonne kannte, ist unbekannt; ähnliche Vorschriften können in der ganzen Diözese gegolten haben.
-- **Der beste Test steht noch aus:** Tragen andere Heiraten in Réalville um 1729 dieselben Auflagen? Wenn fast alle sie haben, war es dort nur die übliche Formel.
+- Es kann auch nur einer der beiden Partner gemeint gewesen sein.
+
+**Der wichtigste Test ist inzwischen gemacht.** Von elf weiteren Paaren, die zwischen Februar 1730 und April 1731 in Réalville heirateten, trägt nur eines dieselben Auflagen: Pierre Anglas und **Marie de Cabos**. Alle übrigen haben eine gewöhnliche Formel, auch jene, die Prior Gisbert selbst schrieb. Es war dort also nicht die übliche Formel ([Bericht 04, Abschnitt 2](04_realville-1729-1731.md)).
 
 ### Drei Hochzeiten, drei Wege
 
@@ -102,7 +104,8 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | Familie | Verbindung zu den Cabos | Warum wichtig |
 |---|---|---|
 | **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
-| **Larrieu** | „Cabos de Larrieu“ unterschreibt 1771 | unbekannte Schwester oder Tante; Notariatsakten Réalville |
+| **Larrieu** | „Larieu de cabos“ unterschreibt 1730, „Cabos de Larrieu“ 1771 | wohl zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
+| **Laëns, Alauzet, Rochin** | Trauzeugen 1729; Laëns ist 1730 Pate neben Marianne Larrieu | führende Schicht von Réalville; Alauzets Akten könnten den Ehevertrag enthalten |
 | **Teulières** | Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über fast 40 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
 | **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde |
@@ -203,7 +206,7 @@ Die Quellen nennen keinen Grund, nur eine Andeutung: „motifs moins avouables�
 - **Die Texte von 1907 und 1908 schöpfen aus denselben Briefen.** Zwei gedruckte Fassungen sind also nur ein Zeuge. Die Briefe lagen 1908 bei einer Mme Valmary, geb. Thuet; wo sie heute sind, ist unbekannt.
 - Die Verfasser sind bei Jahreszahlen ungenau. Etienne war schon 1772 in Stettin, nicht erst „vers 1775“. Holland wurde 1795 von Frankreich besetzt, nicht 1791 oder 1792.
 - Wertungen wie „Abenteurer“ stammen von den Verfassern oder den Briefschreibern und sind keine Tatsachen.
-- Das Jahr 1729 der Heirat steht nicht auf der Seite, sondern stammt aus Buch und Ahnentafel.
+- Das Jahr 1729 der Heirat steht nicht auf der Seite, ist aber durch die Folgeseiten gesichert.
 - Der Ehevertrag von 1760 und die protestantische Trauung sind nur als moderner Auszug bekannt.
 - Feyt schätzt 1728 die Hälfte der Stadt als protestantisch; Lenglet errechnet aus den Registern um 1780 höchstens 14 %. Beides kann stimmen, wenn viele nach außen katholisch lebten.
 - Einige Fachtexte waren nur über Suchauszüge zugänglich; sie sind oben gekennzeichnet.

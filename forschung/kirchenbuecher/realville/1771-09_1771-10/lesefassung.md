@@ -210,7 +210,7 @@ Lacombe p.tre deputé   gisbert prieur
 | R1771-4.5 | feus S.r Laurent Cabos | Vater der Braut | bourgeois (Bürger); Sieur | Laurens Cabos |
 | R1771-4.6 | Dem.lle marie Rey | Mutter der Braut | Demoiselle | Marie Rey |
 | R1771-4.7 | jean pierre Lacombe | Geistlicher | prêtre obituaire (Obituarpriester); Caussade; unterschreibt |  |
-| R1771-4.8 | M.e antoine gisbert | Geistlicher | prieur curé de Réalville (Prior); Réalville; unterschreibt |  |
+| R1771-4.8 | M.e antoine gisbert | Geistlicher | prieur curé de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
 | R1771-4.9 | M.e geraud Lacombe | Zeuge/Zeugin | avocat en parlement (Advokat); Maître; Caussade; unterschreibt |  |
 | R1771-4.10 | pierre Larrieu | Zeuge/Zeugin | notaire (Notar); Réalville; unterschreibt | Pierre Larrieu, Notar |
 | R1771-4.11 | m.e Dominique espanel | Zeuge/Zeugin | curé de Sainte-Catherine (Pfarrer); Réalville; unterschreibt |  |

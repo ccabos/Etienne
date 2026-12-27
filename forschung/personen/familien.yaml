@@ -3,9 +3,9 @@
 familien:
   - name: Cabos
     konfession: nach außen katholisch, protestantischer Hintergrund
-    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt"
-    vorbehalt: "Abstammung von Isaac nicht belegt"
-    belege: [S1908-1, R1729-1, S1760-2, R1771-4, S1908-11]
+    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1730 leben in Réalville auch ein Sergeweber Jean, eine Françoise und eine Marie Cabos, letztere mit denselben Auflagen getraut; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt"
+    vorbehalt: "Abstammung von Isaac und Verwandtschaft mit den Cabos in Réalville nicht belegt"
+    belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11]
   - name: Thuet
     konfession: protestantisch, Kinder katholisch getauft
     bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville"
@@ -36,9 +36,23 @@ familien:
     belege: [S1908-5, C1737-6]
   - name: Rey
     konfession: unbekannt
-    bekannt: "1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié"
-    vorbehalt: "häufiger Name; Verwandtschaft mit Etiennes Mutter Marie Rey nicht belegt"
-    belege: [S1908-10, R1729-1]
+    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié"
+    vorbehalt: "häufiger Name; keine dieser Verwandtschaften mit Marie ist belegt"
+    belege: [S1908-10, R1729-1, R1730-9, R1731-31]
+  - name: Larrieu
+    konfession: nicht genannt
+    bekannt: "In Réalville zweimal mit den Cabos verbunden: 1730 unterschreibt Marianne Larrieu als „Larieu de cabos“, 1771 eine Cabos als „Cabos de larrieu“ neben dem Notar Pierre Larrieu; Antoine Larrieu ist 1729 Zeuge beim Notar Alauzet"
+    vorbehalt: "Welcher Cabos Marianne geheiratet hat, ist offen"
+    belege: [R1729b-6, R1730-12, R1730-16, R1771-4]
+  - name: Laëns
+    konfession: nicht genannt
+    bekannt: "Joseph, Wundarzt, ist 1729 Trauzeuge von Laurens Cabos und 1730 Pate neben Marianne Larrieu"
+    belege: [R1729-1, R1729b-6, R1730-12, R1730-55]
+  - name: Alauzet
+    konfession: nicht genannt
+    bekannt: "Pierre, Notar, ist 1729 Trauzeuge von Laurens Cabos und stirbt am 25. Januar 1731; Hugues unterschreibt 1729"
+    vorbehalt: "Der Trauzeuge und der Verstorbene tragen Namen und Beruf gemeinsam"
+    belege: [R1729-1, R1729b-6, R1729b-15, R1731-6]
   - name: Boudet
     konfession: protestantisch
     bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle"

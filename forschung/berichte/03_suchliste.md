@@ -6,15 +6,16 @@ Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher lieg
 
 | Nr. | Was | Welche Frage es klärt |
 |---|---|---|
-| 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis 1737 | Wer war der ältere Bruder? Wann wurde Jean geboren? |
+| 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis 1737 | Wer war der ältere Bruder? Wann wurde Jean geboren? In Réalville wurde bis Juni 1731 kein Kind des Paares getauft, also ist Caussade der richtige Ort. |
 | 2 | **Cap-Français, Saint-Domingue, Dezember 1769**: Begräbnisse der Pfarrei und Tote des Hospitals, bei den [Archives nationales d'outre-mer](http://anom.archivesnationales.culture.gouv.fr/caomec2/recherche.php?territoire=SAINT-DOMINGUE). Gestorben am 11. Dezember, Name Cabos, auch Cabot, Cabau, Cabosse | Wie hieß der Bruder, wie alt war er, was tat er dort? Ob genau dieser Jahrgang erhalten ist, weiß ich nicht. |
-| 3 | **Protestantische Register Caussade ab 1763, alte Signatur GG 18**, und 1779–1786, AD 82, ac037-gg15: Cabos, Fournier, Thuet, Teulières | Bekamen Jean und Jeanne nach 1762 Kinder in Caussade? Wenn ja, war er nicht der Verurteilte. |
-| 4 | **Vortrag von Jean Badia über die Kaufleute und Sklavenhändler von Caussade (2015)**, [bei docplayer](http://docplayer.fr/36814482-Navigateurs-negociants-et-negriers-caussadais-au-xviiieme-jean-badia-les-amis-du-vieux-caussade-et-de-son-pays-caussade-le-31-janvier-2015.html) | Benutzt vermutlich die Thuet-Briefe. Wo liegen sie heute? Wird Cabos genannt? |
-| 5 | **Taufen Caussade 1760 bis 1775**, Kinder von Jean Cabos und Jeanne Fournier | wie Nr. 3, falls sie katholisch taufen ließen |
+| 3 | **Akten des Notars Pierre Alauzet, Réalville, bis Januar 1731**, vor allem Eheverträge 1729–1730 (Archives départementales de Tarn-et-Garonne, Notariat) | Ehevertrag Cabos-Rey vom Sommer 1729: Namen der Eltern von Laurens und Marie, Mitgift, Verwandte. Vielleicht auch die Verträge von Jean und Marie Cabos 1730 |
+| 4 | **Protestantische Register Caussade ab 1763, alte Signatur GG 18**, und 1779–1786, AD 82, ac037-gg15: Cabos, Fournier, Thuet, Teulières | Bekamen Jean und Jeanne nach 1762 Kinder in Caussade? Wenn ja, war er nicht der Verurteilte. |
+| 5 | **Vortrag von Jean Badia über die Kaufleute und Sklavenhändler von Caussade (2015)**, [bei docplayer](http://docplayer.fr/36814482-Navigateurs-negociants-et-negriers-caussadais-au-xviiieme-jean-badia-les-amis-du-vieux-caussade-et-de-son-pays-caussade-le-31-janvier-2015.html) | Benutzt vermutlich die Thuet-Briefe. Wo liegen sie heute? Wird Cabos genannt? |
+| 6 | **Taufen Caussade 1760 bis 1775**, Kinder von Jean Cabos und Jeanne Fournier | wie Nr. 4, falls sie katholisch taufen ließen |
 
-Die Seiten zu Nr. 2 und 4 kann ich von hier aus nicht öffnen.
+Die Seiten zu Nr. 2 und 5 kann ich von hier aus nicht öffnen.
 
-Erledigt: [Galabert/Boscus](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) (Stadtgeschichte), [Donat](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) (Anfrage an die Sorbonne) und [Lenglet](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) (Protestanten in Caussade).
+Erledigt: Réalville September 1729 bis Juni 1731 ([Bericht 04](04_realville-1729-1731.md)); damit sind das Hochzeitsjahr und die Frage nach der üblichen Trauformel geklärt. Außerdem [Galabert/Boscus](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) (Stadtgeschichte), [Donat](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) (Anfrage an die Sorbonne) und [Lenglet](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) (Protestanten in Caussade).
 
 ### Die wichtigste Spur: die Briefe der Familie Thuet
 
@@ -35,11 +36,13 @@ Einen Anfragebrief auf Französisch kann ich vorbereiten.
 | Sterberegister Caussade, 14.–16. Brumaire an V (4.–6. November 1796) | Echter Sterbeeintrag Jean Cabos: Alter, Eltern, wer meldete den Tod |
 | Begräbnisse Caussade und Réalville 1760–1771 (Marie Rey auch früher, ab 1748) | Tod von Laurens Cabos und Marie Rey |
 | Heiraten Réalville und Caussade 1750–1771, Larrieu × Cabos | Wer war „Cabos de Larrieu“? |
+| **Heiraten Réalville und Caussade vor Februar 1730, Cabos × Larrieu** | Wer war der Mann der Marianne Larrieu, die 1730 als „Larieu de cabos“ unterschreibt? |
+| Réalville ab Juli 1731, Taufen und Begräbnisse | Weitere Patenschaften der Marianne Larrieu; Kinder der Cabos in Réalville |
+| Bruniquel und Réalville um 1700–1710, Rey | Herkunft der Marie Rey; ein Pierre Rey aus Bruniquel ist 1731 Pate in Réalville |
 | Taufe Anne Cabos, Caussade um 1741–1743 | Paten, weiteres Netzwerk |
 | Taufen und Heiraten Cabos, Rey, Lacombe, Teulières vor 1729 | Gemeinsame Urgroßeltern von Anne und Pierre Lacombe |
 | Seite nach dem 17. Juli 1737 in Caussade | Vervollständigt den Heiratseintrag C1737-8 |
-| Seite vor dem 14. Juli 1729 in Réalville | Sichert das Jahr der Heirat |
-| **Weitere Heiraten in Réalville 1728–1731**, fünf bis zehn Beispiele | Waren die Auflagen von 1729 eine Ausnahme oder die übliche Formel? |
+| Réalville, Seiten 1–5 des Registers von 1729 | Weitere Heiraten zum Vergleich mit der von Laurens |
 
 ## C. Andere Archive
 
@@ -63,4 +66,4 @@ Die französischsprachigen Register aus Rotterdam und Berlin sowie die Stettiner
 
 ## Was zu jedem Bild dazugehört
 
-Ort und Pfarrei, Art und Jahr des Registers, Signatur, Bildnummer und wenn möglich der Link. Ohne diese Angaben lässt sich eine Seite später kaum wiederfinden. Bei den fünf erfassten Registerabschnitten fehlt sie noch; nur für Caussade 1737 ist sie vermutlich bekannt.
+Ort und Pfarrei, Art und Jahr des Registers, Signatur, Bildnummer und wenn möglich der Link. Ohne diese Angaben lässt sich eine Seite später kaum wiederfinden. Bei den acht erfassten Registerabschnitten fehlt die Signatur noch; nur für Caussade 1737 ist sie vermutlich bekannt. Bei den Seiten aus Ancestry hilft ein Bildschirmfoto, auf dem Titel und Bildnummer zu sehen sind.

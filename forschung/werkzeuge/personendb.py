@@ -278,8 +278,12 @@ class Datenbank:
                 rolle[p["rolle"]].append(f"{eid}.{p['nr']}")
             haupt = rolle["kind"] or rolle["verstorben"]
 
+            # Mehrere Paare oder Zwillinge in einem Eintrag: „gruppe“ hält die Paten und Partner auseinander.
+            gruppe = {f"{eid}.{p['nr']}": p.get("gruppe") for p in e.get("personen") or []}
+
             def verbinde(von, art, zu, klasse):
-                self.bez.extend((v, art, z, klasse) for v in von for z in zu if v != z)
+                self.bez.extend((v, art, z, klasse) for v in von for z in zu
+                                if v != z and (gruppe[v] is None or gruppe[z] is None or gruppe[v] == gruppe[z]))
 
             verbinde(rolle["vater"], "Vater", haupt, "familie")
             verbinde(rolle["mutter"], "Mutter", haupt, "familie")
@@ -728,7 +732,8 @@ def netzwerk(db):
         if a != b:
             kanten.setdefault((a, b, art), (klasse, []))[1].append(db.erw[von].eintrag_id)
     ist_cabos = {key(e.id) for e in db.erw.values() if e.nn == "Cabos"}
-    nah = {k: v for k, v in kanten.items() if ist_cabos & {k[0], k[1]}}
+    kern = ist_cabos | {key(e.id) for e in db.erw.values() if "Cabos" in e.roh.get("nn_alt", [])}   # Ehefrauen
+    nah = {k: v for k, v in kanten.items() if kern & {k[0], k[1]}}
     dabei = {x for k in nah for x in k[:2]}
     # Beziehungen der Nachbarn untereinander, soweit sie Familie sind
     nah.update({k: v for k, v in kanten.items() if k[0] in dabei and k[1] in dabei and v[0] in ("familie", "ehe", "hinweis")})

@@ -47,11 +47,13 @@ Getraut hat Gisbert, Prior von Réalville, „in der Kirche des hiesigen Ortes�
 
 ![Heirat 1729](belege/1729-07-14_heirat-realville.jpg)
 
+Das Jahr 1729 steht nicht auf der Seite selbst. Seit der Lesung der Folgeseiten ist es trotzdem sicher: Das nächste Register beginnt mit einer Geburt vom Dezember 1729 und einer Taufe vom 1. Januar 1730 ([Bericht 04](04_realville-1729-1731.md)).
+
 Quelle: [R1729-1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md)
 
 ### 4. Eine unbekannte Cabos und zwei tote Eltern im Jahr 1771
 
-- Bei Annes Hochzeit unterschreibt eine **„Cabos de larrieu“**, vermutlich die Frau des Notars Pierre Larrieu. Sie fehlt im Stammbaum.
+- Bei Annes Hochzeit unterschreibt eine **„Cabos de larrieu“**, vermutlich die Frau des Notars Pierre Larrieu. Sie fehlt im Stammbaum. Schon 1730 unterschreibt in Réalville umgekehrt eine „Larieu de cabos“ ([Bericht 04](04_realville-1729-1731.md)).
 - Vor den Namen der Eltern steht „**feus**“ im Plural. Das Buch liest „feu“ und bezieht es nur auf den Vater. Anne handelt außerdem als „vollkommen freie Person“. Vermutlich war also auch **Marie Rey vor Oktober 1771 tot**.
 
 ![feus](belege/1771-10-02_feus-laurent-cabos.jpg)

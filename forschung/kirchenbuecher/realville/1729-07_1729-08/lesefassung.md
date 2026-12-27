@@ -7,8 +7,8 @@
 | Kennung | R1729 |
 | Ort | Réalville |
 | Quellenart | Kirchenbuch (katholisch) |
-| Jahr | 1729 (erschlossen) |
-| Datierung | Das Jahr steht NICHT auf der Seite. 1729 ist aus dem Buch und der Ahnentafel übernommen. |
+| Jahr | 1729 |
+| Datierung | Sicher 1729. Das Jahr steht nicht auf dieser Seite, aber die folgenden Seiten 7–10 (R1729b) führen dasselbe Register weiter, und das nächste Register (R1730) beginnt mit einer Geburt vom 26. Dezember 1729 und einer Taufe vom 1. Januar 1730. |
 | Schreiber | Gisbert, Priester und Prior von Réalville |
 | Archiv | vermutlich Archives départementales de Tarn-et-Garonne, Réalville |
 | Signatur | fehlt noch |
@@ -16,8 +16,8 @@
 
 **Zur Seite**
 
-- Kopf der Seite: „Sixieme page“ mit Paraphe. Unten links Paraphe „[Allard?] juge“, also ein amtlich paginiertes Register.
-- Auf der Gegenseite und am linken Rand nur Randvermerke sichtbar: „Septie[me page]“, „bapt“, „Mortu[aire]“, „mort“, „bap“, „Bap“, „bap“.
+- Kopf der Seite: „Sixieme page“ mit Paraphe. Unten links „Alard juge“: Honoré Alard, königlicher Rat und Richter von Réalville, zeichnet jede Seite ab.
+- Auf der Gegenseite und am linken Rand nur Randvermerke sichtbar: „Septie[me page]“, „bapt“, „Mortu[aire]“, „mort“, „bap“, „Bap“, „bap“. Diese Seite liegt jetzt vor: R1729b, Bild 1.
 
 ![Seite 1](seite-1.jpg)
 
@@ -51,7 +51,7 @@ Raymond Rochin substitut du Roy, Joseph Laëns chirurgien
 Pierre Alauzet [Alauzel?] n‹otai›re Royal Pierre Soulié marchant et
 autres soussignez avec nous. Gisbert p‹res›tre Prieur de
 Realville
-[Unterschriften:] =Rochiné [?]   J. Laëns
+[Unterschriften:] Rochin   J. Laëns
 ```
 
 **Übersetzung**
@@ -68,11 +68,11 @@ Realville
 |---|---|---|---|---|
 | R1729-1.1 | Laurens Cabos | Bräutigam | marchand (Kaufmann); Sieur; Caussade | Laurens Cabos |
 | R1729-1.2 | Marie Rey | Braut | Demoiselle; Réalville | Marie Rey |
-| R1729-1.3 | Raymond Rochin | Zeuge/Zeugin | substitut du Roy (Vertreter des königlichen Prokurators); unterschreibt; Lesung unsicher (auch: Rochiné, Rochine) |  |
-| R1729-1.4 | Joseph Laëns | Zeuge/Zeugin | chirurgien (Wundarzt); unterschreibt |  |
-| R1729-1.5 | Pierre Alauzet | Zeuge/Zeugin | notaire royal (königlicher Notar); Lesung unsicher (auch: Alauzel) |  |
+| R1729-1.3 | Raymond Rochin | Zeuge/Zeugin | substitut du Roy (Vertreter des königlichen Prokurators); Lesung durch R1730-18 und R1730-37 gesichert; unterschreibt | Raymond Rochin, Vertreter des königlichen Prokurators |
+| R1729-1.4 | Joseph Laëns | Zeuge/Zeugin | chirurgien (Wundarzt); unterschreibt | Joseph Laëns, Wundarzt |
+| R1729-1.5 | Pierre Alauzet | Zeuge/Zeugin | notaire royal (königlicher Notar); Lesung durch R1731-6 gesichert | Pierre Alauzet, Notar |
 | R1729-1.6 | Pierre Soulié | Zeuge/Zeugin | marchand (Kaufmann) |  |
-| R1729-1.7 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt |  |
+| R1729-1.7 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
 | R1729-1.8 | R. P. Maisonneuve | erwähnt | jésuite (Jesuit) |  |
 | R1729-1.9 | l'abbé de la Luzerne | erwähnt | official et vicaire général (Offizial und Generalvikar) |  |
 

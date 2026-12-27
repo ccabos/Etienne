@@ -66,16 +66,399 @@ C1797-3.3,Catherine Lescot,Mutter,C1797-3.1,Jacques Souloumiac,familie,C1797-3
 C1797-4.2,Antoine Teulières,Verwandter,jeanne-fournier,Jeanne Fournier,familie,C1797-4
 C1797-5.2,Antoine Guibert,Schwiegersohn,C1797-5.1,Jean Baptiste Conte,familie,C1797-5
 C1797-6.2,Jean Hugues Lonjou,Schwager,C1797-6.1,Jean Alguié,familie,C1797-6
-R1729-1.3,Raymond Rochin,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
-R1729-1.4,Joseph Laëns,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
-R1729-1.5,Pierre Alauzet,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 R1729-1.6,Pierre Soulié,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
-R1729-1.7,Gisbert,Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 R1729-2.2,Jacques Cayla,Vater,R1729-2.1,Catherine Cayla,familie,R1729-2
 R1729-2.2,Jacques Cayla,verheiratet,R1729-2.3,Jeanne Gaujeran,ehe,R1729-2
 R1729-2.3,Jeanne Gaujeran,Mutter,R1729-2.1,Catherine Cayla,familie,R1729-2
 R1729-2.4,Antoine Cayla,Pate,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
 R1729-2.5,Catherine Mercadié,Patin,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
+R1729b-1.2,Barthélemy Vernhes,Vater,R1729b-1.1,Antoine Vernhes,familie,R1729b-1
+R1729b-1.2,Barthélemy Vernhes,verheiratet,R1729b-1.3,Salvie Bouyres,ehe,R1729b-1
+R1729b-1.3,Salvie Bouyres,Mutter,R1729b-1.1,Antoine Vernhes,familie,R1729b-1
+R1729b-1.4,Antoine Maurel,Pate,R1729b-1.1,Antoine Vernhes,patenschaft,R1729b-1
+R1729b-1.5,Jeanne Brugines,Patin,R1729b-1.1,Antoine Vernhes,patenschaft,R1729b-1
+R1729b-10.5,Marguerite Bistourri,Patin,R1729b-10.1,Honoré Rousseau,patenschaft,R1729b-10
+R1729b-11.2,Antoine Andrieu,Vater,R1729b-11.1,Jean Andrieu,familie,R1729b-11
+R1729b-11.2,Antoine Andrieu,verheiratet,R1729b-11.3,Marie Boissy,ehe,R1729b-11
+R1729b-11.3,Marie Boissy,Mutter,R1729b-11.1,Jean Andrieu,familie,R1729b-11
+R1729b-11.4,Jean Boissy,Pate,R1729b-11.1,Jean Andrieu,patenschaft,R1729b-11
+R1729b-11.5,Marie Laëns,Patin,R1729b-11.1,Jean Andrieu,patenschaft,R1729b-11
+R1729b-14.4,Jean Burgères,Pate,R1729b-14.1,Jean Fouissac,patenschaft,R1729b-14
+R1729b-14.5,Marie Lafite,Patin,R1729b-14.1,Jean Fouissac,patenschaft,R1729b-14
+R1729b-15.2,Samuel Benech,Vater,R1729b-15.1,Marie Benech,familie,R1729b-15
+R1729b-15.2,Samuel Benech,verheiratet,R1729b-15.3,Louise Françoise Durade,ehe,R1729b-15
+R1729b-15.3,Louise Françoise Durade,Mutter,R1729b-15.1,Marie Benech,familie,R1729b-15
+R1729b-15.4,Hugues Alauzet,Pate,R1729b-15.1,Marie Benech,patenschaft,R1729b-15
+R1729b-15.5,Marie Lagarde,Patin,R1729b-15.1,Marie Benech,patenschaft,R1729b-15
+R1729b-15.6,Jean Durand,Zeuge,R1729b-15.1,Marie Benech,zeugnis,R1729b-15
+R1729b-15.7,Durade,Großvater,R1729b-15.1,Marie Benech,familie,R1729b-15
+R1729b-15.7,Durade,Vater,R1729b-15.3,Louise Françoise Durade,familie,R1729b-15
+R1729b-16.4,Pierre Sahuc,Pate,R1729b-16.1,Jean Froun,patenschaft,R1729b-16
+R1729b-16.5,Jeanne Froun,Patin,R1729b-16.1,Jean Froun,patenschaft,R1729b-16
+R1729b-17.2,Guillaume Valès,Vater,R1729b-17.1,Jean Valès,familie,R1729b-17
+R1729b-17.2,Guillaume Valès,verheiratet,R1729b-17.3,Jeanne Novalles,ehe,R1729b-17
+R1729b-17.3,Jeanne Novalles,Mutter,R1729b-17.1,Jean Valès,familie,R1729b-17
+R1729b-17.4,Jean Timbal,Pate,R1729b-17.1,Jean Valès,patenschaft,R1729b-17
+R1729b-17.5,Marie Novalles,Patin,R1729b-17.1,Jean Valès,patenschaft,R1729b-17
+R1729b-4.2,Antoine Gautier,Vater,R1729b-4.1,Elisabeth Gautier,familie,R1729b-4
+R1729b-4.2,Antoine Gautier,verheiratet,R1729b-4.3,Jeanne Soulié,ehe,R1729b-4
+R1729b-4.3,Jeanne Soulié,Mutter,R1729b-4.1,Elisabeth Gautier,familie,R1729b-4
+R1729b-4.4,Pierre Soulié,Pate,R1729b-4.1,Elisabeth Gautier,patenschaft,R1729b-4
+R1729b-4.5,Elisabeth Gautier,Patin,R1729b-4.1,Elisabeth Gautier,patenschaft,R1729b-4
+R1729b-4.6,Jean Soulié,Zeuge,R1729b-4.1,Elisabeth Gautier,zeugnis,R1729b-4
+R1729b-4.7,Pierre Petit,Zeuge,R1729b-4.1,Elisabeth Gautier,zeugnis,R1729b-4
+R1729b-5.2,Jean Crouzou,Vater,R1729b-5.1,Pierre Crouzou,familie,R1729b-5
+R1729b-5.2,Jean Crouzou,verheiratet,R1729b-5.3,Marie Valès,ehe,R1729b-5
+R1729b-5.3,Marie Valès,Mutter,R1729b-5.1,Pierre Crouzou,familie,R1729b-5
+R1729b-5.4,Pierre Crouzou,Pate,R1729b-5.1,Pierre Crouzou,patenschaft,R1729b-5
+R1729b-5.5,Marie Clemens,Patin,R1729b-5.1,Pierre Crouzou,patenschaft,R1729b-5
+R1729b-6.3,Marie Meux,Mutter,R1729b-6.1,Joseph Alauzet,familie,R1729b-6
+R1729b-6.5,Jeanne Alauzet,Patin,R1729b-6.1,Joseph Alauzet,patenschaft,R1729b-6
+R1729b-6.6,Antoine Larrieu,Zeuge,R1729b-6.1,Joseph Alauzet,zeugnis,R1729b-6
+R1729b-7.2,Jean Couffinhal,Vater,R1729b-7.1,Marie Couffinhal,familie,R1729b-7
+R1729b-7.2,Jean Couffinhal,verheiratet,jeanne-firme,Jeanne Firme,ehe,R1729b-7
+R1729b-7.4,Jacques Couffinhal,Pate,R1729b-7.1,Marie Couffinhal,patenschaft,R1729b-7
+R1729b-7.6,Marie Laëns,Patin,R1729b-7.1,Marie Couffinhal,patenschaft,R1729b-7
+R1729b-9.2,Antoine Pouzelgues,verheiratet,R1729b-9.1,Antoinette Couffut,ehe,R1729b-9
+R1730-1.4,Jean Lafite,Pate,R1730-1.1,Jean Lafite,patenschaft,R1730-1
+R1730-1.5,Jeanne Falguières,Patin,R1730-1.1,Jean Lafite,patenschaft,R1730-1
+R1730-10.2,François Marmiesse,Vater,R1730-10.1,Marguerite Marmiesse,familie,R1730-10
+R1730-10.2,François Marmiesse,verheiratet,R1730-10.3,Marthe Fuzié,ehe,R1730-10
+R1730-10.3,Marthe Fuzié,Mutter,R1730-10.1,Marguerite Marmiesse,familie,R1730-10
+R1730-10.4,Pierre Lafon,Pate,R1730-10.1,Marguerite Marmiesse,patenschaft,R1730-10
+R1730-10.5,Marthe Fuzié,Patin,R1730-10.1,Marguerite Marmiesse,patenschaft,R1730-10
+R1730-11.2,Isaac Prunet,Vater,R1730-11.1,Jeanne Prunet,familie,R1730-11
+R1730-11.2,Isaac Prunet,verheiratet,R1730-11.3,Suzanne Lombral,ehe,R1730-11
+R1730-11.3,Suzanne Lombral,Mutter,R1730-11.1,Jeanne Prunet,familie,R1730-11
+R1730-11.4,Tobie Tibaudet,Pate,R1730-11.1,Jeanne Prunet,patenschaft,R1730-11
+R1730-11.5,Antoinette Delpech,Patin,R1730-11.1,Jeanne Prunet,patenschaft,R1730-11
+R1730-12.2,Thomas Bourrel,Vater,R1730-12.1,Claire Bourrel,familie,R1730-12
+R1730-12.2,Thomas Bourrel,verheiratet,R1730-12.3,Esther Durade,ehe,R1730-12
+R1730-12.3,Esther Durade,Mutter,R1730-12.1,Claire Bourrel,familie,R1730-12
+R1730-13.3,Pierre Loubradou,Zeuge,jean-cabos-sergeweber,"Jean Cabos, Sergeweber",zeugnis,R1730-13
+R1730-13.4,Pierre Constans,Vater,R1730-13.5,Jean Constans,familie,R1730-13
+R1730-13.5,Jean Constans,Zeuge,jean-cabos-sergeweber,"Jean Cabos, Sergeweber",zeugnis,R1730-13
+R1730-14.2,Jean Cambou,Vater,R1730-14.1,Suzanne Cambou,familie,R1730-14
+R1730-14.2,Jean Cambou,verheiratet,R1730-14.3,Jeanne Burgères,ehe,R1730-14
+R1730-14.3,Jeanne Burgères,Mutter,R1730-14.1,Suzanne Cambou,familie,R1730-14
+R1730-14.4,Antoine Burgères,Pate,R1730-14.1,Suzanne Cambou,patenschaft,R1730-14
+R1730-14.5,Suzanne Viala,Patin,R1730-14.1,Suzanne Cambou,patenschaft,R1730-14
+R1730-15.2,Jean Lengou,Vater,R1730-15.1,Pierre Lengou,familie,R1730-15
+R1730-15.2,Jean Lengou,verheiratet,R1730-15.3,Jeanne Thou,ehe,R1730-15
+R1730-15.3,Jeanne Thou,Mutter,R1730-15.1,Pierre Lengou,familie,R1730-15
+R1730-15.4,Pierre Souliac,Pate,R1730-15.1,Pierre Lengou,patenschaft,R1730-15
+R1730-15.5,Marie Sabès,Patin,R1730-15.1,Pierre Lengou,patenschaft,R1730-15
+R1730-16.3,Marguerite Bourges,Mutter,R1730-16.1,Pierre Cuquel,familie,R1730-16
+R1730-18.2,Nicolas Soubry,Vater,R1730-18.1,Barthélemy Soubry,familie,R1730-18
+R1730-18.2,Nicolas Soubry,verheiratet,R1730-18.3,Claire Sentou,ehe,R1730-18
+R1730-18.3,Claire Sentou,Mutter,R1730-18.1,Barthélemy Soubry,familie,R1730-18
+R1730-18.5,Barthélemie Sentou,Patin,R1730-18.1,Barthélemy Soubry,patenschaft,R1730-18
+R1730-18.8,Soubry,Großvater,R1730-18.1,Barthélemy Soubry,familie,R1730-18
+R1730-19.2,Pierre Sahuc,Vater,R1730-19.1,Jean Sahuc,familie,R1730-19
+R1730-19.2,Pierre Sahuc,verheiratet,R1730-19.3,Jeanne Girbau,ehe,R1730-19
+R1730-19.3,Jeanne Girbau,Mutter,R1730-19.1,Jean Sahuc,familie,R1730-19
+R1730-19.4,Jean Girbau,Pate,R1730-19.1,Jean Sahuc,patenschaft,R1730-19
+R1730-19.5,Jeanne Sahuc,Patin,R1730-19.1,Jean Sahuc,patenschaft,R1730-19
+R1730-19.5,Jeanne Sahuc,Schwester,R1730-19.2,Pierre Sahuc,beruf,R1730-19
+R1730-20.2,Jean Périé,Vater,R1730-20.1,Marguerite Périé,familie,R1730-20
+R1730-20.2,Jean Périé,verheiratet,R1730-20.3,Françoise Cabos,ehe,R1730-20
+R1730-20.3,Françoise Cabos,Mutter,R1730-20.1,Marguerite Périé,familie,R1730-20
+R1730-20.4,Hugues Périé,Pate,R1730-20.1,Marguerite Périé,patenschaft,R1730-20
+R1730-20.5,Marguerite Périé,Patin,R1730-20.1,Marguerite Périé,patenschaft,R1730-20
+R1730-21.2,Pierre Grimal,Vater,R1730-21.1,Antoine Grimal,familie,R1730-21
+R1730-21.2,Pierre Grimal,verheiratet,R1730-21.3,Jeanne Pagès,ehe,R1730-21
+R1730-21.3,Jeanne Pagès,Mutter,R1730-21.1,Antoine Grimal,familie,R1730-21
+R1730-21.4,Antoine Grimal,Pate,R1730-21.1,Antoine Grimal,patenschaft,R1730-21
+R1730-21.5,Marie Portal,Patin,R1730-21.1,Antoine Grimal,patenschaft,R1730-21
+R1730-22.2,Pierre Loubradou,Vater,R1730-22.1,Jean Loubradou,familie,R1730-22
+R1730-22.2,Pierre Loubradou,verheiratet,R1730-22.3,Isabeau Borios,ehe,R1730-22
+R1730-22.3,Isabeau Borios,Mutter,R1730-22.1,Jean Loubradou,familie,R1730-22
+R1730-22.5,Marguerite Borios,Patin,R1730-22.1,Jean Loubradou,patenschaft,R1730-22
+R1730-22.6,Isabeau Vaurié,Patin in Vertretung,R1730-22.1,Jean Loubradou,patenschaft,R1730-22
+R1730-23.2,Jean Picou,Vater,R1730-23.1,Jeanne Picou,familie,R1730-23
+R1730-23.2,Jean Picou,verheiratet,R1730-23.3,Catherine Portal,ehe,R1730-23
+R1730-23.3,Catherine Portal,Mutter,R1730-23.1,Jeanne Picou,familie,R1730-23
+R1730-23.5,Jeanne Picou,Patin,R1730-23.1,Jeanne Picou,patenschaft,R1730-23
+R1730-24.2,Jean Natalis,Vater,R1730-24.1,Marie Natalis,familie,R1730-24
+R1730-24.2,Jean Natalis,verheiratet,R1730-24.3,Jeanne Guy,ehe,R1730-24
+R1730-24.3,Jeanne Guy,Mutter,R1730-24.1,Marie Natalis,familie,R1730-24
+R1730-24.4,Jean Natalis,Pate,R1730-24.1,Marie Natalis,patenschaft,R1730-24
+R1730-24.5,Pierre Charrel,Pate in Vertretung,R1730-24.1,Marie Natalis,patenschaft,R1730-24
+R1730-24.6,Marion Guy,Patin,R1730-24.1,Marie Natalis,patenschaft,R1730-24
+R1730-24.7,Marion Laëns,Patin in Vertretung,R1730-24.1,Marie Natalis,patenschaft,R1730-24
+R1730-25.2,Etienne Bribes,Vater,R1730-25.1,Anne Fleurette Bribes,familie,R1730-25
+R1730-25.2,Etienne Bribes,verheiratet,R1730-25.3,Marie Vergnes,ehe,R1730-25
+R1730-25.3,Marie Vergnes,Mutter,R1730-25.1,Anne Fleurette Bribes,familie,R1730-25
+R1730-25.4,Géraud Bribes,Bruder,R1730-25.1,Anne Fleurette Bribes,familie,R1730-25
+R1730-25.4,Géraud Bribes,Pate,R1730-25.1,Anne Fleurette Bribes,patenschaft,R1730-25
+R1730-25.5,Anne Bribes,Patin,R1730-25.1,Anne Fleurette Bribes,patenschaft,R1730-25
+R1730-25.5,Anne Bribes,Schwester,R1730-25.1,Anne Fleurette Bribes,beruf,R1730-25
+R1730-26.2,Pierre Grimal,Vater,R1730-26.1,Marie Grimal,familie,R1730-26
+R1730-26.2,Pierre Grimal,verheiratet,R1730-26.3,Isabeau David,ehe,R1730-26
+R1730-26.3,Isabeau David,Mutter,R1730-26.1,Marie Grimal,familie,R1730-26
+R1730-26.4,Etienne Mieulet,Pate,R1730-26.1,Marie Grimal,patenschaft,R1730-26
+R1730-26.5,Marie David,Patin,R1730-26.1,Marie Grimal,patenschaft,R1730-26
+R1730-27.3,Barthélemy Mieulet,Vater,R1730-27.1,Catherine Mieulet,familie,R1730-27
+R1730-27.3,Barthélemy Mieulet,Vater,R1730-27.2,Jeanne Mieulet,familie,R1730-27
+R1730-27.3,Barthélemy Mieulet,verheiratet,R1730-27.4,Guillaumette Cabaillou,ehe,R1730-27
+R1730-27.4,Guillaumette Cabaillou,Mutter,R1730-27.1,Catherine Mieulet,familie,R1730-27
+R1730-27.4,Guillaumette Cabaillou,Mutter,R1730-27.2,Jeanne Mieulet,familie,R1730-27
+R1730-27.5,Jean Cabaillou,Pate,R1730-27.1,Catherine Mieulet,patenschaft,R1730-27
+R1730-27.5,Jean Cabaillou,Pate,R1730-27.2,Jeanne Mieulet,patenschaft,R1730-27
+R1730-27.6,Antoine Pouzelgues,Pate,R1730-27.1,Catherine Mieulet,patenschaft,R1730-27
+R1730-27.6,Antoine Pouzelgues,Pate,R1730-27.2,Jeanne Mieulet,patenschaft,R1730-27
+R1730-27.7,Catherine Besombes,Patin,R1730-27.1,Catherine Mieulet,patenschaft,R1730-27
+R1730-27.7,Catherine Besombes,Patin,R1730-27.2,Jeanne Mieulet,patenschaft,R1730-27
+R1730-27.8,Jeanne Moulis,Patin,R1730-27.1,Catherine Mieulet,patenschaft,R1730-27
+R1730-27.8,Jeanne Moulis,Patin,R1730-27.2,Jeanne Mieulet,patenschaft,R1730-27
+R1730-28.1,Jean Seguy,verheiratet,R1730-28.2,Guillaumette Teulières,ehe,R1730-28
+R1730-28.3,Pierre Loubradou,Zeuge,R1730-28.1,Jean Seguy,zeugnis,R1730-28
+R1730-28.4,Guillaume Bousquet,Zeuge,R1730-28.1,Jean Seguy,zeugnis,R1730-28
+R1730-29.1,Pierre Anglas,blutsverwandt im 3. Grad,R1730-29.2,Marie Cabos,familie,R1730-29
+R1730-29.1,Pierre Anglas,verheiratet,R1730-29.2,Marie Cabos,ehe,R1730-29
+R1730-29.3,Pierre Montet,Zeuge,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+R1730-29.6,Pierre Anglas,Zeuge,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+R1730-31.2,Pierre Soulié,Vater,R1730-31.1,Pierre Soulié,familie,R1730-31
+R1730-31.2,Pierre Soulié,verheiratet,R1730-31.3,Marie Lafite,ehe,R1730-31
+R1730-31.3,Marie Lafite,Mutter,R1730-31.1,Pierre Soulié,familie,R1730-31
+R1730-31.4,Pierre Castel,Pate,R1730-31.1,Pierre Soulié,patenschaft,R1730-31
+R1730-31.5,Antoinette Lafite,Patin,R1730-31.1,Pierre Soulié,patenschaft,R1730-31
+R1730-33.2,Antoine Verdié,Vater,R1730-33.1,Antoine Verdié,familie,R1730-33
+R1730-33.2,Antoine Verdié,verheiratet,R1730-33.3,Antoinette Portal,ehe,R1730-33
+R1730-33.3,Antoinette Portal,Mutter,R1730-33.1,Antoine Verdié,familie,R1730-33
+R1730-33.4,Antoine Portal,Pate,R1730-33.1,Antoine Verdié,patenschaft,R1730-33
+R1730-33.5,Peyronne Grimal,Patin,R1730-33.1,Antoine Verdié,patenschaft,R1730-33
+R1730-35.2,Géraud Resseguié,Vater,R1730-35.1,Antoinette Resseguié,familie,R1730-35
+R1730-35.2,Géraud Resseguié,verheiratet,R1730-35.3,Jeanne Boyé,ehe,R1730-35
+R1730-35.3,Jeanne Boyé,Mutter,R1730-35.1,Antoinette Resseguié,familie,R1730-35
+R1730-35.4,Antoine Loubradou,Pate,R1730-35.1,Antoinette Resseguié,patenschaft,R1730-35
+R1730-35.5,Antoinette Boyé,Patin,R1730-35.1,Antoinette Resseguié,patenschaft,R1730-35
+R1730-36.2,Pierre Soulié,Vater,R1730-36.1,Marie Soulié,familie,R1730-36
+R1730-36.2,Pierre Soulié,verheiratet,R1730-36.3,Suzanne Delbrel,ehe,R1730-36
+R1730-36.3,Suzanne Delbrel,Mutter,R1730-36.1,Marie Soulié,familie,R1730-36
+R1730-36.4,Pierre Soulié,Pate,R1730-36.1,Marie Soulié,patenschaft,R1730-36
+R1730-36.5,Marie Gibily,Patin,R1730-36.1,Marie Soulié,patenschaft,R1730-36
+R1730-37.3,Bebian,Mutter,R1730-37.1,Jean Raymond Rochin,familie,R1730-37
+R1730-37.4,Raymond Bebian,Pate,R1730-37.1,Jean Raymond Rochin,patenschaft,R1730-37
+R1730-37.5,Jean Guebre,Pate in Vertretung,R1730-37.1,Jean Raymond Rochin,patenschaft,R1730-37
+R1730-37.7,Antoine Rival,Zeuge,R1730-37.1,Jean Raymond Rochin,zeugnis,R1730-37
+R1730-37.8,Jean Lagarde,Zeuge,R1730-37.1,Jean Raymond Rochin,zeugnis,R1730-37
+R1730-38.2,Antoine Bousquet,Vater,R1730-38.1,Hugues Bousquet,familie,R1730-38
+R1730-38.2,Antoine Bousquet,verheiratet,R1730-38.3,Antoinette Marnières,ehe,R1730-38
+R1730-38.3,Antoinette Marnières,Mutter,R1730-38.1,Hugues Bousquet,familie,R1730-38
+R1730-38.4,Hugues Sol,Pate,R1730-38.1,Hugues Bousquet,patenschaft,R1730-38
+R1730-38.5,Françoise Seguy,Patin,R1730-38.1,Hugues Bousquet,patenschaft,R1730-38
+R1730-39.2,Jean Mounié,Vater,R1730-39.1,Jean Pierre Mounié,familie,R1730-39
+R1730-39.2,Jean Mounié,verheiratet,R1730-39.3,Marguerite Fuzié,ehe,R1730-39
+R1730-39.3,Marguerite Fuzié,Mutter,R1730-39.1,Jean Pierre Mounié,familie,R1730-39
+R1730-39.4,Jean Jammé,Pate,R1730-39.1,Jean Pierre Mounié,patenschaft,R1730-39
+R1730-39.5,Jeanne Girbau,Patin,R1730-39.1,Jean Pierre Mounié,patenschaft,R1730-39
+R1730-4.3,Etienne Mieulet,Vater,R1730-4.1,Antoine Mieulet,familie,R1730-4
+R1730-4.3,Etienne Mieulet,Vater,R1730-4.2,Bernard Mieulet,familie,R1730-4
+R1730-4.3,Etienne Mieulet,verheiratet,R1730-4.4,Jeanne Gary,ehe,R1730-4
+R1730-4.4,Jeanne Gary,Mutter,R1730-4.1,Antoine Mieulet,familie,R1730-4
+R1730-4.4,Jeanne Gary,Mutter,R1730-4.2,Bernard Mieulet,familie,R1730-4
+R1730-4.5,Antoine Miramon,Pate,R1730-4.1,Antoine Mieulet,patenschaft,R1730-4
+R1730-4.6,Guillaumette Miramon,Patin,R1730-4.1,Antoine Mieulet,patenschaft,R1730-4
+R1730-4.7,Bernard Gary,Pate,R1730-4.2,Bernard Mieulet,patenschaft,R1730-4
+R1730-4.8,Jean Bourrel,Pate in Vertretung,R1730-4.2,Bernard Mieulet,patenschaft,R1730-4
+R1730-4.9,Catherine Gary,Patin,R1730-4.2,Bernard Mieulet,patenschaft,R1730-4
+R1730-40.2,Jean Loubradou,Vater,R1730-40.1,Suzanne Loubradou,familie,R1730-40
+R1730-40.2,Jean Loubradou,verheiratet,R1730-40.3,Jeanne Soulié,ehe,R1730-40
+R1730-40.3,Jeanne Soulié,Mutter,R1730-40.1,Suzanne Loubradou,familie,R1730-40
+R1730-40.4,Jean Cassagne,Pate,R1730-40.1,Suzanne Loubradou,patenschaft,R1730-40
+R1730-40.5,Suzanne Viala,Patin,R1730-40.1,Suzanne Loubradou,patenschaft,R1730-40
+R1730-41.2,Pierre Grelou,Vater,R1730-41.1,Marie Grelou,familie,R1730-41
+R1730-41.2,Pierre Grelou,verheiratet,R1730-41.3,Marie Miramon,ehe,R1730-41
+R1730-41.3,Marie Miramon,Mutter,R1730-41.1,Marie Grelou,familie,R1730-41
+R1730-41.4,Pierre Gontié,Pate,R1730-41.1,Marie Grelou,patenschaft,R1730-41
+R1730-41.5,Marie Miramon,Patin,R1730-41.1,Marie Grelou,patenschaft,R1730-41
+R1730-42.3,Jean Esclabissat,Vater,R1730-42.1,Antoinette Esclabissat,familie,R1730-42
+R1730-42.3,Jean Esclabissat,Vater,R1730-42.2,Marguerite Esclabissat,familie,R1730-42
+R1730-42.3,Jean Esclabissat,verheiratet,R1730-42.4,Françoise Teissières,ehe,R1730-42
+R1730-42.4,Françoise Teissières,Mutter,R1730-42.1,Antoinette Esclabissat,familie,R1730-42
+R1730-42.4,Françoise Teissières,Mutter,R1730-42.2,Marguerite Esclabissat,familie,R1730-42
+R1730-42.5,Jean Nontou,Pate,R1730-42.1,Antoinette Esclabissat,patenschaft,R1730-42
+R1730-42.5,Jean Nontou,Pate,R1730-42.2,Marguerite Esclabissat,patenschaft,R1730-42
+R1730-42.6,Bernard Marty,Pate,R1730-42.1,Antoinette Esclabissat,patenschaft,R1730-42
+R1730-42.6,Bernard Marty,Pate,R1730-42.2,Marguerite Esclabissat,patenschaft,R1730-42
+R1730-42.7,Antoinette Marcou,Patin,R1730-42.1,Antoinette Esclabissat,patenschaft,R1730-42
+R1730-42.7,Antoinette Marcou,Patin,R1730-42.2,Marguerite Esclabissat,patenschaft,R1730-42
+R1730-42.8,Marguerite Marty,Patin,R1730-42.1,Antoinette Esclabissat,patenschaft,R1730-42
+R1730-42.8,Marguerite Marty,Patin,R1730-42.2,Marguerite Esclabissat,patenschaft,R1730-42
+R1730-43.2,François Roucou,Vater,R1730-43.1,Arnaud Roucou,familie,R1730-43
+R1730-43.2,François Roucou,verheiratet,R1730-43.3,Jeanne Molos,ehe,R1730-43
+R1730-43.3,Jeanne Molos,Mutter,R1730-43.1,Arnaud Roucou,familie,R1730-43
+R1730-43.4,Arnaud Roucou,Pate,R1730-43.1,Arnaud Roucou,patenschaft,R1730-43
+R1730-43.5,Guillaumette Gailhard,Patin,R1730-43.1,Arnaud Roucou,patenschaft,R1730-43
+R1730-44.2,Antoine Pouzelgues,Vater,R1730-44.1,Catherine Pouzelgues,familie,R1730-44
+R1730-44.2,Antoine Pouzelgues,verheiratet,R1730-44.3,Antoinette Boissy,ehe,R1730-44
+R1730-44.3,Antoinette Boissy,Mutter,R1730-44.1,Catherine Pouzelgues,familie,R1730-44
+R1730-44.4,Antoine Pouzelgues,Pate,R1730-44.1,Catherine Pouzelgues,patenschaft,R1730-44
+R1730-44.5,Catherine Boissy,Patin,R1730-44.1,Catherine Pouzelgues,patenschaft,R1730-44
+R1730-45.2,Antoine Lafon,Vater,R1730-45.1,Anne Lafon,familie,R1730-45
+R1730-45.2,Antoine Lafon,verheiratet,R1730-45.3,Marie Espanel,ehe,R1730-45
+R1730-45.3,Marie Espanel,Mutter,R1730-45.1,Anne Lafon,familie,R1730-45
+R1730-45.4,Jean Martin,Pate,R1730-45.1,Anne Lafon,patenschaft,R1730-45
+R1730-45.5,Anne Lafon,Patin,R1730-45.1,Anne Lafon,patenschaft,R1730-45
+R1730-46.2,Raymond Berbié,Vater,R1730-46.1,Jeanne Berbié,familie,R1730-46
+R1730-46.2,Raymond Berbié,verheiratet,R1730-46.3,Marie Saby,ehe,R1730-46
+R1730-46.3,Marie Saby,Mutter,R1730-46.1,Jeanne Berbié,familie,R1730-46
+R1730-46.4,Jacques Miramon,Pate,R1730-46.1,Jeanne Berbié,patenschaft,R1730-46
+R1730-46.5,Jeanne Mercadier,Patin,R1730-46.1,Jeanne Berbié,patenschaft,R1730-46
+R1730-48.2,Jacques Lagarde,Vater,R1730-48.1,Catherine Lagarde,familie,R1730-48
+R1730-48.2,Jacques Lagarde,verheiratet,R1730-48.3,Catherine Livie Garrigues,ehe,R1730-48
+R1730-48.3,Catherine Livie Garrigues,Mutter,R1730-48.1,Catherine Lagarde,familie,R1730-48
+R1730-48.4,Paul Garrigues,Pate,R1730-48.1,Catherine Lagarde,patenschaft,R1730-48
+R1730-48.5,Catherine Lagarde,Patin,R1730-48.1,Catherine Lagarde,patenschaft,R1730-48
+R1730-48.6,Lagarde,unterschreibt mit,R1730-48.1,Catherine Lagarde,zeugnis,R1730-48
+R1730-49.2,Antoine Resseguié,Vater,R1730-49.1,Pierre Resseguié,familie,R1730-49
+R1730-49.2,Antoine Resseguié,verheiratet,R1730-49.3,Marguerite Soulié,ehe,R1730-49
+R1730-49.3,Marguerite Soulié,Mutter,R1730-49.1,Pierre Resseguié,familie,R1730-49
+R1730-49.4,Pierre Soulié,Pate,R1730-49.1,Pierre Resseguié,patenschaft,R1730-49
+R1730-49.5,Marie Peirade,Patin,R1730-49.1,Pierre Resseguié,patenschaft,R1730-49
+R1730-50.3,Françoise Picou,Mutter,R1730-50.1,Antoinette Portal,familie,R1730-50
+R1730-50.4,Jean Picou,Pate,R1730-50.1,Antoinette Portal,patenschaft,R1730-50
+R1730-50.5,Antoinette Portal,Patin,R1730-50.1,Antoinette Portal,patenschaft,R1730-50
+R1730-51.2,Antoine Gardes,Vater,R1730-51.1,Anne Gardes,familie,R1730-51
+R1730-51.2,Antoine Gardes,verheiratet,R1730-51.3,Jeanne Viguié,ehe,R1730-51
+R1730-51.3,Jeanne Viguié,Mutter,R1730-51.1,Anne Gardes,familie,R1730-51
+R1730-51.4,Jean Couffinhal,Pate,R1730-51.1,Anne Gardes,patenschaft,R1730-51
+R1730-51.5,Jeanne Gardes,Patin,R1730-51.1,Anne Gardes,patenschaft,R1730-51
+R1730-52.2,Guillaume Bedé,Vater,R1730-52.1,Marie Bedé,familie,R1730-52
+R1730-52.2,Guillaume Bedé,verheiratet,R1730-52.3,Catherine Carbonel,ehe,R1730-52
+R1730-52.3,Catherine Carbonel,Mutter,R1730-52.1,Marie Bedé,familie,R1730-52
+R1730-52.4,Antoine Bécays,Pate,R1730-52.1,Marie Bedé,patenschaft,R1730-52
+R1730-52.5,Marie Bedé,Patin,R1730-52.1,Marie Bedé,patenschaft,R1730-52
+R1730-53.2,Jean Couffinhal,Vater,R1730-53.1,Marguerite Couffinhal,familie,R1730-53
+R1730-53.2,Jean Couffinhal,verheiratet,R1730-53.3,Jeanne Porramon,ehe,R1730-53
+R1730-53.3,Jeanne Porramon,Mutter,R1730-53.1,Marguerite Couffinhal,familie,R1730-53
+R1730-53.4,Jean Couffinhal,Pate,R1730-53.1,Marguerite Couffinhal,patenschaft,R1730-53
+R1730-53.5,Marguerite Larroque,Patin,R1730-53.1,Marguerite Couffinhal,patenschaft,R1730-53
+R1730-54.4,Thomas Loubradou,Pate,R1730-54.1,Catherine Cabos,patenschaft,R1730-54
+R1730-54.5,Catherine Soulié,Patin,R1730-54.1,Catherine Cabos,patenschaft,R1730-54
+R1730-55.4,Jean Duperié,Pate,R1730-55.1,Jean Joseph Rousseau,patenschaft,R1730-55
+R1730-6.2,Jean Guy,Vater,R1730-6.1,Marguerite Guy,familie,R1730-6
+R1730-6.2,Jean Guy,verheiratet,R1730-6.3,Madeleine Senil,ehe,R1730-6
+R1730-6.3,Madeleine Senil,Mutter,R1730-6.1,Marguerite Guy,familie,R1730-6
+R1730-6.4,Etienne Brives,Pate,R1730-6.1,Marguerite Guy,patenschaft,R1730-6
+R1730-7.1,Pierre Quercy,verheiratet,R1730-7.2,Guillaumette Crabillac,ehe,R1730-7
+R1730-7.3,Jacques Vignardou,Zeuge,R1730-7.1,Pierre Quercy,zeugnis,R1730-7
+R1730-7.4,Hugues Pouzergues,Zeuge,R1730-7.1,Pierre Quercy,zeugnis,R1730-7
+R1730-7.5,Jean Quercy,Bruder,R1730-7.1,Pierre Quercy,familie,R1730-7
+R1730-8.2,Guillaume Couffinhal,Vater,R1730-8.1,Marguerite Couffinhal,familie,R1730-8
+R1730-8.2,Guillaume Couffinhal,verheiratet,R1730-8.3,Marie Timbal,ehe,R1730-8
+R1730-8.3,Marie Timbal,Mutter,R1730-8.1,Marguerite Couffinhal,familie,R1730-8
+R1730-8.5,Marguerite Couffinhal,Patin,R1730-8.1,Marguerite Couffinhal,patenschaft,R1730-8
+R1730-9.2,Denis Tissandié,Vater,R1730-9.1,Jeanne Tissandié,familie,R1730-9
+R1730-9.2,Denis Tissandié,verheiratet,R1730-9.3,Marie Claux,ehe,R1730-9
+R1730-9.3,Marie Claux,Mutter,R1730-9.1,Jeanne Tissandié,familie,R1730-9
+R1730-9.4,Pierre Tissandié,Pate,R1730-9.1,Jeanne Tissandié,patenschaft,R1730-9
+R1730-9.5,Jeanne Rey,Patin,R1730-9.1,Jeanne Tissandié,patenschaft,R1730-9
+R1731-10.1,Pierre Lafon,verheiratet,R1731-10.2,Anne Mercadier,ehe,R1731-10
+R1731-10.3,Pierre Viales,verheiratet,R1731-10.4,Anne Capy,ehe,R1731-10
+R1731-10.5,Pierre Loubradou,Zeuge,R1731-10.1,Pierre Lafon,zeugnis,R1731-10
+R1731-10.5,Pierre Loubradou,Zeuge,R1731-10.3,Pierre Viales,zeugnis,R1731-10
+R1731-10.6,Jean Lafite,Zeuge,R1731-10.1,Pierre Lafon,zeugnis,R1731-10
+R1731-10.6,Jean Lafite,Zeuge,R1731-10.3,Pierre Viales,zeugnis,R1731-10
+R1731-11.1,Pierre Narbes,verheiratet,R1731-11.2,Marguerite Delpech,ehe,R1731-11
+R1731-11.3,Pierre Alba,verheiratet,R1731-11.4,Jeanne Soulié,ehe,R1731-11
+R1731-11.5,Jean Soulié,verheiratet,R1731-11.6,Jeanne Andrieu,ehe,R1731-11
+R1731-11.7,Pierre Soulié,Zeuge,R1731-11.1,Pierre Narbes,zeugnis,R1731-11
+R1731-11.7,Pierre Soulié,Zeuge,R1731-11.3,Pierre Alba,zeugnis,R1731-11
+R1731-11.7,Pierre Soulié,Zeuge,R1731-11.5,Jean Soulié,zeugnis,R1731-11
+R1731-11.8,Jacques Secoundat,Zeuge,R1731-11.1,Pierre Narbes,zeugnis,R1731-11
+R1731-11.8,Jacques Secoundat,Zeuge,R1731-11.3,Pierre Alba,zeugnis,R1731-11
+R1731-11.8,Jacques Secoundat,Zeuge,R1731-11.5,Jean Soulié,zeugnis,R1731-11
+R1731-16.4,Arnaud Sahuc,Pate,R1731-16.1,Arnaud Froun,patenschaft,R1731-16
+R1731-16.5,Guillaumette Lombral,Patin,R1731-16.1,Arnaud Froun,patenschaft,R1731-16
+R1731-17.2,Philippe Garrigues,Vater,R1731-17.1,Marguerite Garrigues,familie,R1731-17
+R1731-17.2,Philippe Garrigues,verheiratet,R1731-17.3,Gaillarde Soulié,ehe,R1731-17
+R1731-17.3,Gaillarde Soulié,Mutter,R1731-17.1,Marguerite Garrigues,familie,R1731-17
+R1731-17.4,Antoine Pouzelgues,Pate,R1731-17.1,Marguerite Garrigues,patenschaft,R1731-17
+R1731-17.5,Marguerite Soulié,Patin,R1731-17.1,Marguerite Garrigues,patenschaft,R1731-17
+R1731-18.4,Jean Lafon,Pate,R1731-18.1,Jean Lafite,patenschaft,R1731-18
+R1731-18.5,Jeannette Lafon,Patin,R1731-18.1,Jean Lafite,patenschaft,R1731-18
+R1731-19.2,Antoine Loubradou,Vater,R1731-19.1,Jean Loubradou,familie,R1731-19
+R1731-19.2,Antoine Loubradou,verheiratet,R1731-19.3,Antoinette Boyé,ehe,R1731-19
+R1731-19.3,Antoinette Boyé,Mutter,R1731-19.1,Jean Loubradou,familie,R1731-19
+R1731-19.4,Jean Rouzel,Pate,R1731-19.1,Jean Loubradou,patenschaft,R1731-19
+R1731-19.5,Guillaumette Burgères,Patin,R1731-19.1,Jean Loubradou,patenschaft,R1731-19
+R1731-2.2,Gilles Serres,Vater,R1731-2.1,Guillaume Serres,familie,R1731-2
+R1731-2.2,Gilles Serres,verheiratet,R1731-2.3,Marie Delteil,ehe,R1731-2
+R1731-2.3,Marie Delteil,Mutter,R1731-2.1,Guillaume Serres,familie,R1731-2
+R1731-2.4,Guillaume Couffinhal,Pate,R1731-2.1,Guillaume Serres,patenschaft,R1731-2
+R1731-21.2,Bernard Mieulet,Vater,R1731-21.1,Pierre Mieulet,familie,R1731-21
+R1731-21.2,Bernard Mieulet,verheiratet,R1731-21.3,Anne Miramon,ehe,R1731-21
+R1731-21.3,Anne Miramon,Mutter,R1731-21.1,Pierre Mieulet,familie,R1731-21
+R1731-21.4,Pierre Quarantelle,Pate,R1731-21.1,Pierre Mieulet,patenschaft,R1731-21
+R1731-21.5,Marie Miramon,Patin,R1731-21.1,Pierre Mieulet,patenschaft,R1731-21
+R1731-24.2,Jean Lengou,Vater,R1731-24.1,Jean Lengou,familie,R1731-24
+R1731-24.2,Jean Lengou,verheiratet,R1731-24.3,Anne Bousquet,ehe,R1731-24
+R1731-24.3,Anne Bousquet,Mutter,R1731-24.1,Jean Lengou,familie,R1731-24
+R1731-24.4,Jean Boudou,Pate,R1731-24.1,Jean Lengou,patenschaft,R1731-24
+R1731-24.5,Françoise Boudou,Patin,R1731-24.1,Jean Lengou,patenschaft,R1731-24
+R1731-27.2,Guillaume Andrieu,Vater,R1731-27.1,Jeanne Andrieu,familie,R1731-27
+R1731-27.2,Guillaume Andrieu,verheiratet,R1731-27.3,Marie Couderc,ehe,R1731-27
+R1731-27.3,Marie Couderc,Mutter,R1731-27.1,Jeanne Andrieu,familie,R1731-27
+R1731-27.4,Raymond Andrieu,Pate,R1731-27.1,Jeanne Andrieu,patenschaft,R1731-27
+R1731-27.5,Jeanne Couderc,Patin,R1731-27.1,Jeanne Andrieu,patenschaft,R1731-27
+R1731-28.2,Jean Delbreil,Vater,R1731-28.1,Bernard Delbreil,familie,R1731-28
+R1731-28.2,Jean Delbreil,verheiratet,R1731-28.3,Marthe Gineste,ehe,R1731-28
+R1731-28.3,Marthe Gineste,Mutter,R1731-28.1,Bernard Delbreil,familie,R1731-28
+R1731-28.4,Bernard Gineste,Pate,R1731-28.1,Bernard Delbreil,patenschaft,R1731-28
+R1731-28.5,Marie Valette,Patin,R1731-28.1,Bernard Delbreil,patenschaft,R1731-28
+R1731-29.1,Guillaume Bournet,verheiratet,R1731-29.2,Antoinette Capy,ehe,R1731-29
+R1731-29.3,Jean Constans,Zeuge,R1731-29.1,Guillaume Bournet,zeugnis,R1731-29
+R1731-29.4,Jean Jourda,Zeuge,R1731-29.1,Guillaume Bournet,zeugnis,R1731-29
+R1731-29.5,Pierre Viala,Zeuge,R1731-29.1,Guillaume Bournet,zeugnis,R1731-29
+R1731-29.6,Hugues Alauzet,Zeuge,R1731-29.1,Guillaume Bournet,zeugnis,R1731-29
+R1731-3.1,Arnaud Bayronnat,verheiratet,R1731-3.2,Anne Porramon,ehe,R1731-3
+R1731-3.3,Pierre Bayronnat,Vater,R1731-3.1,Arnaud Bayronnat,familie,R1731-3
+R1731-3.4,Jean Porramon,Vater,R1731-3.2,Anne Porramon,familie,R1731-3
+R1731-3.5,Etienne Pagès,Zeuge,R1731-3.1,Arnaud Bayronnat,zeugnis,R1731-3
+R1731-31.2,Antoine Rey,Vater,R1731-31.1,Pierre Rey,familie,R1731-31
+R1731-31.2,Antoine Rey,verheiratet,R1731-31.3,Jacquette Soubry,ehe,R1731-31
+R1731-31.3,Jacquette Soubry,Mutter,R1731-31.1,Pierre Rey,familie,R1731-31
+R1731-31.4,Pierre Rey,Pate,R1731-31.1,Pierre Rey,patenschaft,R1731-31
+R1731-31.5,Pierre Loubradou,Pate in Vertretung,R1731-31.1,Pierre Rey,patenschaft,R1731-31
+R1731-31.6,Jeanne Soubry,Patin,R1731-31.1,Pierre Rey,patenschaft,R1731-31
+R1731-31.7,Anne Viala,Patin in Vertretung,R1731-31.1,Pierre Rey,patenschaft,R1731-31
+R1731-32.2,Pierre Quercy,Vater,R1731-32.1,Jean Quercy,familie,R1731-32
+R1731-32.2,Pierre Quercy,verheiratet,R1731-32.3,Guillaumette Perbosc,ehe,R1731-32
+R1731-32.3,Guillaumette Perbosc,Mutter,R1731-32.1,Jean Quercy,familie,R1731-32
+R1731-32.4,Jean Quercy,Pate,R1731-32.1,Jean Quercy,patenschaft,R1731-32
+R1731-32.5,Raymonde Vignardou,Patin,R1731-32.1,Jean Quercy,patenschaft,R1731-32
+R1731-33.2,Jean Resseguié,Vater,R1731-33.1,Jean Resseguié,familie,R1731-33
+R1731-33.2,Jean Resseguié,verheiratet,R1731-33.3,Marie Timbal,ehe,R1731-33
+R1731-33.3,Marie Timbal,Mutter,R1731-33.1,Jean Resseguié,familie,R1731-33
+R1731-33.4,Jean Constans,Pate,R1731-33.1,Jean Resseguié,patenschaft,R1731-33
+R1731-33.5,Marie Alauzet,Patin,R1731-33.1,Jean Resseguié,patenschaft,R1731-33
+R1731-34.2,François Bébin,Vater,R1731-34.1,Jean Bébin,familie,R1731-34
+R1731-34.2,François Bébin,verheiratet,R1731-34.3,Catherine Soulié,ehe,R1731-34
+R1731-34.3,Catherine Soulié,Mutter,R1731-34.1,Jean Bébin,familie,R1731-34
+R1731-34.4,Jean Soulié,Pate,R1731-34.1,Jean Bébin,patenschaft,R1731-34
+R1731-34.5,Marie Pellegarric,Patin,R1731-34.1,Jean Bébin,patenschaft,R1731-34
+R1731-4.2,Laurens Prunières,Vater,R1731-4.1,Marguerite Prunières,familie,R1731-4
+R1731-4.2,Laurens Prunières,verheiratet,R1731-4.3,Antoinette Matares,ehe,R1731-4
+R1731-4.3,Antoinette Matares,Mutter,R1731-4.1,Marguerite Prunières,familie,R1731-4
+R1731-4.4,Géraud Matares,Pate,R1731-4.1,Marguerite Prunières,patenschaft,R1731-4
+R1731-4.5,Marguerite Dautry,Patin,R1731-4.1,Marguerite Prunières,patenschaft,R1731-4
+R1731-5.2,Jean Benech,Vater,R1731-5.1,Jeanne Benech,familie,R1731-5
+R1731-5.2,Jean Benech,verheiratet,R1731-5.3,Marie Grimal,ehe,R1731-5
+R1731-5.3,Marie Grimal,Mutter,R1731-5.1,Jeanne Benech,familie,R1731-5
+R1731-5.4,Pierre Grimal,Pate,R1731-5.1,Jeanne Benech,patenschaft,R1731-5
+R1731-5.5,Jeanne Grimal,Patin,R1731-5.1,Jeanne Benech,patenschaft,R1731-5
+R1731-7.2,Pierre Soulié,Vater,R1731-7.1,Jean Soulié,familie,R1731-7
+R1731-7.2,Pierre Soulié,verheiratet,R1731-7.3,Catherine Bayronnat,ehe,R1731-7
+R1731-7.3,Catherine Bayronnat,Mutter,R1731-7.1,Jean Soulié,familie,R1731-7
+R1731-7.4,Jean Castel,Pate,R1731-7.1,Jean Soulié,patenschaft,R1731-7
+R1731-7.5,Jeanne Aybrède,Patin,R1731-7.1,Jean Soulié,patenschaft,R1731-7
+R1731-8.2,Jean Boissy,Vater,R1731-8.1,Jean Boissy,familie,R1731-8
+R1731-8.2,Jean Boissy,verheiratet,R1731-8.3,Jeanne Augé,ehe,R1731-8
+R1731-8.3,Jeanne Augé,Mutter,R1731-8.1,Jean Boissy,familie,R1731-8
+R1731-8.4,Jean Loubradou,Pate,R1731-8.1,Jean Boissy,patenschaft,R1731-8
+R1731-8.5,Anne Viala,Patin,R1731-8.1,Jean Boissy,patenschaft,R1731-8
 R1771-2.2,Jean Souillé,Vater,R1771-2.1,Suzanne Souillé,familie,R1771-2
 R1771-2.2,Jean Souillé,verheiratet,R1771-2.3,Jeanne Loubradou,ehe,R1771-2
 R1771-2.3,Jeanne Loubradou,Mutter,R1771-2.1,Suzanne Souillé,familie,R1771-2
@@ -88,7 +471,6 @@ R1771-4.13,Jacquette Lacombe,wohl Verwandte,pierre-lacombe,Pierre Lacombe,famili
 R1771-4.15,Marquise Delmas,unterschreibt mit,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.4,Marthe Lafon,Mutter,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 R1771-4.7,Jean Pierre Lacombe,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
-R1771-4.8,Antoine Gisbert,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.9,Géraud Lacombe,leiblicher Vetter,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 R1771-5.2,Jean Lacoste,Vater,R1771-5.1,Marie Lacoste,familie,R1771-5
 R1771-5.2,Jean Lacoste,verheiratet,R1771-5.3,Marie Delbrel,ehe,R1771-5
@@ -112,8 +494,12 @@ S1908-10.1,Rey,Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler
 S1908-2.3,Thomas Thuet,Schwager,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
 S1908-7.1,Marie-Anne Vigois,Ehe,S1908-7.2,Etienne Delpech,beruf,S1908-7
 S1908-8.3,Jacques Thuet,Vetter,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1908-8
+anne-loubradou,Anne Loubradou,Mutter,R1730-54.1,Catherine Cabos,familie,R1730-54
 antoine-bosc,Antoine Bosc,Zeuge,C1747-4.1,Marguerite Bonet,zeugnis,C1747-4
 antoine-bosc,Antoine Bosc,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
+antoine-cuquel,Antoine Cuquel,Vater,R1730-16.1,Pierre Cuquel,familie,R1730-16
+antoine-cuquel,Antoine Cuquel,verheiratet,R1730-16.3,Marguerite Bourges,ehe,R1730-16
+antoine-cuquel,Antoine Cuquel,Zeuge,R1730-18.1,Barthélemy Soubry,zeugnis,R1730-18
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",verheiratet,R1771-4.4,Marthe Lafon,ehe,R1771-4
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,S1760-1
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
@@ -121,38 +507,94 @@ antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,S1908-2.2,Jean-Miche
 antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2
 antoinette-queilles,Antoinette Queilles,Mutter,C1737-4.1,Jeanne Linon,familie,C1737-4
 antoinette-queilles,Antoinette Queilles,Mutter,C1747-1.1,Marie Linon,familie,C1747-1
+barthelemy-portal,Barthélemy Portal,Pate,R1730-18.1,Barthélemy Soubry,patenschaft,R1730-18
+barthelemy-portal,Barthélemy Portal,Pate,R1730-23.1,Jeanne Picou,patenschaft,R1730-23
+barthelemy-portal,Barthélemy Portal,Vater,R1730-50.1,Antoinette Portal,familie,R1730-50
+barthelemy-portal,Barthélemy Portal,verheiratet,R1730-50.3,Françoise Picou,ehe,R1730-50
 bruder-cap,"[Vorname unbekannt] Cabos, † Cap-Français",Bruder,etienne-cabos,Etienne Cabos,familie,S1908-9
 bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos,familie,S1907-1 S1908-11
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
+decurton,"Decurton, Vikar",Geistlicher,jean-cabos-sergeweber,"Jean Cabos, Sergeweber",zeugnis,R1730-13
+francoise-de-cure,Françoise de Cure,Mutter,R1729b-10.1,Honoré Rousseau,familie,R1729b-10
+francoise-de-cure,Françoise de Cure,Mutter,R1730-55.1,Jean Joseph Rousseau,familie,R1730-55
 geraud-linon,"Géraud Linon, Schneider",Vater,C1737-4.1,Jeanne Linon,familie,C1737-4
 geraud-linon,"Géraud Linon, Schneider",Vater,C1747-1.1,Marie Linon,familie,C1747-1
 geraud-linon,"Géraud Linon, Schneider",verheiratet,antoinette-queilles,Antoinette Queilles,ehe,C1737-4 C1747-1
+gisbert,"Gisbert, Prior von Réalville",Geistlicher,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+gisbert,"Gisbert, Prior von Réalville",Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+gisbert,"Gisbert, Prior von Réalville",Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+guillaumette-lombral,Guillaumette Lombral,Mutter,R1729b-16.1,Jean Froun,familie,R1729b-16
+guillaumette-lombral,Guillaumette Lombral,Mutter,R1731-16.1,Arnaud Froun,familie,R1731-16
+honore-alard,"Honoré Alard, Richter",Pate,R1729b-10.1,Honoré Rousseau,patenschaft,R1729b-10
+isaac-fouissac,Isaac Fouissac,Vater,R1729b-14.1,Jean Fouissac,familie,R1729b-14
+isaac-fouissac,Isaac Fouissac,Vater,R1731-35.1,Marie Fouissac,familie,R1731-35
+isaac-fouissac,Isaac Fouissac,verheiratet,jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",ehe,R1729b-14 R1731-35
 jean-cabos,Jean Cabos,verheiratet,jeanne-fournier,Jeanne Fournier,ehe,C1797-4 S1760-1 S1760-2
+jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Pate,R1730-22.1,Jean Loubradou,patenschaft,R1730-22
+jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Zeuge,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Vater,R1730-54.1,Catherine Cabos,familie,R1730-54
+jean-cabos-sergeweber,"Jean Cabos, Sergeweber",verheiratet,anne-loubradou,Anne Loubradou,ehe,R1730-13 R1730-54
 jean-delteil,Jean Delteil,Zeuge,C1737-3.1,Jacques Moysset,zeugnis,C1737-3
 jean-delteil,Jean Delteil,Zeuge,C1747-4.1,Marguerite Bonet,zeugnis,C1747-4
 jean-delteil,Jean Delteil,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
+jean-lafite-grezel,Jean Lafite aus Grézel,Vater,R1730-1.1,Jean Lafite,familie,R1730-1
+jean-lafite-grezel,Jean Lafite aus Grézel,Vater,R1731-18.1,Jean Lafite,familie,R1731-18
+jean-lafite-grezel,Jean Lafite aus Grézel,verheiratet,suzanne-lafon,Suzanne Lafon,ehe,R1730-1 R1731-18
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-2.1,Suzanne Souillé,zeugnis,R1771-2
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-3.1,Raymond Marcou,zeugnis,R1771-3
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-6.1,Jean Petillan,zeugnis,R1771-6
 jean-thuet,"Jean Thuet, Kaufmann in Cap-Français",Bruder,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1907-2 S1908-8
+jean-tissandie,Jean Tissandié,Zeuge,R1729b-6.1,Joseph Alauzet,zeugnis,R1729b-6
+jean-tissandie,Jean Tissandié,Pate in Vertretung,R1729b-7.1,Marie Couffinhal,patenschaft,R1729b-7
+jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",Mutter,R1729b-14.1,Jean Fouissac,familie,R1729b-14
+jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",Mutter,R1731-35.1,Marie Fouissac,familie,R1731-35
+jeanne-firme,Jeanne Firme,Mutter,R1729b-7.1,Marie Couffinhal,familie,R1729b-7
+jeanne-rochin,Jeanne Rochin,Patin,R1730-37.1,Jean Raymond Rochin,patenschaft,R1730-37
+jeanne-rochin,Jeanne Rochin,unterschreibt mit,R1730-48.1,Catherine Lagarde,zeugnis,R1730-48
+joseph-laens,"Joseph Laëns, Wundarzt",Pate,R1729b-6.1,Joseph Alauzet,patenschaft,R1729b-6
+joseph-laens,"Joseph Laëns, Wundarzt",Pate,R1730-12.1,Claire Bourrel,patenschaft,R1730-12
+joseph-laens,"Joseph Laëns, Wundarzt",Pate in Vertretung,R1730-55.1,Jean Joseph Rousseau,patenschaft,R1730-55
+joseph-laens,"Joseph Laëns, Wundarzt",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 laurens-cabos,Laurens Cabos,Vater,anne-cabos,Anne Cabos,familie,R1771-4
 laurens-cabos,Laurens Cabos,Vater,etienne-cabos,Etienne Cabos,familie,C1737-6
 laurens-cabos,Laurens Cabos,Vater,jean-cabos,Jean Cabos,familie,S1760-1
 laurens-cabos,Laurens Cabos,verheiratet,marie-rey,Marie Rey,ehe,C1737-6 C1747-7 R1729-1 R1771-4
 laurens-cabos,Laurens Cabos,Vater,pierre-cabos,Pierre Cabos,familie,C1747-7
+marguerite-de-cure,Marguerite de Cure,Patin,R1730-55.1,Jean Joseph Rousseau,patenschaft,R1730-55
+marguerite-de-cure,Marguerite de Cure,Patin,R1730-6.1,Marguerite Guy,patenschaft,R1730-6
+marianne-larrieu,"Marianne Larrieu, verh. Cabos",Patin,R1730-12.1,Claire Bourrel,patenschaft,R1730-12
+marianne-larrieu,"Marianne Larrieu, verh. Cabos",Patin,R1730-16.1,Pierre Cuquel,patenschaft,R1730-16
 marie-rey,Marie Rey,Mutter,anne-cabos,Anne Cabos,familie,R1771-4
 marie-rey,Marie Rey,Mutter,etienne-cabos,Etienne Cabos,familie,C1737-6
 marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos,familie,C1747-7
+pierre-alauzet,"Pierre Alauzet, Notar",Vater,R1729b-6.1,Joseph Alauzet,familie,R1729b-6
+pierre-alauzet,"Pierre Alauzet, Notar",verheiratet,R1729b-6.3,Marie Meux,ehe,R1729b-6
+pierre-alauzet,"Pierre Alauzet, Notar",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 pierre-delpech-caussade,Pierre Delpech in Caussade,Pate in Vertretung,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
 pierre-delpech-caussade,Pierre Delpech in Caussade,vertritt bei der Taufe,pierre-delpech-grenada,Pierre Delpech auf Grenada,hinweis,C1747-7
 pierre-delpech-grenada,Pierre Delpech auf Grenada,Pate,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
+pierre-froun,Pierre Froun,Vater,R1729b-16.1,Jean Froun,familie,R1729b-16
+pierre-froun,Pierre Froun,Vater,R1731-16.1,Arnaud Froun,familie,R1731-16
+pierre-froun,Pierre Froun,verheiratet,guillaumette-lombral,Guillaumette Lombral,ehe,R1729b-16 R1731-16
 pierre-lacombe,Pierre Lacombe,blutsverwandt im 3. zum 3. Grad,anne-cabos,Anne Cabos,familie,R1771-4
 pierre-lacombe,Pierre Lacombe,verheiratet,anne-cabos,Anne Cabos,ehe,R1771-4
 pierre-lacombe,Pierre Lacombe,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
 pierre-larrieu,"Pierre Larrieu, Notar",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1729b-10.1,Honoré Rousseau,familie,R1729b-10
+pierre-rousseau,"Pierre Rousseau, Anwalt",Pate,R1730-16.1,Pierre Cuquel,patenschaft,R1730-16
+pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1730-55.1,Jean Joseph Rousseau,familie,R1730-55
+pierre-rousseau,"Pierre Rousseau, Anwalt",verheiratet,francoise-de-cure,Françoise de Cure,ehe,R1729b-10 R1730-55
+raymond-delgal,Raymond Delgal,Zeuge,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+raymond-delgal,Raymond Delgal,Pate,R1730-8.1,Marguerite Couffinhal,patenschaft,R1730-8
+raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Zeuge,R1730-18.1,Barthélemy Soubry,zeugnis,R1730-18
+raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Vater,R1730-37.1,Jean Raymond Rochin,familie,R1730-37
+raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",verheiratet,R1730-37.3,Bebian,ehe,R1730-37
+raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",wohl Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",dieselbe? eher nicht,marie-rey,Marie Rey,hinweis,R1771-4
+suzanne-lafon,Suzanne Lafon,Mutter,R1730-1.1,Jean Lafite,familie,R1730-1
+suzanne-lafon,Suzanne Lafon,Mutter,R1731-18.1,Jean Lafite,familie,R1731-18
 thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",reiste 1766 mit,S1907-3.2,Grodait,beruf,S1907-3
 thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",Vetter,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2

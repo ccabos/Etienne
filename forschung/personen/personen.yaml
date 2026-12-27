@@ -75,7 +75,7 @@ personen:
     leben: "1771 in Réalville"
     erwaehnungen:
       - {id: R1771-4.12, sicherheit: sicher}
-    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit Notar Larrieu sollte in den Büchern von Réalville oder Caussade stehen."
+    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit einem Larrieu, vielleicht dem Notar Pierre, sollte in den Büchern von Réalville oder Caussade stehen. 1730 unterschreibt in Réalville umgekehrt eine Marianne Larrieu als „Larieu de cabos“. Dass es dieselbe Frau ist, die 41 Jahre später die Namen vertauscht, ist unwahrscheinlich, aber nicht ausgeschlossen."
   jeanne-fournier:
     name: Jeanne Fournier
     kreis: Fournier
@@ -217,6 +217,207 @@ personen:
     notiz: "Offen, ob es die Mutter Marie Rey ist. Dagegen spricht, dass derselbe Eintrag sie wohl als verstorben nennt („feus“ im Plural)."
 
 # Paare, die trotz ähnlicher Namen NICHT dieselbe Person sind.
+  marianne-larrieu:
+    name: "Marianne Larrieu, verh. Cabos"
+    kreis: Larrieu
+    leben: "lebte 1730 in oder bei Réalville"
+    erwaehnungen:
+      - {id: R1730-12.5, sicherheit: sicher}
+      - {id: R1730-16.5, sicherheit: sicher, grund: "gleiche Unterschrift „Larieu de cabos“"}
+    notiz: "Demoiselle, kann schreiben, wird zweimal in einer Woche Patin. Ihr Mann ist ein Cabos, sein Vorname unbekannt. Gesucht: Heirat Cabos-Larrieu vor Februar 1730."
+  jean-cabos-sergeweber:
+    name: "Jean Cabos, Sergeweber"
+    kreis: Cabos in Réalville
+    leben: "heiratet am 21. Februar 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-13.1, sicherheit: sicher}
+      - {id: R1730-54.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: R1730-22.4, sicherheit: wahrscheinlich, grund: "Pate bei den Loubradou, der Familie seiner Frau"}
+      - {id: R1730-29.4, sicherheit: möglich, grund: "Zeuge bei der Trauung der Marie de Cabos"}
+    notiz: "Handwerker. Verwandtschaft mit Laurens nicht belegt. Nicht zu verwechseln mit dem Feldmesser Jean Cabos in Caussade (1760)."
+  anne-loubradou:
+    name: "Anne Loubradou"
+    kreis: Cabos in Réalville
+    leben: "aus Sainte-Catherine"
+    erwaehnungen:
+      - {id: R1730-13.2, sicherheit: sicher}
+      - {id: R1730-54.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  joseph-laens:
+    name: "Joseph Laëns, Wundarzt"
+    kreis: Zeugen von 1729
+    leben: "lebte 1729–1730 in Réalville"
+    erwaehnungen:
+      - {id: R1729-1.4, sicherheit: sicher}
+      - {id: R1729b-6.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1730-12.4, sicherheit: sicher, grund: "Name und Stand"}
+      - {id: R1730-55.5, sicherheit: sicher, grund: "Name und Stand"}
+    notiz: "Trauzeuge von Laurens Cabos. Pate zusammen mit Marianne Larrieu, Vertreter des Paten beim Anwalt Rousseau."
+  pierre-alauzet:
+    name: "Pierre Alauzet, Notar"
+    kreis: Zeugen von 1729
+    leben: "* um 1670, † 25. Januar 1731 Réalville"
+    erwaehnungen:
+      - {id: R1729-1.5, sicherheit: sicher}
+      - {id: R1731-6.1, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1729b-6.2, sicherheit: wahrscheinlich, grund: "Name und Anrede „Sieur“; der Beruf fehlt"}
+    notiz: "Trauzeuge von Laurens Cabos. In seinen Akten könnte der Ehevertrag Cabos-Rey stehen."
+  raymond-rochin:
+    name: "Raymond Rochin, Vertreter des königlichen Prokurators"
+    kreis: Zeugen von 1729
+    leben: "lebte 1729–1730 in Réalville"
+    erwaehnungen:
+      - {id: R1729-1.3, sicherheit: sicher}
+      - {id: R1730-18.6, sicherheit: sicher, grund: "seltener Name, Unterschrift „Rochin“"}
+      - {id: R1730-37.2, sicherheit: sicher, grund: "seltener Name und Stand"}
+    notiz: "Trauzeuge von Laurens Cabos. Seine Frau ist eine Bebian; der Pate seines Sohnes kommt aus Toulouse."
+  jeanne-rochin:
+    name: "Jeanne Rochin"
+    kreis: Zeugen von 1729
+    leben: "lebte 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-37.6, sicherheit: sicher}
+      - {id: R1730-48.7, sicherheit: sicher, grund: "seltener Name, unterschreibt beide Male"}
+  pierre-rousseau:
+    name: "Pierre Rousseau, Anwalt"
+    kreis: Oberschicht von Réalville
+    leben: "lebte 1729–1730 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-10.2, sicherheit: sicher}
+      - {id: R1730-55.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: R1730-16.4, sicherheit: sicher, grund: "Name und Stand"}
+    notiz: "Pate zusammen mit Marianne Larrieu."
+  francoise-de-cure:
+    name: "Françoise de Cure"
+    kreis: Oberschicht von Réalville
+    leben: "lebte 1729–1730 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-10.3, sicherheit: sicher}
+      - {id: R1730-55.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  marguerite-de-cure:
+    name: "Marguerite de Cure"
+    kreis: Oberschicht von Réalville
+    leben: "lebte 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-6.5, sicherheit: sicher}
+      - {id: R1730-55.6, sicherheit: sicher, grund: "Name und Stand"}
+  honore-alard:
+    name: "Honoré Alard, Richter"
+    kreis: Oberschicht von Réalville
+    leben: "lebte 1729–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-10.4, sicherheit: sicher}
+      - {id: R1729b-0.3, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1731-0.3, sicherheit: sicher, grund: "Name und Amt"}
+    notiz: "Königlicher Rat und Richter. Zeichnet jede Registerseite ab, auch die mit der Trauung Cabos-Rey."
+  gisbert:
+    name: "Gisbert, Prior von Réalville"
+    kreis: Geistliche
+    leben: "1729–1731 Prior, 1771 vielleicht noch im Amt"
+    erwaehnungen:
+      - {id: R1729-1.7, sicherheit: sicher}
+      - {id: R1729b-0.1, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1730-0.1, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1730-29.7, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1731-0.1, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1771-4.8, sicherheit: möglich, grund: "gleicher Name, gleiches Amt; dazwischen liegen 42 Jahre, es kann auch ein Neffe sein"}
+    notiz: "Traute Laurens Cabos und Marie Rey und 1730 Marie de Cabos und Pierre Anglas."
+  decurton:
+    name: "Decurton, Vikar"
+    kreis: Geistliche
+    leben: "Vikar bis Juli 1730"
+    erwaehnungen:
+      - {id: R1729b-0.2, sicherheit: sicher}
+      - {id: R1730-0.2, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1730-13.6, sicherheit: sicher, grund: "Name und Amt"}
+  caors:
+    name: "Caors, Vikar"
+    kreis: Geistliche
+    leben: "Vikar ab September 1730"
+    erwaehnungen:
+      - {id: R1730-0.3, sicherheit: sicher}
+      - {id: R1731-0.2, sicherheit: sicher, grund: "Name und Amt"}
+  jean-tissandie:
+    name: "Jean Tissandié"
+    kreis: Umkreis der Zeugen
+    leben: "lebte 1729 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-6.7, sicherheit: sicher}
+      - {id: R1729b-7.5, sicherheit: sicher, grund: "Name, Unterschrift, drei Tage Abstand"}
+  jeanne-firme:
+    name: "Jeanne Firme"
+    kreis: Familien in Réalville
+    leben: "* um 1704, † 29. September 1729 Réalville"
+    erwaehnungen:
+      - {id: R1729b-7.3, sicherheit: sicher}
+      - {id: R1729b-8.1, sicherheit: sicher, grund: "Name; stirbt drei Tage nach der Geburt"}
+  antoine-cuquel:
+    name: "Antoine Cuquel"
+    kreis: Familien in Réalville
+    leben: "lebte 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-16.2, sicherheit: sicher}
+      - {id: R1730-18.7, sicherheit: wahrscheinlich, grund: "seltener Name, fünf Wochen Abstand"}
+  barthelemy-portal:
+    name: "Barthélemy Portal"
+    kreis: Familien in Réalville
+    leben: "lebte 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-50.2, sicherheit: sicher}
+      - {id: R1730-23.4, sicherheit: sicher, grund: "seltener Vorname; Familien Portal und Picou sind verschwägert"}
+      - {id: R1730-18.4, sicherheit: wahrscheinlich, grund: "seltener Vorname"}
+  raymond-delgal:
+    name: "Raymond Delgal"
+    kreis: Familien in Réalville
+    leben: "lebte 1730 in Réalville"
+    erwaehnungen:
+      - {id: R1730-8.4, sicherheit: sicher}
+      - {id: R1730-29.5, sicherheit: sicher, grund: "seltener Name, kann beide Male nicht schreiben"}
+    notiz: "Trauzeuge der Marie de Cabos."
+  pierre-froun:
+    name: "Pierre Froun"
+    kreis: Familien in Réalville
+    leben: "lebte 1729–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-16.2, sicherheit: sicher}
+      - {id: R1731-16.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  guillaumette-lombral:
+    name: "Guillaumette Lombral"
+    kreis: Familien in Réalville
+    leben: "lebte 1729–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-16.3, sicherheit: sicher}
+      - {id: R1731-16.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  isaac-fouissac:
+    name: "Isaac Fouissac"
+    kreis: Familien in Réalville
+    leben: "lebte 1729–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-14.2, sicherheit: sicher}
+      - {id: R1731-35.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  jeanne-burgeres:
+    name: "Jeanne Burgères, verh. Fouissac"
+    kreis: Familien in Réalville
+    leben: "lebte 1729–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1729b-14.3, sicherheit: sicher}
+      - {id: R1731-35.3, sicherheit: sicher, grund: "Name und Ehemann"}
+    notiz: "Nicht verwechseln mit Jeanne Burgères, verheiratet mit Jean Cambou in Grézel."
+  jean-lafite-grezel:
+    name: "Jean Lafite aus Grézel"
+    kreis: Familien in Réalville
+    leben: "lebte 1730–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1730-1.2, sicherheit: sicher}
+      - {id: R1731-18.2, sicherheit: sicher, grund: "Name, Ort, Ehefrau"}
+    notiz: "Beide Söhne heißen Jean. Vermutlich starb der erste vor Februar 1731."
+  suzanne-lafon:
+    name: "Suzanne Lafon"
+    kreis: Familien in Réalville
+    leben: "lebte 1730–1731 in Réalville"
+    erwaehnungen:
+      - {id: R1730-1.3, sicherheit: sicher}
+      - {id: R1731-18.3, sicherheit: sicher, grund: "Name, Ort, Ehemann"}
+
 nicht_identisch:
   - {a: C1747-7.4, b: C1747-7.5, grund: "Der Text unterscheidet ausdrücklich den Paten auf Grenada vom „anderen“ Pierre Delpech in Caussade."}
   - {a: C1747-7.1, b: S1907-1.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
@@ -225,3 +426,7 @@ nicht_identisch:
   - {a: S1908-9.1, b: S1907-1.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
   - {a: S1908-9.1, b: S1908-11.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
   - {a: C1747-7.1, b: S1908-11.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
+  - {a: R1729b-7.6, b: R1729b-11.5, grund: "Die eine Marie Laëns unterschreibt im September 1729, die andere kann es im November nicht."}
+  - {a: R1729b-4.4, b: R1730-36.4, grund: "Der eine Pierre Soulié unterschreibt, der andere kann es nicht."}
+  - {a: R1730-14.3, b: R1729b-14.3, grund: "Zwei Frauen mit verschiedenen Ehemännern und Wohnorten."}
+  - {a: R1730-14.3, b: R1731-35.3, grund: "Zwei Frauen mit verschiedenen Ehemännern und Wohnorten."}

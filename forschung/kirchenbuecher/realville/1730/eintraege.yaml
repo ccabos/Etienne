@@ -1,0 +1,1352 @@
+seite:
+  id: R1730
+  titel: "Réalville, Januar–Dezember 1730 (vollständiger Jahrgang)"
+  ort: Réalville
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1730
+  datierung: "Sicher: „premier janvier 1730“ im ersten Eintrag, „mil sept cens trente“ mehrfach."
+  sprache: Französisch
+  schreiber: "Gisbert, Prior; Decurton, Vikar bis Juli; Caors, Vikar ab September"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“)"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 38; Bildschirmfoto IMG_0514, zugeschnitten"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 39; Bildschirmfoto IMG_0515, zugeschnitten"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 40; Bildschirmfoto IMG_0516, zugeschnitten"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 41; Bildschirmfoto IMG_0517, zugeschnitten"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 42; Bildschirmfoto IMG_0518, zugeschnitten"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 43; Bildschirmfoto IMG_0519, zugeschnitten"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 44; Bildschirmfoto IMG_0520, zugeschnitten"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 45; Bildschirmfoto IMG_0521, zugeschnitten"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 46; Bildschirmfoto IMG_0522, zugeschnitten"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 47; Bildschirmfoto IMG_0523, zugeschnitten"}
+    - {datei: seite-11.jpg, herkunft: "Ancestry, Bild 48; Bildschirmfoto IMG_0524, zugeschnitten"}
+  bemerkungen:
+    - "Blattzahlen 84 bis 89, am Ende „Fin“. Es ist der ganze Jahrgang."
+    - "Von der letzten Rückseite scheint ein Vermerk durch: Heft von zwölf Seiten für Taufen, Heiraten und Begräbnisse, abgezeichnet von Honoré Alard, königlichem Rat und Richter, im Januar 1730."
+    - "Ein graues Rechteck auf dem letzten Bild verdeckt leeres Papier; es stammt aus der App."
+    - "Die Bildnummern ab 39 sind gezählt, nicht abgelesen."
+    - "c und e sind in dieser Hand oft nicht zu trennen, daher steht „Mieulet“, möglich wäre „Miculet“."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1730-01-01
+    titel: "Geistliche und Richter der Seiten"
+    personen:
+      - {nr: 1, name: "Gisbert", nn: Gisbert, rolle: priester, g: m, beruf: "prêtre, prieur de Réalville (Prior)", ort: Réalville, unterschrift: ja}
+      - {nr: 2, name: "Decurton", nn: Decurton, rolle: priester, g: m, beruf: "vicaire (Vikar)", ort: Réalville, unterschrift: ja, varianten: ["De Curton"]}
+      - {nr: 3, name: "Caors", nn: Caors, rolle: priester, g: m, beruf: "prêtre et vicaire (Priester und Vikar)", ort: Réalville, unterschrift: ja}
+  - nr: 1
+    art: taufe
+    datum: 1730-01-01
+    ereignis: 1729-12-26
+    bild: [1]
+    rand: "Bap."
+    titel: "Jean Lafite"
+    original: |-
+      Jean lafite fils legitime a autre et a susanne lafon
+      mariés du masage de grisels né le 26e 10bre
+      1729 a eté par moy soubsigné baptisé dans
+      l'eglise du p<rese>nt lieu le premier janvier 1730
+      parrain jean lafite et marraine jeanne falguieres non signés
+      pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Jean Lafite, ehelicher Sohn des Jean und der Suzanne Lafon, Eheleute aus dem Weiler Grézel in hiesiger Pfarrei, geboren am 26. Dezember, ist am 1. Januar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Lafite. Patin: Jeanne Falguières. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Hier steht die Jahreszahl ausgeschrieben: geboren im Dezember 1729, getauft am 1. Januar 1730. Damit sind auch die Seiten davor sicher datiert, also die Trauung Cabos-Rey auf 1729."
+    personen:
+      - {nr: 1, name: "Jean lafite", vn: Jean, nn: Lafite, rolle: kind, g: m, ort: "Grézel (Réalville)"}
+      - {nr: 2, name: "autre [Jean lafite]", vn: Jean, nn: Lafite, rolle: vater, g: m, ort: "Grézel (Réalville)"}
+      - {nr: 3, name: "susanne lafon", vn: Suzanne, nn: Lafon, rolle: mutter, g: w, ort: "Grézel (Réalville)"}
+      - {nr: 4, name: "jean lafite", vn: Jean, nn: Lafite, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "jeanne falguieres", vn: Jeanne, nn: Falguières, rolle: patin, g: w, unterschrift: nein}
+  - nr: 2
+    art: begraebnis
+    datum: 1730-01-02
+    ereignis: 1730-01-01
+    bild: [1]
+    rand: "mort"
+    titel: "Pierre Loubradou"
+    original: |-
+      pierre loubradou hote agé d'environ cinquante et cinq ans deceda
+      dans la communion de l'eglise le premier janvier et a eté ensevely {le}
+      sans consequence dans l'eglise du p<rese>nt lieu le 2e dud par moy —
+      Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Pierre Loubradou, Gastwirt, etwa 55 Jahre alt, verstarb am 1. Januar in der Gemeinschaft der Kirche und wurde am 2. Januar in der Kirche des hiesigen Ortes, ohne dass daraus ein Anspruch entsteht, begraben, durch Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Begraben in der Kirche, „sans conséquence“: als Ausnahme, aus der kein Anspruch entsteht."
+    personen:
+      - {nr: 1, name: "pierre loubradou hote", vn: Pierre, nn: Loubradou, rolle: verstorben, g: m, beruf: "hôte (Gastwirt)", ort: "Réalville", alter: 55}
+  - nr: 3
+    art: begraebnis
+    datum: 1730-01-07
+    ereignis: 1730-01-06
+    bild: [1]
+    rand: "mort"
+    titel: "Pierre Latubarie"
+    original: |-
+      pierre latubarie [lalabarie?] agé de cinquante ans deceda dans la communion de
+      l'eglise le 6e janvier et a eté enterré dans le cimetiere du p<rese>nt lieu le
+      7e dud par moy.   De Curton vicaire
+    uebersetzung: |-
+      Pierre Latubarie, 50 Jahre alt, verstarb am 6. Januar in der Gemeinschaft der Kirche und wurde am 7. Januar auf dem Friedhof des hiesigen Ortes begraben, durch Decurton, Vikar.
+    personen:
+      - {nr: 1, name: "pierre latubarie", vn: Pierre, nn: Latubarie, rolle: verstorben, g: m, ort: "Réalville", alter: 50, lesung: unsicher, varianten: ["Lalabarie"]}
+  - nr: 4
+    art: taufe
+    datum: 1730-01-11
+    ereignis: 1730-01-07
+    bild: [1]
+    rand: "2. Bapt"
+    titel: "Antoine Mieulet und Bernard Mieulet"
+    original: |-
+      Antoine et bernard mieulet freres jumeaux fils legitimes d'etienne et
+      de jeanne gary mariés du masage de douayrac p<rese>nte parroisse nés le
+      7e janvier ont eté par moy soubsigné baptisés dans l'eglise du p<rese>nt
+      lieu le 11e dud le parrain d'antoine antoine miramon et la marraine
+      guillaumette miramon le parrain de bernard est bernard gary faisant
+      pour luy jean bourrel marraine catherine gary non signés pour ne sçavoir
+      Decurton vicaire
+    uebersetzung: |-
+      Antoine und Bernard Mieulet, Zwillingsbrüder, eheliche Söhne des Etienne und der Jeanne Gary, Eheleute aus dem Weiler Dougayrac in hiesiger Pfarrei, geboren am 7. Januar, sind am 11. Januar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate von Antoine: Antoine Miramon; Patin: Guillaumette Miramon. Pate von Bernard: Bernard Gary, für ihn Jean Bourrel; Patin: Catherine Gary. Sie haben nicht unterschrieben, weil sie es nicht können. Decurton, Vikar.
+    personen:
+      - {nr: 1, name: "Antoine mieulet", vn: Antoine, nn: Mieulet, rolle: kind, g: m, gruppe: a, ort: "Dougayrac (Réalville)"}
+      - {nr: 2, name: "bernard mieulet", vn: Bernard, nn: Mieulet, rolle: kind, g: m, gruppe: b, ort: "Dougayrac (Réalville)"}
+      - {nr: 3, name: "etienne [mieulet]", vn: Etienne, nn: Mieulet, rolle: vater, g: m, ort: "Dougayrac (Réalville)"}
+      - {nr: 4, name: "jeanne gary", vn: Jeanne, nn: Gary, rolle: mutter, g: w, ort: "Dougayrac (Réalville)"}
+      - {nr: 5, name: "antoine miramon", vn: Antoine, nn: Miramon, rolle: pate, g: m, gruppe: a, unterschrift: nein, bemerkung: "Pate von Antoine"}
+      - {nr: 6, name: "guillaumette miramon", vn: Guillaumette, nn: Miramon, rolle: patin, g: w, gruppe: a, unterschrift: nein, bemerkung: "Patin von Antoine"}
+      - {nr: 7, name: "bernard gary", vn: Bernard, nn: Gary, rolle: pate, g: m, gruppe: b, bemerkung: "Pate von Bernard, abwesend"}
+      - {nr: 8, name: "jean bourrel", vn: Jean, nn: Bourrel, rolle: pate_vertreter, g: m, gruppe: b, unterschrift: nein, bemerkung: "für Bernard Gary"}
+      - {nr: 9, name: "catherine gary", vn: Catherine, nn: Gary, rolle: patin, g: w, gruppe: b, unterschrift: nein, bemerkung: "Patin von Bernard"}
+  - nr: 5
+    art: begraebnis
+    datum: 1730-02-04
+    ereignis: 1730-02-03
+    bild: [1]
+    rand: "mort"
+    titel: "Antoine Soulié, genannt Laboulbène"
+    original: |-
+      Antoine soulié dit laboulbene agé d'environ septente ans —
+      decedé le 3e fevrier dans le sein de l'eglise a eté enterré le 4e par moy
+      dans le cimetiere du p<rese>nt lieu   Decurton vicaire
+    uebersetzung: |-
+      Antoine Soulié, genannt Laboulbène, etwa 70 Jahre alt, verstarb am 3. Februar in der Gemeinschaft der Kirche und wurde am 4. Februar auf dem Friedhof des hiesigen Ortes begraben, durch Decurton, Vikar.
+    personen:
+      - {nr: 1, name: "Antoine soulié dit laboulbene", vn: Antoine, nn: Soulié, rolle: verstorben, g: m, ort: "Réalville", alter: 70, beiname: "dit Laboulbène"}
+  - nr: 6
+    art: taufe
+    datum: 1730-02-05
+    ereignis: 1730-02-01
+    bild: [1]
+    rand: "Bapt"
+    titel: "Marguerite Guy"
+    original: |-
+      margueritte guy fille legitime a jean et a magdelaine senil [genil?] mariés
+      de la p<rese>nte ville née le 1er fevrier a eté baptisée par moy soubsigné
+      dans l'eglise du p<rese>nt lieu le 5e [4e?] dud parrain le sieur etienne brives
+      et marraine demoyselle margueritte de cure signés avec moy —
+      Decurton vicaire
+    uebersetzung: |-
+      Marguerite Guy, eheliche Tochter des Jean und der Madeleine Senil, Eheleute aus hiesiger Stadt, geboren am 1. Februar, ist am 5. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Sieur Etienne Brives. Patin: Demoiselle Marguerite Cure. Laut Text haben beide mit mir unterschrieben. Decurton, Vikar.
+    anmerkungen:
+      - "Unterschriften der Paten fehlen auf der Seite, obwohl der Text sie nennt."
+    personen:
+      - {nr: 1, name: "margueritte guy", vn: Marguerite, nn: Guy, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "jean [guy]", vn: Jean, nn: Guy, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "magdelaine senil", vn: Madeleine, nn: Senil, rolle: mutter, g: w, ort: "Réalville", lesung: unsicher, varianten: ["Genil"]}
+      - {nr: 4, name: "sieur etienne brives", vn: Etienne, nn: Brives, rolle: pate, g: m, stand: "Sieur"}
+      - {nr: 5, name: "demoyselle margueritte de cure", vn: Marguerite, nn: Cure, rolle: patin, g: w, stand: "Demoiselle"}
+  - nr: 7
+    art: heirat
+    datum: 1730-02-09
+    bild: [1]
+    rand: "mariage"
+    titel: "Pierre Quercy und Guillaumette Crabillac"
+    original: |-
+      pierre quercy brassier du masage de grimard parroisse de caussade et
+      et [sic] guillaumette de crabillac de la p<rese>nte parroisse ont receu la benediction
+      nuptiale de moy soubsigné dans l'eglise du p<rese>nt lieu le 9e fevrier apres la
+      deue publication de leurs bancs sans opposition ny empechement du consentement
+      du sieur peyrusse vicaire de caussade donné par ecrit presens jaques
+      viniardou hugues pouzergues et jean quercy frere du susd marié non
+      signés pour ne sçavoir   Decurton vicaire
+    uebersetzung: |-
+      Pierre Quercy, Tagelöhner aus dem Weiler Grimard in der Pfarrei Caussade, und Guillaumette de Crabillac aus hiesiger Pfarrei haben am 9. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes den Trausegen empfangen, nach ordnungsgemäßem Aufgebot, ohne Einspruch oder Hindernis und mit schriftlicher Zustimmung des Herrn Peyrusse, Vikar von Caussade. Anwesend waren Jacques Viniardou, Hugues Pouzergues und Jean Quercy, Bruder des Bräutigams. Sie haben nicht unterschrieben, weil sie es nicht können. Decurton, Vikar.
+    personen:
+      - {nr: 1, name: "pierre quercy brassier", vn: Pierre, nn: Quercy, rolle: braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: "Grimard (Caussade)"}
+      - {nr: 2, name: "guillaumette de crabillac", vn: Guillaumette, nn: Crabillac, rolle: braut, g: w, ort: "Réalville"}
+      - {nr: 3, name: "jaques viniardou", vn: Jacques, nn: Vignardou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "hugues pouzergues", vn: Hugues, nn: Pouzergues, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean quercy", vn: Jean, nn: Quercy, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "sieur peyrusse vicaire de caussade", nn: Peyrusse, rolle: erwaehnt, g: m, beruf: "vicaire (Vikar)", ort: "Caussade"}
+    beziehungen:
+      - {von: 5, art: "Bruder", zu: 1}
+  - nr: 8
+    art: taufe
+    datum: 1730-02-08
+    ereignis: 1730-02-05
+    bild: [2]
+    rand: "Bapt"
+    titel: "Marguerite Couffinhal"
+    original: |-
+      margueritte coffinial fille legitime a guillaume et a marie tymbal
+      mariés de la p<rese>nte ville née le 5e fevrier a eté baptisée par moy
+      soubsigné dans l'eglise du p<rese>nt lieu le 8e dud parrain Raymond delgal
+      marraine margueritte coffinial non signés pour ne sçavoir
+      Decurton vicaire
+    uebersetzung: |-
+      Marguerite Couffinhal, eheliche Tochter des Guillaume und der Marie Timbal, Eheleute aus hiesiger Stadt, geboren am 5. Februar, ist am 8. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Raymond Delgal. Patin: Marguerite Couffinhal. Sie haben nicht unterschrieben, weil sie es nicht können. Decurton, Vikar.
+    personen:
+      - {nr: 1, name: "margueritte coffinial", vn: Marguerite, nn: Couffinhal, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "guillaume [coffinial]", vn: Guillaume, nn: Couffinhal, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marie tymbal", vn: Marie, nn: Timbal, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "Raymond delgal", vn: Raymond, nn: Delgal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "margueritte coffinial", vn: Marguerite, nn: Couffinhal, rolle: patin, g: w, unterschrift: nein}
+  - nr: 9
+    art: taufe
+    datum: 1730-02-12
+    ereignis: 1730-02-10
+    bild: [2]
+    rand: "Bapt"
+    titel: "Jeanne Tissandié"
+    original: |-
+      Jeanne tissendié fille legitime a denis et a marie claux mariés —
+      de la p<rese>nte ville née le 10e fevrier a eté baptisée par moy soubsigné
+      dans l'eglise du p<rese>nt lieu le 12e dud parrain pierre tissendié marraine
+      jeanne rey non signés pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Jeanne Tissandié, eheliche Tochter des Denis und der Marie Claux, Eheleute aus hiesiger Stadt, geboren am 10. Februar, ist am 12. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Tissandié. Patin: Jeanne Rey. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Jeanne tissendié", vn: Jeanne, nn: Tissandié, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "denis [tissendié]", vn: Denis, nn: Tissandié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marie claux", vn: Marie, nn: Claux, rolle: mutter, g: w, ort: "Réalville", lesung: unsicher, varianten: ["Clause"]}
+      - {nr: 4, name: "pierre tissendié", vn: Pierre, nn: Tissandié, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "jeanne rey", vn: Jeanne, nn: Rey, rolle: patin, g: w, unterschrift: nein}
+  - nr: 10
+    art: taufe
+    datum: 1730-02-12
+    ereignis: 1730-02-08
+    bild: [2]
+    rand: "Bapt"
+    titel: "Marguerite Marmiesse"
+    original: |-
+      margueritte marmiesse fille legitime a françois et a marthe fusié
+      mariés du masage de contens p<rese>nte parroisse née le 8e du courant
+      a eté par moy soubsigné baptisée dans l'eglise du p<rese>nt lieu le 12e dud
+      parrain pierre lafon soubsigné marraine marthe fusié non signée pour
+      ne sçavoir   Gisbert Prieur de Re<alville>
+    uebersetzung: |-
+      Marguerite Marmiesse, eheliche Tochter des François und der Marthe Fuzié, Eheleute aus dem Weiler Contens in hiesiger Pfarrei, geboren am 8. Februar, ist am 12. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Lafon. Patin: Marthe Fuzié. Die Patin hat nicht unterschrieben, weil sie es nicht kann. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "margueritte marmiesse", vn: Marguerite, nn: Marmiesse, rolle: kind, g: w, ort: "Contens (Réalville)"}
+      - {nr: 2, name: "françois [marmiesse]", vn: François, nn: Marmiesse, rolle: vater, g: m, ort: "Contens (Réalville)"}
+      - {nr: 3, name: "marthe fusié", vn: Marthe, nn: Fuzié, rolle: mutter, g: w, ort: "Contens (Réalville)"}
+      - {nr: 4, name: "pierre lafon", vn: Pierre, nn: Lafon, rolle: pate, g: m, bemerkung: "laut Text „soubsigné“, Unterschrift fehlt"}
+      - {nr: 5, name: "marthe fusié", vn: Marthe, nn: Fuzié, rolle: patin, g: w, unterschrift: nein}
+  - nr: 11
+    art: taufe
+    datum: 1730-02-12
+    ereignis: 1730-02-05
+    bild: [2]
+    rand: "Bapt"
+    titel: "Jeanne Prunet"
+    original: |-
+      Jeanne prunet fille legitime a {a} izaac et a susanne lombral —
+      mariés de la p<rese>nte ville née le 5e fevrier a eté baptisée par moy
+      soubsigné dans l'eglise du p<rese>nt lieu le 12e dud parrain tobie —
+      Tibaudet marraine toinette delpech non signés pour ne sçavoir
+      Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Jeanne Prunet, eheliche Tochter des Isaac und der Suzanne Lombral, Eheleute aus hiesiger Stadt, geboren am 5. Februar, ist am 12. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Tobie Tibaudet. Patin: Antoinette Delpech. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Isaac, Suzanne, Tobie: Diese Vornamen waren bei Protestanten beliebt."
+    personen:
+      - {nr: 1, name: "Jeanne prunet", vn: Jeanne, nn: Prunet, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "izaac [prunet]", vn: Isaac, nn: Prunet, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "susanne lombral", vn: Suzanne, nn: Lombral, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "tobie Tibaudet", vn: Tobie, nn: Tibaudet, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "toinette delpech", vn: Antoinette, nn: Delpech, rolle: patin, g: w, unterschrift: nein}
+  - nr: 12
+    art: taufe
+    datum: 1730-02-19
+    ereignis: 1730-02-16
+    bild: [2]
+    rand: "Bapt"
+    titel: "Claire Bourrel"
+    original: |-
+      Claire bourrel fille legitime a thomas et a esther durade
+      mariés de la p<rese>nte ville née le seizieme <fevrier> et a eté par moy soubsigné
+      baptisée dans l'eglise du p<rese>nt lieu le 19e dud le parrain est le sieur
+      joseph laens marraine demoyselle marianne larrieu signés avec moy —
+      [Tintenfleck]   Larieu de cabos   Decurton vicaire
+    uebersetzung: |-
+      Claire Bourrel, eheliche Tochter des Thomas und der Esther Durade, Eheleute aus hiesiger Stadt, geboren am 16. Februar, ist am 19. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Sieur Joseph Laëns. Patin: Demoiselle Marianne Larrieu. Beide haben mit mir unterschrieben. Decurton, Vikar.
+    anmerkungen:
+      - "Im Text heißt die Patin Marianne Larrieu, sie unterschreibt „Larieu de cabos“. So unterschrieben verheiratete Frauen: Geburtsname zuerst, dann der Name des Mannes. Sie war also eine geborene Larrieu und Frau eines Cabos."
+      - "Umgekehrt unterschreibt bei Annes Hochzeit 1771 eine „Cabos de Larrieu“: eine geborene Cabos, verheiratet mit einem Larrieu. Die beiden Familien waren also wohl zweimal verbunden."
+    personen:
+      - {nr: 1, name: "Claire bourrel", vn: Claire, nn: Bourrel, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "thomas [bourrel]", vn: Thomas, nn: Bourrel, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "esther durade", vn: Esther, nn: Durade, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "sieur joseph laens", vn: Joseph, nn: Laëns, rolle: pate, g: m, stand: "Sieur", bemerkung: "Unterschrift unter einem Tintenfleck"}
+      - {nr: 5, name: "demoyselle marianne larrieu", vn: Marianne, nn: Larrieu, nn_alt: [Cabos], rolle: patin, g: w, stand: "Demoiselle", unterschrift: ja, bemerkung: "unterschreibt „Larieu de cabos“"}
+  - nr: 13
+    art: heirat
+    datum: 1730-02-21
+    bild: [2]
+    rand: "mariage"
+    titel: "Jean Cabos und Anne Loubradou"
+    original: |-
+      Jean cabos sarger de la p<rese>nte ville et anne louvradou de la —
+      parroysse de ste catherine ont receu la benediction nuptiale de moy
+      soubsigné dans l'eglise du p<rese>nt lieu le 21e {de} fevrier apres la deue
+      publication des bancs sans opposition et du consentement du sieur selet [pelet?]
+      curé de ste catherine donné par ecrit p<rese>ns pierre louvradou, pierre
+      et jean constans pere et fils non signés   Decurton vicaire
+    uebersetzung: |-
+      Jean Cabos, Sergeweber aus hiesiger Stadt, und Anne Loubradou aus der Pfarrei Sainte-Catherine haben am 21. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes den Trausegen empfangen, nach ordnungsgemäßem Aufgebot, ohne Einspruch und mit schriftlicher Zustimmung des Herrn Selet [Pelet?], Pfarrer von Sainte-Catherine. Anwesend waren Pierre Loubradou sowie Pierre und Jean Constans, Vater und Sohn. Sie haben nicht unterschrieben. Decurton, Vikar.
+    anmerkungen:
+      - "Kurze Trauformel ohne Beichte, Kommunion oder Glaubensversprechen. Daraus lässt sich nichts schließen: Vikar Decurton erwähnt auch bei der Trauung vom 9. Februar keine Sakramente."
+    personen:
+      - {nr: 1, name: "Jean cabos sarger", vn: Jean, nn: Cabos, rolle: braeutigam, g: m, beruf: "sarger (Sergeweber)", ort: "Réalville"}
+      - {nr: 2, name: "anne louvradou", vn: Anne, nn: Loubradou, rolle: braut, g: w, ort: "Sainte-Catherine"}
+      - {nr: 3, name: "pierre louvradou", vn: Pierre, nn: Loubradou, rolle: zeuge, g: m}
+      - {nr: 4, name: "pierre constans", vn: Pierre, nn: Constans, rolle: zeuge, g: m, bemerkung: "Vater"}
+      - {nr: 5, name: "jean constans", vn: Jean, nn: Constans, rolle: zeuge, g: m, bemerkung: "Sohn"}
+      - {nr: 6, name: "Decurton", nn: Decurton, rolle: priester, g: m, beruf: "vicaire (Vikar)", unterschrift: ja}
+      - {nr: 7, name: "sieur selet curé de ste catherine", nn: Selet, rolle: erwaehnt, g: m, beruf: "curé (Pfarrer)", ort: "Sainte-Catherine", lesung: unsicher, varianten: ["Pelet"]}
+    beziehungen:
+      - {von: 4, art: "Vater", zu: 5}
+  - nr: 14
+    art: taufe
+    datum: 1730-02-26
+    ereignis: 1730-02-20
+    bild: [2]
+    rand: "Bap."
+    titel: "Suzanne Cambou"
+    original: |-
+      susanne cambou fille legitime a jean et a jeanne burgieres mariés
+      du masage de grisel p<rese>nte parroisse née le 20e fevrier a eté baptisée
+      le 26e dud dans l'eglise du p<rese>nt lieu par moy soubsigné parrain —
+      antoine burgeres marraine susanne viala non signés pour ne sçavoir
+      Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Suzanne Cambou, eheliche Tochter des Jean und der Jeanne Burgères, Eheleute aus dem Weiler Grézel in hiesiger Pfarrei, geboren am 20. Februar, ist am 26. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Burgères. Patin: Suzanne Viala. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "susanne cambou", vn: Suzanne, nn: Cambou, rolle: kind, g: w, ort: "Grézel (Réalville)"}
+      - {nr: 2, name: "jean [cambou]", vn: Jean, nn: Cambou, rolle: vater, g: m, ort: "Grézel (Réalville)"}
+      - {nr: 3, name: "jeanne burgieres", vn: Jeanne, nn: Burgères, rolle: mutter, g: w, ort: "Grézel (Réalville)"}
+      - {nr: 4, name: "antoine burgeres", vn: Antoine, nn: Burgères, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "susanne viala", vn: Suzanne, nn: Viala, rolle: patin, g: w, unterschrift: nein}
+  - nr: 15
+    art: taufe
+    datum: 1730-02-26
+    ereignis: 1730-02-22
+    bild: [3]
+    rand: "Bap"
+    titel: "Pierre Lengou"
+    original: |-
+      pierre lengou fils legitime a jean et a jeanne de thou
+      mariés du masage de martel p<rese>nte parroisse né le 22e
+      fevrier a eté baptisé par moy soubsigné dans l'eglise du p<rese>nt lieu
+      le 26e dud parrain pierre souliac marraine marie sabes
+      non signés pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Pierre Lengou, ehelicher Sohn des Jean und der Jeanne Thou, Eheleute aus dem Weiler Martel in hiesiger Pfarrei, geboren am 22. Februar, ist am 26. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Souliac. Patin: Marie Sabès. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "pierre lengou", vn: Pierre, nn: Lengou, rolle: kind, g: m, ort: "Martel (Réalville)"}
+      - {nr: 2, name: "jean [lengou]", vn: Jean, nn: Lengou, rolle: vater, g: m, ort: "Martel (Réalville)"}
+      - {nr: 3, name: "jeanne de thou", vn: Jeanne, nn: Thou, rolle: mutter, g: w, ort: "Martel (Réalville)", lesung: unsicher}
+      - {nr: 4, name: "pierre souliac", vn: Pierre, nn: Souliac, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie sabes", vn: Marie, nn: Sabès, rolle: patin, g: w, unterschrift: nein, lesung: unsicher, varianten: ["Saby"]}
+  - nr: 16
+    art: taufe
+    datum: 1730-02-26
+    ereignis: 1730-02-22
+    bild: [3]
+    rand: "Bap"
+    titel: "Pierre Cuquel"
+    original: |-
+      pierre cuquel fils legitime d'antoine et de margueritte bourges [bourget?]
+      mariés de la p<rese>nte ville né le 22e fevrier a eté baptisé par moy
+      soubsigné dans l'eglise du p<rese>nt lieu le 26e dud parrain le sieur
+      pierre rousseau marraine demoyselle marianne larrieu
+      signés avec moy   Gisbert p<res>tre Prieur de Re<alville>
+      Larieu de Cabos
+    uebersetzung: |-
+      Pierre Cuquel, ehelicher Sohn des Antoine und der Marguerite Bourges, Eheleute aus hiesiger Stadt, geboren am 22. Februar, ist am 26. Februar von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Sieur Pierre Rousseau. Patin: Demoiselle Marianne Larrieu. Beide haben mit mir unterschrieben. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Zweite Patenschaft der Marianne Larrieu innerhalb einer Woche, wieder mit der Unterschrift „Larieu de Cabos“. Ihr Mitpate Pierre Rousseau ist Anwalt."
+    personen:
+      - {nr: 1, name: "pierre cuquel", vn: Pierre, nn: Cuquel, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "antoine [cuquel]", vn: Antoine, nn: Cuquel, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "margueritte bourges", vn: Marguerite, nn: Bourges, rolle: mutter, g: w, ort: "Réalville", lesung: unsicher, varianten: ["Bourget"]}
+      - {nr: 4, name: "sieur pierre rousseau", vn: Pierre, nn: Rousseau, rolle: pate, g: m, stand: "Sieur", bemerkung: "laut Text unterschrieben, Unterschrift fehlt"}
+      - {nr: 5, name: "demoyselle marianne larrieu", vn: Marianne, nn: Larrieu, nn_alt: [Cabos], rolle: patin, g: w, stand: "Demoiselle", unterschrift: ja, bemerkung: "unterschreibt „Larieu de Cabos“"}
+  - nr: 17
+    art: begraebnis
+    datum: 1730-03-11
+    ereignis: 1730-03-10
+    bild: [3]
+    rand: "mort"
+    titel: "Pierre Vizaret"
+    original: |-
+      pierre vizaret agé d'environ cinquante ans decedé
+      dans la communion de l'eglise le 10e mars a eté par moy
+      soubsigné inhumé le 11e dud dans l'eglise du p<rese>nt lieu —
+      sans consequence   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Pierre Vizaret, etwa 50 Jahre alt, verstarb am 10. März in der Gemeinschaft der Kirche und wurde am 11. März in der Kirche des hiesigen Ortes, ohne dass daraus ein Anspruch entsteht, begraben, durch Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "pierre vizaret", vn: Pierre, nn: Vizaret, rolle: verstorben, g: m, ort: "Réalville", alter: 50, lesung: unsicher, varianten: ["Viratet"]}
+  - nr: 18
+    art: taufe
+    datum: 1730-04-01
+    ereignis: 1730-03-24
+    bild: [3]
+    rand: "Bap"
+    titel: "Barthélemy Soubry"
+    original: |-
+      Barthelemy Soubry fils legitime a sieur nicolas et a
+      claire saintou {de} habitans a present de la p<rese>nte ville né
+      le vingt et quatrieme mars p<rese>nte année a eté par moy soubsigné
+      baptisé dans l'eglise du p<rese>nt lieu le premier avril parrain
+      barthelemy portail et la marraine demoiselle barthelemie
+      saintou signée avec moy presens le sieur raimond rouchin
+      antoine cuquel
+      Barthelemie Sentou
+      Soubry pere   Soubry grand pere [...]
+      Rochin p<rese>nt   Decurton vicaire
+    uebersetzung: |-
+      Barthélemy Soubry, ehelicher Sohn des Sieur Nicolas und der Claire Sentou, Eheleute, zurzeit wohnhaft in hiesiger Stadt, geboren am 24. März, ist am 1. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Barthélemy Portal. Patin: Demoiselle Barthélemie Sentou. Die Patin hat mit mir unterschrieben. Anwesend waren Sieur Raymond Rochin und Antoine Cuquel. Es unterschreiben auch der Vater und der Großvater Soubry. Decurton, Vikar.
+    anmerkungen:
+      - "„Rochin present“ ist hier klar lesbar. Es ist derselbe Mann wie der Trauzeuge von Laurens Cabos 1729."
+    personen:
+      - {nr: 1, name: "Barthelemy Soubry", vn: Barthélemy, nn: Soubry, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "sieur nicolas [Soubry]", vn: Nicolas, nn: Soubry, rolle: vater, g: m, stand: "Sieur", ort: "Réalville", unterschrift: ja}
+      - {nr: 3, name: "claire saintou", vn: Claire, nn: Sentou, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "barthelemy portail", vn: Barthélemy, nn: Portal, rolle: pate, g: m}
+      - {nr: 5, name: "demoiselle barthelemie saintou", vn: Barthélemie, nn: Sentou, rolle: patin, g: w, stand: "Demoiselle", unterschrift: ja}
+      - {nr: 6, name: "sieur raimond rouchin", vn: Raymond, nn: Rochin, rolle: zeuge, g: m, stand: "Sieur", unterschrift: ja}
+      - {nr: 7, name: "antoine cuquel", vn: Antoine, nn: Cuquel, rolle: zeuge, g: m}
+      - {nr: 8, name: "Soubry grand pere", nn: Soubry, rolle: unterzeichner, unterschrift: ja}
+    beziehungen:
+      - {von: 8, art: "Großvater", zu: 1}
+  - nr: 19
+    art: taufe
+    datum: 1730-04-02
+    ereignis: 1730-03-29
+    bild: [4]
+    rand: "bap"
+    titel: "Jean Sahuc"
+    original: |-
+      jean sahuc fils legitime a pierre et a jeanne girbau habitans
+      de contens p<rese>nte parroysse né le vingt et neufvieme mars p<rese>nte année
+      a eté par moy soubsigné baptisé dans l'eglise du p<rese>nt lieu le second
+      avril meme année le parrain a eté jean girbau du masage de sites
+      parroisse st nazaire la marraine jeanne sahuc sœur a pierre
+      pere non signés pour ne sçavoir   De Curton vicaire
+    uebersetzung: |-
+      Jean Sahuc, ehelicher Sohn des Pierre und der Jeanne Girbau, Eheleute aus dem Weiler Contens in hiesiger Pfarrei, geboren am 29. März, ist am 2. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Girbau, aus Sites (Saint-Nazaire). Patin: Jeanne Sahuc. Sie haben nicht unterschrieben, weil sie es nicht können. Decurton, Vikar.
+    anmerkungen:
+      - "Am Rand darunter: „N<ot>a Mortu: transferé“, ein Verweis auf den Begräbniseintrag des Notars Girma vom April, der erst im Juni nachgetragen ist."
+    personen:
+      - {nr: 1, name: "jean sahuc", vn: Jean, nn: Sahuc, rolle: kind, g: m, ort: "Contens (Réalville)"}
+      - {nr: 2, name: "pierre [sahuc]", vn: Pierre, nn: Sahuc, rolle: vater, g: m, ort: "Contens (Réalville)"}
+      - {nr: 3, name: "jeanne girbau", vn: Jeanne, nn: Girbau, rolle: mutter, g: w, ort: "Contens (Réalville)"}
+      - {nr: 4, name: "jean girbau", vn: Jean, nn: Girbau, rolle: pate, g: m, ort: "Sites (Saint-Nazaire)", unterschrift: nein}
+      - {nr: 5, name: "jeanne sahuc", vn: Jeanne, nn: Sahuc, rolle: patin, g: w, unterschrift: nein, bemerkung: "Schwester des Vaters"}
+    beziehungen:
+      - {von: 5, art: "Schwester", zu: 2}
+  - nr: 20
+    art: taufe
+    datum: 1730-04-16
+    ereignis: 1730-04-12
+    bild: [4]
+    rand: "Bapt:"
+    titel: "Marguerite Périé"
+    original: |-
+      marguerite Perié fille legitime a Jean et a francoise
+      cabos mariez du mazage de gamarre p<rese>nte Parroisse
+      née le 12.e Avril a eté baptisée par moy soussigné
+      dans l'eglise du p<rese>nt lieu le 16.e dudit Parrain Hugues
+      Perié Marraine marguerite Perié non signez pour
+      ne sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Marguerite Périé, eheliche Tochter des Jean und der Françoise Cabos, Eheleute aus dem Weiler Gamarre in hiesiger Pfarrei, geboren am 12. April, ist am 16. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Hugues Périé. Patin: Marguerite Périé. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "marguerite Perié", vn: Marguerite, nn: Périé, rolle: kind, g: w, ort: "Gamarre (Réalville)"}
+      - {nr: 2, name: "Jean [Perié]", vn: Jean, nn: Périé, rolle: vater, g: m, ort: "Gamarre (Réalville)"}
+      - {nr: 3, name: "francoise cabos", vn: Françoise, nn: Cabos, rolle: mutter, g: w, ort: "Gamarre (Réalville)"}
+      - {nr: 4, name: "Hugues Perié", vn: Hugues, nn: Périé, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marguerite Perié", vn: Marguerite, nn: Périé, rolle: patin, g: w, unterschrift: nein}
+  - nr: 21
+    art: taufe
+    datum: 1730-04-23
+    ereignis: 1730-04-21
+    bild: [4]
+    rand: "Bapt:"
+    titel: "Antoine Grimal"
+    original: |-
+      Anthoine grimal fils legitime a Pierre et a Jeanne
+      Payés [Pagés?] mariez de la Parroisse de St nazaire changés
+      depuis quelque dans ma Parroisse né le 21.e avril a eté
+      baptisé par moy soussigné dans l'eglise du p<rese>nt lieu le 23.e
+      dudit Parrain anthoine grimal marraine marie Portal
+      non signez pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Antoine Grimal, ehelicher Sohn des Pierre und der Jeanne Pagès, Eheleute aus der Pfarrei Saint-Nazaire, seit einiger Zeit in meine Pfarrei gezogen, geboren am 21. April, ist am 23. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Grimal. Patin: Marie Portal. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Anthoine grimal", vn: Antoine, nn: Grimal, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "Pierre [grimal]", vn: Pierre, nn: Grimal, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "Jeanne Payés", vn: Jeanne, nn: Pagès, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "anthoine grimal", vn: Antoine, nn: Grimal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie Portal", vn: Marie, nn: Portal, rolle: patin, g: w, unterschrift: nein}
+  - nr: 22
+    art: taufe
+    datum: 1730-04-27
+    ereignis: 1730-04-22
+    bild: [4]
+    rand: "Bapt:"
+    titel: "Jean Loubradou"
+    original: |-
+      Jean Loubradou fils legitime a Pierre et izabau de
+      borios mariés de la p<rese>nte ville né le 22.e avril a eté baptisé
+      par moy soussigné dans l'eglise du p<rese>nt lieu le 27.e dudit
+      Parrain Jean Cabos soussigné marraine izabau vaurié [vivarié?]
+      substituée a la place de marguerite borios non signée
+      pour ne sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Jean Loubradou, ehelicher Sohn des Pierre und der Isabeau Borios, Eheleute aus hiesiger Stadt, geboren am 22. April, ist am 27. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Cabos. Patin: Marguerite Borios (abwesend, vertreten durch Isabeau Vaurié). Der Pate gilt laut Text als Unterzeichner. Die Vertreterin der Patin hat nicht unterschrieben, weil sie es nicht kann. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Der Pate ist vermutlich der Sergeweber Jean Cabos, der zwei Monate zuvor Anne Loubradou geheiratet hat."
+    personen:
+      - {nr: 1, name: "Jean Loubradou", vn: Jean, nn: Loubradou, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "Pierre [Loubradou]", vn: Pierre, nn: Loubradou, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "izabau de borios", vn: Isabeau, nn: Borios, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "Jean Cabos", vn: Jean, nn: Cabos, rolle: pate, g: m, bemerkung: "laut Text „soussigné“, Unterschrift fehlt"}
+      - {nr: 5, name: "marguerite borios", vn: Marguerite, nn: Borios, rolle: patin, g: w, bemerkung: "abwesend, vertreten durch Isabeau Vaurié"}
+      - {nr: 6, name: "izabau vaurié", vn: Isabeau, nn: Vaurié, rolle: patin_vertreterin, g: w, unterschrift: nein, lesung: unsicher, varianten: ["Vivarié"]}
+  - nr: 23
+    art: taufe
+    datum: 1730-04-30
+    ereignis: 1730-04-28
+    bild: [4]
+    rand: "Bapt:"
+    titel: "Jeanne Picou"
+    original: |-
+      Jeanne Picou fille legitime a Jean et a catherine Portal
+      mariez de la p<rese>nte ville née le 28.e avril a eté baptisée par
+      moy soussigné dans l'eglise du p<rese>nt lieu le 30.e dudit
+      Parrain barthelemi Portal marraine Jeanne Picou
+      non signez pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Jeanne Picou, eheliche Tochter des Jean und der Catherine Portal, Eheleute aus hiesiger Stadt, geboren am 28. April, ist am 30. April von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Barthélemy Portal. Patin: Jeanne Picou. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Jeanne Picou", vn: Jeanne, nn: Picou, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Jean [Picou]", vn: Jean, nn: Picou, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "catherine Portal", vn: Catherine, nn: Portal, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "barthelemi Portal", vn: Barthélemy, nn: Portal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Jeanne Picou", vn: Jeanne, nn: Picou, rolle: patin, g: w, unterschrift: nein}
+  - nr: 24
+    art: taufe
+    datum: 1730-05-02
+    ereignis: 1730-04-27
+    bild: [4, 5]
+    rand: "Bapt:"
+    titel: "Marie Natalis"
+    original: |-
+      Marie natalis fille legitime au sieur Jean natalis, et
+      a demoiselle Jeanne Guy fiancés née le 27.e Avril a
+      ||
+      eté baptisée par moy soussigné dans
+      l'eglise du p<rese>nt lieu le 2.e May Parrain le
+      sieur Jean natalis substitué a sa place le s<ieu>r
+      pierre charrel [?] marraine demoiselle marion de
+      guy substituée a sa place demoiselle marion de
+      laëns soussignés avec moy   Gisbert p<res>tre Prieur
+      de Realville
+    uebersetzung: |-
+      Marie Natalis, eheliche Tochter des Sieur Jean Natalis und der Demoiselle Jeanne Guy, „fiancés“ (Verlobte), geboren am 27. April, ist am 2. Mai von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Sieur Jean Natalis, an seiner Stelle Sieur Pierre Charrel [?]; Patin: Demoiselle Marion de Guy, an ihrer Stelle Demoiselle Marion de Laëns. Sie haben mit mir unterschrieben. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Die Eltern heißen „fiancés“, nicht „mariés“, das Kind trotzdem „legitime“. Vermutlich hatten sie nur einen Ehevertrag vor dem Notar geschlossen und keine kirchliche Trauung. Genau das wirft Pfarrer Feyt 1728 den Reformierten in Caussade vor (S1728). Der Grund steht nicht im Eintrag."
+      - "Laut Text haben die Vertreter unterschrieben; auf der Seite stehen ihre Unterschriften nicht."
+    personen:
+      - {nr: 1, name: "Marie natalis", vn: Marie, nn: Natalis, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "sieur Jean natalis", vn: Jean, nn: Natalis, rolle: vater, g: m, stand: "Sieur"}
+      - {nr: 3, name: "demoiselle Jeanne Guy", vn: Jeanne, nn: Guy, rolle: mutter, g: w, stand: "Demoiselle"}
+      - {nr: 4, name: "sieur Jean natalis", vn: Jean, nn: Natalis, rolle: pate, g: m, stand: "Sieur", bemerkung: "abwesend, wohl ein Verwandter, nicht der Vater"}
+      - {nr: 5, name: "s.r pierre charrel", vn: Pierre, nn: Charrel, rolle: pate_vertreter, g: m, stand: "Sieur", lesung: unsicher}
+      - {nr: 6, name: "demoiselle marion de guy", vn: Marion, nn: Guy, rolle: patin, g: w, stand: "Demoiselle", bemerkung: "abwesend"}
+      - {nr: 7, name: "demoiselle marion de laëns", vn: Marion, nn: Laëns, rolle: patin_vertreterin, g: w, stand: "Demoiselle"}
+  - nr: 25
+    art: taufe
+    datum: 1730-05-06
+    ereignis: 1730-05-02
+    bild: [5]
+    rand: "Bapt:"
+    titel: "Anne Fleurette Bribes"
+    original: |-
+      Anne fleurete de Bribes fille legitime au sieur estienne bribes
+      et a demoiselle marie vergnes mariez de la p<rese>nte ville née le
+      2.e May a eté baptisée par moy soussigné dans l'eglise du p<rese>nt lieu
+      le 6.e dudit Parrain geraud bribes marraine anne de bribes
+      frere et sœur de la baptisée. soussignez avec moy.
+      Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Anne Fleurette Bribes, eheliche Tochter des Sieur Etienne und der Demoiselle Marie Vergnes, Eheleute aus hiesiger Stadt, geboren am 2. Mai, ist am 6. Mai von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Géraud Bribes. Patin: Anne Bribes. Pate und Patin sind Bruder und Schwester des Täuflings. Sie haben laut Text mit mir unterschrieben. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Anne fleurete de Bribes", vn: "Anne Fleurette", nn: Bribes, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "sieur estienne bribes", vn: Etienne, nn: Bribes, rolle: vater, g: m, stand: "Sieur", ort: "Réalville"}
+      - {nr: 3, name: "demoiselle marie vergnes", vn: Marie, nn: Vergnes, rolle: mutter, g: w, stand: "Demoiselle", ort: "Réalville"}
+      - {nr: 4, name: "geraud bribes", vn: Géraud, nn: Bribes, rolle: pate, g: m}
+      - {nr: 5, name: "anne de bribes", vn: Anne, nn: Bribes, rolle: patin, g: w}
+    beziehungen:
+      - {von: 4, art: "Bruder", zu: 1}
+      - {von: 5, art: "Schwester", zu: 1}
+  - nr: 26
+    art: taufe
+    datum: 1730-05-08
+    ereignis: 1730-05-07
+    bild: [5]
+    rand: "Bapt:"
+    titel: "Marie Grimal"
+    original: |-
+      Marie grimal fille legitime a Pierre et a izabau de david mariez
+      de la p<rese>nte Parroisse née le 7.e May a eté baptisée par moy —
+      soussigné dans l'eglise du p<rese>nt lieu le 8.e dudit Parrain estienne
+      mieulet marraine marie de david non signez pour ne
+      sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Marie Grimal, eheliche Tochter des Pierre und der Isabeau David, Eheleute aus hiesiger Pfarrei, geboren am 7. Mai, ist am 8. Mai von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Etienne Mieulet. Patin: Marie David. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Marie grimal", vn: Marie, nn: Grimal, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Pierre [grimal]", vn: Pierre, nn: Grimal, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "izabau de david", vn: Isabeau, nn: David, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "estienne mieulet", vn: Etienne, nn: Mieulet, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie de david", vn: Marie, nn: David, rolle: patin, g: w, unterschrift: nein}
+  - nr: 27
+    art: taufe
+    datum: 1730-05-13
+    ereignis: 1730-05-12
+    bild: [5]
+    rand: "2. Bapt: / mortes"
+    titel: "Catherine Mieulet und Jeanne Mieulet"
+    original: |-
+      catherine et Jeanne mieulet filles legitimes a
+      barthelemi et a guilhalme cabailou mariez du mazage
+      de dougayrac p<rese>nte Parroisse nées le 12.e May ont eté —
+      baptisées par moy soussigné dans l'eglise du p<rese>nt lieu
+      le 13.e dudit Parrains Jean cabailou et anthoine
+      pouselgues, Marraines catherine besombes et Jeanne
+      moulis non signez pour ne sçavoir   Gisbert p<res>tre Prieur
+      de Realville
+    uebersetzung: |-
+      Catherine und Jeanne Mieulet, eheliche Töchter des Barthélemy und der Guillaumette Cabaillou, Eheleute aus dem Weiler Dougayrac in hiesiger Pfarrei, geboren am 12. Mai, sind am 13. Mai von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Paten: Jean Cabaillou und Antoine Pouzelgues; Patinnen: Catherine Besombes und Jeanne Moulis. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville. [Am Rand:] gestorben.
+    anmerkungen:
+      - "Randvermerk „mortes“: Beide Zwillinge starben. Zweites Zwillingspaar Mieulet in Dougayrac innerhalb von vier Monaten."
+    personen:
+      - {nr: 1, name: "catherine mieulet", vn: Catherine, nn: Mieulet, rolle: kind, g: w, ort: "Dougayrac (Réalville)"}
+      - {nr: 2, name: "Jeanne mieulet", vn: Jeanne, nn: Mieulet, rolle: kind, g: w, ort: "Dougayrac (Réalville)"}
+      - {nr: 3, name: "barthelemi [mieulet]", vn: Barthélemy, nn: Mieulet, rolle: vater, g: m, ort: "Dougayrac (Réalville)"}
+      - {nr: 4, name: "guilhalme cabailou", vn: Guillaumette, nn: Cabaillou, rolle: mutter, g: w, ort: "Dougayrac (Réalville)"}
+      - {nr: 5, name: "Jean cabailou", vn: Jean, nn: Cabaillou, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 6, name: "anthoine pouselgues", vn: Antoine, nn: Pouzelgues, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 7, name: "catherine besombes", vn: Catherine, nn: Besombes, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 8, name: "Jeanne moulis", vn: Jeanne, nn: Moulis, rolle: patin, g: w, unterschrift: nein}
+  - nr: 28
+    art: heirat
+    datum: 1730-05-12
+    bild: [5]
+    rand: "Mariage"
+    titel: "Jean Seguy und Guillaumette Teulières"
+    original: |-
+      Jean seguy et guilhaumete Teulieres touts deux de la
+      p<rese>nte ville ont receu la benediction nuptialle de moy
+      soussigné dans l'eglise du p<rese>nt lieu le 12.e May apres la
+      deüe publication des bans pendant trois dimanches
+      ou fetes sans opposition ny empechement et apres
+      s'y etre disposés par la reception des sacrements de
+      pœnitence et d'eucharistie p<rese>nts Pierre loubradou et
+      guilhaume bousquet et autres non signez pour ne sçavoir
+      Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Jean Seguy und Guillaumette Teulières, beide aus hiesiger Stadt, haben am 12. Mai von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes den Trausegen empfangen, nach ordnungsgemäßem Aufgebot an drei Sonn- oder Feiertagen, ohne Einspruch oder Hindernis, und nachdem sie sich durch den Empfang der Sakramente der Buße und der Eucharistie darauf vorbereitet hatten. Anwesend waren Pierre Loubradou, Guillaume Bousquet und andere. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "So lautet die gewöhnliche Formel des Priors: Aufgebot, Beichte und Kommunion. Vergleiche die Trauung von Marie de Cabos drei Wochen später."
+    personen:
+      - {nr: 1, name: "Jean seguy", vn: Jean, nn: Seguy, rolle: braeutigam, g: m, ort: "Réalville"}
+      - {nr: 2, name: "guilhaumete Teulieres", vn: Guillaumette, nn: Teulières, rolle: braut, g: w, ort: "Réalville"}
+      - {nr: 3, name: "Pierre loubradou", vn: Pierre, nn: Loubradou, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "guilhaume bousquet", vn: Guillaume, nn: Bousquet, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 29
+    art: heirat
+    datum: 1730-06-01
+    bild: [6]
+    rand: "Mariage"
+    titel: "Pierre Anglas und Marie Cabos"
+    original: |-
+      Pierre anglas travailleur et marie de cabos touts
+      h<abita>nts de la p<rese>nte Parroisse ont receu la benediction —
+      nuptialle de moy soussigné dans l'eglise du p<rese>nt lieu
+      le 1.r de Juin apres la deüe Publication des bans
+      pendant trois dimanches, sans opposition ny empech<ement>
+      et la dispense obtenüe du troisieme degré de
+      consanguinité de Monsieur aurussés vicaire general,
+      apres s'y etre disposés par une assiduité aux offices
+      divins et s'etre faits instruire, et s'etre approchez au
+      tribunal de la pœnitence et avoir promis en face de
+      l'eglise de vivre et mourir dans la Religion C. A. et R.
+      p<rese>nts Pierre Montet Jean Cabos, Raymond delgal et
+      pierre anglas non signez pour ne sçavoir
+      Gisbert p<res>tre Prieur de Real<ville>
+    uebersetzung: |-
+      Pierre Anglas, Arbeiter, und Marie de Cabos, beide wohnhaft in hiesiger Pfarrei, haben am 1. Juni von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes den Trausegen empfangen, nach ordnungsgemäßem Aufgebot an drei Sonntagen, ohne Einspruch oder Hindernis, und mit der Dispens vom dritten Grad der Blutsverwandtschaft, die Herr Aurussés, Generalvikar, erteilt hat. Zuvor hatten sie sich durch eifrigen Besuch der Gottesdienste vorbereitet, sich unterweisen lassen, waren zur Beichte gegangen und hatten im Angesicht der Kirche versprochen, in der katholischen, apostolischen und römischen Religion zu leben und zu sterben. Anwesend waren Pierre Montet, Jean Cabos, Raymond Delgal und Pierre Anglas. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Fast dieselben Auflagen wie bei Laurens Cabos und Marie Rey im Juli 1729: Gottesdienstbesuch, Unterweisung, Beichte und das Versprechen, katholisch zu leben und zu sterben. Wie dort ist keine Kommunion erwähnt."
+      - "Bei allen übrigen Trauungen von 1730 und 1731 fehlen diese Auflagen. Das Paar galt dem Prior offenbar als „neubekehrt“."
+      - "Marie de Cabos ist mit einem Arbeiter verheiratet, die Zeugen können nicht schreiben. Diese Cabos lebten einfacher als der Kaufmann Laurens."
+    personen:
+      - {nr: 1, name: "Pierre anglas travailleur", vn: Pierre, nn: Anglas, rolle: braeutigam, g: m, beruf: "travailleur (Arbeiter)", ort: "Réalville"}
+      - {nr: 2, name: "marie de cabos", vn: Marie, nn: Cabos, rolle: braut, g: w, ort: "Réalville"}
+      - {nr: 3, name: "Pierre Montet", vn: Pierre, nn: Montet, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "Jean Cabos", vn: Jean, nn: Cabos, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "Raymond delgal", vn: Raymond, nn: Delgal, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "pierre anglas", vn: Pierre, nn: Anglas, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "wohl ein Verwandter gleichen Namens"}
+      - {nr: 7, name: "Gisbert", nn: Gisbert, rolle: priester, g: m, beruf: "prieur de Réalville (Prior)", unterschrift: ja}
+      - {nr: 8, name: "Monsieur aurussés", nn: Aurussés, rolle: erwaehnt, g: m, beruf: "vicaire général (Generalvikar)", stand: "Monsieur"}
+    beziehungen:
+      - {von: 1, art: "blutsverwandt im 3. Grad", zu: 2}
+  - nr: 30
+    art: begraebnis
+    datum: 1730-06-06
+    ereignis: 1730-06-05
+    bild: [6]
+    rand: "Mortu:"
+    titel: "Marie Crabillac"
+    original: |-
+      Marie de crabilac aagée de trente un an deceda dans
+      la communion de l'eglise munie des sacrements le 5.e
+      Juin et a eté enterrée dans le cimetiere du p<rese>nt lieu
+      le 6.e dud. par nous   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Marie Crabillac, 31 Jahre alt, verstarb, versehen mit den Sakramenten, am 5. Juni in der Gemeinschaft der Kirche und wurde am 6. Juni auf dem Friedhof des hiesigen Ortes begraben, durch Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Marie de crabilac", vn: Marie, nn: Crabillac, rolle: verstorben, g: w, ort: "Réalville", alter: 31}
+  - nr: 31
+    art: taufe
+    datum: 1730-06-18
+    ereignis: 1730-06-13
+    bild: [6]
+    rand: "Bapt:"
+    titel: "Pierre Soulié"
+    original: |-
+      Pierre soulié fils legitime d'autre et de marie Lafite
+      mariez du lieu de falgas p<rese>nte Parroisse né le 13.e Juin
+      a eté baptisé par moy soussigné dans l'eglise du p<rese>nt lieu
+      le 18.e dud. Parrain Pierre castel [cassel?] marraine toinete
+      lafite non signez pour ne sçavoir   Gisbert p<res>tre Prieur de
+      Realville
+    uebersetzung: |-
+      Pierre Soulié, ehelicher Sohn des Pierre und der Marie Lafite, Eheleute aus dem Weiler Falgas in hiesiger Pfarrei, geboren am 13. Juni, ist am 18. Juni von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Castel. Patin: Antoinette Lafite. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Pierre soulié", vn: Pierre, nn: Soulié, rolle: kind, g: m, ort: "Falgas (Réalville)"}
+      - {nr: 2, name: "autre [Pierre soulié]", vn: Pierre, nn: Soulié, rolle: vater, g: m, ort: "Falgas (Réalville)"}
+      - {nr: 3, name: "marie Lafite", vn: Marie, nn: Lafite, rolle: mutter, g: w, ort: "Falgas (Réalville)"}
+      - {nr: 4, name: "Pierre castel", vn: Pierre, nn: Castel, rolle: pate, g: m, unterschrift: nein, varianten: ["Cassel"]}
+      - {nr: 5, name: "toinete lafite", vn: Antoinette, nn: Lafite, rolle: patin, g: w, unterschrift: nein}
+  - nr: 32
+    art: begraebnis
+    datum: 1730-04-06
+    ereignis: 1730-04-05
+    bild: [6]
+    rand: "N<ot>a / Mortu: / transferé"
+    titel: "Antoine Girma"
+    original: |-
+      M<aîtr>e Anthoine Girma notaire aagé de soixante dix ans
+      deceda dans la communion de l'eglise muni des
+      sacrements le cinquieme avril et a eté enterré dans
+      le cimetiere du p<rese>nt lieu le sixieme dudit par nous
+      Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Maître Antoine Girma, Notar, 70 Jahre alt, verstarb, versehen mit den Sakramenten, am 5. April in der Gemeinschaft der Kirche und wurde am 6. April auf dem Friedhof des hiesigen Ortes begraben, durch Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Im April vergessen und erst nach dem 18. Juni nachgetragen, mit Verweis am Rand beider Stellen."
+    personen:
+      - {nr: 1, name: "M.e Anthoine Girma notaire", vn: Antoine, nn: Girma, rolle: verstorben, g: m, beruf: "notaire (Notar)", stand: "Maître", ort: "Réalville", alter: 70}
+  - nr: 33
+    art: taufe
+    datum: 1730-07-02
+    ereignis: 1730-06-29
+    bild: [6]
+    rand: "Bapt:"
+    titel: "Antoine Verdié"
+    original: |-
+      Anthoine verdié fils legitime d'autre et de toinete Portal
+      mariez de la p<rese>nte ville, né le 29.e Juin a eté baptisé par
+      moy soussigné dans l'eglise du p<rese>nt lieu le 2.e Juillet
+      Parrain anthoine Portal marraine Peyronne de grimal
+      non signez pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Antoine Verdié, ehelicher Sohn des Antoine und der Antoinette Portal, Eheleute aus hiesiger Stadt, geboren am 29. Juni, ist am 2. Juli von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Portal. Patin: Peyronne Grimal. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Anthoine verdié", vn: Antoine, nn: Verdié, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "autre [Anthoine verdié]", vn: Antoine, nn: Verdié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "toinete Portal", vn: Antoinette, nn: Portal, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "anthoine Portal", vn: Antoine, nn: Portal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Peyronne de grimal", vn: Peyronne, nn: Grimal, rolle: patin, g: w, unterschrift: nein}
+  - nr: 34
+    art: begraebnis
+    datum: 1730-07-07
+    ereignis: 1730-07-06
+    bild: [7]
+    rand: "Mortu:"
+    titel: "Raymond Vierge"
+    original: |-
+      Raymond vierge aagé d'environ soixante ans deceda
+      dans la communion de l'eglise le sixieme Juillet
+      et a eté enterré dans le cimetiere du p<rese>nt lieu le
+      7.e dudit par nous   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Raymond Vierge, etwa 60 Jahre alt, verstarb am 6. Juli in der Gemeinschaft der Kirche und wurde am 7. Juli auf dem Friedhof des hiesigen Ortes begraben, durch Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Raymond vierge", vn: Raymond, nn: Vierge, rolle: verstorben, g: m, ort: "Réalville", alter: 60}
+  - nr: 35
+    art: taufe
+    datum: 1730-07-09
+    ereignis: 1730-07-06
+    bild: [7]
+    rand: "Bapt:"
+    titel: "Antoinette Resseguié"
+    original: |-
+      Toinete Resseguié fille legitime a geraud et a Jeanne
+      Boyé mariez de la p<rese>nte ville née le 6.e Juillet a eté baptisée
+      par moy soussigné dans l'eglise du p<rese>nt lieu le 9.e dud.
+      Parrain anthoine loubradou marraine toinete de boyé
+      non signez pour ne sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Antoinette Resseguié, eheliche Tochter des Géraud und der Jeanne Boyé, Eheleute aus hiesiger Stadt, geboren am 6. Juli, ist am 9. Juli von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Loubradou. Patin: Antoinette Boyé. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Toinete Resseguié", vn: Antoinette, nn: Resseguié, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "geraud [Resseguié]", vn: Géraud, nn: Resseguié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "Jeanne Boyé", vn: Jeanne, nn: Boyé, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "anthoine loubradou", vn: Antoine, nn: Loubradou, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "toinete de boyé", vn: Antoinette, nn: Boyé, rolle: patin, g: w, unterschrift: nein}
+  - nr: 36
+    art: taufe
+    datum: 1730-07-20
+    ereignis: 1730-07-16
+    bild: [7]
+    rand: "Bapt:"
+    titel: "Marie Soulié"
+    original: |-
+      Marie soulié fille legitime a Pierre et a suzanne
+      delbrel mariez de la p<rese>nte ville née le 16.e Juillet a eté
+      baptisée par moy soussigné dans l'eglise du p<rese>nt lieu le
+      20.e dudit Parrain Pierre soulié. Marraine marie de
+      gibily non signez pour ne sçavoir   Gisbert p<res>tre Prieur
+      de Realville
+    uebersetzung: |-
+      Marie Soulié, eheliche Tochter des Pierre und der Suzanne Delbrel, Eheleute aus hiesiger Stadt, geboren am 16. Juli, ist am 20. Juli von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Soulié. Patin: Marie Gibily. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Dieser Pate Pierre Soulié kann nicht schreiben. Er ist also nicht der Kaufmann Soulié, der 1729 als Trauzeuge der Cabos genannt ist, und nicht der Pate vom 18. September 1729, der unterschreibt."
+    personen:
+      - {nr: 1, name: "Marie soulié", vn: Marie, nn: Soulié, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Pierre [soulié]", vn: Pierre, nn: Soulié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "suzanne delbrel", vn: Suzanne, nn: Delbrel, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "Pierre soulié", vn: Pierre, nn: Soulié, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie de gibily", vn: Marie, nn: Gibily, rolle: patin, g: w, unterschrift: nein}
+  - nr: 37
+    art: taufe
+    datum: 1730-07-30
+    ereignis: 1730-07-23
+    bild: [7]
+    rand: "Bapt:"
+    titel: "Jean Raymond Rochin"
+    original: |-
+      Jean raymond rochin fils legitime et naturel a sieur raymond et a
+      demoyselle de bebian mariés habitans de la p<rese>nte ville né le 23e juillet
+      p<rese>nte année a eté par moy soubsigné baptisé dans l'eglise du p<rese>nt lieu le
+      30e dud le parrain a eté le sieur raymond bebian habitant de toulouse
+      absent faisant pour luy le sieur jean guebre [?] vicaire de st martin d'autejac
+      et la marraine demoiselle jeanne de rochin presens sieurs antoine
+      rival et jean lagarde signés avec moy =
+      Rochin pere
+      jeanne de rochin
+      [...]   Rival
+      Lagarde   Decurton vicaire
+    uebersetzung: |-
+      Jean Raymond Rochin, ehelicher Sohn des Sieur Raymond und der Demoiselle Bebian, Eheleute aus hiesiger Stadt, geboren am 23. Juli, ist am 30. Juli von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Sieur Raymond Bebian, aus Toulouse (abwesend, vertreten durch Sieur Jean Guebre, Vikar). Patin: Demoiselle Jeanne Rochin. Anwesend waren die Sieurs Antoine Rival und Jean Lagarde. Alle haben mit mir unterschrieben. Decurton, Vikar.
+    anmerkungen:
+      - "Raymond Rochin war 1729 Trauzeuge von Laurens Cabos und Marie Rey. Hier wird sein Sohn getauft; der Pate wohnt in Toulouse."
+    personen:
+      - {nr: 1, name: "Jean raymond rochin", vn: "Jean Raymond", nn: Rochin, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "sieur raymond [rochin]", vn: Raymond, nn: Rochin, rolle: vater, g: m, stand: "Sieur", ort: "Réalville", unterschrift: ja}
+      - {nr: 3, name: "demoyselle de bebian", nn: Bebian, rolle: mutter, g: w, stand: "Demoiselle", ort: "Réalville"}
+      - {nr: 4, name: "sieur raymond bebian", vn: Raymond, nn: Bebian, rolle: pate, g: m, stand: "Sieur", ort: "Toulouse", bemerkung: "abwesend"}
+      - {nr: 5, name: "sieur jean guebre vicaire de st martin d'autejac", vn: Jean, nn: Guebre, rolle: pate_vertreter, g: m, beruf: "vicaire (Vikar)", stand: "Sieur", ort: "Saint-Martin d'Autejac", unterschrift: ja, lesung: unsicher}
+      - {nr: 6, name: "demoiselle jeanne de rochin", vn: Jeanne, nn: Rochin, rolle: patin, g: w, stand: "Demoiselle", unterschrift: ja}
+      - {nr: 7, name: "sieur antoine rival", vn: Antoine, nn: Rival, rolle: zeuge, g: m, stand: "Sieur", unterschrift: ja}
+      - {nr: 8, name: "sieur jean lagarde", vn: Jean, nn: Lagarde, rolle: zeuge, g: m, stand: "Sieur", unterschrift: ja}
+  - nr: 38
+    art: taufe
+    datum: 1730-08-13
+    ereignis: 1730-08-10
+    bild: [7]
+    rand: "Bapt:"
+    titel: "Hugues Bousquet"
+    original: |-
+      Hugues Bousquet fils d'anthoine et de toinete
+      marnieres fiancés né le 10.e aöust a eté baptisé
+      par moy soussigné dans l'eglise du p<rese>nt lieu le —
+      13.e dud. Parrain Hugues sol marraine francoise
+      seguy non signez pour ne sçavoir   Gisbert Prieur
+      de Realville
+    uebersetzung: |-
+      Hugues Bousquet, Sohn des Antoine und der Antoinette Marnières, „fiancés“ (Verlobte), geboren am 10. August, ist am 13. August von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Hugues Sol; Patin: Françoise Seguy. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Prior von Réalville.
+    anmerkungen:
+      - "Zweites Paar, das nur „fiancés“ heißt (vergleiche Natalis-Guy am 2. Mai). Anders als dort fehlt hier das Wort „legitime“."
+    personen:
+      - {nr: 1, name: "Hugues Bousquet", vn: Hugues, nn: Bousquet, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "anthoine [Bousquet]", vn: Antoine, nn: Bousquet, rolle: vater, g: m}
+      - {nr: 3, name: "toinete marnieres", vn: Antoinette, nn: Marnières, rolle: mutter, g: w}
+      - {nr: 4, name: "Hugues sol", vn: Hugues, nn: Sol, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "francoise seguy", vn: Françoise, nn: Seguy, rolle: patin, g: w, unterschrift: nein}
+  - nr: 39
+    art: taufe
+    datum: 1730-08-13
+    ereignis: 1730-08-07
+    bild: [8]
+    rand: "Bapt:"
+    titel: "Jean Pierre Mounié"
+    original: |-
+      Jean Pierre mounié fils legitime de Jean et de
+      marguerite fusié mariez du mazage de mariu
+      p<rese>nte Parroisse né le 7.e aöust a eté baptisé par moy
+      soussigné dans l'eglise du p<rese>nt lieu le 13.e dud Parrain
+      Jean Jammé marraine Jeanne girbau non signez
+      pour ne sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Jean Pierre Mounié, ehelicher Sohn des Jean und der Marguerite Fuzié, Eheleute aus dem Weiler Mariu in hiesiger Pfarrei, geboren am 7. August, ist am 13. August von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Jammé. Patin: Jeanne Girbau. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Jean Pierre mounié", vn: "Jean Pierre", nn: Mounié, rolle: kind, g: m, ort: "Mariu (Réalville)"}
+      - {nr: 2, name: "Jean [mounié]", vn: Jean, nn: Mounié, rolle: vater, g: m, ort: "Mariu (Réalville)"}
+      - {nr: 3, name: "marguerite fusié", vn: Marguerite, nn: Fuzié, rolle: mutter, g: w, ort: "Mariu (Réalville)"}
+      - {nr: 4, name: "Jean Jammé", vn: Jean, nn: Jammé, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Jeanne girbau", vn: Jeanne, nn: Girbau, rolle: patin, g: w, unterschrift: nein}
+  - nr: 40
+    art: taufe
+    datum: 1730-08-15
+    ereignis: 1730-08-12
+    bild: [8]
+    rand: "Bapt:"
+    titel: "Suzanne Loubradou"
+    original: |-
+      Suzanne Loubradou fille legitime a Jean et a Jeanne soulié
+      mariez de la p<rese>nte ville née le 12.e aöust a eté baptisée par
+      moy soussigné dans l'eglise du p<rese>nt lieu le 15.e dud Parrain
+      Jean cassagne marraine suzanne viala non signez pour
+      ne sçavoir   Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Suzanne Loubradou, eheliche Tochter des Jean und der Jeanne Soulié, Eheleute aus hiesiger Stadt, geboren am 12. August, ist am 15. August von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Cassagne. Patin: Suzanne Viala. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Suzanne Loubradou", vn: Suzanne, nn: Loubradou, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Jean [Loubradou]", vn: Jean, nn: Loubradou, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "Jeanne soulié", vn: Jeanne, nn: Soulié, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "Jean cassagne", vn: Jean, nn: Cassagne, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "suzanne viala", vn: Suzanne, nn: Viala, rolle: patin, g: w, unterschrift: nein}
+  - nr: 41
+    art: taufe
+    datum: 1730-09-03
+    ereignis: 1730-09-01
+    bild: [8]
+    rand: "Bapt:"
+    titel: "Marie Grelou"
+    original: |-
+      marie grelou fille legitime a pierre et a marie de miramon mariés
+      naquit le premier septembre et a eté baptizée le trois dud par —
+      moy soussigné dans l'eglize du present lieu. parrain pierre gontié
+      tisseran, marreine marie miramon non signés   Caors p<res>tre —
+      et vic<aire> de Realville
+    uebersetzung: |-
+      Marie Grelou, eheliche Tochter des Pierre und der Marie Miramon, Eheleute aus hiesiger Stadt, geboren am 1. September, ist am 3. September von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Gontié, Weber. Patin: Marie Miramon. Sie haben nicht unterschrieben. Caors, Priester und Vikar.
+    anmerkungen:
+      - "Erster Eintrag des neuen Vikars Caors. Decurton unterschreibt zuletzt am 30. Juli."
+    personen:
+      - {nr: 1, name: "marie grelou", vn: Marie, nn: Grelou, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "pierre [grelou]", vn: Pierre, nn: Grelou, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marie de miramon", vn: Marie, nn: Miramon, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "pierre gontié tisseran", vn: Pierre, nn: Gontié, rolle: pate, g: m, beruf: "tisserand (Weber)"}
+      - {nr: 5, name: "marie miramon", vn: Marie, nn: Miramon, rolle: patin, g: w}
+  - nr: 42
+    art: taufe
+    datum: 1730-09-05
+    ereignis: 1730-09-03
+    bild: [8]
+    rand: "2. Bapt:"
+    titel: "Antoinette Esclabissat und Marguerite Esclabissat"
+    original: |-
+      Toinette et margueritte Esclabisat filles jumelles legitimes a jean et
+      a françoise teissieres mariés de la parroisse de la magdelaine del —
+      pegrou habitans a present de la presente parroisse nées le trois
+      septembre ont eté baptizées par moy soubsigné dans l'eglize du
+      present lieu le cinquieme dud. parrains jean nontou et bernard
+      marty marreines toinette marcou et margueritte marty non —
+      signés pour ne sçavoir.   Caors p<res>tre vic<aire>
+    uebersetzung: |-
+      Antoinette und Marguerite Esclabissat, eheliche Zwillingstöchter des Jean und der Françoise Teissières, Eheleute aus der Pfarrei La Madeleine del Pegrou, zurzeit wohnhaft in hiesiger Pfarrei, geboren am 3. September, sind am 5. September von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Paten: Jean Nontou und Bernard Marty; Patinnen: Antoinette Marcou und Marguerite Marty. Sie haben nicht unterschrieben, weil sie es nicht können. Caors, Priester und Vikar.
+    personen:
+      - {nr: 1, name: "Toinette Esclabisat", vn: Antoinette, nn: Esclabissat, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "margueritte Esclabisat", vn: Marguerite, nn: Esclabissat, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 3, name: "jean [Esclabisat]", vn: Jean, nn: Esclabissat, rolle: vater, g: m, bemerkung: "aus La Madeleine del Pegrou"}
+      - {nr: 4, name: "françoise teissieres", vn: Françoise, nn: Teissières, rolle: mutter, g: w}
+      - {nr: 5, name: "jean nontou", vn: Jean, nn: Nontou, rolle: pate, g: m, unterschrift: nein, lesung: unsicher}
+      - {nr: 6, name: "bernard marty", vn: Bernard, nn: Marty, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 7, name: "toinette marcou", vn: Antoinette, nn: Marcou, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 8, name: "margueritte marty", vn: Marguerite, nn: Marty, rolle: patin, g: w, unterschrift: nein}
+  - nr: 43
+    art: taufe
+    datum: 1730-09-22
+    ereignis: 1730-09-20
+    bild: [8]
+    rand: "Bapt: / {mort}"
+    titel: "Arnaud Roucou"
+    original: |-
+      arnauld Roucou fils legitime a françois et a jeanne de molos mariés
+      naquit le vingt septembre et a eté baptizé par moy soubsigné dans
+      l'eglize du present lieu le vingt deux dud, parrain arnauld Roucou —
+      tonelier soubsigné marreine guilhaumette de gailhard tous de cette
+      parroisse non signés.   Arnaud rouquou   Caors p<res>tre
+    uebersetzung: |-
+      Arnaud Roucou, ehelicher Sohn des François und der Jeanne Molos, Eheleute aus hiesiger Pfarrei, geboren am 20. September, ist am 22. September von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Arnaud Roucou, Küfer. Patin: Guillaumette Gailhard. Der Pate hat unterschrieben. Caors, Priester und Vikar.
+    anmerkungen:
+      - "Am Rand steht „mort“, wieder gestrichen."
+    personen:
+      - {nr: 1, name: "arnauld Roucou", vn: Arnaud, nn: Roucou, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "françois [Roucou]", vn: François, nn: Roucou, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "jeanne de molos", vn: Jeanne, nn: Molos, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "arnauld Roucou tonelier", vn: Arnaud, nn: Roucou, rolle: pate, g: m, beruf: "tonnelier (Küfer)", unterschrift: ja, varianten: ["Rouquou"]}
+      - {nr: 5, name: "guilhaumette de gailhard", vn: Guillaumette, nn: Gailhard, rolle: patin, g: w, unterschrift: nein}
+  - nr: 44
+    art: taufe
+    datum: 1730-10-01
+    ereignis: 1730-09-28
+    bild: [8]
+    rand: "Bapt:"
+    titel: "Catherine Pouzelgues"
+    original: |-
+      Catherine Pouselgues fille d'anthoine et de toinete
+      boissy <mariez> née le 28.e 7bre a eté baptisée par moy —
+      soussigné dans l'eglise du p<rese>nt lieu le 1.r 8bre Parrain
+      anthoine Pouselgues marraine catherine boissy non
+      signez pour ne sçavoir   Gisbert p<res>tre Prieur de
+      Realville
+    uebersetzung: |-
+      Catherine Pouzelgues, Tochter des Antoine und der Antoinette Boissy, Eheleute aus hiesiger Stadt, geboren am 28. September, ist am 1. Oktober von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Pouzelgues. Patin: Catherine Boissy. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "Catherine Pouselgues", vn: Catherine, nn: Pouzelgues, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "anthoine [Pouselgues]", vn: Antoine, nn: Pouzelgues, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "toinete boissy", vn: Antoinette, nn: Boissy, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "anthoine Pouselgues", vn: Antoine, nn: Pouzelgues, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "catherine boissy", vn: Catherine, nn: Boissy, rolle: patin, g: w, unterschrift: nein}
+  - nr: 45
+    art: taufe
+    datum: 1730-10-08
+    ereignis: 1730-09-30
+    bild: [9]
+    rand: "Bapt"
+    titel: "Anne Lafon"
+    original: |-
+      anne de lafon fille a antoine et a marie Espanel mariés —
+      naquit le dernier septembre et a eté baptizée par moy soubsigné
+      dans l'eglize du present lieu le huit d'octobre. parrain jean
+      martin, marreine anne de lafon non signés.   Caors p<res>tre
+    uebersetzung: |-
+      Anne Lafon, Tochter des Antoine und der Marie Espanel, Eheleute aus hiesiger Pfarrei, geboren am 30. September, ist am 8. Oktober von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Martin. Patin: Anne Lafon. Sie haben nicht unterschrieben. Caors, Priester und Vikar.
+    personen:
+      - {nr: 1, name: "anne de lafon", vn: Anne, nn: Lafon, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "antoine [lafon]", vn: Antoine, nn: Lafon, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marie Espanel", vn: Marie, nn: Espanel, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "jean martin", vn: Jean, nn: Martin, rolle: pate, g: m}
+      - {nr: 5, name: "anne de lafon", vn: Anne, nn: Lafon, rolle: patin, g: w}
+  - nr: 46
+    art: taufe
+    datum: 1730-10-22
+    ereignis: 1730-10-15
+    bild: [9]
+    rand: "Bapt"
+    titel: "Jeanne Berbié"
+    original: |-
+      Jeanne de berbié fille legitime a Raymond et a marie de saby —
+      mariés naquit le quinze octobre mil sept cens trente et a eté —
+      baptizée le vingt et deux dud. parrain jaques miramon, —
+      marreine jeanne de mercadier non signés   Caors p<res>tre
+    uebersetzung: |-
+      Jeanne Berbié, eheliche Tochter des Raymond und der Marie Saby, Eheleute aus hiesiger Pfarrei, geboren am 15. Oktober, ist am 22. Oktober von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jacques Miramon. Patin: Jeanne Mercadier. Sie haben nicht unterschrieben. Caors, Priester und Vikar.
+    personen:
+      - {nr: 1, name: "Jeanne de berbié", vn: Jeanne, nn: Berbié, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Raymond [berbié]", vn: Raymond, nn: Berbié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marie de saby", vn: Marie, nn: Saby, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "jaques miramon", vn: Jacques, nn: Miramon, rolle: pate, g: m}
+      - {nr: 5, name: "jeanne de mercadier", vn: Jeanne, nn: Mercadier, rolle: patin, g: w}
+  - nr: 47
+    art: begraebnis
+    datum: 1730-11-29
+    ereignis: 1730-11-28
+    bild: [9]
+    rand: "morte"
+    titel: "Marguerite"
+    original: |-
+      Margueritte [Lücke] agée de soixante dix ans ou environ
+      est morte le vingt huit novembre mil sept cens trente
+      et a eté ensevelie par moy soussigné dans le cimetiere de la —
+      presente parroisse le vingt neuf dud mois.   Caors p<res>tre
+    uebersetzung: |-
+      Marguerite [Nachname freigelassen], etwa siebzig Jahre alt, ist am 28. November 1730 gestorben und wurde am 29. desselben Monats von mir, dem Unterzeichneten, auf dem Friedhof der hiesigen Pfarrei begraben. Caors, Priester.
+    anmerkungen:
+      - "Der Eintrag steht zwischen dem 22. Oktober und dem 7. November. „novembre“ ist klar zu lesen, dürfte aber verschrieben sein: Gemeint ist wohl der 28. Oktober."
+      - "Der Vikar ließ den Nachnamen frei und trug ihn nie nach. Hier fehlt auch die Wendung „dans la communion de l'eglise“, die sonst steht; Sakramente sind nicht erwähnt."
+    personen:
+      - {nr: 1, name: "Margueritte [Lücke]", vn: Marguerite, rolle: verstorben, g: w, ort: "Réalville", alter: 70}
+  - nr: 48
+    art: taufe
+    datum: 1730-11-07
+    datum_unsicher: true
+    ereignis: 1730-11-07
+    bild: [9]
+    rand: "Bapt:"
+    titel: "Catherine Lagarde"
+    original: |-
+      Catherine lagarde fille legitime au sieur jaques lagarde et a
+      demoiselle catherine livie garrigues mariés, naquit le sept —
+      novembre mil sept cens trente et a eté baptizée par moy soubsigné
+      dans l'eglize du present lieu. a eté parrain le sieur paul garrigues
+      marreine demoiselle catherine lagarde soubsignés.   Lagarde
+      Garrigues   jeanne rochin   Caors p<res>tre
+    uebersetzung: |-
+      Catherine Lagarde, eheliche Tochter des Sieur Jacques Lagarde und der Demoiselle Catherine Livie Garrigues, Eheleute, wurde am 7. November 1730 geboren und von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft [Tauftag nicht genannt]. Pate war Sieur Paul Garrigues, Patin Demoiselle Catherine Lagarde. Sie haben unterschrieben. [Unterschriften:] Lagarde, Garrigues, Jeanne Rochin; Caors, Priester.
+    anmerkungen:
+      - "Das Taufdatum fehlt. Als Datum steht hier der Geburtstag."
+      - "Jeanne Rochin unterschreibt, obwohl der Text sie nicht nennt. Vielleicht vertrat sie die Patin."
+    personen:
+      - {nr: 1, name: "Catherine lagarde", vn: Catherine, nn: Lagarde, rolle: kind, g: w}
+      - {nr: 2, name: "sieur jaques lagarde", vn: Jacques, nn: Lagarde, rolle: vater, g: m, stand: "Sieur"}
+      - {nr: 3, name: "demoiselle catherine livie garrigues", vn: "Catherine Livie", nn: Garrigues, rolle: mutter, g: w, stand: "Demoiselle"}
+      - {nr: 4, name: "sieur paul garrigues", vn: Paul, nn: Garrigues, rolle: pate, g: m, stand: "Sieur", unterschrift: ja}
+      - {nr: 5, name: "demoiselle catherine lagarde", vn: Catherine, nn: Lagarde, rolle: patin, g: w, stand: "Demoiselle"}
+      - {nr: 6, name: "Lagarde", nn: Lagarde, rolle: unterzeichner, unterschrift: ja, bemerkung: "Vater oder Patin"}
+      - {nr: 7, name: "jeanne rochin", vn: Jeanne, nn: Rochin, rolle: unterzeichner, unterschrift: ja}
+  - nr: 49
+    art: taufe
+    datum: 1730-11-12
+    ereignis: 1730-11-10
+    bild: [9]
+    rand: "[ganz am Rand eingefügt]"
+    titel: "Pierre Resseguié"
+    original: |-
+      pierre resseguié
+      fils a antoine
+      et a marguerite soulié
+      mariés naquit le
+      dix 9bre et a eté
+      baptizé le douze. parrain pierre soulié marreine marie de peirade —
+      non signés.   Caors p<res>tre
+    uebersetzung: |-
+      Pierre Resseguié, Sohn des Antoine und der Marguerite Soulié, Eheleute aus hiesiger Pfarrei, geboren am 10. November, ist am 12. November von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Pierre Soulié. Patin: Marie Peirade. Sie haben nicht unterschrieben. Caors, Priester und Vikar.
+    anmerkungen:
+      - "Der Eintrag wurde vergessen und zwischen zwei andere an den Rand geklemmt."
+    personen:
+      - {nr: 1, name: "pierre resseguié", vn: Pierre, nn: Resseguié, rolle: kind, g: m, ort: "Réalville"}
+      - {nr: 2, name: "antoine [resseguié]", vn: Antoine, nn: Resseguié, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "marguerite soulié", vn: Marguerite, nn: Soulié, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "pierre soulié", vn: Pierre, nn: Soulié, rolle: pate, g: m}
+      - {nr: 5, name: "marie de peirade", vn: Marie, nn: Peirade, rolle: patin, g: w}
+  - nr: 50
+    art: taufe
+    datum: 1730-11-26
+    ereignis: 1730-11-21
+    bild: [9]
+    rand: "Bapt:"
+    titel: "Antoinette Portal"
+    original: |-
+      Toinete Portal fille legitime a Barthelemi, et a francon
+      de Picou mariez de la p<rese>nte ville née le 21.e 9bre
+      a eté baptisée par moy soussigné dans l'eglise du
+      p<rese>nt lieu le 26.e dud. Parrain Jean Picou marraine
+      toinete Portal non signez pour ne sçavoir
+      Gisbert p<res>tre Prieur de Realville
+    uebersetzung: |-
+      Antoinette Portal, eheliche Tochter des Barthélemy und der Françoise Picou, Eheleute aus hiesiger Stadt, geboren am 21. November, ist am 26. November von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Picou. Patin: Antoinette Portal. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Zwei Familien, über Kreuz verbunden: Im April ließ Jean Picou mit Catherine Portal taufen, Pate war Barthélemy Portal. Jetzt ist Jean Picou Pate beim Kind von Barthélemy Portal und Françoise Picou."
+    personen:
+      - {nr: 1, name: "Toinete Portal", vn: Antoinette, nn: Portal, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "Barthelemi [Portal]", vn: Barthélemy, nn: Portal, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "francon de Picou", vn: Françoise, nn: Picou, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "Jean Picou", vn: Jean, nn: Picou, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "toinete Portal", vn: Antoinette, nn: Portal, rolle: patin, g: w, unterschrift: nein}
+  - nr: 51
+    art: taufe
+    datum: 1730-11-26
+    ereignis: 1730-11-20
+    bild: [9]
+    rand: "Bapt:"
+    titel: "Anne Gardes"
+    original: |-
+      anne de gardes fille legitime d'anthoine et de
+      Jeanne de viguié mariez du mazage de martel
+      née le 20.e 9bre a eté baptisée par moy soussigné
+      dans l'eglise du p<rese>nt lieu le 26.e dudit Parrain
+      Jean coffinal marraine Jeanne de gardes <non>
+      signez pour ne sçavoir   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Anne Gardes, eheliche Tochter des Antoine und der Jeanne Viguié, Eheleute aus dem Weiler Martel in hiesiger Pfarrei, geboren am 20. November, ist am 26. November von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Couffinhal. Patin: Jeanne Gardes. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "anne de gardes", vn: Anne, nn: Gardes, rolle: kind, g: w, ort: "Martel (Réalville)"}
+      - {nr: 2, name: "anthoine [de gardes]", vn: Antoine, nn: Gardes, rolle: vater, g: m, ort: "Martel (Réalville)"}
+      - {nr: 3, name: "Jeanne de viguié", vn: Jeanne, nn: Viguié, rolle: mutter, g: w, ort: "Martel (Réalville)"}
+      - {nr: 4, name: "Jean coffinal", vn: Jean, nn: Couffinhal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Jeanne de gardes", vn: Jeanne, nn: Gardes, rolle: patin, g: w, unterschrift: nein}
+  - nr: 52
+    art: taufe
+    datum: 1730-12-10
+    ereignis: 1730-12-08
+    bild: [10]
+    rand: "Bapt:"
+    titel: "Marie Bedé"
+    original: |-
+      marie bedé fille legitime a guilhaume et a catherine
+      carbonel mariés du mazage de nadal presente parroisse,
+      née le huit decembre, a eté baptizée par moy soussigné
+      dans l'eglise du present lieu le dix dud. parrain —
+      antoine becais, marreine marie de bedé non signés
+      pour ne scavoir.   Gisbert p<res>tre Prieur de Re<alville>
+    uebersetzung: |-
+      Marie Bedé, eheliche Tochter des Guillaume und der Catherine Carbonel, Eheleute aus dem Weiler Nadal in hiesiger Pfarrei, geboren am 8. Dezember, ist am 10. Dezember von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Antoine Bécays. Patin: Marie Bedé. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Den Text schrieb der Vikar Caors, unterschrieben hat der Prior Gisbert; ebenso im nächsten Eintrag."
+    personen:
+      - {nr: 1, name: "marie bedé", vn: Marie, nn: Bedé, rolle: kind, g: w, ort: "Nadal (Réalville)"}
+      - {nr: 2, name: "guilhaume [bedé]", vn: Guillaume, nn: Bedé, rolle: vater, g: m, ort: "Nadal (Réalville)"}
+      - {nr: 3, name: "catherine carbonel", vn: Catherine, nn: Carbonel, rolle: mutter, g: w, ort: "Nadal (Réalville)"}
+      - {nr: 4, name: "antoine becais", vn: Antoine, nn: Bécays, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie de bedé", vn: Marie, nn: Bedé, rolle: patin, g: w, unterschrift: nein}
+  - nr: 53
+    art: taufe
+    datum: 1730-12-10
+    ereignis: 1730-12-06
+    bild: [10]
+    rand: "Bapt"
+    titel: "Marguerite Couffinhal"
+    original: |-
+      margueritte coffinial fille legitime a jean et a
+      jeanne porramon mariés de la presente ville née
+      le sixieme du courant a eté baptizée par moy —
+      soussigné dans l'eglize du present lieu le dixieme
+      dud. parrain jean coffinial, marreine margueritte
+      larroque non signés pour ne sçavoir   Gisbert p<res>tre Prieur
+      de Realville
+    uebersetzung: |-
+      Marguerite Couffinhal, eheliche Tochter des Jean und der Jeanne Porramon, Eheleute aus hiesiger Stadt, geboren am 6. Dezember, ist am 10. Dezember von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Jean Couffinhal. Patin: Marguerite Larroque. Sie haben nicht unterschrieben, weil sie es nicht können. Gisbert, Priester, Prior von Réalville.
+    personen:
+      - {nr: 1, name: "margueritte coffinial", vn: Marguerite, nn: Couffinhal, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "jean [coffinial]", vn: Jean, nn: Couffinhal, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "jeanne porramon", vn: Jeanne, nn: Porramon, rolle: mutter, g: w, ort: "Réalville", lesung: unsicher}
+      - {nr: 4, name: "jean coffinial", vn: Jean, nn: Couffinhal, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "margueritte larroque", vn: Marguerite, nn: Larroque, rolle: patin, g: w, unterschrift: nein}
+  - nr: 54
+    art: taufe
+    datum: 1730-12-13
+    ereignis: 1730-12-09
+    bild: [10]
+    rand: "bapt."
+    titel: "Catherine Cabos"
+    original: |-
+      Catherine de cabos fille legitime a jean et a anne
+      loubradou mariés de la presente ville née le —
+      neufieme du courant, a eté baptizée par moy —
+      soussigné dans l'eglize du present lieu le treize
+      dud. parrain thomas loubradou, marreine —
+      catherine de soulié non signés pour ne scavoir
+      Caors p<res>tre
+    uebersetzung: |-
+      Catherine Cabos, eheliche Tochter des Jean und der Anne Loubradou, Eheleute aus hiesiger Stadt, geboren am 9. Dezember, ist am 13. Dezember von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Thomas Loubradou. Patin: Catherine Soulié. Sie haben nicht unterschrieben, weil sie es nicht können. Caors, Priester und Vikar.
+    anmerkungen:
+      - "Erstes Kind des Sergewebers Jean Cabos, knapp zehn Monate nach der Trauung vom 21. Februar 1730."
+    personen:
+      - {nr: 1, name: "Catherine de cabos", vn: Catherine, nn: Cabos, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 2, name: "jean [cabos]", vn: Jean, nn: Cabos, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 3, name: "anne loubradou", vn: Anne, nn: Loubradou, rolle: mutter, g: w, ort: "Réalville"}
+      - {nr: 4, name: "thomas loubradou", vn: Thomas, nn: Loubradou, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "catherine de soulié", vn: Catherine, nn: Soulié, rolle: patin, g: w, unterschrift: nein}
+  - nr: 55
+    art: taufe
+    datum: 1730-12-15
+    ereignis: 1730-12-12
+    bild: [10]
+    rand: "bapt."
+    titel: "Jean Joseph Rousseau"
+    original: |-
+      Jean Joseph Rousseau fils legitime au sieur pierre
+      Rousseau avocat et a demoiselle francoize de cure —
+      mariés de la presente ville né le douzieme
+      du courant a eté baptizé par moy soubsigné
+      dans l'eglize du present lieu le quinzieme dud. —
+      parrain m<aîtr>e jean duperié procureur du Roy de —
+      molieres, marreine demoizelle margueritte de —
+      Cure, le parrain ne pouvant venir a substitué
+      a sa place le sieur jozeph laens soubsigné —
+      avec moy   Caors p<res>tre vic<aire>
+    uebersetzung: |-
+      Jean Joseph Rousseau, ehelicher Sohn des Sieur Pierre Rousseau, Anwalt, und der Demoiselle Françoise de Cure, Eheleute aus hiesiger Stadt, geboren am 12. dieses Monats, ist am 15. von mir, dem Unterzeichneten, in der Kirche des hiesigen Ortes getauft worden. Pate: Maître Jean Duperié, Prokurator des Königs in Molières; Patin: Demoiselle Marguerite de Cure. Da der Pate nicht kommen konnte, hat er an seiner Stelle Sieur Joseph Laëns gestellt, der mit mir unterschrieben hat. Caors, Priester und Vikar.
+    anmerkungen:
+      - "Pierre Rousseau stand im Februar 1730 mit Marianne Larrieu Pate. Joseph Laëns, Wundarzt, war 1729 Trauzeuge von Laurens Cabos."
+    personen:
+      - {nr: 1, name: "Jean Joseph Rousseau", vn: "Jean Joseph", nn: Rousseau, rolle: kind, g: m}
+      - {nr: 2, name: "sieur pierre Rousseau avocat", vn: Pierre, nn: Rousseau, rolle: vater, g: m, beruf: "avocat (Anwalt)", stand: "Sieur", ort: "Réalville"}
+      - {nr: 3, name: "demoiselle francoize de cure", vn: Françoise, nn: Cure, rolle: mutter, g: w, stand: "Demoiselle", ort: "Réalville"}
+      - {nr: 4, name: "m.e jean duperié procureur du Roy de molieres", vn: Jean, nn: Duperié, rolle: pate, g: m, beruf: "procureur du Roy (Prokurator des Königs)", stand: "Maître", ort: "Molières", bemerkung: "abwesend"}
+      - {nr: 5, name: "sieur jozeph laens", vn: Joseph, nn: Laëns, rolle: pate_vertreter, g: m, stand: "Sieur", bemerkung: "laut Text unterschrieben, Unterschrift fehlt"}
+      - {nr: 6, name: "demoizelle margueritte de cure", vn: Marguerite, nn: Cure, rolle: patin, g: w, stand: "Demoiselle"}
+  - nr: 56
+    art: begraebnis
+    datum: 1730-12-18
+    ereignis: 1730-12-17
+    bild: [11]
+    rand: "mort."
+    titel: "Raymond Delbau"
+    original: |-
+      Raymond delbau de la parroisse d'ardus agé de —
+      vingt deus ans ou environ est decedé dans la —
+      communion de l'eglize aprés avoir receu les
+      sacremens le dixseptieme decembre et a eté enseveli
+      dans le cimetiere de la presente parroisse le —
+      dixhuitieme dud par moy soubsigné   Caors p<res>tre
+    uebersetzung: |-
+      Raymond Delbau, aus der Pfarrei Ardus, etwa 22 Jahre alt, verstarb, versehen mit den Sakramenten, am 17. Dezember in der Gemeinschaft der Kirche und wurde am 18. Dezember auf dem Friedhof des hiesigen Ortes begraben, durch Caors, Priester und Vikar.
+    personen:
+      - {nr: 1, name: "Raymond delbau de la parroisse d'ardus", vn: Raymond, nn: Delbau, rolle: verstorben, g: m, ort: "Ardus", alter: 22, lesung: unsicher}
+  - nr: 57
+    art: begraebnis
+    datum: 1730-12-31
+    ereignis: 1730-12-30
+    bild: [11]
+    rand: "Morte"
+    titel: "Anne Clauzel"
+    original: |-
+      anne de clauzel vefve aagée de soixante quinze
+      ans deceda dans la communion de l'eglise munie
+      des sacrements le 30.e xbre et a eté enterrée dans
+      le cimetiere du p<rese>nt lieu le 31.e dudit par nous
+      Gisbert p<res>tre Prieur de Realville
+      Fin
+    uebersetzung: |-
+      Anne Clauzel, Witwe, 75 Jahre alt, verstarb, versehen mit den Sakramenten, am 30. Dezember in der Gemeinschaft der Kirche und wurde am 31. Dezember auf dem Friedhof des hiesigen Ortes begraben, durch Gisbert, Priester, Prior von Réalville.
+    anmerkungen:
+      - "Mit „Fin“ endet der Jahrgang 1730. Von der Rückseite scheint der Beglaubigungsvermerk des Richters Honoré Alard durch: ein Heft von zwölf Seiten für Taufen, Heiraten und Begräbnisse, unterschrieben im Januar 1730."
+    personen:
+      - {nr: 1, name: "anne de clauzel vefve", vn: Anne, nn: Clauzel, rolle: verstorben, g: w, ort: "Réalville", alter: 75, bemerkung: "Witwe"}

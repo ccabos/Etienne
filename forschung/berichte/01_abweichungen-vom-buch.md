@@ -92,6 +92,16 @@ Sie fielen beim Abgleich aller Seiten auf und sind berichtigt.
 | Etiennes Teilnahme am Kartoffelkrieg | auf vier Seiten als Tatsache, auf zwei als Vermutung | überall Vermutung, weil ein Nachweis fehlt |
 | Vergleich mit anderen Hochzeiten in Réalville | als offene Aufgabe genannt | Ergebnis eingetragen ([Bericht 04](04_realville-1729-1731.md)) |
 
+## Offene Vorschläge aus Bericht 08
+
+Hier ist im Buch noch nichts geändert.
+
+| Seite im Buch | Heutiger Text | Vorschlag |
+|---|---|---|
+| Caussade, „Angesehen und gut vernetzt“ | Der Vertreter des königlichen Prokurators gehört zu den Trauzeugen, die das Ansehen der Familie zeigen | ergänzen, dass er auch von Amts wegen dabei gewesen sein kann ([Bericht 08, Abschnitt 3](08_caussade-juli-august-1737.md)) |
+| Caussade, „Bei Bauern sprach man es offen aus“ | nur das Beispiel Saint-Sernin 1732 | die beiden Hochzeiten vom 28. Juli 1737 in Caussade ergänzen, 19 Tage nach Etiennes Geburt |
+| Netzwerk oder Stammbaum | nur die Familie des Kaufmanns Laurens | erwähnen, dass in Caussade auch ein Schuhmacher und ein Weber Pierre Cabos lebten, Verwandtschaft unbekannt |
+
 ## Einzelne Lesungen auf der Seite von Juli 1737
 
 | Im Buch | Im Register | Sicherheit |
@@ -107,4 +117,4 @@ Sie fielen beim Abgleich aller Seiten auf und sind berichtigt.
 
 Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ ist im Buch entfallen. Er beruhte auf dem Bezugsfehler bei Moysset.
 
-Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md)
+Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md)

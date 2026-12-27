@@ -185,7 +185,7 @@ personen:
   jean-delteil:
     name: Jean Delteil
     kreis: Ortspersonal
-    leben: "in Caussade 1737–1747, vielleicht Totengräber oder Küster"
+    leben: "in Caussade 1737–1747, Glöckner („sonneur des cloches“)"
     erwaehnungen:
       - {id: C1737-3.4, sicherheit: sicher}
       - {id: C1747-4.5, sicherheit: wahrscheinlich, grund: "gleiche Rolle (Begräbniszeuge), beide Male schreibunkundig"}
@@ -201,6 +201,9 @@ personen:
       - {id: C1737a-74.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
       - {id: C1737a-75.2, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
       - {id: C1737a-76.4, sicherheit: wahrscheinlich, grund: "Name; an vielen Begräbnissen beteiligt, mehrmals „sonneur des cloches“ genannt"}
+      - {id: C1737-9.2, sicherheit: wahrscheinlich, grund: "Name und Rolle als Begräbniszeuge"}
+      - {id: C1737-14.5, sicherheit: wahrscheinlich, grund: "Name und Amt: „soneur des cloches“"}
+      - {id: C1737-18.4, sicherheit: wahrscheinlich, grund: "Name und Rolle als Begräbniszeuge"}
   antoine-bosc:
     name: Antoine Bosc
     kreis: Ortspersonal
@@ -1413,12 +1416,132 @@ personen:
       - {id: LC1730-4.2, sicherheit: sicher}
       - {id: LC1730-21.3, sicherheit: wahrscheinlich, grund: "Nachname, Ehemann und Zeit; bei der Taufe heißt sie Suzanne"}
 
+  pierre-cabos-schuhmacher:
+    name: "Pierre Cabos, Schuhmacher"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-11.10, sicherheit: sicher}
+      - {id: C1737-12.10, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; beide Einträge vom selben Tag"}
+    notiz: "Zeuge, als zwei Brautpaare öffentlich katholische Treue schwören. Unterschreibt selbst. Verwandtschaft mit Laurens Cabos nicht belegt."
+
+  pierre-cabos-weber:
+    name: "Pierre Cabos, Weber"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade, verheiratet mit Jeanne Segond"
+    erwaehnungen:
+      - {id: C1737-22.2, sicherheit: sicher}
+    notiz: "Der Zeuge Pierre Cabos beim Begräbnis des Kindes (C1737-22.4) ist wohl der Vater selbst und kann nicht schreiben. Der Weber ist also nicht der Schuhmacher. Verwandtschaft mit Laurens Cabos nicht belegt."
+
+  jeanne-segond-cabos:
+    name: "Jeanne Segond, verh. Cabos"
+    kreis: Cabos in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-22.3, sicherheit: sicher}
+
+  pierre-cabos-1735:
+    name: "Pierre Cabos, Sohn des Webers"
+    kreis: Cabos in Caussade
+    leben: "* um Oktober 1735, † 14. August 1737 Caussade"
+    erwaehnungen:
+      - {id: C1737-22.1, sicherheit: sicher}
+
+  etienne-prunes:
+    name: "Etienne Prunes, Wundarzt"
+    kreis: Oberschicht von Caussade
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-6.4, sicherheit: sicher}
+      - {id: C1737-24.5, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+    notiz: "Pate von Etienne Cabos. Fünf Wochen später vertritt er einen Kaufmann aus Cahors als Paten."
+
+  jean-francois-pecholier:
+    name: "Jean François Pecholier, Prokurator des Königs"
+    kreis: Oberschicht von Caussade
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-11.7, sicherheit: sicher}
+      - {id: C1737-12.7, sicherheit: sicher, grund: "Name, Amt und Unterschrift; beide Einträge vom selben Tag"}
+
+  jean-pierre-grieumard:
+    name: "Jean Pierre Grieumard, Tischler"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-11.8, sicherheit: sicher}
+      - {id: C1737-12.8, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; beide Einträge vom selben Tag"}
+
+  jean-lavernhe-hutmacher:
+    name: "Jean Lavernhe, Hutmacher"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-11.9, sicherheit: sicher}
+      - {id: C1737-12.9, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; beide Einträge vom selben Tag"}
+
+  jean-fontalba:
+    name: "Jean Fontalba, Schuhmacher"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-11.11, sicherheit: sicher}
+      - {id: C1737-12.11, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; beide Einträge vom selben Tag"}
+      - {id: C1737a-73.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift, sieben Wochen früher"}
+
+  catherine-sarroubert:
+    name: "Catherine Sarroubert, Hebamme"
+    kreis: Ortspersonal
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-21.5, sicherheit: sicher}
+      - {id: C1737a-83.6, sicherheit: sicher, grund: "Name, Ort und dieselbe Aufgabe, sieben Wochen früher"}
+
+  louis-lacau:
+    name: "Louis Lacau, Schmied"
+    kreis: Ortspersonal
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-74.5, sicherheit: sicher}
+      - {id: C1737-10.4, sicherheit: sicher, grund: "Name, Beruf und Rolle als Begräbniszeuge"}
+
+  jean-virac:
+    name: "Jean Virac, Wagner"
+    kreis: Ortspersonal
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-10.5, sicherheit: sicher}
+      - {id: C1737a-69.5, sicherheit: sicher, grund: "Name, Beruf und Rolle als Begräbniszeuge"}
+      - {id: C1737a-70.4, sicherheit: sicher, grund: "Name und Beruf"}
+
+  jean-combarieu-kaufmann:
+    name: "Jean Combarieu, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "1737 in Caussade"
+    erwaehnungen:
+      - {id: C1737-26.5, sicherheit: sicher}
+      - {id: C1737a-65.5, sicherheit: wahrscheinlich, grund: "Name und Unterschrift; beide Male vertritt er einen abwesenden Paten"}
+      - {id: C1737a-26.4, sicherheit: möglich, grund: "Name; unterschreibt ebenfalls"}
+      - {id: C1737-18.2, sicherheit: möglich, grund: "Name; dort Gerber. Verwandtschaft oder Namensgleichheit ist ebenso möglich"}
+
+  pierre-daynes-bouys:
+    name: "Pierre Daynés aus Bouys"
+    kreis: Familien in Caussade
+    leben: "lebte 1737 im Weiler Bouys"
+    erwaehnungen:
+      - {id: C1737a-82.5, sicherheit: sicher}
+      - {id: C1737-17.3, sicherheit: wahrscheinlich, grund: "Name und Weiler; die Tote ist seine Mutter, fünf Wochen nach der Hochzeit seiner Tochter"}
+
 # Verwandtschaft, die aus mehreren Einträgen erschlossen ist. „wohl“ und „vielleicht“ gehören in die Art.
 vermutet:
   - {von: C1737a-21.3, art: "wohl Schwester", zu: C1737-6.2, grund: "Jean Teulières ist 1760 leiblicher Vetter des Jean Cabos (S1760-1)"}
   - {von: C1737a-21.2, art: "vielleicht Vater", zu: S1760-1.11, grund: "gleicher Name; der Advokat war mit einer Cabos verheiratet"}
 
 nicht_identisch:
+  - {a: C1737-11.10, b: C1737-22.2, grund: "Der eine ist Schuhmacher, der andere Weber."}
+  - {a: C1737-11.10, b: C1737-22.4, grund: "Der Schuhmacher unterschreibt, der Zeuge beim Begräbnis kann es nicht."}
+  - {a: C1737-12.10, b: C1737-22.2, grund: "Der eine ist Schuhmacher, der andere Weber."}
+  - {a: C1737-12.10, b: C1737-22.4, grund: "Der Schuhmacher unterschreibt, der Zeuge beim Begräbnis kann es nicht."}
   - {a: MS1737-14.6, b: MS1737-14.7, grund: "Der eine ist Advokat, der andere Ziegler; beide unterschreiben, mit verschiedener Hand."}
   - {a: MS1737-14.6, b: MS1755-2.10, grund: "Der eine ist Advokat, der andere Ziegler ohne Unterschrift; der Advokat wurde 1743 begraben."}
   - {a: MS1737-14.7, b: MS1755-2.10, grund: "Beide Ziegler, aber der eine unterschreibt 1737, der andere kann es 1755 nicht."}

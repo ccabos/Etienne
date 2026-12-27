@@ -12,22 +12,22 @@ seite:
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715"
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 408; Bildschirmfoto IMG_0541, zugeschnitten"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 409; Bildschirmfoto IMG_0540, zugeschnitten"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 410; Bildschirmfoto IMG_0539, zugeschnitten"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 411; Bildschirmfoto IMG_0538, zugeschnitten"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 412; Bildschirmfoto IMG_0537, zugeschnitten"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 413; Bildschirmfoto IMG_0536, zugeschnitten"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 414; Bildschirmfoto IMG_0535, zugeschnitten"}
-    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 415; Bildschirmfoto IMG_0534, zugeschnitten"}
-    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 416; Bildschirmfoto IMG_0533, zugeschnitten"}
-    - {datei: seite-10.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 417; Bildschirmfoto IMG_0532, zugeschnitten"}
-    - {datei: seite-11.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 418; Bildschirmfoto IMG_0531, zugeschnitten"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 407 (gezählt); Bildschirmfoto IMG_0541, zugeschnitten", original: "IMG_0541.png"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 408 (gezählt); Bildschirmfoto IMG_0540, zugeschnitten", original: "IMG_0540.png"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 409 (gezählt); Bildschirmfoto IMG_0539, zugeschnitten", original: "IMG_0539.png"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 410 (gezählt); Bildschirmfoto IMG_0538, zugeschnitten", original: "IMG_0538.png"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 411 (gezählt); Bildschirmfoto IMG_0537, zugeschnitten", original: "IMG_0537.png"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 412 (gezählt); Bildschirmfoto IMG_0536, zugeschnitten", original: "IMG_0536.png"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 413 (gezählt); Bildschirmfoto IMG_0535, zugeschnitten", original: "IMG_0535.png"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 414 (gezählt); Bildschirmfoto IMG_0534, zugeschnitten", original: "IMG_0534.png"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 415 (gezählt); Bildschirmfoto IMG_0533, zugeschnitten", original: "IMG_0533.png"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 416 (gezählt); Bildschirmfoto IMG_0532, zugeschnitten", original: "IMG_0532.png"}
+    - {datei: seite-11.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 417 (gezählt); Bildschirmfoto IMG_0531, zugeschnitten", original: "IMG_0531.png"}
   bemerkungen:
     - "Elf Seiten ohne Lücke vom 3. Januar bis zum 27. Juni 1737. Die nächste Seite ist C1737 mit Etiennes Taufe."
     - "Der Richter Raymond Liausu zeichnet jedes Blatt mit „ne varietur“ ab."
     - "Das Papier trägt den Stempel der Generalität Montauban zu sechzehn Deniers (Stempelpapier)."
-    - "Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Der Link zeigt auf 00418 desselben Films; die Zählung in der Adresse kann um eins abweichen."
+    - "Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Etiennes Taufseite hat in der Adresse die Nummer 00418; die Zählung im Betrachter liegt um eins höher. Der Link führt auf diese Seite."
 eintraege:
   - nr: 0
     art: amtspersonen

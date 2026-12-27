@@ -12,12 +12,12 @@ seite:
   link: null
   status: "vollständig gelesen, Kernstellen zweimal geprüft"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 320"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 321"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 322"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 323"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 324"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 325"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 320", original: "i1687280-00320.jpg"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 321", original: "i1687280-00321.jpg"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 322", original: "i1687280-00322.jpg"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 323", original: "i1687280-00323.jpg"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 324", original: "i1687280-00324.jpg"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 325", original: "i1687280-00325.jpg"}
   bemerkungen:
     - "Schließt lückenlos an das Heft 1735/36 an (Bild 319). 1737 ist vollständig: 10 Taufen, 6 Begräbnisse, 2 Trauungen."
     - "1738 reicht bis zur Taufe vom 24. Februar, die am Seitenende abbricht; die Fortsetzung folgt auf Bild 326 des Films."

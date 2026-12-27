@@ -22,15 +22,15 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 426*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 426; Originaldatei `i1687280-00426.jpg`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 427*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 427; Originaldatei `i1687280-00427.jpg`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 428*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 428; Originaldatei `i1687280-00428.jpg`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

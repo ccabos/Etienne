@@ -12,13 +12,13 @@ seite:
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00306?queryId=1195d73a-7440-49fa-8f6f-e25cb1f7775f&usePUB=true&_phsrc=Jyu6&_phstart=successSource&usePUBJs=true&pId=2267521"
   status: "vollständig gelesen, Kernstellen zweimal geprüft"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 306"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 307"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 308"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 309"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 310"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 311"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 312"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 306", original: "i1687280-00306.jpg"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 307", original: "i1687280-00307.jpg"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 308", original: "i1687280-00308.jpg"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 309", original: "i1687280-00309.jpg"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 310", original: "i1687280-00310.jpg"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 311", original: "i1687280-00311.jpg"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 312", original: "i1687280-00312.jpg"}
   bemerkungen:
     - "Der Link führt auf Bild 306 und verlangt eine Anmeldung bei Ancestry. Die übrigen Seiten sind die Bilder 307 bis 312 desselben Films."
     - "Die Jahrgänge 1733 und 1734 sind vollständig: Sie enden mit „fin pour 1733“ und „fin de 1734“."

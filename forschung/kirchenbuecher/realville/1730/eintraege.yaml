@@ -12,17 +12,17 @@ seite:
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 38; Bildschirmfoto IMG_0514, zugeschnitten"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 39; Bildschirmfoto IMG_0515, zugeschnitten"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 40; Bildschirmfoto IMG_0516, zugeschnitten"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 41; Bildschirmfoto IMG_0517, zugeschnitten"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 42; Bildschirmfoto IMG_0518, zugeschnitten"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 43; Bildschirmfoto IMG_0519, zugeschnitten"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 44; Bildschirmfoto IMG_0520, zugeschnitten"}
-    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 45; Bildschirmfoto IMG_0521, zugeschnitten"}
-    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 46; Bildschirmfoto IMG_0522, zugeschnitten"}
-    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 47; Bildschirmfoto IMG_0523, zugeschnitten"}
-    - {datei: seite-11.jpg, herkunft: "Ancestry, Bild 48; Bildschirmfoto IMG_0524, zugeschnitten"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 38; Bildschirmfoto IMG_0514, zugeschnitten", original: "IMG_0514.png"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 39; Bildschirmfoto IMG_0515, zugeschnitten", original: "IMG_0515.png"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 40; Bildschirmfoto IMG_0516, zugeschnitten", original: "IMG_0516.png"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 41; Bildschirmfoto IMG_0517, zugeschnitten", original: "IMG_0517.png"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 42; Bildschirmfoto IMG_0518, zugeschnitten", original: "IMG_0518.png"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 43; Bildschirmfoto IMG_0519, zugeschnitten", original: "IMG_0519.png"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Bild 44; Bildschirmfoto IMG_0520, zugeschnitten", original: "IMG_0520.png"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Bild 45; Bildschirmfoto IMG_0521, zugeschnitten", original: "IMG_0521.png"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Bild 46; Bildschirmfoto IMG_0522, zugeschnitten", original: "IMG_0522.png"}
+    - {datei: seite-10.jpg, herkunft: "Ancestry, Bild 47; Bildschirmfoto IMG_0523, zugeschnitten", original: "IMG_0523.png"}
+    - {datei: seite-11.jpg, herkunft: "Ancestry, Bild 48; Bildschirmfoto IMG_0524, zugeschnitten", original: "IMG_0524.png"}
   bemerkungen:
     - "Blattzahlen 84 bis 89, am Ende „Fin“. Es ist der ganze Jahrgang."
     - "Von der letzten Rückseite scheint ein Vermerk durch: Heft von zwölf Seiten für Taufen, Heiraten und Begräbnisse, abgezeichnet von Honoré Alard, königlichem Rat und Richter, im Januar 1730."

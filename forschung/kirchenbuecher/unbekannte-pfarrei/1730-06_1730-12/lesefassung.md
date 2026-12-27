@@ -25,11 +25,11 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687281, Bild 431*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687281, Bild 431; Originaldatei `i1687281-00431.jpg`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687281, Bild 432*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687281, Bild 432; Originaldatei `i1687281-00432.jpg`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

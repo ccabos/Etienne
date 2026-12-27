@@ -12,13 +12,13 @@ seite:
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00306?queryId=1195d73a-7440-49fa-8f6f-e25cb1f7775f&usePUB=true&_phsrc=Jyu6&_phstart=successSource&usePUBJs=true&pId=2267521"
   status: "vollständig gelesen, Kernstellen zweimal geprüft"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 313"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 314"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 315"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 316"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 317"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 318"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 319"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 313", original: "i1687280-00313.jpg"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 314", original: "i1687280-00314.jpg"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 315", original: "i1687280-00315.jpg"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 316", original: "i1687280-00316.jpg"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 317", original: "i1687280-00317.jpg"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 318", original: "i1687280-00318.jpg"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 319", original: "i1687280-00319.jpg"}
   bemerkungen:
     - "Der Link führt auf Bild 306 desselben Films und verlangt eine Anmeldung bei Ancestry. Diese Seiten sind die Bilder 313 bis 319."
     - "Das Jahr 1735 ist vollständig: Es endet mit „fin pour 1735“ und, nach einem Nachtrag, mit „fin de l'année 1735“."

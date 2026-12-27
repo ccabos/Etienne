@@ -25,31 +25,31 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 313*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 313; Originaldatei `i1687280-00313.jpg`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 314*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 314; Originaldatei `i1687280-00314.jpg`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 315*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 315; Originaldatei `i1687280-00315.jpg`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 316*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 316; Originaldatei `i1687280-00316.jpg`*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 317*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 317; Originaldatei `i1687280-00317.jpg`*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 318*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 318; Originaldatei `i1687280-00318.jpg`*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 319*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687280, Bild 319; Originaldatei `i1687280-00319.jpg`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

@@ -24,39 +24,39 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 180*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 180; Originaldatei `i1687279-00180.jpg`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 181*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 181; Originaldatei `i1687279-00181.jpg`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 182*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 182; Originaldatei `i1687279-00182.jpg`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 183*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 183; Originaldatei `i1687279-00183.jpg`*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 184*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 184; Originaldatei `i1687279-00184.jpg`*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 185*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 185; Originaldatei `i1687279-00185.jpg`*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 186*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 186; Originaldatei `i1687279-00186.jpg`*
 
 ![Seite 8](seite-8.jpg)
 
-*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 187*
+*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 187; Originaldatei `i1687279-00187.jpg`*
 
 ![Seite 9](seite-9.jpg)
 
-*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 188*
+*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1687279, Bild 188; Originaldatei `i1687279-00188.jpg`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

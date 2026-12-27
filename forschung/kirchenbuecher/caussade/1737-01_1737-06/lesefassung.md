@@ -20,51 +20,51 @@
 - Elf Seiten ohne Lücke vom 3. Januar bis zum 27. Juni 1737. Die nächste Seite ist C1737 mit Etiennes Taufe.
 - Der Richter Raymond Liausu zeichnet jedes Blatt mit „ne varietur“ ab.
 - Das Papier trägt den Stempel der Generalität Montauban zu sechzehn Deniers (Stempelpapier).
-- Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Der Link zeigt auf 00418 desselben Films; die Zählung in der Adresse kann um eins abweichen.
+- Die Bildnummern sind ab dem sichtbaren „Bild 398 von 500“ weitergezählt, nicht abgelesen. Etiennes Taufseite hat in der Adresse die Nummer 00418; die Zählung im Betrachter liegt um eins höher. Der Link führt auf diese Seite.
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 408; Bildschirmfoto IMG_0541, zugeschnitten*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 407 (gezählt); Bildschirmfoto IMG_0541, zugeschnitten; Originaldatei `IMG_0541.png`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 409; Bildschirmfoto IMG_0540, zugeschnitten*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 408 (gezählt); Bildschirmfoto IMG_0540, zugeschnitten; Originaldatei `IMG_0540.png`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 410; Bildschirmfoto IMG_0539, zugeschnitten*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 409 (gezählt); Bildschirmfoto IMG_0539, zugeschnitten; Originaldatei `IMG_0539.png`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 411; Bildschirmfoto IMG_0538, zugeschnitten*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 410 (gezählt); Bildschirmfoto IMG_0538, zugeschnitten; Originaldatei `IMG_0538.png`*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 412; Bildschirmfoto IMG_0537, zugeschnitten*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 411 (gezählt); Bildschirmfoto IMG_0537, zugeschnitten; Originaldatei `IMG_0537.png`*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 413; Bildschirmfoto IMG_0536, zugeschnitten*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 412 (gezählt); Bildschirmfoto IMG_0536, zugeschnitten; Originaldatei `IMG_0536.png`*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 414; Bildschirmfoto IMG_0535, zugeschnitten*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 413 (gezählt); Bildschirmfoto IMG_0535, zugeschnitten; Originaldatei `IMG_0535.png`*
 
 ![Seite 8](seite-8.jpg)
 
-*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 415; Bildschirmfoto IMG_0534, zugeschnitten*
+*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 414 (gezählt); Bildschirmfoto IMG_0534, zugeschnitten; Originaldatei `IMG_0534.png`*
 
 ![Seite 9](seite-9.jpg)
 
-*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 416; Bildschirmfoto IMG_0533, zugeschnitten*
+*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 415 (gezählt); Bildschirmfoto IMG_0533, zugeschnitten; Originaldatei `IMG_0533.png`*
 
 ![Seite 10](seite-10.jpg)
 
-*Bild 10: seite-10.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 417; Bildschirmfoto IMG_0532, zugeschnitten*
+*Bild 10: seite-10.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 416 (gezählt); Bildschirmfoto IMG_0532, zugeschnitten; Originaldatei `IMG_0532.png`*
 
 ![Seite 11](seite-11.jpg)
 
-*Bild 11: seite-11.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, gezähltes Bild 418; Bildschirmfoto IMG_0531, zugeschnitten*
+*Bild 11: seite-11.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686357, Bild 417 (gezählt); Bildschirmfoto IMG_0531, zugeschnitten; Originaldatei `IMG_0531.png`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
@@ -821,7 +821,7 @@ qui na sçû signé. par moy   combarrieu   Gerlié curé de S‹ain›t Sernin
 | C1737a-26.1 | antoinette cavaillé | Kind | Caussade |  |
 | C1737a-26.2 | antoine cavaille | Vater | Caussade |  |
 | C1737a-26.3 | jeanne delpech | Mutter | Caussade |  |
-| C1737a-26.4 | jean combarrieu | Pate | unterschreibt |  |
+| C1737a-26.4 | jean combarrieu | Pate | unterschreibt | Jean Combarieu, Kaufmann |
 | C1737a-26.5 | antoinette perri | Patin | kann nicht unterschreiben |  |
 | C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | François Gerlié, der jüngere Pfarrer von Saint-Sernin |
 
@@ -1984,7 +1984,7 @@ Lacroix vic‹aire›   combarieu
 | C1737a-65.2 | françois Auteserre menuisier | Vater | menuisier (Tischler); Caussade |  |
 | C1737a-65.3 | Marie Anne dumas | Mutter | Caussade |  |
 | C1737a-65.4 | jean dumas marchand | Pate | marchand (Kaufmann); abwesend, vertreten durch Jean Combarieu | Jean Dumas, Kaufmann |
-| C1737a-65.5 | jean combarieu | Vertreter des Paten | unterschreibt |  |
+| C1737a-65.5 | jean combarieu | Vertreter des Paten | unterschreibt | Jean Combarieu, Kaufmann |
 | C1737a-65.6 | marie Auteserre | Patin | abwesend, vertreten durch Marie Hermin |  |
 | C1737a-65.7 | Marie hermin | Vertreterin der Patin | kann nicht unterschreiben |  |
 
@@ -2089,7 +2089,7 @@ Lacroix vic‹aire›   [links:] ne varietur   Liausu juge
 | C1737a-69.2 | sieur jacques darquier marchant | Vater | marchand (Kaufmann); Sieur; Caussade |  |
 | C1737a-69.3 | Anne barthoumieu | Mutter | Caussade |  |
 | C1737a-69.4 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
-| C1737a-69.5 | jean virrac [vivrac?] charron | Zeuge/Zeugin | charron (Wagner); kann nicht unterschreiben; Lesung unsicher (auch: Vivrac) |  |
+| C1737a-69.5 | jean virrac [vivrac?] charron | Zeuge/Zeugin | charron (Wagner); kann nicht unterschreiben; Lesung unsicher (auch: Vivrac) | Jean Virac, Wagner |
 
 
 ## C1737a-70 · Taufe · Jean Cayrou
@@ -2114,7 +2114,7 @@ Lacroix vic‹aire›
 | C1737a-70.1 | jean cayrou | Kind | Caussade; „fils naturel“ verlobter Eltern |  |
 | C1737a-70.2 | Antoine cayrou brassier | Vater | brassier (Tagelöhner); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) |  |
 | C1737a-70.3 | jeanne guarrigues | Mutter | Caussade |  |
-| C1737a-70.4 | jean virrat [vivrat?] charron | Pate | charron (Wagner); kann nicht unterschreiben; Lesung unsicher (auch: Virat, Vivrac) |  |
+| C1737a-70.4 | jean virrat [vivrat?] charron | Pate | charron (Wagner); kann nicht unterschreiben; Lesung unsicher (auch: Virat, Vivrac) | Jean Virac, Wagner |
 | C1737a-70.5 | claire guarrigues | Patin | kann nicht unterschreiben |  |
 
 
@@ -2215,7 +2215,7 @@ Lacroix vic‹aire›   jean fontalba
 | C1737a-73.1 | jean bonet | Kind | Caussade |  |
 | C1737a-73.2 | autre jean bonet cordier | Vater | cordier (Seiler); Caussade | Jean Bonnet, Seiler |
 | C1737a-73.3 | guillaumete fontalba | Mutter | Caussade | Guillaumette Fontalba, verh. Bonnet |
-| C1737a-73.4 | jean fontalba cordonier | Pate | cordonnier (Schuhmacher); unterschreibt |  |
+| C1737a-73.4 | jean fontalba cordonier | Pate | cordonnier (Schuhmacher); unterschreibt | Jean Fontalba, Schuhmacher |
 | C1737a-73.5 | jeanne dupeyré | Patin | kann nicht unterschreiben |  |
 
 
@@ -2243,7 +2243,7 @@ Lacroix vic‹aire›
 | C1737a-74.2 | sieur pierre calvet bourgeois | Vater | bourgeois (Bürger); Sieur; Caussade |  |
 | C1737a-74.3 | demoiselle Anne boudet | Mutter | Demoiselle; Caussade |  |
 | C1737a-74.4 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
-| C1737a-74.5 | louis Lacau forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
+| C1737a-74.5 | louis Lacau forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Louis Lacau, Schmied |
 
 
 ## C1737a-75 · Begräbnis · Gilles Lugan
@@ -2486,7 +2486,7 @@ Lacroix vic‹aire›
 | C1737a-82.2 | françoise daynés | Braut | Bouys (Caussade) |  |
 | C1737a-82.3 | Raymond andrieu laboureur | Vater des Bräutigams | laboureur (Bauer mit eigenem Gespann); Caussade |  |
 | C1737a-82.4 | marie delbreuil | Mutter des Bräutigams | Caussade |  |
-| C1737a-82.5 | pierre daynés | Vater der Braut | Bouys (Caussade) |  |
+| C1737a-82.5 | pierre daynés | Vater der Braut | Bouys (Caussade) | Pierre Daynés aus Bouys |
 | C1737a-82.6 | magdelaine ratié | Mutter der Braut | Bouys (Caussade) |  |
 | C1737a-82.7 | Raymon Andrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737a-82.8 | jacques Andrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -2523,4 +2523,4 @@ laboureur, marraine jeanne hermin non signés pour ne sçavoir. Lacroix vic‹ai
 | C1737a-83.3 | Elizabeth satus | Mutter | Benech (Caussade) |  |
 | C1737a-83.4 | jean bec laboureur | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1737a-83.5 | jeanne hermin | Patin | kann nicht unterschreiben |  |
-| C1737a-83.6 | catherine sarrobet | erwähnt | hat das Kind notgetauft, wohl die Hebamme |  |
+| C1737a-83.6 | catherine sarrobet | erwähnt | hat das Kind notgetauft, wohl die Hebamme | Catherine Sarroubert, Hebamme |

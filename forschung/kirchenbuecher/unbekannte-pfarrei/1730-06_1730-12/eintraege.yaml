@@ -12,8 +12,8 @@ seite:
   link: null
   status: "vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 431"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 432"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 431", original: "i1687281-00431.jpg"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687281, Bild 432", original: "i1687281-00432.jpg"}
   bemerkungen:
     - "**Nicht die Stadt Caussade.** Der Pfarrer heißt Ganille; in Caussade taufte 1737 Vikar Lacroix. In sieben Monaten gibt es hier nur vier Taufen, in Caussade waren es 1737 im ersten Halbjahr 51."
     - "Der Name der Pfarrei steht auf der Seite davor. Dort scheint auf Bild 431 spiegelverkehrt der Kopf des Hefts durch: „[v]eu pour servir […]“, darunter ein Todesfall vom Januar 1730. Mehr ist nicht lesbar. Bild 430 des Films würde die Frage klären."

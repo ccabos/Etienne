@@ -23,19 +23,19 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 34; Bildschirmfoto IMG_0509, zugeschnitten*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 34; Bildschirmfoto IMG_0509, zugeschnitten; Originaldatei `IMG_0509.png`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 35; Bildschirmfoto IMG_0510, zugeschnitten*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 35; Bildschirmfoto IMG_0510, zugeschnitten; Originaldatei `IMG_0510.png`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 36; Bildschirmfoto IMG_0511, zugeschnitten*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 36; Bildschirmfoto IMG_0511, zugeschnitten; Originaldatei `IMG_0511.png`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 37; Bildschirmfoto IMG_0512, zugeschnitten*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 37; Bildschirmfoto IMG_0512, zugeschnitten; Originaldatei `IMG_0512.png`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

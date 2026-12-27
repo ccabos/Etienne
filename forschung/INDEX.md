@@ -16,7 +16,7 @@
 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | Réalville, Januar–Juni 1731 (Seite 1–6 des Registers) | Kirchenbuch (katholisch) | 6 | 35 | vollständig gelesen, zweite Lesung offen |
 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | Saint-Sernin de Montevols, Oktober 1732 bis September 1734 | Kirchenbuch (katholisch) | 7 | 26 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | Saint-Sernin de Montevols, 1735 und 1736 | Kirchenbuch (katholisch) | 7 | 27 | vollständig gelesen, Kernstellen zweimal geprüft |
-| [C1737](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) | Caussade, Juni–Juli 1737 | Kirchenbuch (katholisch) | 1 | 8 | vollständig gelesen, zweite Lesung offen |
+| [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | Caussade, 27. Juni bis 18. August 1737 | Kirchenbuch (katholisch) | 4 | 27 | vollständig gelesen; Seiten 2 bis 4 am vergrößerten Bild geprüft |
 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Caussade, Januar–Juni 1737 (Anfang des Registers bis zur Seite vor Etiennes Taufe) | Kirchenbuch (katholisch) | 11 | 83 | vollständig gelesen, zweite Lesung offen |
 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | Saint-Sernin de Montevols, 1737 und Anfang 1738 | Kirchenbuch (katholisch) | 6 | 26 | vollständig gelesen, Kernstellen zweimal geprüft |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
@@ -271,6 +271,7 @@
 | 1736-09-23 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Antoine Massip, vom Pachthof des Arztes Palmié | [MS1735-25](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | 1736-12-23 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Françoise Castagné | [MS1735-26](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | 1736-12-31 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Françoise Castagné, acht Tage alt | [MS1735-27](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
+| um 1737 | Caussade | Taufe | Marguerite Bousquet (Schluss fehlt) | [C1737-27](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Marguerite Cassaignes | [C1737a-4](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | um 1737 | Caussade | Taufe | Antoinette Cavaillé | [C1737a-26](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-01-03 | Caussade | Taufe | Marie Grieumard | [C1737a-1](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -361,20 +362,38 @@
 | 1737-06-25 | Caussade | Heirat | Jacques Massieye und Marguerite Ouvrié | [C1737a-81](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-25 | Caussade | Heirat | Jean Andrieu und Françoise Daynés | [C1737a-82](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | 1737-06-27 | Caussade | Taufe | Jean Benech, genannt Vidalet | [C1737a-83](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| 1737-06-28 | Caussade | Begräbnis | Guillaume Massip | [C1737-1](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-06-30 | Caussade | Taufe | Jean Perry | [C1737-2](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-07-02 | Caussade | Begräbnis | Jacques Moysset (Kind) | [C1737-3](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-07-07 | Caussade | Taufe | Jeanne Linon | [C1737-4](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-07-07 | Caussade | Taufe | Jeanne Miquel | [C1737-5](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-07-10 | Caussade | Taufe | Etienne Cabos | [C1737-6](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
-| 1737-07-12 | Caussade | Taufe | Guillaume Henry Bernadou | [C1737-7](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| 1737-06-28 | Caussade | Begräbnis | Guillaume Massip | [C1737-1](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-06-30 | Caussade | Taufe | Jean Perry | [C1737-2](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-02 | Caussade | Begräbnis | Jacques Moysset (Kind) | [C1737-3](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-07 | Caussade | Taufe | Jeanne Linon | [C1737-4](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-07 | Caussade | Taufe | Jeanne Miquel | [C1737-5](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-10 | Caussade | Taufe | Etienne Cabos | [C1737-6](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-12 | Caussade | Taufe | Guillaume Henry Bernadou | [C1737-7](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-07-14 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Besio aus Gouzes | [MS1737-8](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| 1737-07-17 | Caussade | Heirat | Heirat, nur der Anfang (Namen auf der nächsten Seite) | [C1737-8](kirchenbuecher/caussade/1737-06_1737-07/lesefassung.md) |
+| 1737-07-17 | Caussade | Heirat | Hugues Périé und Marie Marciel | [C1737-8](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-17 | Caussade | Begräbnis | Jean Marciel, genannt Pierrounet, tot aufgefunden | [C1737-9](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-07-17 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jean Bec, 17 Jahre | [MS1737-9](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-07-20 | Caussade | Begräbnis | Marie Golse, ein Jahr | [C1737-10](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-28 | Caussade | Heirat | Antoine Lugan und Anne Barthe, nach öffentlichem Glaubensbekenntnis | [C1737-11](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-28 | Caussade | Heirat | Thomas Dubroy und Marie Barthe, nach öffentlichem Glaubensbekenntnis | [C1737-12](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-28 | Caussade | Taufe | Arnaud Lacoste | [C1737-13](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-07-30 | Caussade | Begräbnis | Pierre Ladoux, zweieinhalb Monate | [C1737-14](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-03 | Caussade | Taufe | Guillaumette Calvet | [C1737-15](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-03 | Caussade | Begräbnis | Anne Tymbal, Witwe Daynés | [C1737-17](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-04 | Caussade | Begräbnis | Marie Combarieu, zwei Jahre | [C1737-18](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-08-04 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Marguerite Soulié | [MS1737-10](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-05 | Caussade | Taufe | Marie Jeanne Delluc | [C1737-16](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-07 | Caussade | Taufe | Pierre Mourgués | [C1737-19](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-08-07 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Antoine Carbonnel, Kind des Paares von 1732 | [MS1737-11](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-08 | Caussade | Begräbnis | Anne Leris, neunzehn Jahre | [C1737-20](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-08-11 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Jeanne Marie Laval aus Réalville, „nach altem Brauch“ | [MS1737-12](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-12 | Caussade | Begräbnis | Namenloser Sohn Donnedieu | [C1737-21](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-14 | Caussade | Begräbnis | Pierre Cabos, 22 Monate, Sohn eines Webers | [C1737-22](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-15 | Caussade | Taufe | Marie Marguerite Landon | [C1737-23](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-08-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Guillaume Cagnac, genannt Manjarel | [MS1737-13](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| 1737-08-17 | Caussade | Taufe | Antoine Bovar, über das Taufbecken gehalten von Etiennes Paten Prunes | [C1737-24](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-18 | Caussade | Taufe | Jean Prunes, Bauernsohn aus Barrave | [C1737-25](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| 1737-08-18 | Caussade | Taufe | Etienne Cavallier | [C1737-26](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | 1737-09-11 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Teulières, Sohn eines Zieglers; Zeuge ist der Advokat Teulières | [MS1737-14](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-09-15 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Arnaud Dolet | [MS1737-15](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | 1737-09-15 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Pierre Lagarde, 60 Jahre, aus der Gegend von Lauzerte | [MS1737-16](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |

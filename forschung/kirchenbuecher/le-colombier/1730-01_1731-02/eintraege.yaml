@@ -12,15 +12,15 @@ seite:
   link: null
   status: "vollständig gelesen, beide Ausfertigungen Zeile für Zeile verglichen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 180"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 181"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 182"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 183"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 184"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 185"}
-    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 186"}
-    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 187"}
-    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 188"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 180", original: "i1687279-00180.jpg"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 181", original: "i1687279-00181.jpg"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 182", original: "i1687279-00182.jpg"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 183", original: "i1687279-00183.jpg"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 184", original: "i1687279-00184.jpg"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 185", original: "i1687279-00185.jpg"}
+    - {datei: seite-7.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 186", original: "i1687279-00186.jpg"}
+    - {datei: seite-8.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 187", original: "i1687279-00187.jpg"}
+    - {datei: seite-9.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687279, Bild 188", original: "i1687279-00188.jpg"}
   bemerkungen:
     - "Das Jahr 1730 liegt in zwei Ausfertigungen vor: die eine auf den Bildern 1, 2, 7 und 8, die andere auf den Bildern 3 bis 6. Jeder Eintrag steht deshalb zweimal da. Hier ist er einmal aufgenommen; beide Texte stehen untereinander, Abweichungen in den Anmerkungen."
     - "1730 ist vollständig: 9 Taufen, 9 Begräbnisse, 3 Trauungen. Bild 9 beginnt 1731 und reicht bis zum 27. Februar; die Fortsetzung folgt auf Bild 189 des Films."

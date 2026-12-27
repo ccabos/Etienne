@@ -90,18 +90,18 @@ Ein Cabos kommt in Le Colombier nicht vor. Für die Suche nach der Familie ist d
 
 ## 7. Berichtigung: zwei verschiedene Filme
 
-In früheren Hinweisen habe ich angenommen, Etiennes Taufe stehe im selben Ancestry-Film wie Saint-Sernin 1731–1736, also im Film i1687280. **Das war falsch.** Die neuen Bilder zeigen es: In diesem Film steht auf Bild 426 Saint-Sernin 1755. Etiennes Taufe steht in einem anderen Film auf dem gezählten Bild 419.
+In früheren Hinweisen habe ich angenommen, Etiennes Taufe stehe im selben Ancestry-Film wie Saint-Sernin 1731–1736, also im Film i1687280. **Das war falsch.** Die neuen Bilder zeigen es: In diesem Film steht auf Bild 426 Saint-Sernin 1755. Etiennes Taufe steht in einem anderen Film auf Bild 418.
 
 | Film | Inhalt nach den bisherigen Bildern |
 |---|---|
 | **i1687279** | Le Colombier: Bilder 180–187 = 1730, ab 188 = 1731 |
 | **i1687280** | Saint-Sernin: Bilder 300–319 = 1731–1736, 320 = Januar 1737, 324 = Januar 1738, 426 = Januar 1755 |
 | **i1687281** | Bilder 431–432: eine [Landpfarrei, Name noch unbekannt](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md), Juni bis Dezember 1730, Pfarrer Ganille. Auf Bild 430 dürfte der Kopf des Hefts mit dem Namen stehen |
-| **i1686357** | Der Film mit Etiennes Taufe ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)): Saint-Sernin 1787–1789 (Bilder 398–407), danach Caussade ab Januar 1737 (408–418) und Etiennes Taufe (419). Diese Nummern sind gezählt; in der Adresszeile können sie um eins kleiner sein |
+| **i1686357** | Der Film mit Etiennes Taufe ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)): Bilder 397–406 = Saint-Sernin 1787–1789, 407–417 = Caussade Januar bis Juni 1737, **418 = Etiennes Taufe**, 419–421 = bis 18. August 1737 ([Bericht 08](08_caussade-juli-august-1737.md)) |
 
-Die Nummer i1686357 hat sich am 27. Dezember 2026 aus dem Link zu Etiennes Buch ergeben. Die Vermutung, es könne i1687281 sein, ist damit widerlegt.
+Alle Nummern sind die aus der Adresszeile und aus dem Dateinamen beim Herunterladen. Der Betrachter von Ancestry zählt um eins höher: „Bild 398 von 500“ ist `00397`. Das heruntergeladene Bild `i1686357-00418.jpg` ist bytegleich mit dem Bild der Taufe Etiennes im Buch; der Film steht damit fest.
 
-Elf Bilder für ein halbes Jahr heißt: Die Bilder 420 bis 500 reichen ungefähr bis Anfang 1741, falls der Film bei Caussade bleibt. [Schluss] Ob danach der Film i1686358 weiterführt, ist offen.
+Die Bilder 422 bis 500 reichen ungefähr bis 1740 oder Anfang 1741, falls der Film bei Caussade bleibt. [Schluss] Ob danach der Film i1686358 weiterführt, ist offen.
 
 Im Film i1687280 braucht ein Jahr etwa sechs Bilder. Der **September 1761** mit der Verhaftung Rochettes müsste also ungefähr auf den Bildern 460 bis 470 stehen. [Schluss]
 

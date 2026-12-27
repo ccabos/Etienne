@@ -601,7 +601,8 @@ def lesefassung(db, s):
     if k.get("bemerkungen"):
         t.append("**Zur Seite**\n\n" + "\n".join(f"- {b}" for b in k["bemerkungen"]) + "\n")
     for i, b in enumerate(k.get("bilder") or [], 1):
-        t.append(f"![Seite {i}]({b['datei']})\n\n*Bild {i}: {b['datei']}, Herkunft: {b['herkunft']}*\n")
+        t.append(f"![Seite {i}]({b['datei']})\n\n*Bild {i}: {b['datei']}, Herkunft: {b['herkunft']}"
+                 + (f"; Originaldatei `{b['original']}`" if b.get("original") else "") + "*\n")
     t.append("*Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, "
              "`||` Seitenwechsel.*\n")
     for e in s["eintraege"]:

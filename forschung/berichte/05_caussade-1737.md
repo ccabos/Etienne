@@ -10,7 +10,7 @@ Stand: 27. Dezember 2026. Grundlage sind 21 neue Registerseiten: elf aus [Caussa
 2. **Dieser Advokat starb sehr wahrscheinlich als Protestant.** 1743 wurde in Caussade ein Advokat Jean Teuillères ohne kirchliche Ehren begraben.
 3. **Eine dritte Cabos, Marie, war mit dem Färber Hugues Bribes verheiratet.**
 4. **Ein älteres Geschwister Etiennes steht nicht auf diesen Seiten.** Die Taufen von Mitte 1729 bis Ende 1736 fehlen weiterhin.
-5. **Die Seiten schließen ohne Lücke an Etiennes Taufe an.** Caussade ist jetzt vom 3. Januar bis zum 17. Juli 1737 vollständig erfasst.
+5. **Die Seiten schließen ohne Lücke an Etiennes Taufe an.** Mit den Seiten aus [Bericht 08](08_caussade-juli-august-1737.md) ist Caussade jetzt vom 3. Januar bis zum 18. August 1737 vollständig erfasst.
 
 ## 2. Jeanne Cabos und der Advokat Teulières
 
@@ -70,7 +70,7 @@ Die Zahlen gelten für 196 Tage mit 56 Taufen, 21 Begräbnissen und 14 Hochzeite
 
 **Schreiben zeigt den Rang.** Bei 167 unterscheidbaren Personen ist vermerkt, ob sie unterschreiben. Etwa ein Drittel der Männer (37 von 115, zwei weitere mal ja, mal nein) und jede siebte Frau (8 von 52) können es. Alle Kaufleute unterschreiben, dazu zwei Sergeweber, aber kein Tagelöhner und kein einfacher Weber. Etiennes Vater und seine beiden Paten gehören zur schreibenden Minderheit.
 
-**Heiraten am Dienstag.** Zwölf der 14 Hochzeiten fallen auf einen Dienstag, vier davon auf den Faschingsdienstag, den 5. März. Kein vollständig erhaltener Eintrag enthält Auflagen wie bei Laurens und Marie 1729.
+**Heiraten am Dienstag.** Zwölf der 14 Hochzeiten fallen auf einen Dienstag, vier davon auf den Faschingsdienstag, den 5. März. Bis zum 17. Juli enthält kein Eintrag Auflagen wie bei Laurens und Marie 1729. Am 28. Juli folgen zwei Hochzeiten mit öffentlichem Schwur ([Bericht 08](08_caussade-juli-august-1737.md)).
 
 **Paare ohne kirchliche Trauung.** Drei Elternpaare heißen „fiancés“ statt „mariés“ (C1737a-11, 70 und 71); die Väter sind Bäcker, Tagelöhner und Weber. Vermutlich gab es nur einen Vertrag. Der Sohn der „demoiselle“ Louise Segui wird ohne Vater eingetragen (C1737a-46).
 
@@ -94,7 +94,7 @@ Eine königliche Erklärung vom 9. April 1736 verlangte zwei gleichwertige Regis
 Das passt zu diesem Film: Direkt vor Januar 1737 stehen Seiten aus Montevols von 1789, nicht Caussade 1736. [Schluss] Allgemein gilt es in dieser Gegend aber nicht: In Le Colombier gibt es schon 1730 zwei Ausfertigungen ([Bericht 07](07_saint-sernin-1737-1755_le-colombier.md)).
 
 - **Zurückblättern hilft in diesem Film also vermutlich nicht.** Die Jahre 1729 bis 1736 liegen in der Serie der Gemeinde, Signatur AD 82, ac037-gg9.
-- **Vorwärtsblättern lohnt sich dagegen.** Der Film hat 500 Bilder, Etiennes Taufe steht gezählt auf Bild 419. Bleibt er bei Caussade, reicht er bis etwa Anfang 1741. Dort können jüngere Geschwister stehen. Der Film hat die Nummer **i1686357** ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)). Es ist nicht der Film i1687280 mit Saint-Sernin 1731–1755.
+- **Vorwärtsblättern lohnt sich dagegen.** Der Film hat 500 Bilder, Etiennes Taufe steht auf Bild 418. Bleibt er bei Caussade, reicht er bis etwa 1740 oder Anfang 1741. Dort können jüngere Geschwister stehen. Der Film hat die Nummer **i1686357** ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)). Es ist nicht der Film i1687280 mit Saint-Sernin 1731–1755.
 
 Dieselbe Erklärung könnte auch erklären, warum tote Kinder in Caussade 1737 eingetragen werden, in Réalville 1730 aber nicht. [Hypothese]
 

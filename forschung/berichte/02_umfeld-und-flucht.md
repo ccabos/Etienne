@@ -1,6 +1,6 @@
 # Bericht 02: Umfeld, Rolle der Familie und die Flucht
 
-Stand: 27. Dezember 2026, siebte Fassung, ergänzt um Saint-Sernin de Montevols 1731–1736. Grundlage: 340 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md), die aus Saint-Sernin 1731–1736 [Bericht 06](06_saint-sernin-1731-1736.md).
+Stand: 27. Dezember 2026, siebte Fassung, ergänzt um Saint-Sernin de Montevols 1731–1736. Grundlage: 340 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md), die aus Saint-Sernin 1731–1736 [Bericht 06](06_saint-sernin-1731-1736.md). Neuer sind [Bericht 07](07_saint-sernin-1737-1755_le-colombier.md) und [Bericht 08](08_caussade-juli-august-1737.md); ihre Einträge sind in diesen Zahlen nicht enthalten.
 
 Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
@@ -101,6 +101,8 @@ Einschränkungen:
 **Der wichtigste Test ist inzwischen gemacht.** Von elf weiteren Paaren, die zwischen Februar 1730 und April 1731 in Réalville heirateten, trägt nur eines dieselben Auflagen: Pierre Anglas und **Marie de Cabos**. Alle übrigen haben eine gewöhnliche Formel, auch jene, die Prior Gisbert selbst schrieb. Es war dort also nicht die übliche Formel ([Bericht 04, Abschnitt 2](04_realville-1729-1731.md)).
 
 **Wie es Bauern erging, zeigt eine Hochzeit von 1732 in Saint-Sernin.** Jean Carbonnel und Catherine Bec heißen dort „Nouveaux Catholiques“. Sie mussten vor der Trauung öffentlich abschwören und dann beichten (MS1731-21). Bei Laurens und Marie fehlen beide Wörter. Ihr öffentliches Versprechen, katholisch zu leben und zu sterben, kommt dem aber nahe ([Bericht 06, Abschnitt 4](06_saint-sernin-1731-1736.md)). [Beleg für beide Einträge, der Vergleich ist ein Schluss]
+
+**In Caussade selbst gibt es das 1737 auch.** Am 28. Juli schwören drei Brautleute vor der versammelten Gemeinde fast wörtlich dasselbe Versprechen wie Laurens und Marie, dazu die Unterwerfung unter die Strafen für Rückfällige. Der Prokurator des Königs verlangt den Eintrag. Auch 1729 stand ein Vertreter des Königs dabei, Raymond Rochin. Vielleicht war er nicht nur Bekannter, sondern Amtsperson ([Bericht 08, Abschnitt 3](08_caussade-juli-august-1737.md)). [Hypothese]
 
 ### Drei Hochzeiten, drei Wege
 

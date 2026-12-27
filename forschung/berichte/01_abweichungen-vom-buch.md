@@ -59,7 +59,7 @@ Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Betrif
 | „effigié“ | „**pendu** en effigie“, also im Bildnis gehängt | zweite Fassung zitieren |
 | Etienne hatte mindestens zwei Brüder und eine Schwester | Ein Bruder starb am **11. Dezember 1769 im Hospital von Cap-Français**; ob es Pierre, der Verurteilte oder ein weiterer war, ist offen | im Stammbaum ergänzen |
 | J.-M. Palmié ist der Briefpartner von 1784–1786 | Jean-Michel Palmié starb im Februar 1771; geschrieben hat wohl sein Sohn **Antoine-Thomas** unter dem Firmennamen | Hinweis ergänzen |
-| Die Palmié waren eine Berliner Hugenottenfamilie | Sie stammten **aus Caussade** | ergänzen; das erklärt die Patenschaft von 1793 |
+| Die Palmié waren eine Berliner Hugenottenfamilie | Sie stammten **aus Caussade** | ergänzen; das könnte die Patenschaft von 1793 erklären |
 
 ## Einzelne Lesungen auf der Seite von Juli 1737
 

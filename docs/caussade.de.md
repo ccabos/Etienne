@@ -2,7 +2,7 @@
 
 Etienne Cabos wuchs in einer Stadt auf, die nach außen katholisch war und in der doch jeder wusste, wer es nicht war. Seine Familie gehörte zu den Kaufleuten. Deren Geschäfte reichten bis in die Karibik, nach Rotterdam und nach Berlin. Wer dieses Umfeld kennt, versteht besser, warum Etiennes Weg ausgerechnet über Stettin und Rotterdam nach Berlin führte.
 
-Dieses Kapitel beruht auf Kirchenbuchseiten aus Caussade und Réalville, auf Briefen und auf der Stadtgeschichte von Galabert und Boscus (1908). Wo etwas nur vermutet ist, steht es ausdrücklich da.
+Dieses Kapitel beruht auf Kirchenbuchseiten aus Caussade und den Nachbarorten Réalville und Saint-Sernin de Montevols, auf Briefen und auf der Stadtgeschichte von Galabert und Boscus (1908). Wo etwas nur vermutet ist, steht es ausdrücklich da.
 
 ---
 
@@ -16,11 +16,12 @@ Davon wurden einige reich. 1781 zählte man fünf oder sechs Familien, die der H
 
 ## Leben und Sterben im Kirchenbuch
 
-Bisher sind 31 Einträge aus fünf Registern zwischen 1729 und 1797 vollständig gelesen. Das ist eine kleine Stichprobe, aber sie zeigt den Alltag.
+Bisher sind 340 Einträge aus Caussade, Réalville und Saint-Sernin vollständig gelesen. Sie stammen aus den Jahren 1729 bis 1797, die meisten aus der Zeit von 1729 bis 1737. Für das halbe Jahr vor Etiennes Geburt liegt damit jede Taufe, Hochzeit und Beerdigung in Caussade vor.
 
-- **Schnell getauft:** Neun von zwölf Kindern kamen innerhalb von zwei Tagen zur Taufe. Ein Kind taufte die Hebamme Elizabeth Cayrou gleich zu Hause.
-- **Früh gestorben:** Unter 15 Verstorbenen sind acht Kinder, sieben davon höchstens drei Jahre alt.
-- **Schreiben als Grenze:** Von 25 Laien konnten 11 ihren Namen schreiben. Im Umkreis der Familie Cabos konnten es alle, bei denen es vermerkt ist, auch die Frauen.
+- **Schnell getauft:** In Caussade kamen 50 von 59 Kindern innerhalb von zwei Tagen zur Taufe, keines später als nach fünf. Ein Kind taufte die Hebamme Elizabeth Cayrou gleich zu Hause. Auf dem Land wartete man oft auf den Sonntag.
+- **Früh gestorben:** Von Januar bis Mitte Juli 1737 waren zehn der 21 Begrabenen in Caussade Kinder, neun davon höchstens zwei Jahre alt.
+- **Benannt nach den Paten:** Fast jedes Kind bekam den Vornamen seines Paten oder seiner Patin. So kam Etienne zu seinem Namen: Sein Pate hieß Etienne Prunes.
+- **Schreiben als Grenze:** Von 178 Menschen, bei denen es für Caussade vermerkt ist, konnten nur 49 sicher ihren Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
 
 ---
 
@@ -63,7 +64,11 @@ Die Sorbonne empfahl vier Auflagen für Brautleute "von verdächtigem Glauben". 
 | zum Besuch der Gottesdienste anhalten | eifrig bei den "Gottesdiensten" |
 | schwören lassen, katholisch zu leben und zu sterben | Versprechen, in der katholischen Religion "zu leben und zu sterben" |
 
-Dazu kam ein Sonderauftrag des Generalvikars. Mindestens einer der beiden galt der Kirche also wahrscheinlich als heimlicher Protestant. Sicher ist das nicht, denn das Versprechen verlangte man in Paris auch von Katholiken. Entscheidend wäre der Vergleich mit anderen Hochzeiten desselben Priesters.
+Dazu kam ein Sonderauftrag des Generalvikars.
+
+**War das vielleicht nur die übliche Formel?** Das Versprechen allein beweist nichts, denn man verlangte es in Paris auch von Katholiken. Alle vier Auflagen zusammen waren aber die Ausnahme: Von elf weiteren Paaren, die 1730 und 1731 in Réalville heirateten, bekam nur eines dieselben Auflagen. Die Braut hieß Marie de Cabos. Wie sie mit Laurens verwandt war, ist nicht bekannt. Die Kirche hielt also sehr wahrscheinlich mindestens einen Partner in beiden Paaren für einen heimlichen Protestanten.
+
+**Bei Bauern sprach man es offen aus.** Im September 1732 heirateten in Saint-Sernin Jean Carbonnel und Catherine Bec. Der Pfarrer nennt sie "Neukatholiken" und ließ sie vor der Trauung öffentlich ihrem Glauben abschwören. Bei Laurens und Marie steht dieses Wort nicht. Ihr Versprechen vor der ganzen Kirche kam dem aber nahe.
 
 ### Drei Hochzeiten, drei Wege
 
@@ -77,7 +82,29 @@ Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/
 
 ### Angesehen und gut vernetzt
 
-Laurens Cabos wird 1729 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren der Vertreter des königlichen Prokurators, ein Notar, ein Wundarzt und ein Kaufmann. Die Tochter heiratete den Sohn eines königlichen Notars. Die Cabos standen also nicht am Rand der Stadt, sondern gehörten zu ihrer gebildeten Schicht.
+Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren der Vertreter des königlichen Prokurators, ein Notar, ein Wundarzt und ein Kaufmann. Die Tochter heiratete den Sohn eines königlichen Notars. Die Cabos standen also nicht am Rand der Stadt, sondern gehörten zu ihrer gebildeten Schicht.
+
+**Die Tante und der Advokat.** Im Februar 1737, fünf Monate vor Etiennes Geburt, ließ der Advokat **Jean Teulières** mit seiner Frau **Jeanne Cabos** einen Sohn taufen. Sie war wahrscheinlich eine Schwester von Laurens. 1743 wurde in Caussade ein Advokat dieses Namens ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe Mann. Etienne war damals fünf oder sechs Jahre alt. Er wuchs also vermutlich mit dem Wissen auf, was die Weigerung kostete.
+
+### Ein Hof auf dem Land
+
+Die Familie lebte nicht nur vom Handel. Im Mai 1734 wurde ein Kind von Halbpächtern "des Sieur Cabos" getauft, eingetragen in **Saint-Sernin de Montevols**, einer kleinen Pfarrei bei Caussade. Halbpächter bewirtschafteten einen fremden Hof und teilten die Ernte mit dem Besitzer.
+
+![Taufe eines Pächterkindes 1734](images/paechter-sieur-cabos-1734.jpg)
+
+*"[...] Mariés Metayers du Sr Cabos": Jean Olieu und Jeanne Labro, Halbpächter des Sieur Cabos, lassen im Mai 1734 ihren Sohn Hugues taufen.*
+
+Der Vorname des Besitzers fehlt. Am ehesten war es Laurens, denn er trug denselben Titel und gab 1760 seinem Sohn Jean zwei bestellte Felder. Sicher ist es nicht. Die Pächterfamilie Olieu lebte von 1732 bis 1736 in der Pfarrei und hatte mindestens sechs Kinder.
+
+Wem die Höfe ringsum gehörten, zeigt dasselbe Kirchenbuch:
+
+| Besitzer in Saint-Sernin | Jahr | Was wir über ihn wissen |
+|--------------------------|------|-------------------------|
+| Palmié, 1736 als Arzt bezeichnet | 1731-1736 | 1736 war es Thomas Palmié; sein Bruder war Kaufmann in La Rochelle. Der Hof ist wahrscheinlich das Familiengut Campieu |
+| Teulières, Advokat | 1731, 1733 | sehr wahrscheinlich der Mann von Jeanne Cabos |
+| Familie Valada | 1731-1735 | ein Teil der Familie floh 1685 wegen des Glaubens |
+
+Der Name Palmié kehrt am Ende von Etiennes Leben wieder. Fast 60 Jahre später war in Berlin eine Palmié die Patin seines jüngsten Sohnes.
 
 ---
 
@@ -95,11 +122,13 @@ Nach 1685 flohen Leute aus Caussade nach Preußen und Holland. Die Verwandten zu
 
 ## September 1761: die Stadt in Waffen
 
-In der Nacht zum 14. September 1761 griff eine Streife vor den Toren von Caussade den Pastor **François Rochette** auf. Am 14. war Jahrmarkt, und Protestanten aus der ganzen Umgebung versuchten ihn zu befreien. Bei Réalville wurden fünf bis zehn Protestanten erschossen, viele flohen. Rochette und drei adlige Brüder starben im Februar 1762 in Toulouse, zwei weitere Männer kamen auf die Galeeren. Mehr dazu steht auf der Seite zum [Bulletin von 1907](dokumente/bulletin-1907.md).
+In der Nacht zum 14. September 1761 griff eine Streife vor den Toren von Caussade den Pastor **François Rochette** auf. Er kam aus Gouzes, einem Weiler der Pfarrei Saint-Sernin. Am 14. war Jahrmarkt, und Protestanten aus der ganzen Umgebung versuchten ihn zu befreien. Bei Réalville wurden fünf bis zehn Protestanten erschossen, viele flohen. Rochette und drei adlige Brüder starben im Februar 1762 in Toulouse, zwei weitere Männer kamen auf die Galeeren. Mehr dazu steht auf der Seite zum [Bulletin von 1907](dokumente/bulletin-1907.md).
 
 Die Fronten waren nicht so klar, wie man denkt. Die Bürgerwache von Caussade führte Boudet, der selbst Protestant war. Die Streife leitete ein **Delpech**, und unter den Ratsherren war der Wundarzt Etienne **Saint-Géniès**. Dieselben Familiennamen tragen die Taufpaten der Cabos-Kinder. Ob es Verwandte waren, ist nicht belegt.
 
-Der ausführlichste Bericht nennt keinen Cabos. Etienne war damals 24 Jahre alt.
+Auch zwei Geistliche machten mit: Der ehemalige und der amtierende Pfarrer von Saint-Sernin, beide mit Namen Gerlié, gossen Kugeln für die katholische Seite. Der ältere hatte wahrscheinlich 1734 das Kind der Cabos-Pächter eingetragen.
+
+Der ausführlichste Bericht nennt keinen Cabos. Dass die Familie in dieser Pfarrei einen Hof gehabt hatte, belegt nur die räumliche Nähe. Etienne war damals 24 Jahre alt.
 
 ---
 
@@ -137,8 +166,9 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1717 | 13 "Neubekehrte" aus dem Rat | |
 | 1728 | Pfarrer Feyt fragt die Sorbonne | |
 | 1729 | | Laurens heiratet Marie Rey |
-| 1737 | | Etienne wird geboren |
-| 1743 | Straße Paris-Toulouse eröffnet | |
+| 1734 | | Ein Sieur Cabos besitzt einen Pachthof in Saint-Sernin |
+| 1737 | | Jeanne Cabos und Jean Teulières lassen einen Sohn taufen; Etienne wird geboren |
+| 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
 | 1747 | | Pierre getauft, Pate auf Grenada |
 | 1760 | | Jean lässt sich protestantisch trauen |
 | 1761 | Pastor Rochette wird verhaftet | |
@@ -154,13 +184,13 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 
 ## Quellen und offene Fragen
 
-- **Kirchenbücher:** Réalville 1729 und 1771, Caussade 1737, 1747 und 1797
-- **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 182-187, 227-268 und 323 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
-- **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von J. Donat
-- **Catherine Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019 (Einwohnerzahl, Geldanlagen in Saint-Domingue)
+- **Kirchenbücher:** Caussade 1737, 1747 und 1797; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1736 und 1787-1789
+- **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-187, 227-268 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
+- **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
+- **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue)
 - **Bulletin archéologique**, 1907: siehe [eigene Seite](dokumente/bulletin-1907.md)
 
-Alle Abschriften, Übersetzungen und Belege liegen in der [Forschungssammlung auf GitHub](https://github.com/ccabos/etienne/tree/main/forschung).
+Vollständige Angaben stehen im [Quellenverzeichnis](quellen.md). Alle Abschriften, Übersetzungen und Belege liegen in der [Forschungssammlung auf GitHub](https://github.com/ccabos/etienne/tree/main/forschung).
 
 ---
 

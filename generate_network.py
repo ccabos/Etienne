@@ -28,26 +28,32 @@ HAIR = "#d9cdb4"
 CABOS = "#a32424"   # the Cabos family
 TRADE = "#c07a1a"   # trade and letters
 
-W, H = 1280, 1330
+W, H = 1280, 1470
 NAME, SMALL = 21, 16.5
 LINE = 20           # line height of the small text
 
 X_CARIB, X_SPINE, X_LIFE, X_PALMIE = 95, 520, 930, 1252
 X_LEFT, X_RIGHT = X_SPINE - 24, X_SPINE + 24   # text edges beside the family line
-Y = {1686: 178, 1729: 262, 1737: 392, 1747: 500, 1760: 606, 1766: 776,
-     1769: 866, 1771: 966, 1780: 1072, 1793: 1184}
+Y = {1686: 178, 1729: 262, 1734: 412, 1737: 532, 1747: 640, 1760: 746, 1766: 916,
+     1769: 1006, 1771: 1106, 1780: 1212, 1793: 1324}
 
 T = {
     "de": {
         "file": "netzwerk-caussade.png",
         "title": "Von der Karibik bis Berlin: das Netz der Familie Cabos",
         "cols": ["Karibik", "Caussade und Réalville", "Holland und Preußen"],
-        "years": {1686: "1686", 1729: "1729", 1737: "1737", 1747: "1747", 1760: "1760", 1766: "1766",
+        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1747: "1747", 1760: "1760", 1766: "1766",
                   1769: "1769", 1771: "1771/72", 1780: "1780", 1793: "1793"},
         "parents": ["Kaufmann, 1771 „bourgeois“; sie aus Réalville"],
         "wit_head": "Trauzeugen",
         "wit": ["Raymond Rochin, Vertreter", "des königlichen Prokurators", "Joseph Laëns, Wundarzt",
                 "Pierre Alauzet, Notar", "Pierre Soulié, Kaufmann"],
+        "sister": "wohl seine Schwester",
+        "advocate": ["1737 Taufe des Sohnes Pierre. Er ist", "Advokat; wohl 1743 ohne kirchliche",
+                     "Ehren begraben"],
+        "farm": ["Pachthof in Saint-Sernin", "gehört 1734 einem „Sieur Cabos“,", "am ehesten Laurens"],
+        "parish": "dieselbe Pfarrei", "related": "verwandt",
+        "doctor": ["Thomas Palmié", "Arzt in Caussade; sein Hof", "ist wohl das Gut Campieu"],
         "elder": ["älterer Bruder", "vor 1737 geboren;", "in Caussade im Bildnis", "gehängt, Jahr unbekannt"],
         "etienne": ["Etienne Cabos", "getauft am 10. Juli"],
         "god": ["Paten", "Etienne Prunes, Wundarzt", "Claire Saint-Geniès"],
@@ -71,20 +77,26 @@ T = {
         "pal2": ["Jean-Michel Palmié", "Neffe, ab etwa 1730 in Berlin;", "Weinhändler, † 1771"],
         "pal3": ["Antoine-Thomas Palmié", "sein Sohn, † 1811"],
         "legend": ["Familie Cabos", "Verwandtschaft und Heirat", "Patenschaft, Trauzeugen",
-                   "Handel und Briefe", "gestrichelt: vermutet, nicht belegt"],
-        "source": ["Quellen: Kirchenbücher Caussade 1737 und 1747, Réalville 1729 und 1771; Auszug Heirat 1760; Taufe Berlin 1793;",
-                   "Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Dezember 2026."],
+                   "Handel, Briefe, Landbesitz", "gestrichelt: vermutet, nicht belegt"],
+        "source": ["Quellen: Kirchenbücher Caussade 1737 und 1747, Réalville 1729 und 1771, Saint-Sernin de Montevols 1734 und 1736;",
+                   "Auszug Heirat 1760; Taufe Berlin 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Dezember 2026."],
     },
     "en": {
         "file": "netzwerk-caussade-en.png",
         "title": "From the Caribbean to Berlin: the network of the Cabos family",
         "cols": ["Caribbean", "Caussade and Réalville", "Holland and Prussia"],
-        "years": {1686: "1686", 1729: "1729", 1737: "1737", 1747: "1747", 1760: "1760", 1766: "1766",
+        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1747: "1747", 1760: "1760", 1766: "1766",
                   1769: "1769", 1771: "1771/72", 1780: "1780", 1793: "1793"},
         "parents": ["merchant, “bourgeois” by 1771; she from Réalville"],
         "wit_head": "Marriage witnesses",
         "wit": ["Raymond Rochin, deputy of", "the royal prosecutor", "Joseph Laëns, surgeon",
                 "Pierre Alauzet, notary", "Pierre Soulié, merchant"],
+        "sister": "probably his sister",
+        "advocate": ["son Pierre baptised in 1737; he is", "a lawyer, probably buried without",
+                     "church honours in 1743"],
+        "farm": ["Farm in Saint-Sernin", "owned in 1734 by a “Sieur Cabos”,", "most likely Laurens"],
+        "parish": "same parish", "related": "related",
+        "doctor": ["Thomas Palmié", "doctor in Caussade; his farm", "is probably the Campieu estate"],
         "elder": ["elder brother", "born before 1737;", "hanged in effigy in", "Caussade, year unknown"],
         "etienne": ["Etienne Cabos", "baptised on 10 July"],
         "god": ["Godparents", "Etienne Prunes, surgeon", "Claire Saint-Geniès"],
@@ -108,9 +120,9 @@ T = {
         "pal2": ["Jean-Michel Palmié", "nephew, in Berlin from about 1730;", "wine merchant, † 1771"],
         "pal3": ["Antoine-Thomas Palmié", "his son, † 1811"],
         "legend": ["Cabos family", "kinship and marriage", "godparents, witnesses",
-                   "trade and letters", "dashed: conjecture, not documented"],
-        "source": ["Sources: parish registers Caussade 1737 and 1747, Réalville 1729 and 1771; extract of the 1760 marriage; Berlin baptism 1793;",
-                   "Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of December 2026."],
+                   "trade, letters, land", "dashed: conjecture, not documented"],
+        "source": ["Sources: parish registers Caussade 1737 and 1747, Réalville 1729 and 1771, Saint-Sernin de Montevols 1734 and 1736;",
+                   "extract of the 1760 marriage; Berlin baptism 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of December 2026."],
     },
 }
 
@@ -188,6 +200,21 @@ def build(lang):
     c.text(x, Y[1729] - 2, t["wit_head"], italic=True)
     for i, row in enumerate(t["wit"], 1):
         c.text(x + (14 if i == 2 else 0), Y[1729] - 2 + i * LINE, row)
+
+    # 1734 Laurens' probable sister and her husband, the farm and its neighbour
+    a, b = "Jeanne Cabos", "Jean Teulières"
+    x = X_LEFT - max(width(a, NAME) + 40 + width(b, NAME), *(width(row, SMALL) for row in t["advocate"]))
+    c.couple(x, Y[1734], a, b, t["advocate"])
+    c.link(f"M{x0 - 10:.0f} {mid(1729)}H{x + 40:.0f}V{Y[1734] - 24}", CABOS, 2, "5 4", halo=False)
+    c.text(x + 52, (Y[1729] + Y[1734]) / 2, t["sister"], italic=True)
+    c.link(f"M{X_SPINE + 2} {mid(1734)}H{X_RIGHT - 4}", CABOS, 2, "5 4", halo=False)
+    _, farm_r = c.person(X_RIGHT, Y[1734], t["farm"])
+    x = 868
+    c.link(f"M{farm_r + 10:.0f} {mid(1734)}H{x - 10}", TRADE, 2.4)
+    c.text((farm_r + x) / 2, Y[1734] - 17, t["parish"], anchor="middle", italic=True)
+    _, doc_r = c.person(x, Y[1734], t["doctor"])
+    c.link(f"M{doc_r + 10:.0f} {mid(1734)}H{X_PALMIE - 2}", SOFT, 1.5, DASH, halo=False)
+    c.text((doc_r + X_PALMIE) / 2, Y[1734] - 17, t["related"], anchor="middle", italic=True)
 
     # 1737 elder brother, Etienne, godparents
     branch = lambda year, x, **k: c.link(f"M{X_SPINE} {mid(year)}H{x}", CABOS, FAM, halo=False, **k)

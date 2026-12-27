@@ -14,6 +14,17 @@
 | Church register Saint-Jean de Réalville | Marriage record Anne Cabos and Pierre Lacombe (parents recorded as "feus"/deceased) | October 2, 1771 |
 | Civil register Commune de Caussade | Death record Jeanne Fournier, widow of Jean Cabos (30 Frimaire An VI) | December 20, 1797 |
 
+**Parish registers for the surroundings.** These pages were transcribed and translated in full. The figures and the network in the chapters [Caussade in the 18th Century](caussade.md) and [The Network](netzwerk.md) come from them.
+
+| Source | What it contains | Period |
+|--------|------------------|--------|
+| Parish register Réalville | Weddings and baptisms after the parents' marriage, for comparison | July 1729 to June 1731 |
+| Parish register Caussade | All entries up to Etienne's baptism, among them Jeanne Cabos and Jean Teulières | January to July 1737 |
+| Parish register Saint-Sernin de Montevols | The farm of the "Sieur Cabos" (1734), the farm of the doctor Palmié (1736) | 1731 to 1736 |
+| Parish register Saint-Sernin de Montevols | The parish shortly before and at the start of the Revolution | September 1787 to December 1789 |
+
+*The originals are held by the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). The images of these four registers come from the Ancestry collection listed in German as "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (no. 62342). The volume with Etienne's baptism probably has the shelfmark AD 82, ac037-gg9. For most of the other volumes the shelfmark has not been established yet.*
+
 ### Prussia (Stettin)
 
 | Source | Description | Date |
@@ -65,6 +76,17 @@
 |--------|-------------|------|
 | Kirchenbuch Groß Jehser | Death record Anne Elisabeth Pohle, née Cabos | December 21, 1866 |
 
+### Sources Without a Complete Reference
+
+These sources are used in the book, but their origin or location has not been recorded yet:
+
+| Source | Where in the book | What is missing |
+|--------|-------------------|-----------------|
+| Letter of Pastor Täge of Anklam about the birth of the son Etienne in 1783 | [Baptisms in Rotterdam](dokumente/taufen-rotterdam.md) | date and location |
+| Image for Infantry Regiment No. 8 | [Military register](dokumente/militaerregister.md) | origin of the image |
+| Map of Berlin around 1810 | [Death certificate 1808](dokumente/sterbeurkunde-1808.md) | title and origin |
+| Base map "Das Heilige Römische Reich 1789" | [Historical maps](dokumente/karte-1777.md) | author and origin |
+
 ---
 
 ## Secondary Literature and Online Sources
@@ -74,13 +96,15 @@
 | Source | Description | Year |
 |--------|-------------|------|
 | [Bulletin archéologique et historique de la Société archéologique de Tarn-et-Garonne, Tome 35](dokumente/bulletin-1907.md) | French report on the Huguenot colony in Berlin, contains correspondence of the Palmié and Humbert families. **Mentions Etienne Cabos by name.** Publisher: Société archéologique de Tarn-et-Garonne, Montauban. [Online at Gallica (BnF)](https://gallica.bnf.fr/ark:/12148/bpt6k5663511j) | 1907 |
-| Nickol, Thomas: "The Availability of Dental Care in Halle: A Local Study" | Study on dental care in Halle around 1800, analyzing the advertisements of Cabos in the Wöchentliche Hallische Anzeigen. In: *Dental Practice in Europe at the End of the Eighteenth Century* | - |
+| Nickol, Thomas: "The Availability of Dental Care in Halle: A Local Study" | Study on dental care in Halle around 1800, analyzing the advertisements of Cabos in the Wöchentliche Hallische Anzeigen. In: Christine Hillam (ed.), *Dental Practice in Europe at the End of the 18th Century* (Clio Medica series), Rodopi, Amsterdam/New York. Used in the chapter [Dentist in Halle](dokumente/zahnarzt-halle.md) | 2003 |
 
 ### Huguenot History
 
 - **Wikipedia: "Hugenotten"** - History of the French Protestants and their persecution
 - **Deuframat.de** - "Zur Geschichte der Hugenotten in Frankreich und deren Flucht ins Alte Reich"
 - **Musée Protestant** - "The Huguenot Refuge" and "Die hugenottische Fluchtbewegung"
+- **Musée Protestant** - [The Rochette Affair (in French)](https://museeprotestant.org/notice/laffaire-rochette/)
+- **Wikipedia (fr):** [François Rochette](https://fr.wikipedia.org/wiki/François_Rochette)
 - **Statista** - "Geflüchtete Hugenotten aus Frankreich nach Aufnahmeländern 1680-1715"
 
 ### Military History
@@ -90,13 +114,25 @@
 - **Wikipedia: "Liste der Infanterieregimenter der altpreußischen Armee"**
 - **Kulturstiftung** - "Frieden von Teschen" - End of the War of the Bavarian Succession
 
+### Rotterdam and the Netherlands
+
+Used for the value of the guilder and the political situation in the chapter [Maintenance Contract 1792](dokumente/unterhaltsvertrag-1792.md):
+
+- **Lens on Leeuwenhoek:** [What was a guilder worth?](https://lensonleeuwenhoek.net/content/what-was-guilder-worth)
+- **Essential Vermeer:** [Historical Value of the Guilder](https://www.essentialvermeer.com/references/vermeer-economy.html) and [Food in Seventeenth-Century Netherlands](https://www.essentialvermeer.com/dutch-painters/netherlands/food-in-the-netherlands.html)
+- **Wikipedia (en):** [Batavian Revolution](https://en.wikipedia.org/wiki/Batavian_revolution) and [Batavian Republic](https://en.wikipedia.org/wiki/Batavian_Republic)
+
 ### Local History
 
 - **Wikipedia (en): "Caussade"** - History of the town
 - **Firmin Galabert, Louis Boscus:** *La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons*, Montauban 1908 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Main source of the chapter [Caussade in the 18th Century](caussade.md)
-- **Catherine Lenglet:** *À Caussade, la résurgence des antagonismes*, 2019
-- **J. Donat (ed.):** Enquiry of the priest Feyt of Caussade to the Sorbonne about marriages of Protestants, 1728
+- **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*. In: Bulletin de la Société des amis du vieux Saint-Antonin, 2019, pp. 45-52 ([PDF](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf))
+- **Jean Donat (ed.):** *Consultation en Sorbonne sur la question des mariages de protestants*, pp. 131-136 ([PDF](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf); journal and year are not stated there, published after 1923). Contains the enquiry of the priest Feyt of Caussade of 1728, from the original in the Archives de Saint-Antonin, GG 28
 - **[Research collection for this book](https://github.com/ccabos/etienne/tree/main/forschung)** - full transcriptions and translations of the parish register pages, database of persons and reports (in German)
+
+### Images
+
+- **Caussade around 1840** (start page): watercolor by Dumège, Archives départementales de Tarn-et-Garonne. Photograph: Catherine Lenglet, printed in her 2019 article listed above, p. 46
 
 ### Maps
 
@@ -131,7 +167,7 @@ These databases demonstrably or very probably contain material on the Cabos fami
 |------|-------|--------------|
 | 1685 | Edict of Fontainebleau | Revocation of the Edict of Nantes by Louis XIV, abolition of religious freedom for Protestants |
 | 1685 | Edict of Potsdam | Reception of the Huguenots by Elector Friedrich Wilhelm of Brandenburg |
-| 1778-1779 | War of the Bavarian Succession | "Potato War" - Etienne Cabos participated as a soldier |
+| 1778-1779 | War of the Bavarian Succession | "Potato War" - Etienne Cabos probably took part as a soldier |
 | 1779 | Peace of Teschen | End of the War of the Bavarian Succession |
 | 1787 | Edict of Versailles | Restoration of legal status for Protestants in France |
 | 1789 | French Revolution | Beginning of a new era in Europe |

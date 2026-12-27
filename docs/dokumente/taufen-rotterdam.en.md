@@ -77,7 +77,9 @@ The baptism took place on April 26, 1783 in Rotterdam - the child was given his 
 
 On September 12, 1785, their daughter **Elisabeth** was born and baptized on September 25. She was the last child born in Rotterdam.
 
-Elisabeth survived as one of the few children and later married (1807) the municipal surgeon August Friedrich Ferdinand Pohle in Charlottenburg.
+Elisabeth survived childhood and on **August 16, 1807** married the municipal surgeon **August Friedrich Ferdinand Pohle** in Charlottenburg. She died on **December 21, 1866** in Groß Jehser (Brandenburg) and was buried on December 24, 1866.
+
+[→ Marriage of Elisabeth 1807](hochzeit-elisabeth-1807.md)
 
 ---
 

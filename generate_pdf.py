@@ -475,8 +475,11 @@ class BookPDF(FPDF):
             if not segment.strip():
                 continue
 
-            # Split by blockquote markers for custom rendering
-            bq_parts = re.split(r'(<!--BQ_START-->.*?<!--BQ_END-->)', segment, flags=re.DOTALL)
+            # Split by blockquote markers for custom rendering, and by tables:
+            # fpdf2 cells inherit the font of the text before them (bold, italic),
+            # so each table has to start with a fresh font
+            bq_parts = re.split(r'(<!--BQ_START-->.*?<!--BQ_END-->|<table>.*?</table>)',
+                                segment, flags=re.DOTALL)
 
             for part in bq_parts:
                 if part.startswith('<!--BQ_START-->'):

@@ -39,7 +39,7 @@ The presence of high-ranking witnesses at the ceremony demonstrates the social s
 
 ### Historical Context
 
-The many conditions are striking: instruction, a certificate of confession, a promise to hold to the Catholic religion and a special commission from the vicar general. This is how the church treated couples it believed to be secret Protestants. More on this in the chapter [Caussade in the 18th Century](../caussade.md).
+The many conditions are striking: instruction, a certificate of confession, a promise to hold to the Catholic religion and a special commission from the vicar general. This is how the church treated couples it believed to be secret Protestants. It was not the usual practice in Réalville: of eleven other couples from 1730 and 1731, only one was given the same conditions. More on this in the chapter [Caussade in the 18th Century](../caussade.md).
 
 Only with the **Edict of Versailles** (1787) - almost 60 years later - did Protestants in France regain legal status.
 

@@ -36,7 +36,7 @@ In diese turbulente Zeit hinein wurde am **9. Juli 1737** in der kleinen Stadt *
 
 Caussade, eine malerische Stadt im weißen Quercy, war seit 1560 ein protestantisches Zentrum gewesen - einst in der Umlaufbahn von Montauban, der Hauptstadt der südwestlichen Reformierten. Obwohl die Stadt sich 1621 den Truppen Ludwigs XIII. ergeben hatte, hielt sich hier ein stiller protestantischer Widerstand bis ins 18. Jahrhundert.
 
-Etiennes Vater, **Laurens Cabos**, war Kaufmann und hatte am 14. Juli 1729 **Marie Rey** aus dem nahen Réalville geheiratet. Die Hochzeit fand in ihrem Heimatort in der katholischen Kirche statt - wie es das Gesetz verlangte. Das Paar musste aber einen Beichtzettel des Jesuitenpaters Maisonneuve vorlegen und versprechen, katholisch zu leben und zu sterben. Das deutet auf die komplizierte religiöse Situation der Familie hin. Die Anwesenheit hochrangiger Zeugen, darunter Raymond Rochin, Vertreter des königlichen Prokurators, und Joseph Laëns, ein Wundarzt, zeigt, dass die Familie Cabos zum angesehenen Bürgertum gehörte.
+Etiennes Vater, **Laurens Cabos**, war Kaufmann und hatte am 14. Juli 1729 **Marie Rey** aus dem nahen Réalville geheiratet. Die Hochzeit fand in ihrem Heimatort in der katholischen Kirche statt - wie es das Gesetz verlangte. Das Paar musste aber einen Beichtzettel des Jesuitenpaters Maisonneuve vorlegen und versprechen, katholisch zu leben und zu sterben. Das deutet auf die komplizierte religiöse Situation der Familie hin. Die Anwesenheit hochrangiger Zeugen, darunter Raymond Rochin, Vertreter des königlichen Prokurators, und Joseph Laëns, ein Wundarzt, zeigt, dass die Familie Cabos zum angesehenen Bürgertum gehörte. Wahrscheinlich besaß Laurens auch Land: 1734 gehörte einem "Sieur Cabos" ein Pachthof in der Nachbarpfarrei Saint-Sernin.
 
 Am Tag nach seiner Geburt, dem 10. Juli 1737, wurde der kleine Etienne getauft. Sein Pate war Etienne Prunes, ein Meisterchirurg, seine Patin Claire Saint-Geniès - beides Namen, die auf das gebildete Bürgertum der Region hindeuten.
 
@@ -164,7 +164,7 @@ Das [Kirchenbuch zum Kriegsende 1779](dokumente/kriegsende-1779.md) dokumentiert
 
 ## Aufbruch nach Rotterdam
 
-Nach dem Krieg veränderte sich Etiennes Leben grundlegend. 1779 oder 1780 wurde eine weitere Tochter, **Marie Christine**, geboren. Doch irgendetwas trieb die Familie fort aus Stettin - vielleicht der Wunsch nach wirtschaftlichem Aufstieg, vielleicht familiäre Verbindungen.
+Noch vor dem Friedensschluss, etwa im März 1779, wurde eine weitere Tochter, **Marie Christine**, geboren. Nach dem Krieg veränderte sich Etiennes Leben grundlegend. Irgendetwas trieb die Familie fort aus Stettin - vielleicht der Wunsch nach wirtschaftlichem Aufstieg, vielleicht familiäre Verbindungen.
 
 Am **10. April 1780** stellte die französische reformierte Kirche in Isenburg (Ysembourg) einen Pass für Etienne Cabos aus, der ihm die Reise nach Holland ermöglichte. Das Dokument ist ein faszinierendes Zeugnis:
 

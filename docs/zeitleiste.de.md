@@ -135,6 +135,13 @@ Rochette + 3 Grenier-Brüder hingerichtet.<br>
 </div>
 
 <div class="timeline-item left" style="margin-top: 3px;">
+<div class="timeline-year">1769</div>
+<div class="timeline-event">✝️ Tod eines Bruders</div>
+<div class="timeline-location">11. Dezember - Cap-Français, Karibik</div>
+Der Vorname fehlt in der Quelle.
+</div>
+
+<div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1771</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-anne-1771/">Hochzeit Anne Cabos</a></div>
 <div class="timeline-location">2. Oktober - Réalville bei Caussade</div>
@@ -189,14 +196,14 @@ Erstes Kind geboren
 <div class="timeline-year">1778-1779</div>
 <div class="timeline-event">⚔️ Kartoffelkrieg</div>
 <div class="timeline-location">Böhmen</div>
-Teilnahme am Bayerischen Erbfolgekrieg.<br>
+Vermutlich Teilnahme am Bayerischen Erbfolgekrieg.<br>
 Frieden von Teschen (13. Mai 1779)
 </div>
 
 <div class="timeline-item right" style="margin-top: 3px;">
-<div class="timeline-year">1779/80</div>
+<div class="timeline-year">1779</div>
 <div class="timeline-event">👶 Marie Christine</div>
-<div class="timeline-location">Stettin</div>
+<div class="timeline-location">um März - Stettin</div>
 </div>
 
 <div class="timeline-section" style="margin-top: 20px;">🇳🇱 NIEDERLANDE - ROTTERDAM (1780-1792)</div>
@@ -324,12 +331,14 @@ Begräbnis am 24. Dezember 1866
 | 1747 | 10 | Bruder Pierre geboren | Caussade |
 | 1760 | 23 | Bruder Jean heiratet Jeanne Fournier | Caussade |
 | 1761-62 | 24-25 | Affäre Rochette - Hinrichtungen | Caussade/Toulouse |
+| 1769 | 32 | Ein Bruder stirbt in der Karibik | Cap-Français |
 | 1771 | 34 | Schwester Anne heiratet Pierre Lacombe; Vater Laurens und wohl auch Mutter Marie bereits verstorben | Réalville bei Caussade |
 | 1772 | 35 | Hochzeit mit Maria Justine Siercken | Stettin, Preußen |
 | 1772-1777 | 35-40 | Vier Kinder geboren | Stettin |
 | 1778-1779 | 41-42 | Kartoffelkrieg | Böhmen |
+| um März 1779 | 41 | Tochter Marie Christine geboren | Stettin |
 | 1780 | 43 | Umzug nach Rotterdam, Bürgerrecht | Rotterdam, Niederlande |
-| 1780-1785 | 43-48 | Vier weitere Kinder geboren | Rotterdam |
+| 1780-1785 | 43-48 | Drei weitere Kinder geboren | Rotterdam |
 | 1782, 1784 | 45, 47 | Tod von Justine und Marie Christine | Rotterdam |
 | 1792 | 55 | Politische Krise - Flucht nach Berlin | Rotterdam → Berlin |
 | 1793 | 56 | Letztes Kind Charles Emmanuel | Berlin |

@@ -37,7 +37,7 @@ Stephan Cabos served in the company of **Major Alexander Wilhelm von Arnim**. Th
 
 In the summer of 1778, Frederick the Great mobilized his troops against Austria. After the extinction of the Bavarian Wittelsbach line, Emperor Joseph II had claimed Lower Bavaria and the Upper Palatinate.
 
-On **July 5, 1778**, 80,000 Prussian and Saxon soldiers marched into Bohemia - among them Stephan Cabos with Infantry Regiment No. 8.
+On **July 5, 1778**, 80,000 Prussian and Saxon soldiers marched into Bohemia - presumably among them Stephan Cabos with Infantry Regiment No. 8.
 
 The campaign developed into a peculiar non-war:
 

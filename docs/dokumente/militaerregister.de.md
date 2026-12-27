@@ -37,7 +37,7 @@ Stephan Cabos diente in der Kompanie des **Majors Alexander Wilhelm von Arnim**.
 
 Im Sommer 1778 mobilisierte Friedrich der Große seine Truppen gegen Österreich. Nach dem Aussterben der bayerischen Wittelsbacher-Linie hatte Kaiser Joseph II. Anspruch auf Niederbayern und die Oberpfalz erhoben.
 
-Am **5. Juli 1778** marschierten 80.000 preußische und sächsische Soldaten in Böhmen ein - unter ihnen Stephan Cabos mit dem Infanterieregiment Nr. 8.
+Am **5. Juli 1778** marschierten 80.000 preußische und sächsische Soldaten in Böhmen ein - unter ihnen vermutlich Stephan Cabos mit dem Infanterieregiment Nr. 8.
 
 Der Feldzug entwickelte sich zu einem eigenartigen Nicht-Krieg:
 

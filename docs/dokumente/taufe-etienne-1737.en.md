@@ -52,6 +52,9 @@ This entry is the **birth document** of Etienne Cabos and establishes:
 - His family's bourgeois status
 - Connections to medical professional circles (godfather was a surgeon)
 
+!!! info "Full register page"
+    All entries on this register page are explained on the [detail page about the church register](kirchenregister-caussade-juli-1737.md).
+
 ---
 
 [← Back to Overview](index.md)

@@ -41,6 +41,7 @@ Etienne's return from military service in 1779 marks an important turning point:
 
 - **1777**: Birth of daughter Henriette (before the war)
 - **1778-1779**: Likely participation in the Potato War
+- **around March 1779**: Birth of daughter Marie Christine (shortly before the peace)
 - **1780**: Birth of daughter Justine (after the war)
 - **1780**: Travel passport for the journey to Rotterdam
 

@@ -94,6 +94,8 @@ Nevertheless, this source is valuable because it:
 
     The article also reveals more about the correspondents: **J.-M. Palmié** was a wine merchant in Berlin; his uncle **Antoine Palmié** was among the first refugees in the city and had founded a pharmacy there. **Thomas Thuet** - of that Thuet family which appears in 1760 as relatives of the bride at the [marriage contract of Etienne's brother Jean](hochzeit-jean-1760.md) in Caussade - was Palmié's **cousin** and asked by letter in 1784 whether his brother Jean Thuet should open a pharmacy in Germany. The correspondence thus demonstrably connected Berlin with the closest circle of the Cabos family in Caussade.
 
+    **Addendum 2026:** According to Galabert and Boscus (1908), Jean-Michel Palmié had already died in February 1771. So the letters of 1784 to 1786 were probably written by his son **Antoine-Thomas** under the old name of the firm.
+
 ---
 
 ## Historical Context: The Rochette Affair (1761-1762)

@@ -27,7 +27,7 @@ Das [Bulletin von 1907](bulletin-1907.md) berichtet, Etiennes **älterer Bruder*
 - **Urteilsregister des Parlement de Toulouse (Série B)** - hier stünde das eigentliche Contumaz-Urteil samt Vollstreckung "en effigie". Diese Register sind größtenteils **noch nicht digitalisiert** und im Lesesaal in Toulouse einzusehen.
 - **[Sacs à procès des Parlement de Toulouse](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110)** (Prozessakten-Findbuch, online): Namenssuche im Feld *"parties"* nach **Cabos** (auch Varianten *Cabosse, Cabau, Cabot*), Feld *"lieux des faits"* = **Caussade**, Zeitraum **1758-1765**. Als Open Data auch direkt filterbar unter [data.haute-garonne.fr](https://data.haute-garonne.fr/explore/dataset/sacs-a-proces-du-parlement-de-toulouse-lot-02/table/). *Achtung:* Nur ~14.000-15.000 Fälle sind bislang erschlossen, die Datenbank ist unvollständig.
 - **Desertionslisten der französischen Armee** (für Hypothese B): [Service historique de la Défense, Vincennes](https://www.servicehistorique.sga.defense.gouv.fr/) - ein Deserteur "Etienne Cabos", geboren ~1737 in Caussade, wäre dort mit Regiment und Datum fassbar.
-- **Kirchenbücher Caussade vor 1737** (für Hypothese A): Findet sich ein weiterer Sohn von Laurens und Marie (geb. ~1730-1736)? [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
+- **Taufen in Caussade von Mitte 1729 bis 1736** (für Hypothese A): Findet sich ein weiterer Sohn von Laurens und Marie? Bereits gelesen sind Réalville von Juli 1729 bis Juni 1731, Caussade von Januar bis Juli 1737 und Saint-Sernin von 1731 bis 1736; dort steht keiner. Das gesuchte Register hat vermutlich die Signatur AD 82, ac037-gg9. [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 
 ---
 
@@ -57,6 +57,9 @@ Der [Sterbeeintrag der Mutter (1810)](sterbeurkunde-justine-1810.md) nennt einen
 
 ## 4. Die Generation der Eltern und Geschwister in Caussade
 
+- **Tod in Cap-Français am 11. Dezember 1769**: Kirchenbücher von Saint-Domingue im französischen Überseearchiv (Archives nationales d'outre-mer, Aix-en-Provence). Der Eintrag könnte den Vornamen des Bruders nennen.
+- **Heirat von Jeanne Cabos und dem Advokaten Jean Teulières** (vor Februar 1737): Ein Ehevertrag würde ihre Eltern nennen, also wahrscheinlich auch die von Laurens.
+- **Der Pachthof des "Sieur Cabos" in Saint-Sernin de Montevols** (1734): Steuerkataster (*compoix*) und Notarakten könnten Vornamen und Lage nennen.
 - **Taufeintrag der Schwester [Anne](hochzeit-anne-1771.md)** (~1742) und ein möglicher **weiterer Bruder** vor 1737: Kirchenbücher Caussade, [AD Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 - **Begräbnis des Vaters Laurens Cabos** (gestorben [zwischen 1760 und 1771](hochzeit-anne-1771.md)): ebenfalls Caussade.
 - **Der Verwandtschaftsgrad Lacombe-Cabos**: Die [Dispens von 1771](hochzeit-anne-1771.md) belegt Blutsverwandtschaft im dritten Grad - über wen? Die Antwort könnte weitere Familienzweige erschließen.
@@ -79,7 +82,9 @@ Der [Sterbeeintrag der Mutter (1810)](sterbeurkunde-justine-1810.md) nennt einen
 | ⭐⭐⭐ | Wer war der "in effigie" Verurteilte? | Urteilsregister Parlement de Toulouse (Série B), vor Ort |
 | ⭐⭐⭐ | Etiennes Berliner Adresse | Berliner Adressbücher (ZLB), online |
 | ⭐⭐ | Verschollene/früh verstorbene Kinder | Open Archives Rotterdam + Berliner Kirchenbücher |
-| ⭐⭐ | Weiterer Bruder / Taufe Anne | Kirchenbücher Caussade (AD 82) |
+| ⭐⭐⭐ | Weiterer Bruder | Taufen Caussade 1729-1736 (AD 82, vermutlich ac037-gg9) |
+| ⭐⭐ | Wer starb 1769 in Cap-Français? | Überseearchiv, Aix-en-Provence |
+| ⭐⭐ | Taufe Anne (~1742) | Kirchenbücher Caussade (AD 82) |
 | ⭐ | Etiennes Militäreintritt | Militärkirchenbücher (GStA PK / Ancestry), Vincennes |
 | ⭐ | Original-Zahnarztanzeigen | ULB Sachsen-Anhalt, online (in Arbeit) |
 

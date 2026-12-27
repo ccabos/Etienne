@@ -77,7 +77,7 @@ Die Taufe fand am 26. April 1783 in Rotterdam statt - das Kind erhielt den Namen
 
 Am 12. September 1785 wurde die Tochter **Anne Elisabeth** geboren und am 25. September getauft. Sie war das letzte Kind, das in Rotterdam zur Welt kam.
 
-Elisabeth überlebte als eine der wenigen Kinder und heiratete am **16. August 1807** in Charlottenburg den Stadtchirurgen **August Friedrich Ferdinand Pohle**. Sie starb am **21. Dezember 1866** in Groß Jehser (Brandenburg) und wurde am 24. Dezember 1866 beerdigt.
+Elisabeth überlebte die Kindheit und heiratete am **16. August 1807** in Charlottenburg den Stadtchirurgen **August Friedrich Ferdinand Pohle**. Sie starb am **21. Dezember 1866** in Groß Jehser (Brandenburg) und wurde am 24. Dezember 1866 beerdigt.
 
 [→ Hochzeit Elisabeth 1807](hochzeit-elisabeth-1807.md)
 

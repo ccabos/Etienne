@@ -26,6 +26,9 @@ Between the years 1772 and 1777, four children were born in Stettin to the coupl
 
 **Johann Carl Abraham** was the first child of Stephan and Maria Justine Cabos. He was born only a few months after his parents' wedding on July 16, 1772.
 
+!!! note "Name variants in the church registers"
+    In various Stettin baptismal entries the mother's name appears in different spellings, including **"Christine Siegrigen"** (see Friedrich Ludwig, 1774). These are phonetic misspellings of **"Justine Siercken"** or **"Maria Justine Siercken"**. Such variations were common in handwritten church registers of the 18th century, especially with unusual or foreign names. The marriage record of 1772 and later documents clearly identify the mother as Maria Justine Siercken.
+
 ---
 
 ## Friedrich Ludwig Abraham Isaac (1774)
@@ -34,7 +37,7 @@ Between the years 1772 and 1777, four children were born in Stettin to the coupl
 
 > *"Pat: Stephan Cabos, S. von H. Maj. v Arnim — Mat: Christine Siegrigen — Pathen: 1. H. Major v. Wrangel, 2. H. Major v. Arnim, 3. Die Fräulein v. Zarkow"*
 
-*Father: Stephan Cabos, soldier under Major von Arnim. Mother: Christine Siercken. Godparents: 1. Major von Wrangel, 2. Major von Arnim, 3. Miss von Zarkow.*
+*Father: Stephan Cabos, soldier under Major von Arnim. Mother: Christine Siegrigen [= Justine Siercken]. Godparents: 1. Major von Wrangel, 2. Major von Arnim, 3. Miss von Zarkow.*
 
 ### Document Information
 
@@ -63,14 +66,15 @@ Between the years 1772 and 1777, four children were born in Stettin to the coupl
 | Field | Value |
 |------|------|
 | **Date of Birth** | January 29, 1776 |
-| **Date of Baptism** | - |
+| **Date of Baptism** | January 29, 1776 |
 | **Location** | Stettin, Prussia |
 | **Father** | Stephan Cabos (soldier) |
 | **Mother** | Maria Justine Siercken |
+| **Church register** | Garrison Church Stettin, entry #12 |
 
 ### Description
 
-**Franz Alexander George Carl** was the third child of the family.
+**Franz Alexander George Carl** was the third child of the family, born on January 29, 1776 in Stettin. The baptismal entry is number 12 in the register of the Garrison Church.
 
 ---
 

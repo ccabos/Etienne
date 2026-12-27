@@ -46,7 +46,7 @@ Der weitere Text vermerkt:
 - Ein **Ehehindernis der Blutsverwandtschaft im dritten Grad** ("empêchement dirimant du troisième au troisième degré de consanguinité"), das durch eine **Dispens des Bischofs von Cahors** ("Monseigneur l'Evêque de Cahors") aufgehoben wurde
 - Einen **Ehevertrag**, aufgenommen von Notar Larrieu in Réalville
 - Als Zeugen u.a. Géraud Lacombe, Cousin des Bräutigams
-- Unter den Unterschriften eine **"Cabos de Larrieu"**, vermutlich eine Verwandte Annes und Frau des Notars Larrieu
+- Unter den Unterschriften eine **"Cabos de Larrieu"**, vermutlich eine Verwandte Annes und Frau des Notars Larrieu. Schon 1730 unterschrieb in Réalville umgekehrt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos")
 
 ---
 

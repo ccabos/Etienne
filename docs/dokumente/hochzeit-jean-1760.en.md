@@ -158,7 +158,7 @@ The **Lacombe** family also reappears: in 1771, Etienne's sister **Anne Cabos** 
 - **Death register of Caussade**: 30 Frimaire Year VI (December 20, 1797), Jeanne Fournier
 - **Marriage Contract**: Notary Lacombe, Caussade, February 3, 1760 (modern extract)
 - **Protestant Register**: Montauban, 1757-1764, wedding February 8, 1760 (modern extract)
-- **"Cabos, marchand" 1795**: Firmin Galabert and Louis Boscus, *La Ville de Caussade*, 1908, p. 323
+- **"Cabos, marchand" 1795**: Firmin Galabert and Louis Boscus, *La Ville de Caussade*, 1908, p. 321
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 - [Bulletin 1907 - Secondary source](bulletin-1907.md)
 

@@ -16,6 +16,7 @@ graph TD
     H1 --> S1["👦 Jean Cabos<br/>~1730 - before Dec. 1797<br/>⭐🪦 Caussade"]
     H1 --> S2["👦 Pierre Cabos<br/>1747-?<br/>⭐ Caussade"]
     H1 --> S3["👧 Anne Cabos<br/>~1742-?<br/>⭐ Caussade"]
+    H1 --> S4["👤 ??? Cabos<br/>?-1769<br/>🪦 Cap-Français"]
 
     S3 --> H4["💒 Marriage<br/>Oct 2, 1771<br/>Réalville"]
     G["👨 Pierre Lacombe<br/>~1736-?<br/>Caussade"] --> H4
@@ -38,6 +39,7 @@ graph TD
 
     style C fill:#8d6e63,stroke:#5d4037,stroke-width:3px,color:#fff
     style S0 fill:#9e9e9e,stroke:#616161,stroke-width:2px,stroke-dasharray:5,color:#fff
+    style S4 fill:#9e9e9e,stroke:#616161,stroke-width:2px,stroke-dasharray:5,color:#fff
     style S1 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
     style S2 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
     style S3 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
@@ -69,7 +71,7 @@ graph TD
 ---
 
 !!! info "Beyond the family"
-    The chapter [The Network](netzwerk.md) shows the godparents, witnesses, cousins and business partners of the family. It also includes the brother who died in Cap-Français in 1769 and is still missing from this family tree.
+    The chapter [The Network](netzwerk.md) shows the godparents, witnesses, cousins and business partners of the family. Two brothers whose first names are unknown are listed separately below: the one condemned in effigy and the one who died in Cap-Français in 1769. They may be the same man.
 
 ---
 
@@ -78,8 +80,10 @@ graph TD
 ### Generation I: The Parents of Etienne
 
 #### 👨 Laurens Cabos
-- **Occupation:** Merchant
+- **Occupation:** Merchant, called "bourgeois" in 1771
 - **Residence:** Caussade, France (Quercy)
+- **Land:** probably owner of a sharecropped farm in Saint-Sernin de Montevols in 1734 (the source only says "Sieur Cabos")
+- **Siblings:** probably Jeanne Cabos, wife of the lawyer Jean Teulières in 1737; perhaps also Marie Cabos, wife of the dyer Hugues Bribes in 1737
 - **Marriage:** July 14, 1729 in Réalville with Marie Rey
 - **Death:** between February 1760 and October 1771 (described as deceased in the [marriage entry of his daughter Anne, 1771](dokumente/hochzeit-anne-1771.md))
 - **Religion:** Protestant (Huguenot), married in Catholic ceremony
@@ -118,7 +122,7 @@ graph TD
     - 1792-1808: Berlin/Halle (dentist)
 
 **Significant Events:**
-- 1778-1779: Participation in the War of the Bavarian Succession ("Potato War")
+- 1778-1779: Probable participation in the War of the Bavarian Succession ("Potato War")
 - 1780: Citizenship in Rotterdam
 - 1792: Financial bankruptcy, relocation to Prussia
 - 1793: New beginning as dentist in Berlin
@@ -147,6 +151,13 @@ graph TD
     Pierre was born in 1747, so 10 years after Etienne - he cannot be the "older brother condemned in effigy" from the Bulletin 1907.
 
 [→ Baptism document 1747](dokumente/taufe-pierre-1740.md)
+
+#### 👤 ??? Cabos (? - 1769)
+- **Death:** December 11, 1769 in the hospital of Cap-Français, Saint-Domingue (today Haiti)
+- **Source:** letters of the Thuet and Palmié families, used by Galabert and Boscus in 1908. The first name is missing.
+- **Who was he?** Perhaps the elder brother hanged in effigy, perhaps Pierre. It was probably not Jean, because a merchant Cabos, presumably Jean, was still living in Caussade in 1795.
+
+[→ Caussade in the 18th Century](caussade.md)
 
 #### 👧 Anne Cabos (~1742-?)
 - **Birth:** ca. 1742 (calculated from the age given as "about 29 years" in the marriage entry)

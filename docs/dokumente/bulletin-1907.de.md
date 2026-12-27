@@ -94,6 +94,8 @@ Dennoch ist diese Quelle wertvoll, weil sie:
 
     Der Artikel verrät auch mehr über die Briefpartner: **J.-M. Palmié** war Weinhändler in Berlin; sein Onkel **Antoine Palmié** gehörte zu den ersten Réfugiés der Stadt und hatte dort eine Apotheke gegründet. **Thomas Thuet** - aus jener Familie Thuet, die 1760 beim [Ehevertrag von Etiennes Bruder Jean](hochzeit-jean-1760.md) in Caussade als Verwandtschaft der Braut auftritt - war Palmiés **Cousin** und erkundigte sich 1784 brieflich, ob sein Bruder Jean Thuet in Deutschland eine Apotheke eröffnen solle. Die Korrespondenz verband also nachweislich Berlin mit dem engsten Umfeld der Familie Cabos in Caussade.
 
+    **Nachtrag 2026:** Nach Galabert und Boscus (1908) starb Jean-Michel Palmié schon im Februar 1771. Die Briefe von 1784 bis 1786 schrieb also wahrscheinlich sein Sohn **Antoine-Thomas** unter dem alten Firmennamen.
+
 ---
 
 ## Historischer Kontext: Die Affäre Rochette (1761-1762)

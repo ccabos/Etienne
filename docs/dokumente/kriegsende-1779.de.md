@@ -41,6 +41,7 @@ Die Rückkehr Etiennes aus dem Kriegsdienst 1779 markiert eine wichtige Zäsur:
 
 - **1777**: Geburt der Tochter Henriette (vor dem Krieg)
 - **1778-1779**: Vermutliche Teilnahme am Kartoffelkrieg
+- **um März 1779**: Geburt der Tochter Marie Christine (kurz vor dem Friedensschluss)
 - **1780**: Geburt der Tochter Justine (nach dem Krieg)
 - **1780**: Reisepass für die Reise nach Rotterdam
 

@@ -39,7 +39,7 @@ Die Anwesenheit hochrangiger Zeugen bei der Zeremonie zeigt den sozialen Status 
 
 ### Historischer Kontext
 
-Auffällig sind die vielen Auflagen: Unterweisungen, ein Beichtzettel, ein Versprechen auf die katholische Religion und ein Sonderauftrag des Generalvikars. So behandelte die Kirche Brautleute, die sie für heimliche Protestanten hielt. Mehr dazu steht im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
+Auffällig sind die vielen Auflagen: Unterweisungen, ein Beichtzettel, ein Versprechen auf die katholische Religion und ein Sonderauftrag des Generalvikars. So behandelte die Kirche Brautleute, die sie für heimliche Protestanten hielt. Üblich war das in Réalville nicht: Von elf weiteren Paaren aus den Jahren 1730 und 1731 bekam nur eines dieselben Auflagen. Mehr dazu steht im Kapitel [Caussade im 18. Jahrhundert](../caussade.md).
 
 Erst mit dem **Edikt von Versailles** (1787) - fast 60 Jahre später - erhielten Protestanten in Frankreich wieder einen legalen Status.
 

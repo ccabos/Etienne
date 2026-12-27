@@ -13,11 +13,12 @@ Who belonged to the circle of the Cabos family? Parish registers and letters kee
 - **The red line** is the Cabos family. Etienne's path branches off to the right.
 - **Dashed lines** are conjecture.
 
-Three things stand out:
+Four things stand out:
 
 1. **The family had connections in both directions.** One godfather lived on Grenada, one brother died in Cap-Français, and Etienne went to Stettin.
 2. **The Thuet family links both sides.** One brother traded in the Caribbean, the other with Berlin. A Thuet was the uncle of Jean's wife.
-3. **In the end the circle closes.** In 1793 a Palmié from Berlin was godmother to Etienne's youngest son. The Palmié wine merchants came from Caussade.
+3. **Cabos and Palmié already had land in the same small parish in 1734.** This was three years before Etienne's birth. The lawyer Teulières owned a farm there too.
+4. **In the end the circle closes.** In 1793 a Palmié from Berlin was godmother to Etienne's youngest son. The Palmié wine merchants came from Caussade.
 
 ---
 
@@ -26,15 +27,17 @@ Three things stand out:
 | Family | Connection to the Cabos | What else we know |
 |--------|-------------------------|-------------------|
 | Lacombe | cousins; notary of the 1760 marriage contract; Pierre marries Anne Cabos in 1771 | notaries in Caussade for several generations |
-| Teulières | cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert" |
+| Teulières | Jeanne Cabos is the wife of the lawyer Jean in 1737; cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert"; the lawyer is probably buried without church honours in 1743 |
 | Fournier | Jeanne marries Jean Cabos in 1760 | off the council in 1682 and 1717 |
 | Thuet | Antoine is the uncle of Jean's wife | merchants, letters about Etienne |
-| Palmié | Agnes is godmother to Etienne's youngest son in 1793 | emigrated from Caussade, wine merchants in Berlin |
+| Palmié | land in the same parish as the Cabos (1731-1736); Agnes is godmother to Etienne's youngest son in 1793 | one branch stayed in Caussade, among them the doctor Thomas; another went to Berlin as wine merchants |
 | Delpech | godparents of Pierre in 1747: Jeanne and two men called Pierre | a Delpech arrests Pastor Rochette in 1761 |
 | Saint-Geniès | Claire is Etienne's godmother in 1737 | in 1761 a surgeon on the council |
 | Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; Etienne Cabos later becomes a barber and dentist |
 | Rey | family of the mother Marie; "M." or "A. Rey" signs in 1771 | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
-| Larrieu | "Cabos de Larrieu" signs at Anne's wedding in 1771 | probably a relative, married to the notary Larrieu |
+| Larrieu | in 1730 Marianne Larrieu signs as the wife of a Cabos ("Larieu de cabos"), in 1771 a "Cabos de Larrieu" signs at Anne's wedding | notary in Réalville; probably related to the Cabos by two marriages |
+| Bribes | Marie Cabos is the wife of the dyer Hugues in 1737 | perhaps another sister of Laurens |
+| Olieu | sharecroppers of Sieur Cabos in Saint-Sernin, 1734 | peasant family with at least six children |
 
 The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Delpech, Saint-Geniès and Rey.
 
@@ -46,15 +49,18 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. Both come from the letters of the Thuet and Palmié families. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
-**Conjecture** applies to four links:
+**Conjecture** applies to seven links:
 
 - The condemned elder brother and the man who died in Cap-Français may be the same person.
 - Antoine Thuet and Thomas Thuet were probably related.
 - Agnes Palmié probably belonged to the wine merchant family from Caussade.
 - "Cabos de Larrieu" was probably a sister or aunt of Etienne.
+- Jeanne Cabos, wife of the lawyer Teulières, was probably a sister of Laurens. This would explain why the Teulières are called cousins of the family in 1760.
+- The "Sieur Cabos" with the farm in Saint-Sernin was most likely Laurens. The first name is missing.
+- The doctor Thomas Palmié probably belonged to the same family as the Berlin wine merchants. The exact degree is unknown.
 
 !!! tip "What would complete the network"
-    The most promising sources are the Caussade baptisms from 1729 to 1737, which might name the elder brother, the Protestant registers from 1763, and the burial entries of Cap-Français from December 1769.
+    The most promising sources are the Caussade baptisms from 1729 to 1736, which might name the elder brother, the Protestant registers from 1763, and the burial entries of Cap-Français from December 1769.
 
 ---
 

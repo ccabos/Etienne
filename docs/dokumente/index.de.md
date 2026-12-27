@@ -106,6 +106,16 @@ Diese Seite bietet eine Übersicht über alle historischen Originaldokumente, di
 
     [→ Details](militaerregister.md)
 
+-   **Kriegsende 1779**
+
+    ---
+
+    ![Kriegsende 1779](../images/1779-kriegsende.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+
+    Einträge zum Ende des Bayerischen Erbfolgekrieges (Kartoffelkrieg)
+
+    [→ Details](kriegsende-1779.md)
+
 -   **Reisepass 1780**
 
     ---

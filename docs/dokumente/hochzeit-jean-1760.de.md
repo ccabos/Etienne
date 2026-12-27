@@ -158,7 +158,7 @@ Auch die Familie **Lacombe** taucht erneut auf: 1771 heiratete Etiennes Schweste
 - **Sterberegister Caussade**: 30 Frimaire An VI (20. Dezember 1797), Jeanne Fournier
 - **Ehevertrag**: Notar Lacombe, Caussade, 3. Februar 1760 (moderner Auszug)
 - **Protestantisches Register**: Montauban, 1757-1764, Trauung 8. Februar 1760 (moderner Auszug)
-- **"Cabos, marchand" 1795**: Firmin Galabert und Louis Boscus, *La Ville de Caussade*, 1908, S. 323
+- **"Cabos, marchand" 1795**: Firmin Galabert und Louis Boscus, *La Ville de Caussade*, 1908, S. 321
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 - [Bulletin 1907 - Sekundärquelle](bulletin-1907.md)
 

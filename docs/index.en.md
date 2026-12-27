@@ -2,6 +2,10 @@
 
 ## A Life Between France, Prussia and the Netherlands
 
+![The church of Caussade around 1840](images/kirche-caussade-1840.jpg)
+
+*Caussade around 1840. In the middle the tower of the parish church where Etienne was baptized in 1737; it already stood in his day. On the left the town hall, on the right the Protestant church. In Etienne's youth, Protestant worship was forbidden. Watercolor by Dumège, Archives départementales de Tarn-et-Garonne, photograph: Catherine Lenglet (Bulletin of the Société des amis du vieux Saint-Antonin, 2019, p. 46).*
+
 ![Map of Etienne Cabos's life journey](images/karte-stationen-en.png)
 
 *Etienne Cabos's life journey with its main stations and the key events of each - from Caussade in southern France via Stettin, Isenburg and Rotterdam to Berlin (1737-1808).*

@@ -2,6 +2,10 @@
 
 ## Ein Leben zwischen Frankreich, Preußen und den Niederlanden
 
+![Die Kirche von Caussade um 1840](images/kirche-caussade-1840.jpg)
+
+*Caussade um 1840. In der Mitte der Turm der Pfarrkirche, in der Etienne 1737 getauft wurde; er stand schon zu seiner Zeit. Links das Rathaus, rechts die protestantische Kirche. In Etiennes Jugend war protestantischer Gottesdienst verboten. Aquarell von Dumège, Archives départementales de Tarn-et-Garonne, Foto: Catherine Lenglet (Bulletin der Société des amis du vieux Saint-Antonin, 2019, S. 46).*
+
 ![Karte von Etiennes Lebensweg](images/karte-stationen.png)
 
 *Etiennes Lebensweg mit seinen Hauptstationen und den wichtigsten Ereignissen jeder Station - von Caussade in Südfrankreich über Stettin, Isenburg und Rotterdam bis nach Berlin (1737-1808).*

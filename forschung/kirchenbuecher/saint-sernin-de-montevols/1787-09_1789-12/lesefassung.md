@@ -70,7 +70,7 @@
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1787-0.1 | Bosc vic. reg. / Bosc curé | Geistlicher | curé (Pfarrer); Saint-Sernin; 1787 noch vicaire régent (Pfarrverweser); unterschreibt |  |
-| MS1787-0.2 | Gerlié curé | Geistlicher | curé (Pfarrer); Saint-Sernin; nur am 30. November 1787; unterschreibt | François Gerlié, Pfarrer von Saint-Sernin |
+| MS1787-0.2 | Gerlié curé | Geistlicher | curé (Pfarrer); Saint-Sernin; nur am 30. November 1787; unterschreibt | François Gerlié, der jüngere Pfarrer von Saint-Sernin |
 | MS1787-0.3 | jean Liausu juge | Beamter | conseiller du roi, juge (königlicher Rat und Richter von Caussade); Caussade; unterschreibt |  |
 
 

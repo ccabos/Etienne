@@ -167,7 +167,7 @@ class Namen:
 
     def vorname(self, a, b):
         """Vergleicht alle Teile; „Marie“ passt zu „Jeanne Marie“, aber schwächer als volle Gleichheit."""
-        ta, tb = str(a).split(), str(b).split()
+        ta, tb = re.split(r"[\s-]+", str(a)), re.split(r"[\s-]+", str(b))   # auch „Jean-Jacques“
 
         def teil(x, y):
             if x.endswith(".") or y.endswith("."):          # Initiale
@@ -349,14 +349,14 @@ class Datenbank:
         self.f_vn, self.f_nn = Counter(), Counter()
         for e in einmalig.values():
             if e.vn:
-                self.f_vn[falten(self.namen.grundform(e.vn.split()[0], "vor"))] += 1
+                self.f_vn[falten(self.namen.grundform(re.split(r"[\s-]+", e.vn)[0], "vor"))] += 1
             if e.nn:
                 self.f_nn[falten(self.namen.grundform(e.nn, "nach"))] += 1
         self.n_vn, self.n_nn = sum(self.f_vn.values()) or 1, sum(self.f_nn.values()) or 1
 
     def gewicht(self, name, art):
         zaehler, n = (self.f_vn, self.n_vn) if art == "vor" else (self.f_nn, self.n_nn)
-        erster = name.split()[0] if art == "vor" else name
+        erster = re.split(r"[\s-]+", name)[0] if art == "vor" else name
         anteil = (zaehler[falten(self.namen.grundform(erster, art))] + 0.5) / (n + 1)
         # Familiennamen wie Cabos sind hier nur häufig, weil nach ihnen gesucht wird: Anteil bei 2 % deckeln.
         return math.log2(1 / min(0.5 if art == "vor" else 0.02, max(anteil, 1 / 200)))

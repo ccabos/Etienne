@@ -1,0 +1,539 @@
+seite:
+  id: MS1731
+  titel: "Saint-Sernin de Montevols, Januar 1731 bis September 1732"
+  ort: "Saint-Sernin de Montevols (bei Caussade)"
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1731
+  datierung: "Sicher: Die Köpfe der Hefte nennen 1731 und 1732."
+  sprache: Französisch
+  schreiber: "Gerlié, Pfarrer"
+  archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
+  signatur: null
+  link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00306?queryId=1195d73a-7440-49fa-8f6f-e25cb1f7775f&usePUB=true&_phsrc=Jyu6&_phstart=successSource&usePUBJs=true&pId=2267521"
+  status: "vollständig gelesen, Kernstellen zweimal geprüft"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 300"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 301"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 302"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 303"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 304"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687280, Bild 305"}
+  bemerkungen:
+    - "Der Link führt auf Bild 306 desselben Films und verlangt eine Anmeldung bei Ancestry. Diese Seiten sind die sechs Bilder davor (300 bis 305)."
+    - "Das Heft von 1731 endet im Juli. Der Rest der Seite (Bild 303) ist leer, und ein Schlussvermerk fehlt. Ob zwischen Juli und Dezember nichts geschah oder nichts eingetragen wurde, ist offen."
+    - "Das Heft von 1732 geht auf der nächsten Seite weiter (MS1732, Bild 306). Der letzte Eintrag von Bild 305 steht deshalb als Eintrag 1 bei MS1732."
+    - "Der Pfarrer schreibt die 5 wie ein „h“, die 7 wie ein „ч“ und das Schluss-s der Endung „-es“ wie ein „c“ („Mariéc“, „gousec“). Diese Wörter sind hier mit „s“ umgesetzt."
+    - "Der Richter schreibt den Ort in beiden Köpfen „St sernin de montebouls“."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1731-01-01
+    titel: "Geistliche und Richter der Seiten"
+    personen:
+      - {nr: 1, name: "Gerlié Curé", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", unterschrift: ja}
+      - {nr: 2, name: "Liausu juge royal de caussade", nn: Liausu, rolle: beamter, g: m, beruf: "juge royal (königlicher Richter von Caussade)", ort: Caussade, unterschrift: ja}
+  - nr: 1
+    art: begraebnis
+    datum: 1731-01-02
+    ereignis: 1731-01-01
+    bild: [1]
+    rand: "Mor"
+    titel: "Pierre Marcou aus Bourrut"
+    original: |-
+      [Kopf, Hand des Richters:] bon pour servir a la paroisse de S<ain>t sernin de montebouls
+      pour l'année mille sept cens trente un par nous juge royal de
+      caussade soussigné   Liausu 1731   feuille unique
+      Pierre Marcou du Masage dél bourrut presante parroisse
+      agé d'environ Cinquante ans, est Mort dans la Communion de
+      l'Eglise le premier Jeanvier an susd<it>, aprés avoir reçeu les
+      sacremans, Et à esté ensevely le landemain dans le
+      Cymetiere de la p<resen>te parroisse, tombeau de ses Encétre<s>,
+      par Moy.   Gerlié Curé de S<ain>t Sérnin
+    uebersetzung: |-
+      [Kopf:] Gültig zum Gebrauch der Pfarrei Saint-Sernin de Montevols für das Jahr 1731, durch uns, königlichen Richter von Caussade, unterzeichnet. Liausu 1731. Einziges Blatt.
+      Pierre Marcou aus dem Weiler Bourrut in hiesiger Pfarrei, etwa fünfzig Jahre alt, ist am 1. Januar [1731] in der Gemeinschaft der Kirche gestorben, nachdem er die Sakramente empfangen hatte. Er wurde am folgenden Tag auf dem Friedhof der hiesigen Pfarrei im Grab seiner Vorfahren begraben, durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    personen:
+      - {nr: 1, name: "Pierre Marcou", vn: Pierre, nn: Marcou, rolle: verstorben, g: m, ort: "Bourrut (Saint-Sernin)", alter: 50}
+  - nr: 2
+    art: heirat
+    datum: 1731-01-23
+    bild: [1]
+    rand: "Mariage"
+    titel: "Pierre Besio und Françoise Soulié"
+    original: |-
+      Le 23.<e>me Jeanvier an susd<it> iay donné la bénédic<ti>on
+      neuptiale à pierre besio, Et à françoise Soulié tous
+      deux h<abita>nts de Ma parroisse, aprés la peublic<ati>on du premiér
+      ban sans opposi<ti>on, Et la dispance de deux derniérs,
+      donnée par éscrit de Monsieur l'abbé de laluserne
+      premiér Vicaire général, les parties s'y estant disposées
+      par les sacremans ordres p<rése>nts le s<ieu>r arnaud gerlié
+      Marchant, Jean gouses, Et antoine [Lücke]
+      Gerlié Curé dud<it> S<ain>t Sérnin
+    uebersetzung: |-
+      Am 23. Januar [1731] habe ich den Ehesegen erteilt dem Pierre Besio und der Françoise Soulié, beide wohnhaft in meiner Pfarrei, nach dem ersten Aufgebot, ohne Einspruch, und mit der Befreiung von den beiden letzten, schriftlich erteilt von Herrn Abbé de la Luzerne, erstem Generalvikar. Die Brautleute haben sich durch die üblichen Sakramente darauf vorbereitet. Anwesend: der Sieur Arnaud Gerlié, Kaufmann, Jean Gouzes und Antoine [Lücke]. Gerlié, Pfarrer des genannten Saint-Sernin.
+    anmerkungen:
+      - "Abbé de la Luzerne ist derselbe Generalvikar, der 1729 die Trauung von Laurens Cabos und Marie Rey genehmigt hatte (R1729-1)."
+      - "Arnaud Gerlié, Kaufmann, trägt den Namen des Pfarrers und ist vermutlich ein Verwandter."
+    personen:
+      - {nr: 1, name: "pierre besio", vn: Pierre, nn: Besio, rolle: braeutigam, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "françoise Soulié", vn: "Françoise", nn: Soulié, rolle: braut, g: w, ort: "Saint-Sernin"}
+      - {nr: 3, name: "sr arnaud gerlié Marchant", vn: Arnaud, nn: Gerlié, rolle: zeuge, g: m, beruf: "marchand (Kaufmann)", stand: "Sieur"}
+      - {nr: 4, name: "Jean gouses", vn: Jean, nn: Gouzes, rolle: zeuge, g: m}
+      - {nr: 5, name: "antoine [Lücke]", vn: Antoine, rolle: zeuge, g: m, bemerkung: "Nachname fehlt im Eintrag"}
+      - {nr: 6, name: "Monsieur l'abbé de laluserne premiér Vicaire général", nn: "de la Luzerne", rolle: erwaehnt, g: m, beruf: "vicaire général (Generalvikar von Cahors)", lebt: ja}
+  - nr: 3
+    art: taufe
+    datum: 1731-01-28
+    ereignis: 1731-01-27
+    bild: [1]
+    rand: "Bap"
+    titel: "Marie Berbié"
+    original: |-
+      Marie Verbié fille à Jean dit [boussut?], Et à Jeanne
+      rieuçau mariés de la presante parroisse est Née le
+      27.<e>me Jeanvier an susd<it> baptisée le lendemain parrain
+      Jean rieuçau, marraine Marie Verbie, par Moy.
+      Gerlié Curé
+      [unten:] ne varietur   Liausu juge
+    uebersetzung: |-
+      Marie Berbié, Tochter des Jean, genannt [Boussut?], und der Jeanne Rieussau, Eheleute aus hiesiger Pfarrei, ist am 27. Januar [1731] geboren und am folgenden Tag getauft worden. Pate: Jean Rieussau. Patin: Marie Berbié. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "„Verbié“ und „Berbié“ sind hier derselbe Name: Im Okzitanischen klingen V und B gleich. Eine Marie Berbié ist 1734 Patin (MS1732-20)."
+    personen:
+      - {nr: 1, name: "Marie Verbié", vn: Marie, nn: Berbié, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "Jean [Verbié] dit boussut", vn: Jean, nn: Berbié, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „boussut“ (bucklig), unsicher gelesen"}
+      - {nr: 3, name: "Jeanne rieuçau", vn: Jeanne, nn: Rieussau, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Jean rieuçau", vn: Jean, nn: Rieussau, rolle: pate, g: m}
+      - {nr: 5, name: "Marie Verbie", vn: Marie, nn: Berbié, rolle: patin, g: w}
+  - nr: 4
+    art: taufe
+    datum: 1731-02-11
+    ereignis: 1731-02-06
+    bild: [2]
+    rand: "Bap"
+    titel: "Pierre Couderc, vom Pachthof des Bürgers Palmié"
+    original: |-
+      Pierre Coudérc fils à françois dit gourdou, Et à
+      Jeanne roux Mariés a présant Métayérs de M<onsieu>r
+      palmié bourgéois, p<resen>te parroisse est Né le 6.<e>me
+      feuriér an susd<it>, baptisé le 11.<e>me; parrain pierre
+      roux, Marraine Marie [Claméns?] de la par<ois>se de
+      Caussade. par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Pierre Couderc, Sohn des François, genannt Gourdou, und der Jeanne Roux, Eheleute, derzeit Halbpächter des Herrn Palmié, Bürger, in hiesiger Pfarrei, ist am 6. Februar [1731] geboren und am 11. getauft worden. Pate: Pierre Roux. Patin: Marie [Clamens?] aus der Pfarrei Caussade. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Der Hof gehört einem Palmié, der hier „bourgeois“ heißt, also nicht Arzt. Zwei Jahre später, am 17. Februar 1733, erlaubt der König dem Etienne Palmié, sein Gut Campieu an seinen Bruder, den Arzt Thomas, zu verkaufen (S1908-21). Im September 1733 sind dieselben Halbpächter noch da (MS1732-13), 1736 gehört der Hof dem „sieur Palmié medecin“ (MS1735-25)."
+      - "1733 bekommt das Paar wieder einen Sohn Pierre. Der erste ist also vermutlich gestorben, ohne dass ein Begräbnis eingetragen wurde."
+    personen:
+      - {nr: 1, name: "Pierre Coudérc", vn: Pierre, nn: Couderc, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "françois [Coudérc] dit gourdou", vn: "François", nn: Couderc, rolle: vater, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin", bemerkung: "Beiname „gourdou“"}
+      - {nr: 3, name: "Jeanne roux", vn: Jeanne, nn: Roux, rolle: mutter, g: w, beruf: "métayère (Halbpächterin)", ort: "Saint-Sernin"}
+      - {nr: 4, name: "pierre roux", vn: Pierre, nn: Roux, rolle: pate, g: m}
+      - {nr: 5, name: "Marie Claméns", vn: Marie, nn: Clamens, rolle: patin, g: w, ort: Caussade, bemerkung: "Nachname unsicher gelesen"}
+      - {nr: 6, name: "Mr palmié bourgéois", nn: Palmié, rolle: erwaehnt, g: m, stand: "bourgeois (Bürger)", lebt: ja, bemerkung: "Besitzer des Pachthofs, Vorname fehlt"}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 6}
+  - nr: 5
+    art: begraebnis
+    datum: 1731-03-14
+    ereignis: 1731-03-13
+    bild: [2]
+    rand: "Mor"
+    titel: "Françoise [Nachname fehlt]"
+    original: |-
+      Françoise . . . . agée d'environ 70 ans est Morte
+      dans la Communion de l'Esglise le 13.<e>me Mars, aprés
+      en avoir reçeu les sacrémans, Et à esté le landemain
+      Ensevélie dans lé Cymetiere de la p<resen>te parroisse.
+      par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Françoise [Lücke], etwa siebzig Jahre alt, ist am 13. März [1731] in der Gemeinschaft der Kirche gestorben, nachdem sie die Sakramente empfangen hatte, und wurde am folgenden Tag auf dem Friedhof der hiesigen Pfarrei begraben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Statt des Nachnamens stehen Punkte. Der Pfarrer kannte ihn nicht oder wollte ihn nachtragen."
+    personen:
+      - {nr: 1, name: "Françoise . . . .", vn: "Françoise", rolle: verstorben, g: w, ort: "Saint-Sernin", alter: 70, bemerkung: "Nachname im Eintrag offen gelassen"}
+  - nr: 6
+    art: begraebnis
+    datum: 1731-05-19
+    ereignis: 1731-05-18
+    bild: [2]
+    rand: "Mor"
+    titel: "Jeanne Carbonnel aus Gouzes, plötzlich gestorben"
+    original: |-
+      Jeanne Carbounél dit beletou du Masagé de gouses
+      p<resen>te parroisse est Morte subitem<en>t agée d'environ
+      quarante Cinq ans, le 18.<e>me May 1731, Et le
+      lendemain a esté Ensevélie dans le Cymétiére de la
+      p<resen>te parroisse tombeau de ses ensétres. par Moy
+      Gerlié Curé
+    uebersetzung: |-
+      Jeanne Carbonnel, genannt Beletou, aus dem Weiler Gouzes in hiesiger Pfarrei, ist am 18. Mai 1731 plötzlich gestorben, etwa fünfundvierzig Jahre alt. Sie wurde am folgenden Tag auf dem Friedhof der hiesigen Pfarrei im Grab ihrer Vorfahren begraben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Weil sie plötzlich starb, fehlen hier die Sakramente und die Wendung „in der Gemeinschaft der Kirche“. Trotzdem wird sie auf dem katholischen Friedhof begraben."
+      - "Ein Jean Carbonnel „dit beletou“ ist 1732 Trauzeuge (Eintrag 21)."
+    personen:
+      - {nr: 1, name: "Jeanne Carbounél dit beletou", vn: Jeanne, nn: Carbonnel, rolle: verstorben, g: w, ort: "Gouzes (Saint-Sernin)", alter: 45, bemerkung: "Beiname „beletou“"}
+  - nr: 7
+    art: taufe
+    datum: 1731-05-21
+    ereignis: 1731-05-20
+    bild: [2]
+    rand: "Bap"
+    titel: "Pierre Touzéry, vom Pachthof des Advokaten Teulières"
+    original: |-
+      Pierre touzéry fils à françois, Et à Jeanne delrieu
+      Mariés à p<rese>nt Metayers du S<ieu>r teulieres avocat
+      p<resen>te parroisse est Né le 20.<e>me May an susd<it>, baptisé le
+      lendemain, parrain pierre artus, Marraine Jeanne
+      touzéry. par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Pierre Touzéry, Sohn des François und der Jeanne Delrieu, Eheleute, derzeit Halbpächter des Sieur Teulières, Advokat, in hiesiger Pfarrei, ist am 20. Mai [1731] geboren und am folgenden Tag getauft worden. Pate: Pierre Artus. Patin: Jeanne Touzéry. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "„p<resen>te parroisse“ ist mit einem Kreuzzeichen nachgetragen. Der Hof lag also sicher in Saint-Sernin."
+      - "Im Februar 1733 bewirtschaften andere Leute einen Hof des Advokaten: Jean Roumigié und Marie Cussu (MS1732-16)."
+    personen:
+      - {nr: 1, name: "Pierre touzéry", vn: Pierre, nn: Touzéry, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "françois [touzéry]", vn: "François", nn: Touzéry, rolle: vater, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "Jeanne delrieu", vn: Jeanne, nn: Delrieu, rolle: mutter, g: w, beruf: "métayère (Halbpächterin)", ort: "Saint-Sernin"}
+      - {nr: 4, name: "pierre artus", vn: Pierre, nn: Artus, rolle: pate, g: m}
+      - {nr: 5, name: "Jeanne touzéry", vn: Jeanne, nn: Touzéry, rolle: patin, g: w}
+      - {nr: 6, name: "Sr teulieres avocat", nn: Teulières, rolle: erwaehnt, g: m, beruf: "avocat (Advokat)", stand: "Sieur", lebt: ja, bemerkung: "Besitzer des Pachthofs"}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 6}
+  - nr: 8
+    art: begraebnis
+    datum: 1731-05-11
+    ereignis: 1731-05-10
+    bild: [3]
+    rand: "Mor"
+    titel: "Jeanne Jourde aus der Pfarrei Réalville"
+    original: |-
+      Jeanne Jourde du Masage de gammarre par<ois>se Et
+      Juridi<ti>on de realville agée d'environ septente ans est
+      descédée dans la Communion de l'Eglise le 10.<e>me May
+      1731, Et a esté ensevelie le lendemain du Consentem<en>t
+      de M<onsieu>r gisbért prieur dud<it> realville dans le Cymétiére
+      de la p<resen>te parroisse tombeau de ses Encétres par Moy.
+      Gerlié Curé
+    uebersetzung: |-
+      Jeanne Jourde aus dem Weiler Gamarre in Pfarrei und Gerichtsbezirk Réalville, etwa siebzig Jahre alt, ist am 10. Mai 1731 in der Gemeinschaft der Kirche gestorben. Sie wurde am folgenden Tag mit Zustimmung des Herrn Gisbert, Priors des genannten Réalville, auf dem Friedhof der hiesigen Pfarrei im Grab ihrer Vorfahren begraben. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Jeanne Jourde", vn: Jeanne, nn: Jourde, rolle: verstorben, g: w, ort: "Gamarre (Réalville)", alter: 70}
+      - {nr: 2, name: "Mr gisbért prieur dud realville", nn: Gisbert, rolle: erwaehnt, g: m, beruf: "prieur de Réalville (Prior)", ort: "Réalville", lebt: ja}
+  - nr: 9
+    art: begraebnis
+    datum: 1731-05-18
+    ereignis: 1731-05-17
+    bild: [3]
+    rand: "Mor"
+    titel: "Antoine Lagarde, genannt Gamarre"
+    original: |-
+      antoine [la]garde dit gammarré de la susd<ite> parroisse,
+      Et Juridi<ti>on agé d'environ quatre Vingts ans, est
+      déscédé dans la communion de l'Eglise le 17.<e>me dud<it>,
+      Et à esté Ensévély le lendemain du consentem<en>t de
+      M<onsieu>r gisbert priéur dud<it> realville dans le Cymétiére
+      de la p<resen>te par<ois>se par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Antoine Lagarde, genannt Gamarre, aus derselben Pfarrei und demselben Gerichtsbezirk [Réalville], etwa achtzig Jahre alt, ist am 17. desselben Monats [Mai 1731] in der Gemeinschaft der Kirche gestorben. Er wurde am folgenden Tag mit Zustimmung des Herrn Gisbert, Priors des genannten Réalville, auf dem Friedhof der hiesigen Pfarrei begraben. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "antoine lagarde dit gammarré", vn: Antoine, nn: Lagarde, rolle: verstorben, g: m, ort: "Gamarre (Réalville)", alter: 80, bemerkung: "Anfang des Nachnamens undeutlich; Beiname wie der Weiler"}
+      - {nr: 2, name: "Mr gisbert priéur dud realville", nn: Gisbert, rolle: erwaehnt, g: m, beruf: "prieur de Réalville (Prior)", ort: "Réalville", lebt: ja}
+  - nr: 10
+    art: heirat
+    datum: 1731-05-21
+    bild: [3]
+    rand: "Mariage"
+    titel: "Pierre Cagnac und Catherine Gary"
+    original: |-
+      Pierre Canhac de la p<resen>te parroisse, Et Catherine gary
+      de la p<arois>se de réalville, ont Ce iourdhuy 21.<e>me dud<it> Mois
+      Et an, reçeu la bénédic<ti>on neuptiale de Moy soub<sig>né
+      dans l'Eglise de Caussade aprés la deüe peublica<ti>on
+      des bans sans opposi<ti>on, Et du con<sen>tem<en>t de M<onsieu>r gisbert
+      p<rieu>r dud<it> realville, Nostre parroissien s'y estant disposé
+      par les sacrémans ordres, En foy de Ce p<rése>nts bernard
+      gary pere à l'Epouse, pierre besio, Et pierre longayrou
+      Gerlié Curé
+    uebersetzung: |-
+      Pierre Cagnac aus hiesiger Pfarrei und Catherine Gary aus der Pfarrei Réalville haben heute, am 21. desselben Monats und Jahres [Mai 1731], von mir, dem Unterzeichneten, in der Kirche von Caussade den Ehesegen empfangen, nach der vorgeschriebenen Verkündigung des Aufgebots, ohne Einspruch, und mit Zustimmung des Herrn Gisbert, Priors des genannten Réalville. Unser Pfarrkind hat sich durch die üblichen Sakramente darauf vorbereitet. Zu Urkund dessen. Anwesend: Bernard Gary, Vater der Braut, Pierre Besio und Pierre Longayrou. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Bernard Gary ist der Vater der Braut. Er ist 1733 Pate des ersten bekannten Kindes, das seinen Vornamen bekommt (MS1732-15)."
+      - "„Canhac“ und „Cagnac“ sind derselbe Name: „nh“ ist die okzitanische Schreibung für den Laut „gn“."
+    personen:
+      - {nr: 1, name: "Pierre Canhac", vn: Pierre, nn: Cagnac, rolle: braeutigam, g: m, ort: "Saint-Sernin", varianten: [Canhac]}
+      - {nr: 2, name: "Catherine gary", vn: Catherine, nn: Gary, rolle: braut, g: w, ort: "Réalville"}
+      - {nr: 3, name: "bernard gary pere à l'Epouse", vn: Bernard, nn: Gary, rolle: vater_braut, g: m, lebt: ja}
+      - {nr: 4, name: "pierre besio", vn: Pierre, nn: Besio, rolle: zeuge, g: m}
+      - {nr: 5, name: "pierre longayrou", vn: Pierre, nn: Longayrou, rolle: zeuge, g: m}
+      - {nr: 6, name: "Mr gisbert pr dud realville", nn: Gisbert, rolle: erwaehnt, g: m, beruf: "prieur de Réalville (Prior)", ort: "Réalville", lebt: ja}
+  - nr: 11
+    art: begraebnis
+    datum: 1731-05-27
+    ereignis: 1731-05-26
+    bild: [3]
+    rand: "Mor"
+    titel: "Jeanne Cagnac"
+    original: |-
+      Jeanne Canhac de la p<resen>te parroisse agée d'environ Vingt
+      ans, est descédée dans la communion de l'Eglise munie
+      dés sacremans ordres, le 26.<e>me dud<it> Mois Et an.
+      Ensévélie le lendemain dans les tombeau de ses Encétres
+      par Moy.   Gerlié Curé
+      [unten:] ne varietur   Liausu Juge
+    uebersetzung: |-
+      Jeanne Cagnac aus hiesiger Pfarrei, etwa zwanzig Jahre alt, ist am 26. desselben Monats und Jahres [Mai 1731] in der Gemeinschaft der Kirche gestorben, versehen mit den üblichen Sakramenten. Sie wurde am folgenden Tag im Grab ihrer Vorfahren begraben. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Sie stirbt fünf Tage nach der Hochzeit des Pierre Cagnac (Eintrag 10) und könnte seine Schwester sein. Der Eintrag sagt es nicht."
+    personen:
+      - {nr: 1, name: "Jeanne Canhac", vn: Jeanne, nn: Cagnac, rolle: verstorben, g: w, ort: "Saint-Sernin", alter: 20, varianten: [Canhac]}
+  - nr: 12
+    art: taufe
+    datum: 1731-07-08
+    ereignis: 1731-07-05
+    bild: [4]
+    rand: "Bap"
+    titel: "Jean Vayrès, vom Pachthof des Herrn Valada"
+    original: |-
+      Jean Veyrés fils à pierre, Et à Catherine [blaty?] Mariés
+      à p<rese>nt Métayérs de M<onsieu>r Valada, est Né le 5.<e>me Juillet
+      an susd<it>., baptisé le 8.<e>me dud<it> Mois, Et an, parrain
+      Jean lagane, Marraine Jeanne [blaty?]. par Moy.
+      Gerlié Curé de S<ain>t Sernin
+    uebersetzung: |-
+      Jean Vayrès, Sohn des Pierre und der Catherine [Blaty?], Eheleute, derzeit Halbpächter des Herrn Valada, ist am 5. Juli [1731] geboren und am 8. desselben Monats und Jahres getauft worden. Pate: Jean Lagane. Patin: Jeanne [Blaty?]. Durch mich, Gerlié, Pfarrer von Saint-Sernin.
+    anmerkungen:
+      - "Der letzte Eintrag des Jahres 1731. Der Rest der Seite ist leer."
+      - "Im Januar 1733 sitzen auf dem Hof des Valada in Gouzes schon andere Halbpächter, die Longueville (MS1732-4)."
+    personen:
+      - {nr: 1, name: "Jean Veyrés", vn: Jean, nn: "Vayrès", rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "pierre [Veyrés]", vn: Pierre, nn: "Vayrès", rolle: vater, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin"}
+      - {nr: 3, name: "Catherine blaty", vn: Catherine, nn: Blaty, rolle: mutter, g: w, beruf: "métayère (Halbpächterin)", ort: "Saint-Sernin", bemerkung: "Nachname unsicher gelesen"}
+      - {nr: 4, name: "Jean lagane", vn: Jean, nn: Lagane, rolle: pate, g: m}
+      - {nr: 5, name: "Jeanne blaty", vn: Jeanne, nn: Blaty, rolle: patin, g: w, bemerkung: "Nachname unsicher gelesen"}
+      - {nr: 6, name: "Mr Valada", nn: Valada, rolle: erwaehnt, g: m, stand: "Monsieur", lebt: ja, bemerkung: "Besitzer des Pachthofs"}
+    beziehungen:
+      - {von: 2, art: "Halbpächter", zu: 6}
+  - nr: 13
+    art: taufe
+    datum: 1732-02-14
+    datum_unsicher: true
+    ereignis: 1732-02-10
+    bild: [5]
+    rand: "Bap"
+    titel: "Jean Dolet"
+    original: |-
+      [Kopf, Hand des Richters:] bon pour servir a la paroisse de S<ain>t sernin de montebouls
+      pour l'année mille sept cens trente deux par nous juge royal de
+      caussade soussigné   Liausu 1732   feuille unique
+      Jean dolét fils à antoine, Et à anne gardes Mariés est
+      Né le 10.<e>me feuriér 1732, baptisé le 1[4?].<e>me dud<it> parrain
+      Jean dolét, Marraine guilhalme gardes. par Moy
+      Gerlié Curé
+    uebersetzung: |-
+      Jean Dolet, Sohn des Antoine und der Anne Gardes, Eheleute, ist am 10. Februar 1732 geboren und am [14.?] desselben Monats getauft worden. Pate: Jean Dolet. Patin: Guillaumette Gardes. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Die zweite Ziffer des Tauftags ist undeutlich, auch der 19. ist möglich."
+      - "Im September 1733 tauft das Paar wieder einen Jean mit demselben Paten (MS1732-12). Der erste ist also vermutlich gestorben."
+    personen:
+      - {nr: 1, name: "Jean dolét", vn: Jean, nn: Dolet, rolle: kind, g: m, ort: "Saint-Sernin"}
+      - {nr: 2, name: "antoine [dolét]", vn: Antoine, nn: Dolet, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "anne gardes", vn: Anne, nn: Gardes, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Jean dolét", vn: Jean, nn: Dolet, rolle: pate, g: m}
+      - {nr: 5, name: "guilhalme gardes", vn: Guillaumette, nn: Gardes, rolle: patin, g: w}
+  - nr: 14
+    art: taufe
+    datum: 1732-02-24
+    ereignis: 1732-02-21
+    bild: [5]
+    rand: "Bap"
+    titel: "Jeanne Maynard"
+    original: |-
+      Jeanne maynard dit [Candal?] fille à Jean, Et à Jeanne
+      blau Mariés de la p<resen>te parroisse est Née le 21.<e>me dud<it>
+      Mois, baptisée le 24.<e>me parrain Jean queilles, M<ar>r<ai>ne
+      Jeanne [autine?], par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Jeanne Maynard, genannt [Candal?], Tochter des Jean und der Jeanne Blau, Eheleute aus hiesiger Pfarrei, ist am 21. desselben Monats [Februar 1732] geboren und am 24. getauft worden. Pate: Jean Queilles. Patin: Jeanne [Autine?]. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Der Vater heißt hier Jean. Im August 1733 hat eine Jeanne Blau ein Kind von Raymond Maynard, Ziegler (MS1732-11). Es sind zwei Frauen gleichen Namens oder ein Versehen des Pfarrers."
+    personen:
+      - {nr: 1, name: "Jeanne maynard dit Candal", vn: Jeanne, nn: Maynard, rolle: kind, g: w, ort: "Saint-Sernin", bemerkung: "Beiname der Familie, unsicher gelesen"}
+      - {nr: 2, name: "Jean [maynard]", vn: Jean, nn: Maynard, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "Jeanne blau", vn: Jeanne, nn: Blau, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Jean queilles", vn: Jean, nn: Queilles, rolle: pate, g: m}
+      - {nr: 5, name: "Jeanne autine", vn: Jeanne, nn: Autine, rolle: patin, g: w, bemerkung: "Nachname unsicher gelesen"}
+  - nr: 15
+    art: heirat
+    datum: 1732-02-26
+    bild: [5]
+    rand: "Ma[ria]ge"
+    titel: "Pierre Lafite Bourrut und Jeanne Savi"
+    original: |-
+      le 26.<e>me feuriér an susd<it> iay donné la benediction
+      Nuptiale à pierre laffite bourrut Mon parroissien, Et à
+      Jeanne savi de la parroisse de S<ain>t Martin de sesquiéres,
+      aprés la premiere, Et troisieme peublica<ti>on sans opposition
+      Ny Empéchém<en>t Et la dispance du second accordée par
+      escrit de M<onsieu>r baudus .V<icaire>.g<énéral>. Et le consantem<en>t de M<onsieu>r olié
+      curé dud<it> S<ain>t Martin les parties s'y estant disposées par
+      les sacremans ordres. p<rése>nts Jean savi pere à l'Epouse
+      pierre laffite frere à l'Epous, Et Jean combettes Mon
+      parroissien en foy de Ce   Gerlié Curé
+    uebersetzung: |-
+      Am 26. Februar [1732] habe ich den Ehesegen erteilt dem Pierre Lafite, genannt Bourrut, meinem Pfarrkind, und der Jeanne Savi aus der Pfarrei Saint-Martin de Cesquières, nach dem ersten und dritten Aufgebot, ohne Einspruch und Hindernis, mit der Befreiung vom zweiten, schriftlich erteilt von Herrn Baudus, Generalvikar, und mit Zustimmung des Herrn Olié, Pfarrers des genannten Saint-Martin. Die Brautleute haben sich durch die üblichen Sakramente darauf vorbereitet. Anwesend: Jean Savi, Vater der Braut, Pierre Lafite, Bruder des Bräutigams, und Jean Combettes, mein Pfarrkind. Zu Urkund dessen. Gerlié, Pfarrer.
+    anmerkungen:
+      - "Der 26. Februar 1732 war Faschingsdienstag. Darum entfiel wohl ein Aufgebot: Am nächsten Tag begann die Fastenzeit, in der nicht geheiratet wurde."
+      - "Bräutigam und Bruder heißen beide Pierre Lafite. „Bourrut“ ist der Name ihres Weilers (Einträge 1 und MS1735-21)."
+    personen:
+      - {nr: 1, name: "pierre laffite bourrut", vn: Pierre, nn: Lafite, rolle: braeutigam, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „bourrut“ nach dem Weiler"}
+      - {nr: 2, name: "Jeanne savi", vn: Jeanne, nn: Savi, rolle: braut, g: w, ort: "Saint-Martin de Cesquières"}
+      - {nr: 3, name: "Jean savi pere à l'Epouse", vn: Jean, nn: Savi, rolle: vater_braut, g: m, lebt: ja}
+      - {nr: 4, name: "pierre laffite frere à l'Epous", vn: Pierre, nn: Lafite, rolle: zeuge, g: m, bemerkung: "Bruder des Bräutigams"}
+      - {nr: 5, name: "Jean combettes Mon parroissien", vn: Jean, nn: Combettes, rolle: zeuge, g: m, ort: "Saint-Sernin"}
+      - {nr: 6, name: "Mr baudus V.g.", nn: Baudus, rolle: erwaehnt, g: m, beruf: "vicaire général (Generalvikar von Cahors)", lebt: ja}
+      - {nr: 7, name: "Mr olié curé dud St Martin", nn: "Olié", rolle: erwaehnt, g: m, beruf: "curé de Saint-Martin de Cesquières (Pfarrer)", ort: "Saint-Martin de Cesquières", lebt: ja}
+    beziehungen:
+      - {von: 4, art: Bruder, zu: 1}
+  - nr: 16
+    art: begraebnis
+    datum: 1732-04-08
+    ereignis: 1732-04-07
+    bild: [5]
+    rand: "Mor te"
+    titel: "Jeanne Pujol aus der Pfarrei Réalville"
+    original: |-
+      Jeanne puyol du Masage de grésél parroisse de realville
+      agée d'environ 43 ans est Morte dans la Communion de
+      l'Eglise le 7.<e>me avril Ensevélie le landemain dans Mon
+      Cymetiére tombeau de ses Encetres, du Consantémént
+      de M<onsieu>r gisbért priéur de realville par Moy.   Gerlié Curé
+      [unten:] ne varietur   Liausu Juge
+    uebersetzung: |-
+      Jeanne Pujol aus dem Weiler Grésel in der Pfarrei Réalville, etwa 43 Jahre alt, ist am 7. April [1732] in der Gemeinschaft der Kirche gestorben. Sie wurde am folgenden Tag auf meinem Friedhof im Grab ihrer Vorfahren begraben, mit Zustimmung des Herrn Gisbert, Priors von Réalville. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Jeanne puyol", vn: Jeanne, nn: Pujol, rolle: verstorben, g: w, ort: "Grésel (Réalville)", alter: 43}
+      - {nr: 2, name: "Mr gisbért priéur de realville", nn: Gisbert, rolle: erwaehnt, g: m, beruf: "prieur de Réalville (Prior)", ort: "Réalville", lebt: ja}
+  - nr: 17
+    art: taufe
+    datum: 1732-06-22
+    ereignis: 1732-06-20
+    bild: [6]
+    rand: "Bap"
+    titel: "Marie Miramond"
+    original: |-
+      Marie Miramoud dit astor fille à Jean Et à Margui[...]
+      borios Mariés de la p<resen>te parroisse est Née le 20.<e>me Juin
+      an susd<it>, baptisée le 22.<e>me parrain Jean borios,
+      Marraine Marie [Lücke] par Moy.   Gerlié Curé
+    uebersetzung: |-
+      Marie Miramond, genannt Astor, Tochter des Jean und der Marguerite Bories, Eheleute aus hiesiger Pfarrei, ist am 20. Juni [1732] geboren und am 22. getauft worden. Pate: Jean Bories. Patin: Marie [Lücke]. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "Marie Miramoud dit astor", vn: Marie, nn: Miramond, rolle: kind, g: w, ort: "Saint-Sernin", bemerkung: "Beiname der Familie „astor“"}
+      - {nr: 2, name: "Jean [Miramoud]", vn: Jean, nn: Miramond, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "Margui[...] borios", vn: Marguerite, nn: Bories, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Jean borios", vn: Jean, nn: Bories, rolle: pate, g: m}
+      - {nr: 5, name: "Marie [Lücke]", vn: Marie, rolle: patin, g: w, bemerkung: "Nachname im Eintrag offen gelassen"}
+  - nr: 18
+    art: taufe
+    datum: 1732-06-26
+    ereignis: 1732-06-25
+    bild: [6]
+    rand: "Bap"
+    titel: "Jeanne Soulié, genannt Pionche"
+    original: |-
+      Jeanne Soulié dit pionche fille a Jean, Et Jeanne
+      Sabatié Mariés de la p<resen>te parroisse est Née le 25.<e>me Juin
+      an susd<it>. baptisée le landemain dans l'Eglise de
+      Caussad<e> par M<onsieu>r Morét p<rest>re en foy de Ce   Gerlié Curé
+    uebersetzung: |-
+      Jeanne Soulié, genannt Pionche, Tochter des Jean und der Jeanne Sabatié, Eheleute aus hiesiger Pfarrei, ist am 25. Juni [1732] geboren und am folgenden Tag in der Kirche von Caussade getauft worden, durch Herrn Moret, Priester. Zu Urkund dessen. Gerlié, Pfarrer.
+    anmerkungen:
+      - "„Pionche“ ist der Beiname dieser Familie Soulié. 1794 heißt so der katholische Halbpächter des Lhospital de Gouzes (S1908-29)."
+      - "Paten sind nicht genannt, wohl weil die Taufe in Caussade stattfand."
+    personen:
+      - {nr: 1, name: "Jeanne Soulié dit pionche", vn: Jeanne, nn: Soulié, rolle: kind, g: w, ort: "Saint-Sernin", bemerkung: "Beiname der Familie „pionche“"}
+      - {nr: 2, name: "Jean [Soulié]", vn: Jean, nn: Soulié, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "Beiname der Familie „pionche“"}
+      - {nr: 3, name: "Jeanne Sabatié", vn: Jeanne, nn: Sabatié, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Mr Morét ptre", nn: Moret, rolle: priester, g: m, beruf: "prêtre (Priester)", ort: Caussade, lebt: ja}
+  - nr: 19
+    art: taufe
+    datum: 1732-07-20
+    ereignis: 1732-07-17
+    bild: [6]
+    rand: "Bap"
+    titel: "Jean Olieu, aus der Familie der späteren Halbpächter des Sieur Cabos"
+    original: |-
+      Jean oliu fils à antoine, Et à Jeanne labro, Mariés de la
+      presante parroisse est Né le 17.<e>me Juillét, pabtse [sic]
+      le 20.<e>me dud<it>, parrain Jean oliu, Marraine raymonde
+      oliu freres Et soeurs aud<it> baptisé par Moy   Gerlié Curé
+    uebersetzung: |-
+      Jean Olieu, Sohn des Antoine und der Jeanne Labro, Eheleute aus hiesiger Pfarrei, ist am 17. Juli [1732] geboren und am 20. desselben Monats getauft worden. Pate: Jean Olieu. Patin: Raymonde Olieu, Bruder und Schwester des Täuflings. Durch mich, Gerlié, Pfarrer.
+    anmerkungen:
+      - "Jeanne Labro ist im Mai 1734 mit Jean Olieu Halbpächterin des Sieur Cabos (MS1732-21). Dort und 1736 (MS1735-18) heißt der Vater Jean. Raymonde ist auch 1736 Patin und wieder als Schwester bezeichnet. „Antoine“ ist deshalb sehr wahrscheinlich ein Schreibfehler des Pfarrers."
+      - "Ein Besitzer wird hier nicht genannt. Ob die Familie 1732 schon auf dem Hof des Cabos saß, bleibt offen."
+      - "Zwei Geschwister sind alt genug für die Patenschaft. Das Paar war also schon länger verheiratet."
+    personen:
+      - {nr: 1, name: "Jean oliu", vn: Jean, nn: Olieu, rolle: kind, g: m, ort: "Saint-Sernin", varianten: [Oliu]}
+      - {nr: 2, name: "antoine [oliu]", vn: Antoine, nn: Olieu, rolle: vater, g: m, ort: "Saint-Sernin", varianten: [Oliu], bemerkung: "wohl verschrieben für Jean"}
+      - {nr: 3, name: "Jeanne labro", vn: Jeanne, nn: Labro, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "Jean oliu frere", vn: Jean, nn: Olieu, rolle: pate, g: m, varianten: [Oliu], bemerkung: "Bruder des Täuflings"}
+      - {nr: 5, name: "raymonde oliu soeur", vn: Raymonde, nn: Olieu, rolle: patin, g: w, varianten: [Oliu], bemerkung: "Schwester des Täuflings"}
+    beziehungen:
+      - {von: 4, art: Bruder, zu: 1}
+      - {von: 5, art: Schwester, zu: 1}
+  - nr: 20
+    art: taufe
+    datum: 1732-09-08
+    ereignis: 1732-09-08
+    bild: [6]
+    rand: "Bap"
+    titel: "Anne Besio"
+    original: |-
+      anne besio fille à pierre, Et à françoise soulié Mariés
+      de la p<resen>te parroisse est Née le 8.<e>me septembre an susd<it>,
+      baptisée le Mesme iour dans l'Esglise de Caussade,
+      parrain bernard soulié, Marraine anne miquél, par
+      Moy   Gerlié Curé
+    uebersetzung: |-
+      Anne Besio, Tochter des Pierre und der Françoise Soulié, Eheleute aus hiesiger Pfarrei, ist am 8. September [1732] geboren und am selben Tag in der Kirche von Caussade getauft worden. Pate: Bernard Soulié. Patin: Anne Miquel. Durch mich, Gerlié, Pfarrer.
+    personen:
+      - {nr: 1, name: "anne besio", vn: Anne, nn: Besio, rolle: kind, g: w, ort: "Saint-Sernin"}
+      - {nr: 2, name: "pierre [besio]", vn: Pierre, nn: Besio, rolle: vater, g: m, ort: "Saint-Sernin"}
+      - {nr: 3, name: "françoise soulié", vn: "Françoise", nn: Soulié, rolle: mutter, g: w, ort: "Saint-Sernin"}
+      - {nr: 4, name: "bernard soulié", vn: Bernard, nn: Soulié, rolle: pate, g: m}
+      - {nr: 5, name: "anne miquél", vn: Anne, nn: Miquel, rolle: patin, g: w}
+  - nr: 21
+    art: heirat
+    datum: 1732-09-16
+    bild: [6]
+    rand: "Ma[riage]"
+    titel: "Jean Carbonnel und Catherine Bec, nach öffentlicher Abschwörung"
+    original: |-
+      le 16.<e>me 7.bre an susd<it> J'ay donné, dans Mon Eglise de S<ain>t Sernin,
+      la bénédi<cti>on Nuptiale à Jean Carbonnél, Et à Catherine bec
+      Nouueaux Catholiques les annonces deuëment peubliées
+      sans opposi<ti>on, aprés leur avoir fait faire peubliquem<en>t
+      abiura<ti>on, s'y estans Ensuite disposées par la Confession,
+      p<rése>nts antoin<e> Carbonnél pere à l'épous, Jean bec frere à
+      l'Epouse, Et Jean Carbonnél dit beletou, tous h<abita>nts de Ma
+      parroisse en foy de Ce le 16.<e>me 7.bre 1732
+      Gerlié Curé
+    uebersetzung: |-
+      Am 16. September [1732] habe ich in meiner Kirche Saint-Sernin den Ehesegen erteilt dem Jean Carbonnel und der Catherine Bec, Neukatholiken, nachdem das Aufgebot ordnungsgemäß und ohne Einspruch verkündet worden war und nachdem ich sie öffentlich hatte abschwören lassen; danach haben sie sich durch die Beichte darauf vorbereitet. Anwesend: Antoine Carbonnel, Vater des Bräutigams, Jean Bec, Bruder der Braut, und Jean Carbonnel, genannt Beletou, alle wohnhaft in meiner Pfarrei. Zu Urkund dessen, am 16. September 1732. Gerlié, Pfarrer.
+    anmerkungen:
+      - "„7bre“ heißt September (sept = sieben)."
+      - "„Nouveaux catholiques“ nannte man Protestanten, die seit 1685 als bekehrt galten, und ihre Nachkommen. Der Pfarrer lässt das Paar vor der Trauung öffentlich abschwören. Offenbar hielt er sie nicht für Katholiken."
+      - "Bei Laurens Cabos und Marie Rey 1729 in Réalville fehlen beide Wörter. Verlangt wurde dort ein Versprechen vor der Kirche, katholisch zu leben, dazu Unterweisung und Beichte (R1729-1)."
+      - "„dans Mon Eglise de St Sernin“ ist mit einem Kreuzzeichen am Ende nachgetragen."
+      - "1736 wohnt das Paar in Gouzes (MS1735-24)."
+    personen:
+      - {nr: 1, name: "Jean Carbonnél", vn: Jean, nn: Carbonnel, rolle: braeutigam, g: m, stand: "nouveau catholique (Neukatholik)", ort: "Saint-Sernin", bemerkung: "schwört vor der Trauung öffentlich ab"}
+      - {nr: 2, name: "Catherine bec", vn: Catherine, nn: Bec, rolle: braut, g: w, stand: "nouvelle catholique (Neukatholikin)", ort: "Saint-Sernin", bemerkung: "schwört vor der Trauung öffentlich ab"}
+      - {nr: 3, name: "antoine Carbonnél pere à l'épous", vn: Antoine, nn: Carbonnel, rolle: vater_braeutigam, g: m, ort: "Saint-Sernin", lebt: ja}
+      - {nr: 4, name: "Jean bec frere à l'Epouse", vn: Jean, nn: Bec, rolle: zeuge, g: m, ort: "Saint-Sernin", bemerkung: "Bruder der Braut"}
+      - {nr: 5, name: "Jean Carbonnél dit beletou", vn: Jean, nn: Carbonnel, rolle: zeuge, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „beletou“"}
+    beziehungen:
+      - {von: 4, art: Bruder, zu: 2}

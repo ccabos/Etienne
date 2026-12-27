@@ -343,8 +343,8 @@ R1730-51.3,1730-11-26,taufe,Réalville,Jeanne de viguié,Jeanne,Viguié,mutter,w
 R1730-51.4,1730-11-26,taufe,Réalville,Jean coffinal,Jean,Couffinhal,pate,m,,,,,nein,,sicher,,1645,1723,
 R1730-51.5,1730-11-26,taufe,Réalville,Jeanne de gardes,Jeanne,Gardes,patin,w,,,,,nein,,sicher,,1645,1723,
 R1730-52.1,1730-12-10,taufe,Réalville,marie bedé,Marie,Bedé,kind,w,,,,Nadal (Réalville),,,sicher,,1730,1730,
-R1730-52.2,1730-12-10,taufe,Réalville,guilhaume [bedé],Guillaume,Bedé,vater,m,,,,Nadal (Réalville),,,sicher,,1655,1714,
-R1730-52.3,1730-12-10,taufe,Réalville,catherine carbonel,Catherine,Carbonel,mutter,w,,,,Nadal (Réalville),,,sicher,,1680,1715,
+R1730-52.2,1730-12-10,taufe,Réalville,guilhaume [bedé],Guillaume,Bedé,vater,m,,,,Nadal (Réalville),,,sicher,,1655,1714,guillaume-bede
+R1730-52.3,1730-12-10,taufe,Réalville,catherine carbonel,Catherine,Carbonel,mutter,w,,,,Nadal (Réalville),,,sicher,,1680,1715,catherine-carbonnel
 R1730-52.4,1730-12-10,taufe,Réalville,antoine becais,Antoine,Bécays,pate,m,,,,,nein,,sicher,,1645,1723,
 R1730-52.5,1730-12-10,taufe,Réalville,marie de bedé,Marie,Bedé,patin,w,,,,,nein,,sicher,,1645,1723,
 R1730-53.1,1730-12-10,taufe,Réalville,margueritte coffinial,Marguerite,Couffinhal,kind,w,,,,Réalville,,,sicher,,1730,1730,
@@ -365,6 +365,94 @@ R1730-55.5,1730-12-15,taufe,Réalville,sieur jozeph laens,Joseph,Laëns,pate_ver
 R1730-55.6,1730-12-15,taufe,Réalville,demoizelle margueritte de cure,Marguerite,Cure,patin,w,,,Demoiselle,,,,sicher,,1645,1723,marguerite-de-cure
 R1730-56.1,1730-12-18,begraebnis,Réalville,Raymond delbau de la parroisse d'ardus,Raymond,Delbau,verstorben,m,22,,,Ardus,,,unsicher,,1705,1711,
 R1730-57.1,1730-12-31,begraebnis,Réalville,anne de clauzel vefve,Anne,Clauzel,verstorben,w,75,,,Réalville,,,sicher,,1646,1664,
+MS1731-0.1,1731-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Gerlié Curé,,Gerlié,priester,m,,curé (Pfarrer),,Saint-Sernin,ja,,sicher,,1643,1707,gerlie-nicolas
+MS1731-0.2,1731-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Liausu juge royal de caussade,,Liausu,beamter,m,,juge royal (königlicher Richter von Caussade),,Caussade,ja,,sicher,,1646,1707,raymond-liausu
+MS1731-1.1,1731-01-02,begraebnis,Saint-Sernin de Montevols (bei Caussade),Pierre Marcou,Pierre,Marcou,verstorben,m,50,,,Bourrut (Saint-Sernin),,,sicher,,1675,1687,
+MS1731-2.1,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),pierre besio,Pierre,Besio,braeutigam,m,,,,Saint-Sernin,,,sicher,,1661,1716,pierre-besio
+MS1731-2.2,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),françoise Soulié,Françoise,Soulié,braut,w,,,,Saint-Sernin,,,sicher,,1671,1718,francoise-soulie-besio
+MS1731-2.3,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),sr arnaud gerlié Marchant,Arnaud,Gerlié,zeuge,m,,marchand (Kaufmann),Sieur,,,,sicher,,1641,1717,arnaud-gerlie
+MS1731-2.4,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),Jean gouses,Jean,Gouzes,zeuge,m,,,,,,,sicher,,1641,1717,
+MS1731-2.5,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),antoine [Lücke],Antoine,,zeuge,m,,,,,,,sicher,,1641,1717,
+MS1731-2.6,1731-01-23,heirat,Saint-Sernin de Montevols (bei Caussade),Monsieur l'abbé de laluserne premiér Vicaire général,,de la Luzerne,erwaehnt,m,,vicaire général (Generalvikar von Cahors),,,,ja,sicher,,1641,1717,
+MS1731-3.1,1731-01-28,taufe,Saint-Sernin de Montevols (bei Caussade),Marie Verbié,Marie,Berbié,kind,w,,,,Saint-Sernin,,,sicher,,1731,1731,
+MS1731-3.2,1731-01-28,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Verbié] dit boussut,Jean,Berbié,vater,m,,,,Saint-Sernin,,,sicher,,1656,1715,
+MS1731-3.3,1731-01-28,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne rieuçau,Jeanne,Rieussau,mutter,w,,,,Saint-Sernin,,,sicher,,1681,1716,
+MS1731-3.4,1731-01-28,taufe,Saint-Sernin de Montevols (bei Caussade),Jean rieuçau,Jean,Rieussau,pate,m,,,,,,,sicher,,1646,1724,
+MS1731-3.5,1731-01-28,taufe,Saint-Sernin de Montevols (bei Caussade),Marie Verbie,Marie,Berbié,patin,w,,,,,,,sicher,,1646,1724,
+MS1731-4.1,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),Pierre Coudérc,Pierre,Couderc,kind,m,,,,Saint-Sernin,,,sicher,,1731,1731,
+MS1731-4.2,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),françois [Coudérc] dit gourdou,François,Couderc,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1656,1715,francois-couderc
+MS1731-4.3,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne roux,Jeanne,Roux,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1681,1716,jeanne-roux
+MS1731-4.4,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),pierre roux,Pierre,Roux,pate,m,,,,,,,sicher,,1646,1724,
+MS1731-4.5,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),Marie Claméns,Marie,Clamens,patin,w,,,,Caussade,,,sicher,,1646,1724,
+MS1731-4.6,1731-02-11,taufe,Saint-Sernin de Montevols (bei Caussade),Mr palmié bourgéois,,Palmié,erwaehnt,m,,,bourgeois (Bürger),,,ja,sicher,,1641,1717,etienne-palmie
+MS1731-5.1,1731-03-14,begraebnis,Saint-Sernin de Montevols (bei Caussade),Françoise . . . .,Françoise,,verstorben,w,70,,,Saint-Sernin,,,sicher,,1652,1670,
+MS1731-6.1,1731-05-19,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jeanne Carbounél dit beletou,Jeanne,Carbonnel,verstorben,w,45,,,Gouzes (Saint-Sernin),,,sicher,,1680,1692,
+MS1731-7.1,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),Pierre touzéry,Pierre,Touzéry,kind,m,,,,Saint-Sernin,,,sicher,,1731,1731,
+MS1731-7.2,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),françois [touzéry],François,Touzéry,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1656,1715,
+MS1731-7.3,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne delrieu,Jeanne,Delrieu,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1681,1716,
+MS1731-7.4,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),pierre artus,Pierre,Artus,pate,m,,,,,,,sicher,,1646,1724,
+MS1731-7.5,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne touzéry,Jeanne,Touzéry,patin,w,,,,,,,sicher,,1646,1724,
+MS1731-7.6,1731-05-21,taufe,Saint-Sernin de Montevols (bei Caussade),Sr teulieres avocat,,Teulières,erwaehnt,m,,avocat (Advokat),Sieur,,,ja,sicher,,1641,1717,jean-teulieres-avocat
+MS1731-8.1,1731-05-11,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jeanne Jourde,Jeanne,Jourde,verstorben,w,70,,,Gamarre (Réalville),,,sicher,,1652,1670,
+MS1731-8.2,1731-05-11,begraebnis,Saint-Sernin de Montevols (bei Caussade),Mr gisbért prieur dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1641,1717,gisbert
+MS1731-9.1,1731-05-18,begraebnis,Saint-Sernin de Montevols (bei Caussade),antoine lagarde dit gammarré,Antoine,Lagarde,verstorben,m,80,,,Gamarre (Réalville),,,sicher,,1641,1661,
+MS1731-9.2,1731-05-18,begraebnis,Saint-Sernin de Montevols (bei Caussade),Mr gisbert priéur dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1641,1717,gisbert
+MS1731-10.1,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),Pierre Canhac,Pierre,Cagnac,braeutigam,m,,,,Saint-Sernin,,,sicher,Canhac,1661,1716,pierre-cagnac
+MS1731-10.2,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),Catherine gary,Catherine,Gary,braut,w,,,,Réalville,,,sicher,,1671,1718,catherine-gary
+MS1731-10.3,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),bernard gary pere à l'Epouse,Bernard,Gary,vater_braut,m,,,,,,ja,sicher,,1621,1699,bernard-gary
+MS1731-10.4,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),pierre besio,Pierre,Besio,zeuge,m,,,,,,,sicher,,1641,1717,pierre-besio
+MS1731-10.5,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),pierre longayrou,Pierre,Longayrou,zeuge,m,,,,,,,sicher,,1641,1717,
+MS1731-10.6,1731-05-21,heirat,Saint-Sernin de Montevols (bei Caussade),Mr gisbert pr dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1641,1717,gisbert
+MS1731-11.1,1731-05-27,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jeanne Canhac,Jeanne,Cagnac,verstorben,w,20,,,Saint-Sernin,,,sicher,Canhac,1708,1714,
+MS1731-12.1,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Veyrés,Jean,Vayrès,kind,m,,,,Saint-Sernin,,,sicher,,1731,1731,
+MS1731-12.2,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [Veyrés],Pierre,Vayrès,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1656,1715,
+MS1731-12.3,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine blaty,Catherine,Blaty,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1681,1716,
+MS1731-12.4,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),Jean lagane,Jean,Lagane,pate,m,,,,,,,sicher,,1646,1724,
+MS1731-12.5,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne blaty,Jeanne,Blaty,patin,w,,,,,,,sicher,,1646,1724,
+MS1731-12.6,1731-07-08,taufe,Saint-Sernin de Montevols (bei Caussade),Mr Valada,,Valada,erwaehnt,m,,,Monsieur,,,ja,sicher,,1641,1717,du-valada-gouzes
+MS1731-13.1,1732-02-14,taufe,Saint-Sernin de Montevols (bei Caussade),Jean dolét,Jean,Dolet,kind,m,,,,Saint-Sernin,,,sicher,,1732,1732,
+MS1731-13.2,1732-02-14,taufe,Saint-Sernin de Montevols (bei Caussade),antoine [dolét],Antoine,Dolet,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,antoine-dolet
+MS1731-13.3,1732-02-14,taufe,Saint-Sernin de Montevols (bei Caussade),anne gardes,Anne,Gardes,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,anne-gardes
+MS1731-13.4,1732-02-14,taufe,Saint-Sernin de Montevols (bei Caussade),Jean dolét,Jean,Dolet,pate,m,,,,,,,sicher,,1647,1725,
+MS1731-13.5,1732-02-14,taufe,Saint-Sernin de Montevols (bei Caussade),guilhalme gardes,Guillaumette,Gardes,patin,w,,,,,,,sicher,,1647,1725,
+MS1731-14.1,1732-02-24,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne maynard dit Candal,Jeanne,Maynard,kind,w,,,,Saint-Sernin,,,sicher,,1732,1732,
+MS1731-14.2,1732-02-24,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [maynard],Jean,Maynard,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,
+MS1731-14.3,1732-02-24,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne blau,Jeanne,Blau,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,
+MS1731-14.4,1732-02-24,taufe,Saint-Sernin de Montevols (bei Caussade),Jean queilles,Jean,Queilles,pate,m,,,,,,,sicher,,1647,1725,
+MS1731-14.5,1732-02-24,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne autine,Jeanne,Autine,patin,w,,,,,,,sicher,,1647,1725,
+MS1731-15.1,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),pierre laffite bourrut,Pierre,Lafite,braeutigam,m,,,,Saint-Sernin,,,sicher,,1662,1717,
+MS1731-15.2,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),Jeanne savi,Jeanne,Savi,braut,w,,,,Saint-Martin de Cesquières,,,sicher,,1672,1719,
+MS1731-15.3,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),Jean savi pere à l'Epouse,Jean,Savi,vater_braut,m,,,,,,ja,sicher,,1622,1700,
+MS1731-15.4,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),pierre laffite frere à l'Epous,Pierre,Lafite,zeuge,m,,,,,,,sicher,,1642,1718,
+MS1731-15.5,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),Jean combettes Mon parroissien,Jean,Combettes,zeuge,m,,,,Saint-Sernin,,,sicher,,1642,1718,jean-combettes
+MS1731-15.6,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),Mr baudus V.g.,,Baudus,erwaehnt,m,,vicaire général (Generalvikar von Cahors),,,,ja,sicher,,1642,1718,
+MS1731-15.7,1732-02-26,heirat,Saint-Sernin de Montevols (bei Caussade),Mr olié curé dud St Martin,,Olié,erwaehnt,m,,curé de Saint-Martin de Cesquières (Pfarrer),,Saint-Martin de Cesquières,,ja,sicher,,1642,1718,
+MS1731-16.1,1732-04-08,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jeanne puyol,Jeanne,Pujol,verstorben,w,43,,,Grésel (Réalville),,,sicher,,1683,1695,
+MS1731-16.2,1732-04-08,begraebnis,Saint-Sernin de Montevols (bei Caussade),Mr gisbért priéur de realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1642,1718,gisbert
+MS1731-17.1,1732-06-22,taufe,Saint-Sernin de Montevols (bei Caussade),Marie Miramoud dit astor,Marie,Miramond,kind,w,,,,Saint-Sernin,,,sicher,,1732,1732,
+MS1731-17.2,1732-06-22,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Miramoud],Jean,Miramond,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,
+MS1731-17.3,1732-06-22,taufe,Saint-Sernin de Montevols (bei Caussade),Margui[...] borios,Marguerite,Bories,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,
+MS1731-17.4,1732-06-22,taufe,Saint-Sernin de Montevols (bei Caussade),Jean borios,Jean,Bories,pate,m,,,,,,,sicher,,1647,1725,
+MS1731-17.5,1732-06-22,taufe,Saint-Sernin de Montevols (bei Caussade),Marie [Lücke],Marie,,patin,w,,,,,,,sicher,,1647,1725,
+MS1731-18.1,1732-06-26,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Soulié dit pionche,Jeanne,Soulié,kind,w,,,,Saint-Sernin,,,sicher,,1732,1732,
+MS1731-18.2,1732-06-26,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Soulié],Jean,Soulié,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,jean-soulie-pionche
+MS1731-18.3,1732-06-26,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Sabatié,Jeanne,Sabatié,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,jeanne-sabatie
+MS1731-18.4,1732-06-26,taufe,Saint-Sernin de Montevols (bei Caussade),Mr Morét ptre,,Moret,priester,m,,prêtre (Priester),,Caussade,,ja,sicher,,1644,1708,
+MS1731-19.1,1732-07-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jean oliu,Jean,Olieu,kind,m,,,,Saint-Sernin,,,sicher,Oliu,1732,1732,
+MS1731-19.2,1732-07-20,taufe,Saint-Sernin de Montevols (bei Caussade),antoine [oliu],Antoine,Olieu,vater,m,,,,Saint-Sernin,,,sicher,Oliu,1657,1716,jean-olieu
+MS1731-19.3,1732-07-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne labro,Jeanne,Labro,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,jeanne-labro
+MS1731-19.4,1732-07-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jean oliu frere,Jean,Olieu,pate,m,,,,,,,sicher,Oliu,1647,1725,
+MS1731-19.5,1732-07-20,taufe,Saint-Sernin de Montevols (bei Caussade),raymonde oliu soeur,Raymonde,Olieu,patin,w,,,,,,,sicher,Oliu,1647,1725,raymonde-olieu
+MS1731-20.1,1732-09-08,taufe,Saint-Sernin de Montevols (bei Caussade),anne besio,Anne,Besio,kind,w,,,,Saint-Sernin,,,sicher,,1732,1732,
+MS1731-20.2,1732-09-08,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [besio],Pierre,Besio,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,pierre-besio
+MS1731-20.3,1732-09-08,taufe,Saint-Sernin de Montevols (bei Caussade),françoise soulié,Françoise,Soulié,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,francoise-soulie-besio
+MS1731-20.4,1732-09-08,taufe,Saint-Sernin de Montevols (bei Caussade),bernard soulié,Bernard,Soulié,pate,m,,,,,,,sicher,,1647,1725,
+MS1731-20.5,1732-09-08,taufe,Saint-Sernin de Montevols (bei Caussade),anne miquél,Anne,Miquel,patin,w,,,,,,,sicher,,1647,1725,
+MS1731-21.1,1732-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Carbonnél,Jean,Carbonnel,braeutigam,m,,,nouveau catholique (Neukatholik),Saint-Sernin,,,sicher,,1662,1717,jean-carbonnel
+MS1731-21.2,1732-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Catherine bec,Catherine,Bec,braut,w,,,nouvelle catholique (Neukatholikin),Saint-Sernin,,,sicher,,1672,1719,catherine-bec
+MS1731-21.3,1732-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),antoine Carbonnél pere à l'épous,Antoine,Carbonnel,vater_braeutigam,m,,,,Saint-Sernin,,ja,sicher,,1622,1700,
+MS1731-21.4,1732-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean bec frere à l'Epouse,Jean,Bec,zeuge,m,,,,Saint-Sernin,,,sicher,,1642,1718,jean-bec
+MS1731-21.5,1732-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Carbonnél dit beletou,Jean,Carbonnel,zeuge,m,,,,Saint-Sernin,,,sicher,,1642,1718,
 R1731-0.1,1731-01-14,amtspersonen,Réalville,Gisbert,,Gisbert,priester,m,,"prêtre, prieur de Réalville (Prior)",,Réalville,ja,,sicher,,1643,1707,gisbert
 R1731-0.2,1731-01-14,amtspersonen,Réalville,Caors,,Caors,priester,m,,prêtre et vicaire (Priester und Vikar),,Réalville,ja,,sicher,,1643,1707,caors
 R1731-0.3,1731-01-14,amtspersonen,Réalville,Alard juge,,Alard,beamter,m,,juge (Richter von Réalville),,Réalville,ja,,sicher,,1646,1707,honore-alard
@@ -498,9 +586,12 @@ R1731-35.2,1731-07-01,taufe,Réalville,izaac [de fouissac],Isaac,Fouissac,vater,
 R1731-35.3,1731-07-01,taufe,Réalville,Jeanne burgeres,Jeanne,Burgères,mutter,w,,,,Falgas (Réalville),,,sicher,,1681,1716,jeanne-burgeres
 MS1732-0.1,1733-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Gerlié Curé,,Gerlié,priester,m,,curé (Pfarrer),,Saint-Sernin,ja,,sicher,,1645,1709,gerlie-nicolas
 MS1732-0.2,1733-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Liausu juge royal de Caussade,,Liausu,beamter,m,,juge royal (königlicher Richter von Caussade),,Caussade,ja,,sicher,,1648,1709,raymond-liausu
-MS1732-1.1,1732-09-17,taufe,Saint-Sernin de Montevols (bei Caussade),thoine Mathely dit Vergines,Antoine,Mathely,pate,m,,,,,,,sicher,,1647,1725,
-MS1732-1.2,1732-09-17,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Soulié,Jeanne,Soulié,patin,w,,,,,,,sicher,,1647,1725,
-MS1732-1.3,1732-09-17,taufe,Saint-Sernin de Montevols (bei Caussade),Mr gisbert prieur dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1642,1718,gisbert
+MS1732-1.1,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),thoine Mathely dit Vergines,Antoine,Mathely,pate,m,,,,,,,sicher,,1647,1725,
+MS1732-1.2,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Soulié,Jeanne,Soulié,patin,w,,,,,,,sicher,,1647,1725,
+MS1732-1.3,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),Mr gisbert prieur dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1642,1718,gisbert
+MS1732-1.4,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Delpéch,Jeanne,Delpech,kind,w,,,,Réalville,,,sicher,,1732,1732,
+MS1732-1.5,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Delpéch],Jean,Delpech,vater,m,,,,Réalville,,,sicher,,1657,1716,
+MS1732-1.6,1732-10-17,taufe,Saint-Sernin de Montevols (bei Caussade),thoinette bergines,Antoinette,Bergines,mutter,w,,,,Réalville,,,sicher,Vergines,1682,1717,
 MS1732-2.1,1732-10-18,taufe,Saint-Sernin de Montevols (bei Caussade),Marie Crabié,Marie,Crabié,kind,w,,,,Saint-Sernin,,,sicher,,1732,1732,
 MS1732-2.2,1732-10-18,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Crabié],Jean,Crabié,vater,m,,,,Saint-Sernin,,,sicher,,1657,1716,
 MS1732-2.3,1732-10-18,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne de David,Jeanne,David,mutter,w,,,,Saint-Sernin,,,sicher,,1682,1717,
@@ -518,25 +609,25 @@ MS1732-4.4,1733-01-04,taufe,Saint-Sernin de Montevols (bei Caussade),Joseph bori
 MS1732-4.5,1733-01-04,taufe,Saint-Sernin de Montevols (bei Caussade),Margueritte,Marguerite,,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-4.6,1733-01-04,taufe,Saint-Sernin de Montevols (bei Caussade),Sr du valada,,Valada,erwaehnt,m,,,Sieur,,,ja,sicher,,1643,1719,du-valada-gouzes
 MS1732-5.1,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),Jean laffitte,Jean,Lafite,kind,m,,,,Saint-Sernin,,,sicher,,1733,1733,
-MS1732-5.2,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [laffitte] dit bournut,Pierre,Lafite,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,
+MS1732-5.2,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [laffitte] dit bourrut,Pierre,Lafite,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,
 MS1732-5.3,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne laveran,Jeanne,Laveran,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
 MS1732-5.4,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),Jean laveran,Jean,Laveran,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-5.5,1733-02-07,taufe,Saint-Sernin de Montevols (bei Caussade),Marie laffitte,Marie,Lafite,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-6.1,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Combettes,Jean,Combettes,kind,m,,,,Saint-Sernin,,,sicher,,1733,1733,
-MS1732-6.2,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),autre Jean [Combettes],Jean,Combettes,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,
-MS1732-6.3,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),Marthe Massip,Marthe,Massip,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
+MS1732-6.2,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),autre Jean [Combettes],Jean,Combettes,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,jean-combettes-massip
+MS1732-6.3,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),Marthe Massip,Marthe,Massip,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,marthe-massip
 MS1732-6.4,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Combettes,Jean,Combettes,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-6.5,1733-02-15,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne barbe,Jeanne,Barbe,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-7.1,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),Jean bec,Jean,Bec,braeutigam,m,,,,Saint-Sernin,,,sicher,,1663,1718,jean-bec
-MS1732-7.2,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),françoise de barthe,Françoise,Barthe,braut,w,,,,Caussade,,,sicher,,1673,1720,francoise-barthe
+MS1732-7.2,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),françoise de barthe,Françoise,Barthe,braut,w,,,,Caussade,,,sicher,Barrés,1673,1720,francoise-barthe
 MS1732-7.3,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),hugues soulié oncle à l'Epoux,Hugues,Soulié,zeuge,m,,,,,nein,,sicher,,1643,1719,
 MS1732-7.4,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Combettes,Jean,Combettes,zeuge,m,,,,,nein,,sicher,,1643,1719,jean-combettes
 MS1732-7.5,1733-02-17,heirat,Saint-Sernin de Montevols (bei Caussade),Jean barthe pere à l'Epouse,Jean,Barthe,vater_braut,m,,,,,,ja,sicher,,1623,1701,
 MS1732-8.1,1733-03-20,begraebnis,Saint-Sernin de Montevols (bei Caussade),Bernard longueville,Bernard,Longueville,verstorben,m,50,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1677,1689,bernard-longueville
 MS1732-8.2,1733-03-20,begraebnis,Saint-Sernin de Montevols (bei Caussade),Sr Valada,,Valada,erwaehnt,m,,,Sieur,,,ja,sicher,,1643,1719,du-valada-gouzes
 MS1732-9.1,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),antoine Carbounel,Antoine,Carbonnel,kind,m,,,,Saint-Sernin,,,sicher,,1733,1733,
-MS1732-9.2,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Carbounel],Jean,Carbonnel,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,
-MS1732-9.3,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine bec,Catherine,Bec,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
+MS1732-9.2,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Carbounel],Jean,Carbonnel,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,jean-carbonnel
+MS1732-9.3,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine bec,Catherine,Bec,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,catherine-bec
 MS1732-9.4,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),antoine sicard,Antoine,Sicard,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-9.5,1733-07-12,taufe,Saint-Sernin de Montevols (bei Caussade),Margueritte francoequot,Marguerite,Francoequot,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-10.1,1733-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),Marie flourens,Marie,Flourens,kind,w,,,,Grezel (Réalville),,,sicher,,1733,1733,
@@ -549,13 +640,13 @@ MS1732-11.2,1733-08-16,taufe,Saint-Sernin de Montevols (bei Caussade),Raymond [M
 MS1732-11.3,1733-08-16,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne blau,Jeanne,Blau,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
 MS1732-11.4,1733-08-16,taufe,Saint-Sernin de Montevols (bei Caussade),iaques longou,Jacques,Longou,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-12.1,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),Jean dolet,Jean,Dolet,kind,m,,,,Saint-Sernin,,,sicher,,1733,1733,
-MS1732-12.2,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),antoine [dolet],Antoine,Dolet,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,
-MS1732-12.3,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),anne gardes,Anne,Gardes,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
+MS1732-12.2,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),antoine [dolet],Antoine,Dolet,vater,m,,,,Saint-Sernin,,,sicher,,1658,1717,antoine-dolet
+MS1732-12.3,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),anne gardes,Anne,Gardes,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,anne-gardes
 MS1732-12.4,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),iean dolet,Jean,Dolet,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-12.5,1733-09-04,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne gardes,Jeanne,Gardes,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-13.1,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),Pierre Couderc bourbou,Pierre,Couderc,kind,m,,,,Saint-Sernin,,,sicher,,1733,1733,
-MS1732-13.2,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),françois [Couderc] Métayer du sieur palmié,François,Couderc,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1658,1717,
-MS1732-13.3,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Rouce,Jeanne,Rouce,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,
+MS1732-13.2,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),françois [Couderc] Métayer du sieur palmié,François,Couderc,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1658,1717,francois-couderc
+MS1732-13.3,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Rouce,Jeanne,Roux,mutter,w,,,,Saint-Sernin,,,sicher,,1683,1718,jeanne-roux
 MS1732-13.4,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),pierre patot,Pierre,Patot,pate,m,,,,,,,sicher,,1648,1726,
 MS1732-13.5,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),Magdelaine Couderc,Madeleine,Couderc,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-13.6,1733-09-20,taufe,Saint-Sernin de Montevols (bei Caussade),sieur palmié,,Palmié,erwaehnt,m,,,Sieur,,,ja,sicher,,1643,1719,thomas-palmie-arzt
@@ -565,7 +656,7 @@ MS1732-14.3,1733-12-13,taufe,Saint-Sernin de Montevols (bei Caussade),françoise
 MS1732-14.4,1733-12-13,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Combettes,Jean,Combettes,pate,m,,,,,,,sicher,,1648,1726,jean-combettes
 MS1732-14.5,1733-12-13,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne bedé,Jeanne,Bedé,patin,w,,,,,,,sicher,,1648,1726,jeanne-bede
 MS1732-15.1,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),bernard Cagnac,Bernard,Cagnac,kind,m,,,,Gouzes (Saint-Sernin),,,sicher,,1733,1733,
-MS1732-15.2,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [Cagnac],Pierre,Cagnac,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1658,1717,
+MS1732-15.2,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [Cagnac],Pierre,Cagnac,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1658,1717,pierre-cagnac
 MS1732-15.3,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine gary,Catherine,Gary,mutter,w,,,,Gouzes (Saint-Sernin),,,sicher,,1683,1718,catherine-gary
 MS1732-15.4,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),bernard gary,Bernard,Gary,pate,m,,,,,,,sicher,,1648,1726,bernard-gary
 MS1732-15.5,1733-12-20,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne gary,Jeanne,Gary,patin,w,,,,,,,sicher,,1648,1726,jeanne-gary
@@ -576,8 +667,8 @@ MS1732-16.4,1733-02-18,taufe,Saint-Sernin de Montevols (bei Caussade),Jean roumi
 MS1732-16.5,1733-02-18,taufe,Saint-Sernin de Montevols (bei Caussade),antoinette Cussu,Antoinette,Cussu,patin,w,,,,,,,sicher,,1648,1726,
 MS1732-16.6,1733-02-18,taufe,Saint-Sernin de Montevols (bei Caussade),Sr teulieres avocat,,Teulières,erwaehnt,m,,avocat (Advokat),Sieur,,,ja,sicher,,1643,1719,jean-teulieres-avocat
 MS1732-17.1,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),Pierre besio,Pierre,Besio,kind,m,,,,Gouzes (Saint-Sernin),,,sicher,,1734,1734,
-MS1732-17.2,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),autre pierre [besio],Pierre,Besio,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1659,1718,
-MS1732-17.3,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),françoise soulié,Françoise,Soulié,mutter,w,,,,Gouzes (Saint-Sernin),,,sicher,,1684,1719,
+MS1732-17.2,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),autre pierre [besio],Pierre,Besio,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1659,1718,pierre-besio
+MS1732-17.3,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),françoise soulié,Françoise,Soulié,mutter,w,,,,Gouzes (Saint-Sernin),,,sicher,,1684,1719,francoise-soulie-besio
 MS1732-17.4,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),pierre bec,Pierre,Bec,pate,m,,,,,,,sicher,,1649,1727,
 MS1732-17.5,1734-01-10,taufe,Saint-Sernin de Montevols (bei Caussade),antoinette besio,Antoinette,Besio,patin,w,,,,,,,sicher,,1649,1727,
 MS1732-18.1,1734-01-22,begraebnis,Saint-Sernin de Montevols (bei Caussade),Catherine lugan,Catherine,Lugan,verstorben,w,70,,,Grezel (Réalville),,,sicher,,1655,1673,
@@ -588,15 +679,15 @@ MS1732-19.3,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),delle Jean
 MS1732-19.4,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),sieur aliés bourgeois de Caussade,,Aliès,pate,m,,,"Sieur, bourgeois (Bürger)",Caussade,,,sicher,,1649,1727,
 MS1732-19.5,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),demoiselle anne l'hopital,Anne,Lhospital,patin,w,,,Demoiselle,,,,sicher,,1649,1727,
 MS1732-19.6,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),Jacques breilliac,Jacques,Breilhac,pate_vertreter,m,,,,,,,sicher,,1649,1722,
-MS1732-19.7,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne sabatié,Jeanne,Sabatié,patin_vertreterin,w,,,,,,,sicher,,1649,1722,
+MS1732-19.7,1734-04-04,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne sabatié,Jeanne,Sabatié,patin_vertreterin,w,,,,,,,sicher,,1649,1722,jeanne-sabatie
 MS1732-20.1,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),Marie bec,Marie,Bec,kind,w,,,,Saint-Sernin,,,sicher,,1734,1734,
 MS1732-20.2,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [bec],Jean,Bec,vater,m,,,,Saint-Sernin,,,sicher,,1659,1718,jean-bec
-MS1732-20.3,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),françoise barrés,Françoise,Barrés,mutter,w,,,,Saint-Sernin,,,sicher,,1684,1719,francoise-barthe
+MS1732-20.3,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),françoise barrés,Françoise,Barrés,mutter,w,,,,Saint-Sernin,,,sicher,Barthe,1684,1719,francoise-barthe
 MS1732-20.4,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Combettes,Jean,Combettes,pate,m,,,,,,,sicher,,1649,1727,jean-combettes
 MS1732-20.5,1734-04-16,taufe,Saint-Sernin de Montevols (bei Caussade),Marie berbié,Marie,Berbié,patin,w,,,,,,,sicher,,1649,1727,
 MS1732-21.1,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),hugues olieu,Hugues,Olieu,kind,m,,,,Saint-Sernin,,,sicher,,1734,1734,
-MS1732-21.2,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [olieu],Jean,Olieu,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1659,1718,
-MS1732-21.3,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne labro,Jeanne,Labro,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1684,1719,
+MS1732-21.2,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [olieu],Jean,Olieu,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1659,1718,jean-olieu
+MS1732-21.3,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne labro,Jeanne,Labro,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1684,1719,jeanne-labro
 MS1732-21.4,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),huges pouselgues,Hugues,Pouzelgues,pate,m,,,,,,,sicher,,1649,1727,
 MS1732-21.5,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne bedé,Jeanne,Bedé,patin,w,,,,,,,sicher,,1649,1727,jeanne-bede
 MS1732-21.6,1734-05-25,taufe,Saint-Sernin de Montevols (bei Caussade),Sr Cabos,,Cabos,erwaehnt,m,,,Sieur,,,ja,sicher,,1644,1720,laurens-cabos
@@ -607,8 +698,8 @@ MS1732-22.4,1734-05-30,taufe,Saint-Sernin de Montevols (bei Caussade),Jean gisbe
 MS1732-22.5,1734-05-30,taufe,Saint-Sernin de Montevols (bei Caussade),thoinette Miquel,Antoinette,Miquel,patin,w,,,,Grinhard (Monteils),,,sicher,,1649,1727,
 MS1732-23.1,1734-06-05,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jean andrieu,Jean,Andrieu,verstorben,m,50,,,Saint-Sernin,,,sicher,,1678,1690,
 MS1732-24.1,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),Jean prevost,Jean,Prévôt,kind,m,,,,Saint-Sernin,,,sicher,,1734,1734,
-MS1732-24.2,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),sieur Jean [prevost] bourgeois,Jean,Prévôt,vater,m,,,"Sieur, bourgeois (Bürger)",Caussade,ja,,sicher,,1659,1718,
-MS1732-24.3,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),demoiselle delphine de seguy,Delphine,Seguy,mutter,w,,,Demoiselle,Saint-Sernin,,,sicher,,1684,1719,
+MS1732-24.2,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),sieur Jean [prevost] bourgeois,Jean,Prévôt,vater,m,,,"Sieur, bourgeois (Bürger)",Caussade,ja,,sicher,,1659,1718,jean-jacques-prevot
+MS1732-24.3,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),demoiselle delphine de seguy,Delphine,Seguy,mutter,w,,,Demoiselle,Saint-Sernin,,,sicher,,1684,1719,delphine-seguy
 MS1732-24.4,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),Jean puyol,Jean,Pujol,pate,m,,,,,,,sicher,,1649,1727,
 MS1732-24.5,1734-07-14,taufe,Saint-Sernin de Montevols (bei Caussade),Marie labelle,Marie,Labelle,patin,w,,,,,,,sicher,,1649,1727,
 MS1732-25.1,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),Victor molinié,Victor,Molinié,kind,m,,,,Saint-Sernin,,,sicher,,1734,1734,
@@ -618,13 +709,129 @@ MS1732-25.4,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),noble vict
 MS1732-25.5,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),Noble demoiselle jeanne de lolmie du colombié,Jeanne,de Lolmie,patin,w,,,noble Demoiselle (adlig),Colombié (Caussade),ja,,sicher,,1649,1727,
 MS1732-25.6,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),jean teulieres bourgeois,Jean,Teulières,zeuge,m,,,bourgeois (Bürger),,ja,,sicher,,1644,1720,jean-teulieres-avocat
 MS1732-25.7,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),raymond brandouy bourgeois,Raymond,Brandoui,zeuge,m,,,bourgeois (Bürger),,ja,,sicher,,1644,1720,
-MS1732-25.8,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),Delpech curé de labeneche,,Delpech,priester,m,,curé (Pfarrer),,Labenèche,ja,,sicher,,1646,1710,
+MS1732-25.8,1734-08-14,taufe,Saint-Sernin de Montevols (bei Caussade),Delpech curé de labeneche,,Delpech,priester,m,,curé (Pfarrer),,Labenèche,ja,,sicher,,1646,1710,delpech-labeneche
 MS1732-26.1,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),bernard rousse soulié,Bernard,Soulié,braeutigam,m,,,,Gouzes (Saint-Sernin),,,sicher,,1664,1719,
 MS1732-26.2,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Marie Mestre,Marie,Mestre,braut,w,,,,Réalville,,,sicher,,1674,1721,
-MS1732-26.3,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean rousse soulié pere à l'Epoux,Jean,Soulié,vater_braeutigam,m,,,,Gouzes (Saint-Sernin),nein,,sicher,,1624,1702,
+MS1732-26.3,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean rousse soulié pere à l'Epoux,Jean,Soulié,vater_braeutigam,m,,,,Gouzes (Saint-Sernin),nein,,sicher,,1624,1702,jean-soulie-rousse
 MS1732-26.4,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Massipou oncle à l'Epouse,Jean,Massipou,zeuge,m,,,,,nein,,sicher,,1644,1720,
 MS1732-26.5,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Combettes Nostre parroissien,Jean,Combettes,zeuge,m,,,,Saint-Sernin,nein,,sicher,,1644,1720,jean-combettes
 MS1732-26.6,1734-09-16,heirat,Saint-Sernin de Montevols (bei Caussade),Mr gisbert prieur dud realville,,Gisbert,erwaehnt,m,,prieur de Réalville (Prior),,Réalville,,ja,sicher,,1644,1720,gisbert
+MS1735-0.1,1735-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),"Gerlié Curé, 1736 enciên Curé",,Gerlié,priester,m,,"curé (Pfarrer), seit 1736 ancien curé (ehemaliger Pfarrer)",,Saint-Sernin,ja,,sicher,,1647,1711,gerlie-nicolas
+MS1735-0.2,1735-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Liausu juge,,Liausu,beamter,m,,juge royal (königlicher Richter von Caussade),,Caussade,ja,,sicher,,1650,1711,raymond-liausu
+MS1735-0.3,1735-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Lafont ptre et vicaire de St Sernin,,Lafont,priester,m,,vicaire (Vikar),,Saint-Sernin,ja,,sicher,,1647,1711,
+MS1735-1.1,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),Raymond bordes,Raymond,Bordes,kind,m,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-1.2,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [bordes],Jean,Bordes,vater,m,,,,Saint-Sernin,,,sicher,,1660,1719,
+MS1735-1.3,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),anne Chanabé,Anne,Chanabé,mutter,w,,,,Saint-Sernin,,,sicher,,1685,1720,
+MS1735-1.4,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),raymond bordes,Raymond,Bordes,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-1.5,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),guilhaume Soulié,Guillaume,Soulié,pate_vertreter,m,,,,,,,sicher,,1650,1723,
+MS1735-1.6,1735-01-06,taufe,Saint-Sernin de Montevols (bei Caussade),Marguot teulieres,Marguerite,Teulières,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-2.1,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [ruamps],Jean,Ruamps,kind,m,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-2.2,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),piérre ruamps,Pierre,Ruamps,vater,m,,,,Saint-Sernin,ja,,sicher,,1660,1719,pierre-ruamps
+MS1735-2.3,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne bédé,Jeanne,Bedé,mutter,w,,,,Treillou (Mühle),,,sicher,,1685,1720,jeanne-bede
+MS1735-2.4,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jean bédé,Jean,Bedé,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-2.5,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne labro,Jeanne,Labro,patin,w,,,,,,,sicher,,1650,1728,jeanne-labro
+MS1735-2.6,1735-02-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jean bédé munier de tréillou,Jean,Bedé,erwaehnt,m,,meunier (Müller),,Treillou (Mühle),,ja,sicher,,1645,1721,
+MS1735-3.1,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),Jean gabén,Jean,Gaben,braeutigam,m,,,,Saint-Pierre de Lherm (La Bénèche),,,sicher,,1665,1720,
+MS1735-3.2,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),Jeanné gouses,Jeanne,Gouzes,braut,w,,,,Saint-Sernin,,,sicher,,1675,1722,
+MS1735-3.3,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),Jean gilis parrain à l'Epous,Jean,Gilis,zeuge,m,,,,,,,sicher,,1645,1721,
+MS1735-3.4,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),Jean combéttes,Jean,Combettes,zeuge,m,,,,,,,sicher,,1645,1721,jean-combettes
+MS1735-3.5,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),pierre gouses frere à l'Epouse,Pierre,Gouzes,zeuge,m,,,,,,,sicher,,1645,1721,
+MS1735-3.6,1735-02-08,heirat,Saint-Sernin de Montevols (bei Caussade),Monsieur délpéch Curé dud St pierre,,Delpech,erwaehnt,m,,curé de Labenèche (Pfarrer),,Saint-Pierre de Lherm (La Bénèche),,ja,sicher,,1645,1721,delpech-labeneche
+MS1735-4.1,1735-03-19,begraebnis,Saint-Sernin de Montevols (bei Caussade),guilhalme laffitte,Guillaumette,Lafite,verstorben,w,70,,,Grésel (Réalville),,,sicher,,1656,1674,
+MS1735-4.2,1735-03-19,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jean Savi Nontou,Jean,Savi,ehemann,m,,,,Grésel (Réalville),,,sicher,,1625,1717,
+MS1735-4.3,1735-03-19,begraebnis,Saint-Sernin de Montevols (bei Caussade),"Mr Caors, vicaire dud realville",,Caors,erwaehnt,m,,vicaire (Vikar von Réalville),,Réalville,,ja,sicher,,1645,1721,caors
+MS1735-4.4,1735-03-19,begraebnis,Saint-Sernin de Montevols (bei Caussade),Mr delpéch curé de la benechie,,Delpech,priester,m,,curé de Labenèche (Pfarrer),,Saint-Pierre de Lherm (La Bénèche),,ja,sicher,,1647,1711,delpech-labeneche
+MS1735-5.1,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),sieur Jean Jacques prevorst,Jean-Jacques,Prévôt,braeutigam,m,,,Sieur,,ja,,sicher,,1665,1720,jean-jacques-prevot
+MS1735-5.2,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),demoiselle delphine de segui,Delphine,Seguy,braut,w,,,Demoiselle,,ja,,sicher,,1675,1722,delphine-seguy
+MS1735-5.3,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),Jean coignét,Jean,Coignet,zeuge,m,,,,,ja,,sicher,,1645,1721,
+MS1735-5.4,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),lavernhe,,Lavernhe,zeuge,m,,,,,ja,,sicher,,1645,1721,
+MS1735-5.5,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),Marconié,,Marconié,zeuge,m,,,,,ja,,sicher,,1645,1721,
+MS1735-5.6,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),Ricard chanoine reguliér,,Ricard,priester,m,,chanoine régulier (Regularkanoniker in Cahors),,Cahors,ja,,sicher,,1647,1711,
+MS1735-5.7,1735-03-19,heirat,Saint-Sernin de Montevols (bei Caussade),aurussec lieutenant de l'official,,Aurussec,erwaehnt,m,,lieutenant de l'official (Stellvertreter des kirchlichen Richters),,Cahors,,ja,sicher,,1645,1721,
+MS1735-6.1,1735-03-23,begraebnis,Saint-Sernin de Montevols (bei Caussade),Monsieur Jean Segur enciên régent de Caussade,Jean,Ségur,verstorben,m,80,ancien régent (ehemaliger Schulmeister),Monsieur,Canteloup (Saint-Sernin),,,sicher,,1645,1665,jean-segur
+MS1735-7.1,1735-03-26,begraebnis,Saint-Sernin de Montevols (bei Caussade),Marie bédé,Marie,Bedé,verstorben,w,18,,,Saint-Sernin,,,sicher,,1714,1720,
+MS1735-7.2,1735-03-26,begraebnis,Saint-Sernin de Montevols (bei Caussade),guilhaume [bédé],Guillaume,Bedé,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1660,1719,guillaume-bede
+MS1735-7.3,1735-03-26,begraebnis,Saint-Sernin de Montevols (bei Caussade),Catherine carbonnél,Catherine,Carbonnel,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1685,1720,catherine-carbonnel
+MS1735-7.4,1735-03-26,begraebnis,Saint-Sernin de Montevols (bei Caussade),Madame de Valada,,Valada,erwaehnt,w,,,Madame,,,ja,sicher,,1645,1721,
+MS1735-8.1,1735-04-20,begraebnis,Saint-Sernin de Montevols (bei Caussade),antoine griumard dit Magréscaux,Antoine,Griumard,verstorben,m,80,,,Saint-Sernin,,,sicher,,1645,1665,
+MS1735-9.1,1735-04-29,begraebnis,Saint-Sernin de Montevols (bei Caussade),françoise boeuissou,Françoise,Bouissou,verstorben,w,70,,,Saint-Sernin,,,sicher,,1656,1674,
+MS1735-9.2,1735-04-29,begraebnis,Saint-Sernin de Montevols (bei Caussade),susd griumard,Antoine,Griumard,ehemann,m,,,,Saint-Sernin,,nein,sicher,,1605,1717,
+MS1735-10.1,1735-05-28,begraebnis,Saint-Sernin de Montevols (bei Caussade),Marguot tréilles,Marguerite,Treilles,verstorben,w,55,,,Saint-Sernin,,,sicher,,1673,1687,
+MS1735-10.2,1735-05-28,begraebnis,Saint-Sernin de Montevols (bei Caussade),raymond béc,Raymond,Bec,ehemann,m,,,,Saint-Sernin,,,sicher,,1625,1717,
+MS1735-11.1,1735-06-05,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine dolét,Catherine,Dolet,kind,w,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-11.2,1735-06-05,taufe,Saint-Sernin de Montevols (bei Caussade),antoine [dolét],Antoine,Dolet,vater,m,,,,Saint-Sernin,,,sicher,,1660,1719,antoine-dolet
+MS1735-11.3,1735-06-05,taufe,Saint-Sernin de Montevols (bei Caussade),anne guardes,Anne,Gardes,mutter,w,,,,Saint-Sernin,,,sicher,,1685,1720,anne-gardes
+MS1735-11.4,1735-06-05,taufe,Saint-Sernin de Montevols (bei Caussade),Jean laffite,Jean,Lafite,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-11.5,1735-06-05,taufe,Saint-Sernin de Montevols (bei Caussade),catherine guardes,Catherine,Gardes,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-12.1,1735-06-24,begraebnis,Saint-Sernin de Montevols (bei Caussade),Pierre chambért dit barlan,Pierre,Chambert,verstorben,m,40,,,Saint-Sernin,,,sicher,,1690,1700,
+MS1735-13.1,1735-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),antoine Raynal,Antoine,Raynal,kind,m,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-13.2,1735-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),pierre [Raynal],Pierre,Raynal,vater,m,,,,Saint-Sernin,,,sicher,,1660,1719,
+MS1735-13.3,1735-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),Catin peyriéres,Catherine,Peyrières,mutter,w,,,,Saint-Sernin,,,sicher,,1685,1720,
+MS1735-13.4,1735-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),antoine Lacam,Antoine,Lacam,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-13.5,1735-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),Marie raynal,Marie,Raynal,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-14.1,1735-11-06,taufe,Saint-Sernin de Montevols (bei Caussade),Margueritte maynard,Marguerite,Maynard,kind,w,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-14.2,1735-11-06,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne blanc,Jeanne,Blanc,mutter,w,,,,Saint-Sernin,,,sicher,Blau,1685,1720,
+MS1735-14.3,1735-11-06,taufe,Saint-Sernin de Montevols (bei Caussade),pierre coustou dit perry,Pierre,Coustou,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-14.4,1735-11-06,taufe,Saint-Sernin de Montevols (bei Caussade),Margueritte peyroutou,Marguerite,Peyroutou,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-15.1,1735-12-18,taufe,Saint-Sernin de Montevols (bei Caussade),Pierre Combettes,Pierre,Combettes,kind,m,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-15.2,1735-12-18,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Combettes],Jean,Combettes,vater,m,,,,Saint-Sernin,,,sicher,,1660,1719,jean-combettes-massip
+MS1735-15.3,1735-12-18,taufe,Saint-Sernin de Montevols (bei Caussade),Marthe Massip,Marthe,Massip,mutter,w,,,,Saint-Sernin,,,sicher,,1685,1720,marthe-massip
+MS1735-15.4,1735-12-18,taufe,Saint-Sernin de Montevols (bei Caussade),pierre baleye,Pierre,Baleye,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-15.5,1735-12-18,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine Cassan,Catherine,Cassan,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-16.1,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),antoinette laffitte,Antoinette,Lafite,kind,w,,,,Saint-Sernin,,,sicher,,1735,1735,
+MS1735-16.2,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),guilhaume [laffitte],Guillaume,Lafite,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1660,1719,
+MS1735-16.3,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Couderc,Jeanne,Couderc,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1685,1720,
+MS1735-16.4,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),pierre berlhac,Pierre,Berlhac,pate,m,,,,,,,sicher,,1650,1728,
+MS1735-16.5,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),antoinette Mouréns,Antoinette,Mourens,patin,w,,,,,,,sicher,,1650,1728,
+MS1735-16.6,1735-08-03,taufe,Saint-Sernin de Montevols (bei Caussade),Mr de ladauge,,Ladauge,erwaehnt,m,,,Monsieur,,,ja,sicher,,1645,1721,
+MS1735-17.1,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),arnaud longagne,Arnaud,Longagne,braeutigam,m,,,,Caussade,,,sicher,,1666,1721,
+MS1735-17.2,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),Marie Massip,Marie,Massip,braut,w,,,,Saint-Sernin,,,sicher,,1676,1723,
+MS1735-17.3,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),pierre laffite,Pierre,Lafite,erwaehnt,m,,,,,,nein,sicher,,1606,1722,
+MS1735-17.4,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),Jean Massip frere à l'epouse,Jean,Massip,zeuge,m,,,,,,,sicher,,1646,1722,
+MS1735-17.5,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),. . . . longagne pere a l'Epous,,Longagne,vater_braeutigam,m,,,,,,ja,sicher,,1626,1704,
+MS1735-17.6,1736-01-07,heirat,Saint-Sernin de Montevols (bei Caussade),pierre laffite bourrut,Pierre,Lafite,zeuge,m,,,,,,,sicher,,1646,1722,
+MS1735-18.1,1736-02-12,taufe,Saint-Sernin de Montevols (bei Caussade),françois olieu,François,Olieu,kind,m,,,,Saint-Sernin,,,sicher,,1736,1736,
+MS1735-18.2,1736-02-12,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [olieu],Jean,Olieu,vater,m,,,,Saint-Sernin,,,sicher,,1661,1720,jean-olieu
+MS1735-18.3,1736-02-12,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Labro,Jeanne,Labro,mutter,w,,,,Saint-Sernin,,,sicher,,1686,1721,jeanne-labro
+MS1735-18.4,1736-02-12,taufe,Saint-Sernin de Montevols (bei Caussade),françois olieu frere,François,Olieu,pate,m,,,,,,,sicher,,1651,1729,
+MS1735-18.5,1736-02-12,taufe,Saint-Sernin de Montevols (bei Caussade),raymonde olieu soeur,Raymonde,Olieu,patin,w,,,,,,,sicher,,1651,1729,raymonde-olieu
+MS1735-19.1,1736-02-19,taufe,Saint-Sernin de Montevols (bei Caussade),anne Soulié,Anne,Soulié,kind,w,,,,Saint-Sernin,,,sicher,,1736,1736,
+MS1735-19.2,1736-02-19,taufe,Saint-Sernin de Montevols (bei Caussade),Jean Soulié dit pionche,Jean,Soulié,vater,m,,,,Saint-Sernin,,,sicher,,1661,1720,jean-soulie-pionche
+MS1735-19.3,1736-02-19,taufe,Saint-Sernin de Montevols (bei Caussade),Jeanne Sabatié,Jeanne,Sabatié,mutter,w,,,,Saint-Sernin,,,sicher,,1686,1721,jeanne-sabatie
+MS1735-19.4,1736-02-19,taufe,Saint-Sernin de Montevols (bei Caussade),barthélémy galatian,Barthélemy,Galatian,pate,m,,,,,,,sicher,,1651,1729,
+MS1735-19.5,1736-02-19,taufe,Saint-Sernin de Montevols (bei Caussade),anne ruamps,Anne,Ruamps,patin,w,,,,,,,sicher,,1651,1729,
+MS1735-20.1,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Elisabét soulié [statt bec],Elisabeth,Bec,kind,w,,,,Saint-Sernin,,,sicher,Soulié,1736,1736,elisabeth-bec
+MS1735-20.2,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [bec],Jean,Bec,vater,m,,,,Saint-Sernin,,,sicher,,1661,1720,jean-bec
+MS1735-20.3,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),françoise barrés,Françoise,Barrés,mutter,w,,,,Saint-Sernin,,,sicher,,1686,1721,francoise-barthe
+MS1735-20.4,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),pierre Soulié,Pierre,Soulié,pate,m,,,,,,,sicher,,1651,1729,
+MS1735-20.5,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Margueritte béc,Marguerite,Bec,patin,w,,,,,,,sicher,,1651,1729,
+MS1735-21.1,1736-06-11,begraebnis,Saint-Sernin de Montevols (bei Caussade),bertrand laffite dit pichou,Bertrand,Lafite,verstorben,m,,,,Bourrut (Saint-Sernin),,,sicher,,1646,1722,
+MS1735-22.1,1736-09-11,begraebnis,Saint-Sernin de Montevols (bei Caussade),Jean Soulié dit rousse,Jean,Soulié,verstorben,m,60,,,Saint-Sernin,,,sicher,,1668,1684,jean-soulie-rousse
+MS1735-23.1,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Elisabeth Bec,Elisabeth,Bec,kind,w,,,,Gouzes (Saint-Sernin),,,sicher,,1736,1736,elisabeth-bec
+MS1735-23.2,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),jean [Bec],Jean,Bec,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1661,1720,jean-bec
+MS1735-23.3,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Francoise Barres,Françoise,Barrés,mutter,w,,,,Gouzes (Saint-Sernin),,,sicher,,1686,1721,francoise-barthe
+MS1735-23.4,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),pierre Soulié,Pierre,Soulié,pate,m,,,,,,,sicher,,1651,1729,
+MS1735-23.5,1736-04-15,taufe,Saint-Sernin de Montevols (bei Caussade),Marguerite Bec,Marguerite,Bec,patin,w,,,,,,,sicher,,1651,1729,
+MS1735-24.1,1736-09-16,taufe,Saint-Sernin de Montevols (bei Caussade),Jeane Carbonel,Jeanne,Carbonnel,kind,w,,,,Gouzes (Saint-Sernin),,,sicher,,1736,1736,
+MS1735-24.2,1736-09-16,taufe,Saint-Sernin de Montevols (bei Caussade),Jean [Carbonel],Jean,Carbonnel,vater,m,,,,Gouzes (Saint-Sernin),,,sicher,,1661,1720,jean-carbonnel
+MS1735-24.3,1736-09-16,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine Bec,Catherine,Bec,mutter,w,,,,Gouzes (Saint-Sernin),,,sicher,,1686,1721,catherine-bec
+MS1735-24.4,1736-09-16,taufe,Saint-Sernin de Montevols (bei Caussade),pierre ruans,Pierre,Ruamps,pate,m,,,,,,,sicher,,1651,1729,pierre-ruamps
+MS1735-24.5,1736-09-16,taufe,Saint-Sernin de Montevols (bei Caussade),marguerite Reinal,Marguerite,Raynal,patin,w,,,,,,,sicher,,1651,1729,
+MS1735-25.1,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),antoine massip,Antoine,Massip,kind,m,,,,Saint-Sernin,,,sicher,,1736,1736,
+MS1735-25.2,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),Guillaume [massip],Guillaume,Massip,vater,m,,métayer (Halbpächter),,Saint-Sernin,,,sicher,,1661,1720,
+MS1735-25.3,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),Jeane Moulis,Jeanne,Moulis,mutter,w,,métayère (Halbpächterin),,Saint-Sernin,,,sicher,,1686,1721,
+MS1735-25.4,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),antoine michel,Antoine,Michel,pate,m,,,,Monteils,,,sicher,,1651,1729,
+MS1735-25.5,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),Catherine touseri,Catherine,Touzéry,patin,w,,,,Lamolayrette,,,sicher,,1651,1729,
+MS1735-25.6,1736-09-23,taufe,Saint-Sernin de Montevols (bei Caussade),sieur palmié medecin,,Palmié,erwaehnt,m,,médecin (Arzt),Sieur,,,ja,sicher,,1646,1722,thomas-palmie-arzt
+MS1735-26.1,1736-12-23,taufe,Saint-Sernin de Montevols (bei Caussade),françoise castagné,Françoise,Castagné,kind,w,,,,Saint-Sernin,,,sicher,,1736,1736,francoise-castagne
+MS1735-26.2,1736-12-23,taufe,Saint-Sernin de Montevols (bei Caussade),jean castagné,Jean,Castagné,vater,m,,,,Saint-Sernin,,,sicher,,1661,1720,
+MS1735-26.3,1736-12-23,taufe,Saint-Sernin de Montevols (bei Caussade),jeanne roques,Jeanne,Roques,mutter,w,,,,Saint-Sernin,,,sicher,,1686,1721,
+MS1735-26.4,1736-12-23,taufe,Saint-Sernin de Montevols (bei Caussade),guillaume soullié,Guillaume,Soulié,pate,m,,,,,,,sicher,,1651,1729,
+MS1735-26.5,1736-12-23,taufe,Saint-Sernin de Montevols (bei Caussade),françoise lapeyre,Françoise,Lapeyre,patin,w,,,,,,,sicher,,1651,1729,
+MS1735-27.1,1736-12-31,begraebnis,Saint-Sernin de Montevols (bei Caussade),françoise castagné,Françoise,Castagné,verstorben,w,0,,,Saint-Sernin,,,sicher,,1735,1737,francoise-castagne
+MS1735-27.2,1736-12-31,begraebnis,Saint-Sernin de Montevols (bei Caussade),jean [castagné],Jean,Castagné,vater,m,,,,Saint-Sernin,,,sicher,,1661,1720,
+MS1735-27.3,1736-12-31,begraebnis,Saint-Sernin de Montevols (bei Caussade),jeanne roques,Jeanne,Roques,mutter,w,,,,Saint-Sernin,,,sicher,,1686,1721,
+MS1735-27.4,1736-12-31,begraebnis,Saint-Sernin de Montevols (bei Caussade),Gerlié curé de St Sernin,,Gerlié,priester,m,,curé (Pfarrer),,Saint-Sernin,ja,,sicher,,1648,1712,gerlie-francois
 C1737-0.1,1737-07-01,amtspersonen,Caussade,Lacroix vic,,Lacroix,priester,m,,vicaire (Vikar),,Caussade,ja,,sicher,,1649,1713,lacroix-vikar
 C1737-0.2,1737-07-01,amtspersonen,Caussade,Feyt Curé,,Feyt,priester,m,,curé (Pfarrer),,Caussade,ja,,sicher,,1649,1713,joseph-feyt
 C1737-1.1,1737-06-28,begraebnis,Caussade,guillaume massip,Guillaume,Massip,verstorben,m,1.25,,,Caussade,,,sicher,,1734,1737,
@@ -990,7 +1197,7 @@ C1737a-59.4,1737-05-14,heirat,Caussade,marguerite d'archetes [?],Marguerite,Arch
 C1737a-59.5,1737-05-14,heirat,Caussade,pierre miquel,Pierre,Miquel,vater_braut,m,,,,Grinhard (Monteils),,,sicher,,1627,1705,
 C1737a-59.6,1737-05-14,heirat,Caussade,marie prevot,Marie,Prévôt,mutter_braut,w,,,,Grinhard (Monteils),,,sicher,,1627,1707,
 C1737a-59.7,1737-05-14,heirat,Caussade,pierre rival hote,Pierre,Rival,zeuge,m,,hôte (Gastwirt),,,ja,,sicher,,1647,1723,
-C1737a-59.8,1737-05-14,heirat,Caussade,arnaud gerlié marchand,Arnaud,Gerlié,zeuge,m,,marchand (Kaufmann),,,ja,,sicher,,1647,1723,
+C1737a-59.8,1737-05-14,heirat,Caussade,arnaud gerlié marchand,Arnaud,Gerlié,zeuge,m,,marchand (Kaufmann),,,ja,,sicher,,1647,1723,arnaud-gerlie
 C1737a-59.9,1737-05-14,heirat,Caussade,pierre miquel laboureur,Pierre,Miquel,zeuge,m,,laboureur (Bauer mit eigenem Gespann),,,ja,,sicher,,1647,1723,
 C1737a-59.10,1737-05-14,heirat,Caussade,geraud Lacombe,Géraud,Lacombe,zeuge,m,,,,,ja,,sicher,,1647,1723,geraud-lacombe
 C1737a-59.11,1737-05-14,heirat,Caussade,J. Molinié,J.,Molinié,unterzeichner,m,,,,,ja,,sicher,,1647,1723,jean-molinie-kaufmann
@@ -1245,6 +1452,8 @@ S1908-29.2,1794-06-01,nachricht,Caussade,"Pionche, son métayer catholique",,Pio
 S1908-30.1,1685-01-01,nachricht,Caussade,Joseph Du Valada,Joseph,Valada,erwaehnt,m,,,,Caussade,,ja,sicher,,1595,1671,
 S1908-30.2,1685-01-01,nachricht,Caussade,Aldonce de Rigail,Aldonce,Rigail,ehefrau,w,,,,,,ja,sicher,,1575,1670,
 S1908-30.3,1685-01-01,nachricht,Caussade,Marguerite Du Valada,Marguerite,Valada,erwaehnt,w,,,,,,ja,sicher,,1595,1671,
+S1908-31.1,1699-01-01,nachricht,Caussade,le régent Ségur,,Ségur,erwaehnt,m,,régent (Schulmeister),,Caussade,,ja,sicher,,1609,1685,jean-segur
+S1908-31.2,1699-01-01,nachricht,Caussade,le sieur Gourlat,,Gourlat,erwaehnt,m,,régent (Schulmeister),Sieur,Caussade,,ja,sicher,,1609,1685,
 R1771-0.1,1771-09-29,amtspersonen,Réalville,hebray vicaire / m.e jean pierre hebray,Jean Pierre,Hebray,priester,m,,vicaire (Vikar),,Réalville,ja,,sicher,,1683,1747,hebray-vikar
 R1771-1.1,1771-09-29,taufe,Réalville,[…]armene,,[…]armene,erwaehnt,,,,,Réalville,,,unsicher,,1681,1757,
 R1771-1.2,1771-09-29,taufe,Réalville,jean Serrieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1681,1757,jean-serrieres

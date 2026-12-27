@@ -67,7 +67,11 @@ class Bestand(unittest.TestCase):
     def test_nur_moegliche_zuordnung_ist_im_netz_als_unsicher_markiert(self):
         """„Sr Cabos“ von 1734 hat keinen Vornamen; dass es Laurens war, ist nur möglich."""
         netz = (self.db.basis / "personen/netzwerk.md").read_text(encoding="utf-8")
-        self.assertIn("| Jean Olieu | Halbpächter (Person unsicher) | Laurens Cabos | MS1732-21 |", netz)
+        self.assertIn("| Jean Olieu, Halbpächter des Sieur Cabos | Halbpächter (Person unsicher) | Laurens Cabos | MS1732-21 |", netz)
+
+    def test_doppelname_mit_bindestrich_passt_zum_einzelnen_vornamen(self):
+        self.assertEqual(self.db.namen.vorname("Jean-Jacques", "Jean"), self.db.namen.vorname("Jean Jacques", "Jean"))
+        self.assertGreaterEqual(self.db.namen.vorname("Jean-Jacques", "Jean"), 0.8)
 
     def test_verlobte_eltern_gelten_nicht_als_verheiratet(self):
         self.assertIn(("C1737a-71.2", "verlobt", "C1737a-71.3", "ehe"), self.db.bez)

@@ -1,6 +1,6 @@
 <!-- Automatisch erzeugt von werkzeuge/personendb.py – nicht von Hand ändern. -->
 
-# Saint-Sernin de Montevols, Herbst 1732 bis September 1734
+# Saint-Sernin de Montevols, Oktober 1732 bis September 1734
 
 | Feld | Wert |
 |---|---|
@@ -8,7 +8,7 @@
 | Ort | Saint-Sernin de Montevols (bei Caussade) |
 | Quellenart | Kirchenbuch (katholisch) |
 | Jahr | 1733 |
-| Datierung | Sicher: Die Köpfe der Hefte nennen 1733 und 1734. Das erste Blatt gehört zum Vorjahr, weil es vor dem Heft von 1733 endet. Es beginnt mitten im Eintrag; der Monat des ersten Eintrags fehlt. |
+| Datierung | Sicher: Die Köpfe der Hefte nennen 1733 und 1734. Das erste Blatt gehört zum Heft von 1732, dessen Anfang in MS1731 steht. |
 | Schreiber | Gerlié, Pfarrer; ein Eintrag vom August 1734 von Delpech, Pfarrer von Labenèche |
 | Archiv | Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342) |
 | Signatur | fehlt noch |
@@ -58,37 +58,44 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1732-0.1 | Gerlié Curé | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | [Nicolas?] Gerlié, Pfarrer von Saint-Sernin |
+| MS1732-0.1 | Gerlié Curé | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | [Nicolas?] Gerlié, der alte Pfarrer von Saint-Sernin |
 | MS1732-0.2 | Liausu juge royal de Caussade | Beamter | juge royal (königlicher Richter von Caussade); Caussade; unterschreibt | Raymond Liausu, Richter von Caussade |
 
 
-## MS1732-1 · Taufe · [Name fehlt], Kind aus der Pfarrei Réalville
+## MS1732-1 · Taufe · Jeanne Delpech aus der Pfarrei Réalville
 
-**Eintrag:** 17.9.1732 (geschätzt) · **Randvermerk:** [bapte]Me · **Bild:** 1
+**Eintrag:** 17.10.1732 · **Geburt:** 15.10.1732 · **Randvermerk:** Bap / te Me · **Bild:** 1
 
 **Original**
 
 ```text
-[Anfang auf der fehlenden Seite davor]
-De M‹onsieu›r gisbert prieur dud‹it› realville, le 17‹e›me dud‹it› Mois,
+[Bild 305, letzte Zeilen:]
+Jeanne Delpéch fille à Jean, Et à thoinette bergines Mari‹és›
+de la parroisse de realville est Née lé 15.‹e›me 8.bre 1732
+baptisée dans Mon Eglise de S‹ain›t Sernin du Consantém‹en›t
+|| De M‹onsieu›r gisbert prieur dud‹it› realville, le 17.‹e›me dud‹it› Mois,
 Et an. parrain thoine Mathely dit Vergines, Mar‹rai›ne
 Jeanne Soulié. par Moy   Gerlié Curé
 ```
 
 **Übersetzung**
 
-> […] von Herrn Gisbert, Prior des genannten Réalville, am 17. desselben Monats und Jahres. Pate: Antoine Mathely, genannt Vergines. Patin: Jeanne Soulié. Durch mich, Gerlié, Pfarrer.
+> Jeanne Delpech, Tochter des Jean und der Antoinette Bergines, Eheleute aus der Pfarrei Réalville, ist am 15. Oktober 1732 geboren und in meiner Kirche Saint-Sernin mit Zustimmung des Herrn Gisbert, Priors des genannten Réalville, am 17. desselben Monats und Jahres getauft worden. Pate: Antoine Mathely, genannt Vergines. Patin: Jeanne Soulié. Durch mich, Gerlié, Pfarrer.
 
 **Anmerkungen**
 
-- Der Name des Kindes und die Eltern stehen auf der Seite davor (Bild 305). Gemeint ist wohl: mit Zustimmung des Priors von Réalville.
-- Der Monat fehlt. Er liegt vermutlich vor Oktober, weil der nächste Eintrag „octobre“ ausschreibt statt „desselben Monats“.
+- Der Anfang steht auf Bild 305 ([Seite 6 der Einheit MS1731](../1731-01_1732-09/seite-6.jpg)). Bis diese Seite vorlag, fehlten Name, Eltern und Monat.
+- „8bre“ heißt Oktober (octobre). „Bergines“ und „Vergines“ sind derselbe Name.
+- Der Vater trägt den Namen Delpech wie der Pate des Etienne Cabos von 1737. Hier handelt es sich um Leute aus der Pfarrei Réalville, ohne Titel und Beruf; eine Verbindung ist nicht belegt.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-1.1 | thoine Mathely dit Vergines | Pate | genannt „Vergines“ |  |
 | MS1732-1.2 | Jeanne Soulié | Patin |  |  |
 | MS1732-1.3 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1732-1.4 | Jeanne Delpéch | Kind | Réalville |  |
+| MS1732-1.5 | Jean [Delpéch] | Vater | Réalville |  |
+| MS1732-1.6 | thoinette bergines | Mutter | Réalville |  |
 
 
 ## MS1732-2 · Taufe · Marie Crabié
@@ -199,7 +206,7 @@ Gerlié Curé dud‹it› S‹ain›t Sernin
 **Original**
 
 ```text
-Jean laffitte fils à pierre dit [bournut?], Et à Jeanne laveran
+Jean laffitte fils à pierre dit [bourrut?], Et à Jeanne laveran
 Mariés de la presante parroisse est Né le 6‹e›me fevrier an
 susd‹it›, baptisé le lendemain. parrain Jean laveran, Mar‹rai›ne
 Marie laffitte. par Moy.   Gerlié Curé
@@ -212,7 +219,7 @@ Marie laffitte. par Moy.   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-5.1 | Jean laffitte | Kind | Saint-Sernin |  |
-| MS1732-5.2 | pierre [laffitte] dit bournut | Vater | Saint-Sernin; Beiname „bournut“, unsicher gelesen |  |
+| MS1732-5.2 | pierre [laffitte] dit bourrut | Vater | Saint-Sernin; Beiname „bourrut“, nach dem Weiler |  |
 | MS1732-5.3 | Jeanne laveran | Mutter | Saint-Sernin |  |
 | MS1732-5.4 | Jean laveran | Pate |  |  |
 | MS1732-5.5 | Marie laffitte | Patin |  |  |
@@ -242,13 +249,13 @@ Combettes, Mar‹rai›ne Jeanne [barbe?], par Moy   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-6.1 | Jean Combettes | Kind | Saint-Sernin |  |
-| MS1732-6.2 | autre Jean [Combettes] | Vater | Saint-Sernin |  |
-| MS1732-6.3 | Marthe Massip | Mutter | Saint-Sernin |  |
+| MS1732-6.2 | autre Jean [Combettes] | Vater | Saint-Sernin | Jean Combettes, verh. mit Marthe Massip |
+| MS1732-6.3 | Marthe Massip | Mutter | Saint-Sernin | Marthe Massip, verh. Combettes |
 | MS1732-6.4 | Jean Combettes | Pate |  |  |
 | MS1732-6.5 | Jeanne barbe | Patin | Nachname unsicher gelesen |  |
 
 
-## MS1732-7 · Heirat · Jean Bec und Françoise Barthe
+## MS1732-7 · Heirat · Jean Bec und Françoise Barthe (später: Barrés)
 
 **Eintrag:** 17.2.1733 · **Randvermerk:** Ma[ria]ge · **Bild:** 2
 
@@ -276,12 +283,13 @@ pere à l'Epouse.   Gerlié Curé
 
 - Der 17. Februar 1733 war Faschingsdienstag, der letzte Tag vor der Fastenzeit, in der keine Hochzeiten gefeiert wurden.
 - Der Vater der Braut ist mit einem Kreuzzeichen nachgetragen.
-- Genannt wird nur die Beichte des Bräutigams. Auflagen wie bei Laurens Cabos und Marie Rey 1729 gibt es nicht.
+- Genannt wird nur die Beichte des Bräutigams. Auflagen wie bei Laurens Cabos und Marie Rey 1729 gibt es nicht. Beim Paar Carbonnel und Bec fünf Monate vorher ist das anders: Es musste öffentlich abschwören (MS1731-21). Catherine Bec hatte einen Bruder Jean, wahrscheinlich diesen Bräutigam.
+- Der Name der Braut steht hier zweimal klar als „barthe“. In den Taufen ihrer Kinder heißt die Mutter dreimal „barrés“ (Einträge 20, MS1735-20 und MS1735-23).
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1732-7.1 | Jean bec | Bräutigam | Saint-Sernin | Jean Bec |
-| MS1732-7.2 | françoise de barthe | Braut | Caussade | Françoise Barthe, verh. Bec |
+| MS1732-7.1 | Jean bec | Bräutigam | Saint-Sernin | Jean Bec in Gouzes |
+| MS1732-7.2 | françoise de barthe | Braut | Caussade | Françoise Barthe oder Barrés, verh. Bec |
 | MS1732-7.3 | hugues soulié oncle à l'Epoux | Zeuge/Zeugin | Onkel des Bräutigams; kann nicht unterschreiben |  |
 | MS1732-7.4 | Jean Combettes | Zeuge/Zeugin | kann nicht unterschreiben | Jean Combettes in Montevols |
 | MS1732-7.5 | Jean barthe pere à l'Epouse | Vater der Braut |  |  |
@@ -338,8 +346,8 @@ Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-9.1 | antoine Carbounel | Kind | Saint-Sernin |  |
-| MS1732-9.2 | Jean [Carbounel] | Vater | Saint-Sernin |  |
-| MS1732-9.3 | Catherine bec | Mutter | Saint-Sernin |  |
+| MS1732-9.2 | Jean [Carbounel] | Vater | Saint-Sernin | Jean Carbonnel, Neukatholik |
+| MS1732-9.3 | Catherine bec | Mutter | Saint-Sernin | Catherine Bec, verh. Carbonnel, Neukatholikin |
 | MS1732-9.4 | antoine sicard | Pate |  |  |
 | MS1732-9.5 | Margueritte francoequot | Patin | Nachname unsicher gelesen |  |
 
@@ -421,8 +429,8 @@ par Moy.   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-12.1 | Jean dolet | Kind | Saint-Sernin |  |
-| MS1732-12.2 | antoine [dolet] | Vater | Saint-Sernin |  |
-| MS1732-12.3 | anne gardes | Mutter | Saint-Sernin |  |
+| MS1732-12.2 | antoine [dolet] | Vater | Saint-Sernin | Antoine Dolet |
+| MS1732-12.3 | anne gardes | Mutter | Saint-Sernin | Anne Gardes, verh. Dolet |
 | MS1732-12.4 | iean dolet | Pate |  |  |
 | MS1732-12.5 | Jeanne gardes | Patin |  |  |
 
@@ -435,7 +443,7 @@ par Moy.   Gerlié Curé
 
 ```text
 Pierre Couderc bourbou, fils à françois Métayer du
-sieur palmié, Et à Jeanne [Rouce?] Mariés de la p‹resen›te
+sieur palmié, Et à Jeanne Rouce Mariés de la p‹resen›te
 parroisse est Né le 16‹e›me du susd‹it› Mois, Et an, baptisé
 le 20‹e›me dud‹it›, parrain pierre patot, Marraine
 Magdelaine Couderc par Moy.   Gerlié Curé
@@ -444,18 +452,18 @@ Magdelaine Couderc par Moy.   Gerlié Curé
 
 **Übersetzung**
 
-> Pierre Couderc, genannt Bourbou, Sohn des François, Halbpächter des Sieur Palmié, und der Jeanne [Rouce?], Eheleute aus hiesiger Pfarrei, ist am 16. desselben Monats [September 1733] geboren und am 20. getauft worden. Pate: Pierre Patot. Patin: Madeleine Couderc. Durch mich, Gerlié, Pfarrer.
+> Pierre Couderc, genannt Bourbou, Sohn des François, Halbpächter des Sieur Palmié, und der Jeanne Roux, Eheleute aus hiesiger Pfarrei, ist am 16. desselben Monats [September 1733] geboren und am 20. getauft worden. Pate: Pierre Patot. Patin: Madeleine Couderc. Durch mich, Gerlié, Pfarrer.
 
 **Anmerkungen**
 
 - Erster Beleg für die Kaufmannsfamilie Palmié in den gelesenen Kirchenbüchern. Der Titel „sieur“ und der eigene Pachthof passen zu ihr, nicht zu dem schreibunkundigen Pierre Palmié in Malmary (MS1787-15).
-- Im Februar 1733 durfte Etienne Palmié in La Rochelle das Gut Campieu seinem Bruder Thomas, Arzt in Caussade, verkaufen (S1908-21). Der Besitzer hier könnte also Thomas sein. Ob Campieu in dieser Pfarrei lag, ist noch zu prüfen.
+- Im Februar 1733 durfte Etienne Palmié in La Rochelle das Gut Campieu seinem Bruder Thomas, Arzt in Caussade, verkaufen (S1908-21). Der Besitzer hier ist also wahrscheinlich Thomas: 1736 heißt der Besitzer „sieur palmié medecin“ (MS1735-25), 1731 noch „bourgeois“, mit denselben Halbpächtern (MS1731-4). Der Hof ist dann wahrscheinlich Campieu selbst.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-13.1 | Pierre Couderc bourbou | Kind | Saint-Sernin; „bourbou“ ist wohl ein Beiname der Familie |  |
-| MS1732-13.2 | françois [Couderc] Métayer du sieur palmié | Vater | métayer (Halbpächter); Saint-Sernin |  |
-| MS1732-13.3 | Jeanne Rouce | Mutter | Saint-Sernin; Nachname unsicher gelesen, auch „Roure“ möglich |  |
+| MS1732-13.2 | françois [Couderc] Métayer du sieur palmié | Vater | métayer (Halbpächter); Saint-Sernin | François Couderc, Halbpächter des Palmié |
+| MS1732-13.3 | Jeanne Rouce | Mutter | Saint-Sernin; geschrieben „Rouce“; 1731 „roux“ (MS1731-4) | Jeanne Roux, verh. Couderc |
 | MS1732-13.4 | pierre patot | Pate |  |  |
 | MS1732-13.5 | Magdelaine Couderc | Patin |  |  |
 | MS1732-13.6 | sieur palmié | erwähnt | Sieur; Besitzer eines Pachthofs | Thomas Palmié, Arzt in Caussade |
@@ -488,7 +496,7 @@ Marraine Jeanne bedé, par Moy,   Gerlié Curé
 | MS1732-14.2 | autre Jean [rousset] | Vater | Gouzes (Saint-Sernin) |  |
 | MS1732-14.3 | françoise borderies | Mutter | Gouzes (Saint-Sernin) |  |
 | MS1732-14.4 | Jean Combettes | Pate |  | Jean Combettes in Montevols |
-| MS1732-14.5 | Jeanne bedé | Patin |  | Jeanne Bedé |
+| MS1732-14.5 | Jeanne bedé | Patin |  | Jeanne Bedé, Tochter des Müllers von Treillou |
 
 
 ## MS1732-15 · Taufe · Bernard Cagnac
@@ -513,7 +521,7 @@ fin pour 1733
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-15.1 | bernard Cagnac | Kind | Gouzes (Saint-Sernin) |  |
-| MS1732-15.2 | pierre [Cagnac] | Vater | Gouzes (Saint-Sernin) |  |
+| MS1732-15.2 | pierre [Cagnac] | Vater | Gouzes (Saint-Sernin) | Pierre Cagnac |
 | MS1732-15.3 | Catherine gary | Mutter | Gouzes (Saint-Sernin) | Catherine Gary, verh. Cagnac |
 | MS1732-15.4 | bernard gary | Pate |  | Bernard Gary |
 | MS1732-15.5 | Jeanne gary | Patin |  | Jeanne Gary, verh. Mieulet |
@@ -583,8 +591,8 @@ de Ce   Gerlié Curé de S‹ain›t sernin
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-17.1 | Pierre besio | Kind | Gouzes (Saint-Sernin); Nachname unsicher gelesen |  |
-| MS1732-17.2 | autre pierre [besio] | Vater | Gouzes (Saint-Sernin) |  |
-| MS1732-17.3 | françoise soulié | Mutter | Gouzes (Saint-Sernin) |  |
+| MS1732-17.2 | autre pierre [besio] | Vater | Gouzes (Saint-Sernin) | Pierre Besio |
+| MS1732-17.3 | françoise soulié | Mutter | Gouzes (Saint-Sernin) | Françoise Soulié, verh. Besio |
 | MS1732-17.4 | pierre bec | Pate |  |  |
 | MS1732-17.5 | antoinette besio | Patin |  |  |
 
@@ -653,7 +661,7 @@ Jeanne sabatié. par Moy   Gerlié Curé
 | MS1732-19.4 | sieur aliés bourgeois de Caussade | Pate | Sieur, bourgeois (Bürger); Caussade |  |
 | MS1732-19.5 | demoiselle anne l'hopital | Patin | Demoiselle |  |
 | MS1732-19.6 | Jacques breilliac | Vertreter des Paten |  |  |
-| MS1732-19.7 | Jeanne sabatié | Vertreterin der Patin |  |  |
+| MS1732-19.7 | Jeanne sabatié | Vertreterin der Patin |  | Jeanne Sabatié, verh. Soulié |
 
 
 ## MS1732-20 · Taufe · Marie Bec
@@ -663,7 +671,7 @@ Jeanne sabatié. par Moy   Gerlié Curé
 **Original**
 
 ```text
-Marie {Jean} bec, fille à {autre} Jean, Et à françoise [barrés?] Mariés
+Marie {Jean} bec, fille à {autre} Jean, Et à françoise barrés Mariés
 de la presante parroisse est Née le [5‹e›me?] avril de la p‹resen›te
 année, bap‹ti›sée le [16‹e›me?] dud‹it›, parrain Jean Combettes, Mar-
 raine Marie berbié par Moy   Gerlié Curé
@@ -676,14 +684,14 @@ raine Marie berbié par Moy   Gerlié Curé
 **Anmerkungen**
 
 - Der Pfarrer schrieb zuerst „Jean“, Sohn eines „anderen Jean“, und verbesserte dann zu „Marie“.
-- Vielleicht das erste Kind des Paares aus Eintrag 7. Dort heißt die Braut aber Barthe, hier lesen wir eher Barrés.
+- Das erste bekannte Kind des Paares aus Eintrag 7. Dort heißt die Braut Barthe, hier und in zwei Einträgen von 1736 Barrés (MS1735-20 und MS1735-23).
 - Elf Tage zwischen Geburt und Taufe wären ungewöhnlich lang; beide Tageszahlen sind unsicher.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-20.1 | Marie bec | Kind | Saint-Sernin |  |
-| MS1732-20.2 | Jean [bec] | Vater | Saint-Sernin | Jean Bec |
-| MS1732-20.3 | françoise barrés | Mutter | Saint-Sernin; Nachname unsicher gelesen | Françoise Barthe, verh. Bec |
+| MS1732-20.2 | Jean [bec] | Vater | Saint-Sernin | Jean Bec in Gouzes |
+| MS1732-20.3 | françoise barrés | Mutter | Saint-Sernin | Françoise Barthe oder Barrés, verh. Bec |
 | MS1732-20.4 | Jean Combettes | Pate |  | Jean Combettes in Montevols |
 | MS1732-20.5 | Marie berbié | Patin |  |  |
 
@@ -711,16 +719,17 @@ Gerlié Curé
 
 - Ein Cabos besaß also im Mai 1734 einen Pachthof, den ein Bauernpaar für ihn bewirtschaftete. Weil der Pfarrer von Saint-Sernin die Taufe einträgt, lag der Hof sehr wahrscheinlich in dieser Pfarrei.
 - Der Vorname fehlt. Am ehesten ist es Laurens Cabos: Er trägt in Caussade denselben Titel „Sieur“ und gibt 1760 seinem Sohn zwei mit Weizen besäte Felder (S1760-1). Möglich sind auch sein Vater, ein Bruder oder ein anderer Cabos.
-- Die Patin Jeanne Bedé ist im Dezember 1733 auch Patin in Gouzes (Eintrag 14). Der Hof könnte also dort in der Nähe gelegen haben; das ist nur eine Vermutung.
+- Die Patin Jeanne Bedé ist die Tochter des Müllers von Treillou an der Lère (MS1735-2). Im Dezember 1733 ist sie auch Patin in Gouzes (Eintrag 14). Der Hof lag also vielleicht zwischen der Mühle und Gouzes; das ist nur eine Vermutung.
+- Das Halbpächterpaar lebt schon im Juli 1732 und noch im Februar 1736 in der Pfarrei (MS1731-19, MS1735-18).
 - Warum das Kind in Caussade getauft wurde, steht nicht da. Dasselbe geschah am 14. Juli mit dem Sohn des Jean Prévôt (Eintrag 24).
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-21.1 | hugues olieu | Kind | Saint-Sernin |  |
-| MS1732-21.2 | Jean [olieu] | Vater | métayer (Halbpächter); Saint-Sernin |  |
-| MS1732-21.3 | Jeanne labro | Mutter | métayère (Halbpächterin); Saint-Sernin |  |
+| MS1732-21.2 | Jean [olieu] | Vater | métayer (Halbpächter); Saint-Sernin | Jean Olieu, Halbpächter des Sieur Cabos |
+| MS1732-21.3 | Jeanne labro | Mutter | métayère (Halbpächterin); Saint-Sernin | Jeanne Labro, verh. Olieu |
 | MS1732-21.4 | huges pouselgues | Pate |  |  |
-| MS1732-21.5 | Jeanne bedé | Patin |  | Jeanne Bedé |
+| MS1732-21.5 | Jeanne bedé | Patin |  | Jeanne Bedé, Tochter des Müllers von Treillou |
 | MS1732-21.6 | Sr Cabos | erwähnt | Sieur; Besitzer eines Pachthofs, Vorname fehlt | Laurens Cabos |
 
 
@@ -798,12 +807,13 @@ en cette qualité   Gerlié Curé
 
 - Ein Bürger und eine „demoiselle“ haben ein Kind, sind für die Kirche aber „fiancés seulement“, nur verlobt. Der Vater bekennt sich mit seiner Unterschrift.
 - Protestanten hielten sich nach Pfarrer Feyt allein durch den Vertrag für verheiratet (S1728). Das könnte hier der Grund sein. Belegt ist es nicht.
+- Am 19. März 1735 werden die beiden in Cahors kirchlich getraut (MS1735-5). Von Religion ist dort keine Rede.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1732-24.1 | Jean prevost | Kind | Saint-Sernin |  |
-| MS1732-24.2 | sieur Jean [prevost] bourgeois | Vater | Sieur, bourgeois (Bürger); Caussade; unterschreibt |  |
-| MS1732-24.3 | demoiselle delphine de seguy | Mutter | Demoiselle; Saint-Sernin |  |
+| MS1732-24.2 | sieur Jean [prevost] bourgeois | Vater | Sieur, bourgeois (Bürger); Caussade; unterschreibt | Jean-Jacques Prévôt, Bürger von Caussade |
+| MS1732-24.3 | demoiselle delphine de seguy | Mutter | Demoiselle; Saint-Sernin | Delphine Seguy, verh. Prévôt |
 | MS1732-24.4 | Jean puyol | Pate |  |  |
 | MS1732-24.5 | Marie labelle | Patin |  |  |
 
@@ -847,7 +857,7 @@ faisant p‹ou›r m‹onsieu›r le curé de s‹ain›t sernin
 | MS1732-25.5 | Noble demoiselle jeanne de lolmie du colombié | Patin | noble Demoiselle (adlig); Colombié (Caussade); unterschreibt |  |
 | MS1732-25.6 | jean teulieres bourgeois | Zeuge/Zeugin | bourgeois (Bürger); unterschreibt | Jean Teulières, Advokat |
 | MS1732-25.7 | raymond brandouy bourgeois | Zeuge/Zeugin | bourgeois (Bürger); unterschreibt |  |
-| MS1732-25.8 | Delpech curé de labeneche | Geistlicher | curé (Pfarrer); Labenèche; vertritt den Pfarrer von Saint-Sernin; unterschreibt |  |
+| MS1732-25.8 | Delpech curé de labeneche | Geistlicher | curé (Pfarrer); Labenèche; vertritt den Pfarrer von Saint-Sernin; unterschreibt | Delpech, Pfarrer von Labenèche (Saint-Pierre de Lherm) |
 
 
 ## MS1732-26 · Heirat · Bernard Soulié und Marie Mestre
@@ -883,7 +893,7 @@ fin de 1734
 |---|---|---|---|---|
 | MS1732-26.1 | bernard rousse soulié | Bräutigam | Gouzes (Saint-Sernin); Beiname „rousse“ |  |
 | MS1732-26.2 | Marie Mestre | Braut | Réalville |  |
-| MS1732-26.3 | Jean rousse soulié pere à l'Epoux | Vater des Bräutigams | Gouzes (Saint-Sernin); Beiname „rousse“; kann nicht unterschreiben |  |
+| MS1732-26.3 | Jean rousse soulié pere à l'Epoux | Vater des Bräutigams | Gouzes (Saint-Sernin); Beiname „rousse“; kann nicht unterschreiben | Jean Soulié, genannt Rousse |
 | MS1732-26.4 | Jean Massipou oncle à l'Epouse | Zeuge/Zeugin | Onkel der Braut; kann nicht unterschreiben |  |
 | MS1732-26.5 | Jean Combettes Nostre parroissien | Zeuge/Zeugin | Saint-Sernin; kann nicht unterschreiben | Jean Combettes in Montevols |
 | MS1732-26.6 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |

@@ -279,7 +279,6 @@ C1737a-59.5,Pierre Miquel,Vater,C1737a-59.2,Jeanne Miquel,familie,C1737a-59
 C1737a-59.5,Pierre Miquel,verheiratet,C1737a-59.6,Marie Prévôt,ehe,C1737a-59
 C1737a-59.6,Marie Prévôt,Mutter,C1737a-59.2,Jeanne Miquel,familie,C1737a-59
 C1737a-59.7,Pierre Rival,Zeuge,jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
-C1737a-59.8,Arnaud Gerlié,Zeuge,jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
 C1737a-59.9,Pierre Miquel,Zeuge,jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
 C1737a-6.2,Jean Crantelle,Vater,C1737a-6.1,Françoise Crantelle,familie,C1737a-6
 C1737a-6.2,Jean Crantelle,verheiratet,C1737a-6.3,Jeanne Quans,ehe,C1737a-6
@@ -438,6 +437,55 @@ C1797-3.3,Catherine Lescot,Mutter,C1797-3.1,Jacques Souloumiac,familie,C1797-3
 C1797-4.2,Antoine Teulières,Verwandter,jeanne-fournier,Jeanne Fournier,familie,C1797-4
 C1797-5.2,Antoine Guibert,Schwiegersohn,C1797-5.1,Jean Baptiste Conte,familie,C1797-5
 C1797-6.2,Jean Hugues Lonjou,Schwager,C1797-6.1,Jean Alguié,familie,C1797-6
+MS1731-10.5,Pierre Longayrou,Zeuge,pierre-cagnac,Pierre Cagnac,zeugnis,MS1731-10
+MS1731-12.2,Pierre Vayrès,Vater,MS1731-12.1,Jean Vayrès,familie,MS1731-12
+MS1731-12.2,Pierre Vayrès,verheiratet,MS1731-12.3,Catherine Blaty,ehe,MS1731-12
+MS1731-12.2,Pierre Vayrès,Halbpächter,du-valada-gouzes,"du Valada, Gutsbesitzer in Gouzes",beruf,MS1731-12
+MS1731-12.3,Catherine Blaty,Mutter,MS1731-12.1,Jean Vayrès,familie,MS1731-12
+MS1731-12.4,Jean Lagane,Pate,MS1731-12.1,Jean Vayrès,patenschaft,MS1731-12
+MS1731-12.5,Jeanne Blaty,Patin,MS1731-12.1,Jean Vayrès,patenschaft,MS1731-12
+MS1731-13.4,Jean Dolet,Pate,MS1731-13.1,Jean Dolet,patenschaft,MS1731-13
+MS1731-13.5,Guillaumette Gardes,Patin,MS1731-13.1,Jean Dolet,patenschaft,MS1731-13
+MS1731-14.2,Jean Maynard,Vater,MS1731-14.1,Jeanne Maynard,familie,MS1731-14
+MS1731-14.2,Jean Maynard,verheiratet,MS1731-14.3,Jeanne Blau,ehe,MS1731-14
+MS1731-14.3,Jeanne Blau,Mutter,MS1731-14.1,Jeanne Maynard,familie,MS1731-14
+MS1731-14.4,Jean Queilles,Pate,MS1731-14.1,Jeanne Maynard,patenschaft,MS1731-14
+MS1731-14.5,Jeanne Autine,Patin,MS1731-14.1,Jeanne Maynard,patenschaft,MS1731-14
+MS1731-15.1,Pierre Lafite,verheiratet,MS1731-15.2,Jeanne Savi,ehe,MS1731-15
+MS1731-15.3,Jean Savi,Vater,MS1731-15.2,Jeanne Savi,familie,MS1731-15
+MS1731-15.4,Pierre Lafite,Bruder,MS1731-15.1,Pierre Lafite,familie,MS1731-15
+MS1731-17.2,Jean Miramond,Vater,MS1731-17.1,Marie Miramond,familie,MS1731-17
+MS1731-17.2,Jean Miramond,verheiratet,MS1731-17.3,Marguerite Bories,ehe,MS1731-17
+MS1731-17.3,Marguerite Bories,Mutter,MS1731-17.1,Marie Miramond,familie,MS1731-17
+MS1731-17.4,Jean Bories,Pate,MS1731-17.1,Marie Miramond,patenschaft,MS1731-17
+MS1731-17.5,Marie,Patin,MS1731-17.1,Marie Miramond,patenschaft,MS1731-17
+MS1731-18.4,Moret,Geistlicher,MS1731-18.1,Jeanne Soulié,zeugnis,MS1731-18
+MS1731-19.4,Jean Olieu,Bruder,MS1731-19.1,Jean Olieu,familie,MS1731-19
+MS1731-19.4,Jean Olieu,Pate,MS1731-19.1,Jean Olieu,patenschaft,MS1731-19
+MS1731-2.4,Jean Gouzes,Zeuge,pierre-besio,Pierre Besio,zeugnis,MS1731-2
+MS1731-2.5,Antoine,Zeuge,pierre-besio,Pierre Besio,zeugnis,MS1731-2
+MS1731-20.4,Bernard Soulié,Pate,MS1731-20.1,Anne Besio,patenschaft,MS1731-20
+MS1731-20.5,Anne Miquel,Patin,MS1731-20.1,Anne Besio,patenschaft,MS1731-20
+MS1731-21.3,Antoine Carbonnel,Vater,jean-carbonnel,"Jean Carbonnel, Neukatholik",familie,MS1731-21
+MS1731-21.5,Jean Carbonnel,Zeuge,jean-carbonnel,"Jean Carbonnel, Neukatholik",zeugnis,MS1731-21
+MS1731-3.2,Jean Berbié,Vater,MS1731-3.1,Marie Berbié,familie,MS1731-3
+MS1731-3.2,Jean Berbié,verheiratet,MS1731-3.3,Jeanne Rieussau,ehe,MS1731-3
+MS1731-3.3,Jeanne Rieussau,Mutter,MS1731-3.1,Marie Berbié,familie,MS1731-3
+MS1731-3.4,Jean Rieussau,Pate,MS1731-3.1,Marie Berbié,patenschaft,MS1731-3
+MS1731-3.5,Marie Berbié,Patin,MS1731-3.1,Marie Berbié,patenschaft,MS1731-3
+MS1731-4.4,Pierre Roux,Pate,MS1731-4.1,Pierre Couderc,patenschaft,MS1731-4
+MS1731-4.5,Marie Clamens,Patin,MS1731-4.1,Pierre Couderc,patenschaft,MS1731-4
+MS1731-7.2,François Touzéry,Vater,MS1731-7.1,Pierre Touzéry,familie,MS1731-7
+MS1731-7.2,François Touzéry,verheiratet,MS1731-7.3,Jeanne Delrieu,ehe,MS1731-7
+MS1731-7.2,François Touzéry,Halbpächter,jean-teulieres-avocat,"Jean Teulières, Advokat",beruf,MS1731-7
+MS1731-7.3,Jeanne Delrieu,Mutter,MS1731-7.1,Pierre Touzéry,familie,MS1731-7
+MS1731-7.4,Pierre Artus,Pate,MS1731-7.1,Pierre Touzéry,patenschaft,MS1731-7
+MS1731-7.5,Jeanne Touzéry,Patin,MS1731-7.1,Pierre Touzéry,patenschaft,MS1731-7
+MS1732-1.1,Antoine Mathely,Pate,MS1732-1.4,Jeanne Delpech,patenschaft,MS1732-1
+MS1732-1.2,Jeanne Soulié,Patin,MS1732-1.4,Jeanne Delpech,patenschaft,MS1732-1
+MS1732-1.5,Jean Delpech,Vater,MS1732-1.4,Jeanne Delpech,familie,MS1732-1
+MS1732-1.5,Jean Delpech,verheiratet,MS1732-1.6,Antoinette Bergines,ehe,MS1732-1
+MS1732-1.6,Antoinette Bergines,Mutter,MS1732-1.4,Jeanne Delpech,familie,MS1732-1
 MS1732-10.2,Jean Flourens,Vater,MS1732-10.1,Marie Flourens,familie,MS1732-10
 MS1732-10.2,Jean Flourens,verheiratet,MS1732-10.3,Marguerite Teulières,ehe,MS1732-10
 MS1732-10.3,Marguerite Teulières,Mutter,MS1732-10.1,Marie Flourens,familie,MS1732-10
@@ -447,31 +495,19 @@ MS1732-11.2,Raymond Maynard,Vater,MS1732-11.1,Jacques Maynard,familie,MS1732-11
 MS1732-11.2,Raymond Maynard,verheiratet,MS1732-11.3,Jeanne Blau,ehe,MS1732-11
 MS1732-11.3,Jeanne Blau,Mutter,MS1732-11.1,Jacques Maynard,familie,MS1732-11
 MS1732-11.4,Jacques Longou,Pate,MS1732-11.1,Jacques Maynard,patenschaft,MS1732-11
-MS1732-12.2,Antoine Dolet,Vater,MS1732-12.1,Jean Dolet,familie,MS1732-12
-MS1732-12.2,Antoine Dolet,verheiratet,MS1732-12.3,Anne Gardes,ehe,MS1732-12
-MS1732-12.3,Anne Gardes,Mutter,MS1732-12.1,Jean Dolet,familie,MS1732-12
 MS1732-12.4,Jean Dolet,Pate,MS1732-12.1,Jean Dolet,patenschaft,MS1732-12
 MS1732-12.5,Jeanne Gardes,Patin,MS1732-12.1,Jean Dolet,patenschaft,MS1732-12
-MS1732-13.2,François Couderc,Vater,MS1732-13.1,Pierre Couderc,familie,MS1732-13
-MS1732-13.2,François Couderc,verheiratet,MS1732-13.3,Jeanne Rouce,ehe,MS1732-13
-MS1732-13.2,François Couderc,Halbpächter (Person unsicher),thomas-palmie-arzt,"Thomas Palmié, Arzt in Caussade",beruf,MS1732-13
-MS1732-13.3,Jeanne Rouce,Mutter,MS1732-13.1,Pierre Couderc,familie,MS1732-13
 MS1732-13.4,Pierre Patot,Pate,MS1732-13.1,Pierre Couderc,patenschaft,MS1732-13
 MS1732-13.5,Madeleine Couderc,Patin,MS1732-13.1,Pierre Couderc,patenschaft,MS1732-13
 MS1732-14.2,Jean Rousset,Vater,MS1732-14.1,Jean Rousset,familie,MS1732-14
 MS1732-14.2,Jean Rousset,verheiratet,MS1732-14.3,Françoise Borderies,ehe,MS1732-14
 MS1732-14.3,Françoise Borderies,Mutter,MS1732-14.1,Jean Rousset,familie,MS1732-14
-MS1732-15.2,Pierre Cagnac,Vater,MS1732-15.1,Bernard Cagnac,familie,MS1732-15
-MS1732-15.2,Pierre Cagnac,verheiratet,catherine-gary,"Catherine Gary, verh. Cagnac",ehe,MS1732-15
 MS1732-16.2,Jean Roumigié,Vater,MS1732-16.1,Antoinette Roumigié,familie,MS1732-16
 MS1732-16.2,Jean Roumigié,verheiratet,MS1732-16.3,Marie Cussu,ehe,MS1732-16
 MS1732-16.2,Jean Roumigié,Halbpächter,jean-teulieres-avocat,"Jean Teulières, Advokat",beruf,MS1732-16
 MS1732-16.3,Marie Cussu,Mutter,MS1732-16.1,Antoinette Roumigié,familie,MS1732-16
 MS1732-16.4,Jean Roumigié,Pate,MS1732-16.1,Antoinette Roumigié,patenschaft,MS1732-16
 MS1732-16.5,Antoinette Cussu,Patin,MS1732-16.1,Antoinette Roumigié,patenschaft,MS1732-16
-MS1732-17.2,Pierre Besio,Vater,MS1732-17.1,Pierre Besio,familie,MS1732-17
-MS1732-17.2,Pierre Besio,verheiratet,MS1732-17.3,Françoise Soulié,ehe,MS1732-17
-MS1732-17.3,Françoise Soulié,Mutter,MS1732-17.1,Pierre Besio,familie,MS1732-17
 MS1732-17.4,Pierre Bec,Pate,MS1732-17.1,Pierre Besio,patenschaft,MS1732-17
 MS1732-17.5,Antoinette Besio,Patin,MS1732-17.1,Pierre Besio,patenschaft,MS1732-17
 MS1732-19.2,Pierre Lhospital,Vater,MS1732-19.1,Jacques Lhospital,familie,MS1732-19
@@ -480,26 +516,18 @@ MS1732-19.3,Jeanne Jaquot,Mutter,MS1732-19.1,Jacques Lhospital,familie,MS1732-19
 MS1732-19.4,Aliès,Pate,MS1732-19.1,Jacques Lhospital,patenschaft,MS1732-19
 MS1732-19.5,Anne Lhospital,Patin,MS1732-19.1,Jacques Lhospital,patenschaft,MS1732-19
 MS1732-19.6,Jacques Breilhac,Pate in Vertretung,MS1732-19.1,Jacques Lhospital,patenschaft,MS1732-19
-MS1732-19.7,Jeanne Sabatié,Patin in Vertretung,MS1732-19.1,Jacques Lhospital,patenschaft,MS1732-19
 MS1732-2.2,Jean Crabié,Vater,MS1732-2.1,Marie Crabié,familie,MS1732-2
 MS1732-2.2,Jean Crabié,verheiratet,MS1732-2.3,Jeanne David,ehe,MS1732-2
 MS1732-2.3,Jeanne David,Mutter,MS1732-2.1,Marie Crabié,familie,MS1732-2
 MS1732-2.4,Pierre Cayrou,Pate,MS1732-2.1,Marie Crabié,patenschaft,MS1732-2
 MS1732-2.5,Marie David,Patin,MS1732-2.1,Marie Crabié,patenschaft,MS1732-2
 MS1732-20.5,Marie Berbié,Patin,MS1732-20.1,Marie Bec,patenschaft,MS1732-20
-MS1732-21.2,Jean Olieu,Vater,MS1732-21.1,Hugues Olieu,familie,MS1732-21
-MS1732-21.2,Jean Olieu,verheiratet,MS1732-21.3,Jeanne Labro,ehe,MS1732-21
-MS1732-21.2,Jean Olieu,Halbpächter (Person unsicher),laurens-cabos,Laurens Cabos,beruf,MS1732-21
-MS1732-21.3,Jeanne Labro,Mutter,MS1732-21.1,Hugues Olieu,familie,MS1732-21
 MS1732-21.4,Hugues Pouzelgues,Pate,MS1732-21.1,Hugues Olieu,patenschaft,MS1732-21
 MS1732-22.2,Guillaume Lacombe,Vater,MS1732-22.1,Jean Lacombe,familie,MS1732-22
 MS1732-22.2,Guillaume Lacombe,verheiratet,MS1732-22.3,Jeanne Pechcontal,ehe,MS1732-22
 MS1732-22.3,Jeanne Pechcontal,Mutter,MS1732-22.1,Jean Lacombe,familie,MS1732-22
 MS1732-22.4,Jean Gisbert,Pate,MS1732-22.1,Jean Lacombe,patenschaft,MS1732-22
 MS1732-22.5,Antoinette Miquel,Patin,MS1732-22.1,Jean Lacombe,patenschaft,MS1732-22
-MS1732-24.2,Jean Prévôt,Vater,MS1732-24.1,Jean Prévôt,familie,MS1732-24
-MS1732-24.2,Jean Prévôt,verlobt,MS1732-24.3,Delphine Seguy,ehe,MS1732-24
-MS1732-24.3,Delphine Seguy,Mutter,MS1732-24.1,Jean Prévôt,familie,MS1732-24
 MS1732-24.4,Jean Pujol,Pate,MS1732-24.1,Jean Prévôt,patenschaft,MS1732-24
 MS1732-24.5,Marie Labelle,Patin,MS1732-24.1,Jean Prévôt,patenschaft,MS1732-24
 MS1732-25.2,Thomas Molinié,Vater,MS1732-25.1,Victor Molinié,familie,MS1732-25
@@ -508,9 +536,7 @@ MS1732-25.3,Suzanne Dubreil,Mutter,MS1732-25.1,Victor Molinié,familie,MS1732-25
 MS1732-25.4,Victor Villeneuve,Pate,MS1732-25.1,Victor Molinié,patenschaft,MS1732-25
 MS1732-25.5,Jeanne de Lolmie,Patin,MS1732-25.1,Victor Molinié,patenschaft,MS1732-25
 MS1732-25.7,Raymond Brandoui,Zeuge,MS1732-25.1,Victor Molinié,zeugnis,MS1732-25
-MS1732-25.8,Delpech,Geistlicher,MS1732-25.1,Victor Molinié,zeugnis,MS1732-25
 MS1732-26.1,Bernard Soulié,verheiratet,MS1732-26.2,Marie Mestre,ehe,MS1732-26
-MS1732-26.3,Jean Soulié,Vater,MS1732-26.1,Bernard Soulié,familie,MS1732-26
 MS1732-26.4,Jean Massipou,Onkel,MS1732-26.2,Marie Mestre,familie,MS1732-26
 MS1732-3.2,Etienne Moulet,Vater,MS1732-3.1,Antoine Moulet,familie,MS1732-3
 MS1732-3.2,Etienne Moulet,verheiratet,MS1732-3.3,Bernarde Olié,ehe,MS1732-3
@@ -525,18 +551,77 @@ MS1732-5.2,Pierre Lafite,verheiratet,MS1732-5.3,Jeanne Laveran,ehe,MS1732-5
 MS1732-5.3,Jeanne Laveran,Mutter,MS1732-5.1,Jean Lafite,familie,MS1732-5
 MS1732-5.4,Jean Laveran,Pate,MS1732-5.1,Jean Lafite,patenschaft,MS1732-5
 MS1732-5.5,Marie Lafite,Patin,MS1732-5.1,Jean Lafite,patenschaft,MS1732-5
-MS1732-6.2,Jean Combettes,Vater,MS1732-6.1,Jean Combettes,familie,MS1732-6
-MS1732-6.2,Jean Combettes,verheiratet,MS1732-6.3,Marthe Massip,ehe,MS1732-6
-MS1732-6.3,Marthe Massip,Mutter,MS1732-6.1,Jean Combettes,familie,MS1732-6
 MS1732-6.4,Jean Combettes,Pate,MS1732-6.1,Jean Combettes,patenschaft,MS1732-6
 MS1732-6.5,Jeanne Barbe,Patin,MS1732-6.1,Jean Combettes,patenschaft,MS1732-6
-MS1732-7.3,Hugues Soulié,Onkel,jean-bec,Jean Bec,familie,MS1732-7
-MS1732-7.5,Jean Barthe,Vater,francoise-barthe,"Françoise Barthe, verh. Bec",familie,MS1732-7
-MS1732-9.2,Jean Carbonnel,Vater,MS1732-9.1,Antoine Carbonnel,familie,MS1732-9
-MS1732-9.2,Jean Carbonnel,verheiratet,MS1732-9.3,Catherine Bec,ehe,MS1732-9
-MS1732-9.3,Catherine Bec,Mutter,MS1732-9.1,Antoine Carbonnel,familie,MS1732-9
+MS1732-7.3,Hugues Soulié,Onkel,jean-bec,Jean Bec in Gouzes,familie,MS1732-7
+MS1732-7.5,Jean Barthe,Vater,francoise-barthe,"Françoise Barthe oder Barrés, verh. Bec",familie,MS1732-7
 MS1732-9.4,Antoine Sicard,Pate,MS1732-9.1,Antoine Carbonnel,patenschaft,MS1732-9
 MS1732-9.5,Marguerite Francoequot,Patin,MS1732-9.1,Antoine Carbonnel,patenschaft,MS1732-9
+MS1735-1.2,Jean Bordes,Vater,MS1735-1.1,Raymond Bordes,familie,MS1735-1
+MS1735-1.2,Jean Bordes,verheiratet,MS1735-1.3,Anne Chanabé,ehe,MS1735-1
+MS1735-1.3,Anne Chanabé,Mutter,MS1735-1.1,Raymond Bordes,familie,MS1735-1
+MS1735-1.4,Raymond Bordes,Pate,MS1735-1.1,Raymond Bordes,patenschaft,MS1735-1
+MS1735-1.5,Guillaume Soulié,Pate in Vertretung,MS1735-1.1,Raymond Bordes,patenschaft,MS1735-1
+MS1735-1.5,Guillaume Soulié,vertritt,MS1735-1.4,Raymond Bordes,hinweis,MS1735-1
+MS1735-1.6,Marguerite Teulières,Patin,MS1735-1.1,Raymond Bordes,patenschaft,MS1735-1
+MS1735-10.2,Raymond Bec,verheiratet,MS1735-10.1,Marguerite Treilles,ehe,MS1735-10
+MS1735-11.4,Jean Lafite,Pate,MS1735-11.1,Catherine Dolet,patenschaft,MS1735-11
+MS1735-11.5,Catherine Gardes,Patin,MS1735-11.1,Catherine Dolet,patenschaft,MS1735-11
+MS1735-13.2,Pierre Raynal,Vater,MS1735-13.1,Antoine Raynal,familie,MS1735-13
+MS1735-13.2,Pierre Raynal,verheiratet,MS1735-13.3,Catherine Peyrières,ehe,MS1735-13
+MS1735-13.3,Catherine Peyrières,Mutter,MS1735-13.1,Antoine Raynal,familie,MS1735-13
+MS1735-13.4,Antoine Lacam,Pate,MS1735-13.1,Antoine Raynal,patenschaft,MS1735-13
+MS1735-13.5,Marie Raynal,Patin,MS1735-13.1,Antoine Raynal,patenschaft,MS1735-13
+MS1735-14.2,Jeanne Blanc,Mutter,MS1735-14.1,Marguerite Maynard,familie,MS1735-14
+MS1735-14.3,Pierre Coustou,Pate,MS1735-14.1,Marguerite Maynard,patenschaft,MS1735-14
+MS1735-14.4,Marguerite Peyroutou,Patin,MS1735-14.1,Marguerite Maynard,patenschaft,MS1735-14
+MS1735-15.4,Pierre Baleye,Pate,MS1735-15.1,Pierre Combettes,patenschaft,MS1735-15
+MS1735-15.5,Catherine Cassan,Patin,MS1735-15.1,Pierre Combettes,patenschaft,MS1735-15
+MS1735-16.2,Guillaume Lafite,Vater,MS1735-16.1,Antoinette Lafite,familie,MS1735-16
+MS1735-16.2,Guillaume Lafite,verheiratet,MS1735-16.3,Jeanne Couderc,ehe,MS1735-16
+MS1735-16.2,Guillaume Lafite,Halbpächter,MS1735-16.6,Ladauge,beruf,MS1735-16
+MS1735-16.3,Jeanne Couderc,Mutter,MS1735-16.1,Antoinette Lafite,familie,MS1735-16
+MS1735-16.4,Pierre Berlhac,Pate,MS1735-16.1,Antoinette Lafite,patenschaft,MS1735-16
+MS1735-16.5,Antoinette Mourens,Patin,MS1735-16.1,Antoinette Lafite,patenschaft,MS1735-16
+MS1735-17.1,Arnaud Longagne,verheiratet,MS1735-17.2,Marie Massip,ehe,MS1735-17
+MS1735-17.2,Marie Massip,Ehefrau (Witwe),MS1735-17.3,Pierre Lafite,familie,MS1735-17
+MS1735-17.4,Jean Massip,Bruder,MS1735-17.2,Marie Massip,familie,MS1735-17
+MS1735-17.5,Longagne,Vater,MS1735-17.1,Arnaud Longagne,familie,MS1735-17
+MS1735-17.6,Pierre Lafite,Zeuge,MS1735-17.1,Arnaud Longagne,zeugnis,MS1735-17
+MS1735-18.4,François Olieu,Bruder,MS1735-18.1,François Olieu,familie,MS1735-18
+MS1735-18.4,François Olieu,Pate,MS1735-18.1,François Olieu,patenschaft,MS1735-18
+MS1735-19.4,Barthélemy Galatian,Pate,MS1735-19.1,Anne Soulié,patenschaft,MS1735-19
+MS1735-19.5,Anne Ruamps,Patin,MS1735-19.1,Anne Soulié,patenschaft,MS1735-19
+MS1735-2.4,Jean Bedé,Pate,MS1735-2.1,Jean Ruamps,patenschaft,MS1735-2
+MS1735-2.6,Jean Bedé,Vater,jeanne-bede,"Jeanne Bedé, Tochter des Müllers von Treillou",familie,MS1735-2
+MS1735-20.4,Pierre Soulié,Pate,elisabeth-bec,Elisabeth Bec,patenschaft,MS1735-20
+MS1735-20.5,Marguerite Bec,Patin,elisabeth-bec,Elisabeth Bec,patenschaft,MS1735-20
+MS1735-23.4,Pierre Soulié,Pate,elisabeth-bec,Elisabeth Bec,patenschaft,MS1735-23
+MS1735-23.5,Marguerite Bec,Patin,elisabeth-bec,Elisabeth Bec,patenschaft,MS1735-23
+MS1735-24.5,Marguerite Raynal,Patin,MS1735-24.1,Jeanne Carbonnel,patenschaft,MS1735-24
+MS1735-25.2,Guillaume Massip,Vater,MS1735-25.1,Antoine Massip,familie,MS1735-25
+MS1735-25.2,Guillaume Massip,verheiratet,MS1735-25.3,Jeanne Moulis,ehe,MS1735-25
+MS1735-25.2,Guillaume Massip,Halbpächter,thomas-palmie-arzt,"Thomas Palmié, Arzt in Caussade",beruf,MS1735-25
+MS1735-25.3,Jeanne Moulis,Mutter,MS1735-25.1,Antoine Massip,familie,MS1735-25
+MS1735-25.4,Antoine Michel,Pate,MS1735-25.1,Antoine Massip,patenschaft,MS1735-25
+MS1735-25.5,Catherine Touzéry,Patin,MS1735-25.1,Antoine Massip,patenschaft,MS1735-25
+MS1735-26.2,Jean Castagné,verheiratet,MS1735-26.3,Jeanne Roques,ehe,MS1735-26
+MS1735-26.2,Jean Castagné,Vater,francoise-castagne,Françoise Castagné,familie,MS1735-26
+MS1735-26.3,Jeanne Roques,Mutter,francoise-castagne,Françoise Castagné,familie,MS1735-26
+MS1735-26.4,Guillaume Soulié,Pate,francoise-castagne,Françoise Castagné,patenschaft,MS1735-26
+MS1735-26.5,Françoise Lapeyre,Patin,francoise-castagne,Françoise Castagné,patenschaft,MS1735-26
+MS1735-27.2,Jean Castagné,verheiratet,MS1735-27.3,Jeanne Roques,ehe,MS1735-27
+MS1735-27.2,Jean Castagné,Vater,francoise-castagne,Françoise Castagné,familie,MS1735-27
+MS1735-27.3,Jeanne Roques,Mutter,francoise-castagne,Françoise Castagné,familie,MS1735-27
+MS1735-3.1,Jean Gaben,verheiratet,MS1735-3.2,Jeanne Gouzes,ehe,MS1735-3
+MS1735-3.3,Jean Gilis,Taufpate,MS1735-3.1,Jean Gaben,beruf,MS1735-3
+MS1735-3.5,Pierre Gouzes,Bruder,MS1735-3.2,Jeanne Gouzes,familie,MS1735-3
+MS1735-4.2,Jean Savi,verheiratet,MS1735-4.1,Guillaumette Lafite,ehe,MS1735-4
+MS1735-5.3,Jean Coignet,Zeuge,jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",zeugnis,MS1735-5
+MS1735-5.4,Lavernhe,Zeuge,jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",zeugnis,MS1735-5
+MS1735-5.5,Marconié,Zeuge,jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",zeugnis,MS1735-5
+MS1735-5.6,Ricard,Geistlicher,jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",zeugnis,MS1735-5
+MS1735-9.2,Antoine Griumard,verheiratet,MS1735-9.1,Françoise Bouissou,ehe,MS1735-9
 MS1787-1.3,Pierre Verbière,Großvater,MS1787-1.1,Verbière,familie,MS1787-1
 MS1787-1.3,Pierre Verbière,Pate,MS1787-1.1,Verbière,patenschaft,MS1787-1
 MS1787-1.4,Marguerite Savi,Patin,MS1787-1.1,Verbière,patenschaft,MS1787-1
@@ -972,9 +1057,6 @@ R1730-51.2,Antoine Gardes,verheiratet,R1730-51.3,Jeanne Viguié,ehe,R1730-51
 R1730-51.3,Jeanne Viguié,Mutter,R1730-51.1,Anne Gardes,familie,R1730-51
 R1730-51.4,Jean Couffinhal,Pate,R1730-51.1,Anne Gardes,patenschaft,R1730-51
 R1730-51.5,Jeanne Gardes,Patin,R1730-51.1,Anne Gardes,patenschaft,R1730-51
-R1730-52.2,Guillaume Bedé,Vater,R1730-52.1,Marie Bedé,familie,R1730-52
-R1730-52.2,Guillaume Bedé,verheiratet,R1730-52.3,Catherine Carbonel,ehe,R1730-52
-R1730-52.3,Catherine Carbonel,Mutter,R1730-52.1,Marie Bedé,familie,R1730-52
 R1730-52.4,Antoine Bécays,Pate,R1730-52.1,Marie Bedé,patenschaft,R1730-52
 R1730-52.5,Marie Bedé,Patin,R1730-52.1,Marie Bedé,patenschaft,R1730-52
 R1730-53.2,Jean Couffinhal,Vater,R1730-53.1,Marguerite Couffinhal,familie,R1730-53
@@ -1150,6 +1232,9 @@ S1908-30.3,Marguerite Valada,leibliche Cousine,S1908-30.1,Joseph Valada,beruf,S1
 S1908-7.1,Marie-Anne Vigois,Ehe,S1908-7.2,Etienne Delpech,beruf,S1908-7
 anne-calvet,"Anne Calvet, verh. Bedé",Mutter,MS1787-38.1,Anne Bedé,familie,MS1787-38
 anne-calvet,"Anne Calvet, verh. Bedé",Mutter,MS1787-4.1,Jean Bedé,familie,MS1787-4
+anne-gardes,"Anne Gardes, verh. Dolet",Mutter,MS1731-13.1,Jean Dolet,familie,MS1731-13
+anne-gardes,"Anne Gardes, verh. Dolet",Mutter,MS1732-12.1,Jean Dolet,familie,MS1732-12
+anne-gardes,"Anne Gardes, verh. Dolet",Mutter,MS1735-11.1,Catherine Dolet,familie,MS1735-11
 anne-loubradou,Anne Loubradou,Mutter,R1730-54.1,Catherine Cabos,familie,R1730-54
 antoine-bede,Antoine Bedé,Vater,MS1787-38.1,Anne Bedé,familie,MS1787-38
 antoine-bede,Antoine Bedé,Vater,MS1787-4.1,Jean Bedé,familie,MS1787-4
@@ -1159,6 +1244,10 @@ antoine-bosc,Antoine Bosc,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
 antoine-cuquel,Antoine Cuquel,Vater,R1730-16.1,Pierre Cuquel,familie,R1730-16
 antoine-cuquel,Antoine Cuquel,verheiratet,R1730-16.3,Marguerite Bourges,ehe,R1730-16
 antoine-cuquel,Antoine Cuquel,Zeuge,R1730-18.1,Barthélemy Soubry,zeugnis,R1730-18
+antoine-dolet,Antoine Dolet,Vater,MS1731-13.1,Jean Dolet,familie,MS1731-13
+antoine-dolet,Antoine Dolet,Vater,MS1732-12.1,Jean Dolet,familie,MS1732-12
+antoine-dolet,Antoine Dolet,Vater,MS1735-11.1,Catherine Dolet,familie,MS1735-11
+antoine-dolet,Antoine Dolet,verheiratet,anne-gardes,"Anne Gardes, verh. Dolet",ehe,MS1731-13 MS1732-12 MS1735-11
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",verheiratet,R1771-4.4,Marthe Lafon,ehe,R1771-4
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,S1760-1
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
@@ -1173,12 +1262,15 @@ antoinette-queilles,Antoinette Queilles,Mutter,C1737-4.1,Jeanne Linon,familie,C1
 antoinette-queilles,Antoinette Queilles,Mutter,C1747-1.1,Marie Linon,familie,C1747-1
 antoinette-teulieres-ms,"Antoinette Teulières, verh. Lacoste",Patin,MS1787-14.1,Antoinette Combettes,patenschaft,MS1787-14
 antoinette-teulieres-ms,"Antoinette Teulières, verh. Lacoste",Ehefrau,jean-lacoste-schneider,"Jean Lacoste, Schneider",familie,MS1787-14
+arnaud-gerlie,"Arnaud Gerlié, Kaufmann",Zeuge,jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
+arnaud-gerlie,"Arnaud Gerlié, Kaufmann",Zeuge,pierre-besio,Pierre Besio,zeugnis,MS1731-2
 barthelemy-portal,Barthélemy Portal,Pate,R1730-18.1,Barthélemy Soubry,patenschaft,R1730-18
 barthelemy-portal,Barthélemy Portal,Pate,R1730-23.1,Jeanne Picou,patenschaft,R1730-23
 barthelemy-portal,Barthélemy Portal,Vater,R1730-50.1,Antoinette Portal,familie,R1730-50
 barthelemy-portal,Barthélemy Portal,verheiratet,R1730-50.3,Françoise Picou,ehe,R1730-50
 bernard-gary,Bernard Gary,Pate,MS1732-15.1,Bernard Cagnac,patenschaft,MS1732-15
 bernard-gary,Bernard Gary,Pate,R1730-4.2,Bernard Mieulet,patenschaft,R1730-4
+bernard-gary,Bernard Gary,Vater,catherine-gary,"Catherine Gary, verh. Cagnac",familie,MS1731-10
 bernard-longueville,"Bernard Longueville, Halbpächter",Vater,MS1732-4.1,Joseph Longueville,familie,MS1732-4
 bernard-longueville,"Bernard Longueville, Halbpächter",verheiratet,MS1732-4.3,Françoise Malvide,ehe,MS1732-4
 bernard-longueville,"Bernard Longueville, Halbpächter",Halbpächter,du-valada-gouzes,"du Valada, Gutsbesitzer in Gouzes",beruf,MS1732-4 MS1732-8
@@ -1186,9 +1278,16 @@ bruder-cap,"[Vorname unbekannt] Cabos, † Cap-Français",Bruder,etienne-cabos,E
 bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos,familie,S1907-1 S1908-11
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
+catherine-bec,"Catherine Bec, verh. Carbonnel, Neukatholikin",Mutter,MS1732-9.1,Antoine Carbonnel,familie,MS1732-9
+catherine-bec,"Catherine Bec, verh. Carbonnel, Neukatholikin",Mutter,MS1735-24.1,Jeanne Carbonnel,familie,MS1735-24
+catherine-carbonnel,"Catherine Carbonnel, verh. Bedé",Mutter,MS1735-7.1,Marie Bedé,familie,MS1735-7
+catherine-carbonnel,"Catherine Carbonnel, verh. Bedé",Mutter,R1730-52.1,Marie Bedé,familie,R1730-52
 catherine-gary,"Catherine Gary, verh. Cagnac",Mutter,MS1732-15.1,Bernard Cagnac,familie,MS1732-15
 catherine-gary,"Catherine Gary, verh. Cagnac",Patin,R1730-4.2,Bernard Mieulet,patenschaft,R1730-4
 decurton,"Decurton, Vikar",Geistlicher,jean-cabos-sergeweber,"Jean Cabos, Sergeweber",zeugnis,R1730-13
+delpech-labeneche,"Delpech, Pfarrer von Labenèche (Saint-Pierre de Lherm)",Geistlicher,MS1732-25.1,Victor Molinié,zeugnis,MS1732-25
+delpech-labeneche,"Delpech, Pfarrer von Labenèche (Saint-Pierre de Lherm)",Geistlicher,MS1735-4.1,Guillaumette Lafite,zeugnis,MS1735-4
+delphine-seguy,"Delphine Seguy, verh. Prévôt",Mutter,MS1732-24.1,Jean Prévôt,familie,MS1732-24
 etienne-palmie,"Etienne Palmié, Kaufmann in La Rochelle",Bruder,thomas-palmie-arzt,"Thomas Palmié, Arzt in Caussade",familie,S1908-21
 etienne-saint-genies,"Etienne Saint-Geniès, Wundarzt",Zeuge,jacques-massieye,"Jacques Massieye, Kaufmann aus der Dauphiné",zeugnis,C1737a-81
 francois-borrel,François Borrel,Vater,MS1787-37.1,Marie Borrel,familie,MS1787-37
@@ -1196,11 +1295,19 @@ francois-borrel,François Borrel,Vater,MS1787-37.2,Pierre Borrel,familie,MS1787-
 francois-borrel,François Borrel,Vater,MS1787-37.3,Borrel,familie,MS1787-37
 francois-borrel,François Borrel,verheiratet,antoinette-frigoul,"Antoinette Frigoul, verh. Borrel",ehe,MS1787-20 MS1787-26 MS1787-37
 francois-borrel,François Borrel,Vater,marie-borrel-1788,"Marie Borrel (Kind, * und † 1788)",familie,MS1787-20 MS1787-26
-francoise-barthe,"Françoise Barthe, verh. Bec",Mutter (Person unsicher),MS1732-20.1,Marie Bec,familie,MS1732-20
+francois-couderc,"François Couderc, Halbpächter des Palmié",Vater,MS1731-4.1,Pierre Couderc,familie,MS1731-4
+francois-couderc,"François Couderc, Halbpächter des Palmié",Vater,MS1732-13.1,Pierre Couderc,familie,MS1732-13
+francois-couderc,"François Couderc, Halbpächter des Palmié",Halbpächter (Person unsicher),etienne-palmie,"Etienne Palmié, Kaufmann in La Rochelle",beruf,MS1731-4
+francois-couderc,"François Couderc, Halbpächter des Palmié",verheiratet,jeanne-roux,"Jeanne Roux, verh. Couderc",ehe,MS1731-4 MS1732-13
+francois-couderc,"François Couderc, Halbpächter des Palmié",Halbpächter,thomas-palmie-arzt,"Thomas Palmié, Arzt in Caussade",beruf,MS1732-13
+francoise-barthe,"Françoise Barthe oder Barrés, verh. Bec",Mutter,MS1732-20.1,Marie Bec,familie,MS1732-20
+francoise-barthe,"Françoise Barthe oder Barrés, verh. Bec",Mutter,elisabeth-bec,Elisabeth Bec,familie,MS1735-20 MS1735-23
 francoise-de-cure,Françoise de Cure,Mutter,R1729b-10.1,Honoré Rousseau,familie,R1729b-10
 francoise-de-cure,Françoise de Cure,Mutter,R1730-55.1,Jean Joseph Rousseau,familie,R1730-55
 francoise-sol,"Françoise Sol, verh. Aurel",Mutter,C1737a-56.1,Jean Aurel,familie,C1737a-56
 francoise-sol,"Françoise Sol, verh. Aurel",Mutter,C1737a-57.1,Jean Pierre Aurel,familie,C1737a-57
+francoise-soulie-besio,"Françoise Soulié, verh. Besio",Mutter,MS1731-20.1,Anne Besio,familie,MS1731-20
+francoise-soulie-besio,"Françoise Soulié, verh. Besio",Mutter,MS1732-17.1,Pierre Besio,familie,MS1732-17
 geraud-lacombe,Géraud Lacombe,Pate,C1737a-23.1,Marie Cassier,patenschaft,C1737a-23
 geraud-lacombe,Géraud Lacombe,Pate,C1737a-4.1,Marguerite Cassaignes,patenschaft,C1737a-4
 geraud-lacombe,Géraud Lacombe,Zeuge,jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
@@ -1208,10 +1315,15 @@ geraud-lacombe,Géraud Lacombe,leiblicher Vetter (Person unsicher),pierre-lacomb
 geraud-linon,"Géraud Linon, Schneider",Vater,C1737-4.1,Jeanne Linon,familie,C1737-4
 geraud-linon,"Géraud Linon, Schneider",Vater,C1747-1.1,Marie Linon,familie,C1747-1
 geraud-linon,"Géraud Linon, Schneider",verheiratet,antoinette-queilles,Antoinette Queilles,ehe,C1737-4 C1747-1
-gerlie-francois,"François Gerlié, Pfarrer von Saint-Sernin",Geistlicher (Person unsicher),C1737a-26.1,Antoinette Cavaillé,zeugnis,C1737a-26
+gerlie-francois,"François Gerlié, der jüngere Pfarrer von Saint-Sernin",Geistlicher,C1737a-26.1,Antoinette Cavaillé,zeugnis,C1737a-26
+gerlie-francois,"François Gerlié, der jüngere Pfarrer von Saint-Sernin",Geistlicher,francoise-castagne,Françoise Castagné,zeugnis,MS1735-27
 gisbert,"Gisbert, Prior von Réalville",Geistlicher,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 gisbert,"Gisbert, Prior von Réalville",Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 gisbert,"Gisbert, Prior von Réalville",Geistlicher (Person unsicher),pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Vater,MS1735-7.1,Marie Bedé,familie,MS1735-7
+guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Halbpächter,MS1735-7.4,Valada,beruf,MS1735-7
+guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",Vater,R1730-52.1,Marie Bedé,familie,R1730-52
+guillaume-bede,"Guillaume Bedé, Halbpächter der Madame de Valada",verheiratet,catherine-carbonnel,"Catherine Carbonnel, verh. Bedé",ehe,MS1735-7 R1730-52
 guillaume-benech,Guillaume Benech,Vater,jeanne-benech-1787,"Jeanne Benech (Kind, * 1787)",familie,MS1787-2 MS1787-24
 guillaume-benech,Guillaume Benech,verheiratet,marie-perbosc,"Marie Perbosc, verh. Benech",ehe,MS1787-2 MS1787-24
 guillaume-massip,"Guillaume Massip, Sergeweber",Pate in Vertretung,C1737a-62.1,Catherine Grieumard,patenschaft,C1737a-62
@@ -1234,8 +1346,10 @@ jacques-thuet-forst,"Jacques Thuet, Einnehmer der Forstverwaltung",Vetter,thomas
 jean-aurel,"Jean Aurel, Vater der Zwillinge",Vater,C1737a-56.1,Jean Aurel,familie,C1737a-56
 jean-aurel,"Jean Aurel, Vater der Zwillinge",Vater,C1737a-57.1,Jean Pierre Aurel,familie,C1737a-57
 jean-aurel,"Jean Aurel, Vater der Zwillinge",verheiratet,francoise-sol,"Françoise Sol, verh. Aurel",ehe,C1737a-56 C1737a-57
-jean-bec,Jean Bec,Vater,MS1732-20.1,Marie Bec,familie,MS1732-20
-jean-bec,Jean Bec,verheiratet,francoise-barthe,"Françoise Barthe, verh. Bec",ehe,MS1732-20 MS1732-7
+jean-bec,Jean Bec in Gouzes,Vater,MS1732-20.1,Marie Bec,familie,MS1732-20
+jean-bec,Jean Bec in Gouzes,Bruder (Person unsicher),catherine-bec,"Catherine Bec, verh. Carbonnel, Neukatholikin",familie,MS1731-21
+jean-bec,Jean Bec in Gouzes,Vater,elisabeth-bec,Elisabeth Bec,familie,MS1735-20 MS1735-23
+jean-bec,Jean Bec in Gouzes,verheiratet,francoise-barthe,"Françoise Barthe oder Barrés, verh. Bec",ehe,MS1732-20 MS1732-7 MS1735-20 MS1735-23
 jean-bonnet-seiler,"Jean Bonnet, Seiler",Vater,C1737a-73.1,Jean Bonnet,familie,C1737a-73
 jean-bonnet-seiler,"Jean Bonnet, Seiler",Vater,C1747-4.1,Marguerite Bonet,familie,C1747-4
 jean-bonnet-seiler,"Jean Bonnet, Seiler",verheiratet,guillaumette-fontalba,"Guillaumette Fontalba, verh. Bonnet",ehe,C1737a-73 C1747-4
@@ -1244,10 +1358,18 @@ jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Pate,R1730-22.1,Jean Loubradou,pa
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Zeuge (Person unsicher),R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Vater,R1730-54.1,Catherine Cabos,familie,R1730-54
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",verheiratet,anne-loubradou,Anne Loubradou,ehe,R1730-13 R1730-54
+jean-carbonnel,"Jean Carbonnel, Neukatholik",Vater,MS1732-9.1,Antoine Carbonnel,familie,MS1732-9
+jean-carbonnel,"Jean Carbonnel, Neukatholik",Vater,MS1735-24.1,Jeanne Carbonnel,familie,MS1735-24
+jean-carbonnel,"Jean Carbonnel, Neukatholik",verheiratet,catherine-bec,"Catherine Bec, verh. Carbonnel, Neukatholikin",ehe,MS1731-21 MS1732-9 MS1735-24
+jean-combettes,Jean Combettes in Montevols,Zeuge,MS1731-15.1,Pierre Lafite,zeugnis,MS1731-15
 jean-combettes,Jean Combettes in Montevols,Pate (Person unsicher),MS1732-14.1,Jean Rousset,patenschaft,MS1732-14
 jean-combettes,Jean Combettes in Montevols,Pate (Person unsicher),MS1732-20.1,Marie Bec,patenschaft,MS1732-20
 jean-combettes,Jean Combettes in Montevols,Zeuge,MS1732-26.1,Bernard Soulié,zeugnis,MS1732-26
-jean-combettes,Jean Combettes in Montevols,Zeuge,jean-bec,Jean Bec,zeugnis,MS1732-7
+jean-combettes,Jean Combettes in Montevols,Zeuge,MS1735-3.1,Jean Gaben,zeugnis,MS1735-3
+jean-combettes,Jean Combettes in Montevols,Zeuge,jean-bec,Jean Bec in Gouzes,zeugnis,MS1732-7
+jean-combettes-massip,"Jean Combettes, verh. mit Marthe Massip",Vater,MS1732-6.1,Jean Combettes,familie,MS1732-6
+jean-combettes-massip,"Jean Combettes, verh. mit Marthe Massip",Vater,MS1735-15.1,Pierre Combettes,familie,MS1735-15
+jean-combettes-massip,"Jean Combettes, verh. mit Marthe Massip",verheiratet,marthe-massip,"Marthe Massip, verh. Combettes",ehe,MS1732-6 MS1735-15
 jean-delteil,Jean Delteil,Zeuge,C1737a-29.1,Pierre Verliac,zeugnis,C1737a-29
 jean-delteil,Jean Delteil,Zeuge,C1737a-45.1,Michel Delpech,zeugnis,C1737a-45
 jean-delteil,Jean Delteil,Zeuge,C1737a-47.1,Jeanne Cambousas,zeugnis,C1737a-47
@@ -1279,6 +1401,9 @@ jean-gautier,"Jean Gautier, Glöckner",Zeuge,MS1787-39.1,Antoinette Combettes,ze
 jean-gautier,"Jean Gautier, Glöckner",Zeuge,MS1787-40.1,Antoine Lacoste,zeugnis,MS1787-40
 jean-gautier,"Jean Gautier, Glöckner",Zeuge,MS1787-41.1,Catherine Combettes,zeugnis,MS1787-41
 jean-gautier,"Jean Gautier, Glöckner",Zeuge,louis-delpech-ms,Louis Delpech,zeugnis,MS1787-43
+jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",Vater,MS1732-24.1,Jean Prévôt,familie,MS1732-24
+jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",verheiratet,delphine-seguy,"Delphine Seguy, verh. Prévôt",ehe,MS1735-5
+jean-jacques-prevot,"Jean-Jacques Prévôt, Bürger von Caussade",verlobt,delphine-seguy,"Delphine Seguy, verh. Prévôt",ehe,MS1732-24
 jean-lacoste-schneider,"Jean Lacoste, Schneider",Pate,MS1787-14.1,Antoinette Combettes,patenschaft,MS1787-14
 jean-lacoste-schneider,"Jean Lacoste, Schneider",Zeuge,MS1787-41.1,Catherine Combettes,zeugnis,MS1787-41
 jean-lacoste-schneider,"Jean Lacoste, Schneider",verheiratet,antoinette-teulieres-ms,"Antoinette Teulières, verh. Lacoste",ehe,MS1787-42
@@ -1289,6 +1414,11 @@ jean-lafite-grezel,Jean Lafite aus Grézel,verheiratet,suzanne-lafon,Suzanne Laf
 jean-molinie-kaufmann,"Jean Molinié, Kaufmann",Pate,C1737a-14.1,Jeanne Salèles,patenschaft,C1737a-14
 jean-molinie-kaufmann,"Jean Molinié, Kaufmann",Zeuge,C1737a-72.1,Pierre Pagès,zeugnis,C1737a-72
 jean-molinie-kaufmann,"Jean Molinié, Kaufmann",unterschreibt mit (Person unsicher),jean-rival,"Jean Rival, Kesselschmied",zeugnis,C1737a-59
+jean-olieu,"Jean Olieu, Halbpächter des Sieur Cabos",Vater,MS1731-19.1,Jean Olieu,familie,MS1731-19
+jean-olieu,"Jean Olieu, Halbpächter des Sieur Cabos",Vater,MS1732-21.1,Hugues Olieu,familie,MS1732-21
+jean-olieu,"Jean Olieu, Halbpächter des Sieur Cabos",Vater,MS1735-18.1,François Olieu,familie,MS1735-18
+jean-olieu,"Jean Olieu, Halbpächter des Sieur Cabos",verheiratet,jeanne-labro,"Jeanne Labro, verh. Olieu",ehe,MS1731-19 MS1732-21 MS1735-18
+jean-olieu,"Jean Olieu, Halbpächter des Sieur Cabos",Halbpächter (Person unsicher),laurens-cabos,Laurens Cabos,beruf,MS1732-21
 jean-rival,"Jean Rival, Kesselschmied",Pate,C1737a-51.1,Jean Longairou,patenschaft,C1737a-51
 jean-rival,"Jean Rival, Kesselschmied",verheiratet,C1737a-59.2,Jeanne Miquel,ehe,C1737a-59
 jean-saleles,"Jean Salèles, Gerber und Händler",Vater,C1737a-14.1,Jeanne Salèles,familie,C1737a-14
@@ -1300,6 +1430,10 @@ jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-2.1,Suzanne Souillé,zeu
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-3.1,Raymond Marcou,zeugnis,R1771-3
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-6.1,Jean Petillan,zeugnis,R1771-6
+jean-soulie-pionche,"Jean Soulié, genannt Pionche",Vater,MS1731-18.1,Jeanne Soulié,familie,MS1731-18
+jean-soulie-pionche,"Jean Soulié, genannt Pionche",Vater,MS1735-19.1,Anne Soulié,familie,MS1735-19
+jean-soulie-pionche,"Jean Soulié, genannt Pionche",verheiratet,jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",ehe,MS1731-18 MS1735-19
+jean-soulie-rousse,"Jean Soulié, genannt Rousse",Vater,MS1732-26.1,Bernard Soulié,familie,MS1732-26
 jean-teulieres-avocat,"Jean Teulières, Advokat",Vater,C1737a-21.1,Pierre Teulières,familie,C1737a-21
 jean-teulieres-avocat,"Jean Teulières, Advokat",Zeuge (Person unsicher),MS1732-25.1,Victor Molinié,zeugnis,MS1732-25
 jean-teulieres-avocat,"Jean Teulières, Advokat",vielleicht Vater,S1760-1.11,Jean Teulières,familie,C1737a-21
@@ -1307,8 +1441,9 @@ jean-teulieres-avocat,"Jean Teulières, Advokat",verheiratet,jeanne-cabos-teulie
 jean-thuet,"Jean Thuet, Kaufmann in Cap-Français",Bruder,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1907-2 S1908-8
 jean-tissandie,Jean Tissandié,Zeuge,R1729b-6.1,Joseph Alauzet,zeugnis,R1729b-6
 jean-tissandie,Jean Tissandié,Pate in Vertretung,R1729b-7.1,Marie Couffinhal,patenschaft,R1729b-7
-jeanne-bede,Jeanne Bedé,Patin,MS1732-14.1,Jean Rousset,patenschaft,MS1732-14
-jeanne-bede,Jeanne Bedé,Patin,MS1732-21.1,Hugues Olieu,patenschaft,MS1732-21
+jeanne-bede,"Jeanne Bedé, Tochter des Müllers von Treillou",Patin,MS1732-14.1,Jean Rousset,patenschaft,MS1732-14
+jeanne-bede,"Jeanne Bedé, Tochter des Müllers von Treillou",Patin,MS1732-21.1,Hugues Olieu,patenschaft,MS1732-21
+jeanne-bede,"Jeanne Bedé, Tochter des Müllers von Treillou",Mutter,MS1735-2.1,Jean Ruamps,familie,MS1735-2
 jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",Mutter,R1729b-14.1,Jean Fouissac,familie,R1729b-14
 jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",Mutter,R1731-35.1,Marie Fouissac,familie,R1731-35
 jeanne-cabos-teulieres,"Jeanne Cabos, verh. Teulières",Mutter,C1737a-21.1,Pierre Teulières,familie,C1737a-21
@@ -1317,8 +1452,17 @@ jeanne-firme,Jeanne Firme,Mutter,R1729b-7.1,Marie Couffinhal,familie,R1729b-7
 jeanne-gary,"Jeanne Gary, verh. Mieulet",Patin,MS1732-15.1,Bernard Cagnac,patenschaft,MS1732-15
 jeanne-gary,"Jeanne Gary, verh. Mieulet",Mutter,R1730-4.1,Antoine Mieulet,familie,R1730-4
 jeanne-gary,"Jeanne Gary, verh. Mieulet",Mutter,R1730-4.2,Bernard Mieulet,familie,R1730-4
+jeanne-labro,"Jeanne Labro, verh. Olieu",Mutter,MS1731-19.1,Jean Olieu,familie,MS1731-19
+jeanne-labro,"Jeanne Labro, verh. Olieu",Mutter,MS1732-21.1,Hugues Olieu,familie,MS1732-21
+jeanne-labro,"Jeanne Labro, verh. Olieu",Mutter,MS1735-18.1,François Olieu,familie,MS1735-18
+jeanne-labro,"Jeanne Labro, verh. Olieu",Patin,MS1735-2.1,Jean Ruamps,patenschaft,MS1735-2
 jeanne-rochin,Jeanne Rochin,Patin,R1730-37.1,Jean Raymond Rochin,patenschaft,R1730-37
 jeanne-rochin,Jeanne Rochin,unterschreibt mit,R1730-48.1,Catherine Lagarde,zeugnis,R1730-48
+jeanne-roux,"Jeanne Roux, verh. Couderc",Mutter,MS1731-4.1,Pierre Couderc,familie,MS1731-4
+jeanne-roux,"Jeanne Roux, verh. Couderc",Mutter,MS1732-13.1,Pierre Couderc,familie,MS1732-13
+jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",Mutter,MS1731-18.1,Jeanne Soulié,familie,MS1731-18
+jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",Patin in Vertretung (Person unsicher),MS1732-19.1,Jacques Lhospital,patenschaft,MS1732-19
+jeanne-sabatie,"Jeanne Sabatié, verh. Soulié",Mutter,MS1735-19.1,Anne Soulié,familie,MS1735-19
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-31.1,Jean Belcastel,zeugnis,C1737a-31
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-34.1,Joseph Per,zeugnis,C1737a-34
 joseph-feyt,"Jean-Joseph Feyt, Pfarrer von Caussade",Geistlicher,C1737a-58.1,Pierre Ladoux,zeugnis,C1737a-58
@@ -1353,10 +1497,18 @@ marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos,familie,C1747-7
 marie-savi,"Marie Savi, verh. Verbière",Mutter,MS1787-1.1,Verbière,familie,MS1787-1
 marie-savi,"Marie Savi, verh. Verbière",Mutter,MS1787-35.1,Pierre Verbière,familie,MS1787-35
 marie-serres,"Marie Serres, verh. Palmié",Mutter,jeanne-marie-palmie,"Jeanne Marie Palmié (Kind, * 1788)",familie,MS1787-15 MS1787-18
+marthe-massip,"Marthe Massip, verh. Combettes",Mutter,MS1732-6.1,Jean Combettes,familie,MS1732-6
+marthe-massip,"Marthe Massip, verh. Combettes",Mutter,MS1735-15.1,Pierre Combettes,familie,MS1735-15
 michel-palmie,"Michel Palmié, Stadtrat",Vater,S1908-20.1,Palmié,familie,S1908-20
 pierre-alauzet,"Pierre Alauzet, Notar",Vater,R1729b-6.1,Joseph Alauzet,familie,R1729b-6
 pierre-alauzet,"Pierre Alauzet, Notar",verheiratet,R1729b-6.3,Marie Meux,ehe,R1729b-6
 pierre-alauzet,"Pierre Alauzet, Notar",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+pierre-besio,Pierre Besio,Vater,MS1731-20.1,Anne Besio,familie,MS1731-20
+pierre-besio,Pierre Besio,Vater,MS1732-17.1,Pierre Besio,familie,MS1732-17
+pierre-besio,Pierre Besio,verheiratet,francoise-soulie-besio,"Françoise Soulié, verh. Besio",ehe,MS1731-2 MS1731-20 MS1732-17
+pierre-besio,Pierre Besio,Zeuge,pierre-cagnac,Pierre Cagnac,zeugnis,MS1731-10
+pierre-cagnac,Pierre Cagnac,Vater,MS1732-15.1,Bernard Cagnac,familie,MS1732-15
+pierre-cagnac,Pierre Cagnac,verheiratet,catherine-gary,"Catherine Gary, verh. Cagnac",ehe,MS1731-10 MS1732-15
 pierre-delpech-caussade,Pierre Delpech in Caussade,Pate in Vertretung,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
 pierre-delpech-caussade,Pierre Delpech in Caussade,vertritt bei der Taufe,pierre-delpech-grenada,Pierre Delpech auf Grenada,hinweis,C1747-7
 pierre-delpech-grenada,Pierre Delpech auf Grenada,Pate,pierre-cabos,Pierre Cabos,patenschaft,C1747-7
@@ -1373,6 +1525,9 @@ pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1729b-10.1,Honoré Rousseau,fam
 pierre-rousseau,"Pierre Rousseau, Anwalt",Pate,R1730-16.1,Pierre Cuquel,patenschaft,R1730-16
 pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1730-55.1,Jean Joseph Rousseau,familie,R1730-55
 pierre-rousseau,"Pierre Rousseau, Anwalt",verheiratet,francoise-de-cure,Françoise de Cure,ehe,R1729b-10 R1730-55
+pierre-ruamps,Pierre Ruamps,Vater,MS1735-2.1,Jean Ruamps,familie,MS1735-2
+pierre-ruamps,Pierre Ruamps,Pate (Person unsicher),MS1735-24.1,Jeanne Carbonnel,patenschaft,MS1735-24
+pierre-ruamps,Pierre Ruamps,verlobt,jeanne-bede,"Jeanne Bedé, Tochter des Müllers von Treillou",ehe,MS1735-2
 raymond-delgal,Raymond Delgal,Zeuge,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 raymond-delgal,Raymond Delgal,Pate,R1730-8.1,Marguerite Couffinhal,patenschaft,R1730-8
 raymond-liausu,"Raymond Liausu, Richter von Caussade",Zeuge,C1737a-72.1,Pierre Pagès,zeugnis,C1737a-72
@@ -1384,6 +1539,10 @@ raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Zeuge,R1
 raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Vater,R1730-37.1,Jean Raymond Rochin,familie,R1730-37
 raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",verheiratet,R1730-37.3,Bebian,ehe,R1730-37
 raymond-rochin,"Raymond Rochin, Vertreter des königlichen Prokurators",Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
+raymonde-olieu,Raymonde Olieu,Patin,MS1731-19.1,Jean Olieu,patenschaft,MS1731-19
+raymonde-olieu,Raymonde Olieu,Schwester,MS1731-19.1,Jean Olieu,familie,MS1731-19
+raymonde-olieu,Raymonde Olieu,Patin,MS1735-18.1,François Olieu,patenschaft,MS1735-18
+raymonde-olieu,Raymonde Olieu,Schwester,MS1735-18.1,François Olieu,familie,MS1735-18
 rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",wohl Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 rey-unterschrift-1771,"M. oder A. Rey, unterschreibt 1771",dieselbe? eher nicht,marie-rey,Marie Rey,hinweis,R1771-4
 suzanne-lafon,Suzanne Lafon,Mutter,R1730-1.1,Jean Lafite,familie,R1730-1

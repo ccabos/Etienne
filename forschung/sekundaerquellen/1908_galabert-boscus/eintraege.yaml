@@ -41,6 +41,7 @@ seite:
     - {datei: seite-230.png, herkunft: "Buchseite 230 (PDF-Seite 258), Gallica/BnF"}
     - {datei: seite-294.png, herkunft: "Buchseite 294 (PDF-Seite 322), Gallica/BnF"}
     - {datei: seite-295.png, herkunft: "Buchseite 295 (PDF-Seite 323), Gallica/BnF"}
+    - {datei: seite-197.png, herkunft: "Buchseite 197 (PDF-Seite 225), Gallica/BnF"}
   archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
   signatur: "ark:/12148/bpt6k378588t"
   link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
@@ -592,3 +593,19 @@ eintraege:
     beziehungen:
       - {von: 2, art: Ehefrau, zu: 1}
       - {von: 3, art: "leibliche Cousine", zu: 1}
+  - nr: 31
+    art: nachricht
+    datum: 1699-01-01
+    datum_unsicher: true
+    bild: [34]
+    titel: "Der Schulmeister Ségur (S. 197)"
+    original: |-
+      L'existence du collège était indépendante de celle des écoles, dites aujourd'hui primaires, que nous avons rencontrées en 1699, en 1714, etc. En 1699 elles étaient tenues par le régent Ségur ; celui-ci, vu le nombre des élèves, ne pouvant suffire à la tâche, le conseil lui adjoignit le sieur Gourlat, sauf à le faire examiner par le curé ou le vicaire sur la lecture, l'écriture et l'arithmétique, et il accorda 200 livres pour les deux régents. L'accroissement constaté ici du chiffre des élèves provient de l'obligation que fit le grand roi, dans un but de prosélytisme, d'envoyer les enfants aux écoles.
+    uebersetzung: |-
+      Das Gymnasium bestand unabhängig von den Schulen, die man heute Volksschulen nennt und die wir 1699, 1714 usw. angetroffen haben. 1699 leitete sie der Schulmeister Ségur. Weil er bei der Zahl der Schüler mit der Arbeit nicht nachkam, gab ihm der Rat den Sieur Gourlat zur Seite, der sich aber vom Pfarrer oder Vikar in Lesen, Schreiben und Rechnen prüfen lassen musste, und bewilligte 200 Livres für beide Schulmeister. Dass die Zahl der Schüler hier zunahm, lag an der Pflicht, die Kinder in die Schule zu schicken; der große König hatte sie eingeführt, um zu bekehren.
+    anmerkungen:
+      - "Der König ist Ludwig XIV. Nach 1685 sollten die Kinder der Protestanten in der Schule katholisch erzogen werden."
+      - "Ein Jean Ségur, „ehemaliger Schulmeister von Caussade“, stirbt 1735 mit 80 Jahren auf seinem Pachthof Canteloup in Saint-Sernin (MS1735-6). Es ist wahrscheinlich derselbe."
+    personen:
+      - {nr: 1, name: "le régent Ségur", nn: "Ségur", rolle: erwaehnt, g: m, beruf: "régent (Schulmeister)", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "le sieur Gourlat", nn: Gourlat, rolle: erwaehnt, g: m, beruf: "régent (Schulmeister)", stand: "Sieur", ort: Caussade, lebt: ja}

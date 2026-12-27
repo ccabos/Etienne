@@ -822,7 +822,7 @@ qui na sçû signé. par moy   combarrieu   Gerlié curé de S‹ain›t Sernin
 | C1737a-26.3 | jeanne delpech | Mutter | Caussade |  |
 | C1737a-26.4 | jean combarrieu | Pate | unterschreibt |  |
 | C1737a-26.5 | antoinette perri | Patin | kann nicht unterschreiben |  |
-| C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | François Gerlié, Pfarrer von Saint-Sernin |
+| C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | François Gerlié, der jüngere Pfarrer von Saint-Sernin |
 
 
 ## C1737a-27 · Taufe · Antoinette Fonlongue
@@ -1813,7 +1813,7 @@ Lacombe
 | C1737a-59.5 | pierre miquel | Vater der Braut | Grinhard (Monteils) |  |
 | C1737a-59.6 | marie prevot | Mutter der Braut | Grinhard (Monteils) |  |
 | C1737a-59.7 | pierre rival hote | Zeuge/Zeugin | hôte (Gastwirt); unterschreibt |  |
-| C1737a-59.8 | arnaud gerlié marchand | Zeuge/Zeugin | marchand (Kaufmann); unterschreibt |  |
+| C1737a-59.8 | arnaud gerlié marchand | Zeuge/Zeugin | marchand (Kaufmann); unterschreibt | Arnaud Gerlié, Kaufmann |
 | C1737a-59.9 | pierre miquel laboureur | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); unterschreibt |  |
 | C1737a-59.10 | geraud Lacombe | Zeuge/Zeugin | unterschreibt | Géraud Lacombe |
 | C1737a-59.11 | J. Molinié | unterschreibt mit | unterschreibt | Jean Molinié, Kaufmann |

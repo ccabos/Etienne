@@ -154,6 +154,10 @@
 
 *Bild 33: seite-295.png, Herkunft: Buchseite 295 (PDF-Seite 323), Gallica/BnF*
 
+![Seite 34](seite-197.png)
+
+*Bild 34: seite-197.png, Herkunft: Buchseite 197 (PDF-Seite 225), Gallica/BnF*
+
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
@@ -863,8 +867,8 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| S1908-28.1 | François Gerlié | Geistlicher | curé (Pfarrer); Saint-Sernin | François Gerlié, Pfarrer von Saint-Sernin |
-| S1908-28.2 | Nicolas Gerlié | Geistlicher | ancien curé (ehemaliger Pfarrer); Saint-Sernin | [Nicolas?] Gerlié, Pfarrer von Saint-Sernin |
+| S1908-28.1 | François Gerlié | Geistlicher | curé (Pfarrer); Saint-Sernin | François Gerlié, der jüngere Pfarrer von Saint-Sernin |
+| S1908-28.2 | Nicolas Gerlié | Geistlicher | ancien curé (ehemaliger Pfarrer); Saint-Sernin | [Nicolas?] Gerlié, der alte Pfarrer von Saint-Sernin |
 
 
 ## S1908-29 · Nachricht · Lhospital de Gouzes und die Rache der Protestanten (S. 294–295)
@@ -912,3 +916,26 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 | S1908-30.1 | Joseph Du Valada | erwähnt | Caussade |  |
 | S1908-30.2 | Aldonce de Rigail | Ehefrau |  |  |
 | S1908-30.3 | Marguerite Du Valada | erwähnt |  |  |
+
+
+## S1908-31 · Nachricht · Der Schulmeister Ségur (S. 197)
+
+**Eintrag:** 1.1.1699 (geschätzt) · **Bild:** 34
+
+**Original**
+
+> L'existence du collège était indépendante de celle des écoles, dites aujourd'hui primaires, que nous avons rencontrées en 1699, en 1714, etc. En 1699 elles étaient tenues par le régent Ségur ; celui-ci, vu le nombre des élèves, ne pouvant suffire à la tâche, le conseil lui adjoignit le sieur Gourlat, sauf à le faire examiner par le curé ou le vicaire sur la lecture, l'écriture et l'arithmétique, et il accorda 200 livres pour les deux régents. L'accroissement constaté ici du chiffre des élèves provient de l'obligation que fit le grand roi, dans un but de prosélytisme, d'envoyer les enfants aux écoles.
+
+**Übersetzung**
+
+> Das Gymnasium bestand unabhängig von den Schulen, die man heute Volksschulen nennt und die wir 1699, 1714 usw. angetroffen haben. 1699 leitete sie der Schulmeister Ségur. Weil er bei der Zahl der Schüler mit der Arbeit nicht nachkam, gab ihm der Rat den Sieur Gourlat zur Seite, der sich aber vom Pfarrer oder Vikar in Lesen, Schreiben und Rechnen prüfen lassen musste, und bewilligte 200 Livres für beide Schulmeister. Dass die Zahl der Schüler hier zunahm, lag an der Pflicht, die Kinder in die Schule zu schicken; der große König hatte sie eingeführt, um zu bekehren.
+
+**Anmerkungen**
+
+- Der König ist Ludwig XIV. Nach 1685 sollten die Kinder der Protestanten in der Schule katholisch erzogen werden.
+- Ein Jean Ségur, „ehemaliger Schulmeister von Caussade“, stirbt 1735 mit 80 Jahren auf seinem Pachthof Canteloup in Saint-Sernin (MS1735-6). Es ist wahrscheinlich derselbe.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-31.1 | le régent Ségur | erwähnt | régent (Schulmeister); Caussade | Jean Ségur, Schulmeister von Caussade |
+| S1908-31.2 | le sieur Gourlat | erwähnt | régent (Schulmeister); Sieur; Caussade |  |

@@ -1621,8 +1621,8 @@ pour ne scavoir.   Gisbert p‹res›tre Prieur de Re‹alville›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | R1730-52.1 | marie bedé | Kind | Nadal (Réalville) |  |
-| R1730-52.2 | guilhaume [bedé] | Vater | Nadal (Réalville) |  |
-| R1730-52.3 | catherine carbonel | Mutter | Nadal (Réalville) |  |
+| R1730-52.2 | guilhaume [bedé] | Vater | Nadal (Réalville) | Guillaume Bedé, Halbpächter der Madame de Valada |
+| R1730-52.3 | catherine carbonel | Mutter | Nadal (Réalville) | Catherine Carbonnel, verh. Bedé |
 | R1730-52.4 | antoine becais | Pate | kann nicht unterschreiben |  |
 | R1730-52.5 | marie de bedé | Patin | kann nicht unterschreiben |  |
 

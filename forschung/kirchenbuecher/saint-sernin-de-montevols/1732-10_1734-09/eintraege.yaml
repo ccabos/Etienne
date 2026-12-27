@@ -1,10 +1,10 @@
 seite:
   id: MS1732
-  titel: "Saint-Sernin de Montevols, Herbst 1732 bis September 1734"
+  titel: "Saint-Sernin de Montevols, Oktober 1732 bis September 1734"
   ort: "Saint-Sernin de Montevols (bei Caussade)"
   quellenart: Kirchenbuch (katholisch)
   jahr: 1733
-  datierung: "Sicher: Die Köpfe der Hefte nennen 1733 und 1734. Das erste Blatt gehört zum Vorjahr, weil es vor dem Heft von 1733 endet. Es beginnt mitten im Eintrag; der Monat des ersten Eintrags fehlt."
+  datierung: "Sicher: Die Köpfe der Hefte nennen 1733 und 1734. Das erste Blatt gehört zum Heft von 1732, dessen Anfang in MS1731 steht."
   sprache: Französisch
   schreiber: "Gerlié, Pfarrer; ein Eintrag vom August 1734 von Delpech, Pfarrer von Labenèche"
   archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
@@ -35,25 +35,32 @@ eintraege:
       - {nr: 2, name: "Liausu juge royal de Caussade", nn: Liausu, rolle: beamter, g: m, beruf: "juge royal (königlicher Richter von Caussade)", ort: Caussade, unterschrift: ja}
   - nr: 1
     art: taufe
-    datum: 1732-09-17
-    datum_unsicher: true
+    datum: 1732-10-17
+    ereignis: 1732-10-15
     bild: [1]
-    rand: "[bapte]Me"
-    titel: "[Name fehlt], Kind aus der Pfarrei Réalville"
+    rand: "Bap / te Me"
+    titel: "Jeanne Delpech aus der Pfarrei Réalville"
     original: |-
-      [Anfang auf der fehlenden Seite davor]
-      De M<onsieu>r gisbert prieur dud<it> realville, le 17<e>me dud<it> Mois,
+      [Bild 305, letzte Zeilen:]
+      Jeanne Delpéch fille à Jean, Et à thoinette bergines Mari<és>
+      de la parroisse de realville est Née lé 15.<e>me 8.bre 1732
+      baptisée dans Mon Eglise de S<ain>t Sernin du Consantém<en>t
+      || De M<onsieu>r gisbert prieur dud<it> realville, le 17.<e>me dud<it> Mois,
       Et an. parrain thoine Mathely dit Vergines, Mar<rai>ne
       Jeanne Soulié. par Moy   Gerlié Curé
     uebersetzung: |-
-      […] von Herrn Gisbert, Prior des genannten Réalville, am 17. desselben Monats und Jahres. Pate: Antoine Mathely, genannt Vergines. Patin: Jeanne Soulié. Durch mich, Gerlié, Pfarrer.
+      Jeanne Delpech, Tochter des Jean und der Antoinette Bergines, Eheleute aus der Pfarrei Réalville, ist am 15. Oktober 1732 geboren und in meiner Kirche Saint-Sernin mit Zustimmung des Herrn Gisbert, Priors des genannten Réalville, am 17. desselben Monats und Jahres getauft worden. Pate: Antoine Mathely, genannt Vergines. Patin: Jeanne Soulié. Durch mich, Gerlié, Pfarrer.
     anmerkungen:
-      - "Der Name des Kindes und die Eltern stehen auf der Seite davor (Bild 305). Gemeint ist wohl: mit Zustimmung des Priors von Réalville."
-      - "Der Monat fehlt. Er liegt vermutlich vor Oktober, weil der nächste Eintrag „octobre“ ausschreibt statt „desselben Monats“."
+      - "Der Anfang steht auf Bild 305 ([Seite 6 der Einheit MS1731](../1731-01_1732-09/seite-6.jpg)). Bis diese Seite vorlag, fehlten Name, Eltern und Monat."
+      - "„8bre“ heißt Oktober (octobre). „Bergines“ und „Vergines“ sind derselbe Name."
+      - "Der Vater trägt den Namen Delpech wie der Pate des Etienne Cabos von 1737. Hier handelt es sich um Leute aus der Pfarrei Réalville, ohne Titel und Beruf; eine Verbindung ist nicht belegt."
     personen:
       - {nr: 1, name: "thoine Mathely dit Vergines", vn: Antoine, nn: Mathely, rolle: pate, g: m, bemerkung: "genannt „Vergines“"}
       - {nr: 2, name: "Jeanne Soulié", vn: Jeanne, nn: Soulié, rolle: patin, g: w}
       - {nr: 3, name: "Mr gisbert prieur dud realville", nn: Gisbert, rolle: erwaehnt, g: m, beruf: "prieur de Réalville (Prior)", ort: "Réalville", lebt: ja}
+      - {nr: 4, name: "Jeanne Delpéch", vn: Jeanne, nn: Delpech, rolle: kind, g: w, ort: "Réalville"}
+      - {nr: 5, name: "Jean [Delpéch]", vn: Jean, nn: Delpech, rolle: vater, g: m, ort: "Réalville"}
+      - {nr: 6, name: "thoinette bergines", vn: Antoinette, nn: Bergines, rolle: mutter, g: w, ort: "Réalville", varianten: [Vergines]}
   - nr: 2
     art: taufe
     datum: 1732-10-18
@@ -143,7 +150,7 @@ eintraege:
     rand: "bap."
     titel: "Jean Lafite"
     original: |-
-      Jean laffitte fils à pierre dit [bournut?], Et à Jeanne laveran
+      Jean laffitte fils à pierre dit [bourrut?], Et à Jeanne laveran
       Mariés de la presante parroisse est Né le 6<e>me fevrier an
       susd<it>, baptisé le lendemain. parrain Jean laveran, Mar<rai>ne
       Marie laffitte. par Moy.   Gerlié Curé
@@ -151,7 +158,7 @@ eintraege:
       Jean Lafite, Sohn des Pierre, genannt [Bournut?], und der Jeanne Laveran, Eheleute aus hiesiger Pfarrei, ist am 6. Februar [1733] geboren und am folgenden Tag getauft worden. Pate: Jean Laveran. Patin: Marie Lafite. Durch mich, Gerlié, Pfarrer.
     personen:
       - {nr: 1, name: "Jean laffitte", vn: Jean, nn: Lafite, rolle: kind, g: m, ort: "Saint-Sernin"}
-      - {nr: 2, name: "pierre [laffitte] dit bournut", vn: Pierre, nn: Lafite, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „bournut“, unsicher gelesen"}
+      - {nr: 2, name: "pierre [laffitte] dit bourrut", vn: Pierre, nn: Lafite, rolle: vater, g: m, ort: "Saint-Sernin", bemerkung: "Beiname „bourrut“, nach dem Weiler"}
       - {nr: 3, name: "Jeanne laveran", vn: Jeanne, nn: Laveran, rolle: mutter, g: w, ort: "Saint-Sernin"}
       - {nr: 4, name: "Jean laveran", vn: Jean, nn: Laveran, rolle: pate, g: m}
       - {nr: 5, name: "Marie laffitte", vn: Marie, nn: Lafite, rolle: patin, g: w}
@@ -182,7 +189,7 @@ eintraege:
     datum: 1733-02-17
     bild: [2]
     rand: "Ma[ria]ge"
-    titel: "Jean Bec und Françoise Barthe"
+    titel: "Jean Bec und Françoise Barthe (später: Barrés)"
     original: |-
       Le 17<e>me fevrier an susd<it> i'ay donné la benedict<io>n Nuptiale
       dans Mon Eglise de S<ain>t sernin à Jean bec Nostre parroissien,
@@ -200,10 +207,11 @@ eintraege:
     anmerkungen:
       - "Der 17. Februar 1733 war Faschingsdienstag, der letzte Tag vor der Fastenzeit, in der keine Hochzeiten gefeiert wurden."
       - "Der Vater der Braut ist mit einem Kreuzzeichen nachgetragen."
-      - "Genannt wird nur die Beichte des Bräutigams. Auflagen wie bei Laurens Cabos und Marie Rey 1729 gibt es nicht."
+      - "Genannt wird nur die Beichte des Bräutigams. Auflagen wie bei Laurens Cabos und Marie Rey 1729 gibt es nicht. Beim Paar Carbonnel und Bec fünf Monate vorher ist das anders: Es musste öffentlich abschwören (MS1731-21). Catherine Bec hatte einen Bruder Jean, wahrscheinlich diesen Bräutigam."
+      - "Der Name der Braut steht hier zweimal klar als „barthe“. In den Taufen ihrer Kinder heißt die Mutter dreimal „barrés“ (Einträge 20, MS1735-20 und MS1735-23)."
     personen:
       - {nr: 1, name: "Jean bec", vn: Jean, nn: Bec, rolle: braeutigam, g: m, ort: "Saint-Sernin"}
-      - {nr: 2, name: "françoise de barthe", vn: "Françoise", nn: Barthe, rolle: braut, g: w, ort: "Caussade"}
+      - {nr: 2, name: "françoise de barthe", vn: "Françoise", nn: Barthe, rolle: braut, g: w, ort: "Caussade", varianten: [Barrés]}
       - {nr: 3, name: "hugues soulié oncle à l'Epoux", vn: Hugues, nn: Soulié, rolle: zeuge, g: m, unterschrift: nein, bemerkung: "Onkel des Bräutigams"}
       - {nr: 4, name: "Jean Combettes", vn: Jean, nn: Combettes, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "Jean barthe pere à l'Epouse", vn: Jean, nn: Barthe, rolle: vater_braut, g: m, lebt: ja}
@@ -327,20 +335,20 @@ eintraege:
     titel: "Pierre Couderc, vom Pachthof des Sieur Palmié"
     original: |-
       Pierre Couderc bourbou, fils à françois Métayer du
-      sieur palmié, Et à Jeanne [Rouce?] Mariés de la p<resen>te
+      sieur palmié, Et à Jeanne Rouce Mariés de la p<resen>te
       parroisse est Né le 16<e>me du susd<it> Mois, Et an, baptisé
       le 20<e>me dud<it>, parrain pierre patot, Marraine
       Magdelaine Couderc par Moy.   Gerlié Curé
       [unten:] ne varietur   Liausu juge
     uebersetzung: |-
-      Pierre Couderc, genannt Bourbou, Sohn des François, Halbpächter des Sieur Palmié, und der Jeanne [Rouce?], Eheleute aus hiesiger Pfarrei, ist am 16. desselben Monats [September 1733] geboren und am 20. getauft worden. Pate: Pierre Patot. Patin: Madeleine Couderc. Durch mich, Gerlié, Pfarrer.
+      Pierre Couderc, genannt Bourbou, Sohn des François, Halbpächter des Sieur Palmié, und der Jeanne Roux, Eheleute aus hiesiger Pfarrei, ist am 16. desselben Monats [September 1733] geboren und am 20. getauft worden. Pate: Pierre Patot. Patin: Madeleine Couderc. Durch mich, Gerlié, Pfarrer.
     anmerkungen:
       - "Erster Beleg für die Kaufmannsfamilie Palmié in den gelesenen Kirchenbüchern. Der Titel „sieur“ und der eigene Pachthof passen zu ihr, nicht zu dem schreibunkundigen Pierre Palmié in Malmary (MS1787-15)."
-      - "Im Februar 1733 durfte Etienne Palmié in La Rochelle das Gut Campieu seinem Bruder Thomas, Arzt in Caussade, verkaufen (S1908-21). Der Besitzer hier könnte also Thomas sein. Ob Campieu in dieser Pfarrei lag, ist noch zu prüfen."
+      - "Im Februar 1733 durfte Etienne Palmié in La Rochelle das Gut Campieu seinem Bruder Thomas, Arzt in Caussade, verkaufen (S1908-21). Der Besitzer hier ist also wahrscheinlich Thomas: 1736 heißt der Besitzer „sieur palmié medecin“ (MS1735-25), 1731 noch „bourgeois“, mit denselben Halbpächtern (MS1731-4). Der Hof ist dann wahrscheinlich Campieu selbst."
     personen:
       - {nr: 1, name: "Pierre Couderc bourbou", vn: Pierre, nn: Couderc, rolle: kind, g: m, ort: "Saint-Sernin", bemerkung: "„bourbou“ ist wohl ein Beiname der Familie"}
       - {nr: 2, name: "françois [Couderc] Métayer du sieur palmié", vn: "François", nn: Couderc, rolle: vater, g: m, beruf: "métayer (Halbpächter)", ort: "Saint-Sernin"}
-      - {nr: 3, name: "Jeanne Rouce", vn: Jeanne, nn: Rouce, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "Nachname unsicher gelesen, auch „Roure“ möglich"}
+      - {nr: 3, name: "Jeanne Rouce", vn: Jeanne, nn: Roux, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "geschrieben „Rouce“; 1731 „roux“ (MS1731-4)"}
       - {nr: 4, name: "pierre patot", vn: Pierre, nn: Patot, rolle: pate, g: m}
       - {nr: 5, name: "Magdelaine Couderc", vn: Madeleine, nn: Couderc, rolle: patin, g: w}
       - {nr: 6, name: "sieur palmié", nn: Palmié, rolle: erwaehnt, g: m, stand: "Sieur", lebt: ja, bemerkung: "Besitzer eines Pachthofs"}
@@ -507,7 +515,7 @@ eintraege:
     rand: "bap."
     titel: "Marie Bec"
     original: |-
-      Marie {Jean} bec, fille à {autre} Jean, Et à françoise [barrés?] Mariés
+      Marie {Jean} bec, fille à {autre} Jean, Et à françoise barrés Mariés
       de la presante parroisse est Née le [5<e>me?] avril de la p<resen>te
       année, bap<ti>sée le [16<e>me?] dud<it>, parrain Jean Combettes, Mar-
       raine Marie berbié par Moy   Gerlié Curé
@@ -515,12 +523,12 @@ eintraege:
       Marie Bec, Tochter des Jean und der Françoise [Barrés?], Eheleute aus hiesiger Pfarrei, ist am [5.?] April des laufenden Jahres [1734] geboren und am [16.?] getauft worden. Pate: Jean Combettes. Patin: Marie Berbié. Durch mich, Gerlié, Pfarrer.
     anmerkungen:
       - "Der Pfarrer schrieb zuerst „Jean“, Sohn eines „anderen Jean“, und verbesserte dann zu „Marie“."
-      - "Vielleicht das erste Kind des Paares aus Eintrag 7. Dort heißt die Braut aber Barthe, hier lesen wir eher Barrés."
+      - "Das erste bekannte Kind des Paares aus Eintrag 7. Dort heißt die Braut Barthe, hier und in zwei Einträgen von 1736 Barrés (MS1735-20 und MS1735-23)."
       - "Elf Tage zwischen Geburt und Taufe wären ungewöhnlich lang; beide Tageszahlen sind unsicher."
     personen:
       - {nr: 1, name: "Marie bec", vn: Marie, nn: Bec, rolle: kind, g: w, ort: "Saint-Sernin"}
       - {nr: 2, name: "Jean [bec]", vn: Jean, nn: Bec, rolle: vater, g: m, ort: "Saint-Sernin"}
-      - {nr: 3, name: "françoise barrés", vn: "Françoise", nn: Barrés, rolle: mutter, g: w, ort: "Saint-Sernin", bemerkung: "Nachname unsicher gelesen"}
+      - {nr: 3, name: "françoise barrés", vn: "Françoise", nn: Barrés, rolle: mutter, g: w, ort: "Saint-Sernin", varianten: [Barthe]}
       - {nr: 4, name: "Jean Combettes", vn: Jean, nn: Combettes, rolle: pate, g: m}
       - {nr: 5, name: "Marie berbié", vn: Marie, nn: Berbié, rolle: patin, g: w}
   - nr: 21
@@ -542,7 +550,8 @@ eintraege:
     anmerkungen:
       - "Ein Cabos besaß also im Mai 1734 einen Pachthof, den ein Bauernpaar für ihn bewirtschaftete. Weil der Pfarrer von Saint-Sernin die Taufe einträgt, lag der Hof sehr wahrscheinlich in dieser Pfarrei."
       - "Der Vorname fehlt. Am ehesten ist es Laurens Cabos: Er trägt in Caussade denselben Titel „Sieur“ und gibt 1760 seinem Sohn zwei mit Weizen besäte Felder (S1760-1). Möglich sind auch sein Vater, ein Bruder oder ein anderer Cabos."
-      - "Die Patin Jeanne Bedé ist im Dezember 1733 auch Patin in Gouzes (Eintrag 14). Der Hof könnte also dort in der Nähe gelegen haben; das ist nur eine Vermutung."
+      - "Die Patin Jeanne Bedé ist die Tochter des Müllers von Treillou an der Lère (MS1735-2). Im Dezember 1733 ist sie auch Patin in Gouzes (Eintrag 14). Der Hof lag also vielleicht zwischen der Mühle und Gouzes; das ist nur eine Vermutung."
+      - "Das Halbpächterpaar lebt schon im Juli 1732 und noch im Februar 1736 in der Pfarrei (MS1731-19, MS1735-18)."
       - "Warum das Kind in Caussade getauft wurde, steht nicht da. Dasselbe geschah am 14. Juli mit dem Sohn des Jean Prévôt (Eintrag 24)."
     personen:
       - {nr: 1, name: "hugues olieu", vn: Hugues, nn: Olieu, rolle: kind, g: m, ort: "Saint-Sernin"}
@@ -612,6 +621,7 @@ eintraege:
     anmerkungen:
       - "Ein Bürger und eine „demoiselle“ haben ein Kind, sind für die Kirche aber „fiancés seulement“, nur verlobt. Der Vater bekennt sich mit seiner Unterschrift."
       - "Protestanten hielten sich nach Pfarrer Feyt allein durch den Vertrag für verheiratet (S1728). Das könnte hier der Grund sein. Belegt ist es nicht."
+      - "Am 19. März 1735 werden die beiden in Cahors kirchlich getraut (MS1735-5). Von Religion ist dort keine Rede."
     personen:
       - {nr: 1, name: "Jean prevost", vn: Jean, nn: Prévôt, rolle: kind, g: m, ort: "Saint-Sernin"}
       - {nr: 2, name: "sieur Jean [prevost] bourgeois", vn: Jean, nn: Prévôt, rolle: vater, g: m, stand: "Sieur, bourgeois (Bürger)", ort: Caussade, unterschrift: ja}

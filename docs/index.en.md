@@ -47,9 +47,27 @@ By law there had been only Catholics in Caussade since 1685. The parish priest s
 
 Only then did the pressure ease. From 1763 the Protestants of Caussade kept their own registers, and in 1787 the king recognized their births and marriages again. By then Etienne had long been living abroad.
 
+### A Question to Paris and Its Echo
+
+What should be done with couples who are Catholic only for show? The new priest of Caussade, Joseph Feyt, put this question to the theologians of the Sorbonne in Paris on February 1, 1728. Before the wedding, he wrote, the Reformed did everything that was asked. *"But this docility hardly lasts beyond the nuptial blessing."*
+
+The answer came in April. The priest should instruct such couples, bring them to confession, urge them to attend church services and have them swear to live and die as Catholics. Fifteen months later Etienne's parents married in nearby Réalville, and **their entry meets all four points**. On July 28, 1737, when Etienne was 19 days old, three people marrying in Feyt's own church swore as well, before the assembled parish. The words are almost the same:
+
+| | Wording | In English |
+|---|---------|------------|
+| **1728**, advice of the Sorbonne | "la foy et religion catholique, apostolique et romaine, prometant d'y **vivre et mourir**" | promising "to live and die" in the Catholic faith |
+| **1729**, Etienne's parents in Réalville | "promis en face de l'eglise de **vivre et mourir** dans la Religion C. A. et Romaine" | promised before the church "to live and die" in the Catholic religion |
+| **1737**, two weddings in Caussade | "juré vouloir **vivre et mourir** dans le sein de L'eglise catholique apostolique et romaine" | swore to be willing "to live and die" in the bosom of the Catholic Church |
+
+In Caussade in 1737 the tone was harsher: those marrying also had to submit to the penalties for returning to Protestantism, and the royal prosecutor had the oath written into the parish register.
+
+The oath alone proves little, because in Paris it was asked of Catholics as well. What stands out is that all four conditions come together for Etienne's parents. Of eleven other couples who married in Réalville in the following two years, only one was given the same ones. So the Church very probably regarded at least one of the two as a secret Protestant. There is no evidence whether the priest of Réalville knew the advice from Paris.
+
+[→ More in the chapter on Caussade](caussade.md)
+
 ### Parents and Siblings
 
-Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required. The couple had to present a certificate of confession from the Jesuit father Maisonneuve and promise to live and die as Catholics. Of eleven other couples who married there in the following two years, only one was given the same conditions. So the Church very probably regarded at least one of the two as a secret Protestant.
+Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required. As proof of confession the couple had to present a certificate from the Jesuit father Maisonneuve.
 
 The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was the surgeon Etienne Prunes, from whom he also got his first name, and his godmother was Claire Saint-Geniès.
 

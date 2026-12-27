@@ -18,7 +18,7 @@
 
 - **Nicht die Stadt Caussade.** Der Pfarrer heißt Ganille; in Caussade taufte 1737 Vikar Lacroix. In sieben Monaten gibt es hier nur vier Taufen, in Caussade waren es 1737 im ersten Halbjahr 51.
 - Der Name der Pfarrei steht auf der Seite davor. Dort scheint auf Bild 431 spiegelverkehrt der Kopf des Hefts durch: „[v]eu pour servir […]“, darunter ein Todesfall vom Januar 1730. Mehr ist nicht lesbar. Bild 430 des Films würde die Frage klären.
-- Genannt werden Montpezat, ein Saint-Laurent und eine Pfarrei „reuele“ [?]. Das spricht für die Gegend nördlich von Caussade, beweist es aber nicht.
+- Genannt werden Montpezat, ein Saint-Laurent und eine Pfarrei „reuele“ [?]. Montpezat liegt nördlich von Caussade. Eine Pfarrei „revel“ kommt aber 1771 auch in Bioule vor (B1771-6), also südlich der Stadt. Die Lage bleibt offen.
 - Der Pfarrer schreibt u für v, i für j und die Ziffer 7 wie ein y („1y30“, „yb<re>“).
 - Jean Bernadou, Maffre Laporte und Hugues Ruamps sind abwechselnd bei fast allen Einträgen Zeugen. Niemand unterschreibt.
 - Der Name Cabos kommt nicht vor.

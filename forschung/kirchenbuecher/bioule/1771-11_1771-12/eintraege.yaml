@@ -1,7 +1,7 @@
 seite:
-  id: U1771
-  titel: "Pfarrei bei Nègrepelisse und Bioule, Name noch unbekannt, November und Dezember 1771"
-  ort: "unbekannte Pfarrei (Vikar Faydel)"
+  id: B1771
+  titel: "Bioule, November und Dezember 1771"
+  ort: Bioule
   quellenart: Kirchenbuch (katholisch)
   jahr: 1771
   datierung: "Sicher: Jeder Eintrag nennt 1771."
@@ -15,8 +15,8 @@ seite:
     - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1687216, Bild 17", original: "i1687216-00017.jpg"}
   bemerkungen:
     - "**Der Pierre Cabos auf dieser Seite ist nicht Etiennes Bruder.** Er wird am 7. November 1771 geboren und eine Woche später begraben. Seine Eltern sind der Pächter Jean Cabos und Jeanne Sudré."
-    - "Der Name der Pfarrei steht nicht auf der Seite. Genannt werden der Müller von Nègrepelisse, die Pfarrei „revel“ und der „doyen de Bioulle“, der hier aushilft. Bioule selbst ist es also wohl nicht. In der Pfarrei liegt ein Weiler „Britdou“. Bei Montricoux gibt es einen Ort Brétou; Montricoux ist deshalb möglich, aber nicht belegt."
-    - "Es gibt eine Vorstadt („fauxbourg“) und einen Glöckner („carrilloneur“). Der Ort ist also ein Städtchen, kein Dorf."
+    - "Der Name der Pfarrei steht nicht auf der Seite. **Bioule** nennt Ancestry für dieses Bild. Dazu passt, dass am 21. November der „doyen de Bioulle“ selbst begräbt (Nr. 9). Bioule liegt südlich von Caussade."
+    - "Es gibt eine Vorstadt („fauxbourg“) und einen Glöckner („carrilloneur“). Der Ort hatte also einen befestigten oder dichter bebauten Kern."
     - "Blattzahl rechts oben 315. Auf der rechten Seite schlägt die Tinte der Rückseite durch."
     - "Randvermerke: „B.“ für Taufe, „M.“ für Begräbnis (mort)."
 eintraege:
@@ -53,7 +53,7 @@ eintraege:
     personen:
       - {nr: 1, name: "guillaume lacoste", vn: Guillaume, nn: Lacoste, rolle: zeuge, g: m, ort: Britdou, beruf: "métayer (Halbpächter)", unterschrift: nein}
       - {nr: 2, name: "s.r brenguier", nn: Brenguier, rolle: erwaehnt, g: m, stand: Sieur, bemerkung: "Besitzer eines Hofs in Britdou"}
-      - {nr: 3, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
+      - {nr: 3, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Bioule, Vorstadt", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
   - nr: 2
     art: begraebnis
     datum: 1771-11-03
@@ -76,7 +76,7 @@ eintraege:
       - {nr: 2, name: "pierre Laparra", vn: Pierre, nn: Laparra, rolle: vater, g: m, ort: "Les Alègres", beruf: "métayer (Halbpächter)"}
       - {nr: 3, name: "anne lacoste", vn: Anne, nn: Lacoste, rolle: mutter, g: w, ort: "Les Alègres"}
       - {nr: 4, name: "joseph marty", vn: Joseph, nn: Marty, rolle: zeuge, g: m, ort: "Les Alègres", unterschrift: nein}
-      - {nr: 5, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
+      - {nr: 5, name: "guillaume barré", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Bioule, Vorstadt", beruf: "carrillonneur (Glöckner)", unterschrift: nein}
     beziehungen:
       - {von: 4, art: Stiefvater, zu: 3}
   - nr: 3
@@ -100,14 +100,15 @@ eintraege:
     anmerkungen:
       - "**Nicht Etiennes Bruder Pierre**, der 1747 in Caussade geboren wurde."
       - "Auch der Vater ist nicht Etiennes Bruder Jean: Der war seit 1760 mit Jeanne Fournier verheiratet, und sie starb erst 1797 als seine Witwe. Jean Cabos ist hier ein Pächter mit einer anderen Frau."
+      - "Die Patin ist mit einem Marciel verheiratet. Ein Jean Marciel aus Bioule wurde 1737 in Caussade begraben, an dem Tag, an dem dort Marie Marciel heiratete (C1737-8 und 9). Vielleicht dieselbe Familie."
       - "Die Patin ist die Schwester des Vaters. Der Vikar schrieb zuerst „mater[nelle]“ und strich es."
     personen:
       - {nr: 1, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: kind, g: m, ort: Britdou}
       - {nr: 2, name: "jean cabos", vn: Jean, nn: Cabos, rolle: vater, g: m, ort: Britdou, beruf: "métayer (Halbpächter)"}
       - {nr: 3, name: "jeanne sudré", vn: Jeanne, nn: "Sudré", rolle: mutter, g: w, ort: Britdou}
       - {nr: 4, name: "pierre rouquier", vn: Pierre, nn: Rouquier, rolle: pate, g: m, beruf: "travailleur (Tagelöhner)", unterschrift: nein}
-      - {nr: 5, name: "marguerite cabos", vn: Marguerite, nn: Cabos, rolle: patin, g: w, ort: "Vorstadt der Pfarrei", unterschrift: nein, bemerkung: "Frau eines Marciel"}
-      - {nr: 6, name: "le nommé marciel", nn: Marciel, rolle: erwaehnt, g: m, ort: "Vorstadt der Pfarrei"}
+      - {nr: 5, name: "marguerite cabos", vn: Marguerite, nn: Cabos, rolle: patin, g: w, ort: "Bioule, Vorstadt", unterschrift: nein, bemerkung: "Frau eines Marciel"}
+      - {nr: 6, name: "le nommé marciel", nn: Marciel, rolle: erwaehnt, g: m, ort: "Bioule, Vorstadt"}
       - {nr: 7, name: "le munier de negrepelisse", vn: Bernard, nn: Audouy, rolle: erwaehnt, g: m, ort: "Nègrepelisse", beruf: "meunier (Müller)", bemerkung: "Name aus Nr. 5 ergänzt"}
     beziehungen:
       - {von: 5, art: Tante, zu: 1}
@@ -141,7 +142,7 @@ eintraege:
       - {nr: 3, name: "antoinette feullieres", vn: Antoinette, nn: "Feuillières", rolle: mutter, g: w, ort: "La Bouffière"}
       - {nr: 4, name: "de grenier dit murat", nn: "de Grenier", rolle: erwaehnt, g: m, beiname: Murat, bemerkung: "Unterschrieb 1769 die Taufbescheinigung"}
       - {nr: 5, name: "joseph nouailhe", vn: Joseph, nn: Nouailles, rolle: zeuge, g: m, ort: "La Bouffière", beruf: "tisserand (Weber)", unterschrift: nein, varianten: [Nouailhe]}
-      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
+      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Bioule, Vorstadt", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
   - nr: 5
     art: begraebnis
     datum: 1771-11-14
@@ -165,7 +166,7 @@ eintraege:
       - {nr: 3, name: "jeanne sudré", vn: Jeanne, nn: "Sudré", rolle: mutter, g: w, ort: Britdou}
       - {nr: 4, name: "bernard audouy", vn: Bernard, nn: Audouy, rolle: erwaehnt, g: m, ort: "Nègrepelisse", beruf: "meunier (Müller)"}
       - {nr: 5, name: "guillaume prevot", vn: Guillaume, nn: "Prévôt", rolle: zeuge, g: m, ort: Britdou, beruf: "travailleur (Tagelöhner)", unterschrift: nein}
-      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Vorstadt der Pfarrei", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
+      - {nr: 6, name: "guillaume barré dit balso", vn: Guillaume, nn: "Barré", rolle: zeuge, g: m, ort: "Bioule, Vorstadt", beruf: "carrillonneur (Glöckner)", unterschrift: nein, beiname: Balso}
   - nr: 6
     art: begraebnis
     datum: 1771-11-14
@@ -211,8 +212,8 @@ eintraege:
       - {nr: 2, name: "guillaume boyé", vn: Guillaume, nn: "Boyé", rolle: vater, g: m, ort: "Les Crosés", beruf: "travailleur (Tagelöhner)"}
       - {nr: 3, name: "marie fauré", vn: Marie, nn: "Fauré", rolle: mutter, g: w, ort: "Les Crosés"}
       - {nr: 4, name: "geraud fauré", vn: "Géraud", nn: "Fauré", rolle: pate, g: m, ort: Britdou, beruf: "laboureur (Bauer)", unterschrift: nein}
-      - {nr: 5, name: "marie souloumiac", vn: Marie, nn: Souloumiac, rolle: patin, g: w, ort: "Vorstadt der Pfarrei", unterschrift: nein}
-      - {nr: 6, name: "pierre suy", vn: Pierre, nn: Suy, rolle: erwaehnt, g: m, ort: "Vorstadt der Pfarrei", beruf: "tailleur (Schneider)", lesung: unsicher}
+      - {nr: 5, name: "marie souloumiac", vn: Marie, nn: Souloumiac, rolle: patin, g: w, ort: "Bioule, Vorstadt", unterschrift: nein}
+      - {nr: 6, name: "pierre suy", vn: Pierre, nn: Suy, rolle: erwaehnt, g: m, ort: "Bioule, Vorstadt", beruf: "tailleur (Schneider)", lesung: unsicher}
     beziehungen:
       - {von: 5, art: Ehefrau, zu: 6}
   - nr: 8
@@ -303,7 +304,7 @@ eintraege:
     anmerkungen:
       - "Ob dieser Lacombe mit der Familie Lacombe aus Réalville und Caussade verwandt ist, steht nicht da."
     personen:
-      - {nr: 1, name: "antoine nouailles", vn: Antoine, nn: Nouailles, rolle: verstorben, g: m, ort: "Vorstadt der Pfarrei", alter: 40}
+      - {nr: 1, name: "antoine nouailles", vn: Antoine, nn: Nouailles, rolle: verstorben, g: m, ort: "Bioule, Vorstadt", alter: 40}
       - {nr: 2, name: "Mr. mila", nn: Mila, rolle: erwaehnt, g: m, stand: Monsieur, lesung: unsicher, bemerkung: "Besitzer eines Pachthofs in der Vorstadt"}
       - {nr: 3, name: "pierre coudi dit sansou", vn: Pierre, nn: Coudi, rolle: zeuge, g: m, unterschrift: nein, lesung: unsicher, beiname: Sansou}
       - {nr: 4, name: "pierre laujou", vn: Pierre, nn: Laujou, rolle: zeuge, g: m, beruf: "brassier (Tagelöhner)", unterschrift: nein}

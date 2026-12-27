@@ -18,7 +18,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 19.9 | marie palafré, Mutter 1737 (C1737-14.3) | marie palafré, Mutter 1737 (C1737a-58.3) | Nachname Palafré = Palafré; Vorname Marie; Geburt möglich 1687–1722; gleicher Ort; Ehepartner Jean Ladoux gleich |
 | 19.7 | jean castagné, Vater 1736 (MS1735-26.2) | jean [castagné], Vater 1736 (MS1735-27.2) | Nachname Castagné = Castagné; Vorname Jean; Geburt möglich 1661–1720; gleicher Ort; Ehepartner Jeanne Roques gleich |
 | 19.2 | jean donnedieu son pere, Vater 1737 (C1737-21.2) | jean donadieu charpantier, Bräutigam 1737 (C1737a-7.1) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1667–1721; gleicher Ort; Ehepartner Catherine Martin gleich |
-| 17.9 | le munier de negrepelisse, erwähnt 1771 (U1771-3.7) | bernard audouy, erwähnt 1771 (U1771-5.4) | Nachname Audouy = Audouy; Vorname Bernard; Geburt möglich 1681–1757; gleicher Beruf; gleicher Ort |
+| 17.9 | le munier de negrepelisse, erwähnt 1771 (B1771-3.7) | bernard audouy, erwähnt 1771 (B1771-5.4) | Nachname Audouy = Audouy; Vorname Bernard; Geburt möglich 1681–1757; gleicher Beruf; gleicher Ort |
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-2.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-3.7) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-2.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-5.4) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-2.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-9.3) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
@@ -27,7 +27,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-5.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-9.3) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 16.0 | aymeric laval laboureur, Zeuge/Zeugin 1755 (MS1755-1.3) | emeric laval, Pate 1789 (MS1787-38.4) | Nachname Laval = Laval; Vorname Aymeric ~ Emeric; Geburt möglich 1704–1741; gleicher Ort |
 | 15.2 | [Kind] verbiere, Kind 1787 (MS1787-1.1) | pierre Berbier, verstorben 1789 (MS1787-35.1) | Nachname Verbière = Verbière; Vorname fehlt bei einem Eintrag; Geburt 1787; gleicher Ort; Mutter Marie Savi gleich |
-| 15.0 | joseph nouailhe, Zeuge/Zeugin 1771 (U1771-4.5) | joseph nouailles, Zeuge/Zeugin 1771 (U1771-9.4) | Nachname Nouailles = Nouailles; Vorname Joseph; Geburt möglich 1681–1757; anderer Beruf; gleicher Ort; beide Male Zeuge |
+| 15.0 | joseph nouailhe, Zeuge/Zeugin 1771 (B1771-4.5) | joseph nouailles, Zeuge/Zeugin 1771 (B1771-9.4) | Nachname Nouailles = Nouailles; Vorname Joseph; Geburt möglich 1681–1757; anderer Beruf; gleicher Ort; beide Male Zeuge |
 | 15.0 | bartelemi dumas, Zeuge/Zeugin 1730 (LC1730-4.3) | bartelemi dumas, Pate 1730 (LC1730-21.4) | Nachname Dumas = Dumas; Vorname Barthélemy; Geburt möglich 1645–1716 |
 | 14.7 | susanne viala, Patin 1730 (R1730-14.5) | suzanne viala, Patin 1730 (R1730-40.5) | Nachname Viala = Viala; Vorname Suzanne; Geburt möglich 1645–1723 |
 | 14.5 | autre antoine Ailet charpantier, Vater 1737 (C1737a-3.2) | antoine ailhet Charpentier, Zeuge/Zeugin 1755 (MS1755-7.7) | Nachname Ailet = Ailet; Vorname Antoine; Geburt möglich 1665–1721; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737a-3.2) |
@@ -119,7 +119,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.4 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 11.4 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1652–1723; gleicher Beruf |
 | 11.4 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | pierre grieumard menuisier, Vater 1737 (C1737a-40.2) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Pierre; Geburt möglich 1662–1721; gleicher Beruf |
-| 11.3 | Anne Lacoste, Kind 1737 (C1737a-16.1) | anne lacoste, Mutter 1771 (U1771-2.3) | Nachname Lacoste = Lacoste; Vorname Anne; Geburt 1737; anderer Ort |
+| 11.3 | Anne Lacoste, Kind 1737 (C1737a-16.1) | anne lacoste, Mutter 1771 (B1771-2.3) | Nachname Lacoste = Lacoste; Vorname Anne; Geburt 1737; anderer Ort |
 | 11.3 | antoine miramon, Pate 1730 (R1730-4.5) | Anthoine miramon dit gaillard, verstorben 1731 (R1731-20.1) | Nachname Miramon = Miramon; Vorname Antoine; Geburt möglich 1675–1687 |
 | 11.3 | pierre delmas, Zeuge/Zeugin 1730 (LC1730-14.4) | pierre delmas, Zeuge/Zeugin 1730 (LC1730-18.3) | Nachname Delmas = Delmas; Vorname Pierre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 11.3 | pierre delmas, Zeuge/Zeugin 1730 (LC1730-14.4) | pierre delmas, Zeuge/Zeugin 1731 (LC1730-24.2) | Nachname Delmas = Delmas; Vorname Pierre; Geburt möglich 1641–1716; beide Male Zeuge |
@@ -186,7 +186,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.7 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguot teulieres, Patin 1735 (MS1735-1.6) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
 | 10.7 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
 | 10.7 | Marguot teulieres, Patin 1735 (MS1735-1.6) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1670–1728 |
-| 10.7 | hugues soulié oncle à l'Epoux, Zeuge/Zeugin 1733 (MS1732-7.3) | hugues roulre, Vater 1771 (U1771-9.2) | Nachname Soulié ~ Roulié (92%); Vorname Hugues; Geburt möglich 1696–1719; Lesung unsicher (U1771-9.2) |
+| 10.7 | hugues soulié oncle à l'Epoux, Zeuge/Zeugin 1733 (MS1732-7.3) | hugues roulre, Vater 1771 (B1771-9.2) | Nachname Soulié ~ Roulié (92%); Vorname Hugues; Geburt möglich 1696–1719; Lesung unsicher (B1771-9.2) |
 | 10.6 | raymond béc, Ehemann 1735 (MS1735-10.2) | raymond bec, Vater 1737 (MS1737-9.2) | Nachname Bec = Bec; Vorname Raymond; Geburt möglich 1662–1717; gleicher Ort; anderer Ehepartner |
 | 10.6 | pierre loubradou hote, verstorben 1730 (R1730-2.1) | Pierre [Loubradou], Vater 1730 (R1730-22.2) | Nachname Loubradou = Loubradou; Vorname Pierre; Geburt möglich 1668–1682; gleicher Ort |
 | 10.6 | pierre louvradou, Zeuge/Zeugin 1730 (R1730-13.3) | Pierre loubradou, Zeuge/Zeugin 1730 (R1730-28.3) | Nachname Loubradou = Loubradou; Vorname Pierre; Geburt möglich 1640–1716; beide Male Zeuge |
@@ -423,7 +423,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.6 | jean verbier, Pate 1737 (MS1737-14.4) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Verbier ~ Verbière (96%); Vorname Jean; Geburt möglich 1714–1730; gleicher Ort |
 | 9.5 | Antoine marciel tisseran, Vater der Braut 1737 (C1737-8.5) | feu antoine marciel, Vater der Braut 1737 (C1737a-39.5) | Nachname Marciel = Marciel; Vorname Antoine; Geburt möglich 1627–1705; gleicher Ort; anderer Ehepartner |
 | 9.5 | Jean gisbert, Pate 1734 (MS1732-22.4) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gisbert = Gisbert; Vorname Jean ~ Jean Pierre; Geburt möglich 1713–1727 |
-| 9.5 | Jean gabert bouysou, Kind 1737 (C1737a-2.1) | jean bouyssou, Zeuge/Zeugin 1771 (U1771-6.3) | Nachname Bouyssou = Bouyssou; Vorname Jean Gabert ~ Jean; Geburt 1737 |
+| 9.5 | Jean gabert bouysou, Kind 1737 (C1737a-2.1) | jean bouyssou, Zeuge/Zeugin 1771 (B1771-6.3) | Nachname Bouyssou = Bouyssou; Vorname Jean Gabert ~ Jean; Geburt 1737 |
 | 9.5 | iean Bernadou, Zeuge/Zeugin 1730 (U1730-1.6) | iean Bernadou, Pate 1730 (U1730-7.4) | Nachname Bernadou = Bernadou; Vorname Jean; Geburt möglich 1645–1716 |
 | 9.5 | iean Bernadou, Zeuge/Zeugin 1730 (U1730-2.3) | iean Bernadou, Pate 1730 (U1730-7.4) | Nachname Bernadou = Bernadou; Vorname Jean; Geburt möglich 1645–1716 |
 | 9.5 | iean bernadou, Zeuge/Zeugin 1730 (U1730-3.6) | iean Bernadou, Pate 1730 (U1730-7.4) | Nachname Bernadou = Bernadou; Vorname Jean; Geburt möglich 1645–1716 |
@@ -477,7 +477,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.3 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715 |
 | 9.3 | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | jean verbier, Pate 1737 (MS1737-14.4) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1652–1723 |
 | 9.3 | marie de delpeh, Patin 1730 (LC1730-8.5) | marie delpech son epouse, Patin 1737 (MS1737-2.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1652–1723 |
-| 9.3 | antoinette feullieres, Mutter 1771 (U1771-4.3) | antoinette teulieres, Patin 1788 (MS1787-14.5) | Nachname Feuillières ~ Teulières (85%); Vorname Antoinette; Geburt möglich 1721–1756; anderer Ort |
+| 9.3 | antoinette feullieres, Mutter 1771 (B1771-4.3) | antoinette teulieres, Patin 1788 (MS1787-14.5) | Nachname Feuillières ~ Teulières (85%); Vorname Antoinette; Geburt möglich 1721–1756; anderer Ort |
 | 9.3 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-36.9) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
 | 9.3 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-37.5) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
 | 9.3 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-38.8) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
@@ -554,7 +554,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean lacoste, Pate 1788 (MS1787-10.4) | jean lacoste, Zeuge/Zeugin 1789 (MS1787-40.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1703–1775 |
 | 8.7 | jean Lacoste, Pate 1789 (MS1787-28.4) | jean lacoste, Zeuge/Zeugin 1789 (MS1787-40.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1704–1775 |
 | 8.6 | Jean Cabos, Pate 1730 (R1730-22.4) | Jean [Cabos], Bräutigam 1760 (S1760-1.1) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1690–1723 |
-| 8.6 | Jean Cabos, Pate 1730 (R1730-22.4) | jean cabos, Vater 1771 (U1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1723 |
+| 8.6 | Jean Cabos, Pate 1730 (R1730-22.4) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1723 |
 | 8.6 | sieur jean guebre vicaire de st martin d'autejac, Vertreter des Paten 1730 (R1730-37.5) | s.r guebre vicaire de st martin, erwähnt 1731 (R1731-3.6) | Nachname Guebre = Guebre; Vorname fehlt bei einem Eintrag; Geburt möglich 1645–1717; gleicher Beruf; gleicher Ort; Lesung unsicher (R1730-37.5) |
 | 8.6 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | pierre soulier, Pate 1729 (R1729b-4.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1644–1715 |
 | 8.6 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714 |
@@ -889,7 +889,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.6 | pierre [laffitte] dit bourrut, Vater 1733 (MS1732-5.2) | pierre lafitte laboureur, Bräutigam 1755 (MS1755-9.1) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1685–1717; gleicher Ort; anderer Ehepartner |
 | 6.6 | pierre [laffitte] dit bourrut, Vater 1733 (MS1732-5.2) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1658–1717; gleicher Ort; anderer Ehepartner |
 | 6.6 | feu pierre lafite, Vater des Bräutigams 1738 (MS1737-23.3) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1625–1706; gleicher Ort; anderer Ehepartner |
-| 6.6 | pierre souloumiac, Vater 1771 (U1771-8.2) | pierre souloumiac, Vater 1797 (C1797-3.2) | Nachname Souloumiac = Souloumiac; Vorname Pierre; Geburt möglich 1722–1755; anderer Beruf; anderer Ehepartner |
+| 6.6 | pierre souloumiac, Vater 1771 (B1771-8.2) | pierre souloumiac, Vater 1797 (C1797-3.2) | Nachname Souloumiac = Souloumiac; Vorname Pierre; Geburt möglich 1722–1755; anderer Beruf; anderer Ehepartner |
 | 6.6 | marie sabes, Patin 1730 (R1730-15.5) | Marie labelle, Patin 1734 (MS1732-24.5) | Nachname Sabès ~ Labelle (79%); Vorname Marie; Geburt möglich 1649–1723; Lesung unsicher (R1730-15.5) |
 | 6.5 | pierre constans, Zeuge/Zeugin 1730 (R1730-13.4) | pierre coustou dit perry, Pate 1735 (MS1735-14.3) | Nachname Constans ~ Coustou (79%); Vorname Pierre; Geburt möglich 1650–1716 |
 | 6.5 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
@@ -940,7 +940,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.7 | toinete marnieres, Mutter 1730 (R1730-38.3) | toinete barrieres, Mutter 1737 (C1737a-18.3) | Nachname Marnières ~ Barrières (79%); Vorname Antoinette; Geburt möglich 1687–1715; anderer Ehepartner |
 | 5.7 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | pierre souliac, Pate 1730 (R1730-15.4) | Nachname Soulié ~ Souliac (79%); Vorname Pierre; Geburt möglich 1645–1715 |
 | 5.6 | Gisbert, Geistlicher 1729 (R1729-1.7) | Jean gisbert, Pate 1734 (MS1732-22.4) | Nachname Gisbert = Gisbert; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1705 |
-| 5.6 | ieanne basse, Kind 1731 (LC1730-25.1) | dlle bessé, erwähnt 1771 (U1771-12.4) | Nachname Besse = Bessé; Vorname fehlt bei einem Eintrag; Geburt 1731 |
+| 5.6 | ieanne basse, Kind 1731 (LC1730-25.1) | dlle bessé, erwähnt 1771 (B1771-12.4) | Nachname Besse = Bessé; Vorname fehlt bei einem Eintrag; Geburt 1731 |
 | 5.6 | Caors, Geistlicher 1730 (R1730-0.3) | jean antoine Caors, Pate 1747 (C1747-1.4) | Nachname Caors = Caors; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1706 |
 | 5.6 | demoyselle marianne larrieu, Patin 1730 (R1730-12.5) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Larrieu = Larrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1723 |
 | 5.6 | Soubry grand pere, unterschreibt mit 1730 (R1730-18.8) | Jaquete soubry, Mutter 1731 (R1731-31.3) | Nachname Soubry = Soubry; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1716 |
@@ -950,19 +950,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.6 | Mr Valada, erwähnt 1731 (MS1731-12.6) | Joseph Du Valada, erwähnt 1685 (S1908-30.1) | Nachname Valada = Valada; Vorname fehlt bei einem Eintrag; Geburt möglich 1641–1671 |
 | 5.6 | antoine sicard, Pate 1733 (MS1732-9.4) | mr siccard curé, erwähnt 1737 (C1737a-36.11) | Nachname Sicard = Sicard; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1723 |
 | 5.6 | pierre lhopital bourgeois, Vater 1738 (MS1737-22.2) | mr l'hopital cadet, erwähnt 1789 (MS1787-30.6) | Nachname Lhopital = Lhôpital; Vorname fehlt bei einem Eintrag; Geburt möglich 1699–1722 |
-| 5.6 | Jean lacombe, Kind 1734 (MS1732-22.1) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt 1734 |
-| 5.6 | guilhaume [lacombe], Vater 1734 (MS1732-22.2) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1718 |
+| 5.6 | Jean lacombe, Kind 1734 (MS1732-22.1) | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt 1734 |
+| 5.6 | guilhaume [lacombe], Vater 1734 (MS1732-22.2) | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1718 |
 | 5.6 | Madame de Valada, erwähnt 1735 (MS1735-7.4) | Marguerite Du Valada, erwähnt 1685 (S1908-30.3) | Nachname Valada = Valada; Vorname fehlt bei einem Eintrag; Geburt möglich 1645–1671 |
 | 5.6 | . . . . longagne pere a l'Epous, Vater des Bräutigams 1736 (MS1735-17.5) | arnaud longagne de la parroisse de caussade, Ehemann 1737 (MS1737-5.10) | Nachname Longagne = Longagne; Vorname fehlt bei einem Eintrag; Geburt möglich 1627–1704 |
-| 5.6 | sieur Geraud Lacombe, Pate 1737 (C1737a-4.4) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1730 |
-| 5.6 | Raymon Marciel, Zeuge/Zeugin 1737 (C1737a-19.2) | le nommé marciel, erwähnt 1771 (U1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1723 |
+| 5.6 | sieur Geraud Lacombe, Pate 1737 (C1737a-4.4) | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1730 |
+| 5.6 | Raymon Marciel, Zeuge/Zeugin 1737 (C1737a-19.2) | le nommé marciel, erwähnt 1771 (B1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1723 |
 | 5.6 | jean combarrieu, Pate 1737 (C1737a-26.4) | Combarieu vicaire, Geistlicher 1787 (MS1787-7.6) | Nachname Combarrieu = Combarrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1699–1730 |
 | 5.6 | sieur fraysse, erwähnt 1737 (C1737a-34.6) | Sieur Fraysse, erwähnt 1760 (S1760-1.12) | Nachname Fraysse = Fraysse; Vorname fehlt bei einem Eintrag; Geburt möglich 1670–1723 |
 | 5.6 | pierre lhopital, Kind 1738 (MS1737-22.1) | mr l'hopital cadet, erwähnt 1789 (MS1787-30.6) | Nachname Lhopital = Lhôpital; Vorname fehlt bei einem Eintrag; Geburt 1738 |
 | 5.6 | jean antoine Caors, Pate 1747 (C1747-1.4) | Mr Caors vicaire, erwähnt 1755 (MS1755-2.11) | Nachname Caors = Caors; Vorname fehlt bei einem Eintrag; Geburt möglich 1665–1740 |
-| 5.6 | Maître Lacombe, Notar 1760 (S1760-1.5) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1736 |
-| 5.6 | Pierre Lacombe praticien, Zeuge/Zeugin 1760 (S1760-1.7) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1746 |
-| 5.6 | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Mr. Lacombe de La mole, erwähnt 1771 (U1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1683–1747 |
+| 5.6 | Maître Lacombe, Notar 1760 (S1760-1.5) | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1736 |
+| 5.6 | Pierre Lacombe praticien, Zeuge/Zeugin 1760 (S1760-1.7) | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1746 |
+| 5.6 | Mr. Lacombe de La mole, erwähnt 1771 (B1771-11.5) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1683–1747 |
 | 5.6 | Jean gabén, Bräutigam 1735 (MS1735-3.1) | jean louis galan, Zeuge/Zeugin 1755 (MS1755-2.7) | Nachname Gaben ~ Galan (82%); Vorname Jean ~ Jean Louis; Geburt möglich 1665–1720; anderer Ort |
 | 5.5 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne soulié, Mutter 1730 (R1730-40.3) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1714; anderer Ort; anderer Ehepartner |
 | 5.5 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne de soulié, Braut 1731 (R1731-11.4) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1679–1714; anderer Ort; anderer Ehepartner |
@@ -993,16 +993,16 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.2 | Jacques Thuet, erwähnt 1766 (S1908-8.3) | les Thuet, erwähnt 1734 (S1908-22.1) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1720 |
 | 5.2 | Jacques Thuet, erwähnt 1765 (S1908-25.3) | Citoyen Thuet, erwähnt 1797 (C1797-2.3) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1707–1751 |
 | 5.1 | ean ouiol illegitime, Kind 1730 (U1730-7.1) | jean pujol, Beamter 1797 (C1797-0.1) | Nachname Poujol ~ Pujol (83%); Vorname Jean; Geburt 1730; wäre 1797 mindestens 67 Jahre alt |
-| 5.1 | jean auguié, Vater 1771 (U1771-12.2) | jean alguié, verstorben 1797 (C1797-6.1) | Nachname Auguié ~ Alguié (83%); Vorname Jean; Geburt möglich 1749–1755; anderer Beruf; anderer Ort |
+| 5.1 | jean auguié, Vater 1771 (B1771-12.2) | jean alguié, verstorben 1797 (C1797-6.1) | Nachname Auguié ~ Alguié (83%); Vorname Jean; Geburt möglich 1749–1755; anderer Beruf; anderer Ort |
 | 5.1 | Pierre Rey, Kind 1731 (R1731-31.1) | des Rey, erwähnt 1771 (S1908-10.1) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt 1731; anderer Ort |
 | 5.1 | anthoine [Rey], Vater 1731 (R1731-31.2) | des Rey, erwähnt 1771 (S1908-10.1) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1715; anderer Ort |
 | 5.1 | Pierre Rey de bruniquel, Pate 1731 (R1731-31.4) | des Rey, erwähnt 1771 (S1908-10.1) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1724; anderer Ort |
 | 5.1 | pierre lhopital bourgeois, Vater 1738 (MS1737-22.2) | Lhospital de Gouzes, erwähnt 1794 (S1908-29.1) | Nachname Lhospital = Lhospital; Vorname fehlt bei einem Eintrag; Geburt möglich 1704–1722; wäre 1794 mindestens 72 Jahre alt; gleicher Ort |
 | 5.1 | Jean lacombe, Kind 1734 (MS1732-22.1) | Maître Lacombe, Notar 1760 (S1760-1.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt 1734; anderer Ort |
-| 5.1 | Antoine marciel tisseran, Vater der Braut 1737 (C1737-8.5) | le nommé marciel, erwähnt 1771 (U1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1705; anderer Ort |
-| 5.1 | Jean Marciel dit pierrounet, verstorben 1737 (C1737-9.1) | le nommé marciel, erwähnt 1771 (U1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1685; anderer Ort |
+| 5.1 | Antoine marciel tisseran, Vater der Braut 1737 (C1737-8.5) | le nommé marciel, erwähnt 1771 (B1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1705; anderer Ort |
+| 5.1 | Jean Marciel dit pierrounet, verstorben 1737 (C1737-9.1) | le nommé marciel, erwähnt 1771 (B1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1685; anderer Ort |
 | 5.1 | sieur jean saleles marchand taneur, Vater 1737 (C1737a-14.2) | mr sallelés [?], erwähnt 1788 (MS1787-8.6) | Nachname Salèles = Salèles; Vorname fehlt bei einem Eintrag; Geburt möglich 1698–1721; Lesung unsicher (MS1787-8.6) |
-| 5.1 | feu antoine marciel, Vater der Braut 1737 (C1737a-39.5) | le nommé marciel, erwähnt 1771 (U1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1705; anderer Ort |
+| 5.1 | feu antoine marciel, Vater der Braut 1737 (C1737a-39.5) | le nommé marciel, erwähnt 1771 (B1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1705; anderer Ort |
 | 5.1 | thomas Rey tisseran, Vater 1737 (C1737a-41.2) | des Rey, erwähnt 1771 (S1908-10.1) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1721; anderer Ort |
 | 5.1 | des Rey, erwähnt 1771 (S1908-10.1) | M Rey, unterschreibt mit 1771 (R1771-4.14) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1757; Lesung unsicher (R1771-4.14) |
 | 5.1 | monsieur martin pretre, Geistlicher 1730 (LC1730-13.4) | jean martin, Pate 1730 (R1730-45.4) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1645–1706 |
@@ -1057,7 +1057,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.5 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos cordonier, Zeuge/Zeugin 1737 (C1737-11.10) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
 | 4.5 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | autre pierre cabos tisseran, Vater 1737 (C1737-22.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1720 |
 | 4.5 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
-| 4.5 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean cabos, Vater 1771 (U1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1696–1720 |
+| 4.5 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1696–1720 |
 | 4.4 | jean teuillieres tuillier, Zeuge/Zeugin 1737 (MS1737-14.7) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1714–1723; wäre 1789 mindestens 66 Jahre alt; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 4.4 | iean laporte, Zeuge/Zeugin 1730 (LC1730-4.5) | jean lacoste, Pate 1788 (MS1787-10.4) | Nachname Laporte ~ Lacoste (79%); Vorname Jean; Geburt möglich 1703–1716; wäre 1788 mindestens 72 Jahre alt |
 | 4.4 | iean laporte, Zeuge/Zeugin 1730 (LC1730-4.5) | jean Lacoste, Pate 1789 (MS1787-28.4) | Nachname Laporte ~ Lacoste (79%); Vorname Jean; Geburt möglich 1704–1716; wäre 1789 mindestens 73 Jahre alt |
@@ -1106,8 +1106,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.0 | marie cabos, Mutter 1737 (C1737a-35.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; anderer Ort |
 | 4.0 | Pierre Cabos, Kind 1747 (C1747-7.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1747; anderer Ort |
 | 4.0 | un Cabos, verstorben 1769 (S1908-9.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
-| 4.0 | un Cabos, verstorben 1769 (S1908-9.1) | jean cabos, Vater 1771 (U1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1752; anderer Ort |
-| 4.0 | le frère aîné, erwähnt 1775 (S1908-11.2) | jean cabos, Vater 1771 (U1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
+| 4.0 | un Cabos, verstorben 1769 (S1908-9.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1752; anderer Ort |
+| 4.0 | le frère aîné, erwähnt 1775 (S1908-11.2) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
 | 3.9 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1646–1710 |
 | 3.9 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1646–1710 |
 | 3.9 | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1710 |

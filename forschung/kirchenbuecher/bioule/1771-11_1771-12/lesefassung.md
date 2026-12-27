@@ -1,11 +1,11 @@
 <!-- Automatisch erzeugt von werkzeuge/personendb.py – nicht von Hand ändern. -->
 
-# Pfarrei bei Nègrepelisse und Bioule, Name noch unbekannt, November und Dezember 1771
+# Bioule, November und Dezember 1771
 
 | Feld | Wert |
 |---|---|
-| Kennung | U1771 |
-| Ort | unbekannte Pfarrei (Vikar Faydel) |
+| Kennung | B1771 |
+| Ort | Bioule |
 | Quellenart | Kirchenbuch (katholisch) |
 | Jahr | 1771 |
 | Datierung | Sicher: Jeder Eintrag nennt 1771. |
@@ -17,8 +17,8 @@
 **Zur Seite**
 
 - **Der Pierre Cabos auf dieser Seite ist nicht Etiennes Bruder.** Er wird am 7. November 1771 geboren und eine Woche später begraben. Seine Eltern sind der Pächter Jean Cabos und Jeanne Sudré.
-- Der Name der Pfarrei steht nicht auf der Seite. Genannt werden der Müller von Nègrepelisse, die Pfarrei „revel“ und der „doyen de Bioulle“, der hier aushilft. Bioule selbst ist es also wohl nicht. In der Pfarrei liegt ein Weiler „Britdou“. Bei Montricoux gibt es einen Ort Brétou; Montricoux ist deshalb möglich, aber nicht belegt.
-- Es gibt eine Vorstadt („fauxbourg“) und einen Glöckner („carrilloneur“). Der Ort ist also ein Städtchen, kein Dorf.
+- Der Name der Pfarrei steht nicht auf der Seite. **Bioule** nennt Ancestry für dieses Bild. Dazu passt, dass am 21. November der „doyen de Bioulle“ selbst begräbt (Nr. 9). Bioule liegt südlich von Caussade.
+- Es gibt eine Vorstadt („fauxbourg“) und einen Glöckner („carrilloneur“). Der Ort hatte also einen befestigten oder dichter bebauten Kern.
 - Blattzahl rechts oben 315. Auf der rechten Seite schlägt die Tinte der Rückseite durch.
 - Randvermerke: „B.“ für Taufe, „M.“ für Begräbnis (mort).
 
@@ -29,16 +29,16 @@
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
-## U1771-0 · Amtspersonen · Geistliche der Seite
+## B1771-0 · Amtspersonen · Geistliche der Seite
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-0.1 | Faydel vic | Geistlicher | vicaire (Vikar); unterschreibt |  |
-| U1771-0.2 | Dellac curé | Geistlicher | curé (Pfarrer); unterschreibt; Lesung unsicher |  |
-| U1771-0.3 | Devernet ptre doyen | Geistlicher | doyen (Dekan); Bioule; Begräbt am 21. November einen Säugling (Nr. 9); unterschreibt; Lesung unsicher |  |
+| B1771-0.1 | Faydel vic | Geistlicher | vicaire (Vikar); unterschreibt |  |
+| B1771-0.2 | Dellac curé | Geistlicher | curé (Pfarrer); unterschreibt; Lesung unsicher |  |
+| B1771-0.3 | Devernet ptre doyen | Geistlicher | doyen (Dekan); Bioule; Begräbt am 21. November einen Säugling (Nr. 9); unterschreibt; Lesung unsicher |  |
 
 
-## U1771-1 · Begräbnis · Unbekannte Person, nur der Schluss des Eintrags
+## B1771-1 · Begräbnis · Unbekannte Person, nur der Schluss des Eintrags
 
 **Eintrag:** 2.11.1771 (geschätzt) · **Bild:** 1
 
@@ -61,12 +61,12 @@ Faydel vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-1.1 | guillaume lacoste | Zeuge/Zeugin | métayer (Halbpächter); Britdou; kann nicht unterschreiben |  |
-| U1771-1.2 | s.r brenguier | erwähnt | Sieur; Besitzer eines Hofs in Britdou |  |
-| U1771-1.3 | guillaume barré | Zeuge/Zeugin | carrillonneur (Glöckner); Vorstadt der Pfarrei; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
+| B1771-1.1 | guillaume lacoste | Zeuge/Zeugin | métayer (Halbpächter); Britdou; kann nicht unterschreiben |  |
+| B1771-1.2 | s.r brenguier | erwähnt | Sieur; Besitzer eines Hofs in Britdou |  |
+| B1771-1.3 | guillaume barré | Zeuge/Zeugin | carrillonneur (Glöckner); Bioule, Vorstadt; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
 
 
-## U1771-2 · Begräbnis · Charlotte Laparra, sieben Wochen
+## B1771-2 · Begräbnis · Charlotte Laparra, sieben Wochen
 
 **Eintrag:** 3.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -89,14 +89,14 @@ Dellac [?] curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-2.1 | charlotte Laparra | verstorben | 1 Monate alt |  |
-| U1771-2.2 | pierre Laparra | Vater | métayer (Halbpächter); Les Alègres |  |
-| U1771-2.3 | anne lacoste | Mutter | Les Alègres |  |
-| U1771-2.4 | joseph marty | Zeuge/Zeugin | Les Alègres; kann nicht unterschreiben |  |
-| U1771-2.5 | guillaume barré | Zeuge/Zeugin | carrillonneur (Glöckner); Vorstadt der Pfarrei; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
+| B1771-2.1 | charlotte Laparra | verstorben | 1 Monate alt |  |
+| B1771-2.2 | pierre Laparra | Vater | métayer (Halbpächter); Les Alègres |  |
+| B1771-2.3 | anne lacoste | Mutter | Les Alègres |  |
+| B1771-2.4 | joseph marty | Zeuge/Zeugin | Les Alègres; kann nicht unterschreiben |  |
+| B1771-2.5 | guillaume barré | Zeuge/Zeugin | carrillonneur (Glöckner); Bioule, Vorstadt; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
 
 
-## U1771-3 · Taufe · Pierre Cabos, Sohn eines Pächters
+## B1771-3 · Taufe · Pierre Cabos, Sohn eines Pächters
 
 **Eintrag:** 7.11.1771 · **Geburt:** 7.11.1771 · **Randvermerk:** B. · **Bild:** 1
 
@@ -121,20 +121,21 @@ Faydel vic‹aire›
 
 - **Nicht Etiennes Bruder Pierre**, der 1747 in Caussade geboren wurde.
 - Auch der Vater ist nicht Etiennes Bruder Jean: Der war seit 1760 mit Jeanne Fournier verheiratet, und sie starb erst 1797 als seine Witwe. Jean Cabos ist hier ein Pächter mit einer anderen Frau.
+- Die Patin ist mit einem Marciel verheiratet. Ein Jean Marciel aus Bioule wurde 1737 in Caussade begraben, an dem Tag, an dem dort Marie Marciel heiratete (C1737-8 und 9). Vielleicht dieselbe Familie.
 - Die Patin ist die Schwester des Vaters. Der Vikar schrieb zuerst „mater[nelle]“ und strich es.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-3.1 | pierre cabos | Kind | Britdou | Pierre Cabos, Sohn des Pächters |
-| U1771-3.2 | jean cabos | Vater | métayer (Halbpächter); Britdou | Jean Cabos, Pächter in Britdou |
-| U1771-3.3 | jeanne sudré | Mutter | Britdou | Jeanne Sudré, verh. Cabos |
-| U1771-3.4 | pierre rouquier | Pate | travailleur (Tagelöhner); kann nicht unterschreiben |  |
-| U1771-3.5 | marguerite cabos | Patin | Vorstadt der Pfarrei; Frau eines Marciel; kann nicht unterschreiben | Marguerite Cabos, verh. Marciel |
-| U1771-3.6 | le nommé marciel | erwähnt | Vorstadt der Pfarrei |  |
-| U1771-3.7 | le munier de negrepelisse | erwähnt | meunier (Müller); Nègrepelisse; Name aus Nr. 5 ergänzt |  |
+| B1771-3.1 | pierre cabos | Kind | Britdou | Pierre Cabos, Sohn des Pächters |
+| B1771-3.2 | jean cabos | Vater | métayer (Halbpächter); Britdou | Jean Cabos, Pächter bei Bioule |
+| B1771-3.3 | jeanne sudré | Mutter | Britdou | Jeanne Sudré, verh. Cabos |
+| B1771-3.4 | pierre rouquier | Pate | travailleur (Tagelöhner); kann nicht unterschreiben |  |
+| B1771-3.5 | marguerite cabos | Patin | Bioule, Vorstadt; Frau eines Marciel; kann nicht unterschreiben | Marguerite Cabos, verh. Marciel |
+| B1771-3.6 | le nommé marciel | erwähnt | Bioule, Vorstadt |  |
+| B1771-3.7 | le munier de negrepelisse | erwähnt | meunier (Müller); Nègrepelisse; Name aus Nr. 5 ergänzt |  |
 
 
-## U1771-4 · Begräbnis · Raymond Fachélange, zwei Jahre
+## B1771-4 · Begräbnis · Raymond Fachélange, zwei Jahre
 
 **Eintrag:** 10.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -164,15 +165,15 @@ Dellac [?] curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-4.1 | raymond faché lange | verstorben | La Bouffière; 2.2 Jahre alt |  |
-| U1771-4.2 | pierre faché lange | Vater | laboureur (Bauer); La Bouffière |  |
-| U1771-4.3 | antoinette feullieres | Mutter | La Bouffière |  |
-| U1771-4.4 | de grenier dit murat | erwähnt | Murat; Unterschrieb 1769 die Taufbescheinigung |  |
-| U1771-4.5 | joseph nouailhe | Zeuge/Zeugin | tisserand (Weber); La Bouffière; kann nicht unterschreiben |  |
-| U1771-4.6 | guillaume barré dit balso | Zeuge/Zeugin | carrillonneur (Glöckner); Vorstadt der Pfarrei; Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
+| B1771-4.1 | raymond faché lange | verstorben | La Bouffière; 2.2 Jahre alt |  |
+| B1771-4.2 | pierre faché lange | Vater | laboureur (Bauer); La Bouffière |  |
+| B1771-4.3 | antoinette feullieres | Mutter | La Bouffière |  |
+| B1771-4.4 | de grenier dit murat | erwähnt | Murat; Unterschrieb 1769 die Taufbescheinigung |  |
+| B1771-4.5 | joseph nouailhe | Zeuge/Zeugin | tisserand (Weber); La Bouffière; kann nicht unterschreiben |  |
+| B1771-4.6 | guillaume barré dit balso | Zeuge/Zeugin | carrillonneur (Glöckner); Bioule, Vorstadt; Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
 
 
-## U1771-5 · Begräbnis · Pierre Cabos, eine Woche alt
+## B1771-5 · Begräbnis · Pierre Cabos, eine Woche alt
 
 **Eintrag:** 14.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -195,15 +196,15 @@ Dellac [?] curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-5.1 | pierre cabos | verstorben | Britdou; 0 Tage alt | Pierre Cabos, Sohn des Pächters |
-| U1771-5.2 | jean cabos | Vater | métayer (Halbpächter); Britdou | Jean Cabos, Pächter in Britdou |
-| U1771-5.3 | jeanne sudré | Mutter | Britdou | Jeanne Sudré, verh. Cabos |
-| U1771-5.4 | bernard audouy | erwähnt | meunier (Müller); Nègrepelisse |  |
-| U1771-5.5 | guillaume prevot | Zeuge/Zeugin | travailleur (Tagelöhner); Britdou; kann nicht unterschreiben |  |
-| U1771-5.6 | guillaume barré dit balso | Zeuge/Zeugin | carrillonneur (Glöckner); Vorstadt der Pfarrei; Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
+| B1771-5.1 | pierre cabos | verstorben | Britdou; 0 Tage alt | Pierre Cabos, Sohn des Pächters |
+| B1771-5.2 | jean cabos | Vater | métayer (Halbpächter); Britdou | Jean Cabos, Pächter bei Bioule |
+| B1771-5.3 | jeanne sudré | Mutter | Britdou | Jeanne Sudré, verh. Cabos |
+| B1771-5.4 | bernard audouy | erwähnt | meunier (Müller); Nègrepelisse |  |
+| B1771-5.5 | guillaume prevot | Zeuge/Zeugin | travailleur (Tagelöhner); Britdou; kann nicht unterschreiben |  |
+| B1771-5.6 | guillaume barré dit balso | Zeuge/Zeugin | carrillonneur (Glöckner); Bioule, Vorstadt; Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
 
 
-## U1771-6 · Begräbnis · Jean Bouyssières, genannt Peyrot, siebzig Jahre
+## B1771-6 · Begräbnis · Jean Bouyssières, genannt Peyrot, siebzig Jahre
 
 **Eintrag:** 14.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -225,12 +226,12 @@ Dellac [?] curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-6.1 | jean bouyssieres dit peyrot | verstorben | travailleur (Tagelöhner); Les Julios; Peyrot; 70 Jahre alt |  |
-| U1771-6.2 | guillaume jordy | Zeuge/Zeugin | tisserand (Weber); Revel; kann nicht unterschreiben |  |
-| U1771-6.3 | jean bouyssou | Zeuge/Zeugin | valet (Knecht) des Pfarrers; kann nicht unterschreiben |  |
+| B1771-6.1 | jean bouyssieres dit peyrot | verstorben | travailleur (Tagelöhner); Les Julios; Peyrot; 70 Jahre alt |  |
+| B1771-6.2 | guillaume jordy | Zeuge/Zeugin | tisserand (Weber); Revel; kann nicht unterschreiben |  |
+| B1771-6.3 | jean bouyssou | Zeuge/Zeugin | valet (Knecht) des Pfarrers; kann nicht unterschreiben |  |
 
 
-## U1771-7 · Taufe · Marie Boyé
+## B1771-7 · Taufe · Marie Boyé
 
 **Eintrag:** 17.11.1771 · **Geburt:** 16.11.1771 · **Randvermerk:** B. · **Bild:** 1
 
@@ -253,15 +254,15 @@ Dellac [?] curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-7.1 | marie boyé | Kind |  |  |
-| U1771-7.2 | guillaume boyé | Vater | travailleur (Tagelöhner); Les Crosés |  |
-| U1771-7.3 | marie fauré | Mutter | Les Crosés |  |
-| U1771-7.4 | geraud fauré | Pate | laboureur (Bauer); Britdou; kann nicht unterschreiben |  |
-| U1771-7.5 | marie souloumiac | Patin | Vorstadt der Pfarrei; kann nicht unterschreiben |  |
-| U1771-7.6 | pierre suy | erwähnt | tailleur (Schneider); Vorstadt der Pfarrei; Lesung unsicher |  |
+| B1771-7.1 | marie boyé | Kind |  |  |
+| B1771-7.2 | guillaume boyé | Vater | travailleur (Tagelöhner); Les Crosés |  |
+| B1771-7.3 | marie fauré | Mutter | Les Crosés |  |
+| B1771-7.4 | geraud fauré | Pate | laboureur (Bauer); Britdou; kann nicht unterschreiben |  |
+| B1771-7.5 | marie souloumiac | Patin | Bioule, Vorstadt; kann nicht unterschreiben |  |
+| B1771-7.6 | pierre suy | erwähnt | tailleur (Schneider); Bioule, Vorstadt; Lesung unsicher |  |
 
 
-## U1771-8 · Taufe · François Souloumiac
+## B1771-8 · Taufe · François Souloumiac
 
 **Eintrag:** 20.11.1771 · **Geburt:** 19.11.1771 · **Randvermerk:** B. · **Bild:** 1
 
@@ -283,14 +284,14 @@ Faydel vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-8.1 | françois souloumiac | Kind |  |  |
-| U1771-8.2 | pierre souloumiac | Vater | sabotier (Holzschuhmacher) |  |
-| U1771-8.3 | francoise claire boscus | Mutter |  |  |
-| U1771-8.4 | françois rouquier | Pate | forgeron (Schmied); kann nicht unterschreiben |  |
-| U1771-8.5 | marie bresangis | Patin | kann nicht unterschreiben; Lesung unsicher |  |
+| B1771-8.1 | françois souloumiac | Kind |  |  |
+| B1771-8.2 | pierre souloumiac | Vater | sabotier (Holzschuhmacher) |  |
+| B1771-8.3 | francoise claire boscus | Mutter |  |  |
+| B1771-8.4 | françois rouquier | Pate | forgeron (Schmied); kann nicht unterschreiben |  |
+| B1771-8.5 | marie bresangis | Patin | kann nicht unterschreiben; Lesung unsicher |  |
 
 
-## U1771-9 · Begräbnis · Pierre Roulre [?], zwanzig Tage
+## B1771-9 · Begräbnis · Pierre Roulre [?], zwanzig Tage
 
 **Eintrag:** 21.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -318,14 +319,14 @@ carrilloneur Lesquels requis de signer ont dit ne savoir
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-9.1 | pierre roulre | verstorben | La Bouffière; 0 Tage alt; Lesung unsicher (auch: Roulié) |  |
-| U1771-9.2 | hugues roulre | Vater | La Bouffière; Lesung unsicher (auch: Roulié) |  |
-| U1771-9.3 | madeleine grieumard | Mutter | La Bouffière |  |
-| U1771-9.4 | joseph nouailles | Zeuge/Zeugin | travailleur (Tagelöhner); La Bouffière; kann nicht unterschreiben |  |
-| U1771-9.5 | guillaume barré d. balso | Zeuge/Zeugin | carrillonneur (Glöckner); Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
+| B1771-9.1 | pierre roulre | verstorben | La Bouffière; 0 Tage alt; Lesung unsicher (auch: Roulié) |  |
+| B1771-9.2 | hugues roulre | Vater | La Bouffière; Lesung unsicher (auch: Roulié) |  |
+| B1771-9.3 | madeleine grieumard | Mutter | La Bouffière |  |
+| B1771-9.4 | joseph nouailles | Zeuge/Zeugin | travailleur (Tagelöhner); La Bouffière; kann nicht unterschreiben |  |
+| B1771-9.5 | guillaume barré d. balso | Zeuge/Zeugin | carrillonneur (Glöckner); Balso; kann nicht unterschreiben | Guillaume Barré, genannt Balso, Glöckner |
 
 
-## U1771-10 · Begräbnis · Dominique, ein armer Durchreisender, zwanzig Jahre
+## B1771-10 · Begräbnis · Dominique, ein armer Durchreisender, zwanzig Jahre
 
 **Eintrag:** 23.11.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -347,12 +348,12 @@ Faydel vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-10.1 | dominique | verstorben | Laguépie; Familienname unbekannt; 20 Jahre alt |  |
-| U1771-10.2 | dominique rouset | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
-| U1771-10.3 | bernard ruans | Zeuge/Zeugin | travailleur (Tagelöhner); kann nicht unterschreiben; Lesung unsicher |  |
+| B1771-10.1 | dominique | verstorben | Laguépie; Familienname unbekannt; 20 Jahre alt |  |
+| B1771-10.2 | dominique rouset | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
+| B1771-10.3 | bernard ruans | Zeuge/Zeugin | travailleur (Tagelöhner); kann nicht unterschreiben; Lesung unsicher |  |
 
 
-## U1771-11 · Begräbnis · Antoine Nouailles, vierzig Jahre
+## B1771-11 · Begräbnis · Antoine Nouailles, vierzig Jahre
 
 **Eintrag:** 1.12.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -378,14 +379,14 @@ Faydel vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-11.1 | antoine nouailles | verstorben | Vorstadt der Pfarrei; 40 Jahre alt |  |
-| U1771-11.2 | Mr. mila | erwähnt | Monsieur; Besitzer eines Pachthofs in der Vorstadt; Lesung unsicher |  |
-| U1771-11.3 | pierre coudi dit sansou | Zeuge/Zeugin | Sansou; kann nicht unterschreiben; Lesung unsicher |  |
-| U1771-11.4 | pierre laujou | Zeuge/Zeugin | brassier (Tagelöhner); kann nicht unterschreiben |  |
-| U1771-11.5 | Mr. Lacombe de La mole | erwähnt | Monsieur; de La Mole |  |
+| B1771-11.1 | antoine nouailles | verstorben | Bioule, Vorstadt; 40 Jahre alt |  |
+| B1771-11.2 | Mr. mila | erwähnt | Monsieur; Besitzer eines Pachthofs in der Vorstadt; Lesung unsicher |  |
+| B1771-11.3 | pierre coudi dit sansou | Zeuge/Zeugin | Sansou; kann nicht unterschreiben; Lesung unsicher |  |
+| B1771-11.4 | pierre laujou | Zeuge/Zeugin | brassier (Tagelöhner); kann nicht unterschreiben |  |
+| B1771-11.5 | Mr. Lacombe de La mole | erwähnt | Monsieur; de La Mole |  |
 
 
-## U1771-12 · Begräbnis · Thomase Auguié, fünf Wochen
+## B1771-12 · Begräbnis · Thomase Auguié, fünf Wochen
 
 **Eintrag:** 8.12.1771 · **Randvermerk:** M. · **Bild:** 1
 
@@ -404,7 +405,7 @@ jean auguié metayer de d‹emoise›lle bessé {me} aux fustiés [?] et de mari
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| U1771-12.1 | thomase auguié | verstorben | 1 Monate alt |  |
-| U1771-12.2 | jean auguié | Vater | métayer (Halbpächter); Les Fustiés |  |
-| U1771-12.3 | marie [...] | Mutter |  |  |
-| U1771-12.4 | dlle bessé | erwähnt | Demoiselle |  |
+| B1771-12.1 | thomase auguié | verstorben | 1 Monate alt |  |
+| B1771-12.2 | jean auguié | Vater | métayer (Halbpächter); Les Fustiés |  |
+| B1771-12.3 | marie [...] | Mutter |  |  |
+| B1771-12.4 | dlle bessé | erwähnt | Demoiselle |  |

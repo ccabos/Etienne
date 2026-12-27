@@ -82,7 +82,7 @@ Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/
 
 ### Angesehen und gut vernetzt
 
-Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren der Vertreter des königlichen Prokurators, ein Notar, ein Wundarzt und ein Kaufmann. Die Tochter heiratete den Sohn eines königlichen Notars. Die Cabos standen also nicht am Rand der Stadt, sondern gehörten zu ihrer gebildeten Schicht.
+Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren der Vertreter des königlichen Prokurators, ein Notar, ein Wundarzt und ein Kaufmann. Die Tochter heiratete den Sohn eines königlichen Notars. Von 75 Vätern und Bräutigamen, die das Kirchenbuch von Januar bis Mitte Juli 1737 nennt, trugen nur elf die Anrede "Sieur" oder "Maître". Die Cabos gehörten also zu einer kleinen gebildeten Schicht, aber nicht zum Adel und nicht zu den großen Handelshäusern.
 
 **Die Tante und der Advokat.** Im Februar 1737, fünf Monate vor Etiennes Geburt, ließ der Advokat **Jean Teulières** mit seiner Frau **Jeanne Cabos** einen Sohn taufen. Sie war wahrscheinlich eine Schwester von Laurens. 1743 wurde in Caussade ein Advokat dieses Namens ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe Mann. Etienne war damals fünf oder sechs Jahre alt. Er wuchs also vermutlich mit dem Wissen auf, was die Weigerung kostete.
 

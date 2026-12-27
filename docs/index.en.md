@@ -34,16 +34,65 @@ Into this turbulent time, on **July 9, 1737**, in the small town of **Caussade**
 
 ## Childhood in the Protestant South
 
-Caussade, a picturesque town in white Quercy, had been a Protestant center since 1560 - once in the orbit of Montauban, the capital of the southwestern Reformed. Although the town had surrendered to the troops of Louis XIII in 1621, a quiet Protestant resistance persisted here into the 18th century.
+Caussade, a small town in white Quercy, had been a Protestant center since 1560, closely tied to nearby Montauban. In 1621 it surrendered to the troops of Louis XIII. When Etienne grew up here, Protestant worship had been forbidden for half a century. The faith had not disappeared.
 
-Etienne's father, **Laurens Cabos**, was a merchant and had married **Marie Rey** from nearby Réalville on July 14, 1729. The wedding took place in her home town, in the Catholic church - as the law required. But the couple had to present a certificate of confession from the Jesuit father Maisonneuve and promise to live and die as Catholics. This hints at the complicated religious situation of the family. The presence of high-ranking witnesses, including Raymond Rochin, substitute of the royal prosecutor, and Joseph Laëns, a surgeon, shows that the Cabos family belonged to the respectable bourgeoisie. Laurens probably owned land as well: in 1734 a "Sieur Cabos" had a sharecropped farm in the neighbouring parish of Saint-Sernin.
+### One Town, Two Confessions
 
-The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was Etienne Prunes, a master surgeon, his godmother Claire Saint-Geniès - both names that point to the educated bourgeoisie of the region.
+By law there had been only Catholics in Caussade since 1685. The parish priest saw it differently: as late as 1728 he estimated that about half the inhabitants were Reformed at heart. They came to Mass, he wrote, only when a wedding was coming up. This shaped almost every part of life:
 
-Etienne had at least two brothers and one sister: **Jean Cabos**, who married **Jeanne Fournier** in Caussade on February 3, 1760, and died before December 1797, **Pierre Cabos**, who was baptized on November 1, 1747 - ten years after Etienne -, and **Anne Cabos** (born ca. 1742), who married **Pierre Lacombe** on October 2, 1771 in Saint-Jean de Réalville near Caussade. Jean's wedding was performed by Protestant pastor Lafond "in the Désert" (underground) - an act of religious resistance at a time when Protestantism was forbidden. Anne's marriage entry of 1771 also reveals an important detail: the father Laurens is recorded there as deceased - **he therefore died between 1760 and 1771**. The word *"feus"* is in the plural, so the mother was probably no longer alive either.
+- **Baptism and marriage:** Only what the Catholic priest entered in his register was valid. Without his entry, inheritance and property were at risk. So Protestants, too, had their children baptized as Catholics. Etienne's baptism therefore says nothing about his parents' faith.
+- **Politics:** In 1717 the king's representative threw thirteen "new converts" off the town council because they did not live as Catholics. Only four members were left.
+- **Death:** Anyone who refused the sacraments was buried at dusk without church honours. This happened in 1743 to the lawyer Jean Teulières, probably Etienne's uncle.
+- **Violence:** In September 1761 the pastor François Rochette was arrested outside the town. Protestants tried to free him, and near Réalville five to ten of them were shot dead. Rochette was executed in Toulouse. Etienne was 24 years old.
 
-!!! info "More about the town"
-    How people lived in Caussade, what it meant to be a secret Protestant there, and how far the merchants' business reached is told in the chapter [Caussade in the 18th Century](caussade.md).
+Only then did the pressure ease. From 1763 the Protestants of Caussade kept their own registers, and in 1787 the king recognized their births and marriages again. By then Etienne had long been living abroad.
+
+### Parents and Siblings
+
+Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required. The couple had to present a certificate of confession from the Jesuit father Maisonneuve and promise to live and die as Catholics. Of eleven other couples who married there in the following two years, only one was given the same conditions. So the Church very probably regarded at least one of the two as a secret Protestant.
+
+The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was the surgeon Etienne Prunes, from whom he also got his first name, and his godmother was Claire Saint-Geniès.
+
+Etienne had at least two brothers and one sister: **Jean Cabos**, who married **Jeanne Fournier** in Caussade on February 3, 1760, and died before December 1797, **Pierre Cabos**, who was baptized on November 1, 1747 - ten years after Etienne -, and **Anne Cabos** (born ca. 1742), who married **Pierre Lacombe** on October 2, 1771 in Saint-Jean de Réalville near Caussade. Jean's wedding was performed by Protestant pastor Lafond "in the Désert" (underground) - an act of religious resistance at a time when Protestantism was forbidden. Anne's marriage entry of 1771 also reveals an important detail: the father Laurens is recorded there as deceased - **he therefore died between 1760 and 1771**. The word *"feus"* is in the plural, so the mother was probably no longer alive either. One brother, whose first name is not recorded, died in the Caribbean in 1769. Whether this was Pierre or a further brother is not known.
+
+### Where the Family Stood
+
+How did the Cabos live compared with their neighbours? The parish register gives an indication. From January to mid-July 1737, when Etienne was born, it names 75 fathers and bridegrooms in Caussade:
+
+| Who they were | Men |
+|---------------|-----|
+| Noblemen | 1 |
+| Merchants, townsmen of means, a lawyer, a court clerk, a surgeon, a teacher (addressed as "Sieur" or "Maître") | 11, among them Laurens Cabos |
+| Craftsmen, millers, innkeepers, a carter | 37 |
+| Farmers and tenants | 9 |
+| Day labourers | 10 |
+| not stated | 7 |
+
+Laurens thus belonged to the small group that lived from trade, property or an educated profession. Signatures show the same: only a little over a quarter of the people for whom it is recorded in Caussade could write their own name. In the closest circle around Etienne's parents everyone could, including the women.
+
+The family was not outstanding. The Cabos were neither noble nor among the town councillors named in 1717. Nothing is known of a large trading house like that of the Palmié in Berlin. The town history of 1908 mentions the name only four times in several hundred pages.
+
+Their living probably also rested on the work of others. In 1734 a "Sieur Cabos", most likely Laurens, owned a farm in the neighbouring parish of Saint-Sernin. Jean Olieu and Jeanne Labro worked it with their at least six children and had to share the harvest with the owner.
+
+### A Network Reaching to Berlin
+
+Godparents, witnesses and families related by marriage show whom the Cabos could rely on. Nearby these were merchants, surgeons, notaries and a lawyer. Further away the connections ran in two directions:
+
+- **To the Caribbean:** Pierre's godfather was living on the island of Grenada in 1747. Etienne's brother died in 1769 in the hospital of Cap-Français in today's Haiti. The wealth of these islands rested on slave labour. There is no evidence that the Cabos took part in the slave trade.
+- **To the north:** Jean's wife Jeanne Fournier was the niece of an Antoine Thuet. Thomas Thuet probably came from the same family; in Caussade he bought wine for his uncle Palmié in Berlin. The Palmié, too, came from Caussade.
+
+Set Etienne's later path beside this, and the same places appear again:
+
+| Etienne's station | Connection to Caussade |
+|-------------------|------------------------|
+| Stettin, marriage 1772 | The Palmié wine passed through this port |
+| Rotterdam, 1780 to 1792 | The merchant Boudet and the Dumas cousins were already living here in 1753 |
+| Berlin, from 1792 | Home of the Palmié wine merchants; Agnes Palmié became godmother to his youngest son in 1793 |
+
+That Etienne followed these connections is conjecture. But it would explain why a merchant's son from southern France turned up in Stettin of all places.
+
+!!! info "More on this"
+    Evidence and details are in the chapters [Caussade in the 18th Century](caussade.md) and [The Network](netzwerk.md), which also shows the network as a chart.
 
 <div class="grid cards" markdown>
 
@@ -97,10 +146,7 @@ The exact circumstances that led Etienne from his southern French homeland to no
 
 The temporal proximity to the father's death is also striking: Laurens Cabos died between 1760 and 1771 - at the [wedding of his sister Anne in October 1771](dokumente/hochzeit-anne-1771.md) he is already recorded as deceased, and probably the mother too. Only nine months later, Etienne married in Stettin. Perhaps the death of the father - and an associated division of the inheritance - gave the final impetus to leave home.
 
-!!! tip "New lead: the wine merchants' route"
-    Stettin, Rotterdam and Berlin were places where merchants from Caussade did business or lived. So Etienne probably did not set out into the unknown. Another brother died in the Caribbean in 1769. The evidence is in the chapters [Caussade in the 18th Century](caussade.md) and [The Network](netzwerk.md).
-
-What is certain is that he appears in Stettin in the early 1770s - not as a merchant like his father, but as a soldier in the Prussian army. The same report describes him as a "deserter" and mentions that he "received numerous blows to learn the Prussian art of drilling" - a reference to the notorious harshness of Prussian military discipline.
+What is certain is that he appears in Stettin in the early 1770s, a port through which the Palmié also brought their wine to Berlin - not as a merchant like his father, but as a soldier in the Prussian army. The same report describes him as a "deserter" and mentions that he "received numerous blows to learn the Prussian art of drilling" - a reference to the notorious harshness of Prussian military discipline.
 
 Prussia under Frederick the Great was a refuge for French Protestants. The Edict of Potsdam of 1685 had granted the persecuted Huguenots admission and special privileges. About 18,000 to 20,000 Huguenots found a new home in Brandenburg-Prussia and brought over 40 new professions with them, founded the first manufactories and gained access to high positions in the military, science and administration. French became the language of the educated elites, and the Reformed confession connected the Huguenots with the Brandenburg ruling house.
 

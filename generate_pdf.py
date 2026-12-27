@@ -232,6 +232,33 @@ def md_to_html(md_text):
     return html
 
 
+def balance_tags(html):
+    """Repair the tags of an HTML fragment that was cut out around an image.
+
+    An image inside a list leaves fragments like '</p></li></ul><h2>...', on
+    which write_html fails. Closing tags without an opening one and list items
+    outside a list are dropped, tags left open are closed.
+    """
+    out, stack = [], []
+    for token in re.split(r'(<[^>]+>)', html):
+        m = re.match(r'<(/?)(p|ul|ol|li|a|strong|em|h[1-6])\b', token)
+        if not m:
+            out.append(token)
+        elif not m.group(1):
+            if m.group(2) == 'li' and not {'ul', 'ol'} & set(stack):
+                continue
+            stack.append(m.group(2))
+            out.append(token)
+        elif m.group(2) in stack:
+            while True:
+                tag = stack.pop()
+                out.append(f'</{tag}>')
+                if tag == m.group(2):
+                    break
+    out.extend(f'</{tag}>' for tag in reversed(stack))
+    return re.sub(r'<(p|ul|ol|li|a|strong|em)\b[^>]*>\s*</\1>', '', ''.join(out))
+
+
 class BookPDF(FPDF):
     def __init__(self):
         super().__init__(orientation='P', unit='mm', format='A4')
@@ -500,12 +527,14 @@ class BookPDF(FPDF):
                     if plain_text:
                         self.render_transcript_box(plain_text)
                 else:
+                    part = balance_tags(part)
                     if not part.strip():
                         continue
                     try:
                         self.set_font('LibSerif', '', 11)
                         self.write_html(part)
-                    except Exception:
+                    except Exception as error:
+                        print(f"  Warning: plain text only in '{nav_title}': {error}")
                         plain = re.sub(r'<[^>]+>', ' ', part)
                         plain = re.sub(r'  +', ' ', plain).strip()
                         if plain:

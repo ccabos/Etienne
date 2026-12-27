@@ -82,7 +82,7 @@ The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienn
 
 ### Respected and Well Connected
 
-Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were the deputy of the royal prosecutor, a notary, a surgeon and a merchant. His daughter married the son of a royal notary. The Cabos family did not live on the margins of the town; they belonged to its educated class.
+Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were the deputy of the royal prosecutor, a notary, a surgeon and a merchant. His daughter married the son of a royal notary. Of 75 fathers and bridegrooms named in the parish register from January to mid-July 1737, only eleven were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
 
 **The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens. In 1743 a lawyer of this name was buried in Caussade without church honours, very probably the same man. Etienne was five or six years old at the time. So he presumably grew up knowing what refusal cost.
 

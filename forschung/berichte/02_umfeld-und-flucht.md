@@ -40,6 +40,19 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 | 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
 | 1771 | **bourgeois**, verstorben | Tochter heiratet den Sohn eines königlichen Notars |
 
+**Vergleich mit den Nachbarn.** Die Seiten aus Caussade von Januar bis Mitte Juli 1737 (C1737a und C1737) nennen 75 verschiedene Väter und Bräutigame. Zugrunde liegen Taufen, Hochzeiten und Begräbnisse; wer mehrfach vorkommt, zählt einmal. [Beleg]
+
+| Gruppe | Männer |
+|---|---|
+| Adel („noble“) | 1 |
+| Anrede „Sieur“ oder „Maître“: Kaufleute, Bürger, Advokat, Gerichtsschreiber, Wundarzt, Schulmeister | 11, darunter Laurens Cabos |
+| Handwerker, Müller, Gastwirte, Fuhrmann | 37 |
+| Bauern und Pächter | 9 |
+| Tagelöhner | 10 |
+| ohne Angabe | 7 |
+
+Unter den siebzehn Mitgliedern des Stadtrats von 1717 werden sechzehn mit Namen genannt, keiner heißt Cabos (S. 186). Der Name kommt im ganzen Buch von 1908 nur viermal vor. [Beleg]
+
 Die Familie stieg also vom Händler zum „bourgeois“ auf und heiratete in die Notarsfamilie Lacombe ein. [Schluss]
 
 Zum Landadel der Umgebung (Durieu de Ségadènes, de Lolmie auf Colombié) zeigen die Seiten bisher keine Verbindung der Cabos. [Beleg für diese Seiten]

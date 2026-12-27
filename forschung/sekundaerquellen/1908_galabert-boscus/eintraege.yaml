@@ -551,7 +551,7 @@ eintraege:
     anmerkungen:
       - "Gouzes war die letzte Station von Pastor Rochette vor seiner Verhaftung. Der Weiler liegt in der Pfarrei Saint-Sernin de Montevols (MS1732-4), wo 1734 auch ein Sieur Cabos einen Pachthof hatte (MS1732-21)."
       - "Wen Rochette in Gouzes aufsuchte, sagt das Buch nicht. Von den Cabos ist in diesem Kapitel nirgends die Rede."
-      - "Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1732 bis 1734 das Kirchenbuch führte."
+      - "Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1731 bis 1736 das Kirchenbuch führte."
     personen:
       - {nr: 1, name: "François Gerlié", vn: "François", nn: Gerlié, rolle: priester, g: m, beruf: "curé (Pfarrer)", ort: "Saint-Sernin", lebt: ja}
       - {nr: 2, name: "Nicolas Gerlié", vn: Nicolas, nn: Gerlié, rolle: priester, g: m, beruf: "ancien curé (ehemaliger Pfarrer)", ort: "Saint-Sernin", lebt: ja}

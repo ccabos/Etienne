@@ -1,6 +1,6 @@
 # Bericht 02: Umfeld, Rolle der Familie und die Flucht
 
-Stand: 27. Dezember 2026, sechste Fassung, ergänzt um Saint-Sernin de Montevols 1732–1734. Grundlage: 292 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md), die aus Saint-Sernin 1732–1734 [Bericht 06](06_saint-sernin-1732-1734.md).
+Stand: 27. Dezember 2026, siebte Fassung, ergänzt um Saint-Sernin de Montevols 1731–1736. Grundlage: 340 Registereinträge und fünf Sekundärquellen. Aus Caussade selbst sind es 104 Einträge, fast alle von 1737. Die Seiten aus Réalville wertet [Bericht 04](04_realville-1729-1731.md) aus, die aus Caussade [Bericht 05](05_caussade-1737.md), die aus Saint-Sernin 1731–1736 [Bericht 06](06_saint-sernin-1731-1736.md).
 
 Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist noch offen. „S. 263“ ohne weitere Angabe meint Galabert/Boscus ([S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
@@ -9,7 +9,7 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 - Die Cabos gehörten zur lesenden, handelnden Oberschicht der Kleinstadt. Ihr Umfeld bestand aus Kaufleuten, Notaren, einem Advokaten und Wundärzten.
 - **Die Heirat von 1729 erfüllt alle Auflagen, die die Sorbonne 1728 für heimliche Protestanten aus Caussade empfahl.** Der Vergleich mit elf weiteren Paaren in Réalville zeigt: Diese Auflagen waren die Ausnahme. Das Paar galt der Kirche also als verdächtig.
 - **Auch die nächste Verwandtschaft hielt am protestantischen Glauben fest.** Der Advokat Jean Teulières, Mann einer Jeanne Cabos, wurde 1743 sehr wahrscheinlich ohne kirchliche Ehren begraben.
-- **Ein Sieur Cabos, am ehesten Laurens, besaß 1734 einen Pachthof** in der Nachbarpfarrei Saint-Sernin. Dort hatten auch ein Sieur Palmié und der Advokat Teulières Höfe.
+- **Ein Sieur Cabos, am ehesten Laurens, besaß 1734 einen Pachthof** in der Nachbarpfarrei Saint-Sernin. Dort hatten auch der Arzt Palmié und der Advokat Teulières Höfe.
 - Die Vorfahren lebten zwischen zwei Welten: 1729 nach außen katholisch, 1760 eine protestantische Trauung, 1771 wieder eine katholische.
 - **Ein Bruder Etiennes starb am 11. Dezember 1769 im Hospital von Cap-Français** in der Karibik (heute Cap-Haïtien, Haiti).
 - **Der ältere Bruder wurde in Caussade „pendu en effigie“, im Bildnis gehängt.** Er war also zum Tod verurteilt. Den Grund kannten auch die Verfasser von 1908 nicht. Ob er der Tote von 1769 ist, ist offen.
@@ -34,7 +34,7 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 | Jahr | Bezeichnung des Vaters Laurens | Umfeld |
 |---|---|---|
 | 1729 | marchand, „Sieur“ | Trauzeugen: Vertreter des königlichen Prokurators, königlicher Notar, Wundarzt, Kaufmann |
-| 1734 | „Sr Cabos“, Vorname fehlt, also nur **möglicherweise** Laurens | Besitzer eines Pachthofs in Saint-Sernin; weitere Besitzer dort: Palmié, Teulières, du Valada (MS1732-21) |
+| 1734 | „Sr Cabos“, Vorname fehlt, also nur **möglicherweise** Laurens | Besitzer eines Pachthofs in Saint-Sernin, dessen Halbpächter dort von 1732 bis 1736 leben; weitere Besitzer: der Arzt Palmié, der Advokat Teulières, die Valada (MS1732-21) |
 | 1737 | marchand, „Sieur“ | Pate: Meister-Wundarzt Etienne Prunes |
 | 1747 | marchand, „Sieur“ | Pate: Pierre Delpech auf Grenada |
 | 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
@@ -87,6 +87,8 @@ Einschränkungen:
 
 **Der wichtigste Test ist inzwischen gemacht.** Von elf weiteren Paaren, die zwischen Februar 1730 und April 1731 in Réalville heirateten, trägt nur eines dieselben Auflagen: Pierre Anglas und **Marie de Cabos**. Alle übrigen haben eine gewöhnliche Formel, auch jene, die Prior Gisbert selbst schrieb. Es war dort also nicht die übliche Formel ([Bericht 04, Abschnitt 2](04_realville-1729-1731.md)).
 
+**Wie es Bauern erging, zeigt eine Hochzeit von 1732 in Saint-Sernin.** Jean Carbonnel und Catherine Bec heißen dort „Nouveaux Catholiques“. Sie mussten vor der Trauung öffentlich abschwören und dann beichten (MS1731-21). Bei Laurens und Marie fehlen beide Wörter. Ihr öffentliches Versprechen, katholisch zu leben und zu sterben, kommt dem aber nahe ([Bericht 06, Abschnitt 4](06_saint-sernin-1731-1736.md)). [Beleg für beide Einträge, der Vergleich ist ein Schluss]
+
 ### Drei Hochzeiten, drei Wege
 
 | Jahr | Paar | Weg |
@@ -117,7 +119,7 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
 | **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für alles, was über Etienne gedruckt wurde; in Caussade seit 1455 genannt (S. 387) |
-| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241) |
+| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
 | **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
 | **Prunes** | Etiennes Pate, Wundarzt | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
@@ -137,12 +139,13 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
-**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1732–1734, 1787–1789):
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
 
 | Name | Fund | Einordnung |
 |---|---|---|
 | Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
-| Palmié | 1733 ein „sieur palmié“ als Besitzer eines Pachthofs in Saint-Sernin ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) | sehr wahrscheinlich die Kaufmannsfamilie, vielleicht der Arzt Thomas; Vorname fehlt |
+| Palmié | 1731 „Mr palmié bourgéois“ ([MS1731-4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md)) und 1733 „sieur palmié“ ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) als Besitzer eines Pachthofs in Saint-Sernin, mit denselben Halbpächtern | die Kaufmannsfamilie; Vorname fehlt |
+| Palmié | 1736 „sieur palmié medecin“ als Besitzer eines Pachthofs dort ([MS1735-25](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md)) | der Arzt Thomas, der 1733 das Gut Campieu von seinem Bruder in La Rochelle kaufte; der Hof ist wahrscheinlich Campieu |
 | Palmié | 1788 Pierre Palmié und Marie Serres in Malmary, Taufe und Tod der Tochter Jeanne Marie ([MS1787-15 und 18](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md)) | der Vater kann nicht schreiben; Verwandtschaft mit den Kaufleuten nicht belegt |
 
 Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevertrags (S1760-1, nur als Abschrift bekannt).
@@ -163,7 +166,7 @@ Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevert
 | 1782 | der Berliner Palmié bricht mit dem Vetter in Campieu, dessen Tochter Ordensschwester wird (S. 241) | |
 | 1793 | | Jean übernimmt Nationalgut in Saint-Sernin (S. 337) |
 
-**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor. Eine frühere Berührung gibt es aber: 1733/34 hatten ein Sieur Palmié und ein Sieur Cabos Pachthöfe in derselben kleinen Pfarrei ([Bericht 06](06_saint-sernin-1732-1734.md)).
+**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor. Eine frühere Berührung gibt es aber: Um 1734 hatten der Arzt Palmié und ein Sieur Cabos Pachthöfe in derselben kleinen Pfarrei ([Bericht 06](06_saint-sernin-1731-1736.md)).
 
 ### Woher der Wohlstand kam
 

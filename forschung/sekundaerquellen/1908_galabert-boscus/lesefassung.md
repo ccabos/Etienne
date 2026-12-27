@@ -863,7 +863,7 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 
 - Gouzes war die letzte Station von Pastor Rochette vor seiner Verhaftung. Der Weiler liegt in der Pfarrei Saint-Sernin de Montevols (MS1732-4), wo 1734 auch ein Sieur Cabos einen Pachthof hatte (MS1732-21).
 - Wen Rochette in Gouzes aufsuchte, sagt das Buch nicht. Von den Cabos ist in diesem Kapitel nirgends die Rede.
-- Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1732 bis 1734 das Kirchenbuch führte.
+- Die Kugeln galten wohl den Protestanten, die Rochette befreien wollten. Nicolas, der „ehemalige Pfarrer“, ist wahrscheinlich der Gerlié, der 1731 bis 1736 das Kirchenbuch führte.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind, und Galabert/Boscus (1908).
 
-**Das Buch wurde am 27. Dezember 2026 berichtigt, deutsch und englisch.** Dieser Bericht hält fest, was dort vorher stand und worauf die Berichtigung beruht. „Im Buch“ meint hier immer die alte Fassung.
+**Das Buch wurde am 27. Dezember 2026 in zwei Durchgängen berichtigt, deutsch und englisch.** Dieser Bericht hält fest, was dort vorher stand und worauf die Berichtigung beruht. „Im Buch“ meint hier immer die alte Fassung.
 
 | Punkt | Stand |
 |---|---|
@@ -11,7 +11,11 @@ Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die 
 | Heirat der Eltern in Réalville | berichtigt |
 | „feus“, „Cabos de larrieu“ | auf der Seite zu Anne ergänzt |
 | Lesungen Juli 1737 | berichtigt, Abschnitt über den Schulmeister entfernt |
-| Bruder in Cap-Français, Galabert/Boscus | in den Kapiteln Caussade und Netzwerk; im Diagramm des Stammbaums fehlt der Bruder noch |
+| Bruder in Cap-Français, Galabert/Boscus | in den Kapiteln Caussade und Netzwerk, im Stammbaum und in der Zeitleiste |
+| Seitenzahl „Cabos, marchand“ 1795 | von S. 323 auf S. 321 berichtigt |
+| J.-M. Palmié als Briefpartner | Nachtrag auf der Seite „Bulletin 1907“ |
+| Neue Funde aus Saint-Sernin, Réalville und Caussade 1737 (Berichte 04 bis 06) | in den Kapiteln Caussade und Netzwerk, in der Netzwerkgrafik, im Stammbaum und im Forschungsausblick |
+| Quellenverzeichnis | ergänzt; vier Quellen ohne Nachweis sind dort eigens aufgeführt |
 
 Zwei Dateinamen sind absichtlich gleich geblieben, damit bestehende Links weiter funktionieren: `taufe-pierre-1740.*.md` und `1740-11-01-Geburt Pierre.jpg`. Dasselbe gilt für die drei falsch benannten Bilder zu Jean. `1796-11-04-Tod Jean.jpg` wird nirgends mehr angezeigt.
 
@@ -68,14 +72,25 @@ Quelle: [R1771-4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md)
 
 Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Im Buch stehen dazu Hinweiskästen auf den Seiten „Bulletin 1907“, „Forschungsausblick“, „Stammbaum“ und „Taufe Berlin 1793“.
 
-| Im Buch | Nach Galabert/Boscus | Vorschlag |
+| Im Buch | Nach Galabert/Boscus | Umsetzung |
 |---|---|---|
-| Der Zusammenhang zwischen „effigié“ und der Affäre Rochette „passt bemerkenswert gut“ | Die Verfasser beschreiben die Affäre ausführlich, nennen keinen Cabos und kennen den Grund des Urteils nicht | als offene Vermutung formulieren |
-| „effigié“ | „**pendu** en effigie“, also im Bildnis gehängt | zweite Fassung zitieren |
-| Etienne hatte mindestens zwei Brüder und eine Schwester | Ein Bruder starb am **11. Dezember 1769 im Hospital von Cap-Français**; ob es Pierre, der Verurteilte oder ein weiterer war, ist offen | im Stammbaum ergänzen |
-| J.-M. Palmié ist der Briefpartner von 1784–1786 | Jean-Michel Palmié starb im Februar 1771; geschrieben hat wohl sein Sohn **Antoine-Thomas** unter dem Firmennamen | Hinweis ergänzen |
-| „Cabos, marchand“ 1795: Galabert/Boscus **S. 323** (Seiten „Caussade im 18. Jahrhundert“ und „Hochzeit Jean Cabos 1760“, deutsch und englisch) | gedruckt ist es **S. 321**; mein Zählfehler, weil im Scan nach S. 310 eine Fototafel mitzählt | S. 321 einsetzen |
-| Die Palmié waren eine Berliner Hugenottenfamilie | Sie stammten **aus Caussade** | ergänzen; das könnte die Patenschaft von 1793 erklären |
+| Der Zusammenhang zwischen „effigié“ und der Affäre Rochette „passt bemerkenswert gut“ | Die Verfasser beschreiben die Affäre ausführlich, nennen keinen Cabos und kennen den Grund des Urteils nicht | Hinweiskasten ergänzt |
+| „effigié“ | „**pendu** en effigie“, also im Bildnis gehängt | im Hinweiskasten genannt |
+| Etienne hatte mindestens zwei Brüder und eine Schwester | Ein Bruder starb am **11. Dezember 1769 im Hospital von Cap-Français**; ob es Pierre, der Verurteilte oder ein weiterer war, ist offen | im Stammbaum ergänzt |
+| J.-M. Palmié ist der Briefpartner von 1784–1786 | Jean-Michel Palmié starb im Februar 1771; geschrieben hat wohl sein Sohn **Antoine-Thomas** unter dem Firmennamen | Nachtrag ergänzt |
+| „Cabos, marchand“ 1795: Galabert/Boscus **S. 323** (Seiten „Caussade im 18. Jahrhundert“ und „Hochzeit Jean Cabos 1760“, deutsch und englisch) | gedruckt ist es **S. 321**; mein Zählfehler, weil im Scan nach S. 310 eine Fototafel mitzählt | berichtigt |
+| Die Palmié waren eine Berliner Hugenottenfamilie | Sie stammten **aus Caussade** | ergänzt; das könnte die Patenschaft von 1793 erklären |
+
+## Widersprüche innerhalb des Buches
+
+Sie fielen beim Abgleich aller Seiten auf und sind berichtigt.
+
+| Punkt | Vorher | Jetzt |
+|---|---|---|
+| Geburt von Marie Christine | „1779 oder 1780“, „1779/80“ und „ca. 1779“ auf verschiedenen Seiten | um März 1779; sie war am 11. Juni 1784 5¼ Jahre alt |
+| Kinder aus der Rotterdamer Zeit | Zeitleiste: vier, Stammbaum: drei | drei; Marie Christine kam noch in Stettin zur Welt |
+| Etiennes Teilnahme am Kartoffelkrieg | auf vier Seiten als Tatsache, auf zwei als Vermutung | überall Vermutung, weil ein Nachweis fehlt |
+| Vergleich mit anderen Hochzeiten in Réalville | als offene Aufgabe genannt | Ergebnis eingetragen ([Bericht 04](04_realville-1729-1731.md)) |
 
 ## Einzelne Lesungen auf der Seite von Juli 1737
 

@@ -82,7 +82,7 @@ Die Zahlen gelten für 196 Tage mit 56 Taufen, 21 Begräbnissen und 14 Hochzeite
 
 Zehn der 21 Aufnahmen gehören nicht zu Caussade, sondern zu dieser Landpfarrei zwei Generationen später. **Kein Cabos kommt vor.** Zwei Dinge sind trotzdem nützlich:
 
-- **Gouzes**, wo nach Galabert/Boscus das Familiengrab der Thuet lag, liegt in dieser Pfarrei (MS1787-8, bestätigt durch MS1732-4). In den Jahrgängen 1733 und 1734 stehen keine Thuet, dafür ein Pachthof des Sieur Cabos ([Bericht 06](06_saint-sernin-1732-1734.md)). [Beleg]
+- **Gouzes**, wo nach Galabert/Boscus das Familiengrab der Thuet lag, liegt in dieser Pfarrei (MS1787-8, bestätigt durch MS1732-4). In den Jahrgängen 1731 bis 1736 stehen keine Thuet, dafür ein Pachthof des Sieur Cabos ([Bericht 06](06_saint-sernin-1731-1736.md)). [Beleg]
 - **Städter mit Land und Leuten:** Ein Herr Salèles beschäftigt dort einen Tagelöhner, ein Herr Teulières besitzt einen Pachthof, ein Gastwirt aus Caussade gibt seinen Säugling zu einer Amme. Das Kind stirbt mit drei Monaten.
 
 Die Pfarrei ist arm: Von 75 Personen, bei denen es vermerkt ist, können nur etwa ein Dutzend unterschreiben, darunter eine Frau. Am 25. September 1789 sterben drei Kinder der Familie Borrel an einem Tag. Von der Revolution steht in diesem Register nichts.

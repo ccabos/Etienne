@@ -73,3 +73,13 @@ mkdocs build                  # Build static site to /site
 - This is a private genealogical documentation project
 - The family history spans 1729-1810
 - Key locations: Caussade (France), Stettin (Prussia), Rotterdam, Berlin
+
+## Background Research (`forschung/`)
+
+Separate from the book: transcribed parish registers, a person database and reports. Not published by MkDocs and not part of the PDF.
+
+- Do not change the book (`docs/`, PDF) as part of research work; deviations go into `forschung/berichte/01_abweichungen-vom-buch.md`
+- One folder per register section: images + `eintraege.yaml` (source of truth) + generated `lesefassung.md`
+- Identity decisions live in `forschung/personen/personen.yaml`; never alter mentions to make them match
+- After every change run `python3 forschung/werkzeuge/personendb.py bauen` and `python3 -m unittest discover -s forschung/werkzeuge`
+- Conventions and workflow: `forschung/README.md`

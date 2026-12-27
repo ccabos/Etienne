@@ -24,47 +24,49 @@ graph LR
   n13["Lafond<br/><i>reformierter Pastor</i>"]
   n14["Anne Cabos"]:::cabos
   n15["Antoine Lacombe, königlicher Notar"]
-  n16["älterer Bruder Cabos („effigié“)"]:::cabos
-  n17["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
-  n18["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
-  n19["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n20["Jeanne Fournier"]
-  n21["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n22["Marie Rey"]
-  n23["Pierre Cabos"]:::cabos
-  n24["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
-  n25["Pierre Larrieu, Notar"]
-  n0 -.->|"Pate"| n18
-  n1 -.->|"Patin"| n18
-  n2 -.->|"Pate"| n23
-  n3 -.->|"Pate in Vertretung"| n23
-  n4 -.->|"Patin"| n23
-  n5 -.-|"Zeuge"| n21
-  n6 -.-|"Zeuge"| n21
-  n7 -.-|"Zeuge"| n21
-  n8 -.-|"Zeuge"| n21
-  n9 -.-|"Geistlicher"| n21
+  n16["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
+  n17["älterer Bruder Cabos („effigié“)"]:::cabos
+  n18["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
+  n19["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
+  n20["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n21["Jeanne Fournier"]
+  n22["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n23["Marie Rey"]
+  n24["Pierre Cabos"]:::cabos
+  n25["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
+  n26["Pierre Larrieu, Notar"]
+  n0 -.->|"Pate"| n19
+  n1 -.->|"Patin"| n19
+  n2 -.->|"Pate"| n24
+  n3 -.->|"Pate in Vertretung"| n24
+  n4 -.->|"Patin"| n24
+  n5 -.-|"Zeuge"| n22
+  n6 -.-|"Zeuge"| n22
+  n7 -.-|"Zeuge"| n22
+  n8 -.-|"Zeuge"| n22
+  n9 -.-|"Geistlicher"| n22
   n10 -->|"wohl Verwandte"| n14
-  n11 -->|"leiblicher Vetter"| n19
-  n12 -->|"Vetter"| n19
-  n13 -.-|"Geistlicher"| n19
-  n15 -.-|"Notar"| n19
-  n15 -->|"Vater"| n24
-  n16 -->|"älterer Bruder"| n18
-  n17 -->|"wohl nahe Verwandte"| n14
-  n17 -->|"wohl Ehefrau"| n25
-  n19 ===|"verheiratet"| n20
-  n21 -->|"Vater"| n14
-  n21 -->|"Vater"| n18
-  n21 -->|"Vater"| n19
-  n21 ===|"verheiratet"| n22
-  n21 -->|"Vater"| n23
-  n22 -->|"Mutter"| n14
-  n22 -->|"Mutter"| n18
-  n22 -->|"Mutter"| n23
-  n24 -->|"blutsverwandt im 3. zum 3. Grad"| n14
-  n24 ===|"verheiratet"| n14
-  n24 -->|"Vetter"| n19
+  n11 -->|"leiblicher Vetter"| n20
+  n12 -->|"Vetter"| n20
+  n13 -.-|"Geistlicher"| n20
+  n15 -.-|"Notar"| n20
+  n15 -->|"Vater"| n25
+  n16 -->|"Bruder"| n19
+  n17 -->|"älterer Bruder"| n19
+  n18 -->|"wohl nahe Verwandte"| n14
+  n18 -->|"wohl Ehefrau"| n26
+  n20 ===|"verheiratet"| n21
+  n22 -->|"Vater"| n14
+  n22 -->|"Vater"| n19
+  n22 -->|"Vater"| n20
+  n22 ===|"verheiratet"| n23
+  n22 -->|"Vater"| n24
+  n23 -->|"Mutter"| n14
+  n23 -->|"Mutter"| n19
+  n23 -->|"Mutter"| n24
+  n25 -->|"blutsverwandt im 3. zum 3. Grad"| n14
+  n25 ===|"verheiratet"| n14
+  n25 -->|"Vetter"| n20
   classDef cabos fill:#7a1f1f,color:#fff,stroke:#4a0f0f
 ```
 
@@ -102,7 +104,8 @@ graph LR
 | Raymond Rochin | Zeuge | Laurens Cabos | R1729-1 |
 | [Vorname unbekannt] Cabos, verh. Larrieu | wohl nahe Verwandte | Anne Cabos | R1771-4 |
 | [Vorname unbekannt] Cabos, verh. Larrieu | wohl Ehefrau | Pierre Larrieu, Notar | R1771-4 |
-| älterer Bruder Cabos („effigié“) | älterer Bruder | Etienne Cabos | S1907-1 |
+| [Vorname unbekannt] Cabos, † Cap-Français | Bruder | Etienne Cabos | S1908-9 |
+| älterer Bruder Cabos („effigié“) | älterer Bruder | Etienne Cabos | S1907-1, S1908-11 |
 
 ## Verbindungen zwischen Familiennamen
 
@@ -157,6 +160,7 @@ graph LR
 | Couffignal | Souillé | Zeuge oder Amt | R1771-2 |
 | Delbrel | Lacoste | Ehe, Verwandtschaft | R1771-5 |
 | Delmas | Lacombe | Zeuge oder Amt | R1771-4 |
+| Delpech | Vigois | Arbeit | S1908-7 |
 | Delteil | Mousset / Moysset | Zeuge oder Amt | C1737-3 |
 | Delteil | Prunes | Zeuge oder Amt | C1747-5 |
 | Doulet | Petillan | Ehe, Verwandtschaft, Patenschaft | R1771-6 |
@@ -178,7 +182,8 @@ graph LR
 | Marcilhac | Martin | Ehe, Verwandtschaft | C1747-2 |
 | Marcou | Serrières | Zeuge oder Amt | R1771-3 |
 | Miquel | Queilles | Patenschaft | C1737-5 |
-| Palmié | Thuet | Verwandtschaft | S1907-2 |
+| Palmié | Rey | Verwandtschaft | S1908-10 |
+| Palmié | Thuet | Verwandtschaft | S1907-2, S1908-2 |
 | Perry | Pouselgues | Patenschaft | C1737-2 |
 | Perry | Queilles | Patenschaft | C1737-2 |
 | Petillan | Serrières | Zeuge oder Amt | R1771-6 |

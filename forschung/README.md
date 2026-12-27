@@ -17,7 +17,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [personen/familiennamen.md](personen/familiennamen.md) | Namen, die mehrfach vorkommen |
 | [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
 | `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
-| `sekundaerquellen/` | Auszüge, deren Original fehlt |
+| `sekundaerquellen/` | Ausgewertete Aufsätze und Bücher; Auszüge, deren Original fehlt |
 | `eingang/` | Ablage für neue, noch unbearbeitete Bilder |
 
 ## Neue Seiten beitragen

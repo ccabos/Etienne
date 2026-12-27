@@ -1,6 +1,6 @@
 # Bericht 01: Wo die Register dem Buch widersprechen
 
-Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind. Das Buch wurde nicht geändert.
+Stand: 27. Dezember 2026, ergänzt um Galabert/Boscus (1908). Grundlage sind die acht Aufnahmen aus Frankreich, die im Buch abgebildet sind. Das Buch wurde nicht geändert.
 
 ## Die vier wichtigsten Punkte
 
@@ -24,7 +24,7 @@ Das hat Folgen:
 
 - Belegt ist nur, dass Jean **vor dem 19. Dezember 1797** starb. Für den 4. November 1796 fehlt der sichtbare Beleg.
 - Der Text des Ehevertrags und die protestantische Trauung beruhen auf einem modernen Auszug. Das Original kennen wir nicht.
-- Das Buch schließt aus der „Sterbeurkunde 1796“, Jean habe unbehelligt in Caussade gelebt und sei deshalb nicht der verurteilte Bruder. **Dieser Schluss ist nicht gedeckt.** Zwischen 1760 und 1797 ist über Jean nichts belegt.
+- Das Buch schließt aus der „Sterbeurkunde 1796“, Jean habe unbehelligt in Caussade gelebt und sei deshalb nicht der verurteilte Bruder. **Das Bild trägt diesen Schluss nicht.** Es gibt aber jetzt ein anderes Indiz dafür: Im Mai 1795 wird in Caussade ein „Cabos, marchand“ genannt, vermutlich Jean ([S1908-13](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)).
 
 Quelle: [C1797-4](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)
 
@@ -48,6 +48,18 @@ Quelle: [R1729-1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md)
 Unsicher bleibt die Unterschrift „M Rey“ oder „A Rey“. Sie dürfte von Verwandten der Mutter stammen.
 
 Quelle: [R1771-4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md)
+
+## Was Galabert und Boscus (1908) hinzufügen
+
+Quelle: [S1908](../sekundaerquellen/1908_galabert-boscus/lesefassung.md). Betrifft vor allem die Seiten „Bulletin 1907“, „Forschungsausblick“ und „Stammbaum“.
+
+| Im Buch | Nach Galabert/Boscus | Vorschlag |
+|---|---|---|
+| Der Zusammenhang zwischen „effigié“ und der Affäre Rochette „passt bemerkenswert gut“ | Die Verfasser beschreiben die Affäre ausführlich, nennen keinen Cabos und kennen den Grund des Urteils nicht | als offene Vermutung formulieren |
+| „effigié“ | „**pendu** en effigie“, also im Bildnis gehängt | zweite Fassung zitieren |
+| Etienne hatte mindestens zwei Brüder und eine Schwester | Ein Bruder starb am **11. Dezember 1769 im Hospital von Cap-Français**; ob es Pierre, der Verurteilte oder ein weiterer war, ist offen | im Stammbaum ergänzen |
+| J.-M. Palmié ist der Briefpartner von 1784–1786 | Jean-Michel Palmié starb im Februar 1771; geschrieben hat wohl sein Sohn **Antoine-Thomas** unter dem Firmennamen | Hinweis ergänzen |
+| Die Palmié waren eine Berliner Hugenottenfamilie | Sie stammten **aus Caussade** | ergänzen; das erklärt die Patenschaft von 1793 |
 
 ## Einzelne Lesungen auf der Seite von Juli 1737
 

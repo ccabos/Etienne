@@ -29,7 +29,7 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1747-0.1 | Feyt Curé | Geistlicher | curé (Pfarrer); Caussade; Lesung gesichert durch S1728; unterschreibt | Joseph Feyt, Pfarrer von Caussade |
+| C1747-0.1 | Feyt Curé | Geistlicher | curé (Pfarrer); Caussade; Lesung gesichert durch S1728; unterschreibt | Jean-Joseph Feyt, Pfarrer von Caussade |
 | C1747-0.2 | Lacroix curé de floyrac | Geistlicher | curé de Floyrac (Pfarrer von Floyrac); Floyrac; unterschreibt | Lacroix, Vikar in Caussade, später Pfarrer von Floyrac |
 | C1747-0.3 | Montaignes vic | Geistlicher | vicaire (Vikar); Caussade; unterschreibt |  |
 

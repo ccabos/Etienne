@@ -17,7 +17,8 @@
 
 **Zur Seite**
 
-- Im Repo liegen nur drei Seiten des Aufsatzes (sources/). Der Anfang vor S. 142 und das Ende nach S. 144 sollten bei Gallica geholt werden: Dort dürfte stehen, wer die Adressaten der Briefe waren.
+- Im Repo liegen nur drei Seiten des Aufsatzes (sources/). Der Anfang vor S. 142 und das Ende nach S. 144 fehlen noch.
+- Briefpartner war Thomas Thuet in Caussade. Das geht aus S1908 hervor, das denselben Briefwechsel benutzt.
 
 ![Seite 1](seite-1.jpg)
 
@@ -58,10 +59,10 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| S1907-2.1 | Thomas Thuet | erwähnt |  |  |
-| S1907-2.2 | J.-M. Palmié | erwähnt | marchand de vin (Weinhändler); Berlin |  |
-| S1907-2.3 | Jean Thuet | erwähnt | apothicaire (Apotheker, geplant) |  |
-| S1907-2.4 | Antoine Palmié | erwähnt | apothicaire (Apotheker); Berlin |  |
+| S1907-2.1 | Thomas Thuet | erwähnt |  | Thomas Thuet der Jüngere, Kaufmann |
+| S1907-2.2 | J.-M. Palmié | erwähnt | marchand de vin (Weinhändler); Berlin | Antoine-Thomas Palmié, Weinhändler in Berlin |
+| S1907-2.3 | Jean Thuet | erwähnt | apothicaire (Apotheker, geplant) | Jean Thuet, Kaufmann in Cap-Français |
+| S1907-2.4 | Antoine Palmié | erwähnt | apothicaire (Apotheker); Berlin | Antoine Palmié, Apotheker in Berlin |
 
 
 ## S1907-3 · Nachricht · Gemeinsame Reise des Adressaten mit „directeur Grodait“ im Jahr 1766
@@ -80,11 +81,11 @@ M. de Launay, chef de la régie, a son congé, le directeur Grodait, avec lequel
 
 **Anmerkungen**
 
-- Der Adressat ist im Auszug nicht namentlich genannt. Unmittelbar davor ist von Palmiés „cousin“ die Rede, was zu Thuet passen würde.
+- Der Adressat ist im Auszug nicht genannt. Sehr wahrscheinlich ist es Thomas Thuet: Er war 1766 bei seinem Onkel in Berlin und kehrte im Dezember nach Caussade zurück (S1908-8).
 - 1766 richtete Friedrich II. seine französisch geführte Zollverwaltung (Régie) unter de Launay ein. Der Adressat war also genau zu dieser Zeit mit einem späteren Direktor unterwegs.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| S1907-3.1 | vous (Adressat, Palmiés Vetter) | erwähnt | vielleicht Thuet |  |
+| S1907-3.1 | vous (Adressat, Palmiés Vetter) | erwähnt | sehr wahrscheinlich Thomas Thuet, siehe S1908-8 | Thomas Thuet der Jüngere, Kaufmann |
 | S1907-3.2 | directeur Grodait | erwähnt | directeur de la régie (Direktor der Zollverwaltung); Preußen |  |
 | S1907-3.3 | M. de Launay | erwähnt | chef de la régie (Leiter der Zollverwaltung); Berlin |  |

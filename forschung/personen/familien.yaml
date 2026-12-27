@@ -1,42 +1,62 @@
 # Was über ganze Familien bekannt ist (nicht über einzelne Personen).
 # Ein gleicher Name beweist keine Verwandtschaft; „vorbehalt“ sagt, wo Vorsicht nötig ist.
 familien:
-  - name: Thuet
-    konfession: protestantisch
-    bekannt: "blieb protestantisch, verschwägert mit den führenden Familien Boudet und Maleville; unter Napoleon im Gemeinderat"
-    belege: [S2019-2]
-  - name: Palmié
-    konfession: protestantisch
-    bekannt: "stellte bis 1682 einen Konsul in Caussade; ein Zweig lebte im 18. Jahrhundert als Apotheker und Weinhändler in Berlin"
-    vorbehalt: "Herkunft der Berliner Palmié offen: Der Name und der Vetter Thuet sprechen für Caussade, Henry de France führt sie aber 1887 unter den Flüchtlingen aus Montauban"
-    belege: [S2019-1, S1907-2]
-  - name: Fournier
-    konfession: vermutlich protestantisch
-    bekannt: "ein Fournié war bis 1682 protestantischer Konsul; Jeanne Fournier heiratete 1760 vor einem reformierten Pastor"
-    vorbehalt: "Verwandtschaft zwischen dem Konsul und Jeanne nicht belegt"
-    belege: [S2019-1, S1760-2]
   - name: Cabos
-    konfession: nach außen katholisch, vermutlich protestantisch
-    bekannt: "1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1771 katholische Heirat mit Dispens"
-    belege: [R1729-1, S1760-2, R1771-4]
+    konfession: nach außen katholisch, protestantischer Hintergrund
+    bekannt: "1658 tritt Isaac Cabos zum Katholizismus über; 1729 Heirat unter den Auflagen für „Verdächtige“; 1760 protestantische Trauung; 1771 katholische Heirat mit Dispens; 1908 wird Etienne unter die Protestanten gezählt"
+    vorbehalt: "Abstammung von Isaac nicht belegt"
+    belege: [S1908-1, R1729-1, S1760-2, R1771-4, S1908-11]
+  - name: Thuet
+    konfession: protestantisch, Kinder katholisch getauft
+    bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville"
+    belege: [S1908-8, S2019-2, S1907-2]
+  - name: Palmié
+    konfession: protestantisch, ein Zweig später katholisch
+    bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade"
+    belege: [S1908-2, S1908-3, S2019-1, S1907-2]
+  - name: Fournier
+    konfession: neubekehrt, protestantischer Hintergrund
+    bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor"
+    vorbehalt: "Verwandtschaft zwischen diesen Personen nicht belegt"
+    belege: [S2019-1, S1908-3, S1760-2]
+  - name: Teulières
+    konfession: neubekehrt, protestantischer Hintergrund
+    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; ein Advokat dieses Namens wurde 1743 ohne kirchliche Ehren begraben (Galabert/Boscus, S. 187)"
+    vorbehalt: "Ob es dieselbe Linie wie die Vettern der Cabos ist, ist offen"
+    belege: [S1908-3, S1760-1]
+  - name: Delpech
+    konfession: überwiegend katholisch
+    bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada"
+    vorbehalt: "Mehrere Zweige; zu welchem die Paten von 1747 gehören, ist offen"
+    belege: [S1908-3, S1908-5, S1908-7, C1747-7]
+  - name: Saint-Geniès
+    konfession: nicht genannt
+    bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde"
+    vorbehalt: "Verwandtschaft mit Etiennes Patin Claire nicht belegt"
+    belege: [S1908-5, C1737-6]
+  - name: Rey
+    konfession: unbekannt
+    bekannt: "1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié"
+    vorbehalt: "häufiger Name; Verwandtschaft mit Etiennes Mutter Marie Rey nicht belegt"
+    belege: [S1908-10, R1729-1]
   - name: Boudet
     konfession: protestantisch
-    bekannt: "führende Kaufmannsfamilie mit Verwandten in Nordeuropa; Pierre Boudet (1705–1780) war Reeder in La Rochelle"
-    belege: [S2019-1, S2019-3]
+    bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle"
+    belege: [S2019-1, S2019-3, S1908-4]
   - name: Lacombe
-    konfession: katholisch (Adelsfamilie)
-    bekannt: "die adligen Lacombe de Monteils waren alteingesessene Katholiken"
-    vorbehalt: "Ob die Notare Lacombe zu ihnen gehören, ist offen"
-    belege: [R1771-4]
+    konfession: katholisch
+    bekannt: "Notare in Caussade, die 150 Jahre lang die Stadtereignisse aufschrieben; die adligen Lacombe de Monteils stiegen aus dem Bürgertum von Caussade auf (Galabert/Boscus, S. 224)"
+    vorbehalt: "Verwandtschaft zwischen Notaren und Adelslinie nicht belegt"
+    belege: [R1771-4, S1760-1]
   - name: Fraysse
     konfession: adlig, ursprünglich protestantisch
     bekannt: "der Zweig Fraysse de la Condamine wurde katholisch"
     vorbehalt: "Ob der Hausverkäufer von 1760 dazugehört, ist offen"
     belege: [S1760-1]
   - name: de Lolmie
-    konfession: nicht genannt
-    bekannt: "Lolmie de Lapenche, alter Militäradel; 1737 sitzt ein Herr de Lolmie auf Colombié"
-    belege: [C1737-4]
+    konfession: seit 1658 katholisch
+    bekannt: "alter Militäradel; trat 1658 über und zog Isaac Cabos nach sich; 1737 sitzt ein Herr de Lolmie auf Colombié"
+    belege: [S1908-1, C1737-4]
   - name: Cavalié
     konfession: protestantisch (1788)
     bekannt: "Joseph Cavalié war 1788 ein reicher, offen protestantischer Pflanzer"

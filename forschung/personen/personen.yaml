@@ -30,6 +30,8 @@ personen:
     erwaehnungen:
       - {id: C1737-6.1, sicherheit: sicher}
       - {id: S1907-1.1, sicherheit: sicher, grund: "Herkunft Caussade, Holland, Zahnarzt, Berlin"}
+      - {id: S1908-9.2, sicherheit: sicher, grund: "„Stettin“, „vie d'aventures“; Rückverweis auf S. 263"}
+      - {id: S1908-11.1, sicherheit: sicher, grund: "gleicher Lebenslauf wie S1907-1"}
   pierre-cabos:
     name: Pierre Cabos
     kreis: Kernfamilie Cabos
@@ -51,13 +53,22 @@ personen:
       - {id: S1760-1.1, sicherheit: sicher}
       - {id: S1760-2.1, sicherheit: sicher}
       - {id: C1797-4.3, sicherheit: sicher, grund: "Ehefrau Jeanne Fournier, Kaufmann, Verwandtschaft Teulières"}
+      - {id: S1908-13.2, sicherheit: möglich, grund: "„Cabos, marchand“ 1795 neben einem Fournier und einem Thuet; der Vorname fehlt, es kann auch Pierre sein"}
   bruder-effigie:
     name: "älterer Bruder Cabos („effigié“)"
     kreis: Kernfamilie Cabos
     leben: "älter als Etienne, also * vor Juli 1737"
     erwaehnungen:
       - {id: S1907-1.2, sicherheit: sicher}
-    notiz: "Könnte mit Jean Cabos identisch sein. Bewusst nicht zusammengelegt, siehe Bericht 02."
+      - {id: S1908-11.2, sicherheit: sicher, grund: "dieselbe Nachricht aus denselben Briefen"}
+    notiz: "„Pendu en effigie“, also im Bildnis gehängt. Könnte der 1769 in Cap-Français gestorbene Bruder sein, vielleicht auch Jean. Bewusst nicht zusammengelegt, siehe Bericht 02."
+  bruder-cap:
+    name: "[Vorname unbekannt] Cabos, † Cap-Français"
+    kreis: Kernfamilie Cabos
+    leben: "† 11. Dezember 1769 im Hospital von Cap-Français, Saint-Domingue"
+    erwaehnungen:
+      - {id: S1908-9.1, sicherheit: sicher}
+    notiz: "Bruder Etiennes. In Frage kommen der „effigierte“ ältere Bruder, Pierre oder ein weiterer Bruder."
   cabos-de-larrieu:
     name: "[Vorname unbekannt] Cabos, verh. Larrieu"
     kreis: Kernfamilie Cabos
@@ -87,6 +98,36 @@ personen:
     erwaehnungen:
       - {id: R1771-4.3, sicherheit: sicher}
       - {id: S1760-1.5, sicherheit: wahrscheinlich, grund: "gleiches Amt, gleicher Ort, elf Jahre Abstand"}
+  thomas-thuet:
+    name: "Thomas Thuet der Jüngere, Kaufmann"
+    kreis: Thuet und Palmié
+    leben: "1751 Lotsenlehrling, 1766 in Berlin, 1792 noch Weinhändler in Caussade"
+    erwaehnungen:
+      - {id: S1908-8.1, sicherheit: sicher}
+      - {id: S1907-2.1, sicherheit: sicher, grund: "gleiche Briefpartner, Bruder Jean Thuet"}
+      - {id: S1907-3.1, sicherheit: wahrscheinlich, grund: "der Empfänger reiste 1766; Thomas Thuet war 1766 in Berlin"}
+    notiz: "Seine Briefe sind die Quelle für alles, was 1907 und 1908 über Etienne gedruckt wurde."
+  jean-thuet:
+    name: "Jean Thuet, Kaufmann in Cap-Français"
+    kreis: Thuet und Palmié
+    leben: "ab 1764 in Cap-Français, mindestens bis 1767"
+    erwaehnungen:
+      - {id: S1908-8.2, sicherheit: sicher}
+      - {id: S1907-2.3, sicherheit: wahrscheinlich, grund: "ebenfalls Bruder des Thomas Thuet"}
+  antoine-thomas-palmie:
+    name: "Antoine-Thomas Palmié, Weinhändler in Berlin"
+    kreis: Thuet und Palmié
+    leben: "† 1811 Berlin"
+    erwaehnungen:
+      - {id: S1908-10.2, sicherheit: sicher}
+      - {id: S1907-2.2, sicherheit: wahrscheinlich, grund: "Jean-Michel starb 1771; die Firma hieß „Jean Michel et fils“, der Briefpartner von 1784 ist der Sohn"}
+  antoine-palmie:
+    name: "Antoine Palmié, Apotheker in Berlin"
+    kreis: Thuet und Palmié
+    leben: "aus Caussade, seit 1686 in Berlin"
+    erwaehnungen:
+      - {id: S1908-2.1, sicherheit: sicher}
+      - {id: S1907-2.4, sicherheit: sicher, grund: "Name, Beruf und Ort"}
   pierre-larrieu:
     name: Pierre Larrieu, Notar
     kreis: Larrieu
@@ -140,9 +181,9 @@ personen:
       - {id: C1737-0.1, sicherheit: sicher}
       - {id: C1747-0.2, sicherheit: wahrscheinlich, grund: "gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig"}
   joseph-feyt:
-    name: "Joseph Feyt, Pfarrer von Caussade"
+    name: "Jean-Joseph Feyt, Pfarrer von Caussade"
     kreis: Geistliche
-    leben: "Pfarrer spätestens ab Februar 1728, noch im November 1747"
+    leben: "Pfarrer spätestens ab Februar 1728, noch im August 1751; Nachfolger Jean Bonnassié (vor 1759), dann Pierre Lavastrou (1761)"
     erwaehnungen:
       - {id: S1728-1.1, sicherheit: sicher, grund: "voller Name und Amt"}
       - {id: C1737-0.2, sicherheit: sicher}
@@ -159,4 +200,9 @@ personen:
 nicht_identisch:
   - {a: C1747-7.4, b: C1747-7.5, grund: "Der Text unterscheidet ausdrücklich den Paten auf Grenada vom „anderen“ Pierre Delpech in Caussade."}
   - {a: C1747-7.1, b: S1907-1.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
+  - {a: S1908-2.2, b: S1907-2.2, grund: "Jean-Michel Palmié starb im Februar 1771, der Briefpartner lebte 1784."}
+  - {a: S1908-9.1, b: S1908-13.2, grund: "Der eine starb 1769, der andere lebte 1795."}
+  - {a: S1908-9.1, b: S1907-1.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
+  - {a: S1908-9.1, b: S1908-11.1, grund: "Der Tote von 1769 ist Etiennes Bruder."}
+  - {a: C1747-7.1, b: S1908-11.2, grund: "Pierre ist jünger als Etienne, also nicht der „frère aîné“."}
   - {a: R1771-4.14, b: R1771-4.6, grund: "Marie Rey gilt im selben Eintrag als verstorben („feus“, Lesart Plural)."}

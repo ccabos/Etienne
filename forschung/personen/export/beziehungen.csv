@@ -111,18 +111,21 @@ S1760-1.6,Laurens Teulières,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
 S1760-1.8,Jean Pierre Fournier,Onkel,jeanne-fournier,Jeanne Fournier,familie,S1760-1
 S1760-1.9,Antoine Thuet,Onkel,jeanne-fournier,Jeanne Fournier,familie,S1760-1
 S1760-2.3,Lafond,Geistlicher,jean-cabos,Jean Cabos,zeugnis,S1760-2
-S1907-2.1,Thomas Thuet,Vetter,S1907-2.2,Jean-M. Palmié,familie,S1907-2
-S1907-2.3,Jean Thuet,Bruder,S1907-2.1,Thomas Thuet,familie,S1907-2
-S1907-2.4,Antoine Palmié,Onkel,S1907-2.2,Jean-M. Palmié,familie,S1907-2
-S1907-3.1,"vous (Adressat, Palmiés Vetter)",reiste 1766 mit,S1907-3.2,Grodait,beruf,S1907-3
+S1908-10.1,Rey,Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1908-10
+S1908-2.3,Thomas Thuet,Schwager,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
+S1908-7.1,Marie-Anne Vigois,Ehe,S1908-7.2,Etienne Delpech,beruf,S1908-7
+S1908-8.3,Jacques Thuet,Vetter,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1908-8
 antoine-bosc,Antoine Bosc,Zeuge,C1747-4.1,Marguerite Bonet,zeugnis,C1747-4
 antoine-bosc,Antoine Bosc,Zeuge,C1747-5.1,Jeanne Prunes,zeugnis,C1747-5
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",verheiratet,R1771-4.4,Marthe Lafon,ehe,R1771-4
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,S1760-1
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
+antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,S1908-2.2,Jean-Michel Palmié,familie,S1908-2
+antoine-palmie,"Antoine Palmié, Apotheker in Berlin",Onkel,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2
 antoinette-queilles,Antoinette Queilles,Mutter,C1737-4.1,Jeanne Linon,familie,C1737-4
 antoinette-queilles,Antoinette Queilles,Mutter,C1747-1.1,Marie Linon,familie,C1747-1
-bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos,familie,S1907-1
+bruder-cap,"[Vorname unbekannt] Cabos, † Cap-Français",Bruder,etienne-cabos,Etienne Cabos,familie,S1908-9
+bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos,familie,S1907-1 S1908-11
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
 cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
 geraud-linon,"Géraud Linon, Schneider",Vater,C1737-4.1,Jeanne Linon,familie,C1737-4
@@ -136,6 +139,7 @@ jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-2.1,Suzanne Souillé,zeu
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-3.1,Raymond Marcou,zeugnis,R1771-3
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-6.1,Jean Petillan,zeugnis,R1771-6
+jean-thuet,"Jean Thuet, Kaufmann in Cap-Français",Bruder,thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",familie,S1907-2 S1908-8
 laurens-cabos,Laurens Cabos,Vater,anne-cabos,Anne Cabos,familie,R1771-4
 laurens-cabos,Laurens Cabos,Vater,etienne-cabos,Etienne Cabos,familie,C1737-6
 laurens-cabos,Laurens Cabos,Vater,jean-cabos,Jean Cabos,familie,S1760-1
@@ -148,3 +152,5 @@ pierre-lacombe,Pierre Lacombe,blutsverwandt im 3. zum 3. Grad,anne-cabos,Anne Ca
 pierre-lacombe,Pierre Lacombe,verheiratet,anne-cabos,Anne Cabos,ehe,R1771-4
 pierre-lacombe,Pierre Lacombe,Vetter,jean-cabos,Jean Cabos,familie,S1760-1
 pierre-larrieu,"Pierre Larrieu, Notar",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",reiste 1766 mit,S1907-3.2,Grodait,beruf,S1907-3
+thomas-thuet,"Thomas Thuet der Jüngere, Kaufmann",Vetter,antoine-thomas-palmie,"Antoine-Thomas Palmié, Weinhändler in Berlin",familie,S1907-2

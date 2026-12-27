@@ -1,0 +1,265 @@
+seite:
+  id: S1908
+  titel: "Galabert und Boscus: La Ville de Caussade (1908)"
+  ort: Caussade
+  quellenart: Sekundärquelle (Stadtgeschichte)
+  jahr: 1770
+  datierung: "Erschienen 1908; ausgewertet sind vor allem die Jahre 1658 bis 1795."
+  sprache: Französisch
+  schreiber: "Firmin Galabert (1848–1935) und Louis Boscus (1867–1916)"
+  bilder:
+    - {datei: seite-166.png, herkunft: "Buchseite 166 (PDF-Seite 194), Gallica/BnF"}
+    - {datei: seite-183.png, herkunft: "Buchseite 183 (PDF-Seite 211), Gallica/BnF"}
+    - {datei: seite-184.png, herkunft: "Buchseite 184 (PDF-Seite 212), Gallica/BnF"}
+    - {datei: seite-186.png, herkunft: "Buchseite 186 (PDF-Seite 214), Gallica/BnF"}
+    - {datei: seite-238.png, herkunft: "Buchseite 238 (PDF-Seite 266), Gallica/BnF"}
+    - {datei: seite-254.png, herkunft: "Buchseite 254 (PDF-Seite 282), Gallica/BnF"}
+    - {datei: seite-258.png, herkunft: "Buchseite 258 (PDF-Seite 286), Gallica/BnF"}
+    - {datei: seite-263.png, herkunft: "Buchseite 263 (PDF-Seite 291), Gallica/BnF"}
+    - {datei: seite-264.png, herkunft: "Buchseite 264 (PDF-Seite 292), Gallica/BnF"}
+    - {datei: seite-265.png, herkunft: "Buchseite 265 (PDF-Seite 293), Gallica/BnF"}
+    - {datei: seite-268.png, herkunft: "Buchseite 268 (PDF-Seite 296), Gallica/BnF"}
+    - {datei: seite-323.png, herkunft: "Buchseite 323 (PDF-Seite 351), Gallica/BnF"}
+    - {datei: seite-182.png, herkunft: "Buchseite 182 (PDF-Seite 210), Gallica/BnF"}
+  archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
+  signatur: "ark:/12148/bpt6k378588t"
+  link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
+  status: "464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft"
+  bemerkungen:
+    - "Das Buch ist gemeinfrei."
+    - "Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 323. Verlesene Formen wurden mitgesucht."
+    - "Die Stellen auf S. 258 und 263 stützen sich auf den Briefwechsel Thuet–Palmié (1750–1811), damals im Besitz von Mme Valmary, geb. Thuet. Auf denselben Briefen beruht der Aufsatz von 1907 (S1907). Beide Texte sind also keine unabhängigen Zeugen."
+    - "Für örtliche Ereignisse nutzen die Verfasser die ungedruckten „Mémoires des Lacombe“: Notare der Familie Lacombe schrieben 150 Jahre lang die Stadtereignisse zwischen ihre Urkunden (S. 175, Fußnote 3; damals Notariat Granié in Caussade)."
+eintraege:
+  - nr: 1
+    art: nachricht
+    datum: 1658-12-08
+    datum_unsicher: true
+    bild: [1]
+    titel: "Isaac Cabos tritt zum Katholizismus über (S. 166)"
+    original: |-
+      Cette conversion d'un personnage avantageusement connu amena bientôt après celle d'Isaac Cabos, av[ocat?], et de Frègebize, notaire de Montalzat.
+    uebersetzung: |-
+      Diese Bekehrung einer angesehenen Persönlichkeit [des alten de Lolmie, 8. Dezember 1658] zog bald darauf die von Isaac Cabos, Ad[vokat?], und die von Frègebize, Notar in Montalzat, nach sich.
+    anmerkungen:
+      - "Das Wort nach „Cabos“ ist im Druck beschädigt. Erhalten sind „av“ und ein Rest, der zu „avocat“ passt."
+      - "Es gab also schon 1658 eine protestantische, gebildete Familie Cabos im Raum Caussade. Eine Abstammung des Laurens Cabos von Isaac ist nicht belegt."
+      - "Die Verfasser zitieren eine Schrift von 1659 über die Synode von Caussade."
+    personen:
+      - {nr: 1, name: "Isaac Cabos", vn: Isaac, nn: Cabos, rolle: erwaehnt, g: m, beruf: "avocat? (Advokat, Wort beschädigt)", ort: "Raum Caussade", lebt: ja}
+  - nr: 2
+    art: nachricht
+    datum: 1685-02-11
+    bild: [13, 2]
+    titel: "Die Berliner Palmié kommen aus Caussade (S. 182–183, 265)"
+    original: |-
+      Antoine Palmié, apothicaire, était à Berlin en 1686 [ausgelassen]. Il avait été émancipé à Caussade, au domaine de Campieu, le 11 février 1685, devant Lacombe, notaire. [ausgelassen]
+      Jean-Michel Palmié, neveu des précédents, épousa la fille d'Antoine, succéda à ce dernier dans ses fonctions d'apothicaire et dut vendre la boutique dont la clientèle avait beaucoup baissé. Laissant à Caussade un frère et deux sœurs, dont l'une épousa Thomas Thuet, il avait emmené avec lui une autre sœur, du nom de Marguerite, qui mourut à Berlin, en 1785, à l'âge de quatre-vingt-trois ans, sans alliance. Il avait fondé une puissante maison de commerce de vins ; il mourut à Berlin, au mois de février 1771.
+    uebersetzung: |-
+      Der Apotheker Antoine Palmié war 1686 in Berlin [ausgelassen]. Er war am 11. Februar 1685 in Caussade, auf dem Gut Campieu, vor dem Notar Lacombe aus der väterlichen Gewalt entlassen worden. [ausgelassen]
+      Jean-Michel Palmié, ein Neffe der Vorigen, heiratete Antoines Tochter, folgte ihm als Apotheker nach und musste den Laden verkaufen, dessen Kundschaft stark geschrumpft war. In Caussade ließ er einen Bruder und zwei Schwestern zurück, von denen eine Thomas Thuet heiratete; eine weitere Schwester namens Marguerite hatte er mitgenommen, sie starb 1785 in Berlin mit 83 Jahren unverheiratet. Er hatte ein mächtiges Weinhandelshaus gegründet und starb im Februar 1771 in Berlin.
+    anmerkungen:
+      - "Damit ist die Herkunft geklärt. Henry de France (1887) zählt sie zu den Flüchtlingen aus dem Raum Montauban; die Verfasser ergänzen seine Angaben aus den Familienpapieren."
+      - "Weil Jean-Michel 1771 starb, muss der „J.-M. Palmié“ der Briefe von 1784–1786 (S1907) sein Sohn Antoine-Thomas sein. Er führte die Firma „Jean Michel et fils“ weiter und starb 1811."
+      - "Antoine-Thomas besuchte Caussade selbst: nach S. 183 in den Jahren 1763–1764, nach S. 267 im Jahr 1762 für sechs Monate."
+      - "Der mit einer Palmié verheiratete Thomas Thuet ist der Vater des gleichnamigen Seefahrers und Weinhändlers."
+    personen:
+      - {nr: 1, name: "Antoine Palmié", vn: Antoine, nn: Palmié, rolle: erwaehnt, g: m, beruf: "apothicaire (Apotheker)", ort: Berlin, lebt: ja, geburt: [1640, 1668]}
+      - {nr: 2, name: "Jean-Michel Palmié", vn: "Jean-Michel", nn: Palmié, rolle: erwaehnt, g: m, beruf: "négociant en vin (Weinhändler)", ort: Berlin, geburt: [1690, 1712], bemerkung: "ging um 1730 nach Berlin, † Februar 1771"}
+      - {nr: 3, name: "Thomas Thuet", vn: Thomas, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, geburt: [1680, 1712], bemerkung: "der Ältere, verheiratet mit einer Palmié"}
+    beziehungen:
+      - {von: 1, art: Onkel, zu: 2}
+      - {von: 3, art: Schwager, zu: 2}
+  - nr: 3
+    art: nachricht
+    datum: 1717-03-11
+    bild: [4]
+    titel: "Dreizehn „Neubekehrte“ aus dem Stadtrat geworfen (S. 186)"
+    original: |-
+      attendu qu'il n'y avait d'anciens catholiques au conseil que le syndic et les nommés Jean-François Pécholier, avocat, Pierre Soulié et Jean Delpech, il exclut les treize autres conseillers tous nouveau-convertis, qui ne remplissaient pas leur devoir de catholiques. En conséquence, Abel Guy, Etienne Frayssé, Raymond Rossal, Raymond Cayrou, Antoine Attié, Jean Prévôt, Laurent Lafont, Pierre Arquier, Michel Palmié, Raymond Frayssé, Bernard Boudet, Jean Teuillères et Jean Fournier, furent déclarés exclus du consulat et du conseil politique.
+    uebersetzung: |-
+      Da es im Rat an Altkatholiken nur den Syndikus sowie den Advokaten Jean-François Pécholier, Pierre Soulié und Jean Delpech gab, schloss er [der Intendant] die dreizehn übrigen Räte aus, allesamt Neubekehrte, die ihre Pflichten als Katholiken nicht erfüllten. Demnach wurden Abel Guy, Etienne Frayssé, Raymond Rossal, Raymond Cayrou, Antoine Attié, Jean Prévôt, Laurent Lafont, Pierre Arquier, Michel Palmié, Raymond Frayssé, Bernard Boudet, Jean Teuillères und Jean Fournier vom Konsulat und vom Stadtrat ausgeschlossen erklärt.
+    anmerkungen:
+      - "Die Teulières (Vettern der Cabos, 1760) und die Fournier (Familie von Jeans Frau) standen auf der protestantischen Seite."
+      - "Delpech (Paten 1747) und Soulié (Trauzeuge 1729) heißen dagegen auch zwei der wenigen Altkatholiken."
+      - "Kein Cabos gehört 1717 zum Rat."
+    personen:
+      - {nr: 1, name: "Jean Teuillères", vn: Jean, nn: Teulières, rolle: erwaehnt, g: m, beruf: "conseiller politique (Stadtrat)", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Jean Fournier", vn: Jean, nn: Fournier, rolle: erwaehnt, g: m, beruf: "conseiller politique (Stadtrat)", ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Michel Palmié", vn: Michel, nn: Palmié, rolle: erwaehnt, g: m, beruf: "conseiller politique (Stadtrat)", ort: Caussade, lebt: ja}
+      - {nr: 4, name: "Pierre Soulié", vn: Pierre, nn: Soulié, rolle: erwaehnt, g: m, beruf: "conseiller politique (Stadtrat)", ort: Caussade, lebt: ja}
+      - {nr: 5, name: "Jean Delpech", vn: Jean, nn: Delpech, rolle: erwaehnt, g: m, beruf: "conseiller politique (Stadtrat)", ort: Caussade, lebt: ja}
+  - nr: 4
+    art: nachricht
+    datum: 1753-04-10
+    bild: [8]
+    titel: "Leute aus dem Raum Caussade in Rotterdam (S. 263)"
+    original: |-
+      A Rotterdam, on trouvait en 1753 Boudet négociant, Cazabon, Jean Dumas, pasteur, dit Pajou, originaire de Chouastrac avec son cousin germain Pierre Dumas, qui allait partir pour Delft à cause d'une maladie
+    uebersetzung: |-
+      In Rotterdam fand man 1753 den Kaufmann Boudet, Cazabon und den Pastor Jean Dumas, genannt Pajou, aus Chouastrac, mit seinem Vetter Pierre Dumas, der wegen einer Krankheit nach Delft aufbrechen wollte.
+    personen:
+      - {nr: 1, name: "Boudet", nn: Boudet, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Rotterdam, lebt: ja}
+      - {nr: 2, name: "Jean Dumas", vn: Jean, nn: Dumas, rolle: erwaehnt, g: m, beruf: "pasteur (Pastor)", ort: Rotterdam, lebt: ja}
+  - nr: 5
+    art: nachricht
+    datum: 1761-09-14
+    titel: "Wer Pastor Rochette verhaftete und wer verurteilt wurde (S. 228–233)"
+    original: |-
+      Raymond Delpech Saint-Maurice, ancien officier, se transporta au Truc avec huit hommes de patrouille [ausgelassen]
+      Prévenues de grand matin, les autorités arrivèrent ; c'étaient le maire Joseph Molinié, les consuls François Pécholier, fils, beau-frère du commandant, le sieur de Saint-Martin, avocat en Parlement, Etienne Saint-Géniès, chirurgien, et Raymond Delpech [ausgelassen]
+      Ensuite venaient les dix prisonniers, savoir, les trois gentilshommes, Viala, Valès, Donnadieu, Viguié, Mourcou, Lanique et le paysan du Bouys [ausgelassen]
+      Les trois frères Grenier furent condamnés à être décapités ; deux autres prévenus, Viguié et Viala, furent condamnés aux galères, le premier à dix ans, le second à six [ausgelassen]. Valès seul fut acquitté ; les autres avaient été relaxés.
+    uebersetzung: |-
+      Raymond Delpech Saint-Maurice, ehemaliger Offizier, begab sich mit acht Mann Streife zum Truc [ausgelassen]
+      Früh am Morgen benachrichtigt, trafen die Amtsträger ein: der Bürgermeister Joseph Molinié, die Konsuln François Pécholier Sohn, Schwager des Kommandanten, der Sieur de Saint-Martin, Advokat am Parlement, der Wundarzt Etienne Saint-Géniès und Raymond Delpech [ausgelassen]
+      Dann kamen die zehn Gefangenen, nämlich die drei Edelleute, Viala, Valès, Donnadieu, Viguié, Mourcou, Lanique und der Bauer aus Le Bouys [ausgelassen]
+      Die drei Brüder Grenier wurden zur Enthauptung verurteilt; zwei weitere Angeklagte, Viguié und Viala, zu den Galeeren, der erste für zehn, der zweite für sechs Jahre [ausgelassen]. Nur Valès wurde freigesprochen; die übrigen waren freigelassen worden.
+    anmerkungen:
+      - "Pastor Rochette selbst wurde am 18. Februar 1762 zum Tod durch den Strang verurteilt."
+      - "Beim Gefecht am Wald von Grésels (Gemeinde Réalville) wurden nach diesem Buch fünf bis zehn Protestanten getötet, viele weitere flohen (S. 232)."
+      - "Kein Cabos wird genannt. Von Urteilen in Abwesenheit oder im Bildnis steht in diesem ausführlichen Kapitel nichts."
+      - "Auf der Seite der Obrigkeit stehen zwei Namen aus dem Patenkreis der Cabos: Delpech (Paten 1747) und Saint-Géniès (Patin 1737). Die Verwandtschaft ist nicht belegt."
+    personen:
+      - {nr: 1, name: "Raymond Delpech Saint-Maurice", vn: Raymond, nn: Delpech, rolle: beamter, g: m, beruf: "ancien officier (ehemaliger Offizier)", ort: Caussade}
+      - {nr: 2, name: "Etienne Saint-Géniès", vn: Etienne, nn: "Saint-Geniès", rolle: beamter, g: m, beruf: "chirurgien, consul (Wundarzt und Konsul)", ort: Caussade}
+      - {nr: 3, name: "Raymond Delpech", vn: Raymond, nn: Delpech, rolle: beamter, g: m, beruf: "consul (Konsul)", ort: Caussade}
+  - nr: 6
+    art: nachricht
+    datum: 1763-01-01
+    datum_unsicher: true
+    bild: [5]
+    titel: "Eigene Register der Protestanten ab 1763 (S. 238)"
+    original: |-
+      Dès 1763, les huguenots, à Caussade, eurent des registres de leur état civil [Fußnote: Arch. de Caussade, GG. 18], sans même attendre la permission qui devait leur être accordée par l'intendant, le 14 avril 1779.
+    uebersetzung: |-
+      Schon ab 1763 hatten die Hugenotten in Caussade eigene Personenstandsregister [Fußnote: Stadtarchiv Caussade, GG 18], ohne auch nur die Erlaubnis abzuwarten, die ihnen der Intendant am 14. April 1779 geben sollte.
+    anmerkungen:
+      - "Hier müssten Kinder von Jean Cabos und Jeanne Fournier stehen, wenn das Paar protestantisch lebte."
+    personen: []
+  - nr: 7
+    art: nachricht
+    datum: 1765-01-01
+    datum_unsicher: true
+    bild: [11]
+    titel: "Witwe Delpech kehrt aus Grenada zurück (S. 268)"
+    original: |-
+      C'est ainsi que vers la même époque vint se retirer en ville la créole Marie-Anne Vigois, veuve d'Etienne Delpech, qui avait été président de chambre en l'île de Grenade ; elle amenait avec elle une mulâtresse, qui fut baptisée à l'église en 1765.
+    uebersetzung: |-
+      So zog sich um dieselbe Zeit die Kreolin Marie-Anne Vigois in die Stadt zurück, die Witwe des Etienne Delpech, der auf der Insel Grenada Kammerpräsident gewesen war; sie brachte eine Frau mit, die im Text als „mulâtresse“ bezeichnet wird und 1765 in der Kirche getauft wurde.
+    anmerkungen:
+      - "Passt zu Pierre Delpech „habitant à la Grenade en Amérique“, dem Paten von Pierre Cabos 1747 (C1747-7). Wie Etienne und Pierre verwandt waren, ist offen."
+    personen:
+      - {nr: 1, name: "Marie-Anne Vigois", vn: "Marie-Anne", nn: Vigois, rolle: erwaehnt, g: w, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Etienne Delpech", vn: Etienne, nn: Delpech, rolle: erwaehnt, g: m, beruf: "président de chambre (Kammerpräsident)", ort: "Grenada (Antillen)", lebt: nein}
+    beziehungen:
+      - {von: 1, art: Ehe, zu: 2}
+  - nr: 8
+    art: nachricht
+    datum: 1766-12-01
+    datum_unsicher: true
+    bild: [6]
+    titel: "Thomas Thuet war 1766 beim Onkel in Berlin (S. 254)"
+    original: |-
+      Après un voyage à Berlin, auprès de son oncle, en 1766, Thomas Thuet était définitivement rentré à Caussade au mois de décembre. L'année suivante, son frère Jean, et son cousin Jacques [ausgelassen] achetaient à Bayonne [ausgelassen] un navire qu'ils destinaient à faire le commerce aux Antilles.
+    uebersetzung: |-
+      Nach einer Reise nach Berlin zu seinem Onkel im Jahr 1766 war Thomas Thuet im Dezember endgültig nach Caussade zurückgekehrt. Im folgenden Jahr kauften sein Bruder Jean und sein Vetter Jacques [ausgelassen] in Bayonne [ausgelassen] ein Schiff für den Handel mit den Antillen.
+    anmerkungen:
+      - "Damit ist der Empfänger des Berliner Briefes von 1786 bekannt, der „1766 mit Direktor Grodait gereist“ war (S1907-3): sehr wahrscheinlich Thomas Thuet selbst."
+      - "Thomas Thuet nahm 1751–1753 und 1754–1756 an zwei Fahrten von Sklavenschiffen teil (S. 250–253). Ein Teil des Wohlstands von Caussade beruhte nach Angabe der Verfasser auf dem Sklavenhandel (S. 248)."
+    personen:
+      - {nr: 1, name: "Thomas Thuet", vn: Thomas, nn: Thuet, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Caussade, lebt: ja, geburt: [1728, 1740], bemerkung: "der Jüngere; 1751 Lotsenlehrling"}
+      - {nr: 2, name: "Jean Thuet", vn: Jean, nn: Thuet, rolle: erwaehnt, g: m, beruf: "négociant au Cap (Kaufmann in Cap-Français)", lebt: ja}
+      - {nr: 3, name: "Jacques Thuet", vn: Jacques, nn: Thuet, rolle: erwaehnt, g: m, beruf: "receveur des Eaux-et-Forêts (Einnehmer der Forstverwaltung)", lebt: ja}
+    beziehungen:
+      - {von: 2, art: Bruder, zu: 1}
+      - {von: 3, art: Vetter, zu: 1}
+  - nr: 9
+    art: nachricht
+    datum: 1769-12-11
+    ereignis: 1769-12-11
+    bild: [7]
+    titel: "Ein Bruder Etiennes stirbt im Hospital von Cap-Français (S. 258)"
+    original: |-
+      Le 11 décembre 1769, mourait à l'hôpital du Cap un Cabos, frère d'un autre que nous verrons mener à Stettin une vie d'aventures.
+    uebersetzung: |-
+      Am 11. Dezember 1769 starb im Hospital von Cap[-Français, Saint-Domingue, heute Haiti] ein Cabos, Bruder eines anderen, den wir in Stettin ein abenteuerliches Leben führen sehen werden.
+    anmerkungen:
+      - "Der Vorname fehlt. Es kann der im Bildnis gehängte ältere Bruder sein, ebenso Pierre (damals 22) oder ein weiterer Bruder. Die Verfasser stellen keine Verbindung her."
+      - "Jean Thuet hatte seit 1764 einen Laden in Cap-Français; dort liefen viele Auswanderer aus Caussade zusammen (S. 254–262). Ob er im Dezember 1769 noch dort war, sagt das Buch nicht."
+    personen:
+      - {nr: 1, name: "un Cabos", nn: Cabos, rolle: verstorben, g: m, ort: "Cap-Français (Saint-Domingue)", geburt: [1729, 1752], bemerkung: "Vorname nicht genannt; Geburtsspanne aus der Ehe der Eltern erschlossen"}
+      - {nr: 2, name: "un autre [Etienne Cabos]", vn: Etienne, nn: Cabos, rolle: erwaehnt, g: m, ort: Stettin, lebt: ja, bemerkung: "Vorname aus dem Vorverweis auf S. 263 ergänzt"}
+    beziehungen:
+      - {von: 1, art: Bruder, zu: 2}
+  - nr: 10
+    art: nachricht
+    datum: 1771-01-01
+    datum_unsicher: true
+    bild: [3]
+    titel: "Rey in Berlin, Onkel des Antoine-Thomas Palmié (S. 184)"
+    original: |-
+      Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
+    uebersetzung: |-
+      1771 gab es in Berlin Träger des Namens Rey, Onkel des Antoine-Thomas Palmié.
+    anmerkungen:
+      - "Rey hieß auch Etiennes Mutter. Der Name ist häufig, eine Verwandtschaft ist nicht belegt. Es wäre aber die direkteste Verbindung zwischen Etienne und den Palmié."
+    personen:
+      - {nr: 1, name: "des Rey", nn: Rey, rolle: erwaehnt, g: m, ort: Berlin, lebt: ja}
+      - {nr: 2, name: "Antoine-Thomas Palmié", vn: "Antoine-Thomas", nn: Palmié, rolle: erwaehnt, g: m, beruf: "négociant en vin (Weinhändler)", ort: Berlin, lebt: ja}
+    beziehungen:
+      - {von: 1, art: Onkel, zu: 2}
+  - nr: 11
+    art: nachricht
+    datum: 1775-01-01
+    datum_unsicher: true
+    bild: [8]
+    titel: "Etienne Cabos in Stettin, sein Bruder „pendu en effigie“ (S. 263)"
+    original: |-
+      Longtemps après les réfugiés de la première heure, quelques protestants, mûs par des motifs moins avouables, avaient pris aussi le chemin de l'exil, dont une correspondance volontairement énigmatique nous a caché les noms ; nous pouvons cependant citer Etienne Cabos qui alla échouer à Stettin vers 1775, et dont le frère aîné avait été pendu en effigie à Caussade nous ne savons pour quel méfait. Il serait difficile de décrire les multiples avatars de cet aventurier qui fut barbier, étuviste, parfumeur, arracheur de dents, puis soldat au régiment de Brevern, à Berlin, où il reçut force coups de schlague pour apprendre l'exercice à la prussienne ; sa femme ayant capté la succession d'un officier, il se réfugia en Hollande d'où il fut chassé par l'occupation française en 1791 ; finalement il se voyait lui, sa femme et ses enfants réduits à l'hôpital, à Berlin en 1802.
+    uebersetzung: |-
+      Lange nach den Flüchtlingen der ersten Stunde hatten auch einige Protestanten aus weniger rühmlichen Gründen den Weg ins Exil genommen, deren Namen uns ein absichtlich rätselhafter Briefwechsel verschwiegen hat; wir können aber Etienne Cabos anführen, der um 1775 in Stettin strandete und dessen älterer Bruder in Caussade im Bildnis gehängt worden war, wir wissen nicht, wegen welcher Missetat. Es wäre schwer, die vielen Verwandlungen dieses Abenteurers zu beschreiben: Er war Barbier, Bader, Parfümeur, Zahnreißer, dann Soldat im Regiment Brevern in Berlin, wo er kräftig Stockschläge bekam, um das preußische Exerzieren zu lernen; nachdem seine Frau die Erbschaft eines Offiziers an sich gebracht hatte, flüchtete er nach Holland, von wo ihn 1791 die französische Besatzung vertrieb; schließlich sahen er, seine Frau und seine Kinder sich 1802 in Berlin auf das Hospital angewiesen.
+    anmerkungen:
+      - "Neu gegenüber S1907: „pendu en effigie“, also ausdrücklich im Bildnis GEHÄNGT; die Einordnung unter die Protestanten; der Hinweis, die Briefe seien „absichtlich rätselhaft“."
+      - "Die Verfasser kennen die Affäre Rochette genau, bringen den Bruder aber nicht mit ihr in Verbindung."
+      - "Die Jahre sind ungenau: Etienne heiratete schon 1772 in Stettin, war im April 1792 noch in Rotterdam und im Januar 1793 in Berlin (laut Buch). Holland wurde erst 1795 von Frankreich besetzt."
+    personen:
+      - {nr: 1, name: "Etienne Cabos", vn: Etienne, nn: Cabos, rolle: erwaehnt, g: m, beruf: "barbier, étuviste, parfumeur, arracheur de dents, soldat (Barbier, Bader, Parfümeur, Zahnreißer, Soldat)", ort: Stettin, lebt: ja}
+      - {nr: 2, name: "le frère aîné", nn: Cabos, rolle: erwaehnt, g: m, ort: Caussade, geburt: [1729, 1737], bemerkung: "Vorname nicht genannt; Geburtsspanne erschlossen"}
+    beziehungen:
+      - {von: 2, art: älterer Bruder, zu: 1}
+  - nr: 12
+    art: nachricht
+    datum: 1776-01-01
+    datum_unsicher: true
+    bild: [9, 10]
+    titel: "Stettin als Hafen für den Weinhandel aus Caussade (S. 264–265)"
+    original: |-
+      François Prévot, qui avait fondé une maison puissante à Stettin, se retirait des affaires après fortune faite en 1776 ; il cédait la suite à Louis Gilet, frère d'un armateur de Bordeaux. [ausgelassen]
+      Descendues par barques à Bordeaux, les barriques étaient expédiées [ausgelassen] et dirigées sur Amsterdam, Hambourg ou Stettin ; cette dernière ville était alors demi-française, et ses douanes étaient gérées par une compagnie française.
+    uebersetzung: |-
+      François Prévôt, der in Stettin ein mächtiges Handelshaus gegründet hatte, zog sich 1776 als reicher Mann zurück und übergab es an Louis Gilet, den Bruder eines Reeders aus Bordeaux. [ausgelassen]
+      Mit Booten nach Bordeaux gebracht, wurden die Fässer verschickt [ausgelassen] und nach Amsterdam, Hamburg oder Stettin gelenkt; diese Stadt war damals halb französisch, und ihr Zoll wurde von einer französischen Gesellschaft verwaltet.
+    anmerkungen:
+      - "Die Weine kauften Jean Palmié und später Thomas Thuet in der Gegend von Cahors für das Haus Palmié in Berlin ein, 200 bis 600 Fässer im Jahr (S. 265)."
+      - "Prévôt ist auch ein Name aus Caussade (Stadtrat 1717). Ob François von dort stammte, fragen die Verfasser selbst, ohne es zu wissen (S. 184)."
+      - "„Halb französisch“ ist das Urteil der Verfasser von 1908, sicher übertrieben. Stettin hatte aber eine französische Kolonie."
+    personen:
+      - {nr: 1, name: "François Prévot", vn: François, nn: Prévôt, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Stettin, lebt: ja}
+      - {nr: 2, name: "Louis Gilet", vn: Louis, nn: Gilet, rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Stettin, lebt: ja}
+  - nr: 13
+    art: nachricht
+    datum: 1795-05-31
+    bild: [12]
+    titel: "„Cabos, marchand“ als Terrorist entwaffnet (S. 323)"
+    original: |-
+      Les terroristes furent, en vertu de la loi du 21 germinal, exclus au nombre de sept, de la Société populaire et désarmés ; ce fut la seule vengeance publique tirée de leurs excès. Voici leurs noms : Joseph Fournier, propriétaire, Cabos, marchand, Jean Fabre, marchand, Jean Antoine Fraïsse-Latour, Pierre Lhospital jeune, Jacques Thuet, de la Placette et Benoît Fraïsse, de Gouzes.
+    uebersetzung: |-
+      Die Terroristen, sieben an der Zahl, wurden aufgrund des Gesetzes vom 21. Germinal aus der Volksgesellschaft ausgeschlossen und entwaffnet; das war die einzige öffentliche Vergeltung für ihre Ausschreitungen. Hier ihre Namen: Joseph Fournier, Grundbesitzer, Cabos, Kaufmann, Jean Fabre, Kaufmann, Jean Antoine Fraïsse-Latour, Pierre Lhospital der Jüngere, Jacques Thuet von der Placette und Benoît Fraïsse von Gouzes.
+    anmerkungen:
+      - "„Terroristen“ hießen nach dem Sturz Robespierres die örtlichen Anhänger der Schreckensherrschaft. Der Gemeinderat bestätigte den Beschluss am 12. Prairial III (31. Mai 1795)."
+      - "Der Vorname fehlt. In Frage kommen Jean Cabos (Kaufmann, vor Dezember 1797 gestorben) und Pierre Cabos (geboren 1747). Für Jean spricht, dass ein Fournier und ein Thuet neben ihm stehen, die Familien seiner Frau."
+    personen:
+      - {nr: 1, name: "Joseph Fournier", vn: Joseph, nn: Fournier, rolle: erwaehnt, g: m, beruf: "propriétaire (Grundbesitzer)", ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Cabos", nn: Cabos, rolle: erwaehnt, g: m, beruf: "marchand (Kaufmann)", ort: Caussade, lebt: ja}
+      - {nr: 3, name: "Jacques Thuet, de la Placette", vn: Jacques, nn: Thuet, rolle: erwaehnt, g: m, ort: Caussade, lebt: ja}

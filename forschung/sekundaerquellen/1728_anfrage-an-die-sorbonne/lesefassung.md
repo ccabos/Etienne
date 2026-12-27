@@ -52,7 +52,7 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| S1728-1.1 | Me Joseph Feyt | Geistlicher | curé (Pfarrer); Maître; Caussade; unterschreibt | Joseph Feyt, Pfarrer von Caussade |
+| S1728-1.1 | Me Joseph Feyt | Geistlicher | curé (Pfarrer); Maître; Caussade; unterschreibt | Jean-Joseph Feyt, Pfarrer von Caussade |
 
 
 ## S1728-2 · Nachricht · Antwort der Sorbonne: vier Bedingungen

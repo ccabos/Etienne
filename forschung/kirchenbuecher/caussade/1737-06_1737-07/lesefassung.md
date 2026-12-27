@@ -30,7 +30,7 @@
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-0.1 | Lacroix vic | Geistlicher | vicaire (Vikar); Caussade; unterschreibt | Lacroix, Vikar in Caussade, später Pfarrer von Floyrac |
-| C1737-0.2 | Feyt Curé | Geistlicher | curé (Pfarrer); Caussade; Lesung gesichert durch S1728; unterschreibt | Joseph Feyt, Pfarrer von Caussade |
+| C1737-0.2 | Feyt Curé | Geistlicher | curé (Pfarrer); Caussade; Lesung gesichert durch S1728; unterschreibt | Jean-Joseph Feyt, Pfarrer von Caussade |
 
 
 ## C1737-1 · Begräbnis · Guillaume Massip

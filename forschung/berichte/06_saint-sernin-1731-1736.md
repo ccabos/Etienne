@@ -48,7 +48,7 @@ Sie hatten mindestens sechs Kinder. 1732 heißt der Vater „antoine“. Weil Mu
 |---|---|---|
 | **Laurens**, Etiennes Vater | trägt 1729, 1737 und 1747 denselben Titel; gibt 1760 dem Sohn Jean zwei mit Weizen besäte Felder (S1760-1) | der Pfarrer nennt weder Vornamen noch Beruf |
 | Laurens' Vater oder ein Bruder | Land kam oft aus dem Erbe | wir kennen beide nicht |
-| der Cabos, der mit Marianne Larrieu verheiratet war | gehört zur selben Schicht | lebt nach den Belegen eher in Réalville |
+| der Cabos, der mit Marianne Larrieu verheiratet war | gehört zur selben Schicht | 1730 ist sie in Réalville belegt; 1739 allerdings auch in Caussade ([Bericht 10](10_caussade-1738-1740.md)) |
 
 In der Personendatenbank steht der Eintrag deshalb bei Laurens nur als „möglich“.
 

@@ -485,9 +485,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-13.1 | Arnaud Lacoste | Kind | Caussade |  |
-| C1737-13.2 | jean Lacoste tonneillier | Vater | tonnelier (Küfer); Caussade |  |
-| C1737-13.3 | marguerite meynard | Mutter | Caussade |  |
+| C1737-13.1 | Arnaud Lacoste | Kind | Caussade | Arnaud Lacoste (Kind) |
+| C1737-13.2 | jean Lacoste tonneillier | Vater | tonnelier (Küfer); Caussade | Jean Lacoste, Küfer |
+| C1737-13.3 | marguerite meynard | Mutter | Caussade | Marguerite Meynard, verh. Lacoste |
 | C1737-13.4 | Arnaud Lacoste Laboureur | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1737-13.5 | marguerite baron | Patin | Monteils; kann nicht unterschreiben |  |
 
@@ -831,8 +831,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-25.1 | jean prunes | Kind | Barrave (Caussade) |  |
-| C1737-25.2 | reymond prunes laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Barrave (Caussade) |  |
-| C1737-25.3 | guillaumete souillé | Mutter | Barrave (Caussade) |  |
+| C1737-25.2 | reymond prunes laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Barrave (Caussade) | Raymond Prunes, Bauer mit eigenem Gespann |
+| C1737-25.3 | guillaumete souillé | Mutter | Barrave (Caussade) | Guillaumette Souillé, verh. Prunes |
 | C1737-25.4 | jean prunes | Pate | Caussade; kann nicht unterschreiben |  |
 | C1737-25.5 | catherine merveilles | Patin | Montpezat; kann nicht unterschreiben |  |
 

@@ -848,8 +848,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-27.1 | toinete fonlongue | Kind | Caussade |  |
-| C1737a-27.2 | pierre fonlongue cordonier | Vater | cordonnier (Schuhmacher); Caussade |  |
-| C1737a-27.3 | jeanne cournut | Mutter | Caussade |  |
+| C1737a-27.2 | pierre fonlongue cordonier | Vater | cordonnier (Schuhmacher); Caussade | Pierre Fonlongue, Schuhmacher |
+| C1737a-27.3 | jeanne cournut | Mutter | Caussade | Jeanne Cournut, verh. Fonlongue |
 | C1737a-27.4 | pierre cagnach masson | Pate | maçon (Maurer); kann nicht unterschreiben |  |
 | C1737a-27.5 | toinete miquel | Patin | kann nicht unterschreiben |  |
 
@@ -1269,8 +1269,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-40.1 | [Jea]n pierre grieumard | Kind | Caussade |  |
-| C1737a-40.2 | pierre grieumard menuisier | Vater | menuisier (Tischler); Caussade |  |
-| C1737a-40.3 | Anne Dupeyré | Mutter | Caussade |  |
+| C1737a-40.2 | pierre grieumard menuisier | Vater | menuisier (Tischler); Caussade | Pierre Grieumard, Tischler |
+| C1737a-40.3 | Anne Dupeyré | Mutter | Caussade | Anne Dupeyré, verh. Grieumard |
 | C1737a-40.4 | jean grieumard menuisier | Pate | menuisier (Tischler); kann nicht unterschreiben |  |
 | C1737a-40.5 | jeanne grieumard de delteil | Patin | „de Delteil“, abwesend, vertreten durch Françoise Grieumard |  |
 | C1737a-40.6 | françoise grieumard | Vertreterin der Patin | kann nicht unterschreiben |  |
@@ -1610,7 +1610,7 @@ Lacroix vic‹aire›
 | C1737a-52.1 | Elizabeth veyrés | verstorben | Caussade; 8 Jahre alt |  |
 | C1737a-52.2 | jean veyrés cordonier | Vater | cordonnier (Schuhmacher); Caussade; kann nicht unterschreiben |  |
 | C1737a-52.3 | Anne sabatié | Mutter | Caussade |  |
-| C1737a-52.4 | pierre sabatié forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
+| C1737a-52.4 | pierre sabatié forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Pierre Sabatié, Schmied |
 
 
 ## C1737a-53 · Begräbnis · Jean Bajol
@@ -2384,8 +2384,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-79.1 | jean benech vidalet | Kind | Massal (Caussade); dit Vidalet |  |
-| C1737a-79.2 | pierre benech vidalet laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Massal (Caussade); dit Vidalet |  |
-| C1737a-79.3 | jeanne marnieres | Mutter | Massal (Caussade) |  |
+| C1737a-79.2 | pierre benech vidalet laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Massal (Caussade); dit Vidalet | Pierre Benech, Bauer mit eigenem Gespann |
+| C1737a-79.3 | jeanne marnieres | Mutter | Massal (Caussade) | Jeanne Marnières, verh. Benech |
 | C1737a-79.4 | jean bec laboureur | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1737a-79.5 | jeanne hermin | Patin | kann nicht unterschreiben |  |
 

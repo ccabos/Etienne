@@ -18,7 +18,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from functools import lru_cache
-from itertools import combinations
+from itertools import combinations, combinations_with_replacement
 from pathlib import Path
 
 import yaml
@@ -114,12 +114,53 @@ def _luecken(s):
             else 0.5 if c == "h" else 1.0 for i, c in enumerate(s)]
 
 
+def _partner():
+    """Je Buchstabe zwei Mengen (als Bits): womit er für 0,45 vertauscht wird und welche Ligatur ihn halb verbraucht."""
+    tausch, halb = {}, {}
+    for x, y in VERWECHSLUNG:
+        tausch[x] = tausch.get(x, 0) | 1 << ord(y)
+    for x, y in LIGATUR:
+        if len(x) == 1:
+            for c in y:
+                tausch[x] = tausch.get(x, 0) | 1 << ord(c)
+                halb[c] = halb.get(c, 0) | 1 << ord(x)
+    return tausch, halb
+
+
+_TAUSCH, _HALB = _partner()
+
+
+@lru_cache(maxsize=None)
+def _profil(s):
+    """Menge der Buchstaben als Bits, dazu je Buchstabe: eigenes Bit, billige Partner, halbe Ligaturen, Lücke."""
+    menge = 0
+    for c in s:
+        menge |= 1 << ord(c)
+    return menge, [(1 << ord(c), _TAUSCH.get(c, 0), _HALB.get(c, 0), k) for c, k in zip(s, _luecken(s))]
+
+
+def _mindestens(a, b, grenze):
+    """Ob der Abstand sicher über „grenze“ liegt: Buchstaben, die im anderen Wort fehlen, kosten immer etwas."""
+    (ma, pa), (mb, pb) = _profil(a), _profil(b)
+    for profil, menge in ((pa, mb), (pb, ma)):
+        summe = 0.0
+        for bit, tausch, halb, luecke in profil:
+            if not bit & menge:
+                kosten = 0.225 if halb & menge else 0.45 if tausch & menge else 1.0
+                summe += kosten if kosten < luecke else luecke
+        if summe > grenze + 1e-9:
+            return True
+    return False
+
+
 @lru_cache(maxsize=None)
 def abstand(a, b, grenze=math.inf):
     """Gewichteter Editierabstand: Lesefehler sind billig, echte Unterschiede teuer.
 
     Liegt er sicher über „grenze“, bricht die Rechnung ab und liefert unendlich.
     """
+    if grenze < math.inf and _mindestens(a, b, grenze):
+        return math.inf
     ka, kb = _luecken(a), _luecken(b)
     zeile = [0.0]
     for k in kb:
@@ -481,17 +522,17 @@ class Datenbank:
 
     def kandidaten(self):
         """Noch nicht gleichgesetzte Paare, je Personenpaar nur der beste Treffer."""
-        beste, passt = {}, {}
-        namen = {i: tuple(e.nachnamen()) for i, e in self.erw.items()}
-        for a, b in combinations(self.erw.values(), 2):
-            paar = namen[a.id], namen[b.id]
-            if paar[0] > paar[1]:
-                paar = paar[::-1]
-            if paar not in passt:               # jedes Namenspaar nur einmal vergleichen
-                passt[paar] = any(self.namen.nachname(x, y, GLEICHER_NAME) >= GLEICHER_NAME
-                                  for x in paar[0] for y in paar[1])
-            if not passt[paar]:
-                continue
+        beste, gruppen = {}, {}
+        alle = list(self.erw.values())
+        for i, e in enumerate(alle):
+            gruppen.setdefault(tuple(e.nachnamen()), []).append(i)
+        paare = []                              # jede Namensgruppe nur einmal mit jeder anderen vergleichen
+        for x, y in combinations_with_replacement(sorted(gruppen), 2):
+            if any(self.namen.nachname(p, q, GLEICHER_NAME) >= GLEICHER_NAME for p in x for q in y):
+                paare += (combinations(gruppen[x], 2) if x == y else
+                          ((min(i, j), max(i, j)) for i in gruppen[x] for j in gruppen[y]))
+        for i, j in sorted(paare):
+            a, b = alle[i], alle[j]
             pa, pb = self.person_von.get(a.id, a.id), self.person_von.get(b.id, b.id)
             if pa == pb:
                 continue
@@ -893,7 +934,7 @@ def berufsbericht(db):
     for gruppe, es in alle:
         # Meister und Gesellen zählen bei ihrem Beruf mit
         deutsch = {re.sub(r"^Meister-|(?<!Schul)meister$|geselle$", "", b.split("(", 1)[-1].rstrip("?)")) for b in (e.beruf for e in es) if b}
-        beruf = min(deutsch, key=len) if deutsch else "ohne Angabe"
+        beruf = min(deutsch, key=lambda b: (len(b), b)) if deutsch else "ohne Angabe"
         berufe[beruf] += 1
         if gruppe == BERUFSGRUPPEN[3]:
             zweige[next(z for z, muster in GEWERBE.items() if re.search(muster, " ".join(e.beruf or "" for e in es)))][beruf] += 1

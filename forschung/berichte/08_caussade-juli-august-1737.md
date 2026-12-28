@@ -23,7 +23,7 @@ Auf Deutsch: Sie hatten zuvor ihr Glaubensbekenntnis abgelegt und geschworen, im
 - **Wer schwor:** das Paar Antoine Lugan und Anne Barthe, beide aus Bauernfamilien, und der Küfer Thomas Dubroy. Dubroys Braut musste nicht schwören (C1737-12). [Beleg]
 - **Warum:** „Relaps“ hieß, wer nach der Bekehrung zum Protestantismus zurückkehrte. Die drei galten also als bisherige Protestanten. [Schluss]
 - **Was der Eintrag bezweckte:** Wer später protestantisch lebte oder starb, konnte mit der eigenen Unterwerfung überführt werden. [Schluss] Eine königliche Erklärung vom 8. März 1715 rechnet zu den „relaps“ auch jeden, der als Protestant sterben will, und verweist auf die Strafen von 1686 ([Musée protestant, PDF](https://museeprotestant.org/wp-content/uploads/2014/01/Declaration-du-roi-du-8-mars-1715-Musee-protestant.pdf.pdf); nur im Auszug einer Suche gesehen, den Volltext konnte ich nicht öffnen).
-- **Wie häufig es war:** zwei von 16 Hochzeiten zwischen dem 3. Januar und dem 18. August 1737. [Beleg]
+- **Wie häufig es war:** zwei von 16 Hochzeiten zwischen dem 3. Januar und dem 18. August 1737. [Beleg] Bis Februar 1740 sind es fünf von 58 ([Bericht 10, Abschnitt 3](10_caussade-1738-1740.md)).
 
 ## 3. Vergleich mit der Hochzeit von Laurens Cabos und Marie Rey
 
@@ -55,7 +55,8 @@ Auf Deutsch: Sie hatten zuvor ihr Glaubensbekenntnis abgelegt und geschworen, im
 | Familie | nicht genannt | Frau Jeanne Segond, Sohn Pierre, geboren etwa Oktober 1735 |
 
 - Beide tragen keine Anrede. Sie stehen damit deutlich unter dem „sieur“ Laurens Cabos. [Beleg]
-- Eine Verwandtschaft wird nirgends erwähnt. Wer nach Etiennes Geschwistern sucht, muss deshalb bei jeder Taufe Cabos auf die **Eltern** achten. Um Oktober 1735 ist ein Pierre Cabos zu erwarten, der nicht zu Laurens gehört.
+- **Nachtrag:** Die beiden sind Brüder, Söhne des Gerichtsdieners Joseph Cabos und der Marie Combes (C1740-5, [Bericht 10, Abschnitt 5](10_caussade-1738-1740.md)).
+- Eine Verwandtschaft mit Laurens wird nirgends erwähnt. Wer nach Etiennes Geschwistern sucht, muss deshalb bei jeder Taufe Cabos auf die **Eltern** achten. Um Oktober 1735 ist ein Pierre Cabos zu erwarten, der nicht zu Laurens gehört.
 - Der Schuhmacher bezeugt den Schwur anderer. Ob er selbst als zuverlässiger Katholik galt, steht nicht da. [Hypothese]
 - Zusammen mit Jean Cabos, dem Sergeweber in Réalville (1730), gibt es jetzt drei Handwerker dieses Namens. Die Familie des Kaufmanns könnte aus demselben Umfeld aufgestiegen sein. [Hypothese]
 
@@ -76,7 +77,7 @@ Im selben Zeitraum stehen 65 Taufen im Register. Das bestätigt die Schätzung v
 | Waren die beiden Pierre Cabos mit Laurens verwandt? | Heirat Cabos × Segond, vor 1735; Eheverträge in Caussade |
 | War Raymond Rochin 1729 von Amts wegen dabei? | weitere Trauungen mit Auflagen in Réalville, 1720 bis 1729 |
 | Wer war der ältere Bruder? | weiterhin Taufen Caussade 1729 bis 1736 |
-| Kamen nach Etienne weitere Kinder? | Bis zum 7. September 1738 keines ([Bericht 09](09_caussade-1737-1738.md)); weiter mit Film i1686357 ab Bild 451 |
+| Kamen nach Etienne weitere Kinder? | Bis zum 11. Februar 1740 keines ([Bericht 10](10_caussade-1738-1740.md)); weiter mit Film i1686357 ab Bild 486 |
 
 ## 7. Wie sicher die Lesung ist
 

@@ -250,9 +250,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-5.1 | jeanne Margueritte condi | Kind | Janicou (Caussade); unehelich, die Eltern sind verlobt |  |
-| C1738-5.2 | Arnaud condi | Vater | brassier (Tagelöhner); Janicou (Caussade) |  |
-| C1738-5.3 | françoise bouniol | Mutter | Janicou (Caussade) |  |
+| C1738-5.1 | jeanne Margueritte condi | Kind | Janicou (Caussade); unehelich, die Eltern sind verlobt | Jeanne-Marguerite Condi (Kind) |
+| C1738-5.2 | Arnaud condi | Vater | brassier (Tagelöhner); Janicou (Caussade) | Arnaud Condi, Tagelöhner |
+| C1738-5.3 | françoise bouniol | Mutter | Janicou (Caussade) | Françoise Bouniol, verh. Condi |
 | C1738-5.4 | guillaume berbié | Pate | tisserand (Weber); kann nicht unterschreiben |  |
 | C1738-5.5 | jeanne verlhac | Patin | kann nicht unterschreiben |  |
 
@@ -553,12 +553,12 @@ pour ne sçavoir.   Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-15.1 | Salvi vayssiere | Bräutigam | tonnelier (Küfer); Saint-Maffre |  |
+| C1738-15.1 | Salvi vayssiere | Bräutigam | tonnelier (Küfer); Saint-Maffre | Salvi Vayssière, Küfer |
 | C1738-15.2 | Antoine vayssieres | Vater des Bräutigams | Saint-Maffre |  |
 | C1738-15.3 | catherine veyriou | Mutter des Bräutigams | Saint-Maffre |  |
-| C1738-15.4 | toinette Lasserre | Braut | Caussade |  |
-| C1738-15.5 | jean Lasserre | Vater der Braut | boulanger (Bäcker); Caussade |  |
-| C1738-15.6 | margueritte berbié | Mutter der Braut | Caussade |  |
+| C1738-15.4 | toinette Lasserre | Braut | Caussade | Antoinette Lasserre, verh. Vayssière |
+| C1738-15.5 | jean Lasserre | Vater der Braut | boulanger (Bäcker); Caussade | Jean Lasserre, Bäcker |
+| C1738-15.6 | margueritte berbié | Mutter der Braut | Caussade | Marguerite Berbié, verh. Lasserre |
 | C1738-15.7 | jean Lasserre | Zeuge/Zeugin | boulanger (Bäcker); kann nicht unterschreiben |  |
 | C1738-15.8 | josep Lasserre | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738-15.9 | jean teissedou | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben |  |
@@ -852,8 +852,8 @@ n'a sçeu signer   Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-25.1 | jeanne pradines | Kind | Caussade |  |
-| C1738-25.2 | jean pradines | Vater | tailleur d'habits (Schneider); Caussade |  |
-| C1738-25.3 | elizabeth gourgés | Mutter | Caussade |  |
+| C1738-25.2 | jean pradines | Vater | tailleur d'habits (Schneider); Caussade | Jean Pradines, Schneider |
+| C1738-25.3 | elizabeth gourgés | Mutter | Caussade | Elisabeth Gourgés, verh. Pradines |
 | C1738-25.4 | joseph pradines | Pate | ob der Pate schreiben konnte, sagt der Text nicht |  |
 | C1738-25.5 | jeanne souliniac | Patin | kann nicht unterschreiben |  |
 
@@ -1604,9 +1604,9 @@ signés pour ne sçavoir.   Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-51.1 | Jean Joseph Marciel | Kind | Les Granges (Caussade) |  |
-| C1738-51.2 | d'Antoine Marciel | Vater | brassier (Tagelöhner); Les Granges (Caussade) |  |
-| C1738-51.3 | susanne vidal | Mutter | Les Granges (Caussade) |  |
+| C1738-51.1 | Jean Joseph Marciel | Kind | Les Granges (Caussade) | Jean-Joseph Marciel (Kind) |
+| C1738-51.2 | d'Antoine Marciel | Vater | brassier (Tagelöhner); Les Granges (Caussade) | Antoine Marciel, Tagelöhner |
+| C1738-51.3 | susanne vidal | Mutter | Les Granges (Caussade) | Suzanne Vidal, verh. Marciel |
 | C1738-51.4 | jean marciel | Pate | Saint-Vincent; kann nicht unterschreiben |  |
 | C1738-51.5 | marie veyrés | Patin | Castaude; kann nicht unterschreiben |  |
 
@@ -2202,7 +2202,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-72.1 | Marie jeanne calvet | Kind | Caussade |  |
+| C1738-72.1 | Marie jeanne calvet | Kind | Caussade | Marie-Jeanne Calvet (Kind) |
 | C1738-72.2 | pierre calvet | Vater | bourgeois (Bürger); Sieur; Caussade | Pierre Calvet, Bürger |
 | C1738-72.3 | Anne boudet | Mutter | Demoiselle; Caussade | Anne Boudet, verh. Calvet |
 | C1738-72.4 | jean massip | Pate | voiturier (Fuhrmann); kann nicht unterschreiben |  |
@@ -2519,8 +2519,8 @@ Lacroix vic   Katherina cariol   Saleles
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-83.1 | Catherine tierdebart | Kind | Caussade |  |
-| C1738-83.2 | pierre tierdebart | Vater | masselier (Fleischer); Caussade |  |
-| C1738-83.3 | jeanne Lapise | Mutter | Caussade |  |
+| C1738-83.2 | pierre tierdebart | Vater | masselier (Fleischer); Caussade | Pierre Tierdebart, Fleischer |
+| C1738-83.3 | jeanne Lapise | Mutter | Caussade | Jeanne Lapise, verh. Tierdebart |
 | C1738-83.4 | françois saleles | Pate | marchand tanneur (Gerber und Händler); Sieur; unterschreibt |  |
 | C1738-83.5 | catherine cariol | Patin | Demoiselle; unterschreibt |  |
 
@@ -2573,7 +2573,7 @@ ne varietur   Liausu commissaire
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-85.1 | Marie Anne sabatié | verstorben | Caussade; 3.5 Jahre alt |  |
-| C1738-85.2 | piere sabatié | Vater | forgeron (Schmied); Caussade |  |
+| C1738-85.2 | piere sabatié | Vater | forgeron (Schmied); Caussade | Pierre Sabatié, Schmied |
 | C1738-85.3 | perrete miquel | Mutter | Caussade |  |
 | C1738-85.4 | piere sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
 | C1738-85.5 | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
@@ -4455,7 +4455,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-151.1 | maitre claude moret avocat | verstorben | avocat (Advokat); Caussade; 67 Jahre alt |  |
-| C1738-151.2 | pierre fonlongue | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1738-151.2 | pierre fonlongue | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Pierre Fonlongue, Schuhmacher |
 | C1738-151.3 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 
 

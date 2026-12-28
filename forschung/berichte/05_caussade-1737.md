@@ -72,7 +72,7 @@ Die Zahlen gelten für 196 Tage mit 56 Taufen, 21 Begräbnissen und 14 Hochzeite
 
 **Heiraten am Dienstag.** Zwölf der 14 Hochzeiten fallen auf einen Dienstag, vier davon auf den Faschingsdienstag, den 5. März. Bis zum 17. Juli enthält kein Eintrag Auflagen wie bei Laurens und Marie 1729. Am 28. Juli folgen zwei Hochzeiten mit öffentlichem Schwur ([Bericht 08](08_caussade-juli-august-1737.md)).
 
-**Paare ohne kirchliche Trauung.** Drei Elternpaare heißen „fiancés“ statt „mariés“ (C1737a-11, 70 und 71); die Väter sind Bäcker, Tagelöhner und Weber. Vermutlich gab es nur einen Vertrag. Der Sohn der „demoiselle“ Louise Segui wird ohne Vater eingetragen (C1737a-46).
+**Paare ohne kirchliche Trauung.** Drei Elternpaare heißen „fiancés“ statt „mariés“ (C1737a-11, 70 und 71); die Väter sind Bäcker, Tagelöhner und Weber. Vermutlich gab es nur einen Vertrag. Das Paar aus Nr. 71, Gouzes und Roujol, heiratete 1739 doch noch kirchlich und musste dabei schwören ([Bericht 10, Abschnitt 3](10_caussade-1738-1740.md)). Der Sohn der „demoiselle“ Louise Segui wird ohne Vater eingetragen (C1737a-46).
 
 **Zuzug.** Ein Kaufmann kommt aus der Dauphiné, eine Schuhmacherfamilie seit fünf Monaten aus Albi.
 

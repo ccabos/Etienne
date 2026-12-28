@@ -237,7 +237,7 @@ Lacroix vic.   piere pradine   jaques viguié
 
 **Übersetzung**
 
-> Am 2. Oktober 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Jean Treillou, Sohn des Jean Treillou und der Marie Catusse, Eheleute Eheleute in der Pfarrei Cayriech, und der Pétronille Valès, Tochter des verstorbenen Isaac Valès und der Marguerite Pradines, wohnhaft in hiesiger Pfarrei, in Gegenwart des Pierre Pradines (Schuhmacher), des Jacques Viguié (Sergeweber), des Jean Dejean und des Jean Pradines (Schneider). Der Pfarrer von Cayriech hat schriftlich zugestimmt. Pierre Pradines und Jacques Viguié haben mit mir unterschrieben, Jean Dejean und Jean Pradines nicht, weil sie es nicht können. Lacroix, Vikar.
+> Am 2. Oktober 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Jean Treillou, Sohn des Jean Treillou und der Marie Catusse, Eheleute in der Pfarrei Cayriech, und der Pétronille Valès, Tochter des verstorbenen Isaac Valès und der Marguerite Pradines, wohnhaft in hiesiger Pfarrei, in Gegenwart des Pierre Pradines (Schuhmacher), des Jacques Viguié (Sergeweber), des Jean Dejean und des Jean Pradines (Schneider). Der Pfarrer von Cayriech hat schriftlich zugestimmt. Pierre Pradines und Jacques Viguié haben mit mir unterschrieben, Jean Dejean und Jean Pradines nicht, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
@@ -463,8 +463,8 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738b-15.1 | jeanne pau | verstorben | Caussade; 40 Jahre alt |  |
-| C1738b-15.2 | jean gray | Ehemann | tisserand (Weber); Caussade |  |
+| C1738b-15.1 | jeanne pau | verstorben | Caussade; 40 Jahre alt | Jeanne Pau, verh. Gray |
+| C1738b-15.2 | jean gray | Ehemann | tisserand (Weber); Caussade | Jean Gray, Weber |
 | C1738b-15.3 | jean gray | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738b-15.4 | jean fournié | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
@@ -499,7 +499,7 @@ Lacroix vic.   Sicard
 | C1738b-16.3 | helene bassac | Mutter | Caussade |  |
 | C1738b-16.4 | jacques roumegous | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben | Jacques Roumégous, Schuhmachermeister |
 | C1738b-16.5 | margueritte bassac | Patin |  |  |
-| C1738b-16.6 | margueritte berbié | Vertreterin der Patin | kann nicht unterschreiben |  |
+| C1738b-16.6 | margueritte berbié | Vertreterin der Patin | kann nicht unterschreiben | Marguerite Berbié, verh. Lasserre |
 
 
 ## C1738b-17 · Begräbnis · Françoise Grieumard
@@ -585,12 +585,12 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738b-19.1 | jean poujard | Bräutigam | serrurier (Schlosser); Caussade |  |
+| C1738b-19.1 | jean poujard | Bräutigam | serrurier (Schlosser); Caussade | Jean Poujard, Schlosser |
 | C1738b-19.2 | jean poujard | Vater des Bräutigams | Molières |  |
 | C1738b-19.3 | jeanne borderies | Mutter des Bräutigams | Molières |  |
-| C1738b-19.4 | jeanne Miquel | Braut | Caussade |  |
-| C1738b-19.5 | jacques miquel | Vater der Braut | Caussade |  |
-| C1738b-19.6 | marie geremie | Mutter der Braut | Caussade |  |
+| C1738b-19.4 | jeanne Miquel | Braut | Caussade | Jeanne Miquel, verh. Poujard |
+| C1738b-19.5 | jacques miquel | Vater der Braut | Caussade | Jacques Miquel, Tagelöhner |
+| C1738b-19.6 | marie geremie | Mutter der Braut | Caussade | Marie Jérémie, verh. Miquel |
 | C1738b-19.7 | jacques miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738b-19.8 | pierre granes | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738b-19.9 | pierre miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -745,7 +745,7 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Am 11. November 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Pierre Rafi (Bäcker), Sohn des verstorbenen Antoine Rafi (Zimmermann) und der verstorbenen Jeanne Picontal, wohnhaft in hiesiger Stadt, und der Catherine Roques, Tochter des Jean Roques (Tagelöhner) und der Marguerite de Cubaynes, Eheleute Eheleute in der Pfarrei Montalzat, in Gegenwart des Jean Roques (Vater der Braut), des Louis Lacan (Schmied), des Barthélemy Mourgués (Maurer) und des Pierre Lavernhe (Hutmacher). Herr Lacassaigne, der frühere Prior von Montalzat, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Am 11. November 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Pierre Rafi (Bäcker), Sohn des verstorbenen Antoine Rafi (Zimmermann) und der verstorbenen Jeanne Picontal, wohnhaft in hiesiger Stadt, und der Catherine Roques, Tochter des Jean Roques (Tagelöhner) und der Marguerite de Cubaynes, Eheleute in der Pfarrei Montalzat, in Gegenwart des Jean Roques (Vater der Braut), des Louis Lacan (Schmied), des Barthélemy Mourgués (Maurer) und des Pierre Lavernhe (Hutmacher). Herr Lacassaigne, der frühere Prior von Montalzat, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 **Anmerkungen**
 
@@ -789,10 +789,10 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738b-25.1 | maffre prevot | Bräutigam | peigneur de laine (Wollkämmer); Caussade |  |
+| C1738b-25.1 | maffre prevot | Bräutigam | peigneur de laine (Wollkämmer); Caussade | Maffre Prévôt, Wollkämmer |
 | C1738b-25.2 | jean prevot | Vater des Bräutigams | Saint-Pierre |  |
 | C1738b-25.3 | jeanne venerailles | Mutter des Bräutigams | Saint-Pierre |  |
-| C1738b-25.4 | marie gardes | Braut | Caussade |  |
+| C1738b-25.4 | marie gardes | Braut | Caussade | Marie Gardes, verh. Prévôt |
 | C1738b-25.5 | pierre gardes | Vater der Braut | brassier (Tagelöhner); Caussade |  |
 | C1738b-25.6 | toinette vidal | Mutter der Braut | Caussade |  |
 | C1738b-25.7 | pierre Lavergnhe | Zeuge/Zeugin | chapelier (Hutmacher); kann nicht unterschreiben | Pierre Lavernhe, Hutmacher |
@@ -1173,7 +1173,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738b-38.1 | Marie charlote barthe | Kind | Caussade |  |
+| C1738b-38.1 | Marie charlote barthe | Kind | Caussade | Marie-Charlotte Barthe (Kind) |
 | C1738b-38.2 | jean barthe | Vater | laboureur (Bauer mit eigenem Gespann); Caussade | Jean Barthe, Bauer mit eigenem Gespann |
 | C1738b-38.3 | margueritte bec | Mutter | Caussade | Marguerite Bée, verh. Barthe |
 | C1738b-38.4 | pierre gardes | Pate | tailleur (Schneider); kann nicht unterschreiben |  |

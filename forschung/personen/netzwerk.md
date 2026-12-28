@@ -23,164 +23,176 @@ graph LR
   n12["Pierre-Paul Boudet"]
   n13["Pierre Cabos"]:::cabos
   n14["Jean Teulières [Caussade]"]
-  n15["Jeanne Delpech"]
-  n16["Pierre Soulié<br/><i>Kaufmann</i>"]
-  n17["Claire Bourrel"]
-  n18["Pierre Loubradou"]
-  n19["Jean Constans"]
-  n20["Pierre Cuquel"]
-  n21["Marguerite Périé"]
-  n22["Jean Périé"]
-  n23["Françoise Cabos"]:::cabos
-  n24["Jean Loubradou"]
-  n25["Pierre Anglas<br/><i>Arbeiter</i>"]
-  n26["Marie Cabos"]:::cabos
-  n27["Catherine Cabos"]:::cabos
-  n28["Thomas Loubradou"]
-  n29["Catherine Soulié"]
-  n30["Jean Teulières [Caussade]<br/><i>Großkaufmann</i>"]
-  n31["Laurens Teulières"]
-  n32["Lafond<br/><i>reformierter Pastor</i>"]
-  n33["Anne Cabos"]:::cabos
-  n34["Anne Loubradou"]
-  n35["Antoine Lacombe, königlicher Notar"]
-  n36["Antoinette Chastain (Kind)"]
-  n37["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
-  n38["älterer Bruder Cabos („effigié“)"]:::cabos
-  n39["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
-  n40["Decurton, Vikar"]
-  n41["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
-  n42["Etienne Cabos, Bauer"]:::cabos
-  n43["Etienne Prunes, Wundarzt"]
-  n44["Françoise Crantelle (Kind)"]
-  n45["Gisbert, Prior von Réalville"]
-  n46["Guillaume Barré, genannt Balso, Glöckner"]
-  n47["Hugues Bribes, Färber"]
-  n48["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n49["Jean Cabos, Pächter bei Bioule"]:::cabos
-  n50["Jean Cabos, Sergeweber"]:::cabos
-  n51["Jean Olieu, Halbpächter des Sieur Cabos"]
-  n52["Jean-Pierre Bosq, Begräbniszeuge"]
-  n53["Jean Teulières, Advokat"]
-  n54["Jeanne Cabos, verh. Teulières"]:::cabos
-  n55["Jeanne Fournier"]
-  n56["Jeanne Segond, verh. Cabos"]
-  n57["Jeanne Sudré, verh. Cabos"]
-  n58["Joseph Cabos, Gerichtsdiener"]:::cabos
-  n59["Joseph Laëns, Wundarzt"]
-  n60["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n61["Marguerite Cabos, Tochter des Webers"]:::cabos
-  n62["Marguerite Cabos, verh. Marciel"]:::cabos
-  n63["Marguerite Cabos, Patin 1737"]:::cabos
-  n64["Marianne Larrieu, verh. Cabos"]
-  n65["Marie Cabos, verh. Bribes"]:::cabos
-  n66["Marie Rey"]
-  n67["Pierre Alauzet, Notar"]
-  n68["Pierre Cabos [Caussade]"]:::cabos
-  n69["Pierre Cabos, Sohn des Webers"]:::cabos
-  n70["Pierre Cabos, Sohn des Pächters"]:::cabos
-  n71["Pierre Cabos, Schuhmacher"]:::cabos
-  n72["Pierre Cabos, Weber"]:::cabos
-  n73["Pierre Delpech in Caussade"]
-  n74["Pierre Delpech auf Grenada"]
-  n75["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
-  n76["Pierre Larrieu, Notar"]
-  n77["Pierre Teulières, Sohn des Advokaten"]
-  n78["Raymond Rochin, Vertreter des königlichen Prokurators"]
-  n79["M. oder A. Rey, unterschreibt 1771"]
-  n80["Thomas Dubroy, Küfer"]
-  n0 -.->|"Pate"| n70
-  n2 -.-|"Zeuge"| n70
-  n4 -.-|"Zeuge"| n69
-  n5 -.-|"Zeuge"| n69
-  n6 -.->|"Patin"| n41
-  n9 -.->|"Pate"| n61
-  n10 -.-|"Zeuge"| n58
-  n13 -.-|"Zeuge"| n61
-  n15 -.->|"Patin"| n68
-  n16 -.-|"Zeuge"| n60
-  n18 -.-|"Zeuge"| n50
-  n19 -.-|"Zeuge"| n50
-  n22 -->|"Vater"| n21
-  n22 ===|"verheiratet"| n23
-  n23 -->|"Mutter"| n21
-  n25 -->|"blutsverwandt im 3. Grad"| n26
-  n25 ===|"verheiratet"| n26
-  n28 -.->|"Pate"| n27
-  n29 -.->|"Patin"| n27
-  n30 -->|"leiblicher Vetter"| n48
-  n31 -->|"Vetter"| n48
-  n32 -.-|"Geistlicher"| n48
-  n34 -->|"Mutter"| n27
-  n35 -.-|"Notar"| n48
-  n35 -->|"Vater"| n75
-  n37 -->|"Bruder"| n41
-  n38 -->|"älterer Bruder"| n41
-  n39 -->|"wohl nahe Verwandte"| n33
-  n39 -->|"wohl Ehefrau"| n76
-  n40 -.-|"Geistlicher"| n50
-  n42 -.->|"Pate"| n8
-  n42 -.-|"Zeuge"| n11
-  n43 -.->|"Pate"| n41
-  n45 -.-|"Geistlicher"| n60
-  n46 -.-|"Zeuge"| n70
-  n47 -->|"Vater"| n7
-  n47 ===|"verheiratet"| n65
-  n48 ===|"verheiratet"| n55
-  n49 ===|"verheiratet"| n57
-  n49 -->|"Vater"| n70
-  n50 -.->|"Pate"| n24
-  n50 -.-|"Zeuge (Person unsicher)"| n25
-  n50 -->|"Vater"| n27
-  n50 ===|"verheiratet"| n34
-  n51 -.-|"Halbpächter (Person unsicher)"| n60
-  n52 -.-|"Zeuge"| n61
-  n53 -->|"Vater"| n14
-  n53 -->|"vielleicht Vater"| n30
-  n53 ===|"verheiratet"| n54
-  n53 -->|"Vater"| n77
-  n54 -->|"Mutter"| n14
-  n54 -->|"wohl Schwester"| n60
-  n54 -->|"Mutter"| n77
-  n56 -->|"Mutter"| n61
-  n56 -->|"Mutter"| n69
-  n57 -->|"Mutter"| n70
-  n59 -.-|"Zeuge"| n60
-  n60 -->|"Vater"| n33
-  n60 -->|"Vater"| n41
-  n60 -->|"Vater"| n48
-  n60 ===|"verheiratet"| n66
-  n60 -->|"Vater"| n68
-  n62 -->|"Ehefrau"| n1
-  n62 -->|"Schwester"| n49
-  n62 -.->|"Patin"| n70
-  n62 -->|"Tante"| n70
-  n63 -.->|"Patin"| n61
-  n64 -.->|"Patin"| n12
-  n64 -.->|"Patin"| n17
-  n64 -.->|"Patin"| n20
-  n65 -->|"Mutter"| n7
-  n66 -->|"Mutter"| n33
-  n66 -->|"Mutter"| n41
-  n66 -->|"Mutter"| n68
-  n67 -.-|"Zeuge"| n60
-  n71 -.-|"Zeuge"| n3
-  n71 -.->|"Pate in Vertretung"| n36
-  n71 -.-|"Zeuge"| n80
-  n72 -.-|"Zeuge"| n44
-  n72 ===|"verheiratet"| n56
-  n72 -->|"Vater"| n61
-  n72 -->|"Vater"| n69
-  n73 -.->|"Pate in Vertretung"| n68
-  n73 -.-|"vertritt bei der Taufe"| n74
-  n74 -.->|"Pate"| n68
-  n75 -->|"blutsverwandt im 3. zum 3. Grad"| n33
-  n75 ===|"verheiratet"| n33
-  n75 -->|"Vetter (Person unsicher)"| n48
-  n78 -.-|"Zeuge"| n60
-  n79 -->|"wohl Verwandte"| n33
-  n79 -.-|"dieselbe? eher nicht"| n66
-  n80 -.-|"Zeuge"| n58
+  n15["Pierre Soulinhac"]
+  n16["Jeanne Delpech"]
+  n17["Pierre Soulié<br/><i>Kaufmann</i>"]
+  n18["Claire Bourrel"]
+  n19["Pierre Loubradou"]
+  n20["Jean Constans"]
+  n21["Pierre Cuquel"]
+  n22["Marguerite Périé"]
+  n23["Jean Périé"]
+  n24["Françoise Cabos"]:::cabos
+  n25["Jean Loubradou"]
+  n26["Pierre Anglas<br/><i>Arbeiter</i>"]
+  n27["Marie Cabos"]:::cabos
+  n28["Catherine Cabos"]:::cabos
+  n29["Thomas Loubradou"]
+  n30["Catherine Soulié"]
+  n31["Jean Teulières [Caussade]<br/><i>Großkaufmann</i>"]
+  n32["Laurens Teulières"]
+  n33["Lafond<br/><i>reformierter Pastor</i>"]
+  n34["Anne Cabos"]:::cabos
+  n35["Anne Loubradou"]
+  n36["Antoine Lacombe, königlicher Notar"]
+  n37["Antoinette Chastain (Kind)"]
+  n38["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
+  n39["älterer Bruder Cabos („effigié“)"]:::cabos
+  n40["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
+  n41["Decurton, Vikar"]
+  n42["Elisabeth Pagès, Witwe Leris"]
+  n43["Etienne Cabos<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
+  n44["Etienne Cabos, Bauer"]:::cabos
+  n45["Etienne Prunes, Wundarzt"]
+  n46["Françoise Crantelle (Kind)"]
+  n47["Gisbert, Prior von Réalville"]
+  n48["Guillaume Barré, genannt Balso, Glöckner"]
+  n49["Hugues Bribes, Färber"]
+  n50["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n51["Jean Cabos, Pächter bei Bioule"]:::cabos
+  n52["Jean Cabos, Sergeweber"]:::cabos
+  n53["Jean Olieu, Halbpächter des Sieur Cabos"]
+  n54["Jean-Pierre Bosq, Begräbniszeuge"]
+  n55["Jean Teulières, Advokat"]
+  n56["Jean Veyrès, Schuhmacher"]
+  n57["Jeanne Cabos, verh. Teulières"]:::cabos
+  n58["Jeanne Fournier"]
+  n59["Jeanne Segond, verh. Cabos"]
+  n60["Jeanne Sudré, verh. Cabos"]
+  n61["Joseph Cabos, Gerichtsdiener"]:::cabos
+  n62["Joseph Laëns, Wundarzt"]
+  n63["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n64["Marguerite Cabos, Tochter des Webers"]:::cabos
+  n65["Marguerite Cabos, verh. Marciel"]:::cabos
+  n66["Marguerite Cabos, verh. Veyrès"]:::cabos
+  n67["Marianne Larrieu, verh. Cabos"]
+  n68["Marie Cabos, verh. Bribes"]:::cabos
+  n69["Marie Combes, verh. Cabos"]
+  n70["Marie Rey"]
+  n71["Pierre Alauzet, Notar"]
+  n72["Pierre Cabos [Caussade]"]:::cabos
+  n73["Pierre Cabos, Sohn des Webers"]:::cabos
+  n74["Pierre Cabos, Sohn des Pächters"]:::cabos
+  n75["Pierre Cabos, Schuhmacher"]:::cabos
+  n76["Pierre Cabos, Weber"]:::cabos
+  n77["Pierre Delpech in Caussade"]
+  n78["Pierre Delpech auf Grenada"]
+  n79["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
+  n80["Pierre Larrieu, Notar"]
+  n81["Pierre Teulières, Sohn des Advokaten"]
+  n82["Raymond Rochin, Vertreter des königlichen Prokurators"]
+  n83["M. oder A. Rey, unterschreibt 1771"]
+  n84["Thomas Dubroy, Küfer"]
+  n0 -.->|"Pate"| n74
+  n2 -.-|"Zeuge"| n74
+  n4 -.-|"Zeuge"| n73
+  n5 -.-|"Zeuge"| n73
+  n6 -.->|"Patin"| n43
+  n9 -.->|"Pate"| n64
+  n10 -.-|"Zeuge"| n61
+  n13 -.-|"Zeuge"| n64
+  n16 -.->|"Patin"| n72
+  n17 -.-|"Zeuge"| n63
+  n19 -.-|"Zeuge"| n52
+  n20 -.-|"Zeuge"| n52
+  n23 -->|"Vater"| n22
+  n23 ===|"verheiratet"| n24
+  n24 -->|"Mutter"| n22
+  n26 -->|"blutsverwandt im 3. Grad"| n27
+  n26 ===|"verheiratet"| n27
+  n29 -.->|"Pate"| n28
+  n30 -.->|"Patin"| n28
+  n31 -->|"leiblicher Vetter"| n50
+  n32 -->|"Vetter"| n50
+  n33 -.-|"Geistlicher"| n50
+  n35 -->|"Mutter"| n28
+  n36 -.-|"Notar"| n50
+  n36 -->|"Vater"| n79
+  n38 -->|"Bruder"| n43
+  n39 -->|"älterer Bruder"| n43
+  n40 -->|"wohl nahe Verwandte"| n34
+  n40 -->|"wohl Ehefrau"| n80
+  n41 -.-|"Geistlicher"| n52
+  n44 -.->|"Pate"| n8
+  n44 -.-|"Zeuge"| n11
+  n45 -.->|"Pate"| n43
+  n47 -.-|"Geistlicher"| n63
+  n48 -.-|"Zeuge"| n74
+  n49 -->|"Vater"| n7
+  n49 ===|"verheiratet"| n68
+  n50 ===|"verheiratet"| n58
+  n51 ===|"verheiratet"| n60
+  n51 -->|"Vater"| n74
+  n52 -.->|"Pate"| n25
+  n52 -.-|"Zeuge (Person unsicher)"| n26
+  n52 -->|"Vater"| n28
+  n52 ===|"verheiratet"| n35
+  n53 -.-|"Halbpächter (Person unsicher)"| n63
+  n54 -.-|"Zeuge"| n64
+  n55 -->|"Vater"| n14
+  n55 -->|"vielleicht Vater"| n31
+  n55 ===|"verheiratet"| n57
+  n55 -->|"Vater"| n81
+  n56 ===|"verheiratet"| n66
+  n57 -->|"Mutter"| n14
+  n57 -->|"wohl Schwester"| n63
+  n57 -->|"Mutter"| n81
+  n59 -->|"Mutter"| n64
+  n59 -->|"Mutter"| n73
+  n60 -->|"Mutter"| n74
+  n61 -->|"Vater"| n66
+  n61 ===|"verheiratet"| n69
+  n62 -.-|"Zeuge"| n63
+  n63 -->|"Vater"| n34
+  n63 -->|"Vater"| n43
+  n63 -->|"Vater"| n50
+  n63 ===|"verheiratet"| n70
+  n63 -->|"Vater"| n72
+  n65 -->|"Ehefrau"| n1
+  n65 -->|"Schwester"| n51
+  n65 -.->|"Patin"| n74
+  n65 -->|"Tante"| n74
+  n66 -.->|"Patin"| n64
+  n67 -.->|"Patin"| n12
+  n67 -.->|"Patin"| n18
+  n67 -.->|"Patin"| n21
+  n68 -->|"Mutter"| n7
+  n69 -->|"Mutter"| n66
+  n70 -->|"Mutter"| n34
+  n70 -->|"Mutter"| n43
+  n70 -->|"Mutter"| n72
+  n71 -.-|"Zeuge"| n63
+  n75 -.-|"Zeuge"| n3
+  n75 -.->|"Pate"| n15
+  n75 -.->|"Pate in Vertretung"| n37
+  n75 -.-|"Zeuge"| n56
+  n75 -.-|"Zeuge"| n84
+  n76 -.-|"Zeuge (Person unsicher)"| n42
+  n76 -.-|"Zeuge"| n46
+  n76 -.-|"Zeuge"| n56
+  n76 ===|"verheiratet"| n59
+  n76 -->|"Vater"| n64
+  n76 -->|"Vater"| n73
+  n77 -.->|"Pate in Vertretung"| n72
+  n77 -.-|"vertritt bei der Taufe"| n78
+  n78 -.->|"Pate"| n72
+  n79 -->|"blutsverwandt im 3. zum 3. Grad"| n34
+  n79 ===|"verheiratet"| n34
+  n79 -->|"Vetter (Person unsicher)"| n50
+  n82 -.-|"Zeuge"| n63
+  n83 -->|"wohl Verwandte"| n34
+  n83 -.-|"dieselbe? eher nicht"| n70
+  n84 -.-|"Zeuge"| n61
   classDef cabos fill:#7a1f1f,color:#fff,stroke:#4a0f0f
 ```
 
@@ -221,6 +233,7 @@ graph LR
 | Jean Teulières, Advokat | vielleicht Vater | Jean Teulières [Caussade] | C1737a-21 |
 | Jean Teulières, Advokat | verheiratet | Jeanne Cabos, verh. Teulières | C1737a-21, C1738-103, C1739-78 |
 | Jean Teulières, Advokat | Vater | Pierre Teulières, Sohn des Advokaten | C1737a-21, C1738-103 |
+| Jean Veyrès, Schuhmacher | verheiratet | Marguerite Cabos, verh. Veyrès | C1740-5 |
 | Jean-Pierre Bosq, Begräbniszeuge | Zeuge | Marguerite Cabos, Tochter des Webers | C1739-70 |
 | Jeanne Cabos, verh. Teulières | Mutter | Jean Teulières [Caussade] | C1739-78 |
 | Jeanne Cabos, verh. Teulières | wohl Schwester | Laurens Cabos | C1737a-21, C1739-78 |
@@ -229,6 +242,8 @@ graph LR
 | Jeanne Segond, verh. Cabos | Mutter | Marguerite Cabos, Tochter des Webers | C1737b-20, C1739-70 |
 | Jeanne Segond, verh. Cabos | Mutter | Pierre Cabos, Sohn des Webers | C1737-22 |
 | Jeanne Sudré, verh. Cabos | Mutter | Pierre Cabos, Sohn des Pächters | B1771-3, B1771-5 |
+| Joseph Cabos, Gerichtsdiener | Vater | Marguerite Cabos, verh. Veyrès | C1740-5 |
+| Joseph Cabos, Gerichtsdiener | verheiratet | Marie Combes, verh. Cabos | C1740-5 |
 | Joseph Lasserre | Pate | Marguerite Cabos, Tochter des Webers | C1737b-20 |
 | Joseph Laëns, Wundarzt | Zeuge | Laurens Cabos | R1729-1 |
 | Lafond | Geistlicher | Jean Cabos | S1760-2 |
@@ -240,15 +255,16 @@ graph LR
 | Laurens Teulières | Vetter | Jean Cabos | S1760-1 |
 | M. oder A. Rey, unterschreibt 1771 | wohl Verwandte | Anne Cabos | R1771-4 |
 | M. oder A. Rey, unterschreibt 1771 | dieselbe? eher nicht | Marie Rey | R1771-4 |
-| Marguerite Cabos, Patin 1737 | Patin | Marguerite Cabos, Tochter des Webers | C1737b-20 |
 | Marguerite Cabos, verh. Marciel | Schwester | Jean Cabos, Pächter bei Bioule | B1771-3 |
 | Marguerite Cabos, verh. Marciel | Ehefrau | Marciel | B1771-3 |
 | Marguerite Cabos, verh. Marciel | Patin | Pierre Cabos, Sohn des Pächters | B1771-3 |
 | Marguerite Cabos, verh. Marciel | Tante | Pierre Cabos, Sohn des Pächters | B1771-3 |
+| Marguerite Cabos, verh. Veyrès | Patin | Marguerite Cabos, Tochter des Webers | C1737b-20 |
 | Marianne Larrieu, verh. Cabos | Patin | Claire Bourrel | R1730-12 |
 | Marianne Larrieu, verh. Cabos | Patin | Pierre Cuquel | R1730-16 |
 | Marianne Larrieu, verh. Cabos | Patin | Pierre-Paul Boudet | C1739-51 |
 | Marie Cabos, verh. Bribes | Mutter | Jean Bribes | C1737a-35 |
+| Marie Combes, verh. Cabos | Mutter | Marguerite Cabos, verh. Veyrès | C1740-5 |
 | Marie Rey | Mutter | Anne Cabos | R1771-4 |
 | Marie Rey | Mutter | Etienne Cabos | C1737-6 |
 | Marie Rey | Mutter | Pierre Cabos [Caussade] | C1747-7 |
@@ -259,8 +275,12 @@ graph LR
 | Pierre Cabos | Zeuge | Pierre Cabos, Sohn des Webers | C1737-22 |
 | Pierre Cabos, Schuhmacher | Zeuge | Antoine Lugan | C1737-11 |
 | Pierre Cabos, Schuhmacher | Pate in Vertretung | Antoinette Chastain (Kind) | C1737b-54 |
+| Pierre Cabos, Schuhmacher | Zeuge | Jean Veyrès, Schuhmacher | C1740-5 |
+| Pierre Cabos, Schuhmacher | Pate | Pierre Soulinhac | C1740-2 |
 | Pierre Cabos, Schuhmacher | Zeuge | Thomas Dubroy, Küfer | C1737-12 |
+| Pierre Cabos, Weber | Zeuge (Person unsicher) | Elisabeth Pagès, Witwe Leris | C1739-143 |
 | Pierre Cabos, Weber | Zeuge | Françoise Crantelle (Kind) | C1738-49 |
+| Pierre Cabos, Weber | Zeuge | Jean Veyrès, Schuhmacher | C1740-5 |
 | Pierre Cabos, Weber | verheiratet | Jeanne Segond, verh. Cabos | C1737-22, C1737b-20, C1739-70 |
 | Pierre Cabos, Weber | Vater | Marguerite Cabos, Tochter des Webers | C1737b-20, C1739-70 |
 | Pierre Cabos, Weber | Vater | Pierre Cabos, Sohn des Webers | C1737-22 |
@@ -291,6 +311,7 @@ graph LR
 | Bosq | Cabos | Zeuge oder Amt | C1737-22, C1739-70 |
 | Bribes / Brives | Cabos | Ehe, Verwandtschaft | C1737a-35 |
 | Cabos | Chastain | Patenschaft | C1737b-54 |
+| Cabos | Combettes / Combes | Ehe, Verwandtschaft | C1740-5 |
 | Cabos | Constans | Zeuge oder Amt | R1730-13 |
 | Cabos | Crantelle / Crantele | Zeuge oder Amt | C1738-49 |
 | Cabos | Decurton | Zeuge oder Amt | R1730-13 |
@@ -302,13 +323,14 @@ graph LR
 | Cabos | Lacombe | Ehe, Verwandtschaft, Zeuge oder Amt | R1771-4, S1760-1 |
 | Cabos | Lafon / Lafond / Lafont | Zeuge oder Amt | S1760-2 |
 | Cabos | Larrieu | Verwandtschaft | R1771-4 |
-| Cabos | Lasserre / Laserre | Patenschaft | C1737b-20 |
+| Cabos | Laserre / Lasserre | Patenschaft | C1737b-20 |
 | Cabos | Laëns | Zeuge oder Amt | R1729-1 |
 | Cabos | Loubradou | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | R1730-13, R1730-22, R1730-54 |
 | Cabos | Lugan | Zeuge oder Amt | C1737-11 |
 | Cabos | Marciel | Verwandtschaft | B1771-3 |
 | Cabos | Massip | Patenschaft | C1737b-11 |
 | Cabos | Olieu / Oulieu | Arbeit | MS1732-21 |
+| Cabos | Pagès / Pagés | Zeuge oder Amt | C1739-143 |
 | Cabos | Perry / Périé / Periés / Perri | Ehe, Verwandtschaft | R1730-20 |
 | Cabos | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | B1771-5 |
 | Cabos | Prunes / Prunet | Patenschaft | C1737-6 |
@@ -318,9 +340,11 @@ graph LR
 | Cabos | Saint-Geniès / Saint-Géniès | Patenschaft | C1737-6 |
 | Cabos | Segond | Ehe, Verwandtschaft | C1737-22, C1737b-20, C1739-70 |
 | Cabos | Sirech | Zeuge oder Amt | C1738-4 |
+| Cabos | Soulinhac | Patenschaft | C1740-2 |
 | Cabos | Soulié | Patenschaft, Zeuge oder Amt | R1729-1, R1730-54 |
 | Cabos | Sudre / Sudré | Ehe, Verwandtschaft | B1771-3, B1771-5 |
 | Cabos | Teulières | Ehe, Verwandtschaft | C1737a-21, C1738-103, C1739-78, S1760-1 |
+| Cabos | Veyrès / Vayrès | Ehe, Zeuge oder Amt | C1740-5 |
 | Abert | Prunes / Prunet | Ehe, Verwandtschaft | C1738-26 |
 | Aboulenq | Delmas | Patenschaft | C1737b-13 |
 | Abrie | Bories | Ehe, Verwandtschaft | C1738-22 |
@@ -355,8 +379,10 @@ graph LR
 | Alba | Pan | Patenschaft | MS1787-10 |
 | Alba | Secoundat | Zeuge oder Amt | R1731-11 |
 | Alba | Soulié | Ehe, Zeuge oder Amt | R1731-11 |
+| Albert | Denayrou | Ehe, Zeuge oder Amt | C1739-156 |
 | Aldoua | Perry / Périé / Periés / Perri | Zeuge oder Amt | C1737-8 |
-| Aldouart | Parre | Ehe, Zeuge oder Amt | C1738-48 |
+| Aldouart / Aldouard | Crays | Ehe, Verwandtschaft | C1739-168 |
+| Aldouart / Aldouard | Parre | Ehe, Zeuge oder Amt | C1738-48 |
 | Alguié | Loniou / Lonjou | Verwandtschaft | C1797-6 |
 | Aliès | Fournier / Fournié | Ehe, Verwandtschaft | C1737a-49 |
 | Aliès | Lhospital / Lhôpital | Patenschaft | MS1732-19 |
@@ -368,10 +394,11 @@ graph LR
 | Andrieu | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Patenschaft | LC1730-25 |
 | Andrieu | Boissy | Ehe, Verwandtschaft, Patenschaft | R1729b-11 |
 | Andrieu | Bosq | Zeuge oder Amt | C1737a-82 |
+| Andrieu | Boyé | Patenschaft | C1739-158 |
 | Andrieu | Conte / Conté | Ehe, Verwandtschaft | C1737a-38 |
 | Andrieu | Couderc | Ehe, Verwandtschaft, Patenschaft | R1731-27 |
 | Andrieu | Coutarel | Ehe, Verwandtschaft | C1737b-3 |
-| Andrieu | Daynés / Dainés / Dagnés | Ehe, Verwandtschaft | C1737a-82, C1738-56 |
+| Andrieu | Daynés / Dagnès / Dagnés / Dainés | Ehe, Verwandtschaft | C1737a-82, C1738-56 |
 | Andrieu | Delbreil / Delbrel | Ehe, Verwandtschaft | C1737a-82 |
 | Andrieu | Delpech | Patenschaft | C1738-96 |
 | Andrieu | Dumas | Zeuge oder Amt | LC1730-21 |
@@ -387,7 +414,8 @@ graph LR
 | Andrieu | Parre | Zeuge oder Amt | C1738-48 |
 | Andrieu | Poulard | Ehe, Verwandtschaft, Patenschaft | C1737b-42, C1737b-47 |
 | Andrieu | Ratié | Patenschaft | C1738-56 |
-| Andrieu | Reillé | Patenschaft | C1738-19 |
+| Andrieu | Reillé | Patenschaft | C1738-19, C1739-184 |
+| Andrieu | Sanson | Patenschaft | C1739-158 |
 | Andrieu | Serni / Sarni | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | LC1730-15 |
 | Andrieu | Souillé | Zeuge oder Amt | C1737a-82 |
 | Andrieu | Soulié | Ehe | R1731-11 |
@@ -400,7 +428,7 @@ graph LR
 | Anduran / Duran / Durand | Griumard | Ehe, Verwandtschaft, Patenschaft | MS1737-21, MS1737-24, MS1755-9 |
 | Anduran / Duran / Durand | Lacan / Lacam | Patenschaft | C1739-16 |
 | Anduran / Duran / Durand | Prunières | Zeuge oder Amt | C1737b-6 |
-| Anduran / Duran / Durand | Rousset / Rouzet / de Rouzet / Roux | Ehe, Verwandtschaft | C1738-14, C1738b-23 |
+| Anduran / Duran / Durand | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe, Verwandtschaft | C1738-14, C1738b-23 |
 | Anduran / Duran / Durand | Secue / Sicue | Ehe, Verwandtschaft | C1739-41 |
 | Ange | Bosq | Zeuge oder Amt | C1739-120 |
 | Ange | Teulières | Ehe, Verwandtschaft | C1739-120 |
@@ -414,23 +442,25 @@ graph LR
 | Archetes | Gerlié | Ehe, Verwandtschaft | C1737b-1, C1737b-63, C1739-116 |
 | Archetes | Rival | Ehe, Verwandtschaft | C1737a-59 |
 | Archetes | Roujol | Ehe, Verwandtschaft | C1739-101 |
+| Archetes | Veyrès / Vayrès | Ehe, Verwandtschaft | C1739-167 |
 | Arduin | Massieye | Ehe, Verwandtschaft | C1737a-81 |
 | Armus | Desclauds / Desclaux | Ehe, Verwandtschaft | C1738-62 |
-| Armus | Soulinhac | Ehe, Verwandtschaft | C1738-62, C1738b-43, C1738b-44 |
+| Armus | Soulinhac | Ehe, Verwandtschaft, Patenschaft | C1738-62, C1738b-43, C1738b-44, C1740-2 |
 | Arnal | Berbié | Patenschaft | C1738-52 |
 | Arnal | David | Zeuge oder Amt | C1739-65 |
 | Arnal | Donadieu / Donnedieu | Ehe, Verwandtschaft | C1738-52, C1739-65 |
+| Arnal | Masuc | Ehe, Verwandtschaft, Patenschaft | C1739-169 |
 | Arnal | Miramon / Miramond | Zeuge oder Amt | C1739-65 |
 | Arnal | Vidal / Vidalet | Patenschaft | C1738-52 |
 | Arnal | de Lolmié du Colombier | Patenschaft | C1738-52 |
 | Arnal | de Turenne | Patenschaft | C1738-52 |
-| Artus | Touzéry | Patenschaft | MS1731-7 |
+| Artus | Touzéry / Tousseri | Patenschaft | MS1731-7 |
 | Attié | Cauly | Zeuge oder Amt | MS1737-3 |
 | Audouy / Audoui | Bernadou | Ehe, Verwandtschaft | C1737-7, C1739-38 |
 | Audouy / Audoui | Delteil | Zeuge oder Amt | C1738-146 |
 | Audouy / Audoui | Grieumard | Patenschaft | C1737a-1 |
 | Audouy / Audoui | Lugan | Patenschaft | C1738-1 |
-| Audouy / Audoui | Vaysset / Vaysse | Ehe, Verwandtschaft | C1738-1 |
+| Audouy / Audoui | Vaysset / Vaysse | Ehe, Verwandtschaft | C1738-1, C1739-194 |
 | Audouy / Audoui | Vayssié | Ehe, Verwandtschaft | C1738-146 |
 | Augé | Boissy | Ehe, Verwandtschaft | R1731-8 |
 | Aurel | Brandoui | Patenschaft | C1737a-57 |
@@ -440,6 +470,7 @@ graph LR
 | Aurel | Massip | Patenschaft | C1737a-56 |
 | Aurel | Sol / de Sol | Ehe, Verwandtschaft, Patenschaft | C1737a-56, C1737a-57, C1737b-55, C1739-4 |
 | Aurel | Soulinhac | Zeuge oder Amt | C1738-62 |
+| Aurel | Veyrès / Vayrès | Zeuge oder Amt | C1740-5 |
 | Auteserre | Combarieu / Combarrieu | Patenschaft | C1737a-65 |
 | Auteserre | Delteil | Zeuge oder Amt | C1738-71 |
 | Auteserre | Dumas | Ehe, Verwandtschaft, Patenschaft | C1737a-65, C1738-71, C1739-56 |
@@ -447,32 +478,35 @@ graph LR
 | Auteserre | Hermein / Hermène / Ermein | Patenschaft | C1737a-65 |
 | Autine | Maynard / Meynard | Patenschaft | MS1731-14 |
 | Aybrède / Hebray | Soulié | Patenschaft | R1731-7 |
-| Aymard | Massip | Ehe, Verwandtschaft | C1737-1, C1738-6 |
+| Aymard | Massip | Ehe, Verwandtschaft | C1737-1, C1738-6, C1740-7 |
 | Bac | Ruamps / Ruans | Zeuge oder Amt | MS1737-17 |
 | Bacala | Longairou / Longayrou | Zeuge oder Amt | C1739-71 |
 | Badel | Descousis | Arbeit | MS1787-9 |
 | Baduel | Longairou / Longayrou | Ehe, Verwandtschaft, Patenschaft | C1738-35, C1738b-46 |
-| Bajol | Combettes | Ehe, Verwandtschaft | MS1787-14, MS1787-39 |
+| Bajol | Combettes / Combes | Ehe, Verwandtschaft | MS1787-14, MS1787-39 |
 | Bajol | Courtés / Courdesse | Zeuge oder Amt | C1737a-53 |
 | Bajol | Lacombe | Ehe, Verwandtschaft | C1737a-53 |
 | Balaxin | Per | Ehe, Verwandtschaft, Patenschaft | MS1787-5 |
 | Baldiguié | Longairou / Longayrou | Patenschaft | C1737a-28 |
 | Balive | Perry / Périé / Periés / Perri | Zeuge oder Amt | C1737a-32 |
-| Balés / Baleye | Combettes | Patenschaft | MS1735-15 |
+| Balés / Baleye | Combettes / Combes | Patenschaft | MS1735-15 |
 | Balés / Baleye | Delmas | Ehe, Verwandtschaft | C1737b-13 |
 | Balés / Baleye | Pradines | Ehe | C1737b-4 |
-| Barbe | Combettes | Patenschaft | MS1732-6 |
+| Barbe | Combettes / Combes | Patenschaft | MS1732-6 |
+| Bardou | Marciel | Zeuge oder Amt | C1740-16 |
 | Baron | Lacoste / Lacau | Patenschaft | C1737-13 |
 | Barreau / Barrau | Borrel | Patenschaft | MS1787-33 |
+| Barreau / Barrau | Delteil | Zeuge oder Amt | C1740-11 |
 | Barreau / Barrau | Laveyrie | Patenschaft | C1737b-45 |
-| Barreau / Barrau | Vidal / Vidalet | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-17, C1738-107 |
+| Barreau / Barrau | Vidal / Vidalet | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-17, C1738-107, C1740-11 |
 | Barrières | Bories | Ehe, Verwandtschaft | U1730-6 |
 | Barrières | Martin | Ehe, Verwandtschaft | C1737a-18 |
 | Bartas | Fontalba / Fontalbe | Ehe, Verwandtschaft | C1737b-10 |
-| Barthe / Barthes / Barré / Barte / Barrés | Bec | Ehe, Verwandtschaft | C1738b-38, MS1732-20, MS1732-7, MS1735-20, MS1735-23 |
+| Barthe / Barthes / Barré / Barte / Barrés | Bec | Ehe, Verwandtschaft | C1738b-38, C1739-190, MS1732-20, MS1732-7, MS1735-20, MS1735-23 |
 | Barthe / Barthes / Barré / Barte / Barrés | Bee / Bée | Ehe | C1738-30 |
 | Barthe / Barthes / Barré / Barte / Barrés | Benech | Zeuge oder Amt | C1738-29 |
 | Barthe / Barthes / Barré / Barte / Barrés | Cavalié | Ehe, Verwandtschaft | C1737-12 |
+| Barthe / Barthes / Barré / Barte / Barrés | Condi / Coudi | Patenschaft | C1739-144 |
 | Barthe / Barthes / Barré / Barte / Barrés | Dubroy | Ehe | C1737-12 |
 | Barthe / Barthes / Barré / Barte / Barrés | Dumas | Zeuge oder Amt | C1738-30 |
 | Barthe / Barthes / Barré / Barte / Barrés | Fachélange | Zeuge oder Amt | B1771-4 |
@@ -515,21 +549,23 @@ graph LR
 | Bec | Berbié | Patenschaft | MS1732-20 |
 | Bec | Besio | Patenschaft | MS1732-17 |
 | Bec | Carbonnel / Carbonel | Ehe, Verwandtschaft | MS1731-21, MS1732-9, MS1735-24, MS1737-11 |
-| Bec | Combettes | Patenschaft, Zeuge oder Amt | MS1732-20, MS1732-7 |
+| Bec | Combettes / Combes | Patenschaft, Zeuge oder Amt | MS1732-20, MS1732-7 |
 | Bec | Descousis | Zeuge oder Amt | MS1787-9 |
 | Bec | Gouzes / Gouses | Ehe, Verwandtschaft, Patenschaft | C1737a-71, C1737a-72 |
-| Bec | Pagès / Pagés | Ehe, Verwandtschaft | C1737a-72, C1738b-35 |
+| Bec | Pagès / Pagés | Ehe, Verwandtschaft | C1737a-72, C1738b-35, C1740-9 |
 | Bec | Soulié | Verwandtschaft, Patenschaft | MS1732-7, MS1735-20, MS1735-23 |
 | Bec | Treilles / Treilhes / Treille | Ehe, Verwandtschaft | MS1735-10, MS1737-9 |
 | Bedenes | Bernadou | Ehe, Verwandtschaft | C1739-135 |
 | Bedenes | Bonet / Bonnet | Patenschaft | C1739-135 |
 | Bedenes | Born | Patenschaft | C1739-135 |
-| Bedenes | Bosq | Zeuge oder Amt | C1738-136 |
+| Bedenes | Bosq | Zeuge oder Amt | C1738-136, C1739-191 |
+| Bedenes | Cayrou | Zeuge oder Amt | C1739-191 |
 | Bedenes | Delpech | Patenschaft | C1739-110 |
-| Bedenes | Delteil | Zeuge oder Amt | C1738-136 |
+| Bedenes | Delteil | Zeuge oder Amt | C1738-136, C1739-191 |
 | Bedenes | Grieumard | Patenschaft | C1737a-66 |
-| Bedenes | Massip | Ehe, Verwandtschaft | C1737a-66, C1738-136 |
+| Bedenes | Massip | Ehe, Verwandtschaft | C1737a-66, C1738-136, C1739-191 |
 | Bedenes | Ouvrié | Patenschaft | C1737a-66 |
+| Bedenes | Pagès / Pagés | Patenschaft | C1740-9 |
 | Bedenes | Rafi | Patenschaft | C1739-90 |
 | Bedé | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Patenschaft | R1730-52 |
 | Bedé | Bouys / Bouyé | Ehe, Verwandtschaft, Patenschaft | LC1730-2 |
@@ -543,25 +579,28 @@ graph LR
 | Bedé | Delmas | Zeuge oder Amt | LC1730-6, LC1730-9 |
 | Bedé | Fau / Faux | Zeuge oder Amt | LC1730-12 |
 | Bedé | Grimal | Zeuge oder Amt | C1737a-8 |
-| Bedé | Lasserre / Laserre | Zeuge oder Amt | C1737a-8 |
+| Bedé | Laserre / Lasserre | Zeuge oder Amt | C1737a-8 |
 | Bedé | Laval | Ehe, Verwandtschaft, Patenschaft | MS1737-12, MS1787-38 |
 | Bedé | Linon | Zeuge oder Amt | C1737a-36 |
 | Bedé | Martin | Zeuge oder Amt | C1737a-39 |
+| Bedé | Mercadier / Mercadié | Ehe, Verwandtschaft, Patenschaft | C1739-183 |
 | Bedé | Olieu / Oulieu | Patenschaft | MS1732-21 |
 | Bedé | Perbosc | Patenschaft | MS1787-4 |
 | Bedé | Raynal / Reynal | Patenschaft | C1739-94 |
 | Bedé | Relié | Zeuge oder Amt | C1737a-38, C1737a-8 |
-| Bedé | Rousset / Rouzet / de Rouzet / Roux | Patenschaft | MS1732-14 |
+| Bedé | Rousset / Rouzet / de Rouzet / Roux / Roudès | Patenschaft | MS1732-14 |
 | Bedé | Ruamps / Ruans | Ehe, Verwandtschaft, Patenschaft | C1739-92, MS1735-2, MS1737-17, U1730-3 |
 | Bedé | Sicard / de Sicard / Ricard | Zeuge oder Amt | MS1787-17 |
 | Bedé | Valade / Valada | Arbeit | MS1735-7 |
 | Bedé | Vayssière / Vaissière | Zeuge oder Amt | LC1730-2, LC1730-22, LC1730-6 |
+| Bedé | Vidal / Vidalet | Ehe, Verwandtschaft | C1739-168 |
 | Bee / Bée | Delher | Patenschaft | C1737b-27 |
 | Belcastel / de Belcastel | Feyt / de Feyt | Zeuge oder Amt | C1737a-31 |
 | Belcastel / de Belcastel | Latourille | Ehe, Verwandtschaft | C1737a-31 |
 | Belcastel / de Belcastel | Monteils | Patenschaft, Zeuge oder Amt | C1737a-31 |
 | Belcastel / de Belcastel | Pomiès / Pomiés | Patenschaft | C1737b-49 |
 | Belregard | Delpech | Patenschaft | C1738-96 |
+| Benech | Besombes / de Besombes | Zeuge oder Amt | C1739-155 |
 | Benech | Carbonnel / Carbonel | Verwandtschaft, Patenschaft | MS1787-7 |
 | Benech | Delpech | Patenschaft | MS1787-22 |
 | Benech | Dumas | Zeuge oder Amt | C1738-29 |
@@ -571,12 +610,13 @@ graph LR
 | Benech | Hermein / Hermène / Ermein | Patenschaft | C1737a-79, C1737a-83 |
 | Benech | Lacan / Lacam | Zeuge oder Amt | C1738-29 |
 | Benech | Lacoste / Lacau | Patenschaft | MS1787-2 |
-| Benech | Lafargue | Patenschaft | MS1787-2 |
+| Benech | Lafargue | Patenschaft | C1740-17, MS1787-2 |
 | Benech | Lagarde | Patenschaft | R1729b-15 |
-| Benech | Marnières | Ehe, Verwandtschaft | C1737a-79 |
+| Benech | Marnières | Ehe, Verwandtschaft | C1737a-79, C1740-17 |
 | Benech | Moles / Molès / Molas | Ehe, Verwandtschaft | C1739-76 |
 | Benech | Perbosc | Ehe, Verwandtschaft | MS1787-2, MS1787-24 |
 | Benech | Perry / Périé / Periés / Perri | Ehe | C1738-29 |
+| Benech | Rousset / Rouzet / de Rouzet / Roux / Roudès | Patenschaft | C1740-17 |
 | Benech | Salvi | Patenschaft | C1737a-11 |
 | Benech | Satus / Salus | Ehe, Verwandtschaft | C1737a-83 |
 | Benech | Teulières | Zeuge oder Amt | C1738-29 |
@@ -584,12 +624,15 @@ graph LR
 | Berbié | Bernadou | Patenschaft | C1737-7 |
 | Berbié | Besio | Zeuge oder Amt | MS1737-8 |
 | Berbié | Bories | Patenschaft | C1738-22 |
+| Berbié | Bourdet | Zeuge oder Amt | C1739-140 |
+| Berbié | Calvet | Zeuge oder Amt | C1739-164 |
+| Berbié | Carnéjac | Zeuge oder Amt | C1739-163 |
 | Berbié | Condi / Coudi | Patenschaft | C1738-5 |
 | Berbié | Crantelle / Crantele | Patenschaft | C1737a-6 |
 | Berbié | Delteil | Zeuge oder Amt | C1738-86, C1738-95 |
 | Berbié | Laffite / Lafite | Ehe, Zeuge oder Amt | MS1737-23 |
-| Berbié | Lasserre / Laserre | Ehe, Verwandtschaft | C1737b-14, C1738-15, C1738-86, C1738-95 |
-| Berbié | Mauruc / Maurue | Patenschaft | C1737b-14 |
+| Berbié | Laserre / Lasserre | Ehe, Verwandtschaft | C1737b-14, C1738-15, C1738-86, C1738-95, C1739-165 |
+| Berbié | Maurue / Mauruc | Patenschaft | C1737b-14 |
 | Berbié | Mercadier / Mercadié | Patenschaft | R1730-46 |
 | Berbié | Miramon / Miramond | Patenschaft | R1730-46 |
 | Berbié | Prevot / Prévôt / de Prévôt | Patenschaft | C1737b-14 |
@@ -598,13 +641,17 @@ graph LR
 | Berbié | Saby | Ehe, Verwandtschaft | R1730-46 |
 | Berbié | Sicard / de Sicard / Ricard | Patenschaft | C1738b-16 |
 | Berbié | Teulières | Patenschaft | MS1737-14 |
+| Berbié | Vayssière / Vaissière | Patenschaft | C1739-139 |
 | Berbié | Vidal / Vidalet | Ehe, Verwandtschaft | MS1737-23 |
+| Bergines | Carrat | Patenschaft | C1739-162 |
+| Bergines | Cros | Patenschaft | C1739-162 |
 | Bergines | Delpech | Ehe, Verwandtschaft | MS1732-1 |
 | Bergines | Martin | Patenschaft | C1737a-18 |
 | Bergines | Prunes / Prunet | Patenschaft | C1738b-37 |
 | Bergines | Soulinhac | Patenschaft | C1737a-10 |
 | Bergines | Terrieux / Terrieu | Patenschaft | C1737b-50 |
 | Bergines | Tissac | Ehe, Verwandtschaft | C1737a-10, C1738-124 |
+| Bergines | Verliach | Ehe, Verwandtschaft | C1739-162 |
 | Bergon | Cros | Ehe, Verwandtschaft | C1737b-60, C1738-13 |
 | Berlhac | Laffite / Lafite | Patenschaft | MS1735-16 |
 | Bernadou | Bories | Zeuge oder Amt | U1730-6 |
@@ -614,7 +661,7 @@ graph LR
 | Bernadou | Durieu | Patenschaft | C1737-7 |
 | Bernadou | Eché / Eches / Echés | Patenschaft | C1738-73 |
 | Bernadou | Fourès / Fourés / Faurès / Faurés / Fourtet | Zeuge oder Amt | U1730-5 |
-| Bernadou | Fraysse / Frayssé / de Fraysse | Zeuge oder Amt | U1730-4 |
+| Bernadou | Fraysse / Frayssé / de Fraysse / de Frayssé | Zeuge oder Amt | U1730-4 |
 | Bernadou | Grieumard | Ehe, Verwandtschaft | C1737a-1, C1738b-21, C1739-136 |
 | Bernadou | Guy | Ehe, Verwandtschaft | C1739-81 |
 | Bernadou | Hermein / Hermène / Ermein | Zeuge oder Amt | U1730-1 |
@@ -632,6 +679,7 @@ graph LR
 | Besio | Michel / Miquel | Patenschaft | MS1731-20 |
 | Besio | Ruamps / Ruans | Patenschaft | MS1737-8 |
 | Besio | Soulié | Ehe, Verwandtschaft, Patenschaft | MS1731-2, MS1731-20, MS1732-17, MS1737-8 |
+| Besombes / de Besombes | Delteil | Zeuge oder Amt | C1739-155 |
 | Besombes / de Besombes | Lacombe | Patenschaft | C1739-9 |
 | Besombes / de Besombes | Mieulet | Patenschaft | R1730-27 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Bosq | Zeuge oder Amt | C1738b-22, C1739-119 |
@@ -643,6 +691,7 @@ graph LR
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Gerlié | Patenschaft | C1737b-26 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Grimal | Ehe, Verwandtschaft | C1738-42 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Lacan / Lacam | Zeuge oder Amt | C1738-14 |
+| Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Linon | Patenschaft | C1739-147 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Maffré | Ehe | C1738b-22 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Massip | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | LC1730-25 |
 | Besse / Bessé / Bessede / Basse / Bés / Baysse / Bécays | Poujade | Patenschaft | C1739-85 |
@@ -677,15 +726,18 @@ graph LR
 | Bonet / Bonnet | Grieumard | Zeuge oder Amt | C1737b-38 |
 | Bonet / Bonnet | Lonjoun | Ehe, Zeuge oder Amt | C1737b-38, C1738-20 |
 | Bonet / Bonnet | Sirech | Zeuge oder Amt | C1738-33 |
+| Bonhomme | Cabrié / Cebrié | Zeuge oder Amt | C1740-19 |
 | Bonhomme | Perry / Périé / Periés / Perri | Patenschaft | C1737b-2 |
 | Bonhomme | Vignes | Ehe, Verwandtschaft, Patenschaft | C1737b-2 |
 | Bonnemort | Combarieu / Combarrieu | Patenschaft | C1737b-18 |
 | Bonneville | Soulinhac | Patenschaft | C1738b-43 |
 | Borderies | Poujard | Ehe, Verwandtschaft | C1738b-19 |
-| Borderies | Rousset / Rouzet / de Rouzet / Roux | Ehe, Verwandtschaft | MS1732-14 |
+| Borderies | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe, Verwandtschaft | MS1732-14 |
 | Bordes | Chanabé | Ehe, Verwandtschaft | MS1735-1 |
 | Bordes | Soulié | Patenschaft | MS1735-1 |
 | Bordes | Teulières | Patenschaft | MS1735-1 |
+| Bories | Cros | Ehe, Verwandtschaft | C1739-165 |
+| Bories | Laserre / Lasserre | Ehe, Zeuge oder Amt | C1739-165 |
 | Bories | Longueville | Patenschaft | MS1732-4 |
 | Bories | Miramon / Miramond | Ehe, Verwandtschaft, Patenschaft | MS1731-17 |
 | Bories | Rouller | Patenschaft | U1730-6 |
@@ -705,15 +757,19 @@ graph LR
 | Bosq | Bousquet | Zeuge oder Amt | C1738-110, C1739-122 |
 | Bosq | Bouys / Bouyé | Zeuge oder Amt | C1738-109 |
 | Bosq | Bouyssou / Bouissou | Zeuge oder Amt | C1739-22 |
+| Bosq | Calvet | Zeuge oder Amt | C1739-188 |
 | Bosq | Carnéjac | Zeuge oder Amt | C1738b-41 |
 | Bosq | Cassaignes | Ehe, Verwandtschaft | C1738-156 |
 | Bosq | Cavalié | Zeuge oder Amt | C1738-81 |
 | Bosq | Combarieu / Combarrieu | Zeuge oder Amt | C1737-18, C1739-131 |
+| Bosq | Condi / Coudi | Zeuge oder Amt | C1739-170 |
 | Bosq | Couderc | Zeuge oder Amt | C1738-153 |
 | Bosq | Courtés / Courdesse | Patenschaft | C1737b-59 |
+| Bosq | Crays | Zeuge oder Amt | C1739-168 |
 | Bosq | Cros | Zeuge oder Amt | C1738-13, C1738b-2, C1739-72 |
 | Bosq | Dararade | Zeuge oder Amt | C1738b-39 |
 | Bosq | David | Zeuge oder Amt | C1739-128 |
+| Bosq | Deilhes / Deilles / Deille | Zeuge oder Amt | C1740-3 |
 | Bosq | Delluc | Zeuge oder Amt | C1738-130 |
 | Bosq | Delpech | Zeuge oder Amt | C1738-69, C1738-74, C1739-27 |
 | Bosq | Delrieu | Zeuge oder Amt | C1738-54 |
@@ -721,7 +777,8 @@ graph LR
 | Bosq | Desprats | Zeuge oder Amt | C1738b-36 |
 | Bosq | Dumas | Zeuge oder Amt | C1737a-24 |
 | Bosq | Dutille / Dutil | Zeuge oder Amt | C1738-137 |
-| Bosq | Estaries | Patenschaft | C1737b-59 |
+| Bosq | Estaries / Estariès | Patenschaft | C1737b-59 |
+| Bosq | Feyt / de Feyt | Zeuge oder Amt | C1739-193 |
 | Bosq | Fourès / Fourés / Faurès / Faurés / Fourtet | Zeuge oder Amt | C1738b-13 |
 | Bosq | Gerlié | Zeuge oder Amt | C1737b-1, C1737b-63 |
 | Bosq | Gridon | Ehe, Verwandtschaft | C1738-37 |
@@ -740,7 +797,7 @@ graph LR
 | Bosq | Maniau | Zeuge oder Amt | C1738-27 |
 | Bosq | Massip | Zeuge oder Amt | C1738-101, C1739-35 |
 | Bosq | Maynard / Meynard | Zeuge oder Amt | C1739-26 |
-| Bosq | Michel / Miquel | Patenschaft, Zeuge oder Amt | C1738-156, C1738b-47 |
+| Bosq | Michel / Miquel | Patenschaft, Zeuge oder Amt | C1738-156, C1738b-47, C1739-141, C1740-1 |
 | Bosq | Moles / Molès / Molas | Zeuge oder Amt | C1738b-8 |
 | Bosq | Pagès / Pagés | Zeuge oder Amt | C1738b-35 |
 | Bosq | Palot / Patot | Zeuge oder Amt | C1738b-34 |
@@ -760,19 +817,24 @@ graph LR
 | Bosq | Rebellet / Rebellat | Ehe, Verwandtschaft | C1737b-59, C1738-114 |
 | Bosq | Rigal | Zeuge oder Amt | C1738-133, C1739-134 |
 | Bosq | Rigou | Zeuge oder Amt | C1738-100 |
+| Bosq | Roconière / Roconières | Zeuge oder Amt | C1739-181 |
 | Bosq | Roujol | Zeuge oder Amt | C1739-132 |
+| Bosq | Sales / Salès / Sabès | Zeuge oder Amt | C1740-13 |
 | Bosq | Salvi | Zeuge oder Amt | C1738-125 |
 | Bosq | Segui / Seguy | Zeuge oder Amt | C1739-69 |
 | Bosq | Sol / de Sol | Zeuge oder Amt | C1739-36 |
 | Bosq | Soulinhac | Zeuge oder Amt | C1739-21 |
+| Bosq | Soulié | Zeuge oder Amt | C1739-174 |
 | Bosq | Talart | Patenschaft | C1738-37 |
 | Bosq | Thuet | Zeuge oder Amt | C1738-118 |
 | Bosq | Théron | Zeuge oder Amt | C1738-111, C1738-123, C1738-131 |
-| Bosq | Veyrès / Vayrès | Zeuge oder Amt | C1739-133 |
+| Bosq | Treillou | Zeuge oder Amt | C1739-138 |
+| Bosq | Veyrès / Vayrès | Zeuge oder Amt | C1739-133, C1739-167 |
 | Bosq | Vialard / Vialars | Zeuge oder Amt | C1738-68 |
 | Bosq | Vidal / Vidalet | Zeuge oder Amt | C1738-150, C1738-154 |
+| Bosq | Viguier | Zeuge oder Amt | C1739-177 |
 | Boublé | Courtés / Courdesse | Ehe, Verwandtschaft | C1737a-32 |
-| Boudet / Boute | Calvet | Ehe, Verwandtschaft | C1737a-74, C1738-72 |
+| Boudet / Boute | Calvet | Ehe, Verwandtschaft | C1737a-74, C1738-72, C1739-164, C1739-188 |
 | Boudet / Boute | Delpech | Patenschaft | C1739-51 |
 | Boudet / Boute | Duc | Ehe, Verwandtschaft | C1739-51 |
 | Boudet / Boute | Larrieu | Patenschaft | C1739-51 |
@@ -780,18 +842,21 @@ graph LR
 | Boudou / Baudou | Delpech | Zeuge oder Amt | LC1730-20 |
 | Boudou / Baudou | Gaben | Ehe, Verwandtschaft | MS1787-32 |
 | Boudou / Baudou | Lengou | Patenschaft | R1731-24 |
-| Bouniol | Condi / Coudi | Ehe, Verwandtschaft | C1738-5 |
+| Bouniol | Condi / Coudi | Ehe, Verwandtschaft | C1738-5, C1739-170 |
+| Bourdet | Delteil | Zeuge oder Amt | C1739-140 |
 | Bourdoncle | Gaifre | Patenschaft | C1747-6 |
 | Bourdoncle | Miche | Patenschaft | C1747-6 |
 | Bourdoncle | Sol / de Sol | Ehe, Verwandtschaft | C1747-6 |
 | Bourges / Bourgès / Bourgés | Cuquel | Ehe, Verwandtschaft | R1730-16 |
 | Bourges / Bourgès / Bourgés | David | Patenschaft | C1738b-40 |
 | Bourges / Bourgès / Bourgés | Denayrou | Patenschaft | C1738-67 |
+| Bourges / Bourgès / Bourgés | Pradines | Ehe, Verwandtschaft | C1739-149 |
 | Bournet | Capy | Ehe | R1731-29 |
 | Bournet | Constans | Zeuge oder Amt | R1731-29 |
 | Bournet | Jourda / Jourde | Zeuge oder Amt | R1731-29 |
 | Bournet | Viala | Zeuge oder Amt | R1731-29 |
 | Bourrel / Bourel / Bourrés | Casaux | Patenschaft | C1739-60 |
+| Bourrel / Bourel / Bourrés | Caubin / Chaubin | Patenschaft | C1740-20 |
 | Bourrel / Bourel / Bourrés | Cauly | Zeuge oder Amt | MS1737-3 |
 | Bourrel / Bourel / Bourrés | Courtés / Courdesse | Patenschaft | C1747-3 |
 | Bourrel / Bourel / Bourrés | Delteil | Zeuge oder Amt | C1738-99 |
@@ -885,30 +950,37 @@ graph LR
 | Cabaillou / Cavaillou | Moulis | Ehe, Verwandtschaft, Zeuge oder Amt | MS1737-4 |
 | Cabaillou / Cavaillou | Perry / Périé / Periés / Perri | Zeuge oder Amt | MS1755-1 |
 | Cabaillou / Cavaillou | Soulié | Zeuge oder Amt | MS1737-10 |
-| Cagnac | Combettes | Zeuge oder Amt | MS1737-13 |
+| Cabrié / Cebrié | Moles / Molès / Molas | Zeuge oder Amt | C1740-19 |
+| Cabrié / Cebrié | Poujol | Zeuge oder Amt | U1730-7 |
+| Cabrié / Cebrié | Roques | Ehe, Verwandtschaft | C1740-19 |
+| Cagnac | Combettes / Combes | Zeuge oder Amt | MS1737-13 |
 | Cagnac | Delteil | Zeuge oder Amt | C1739-95 |
 | Cagnac | Fonlongue | Patenschaft | C1737a-27 |
 | Cagnac | Gary / Gari | Ehe, Verwandtschaft, Patenschaft | MS1731-10, MS1732-15, MS1737-13 |
-| Cagnac | Grieumard | Zeuge oder Amt | C1738b-49 |
+| Cagnac | Grieumard | Zeuge oder Amt | C1738b-49, C1740-14 |
 | Cagnac | Grimal | Patenschaft | MS1737-13 |
 | Cagnac | Lapeile | Patenschaft | C1739-19 |
 | Cagnac | Leris | Zeuge oder Amt | C1737-20 |
 | Cagnac | Longairou / Longayrou | Zeuge oder Amt | MS1731-10 |
-| Cagnac | Martin | Ehe, Verwandtschaft, Patenschaft | C1739-19, C1739-95 |
+| Cagnac | Martin | Ehe, Verwandtschaft, Patenschaft | C1739-19, C1739-95, C1740-14 |
+| Cagnac | Prevot / Prévôt / de Prévôt | Patenschaft | C1739-148 |
 | Cagnac | Ruamps / Ruans | Patenschaft | MS1737-13 |
 | Cagnac | Savi / Savimurguet | Zeuge oder Amt | MS1737-13 |
 | Calmettes | Laffite / Lafite | Patenschaft | C1737b-61 |
 | Calmettes | Picou / Pichou | Patenschaft | C1739-55 |
 | Calmettes | Pouselgues / Pouzelgues | Zeuge oder Amt | C1737b-5 |
 | Calmettes | Prunières | Ehe, Zeuge oder Amt | C1737b-5, C1737b-6 |
+| Calmettes | Roujol | Patenschaft | C1739-171 |
 | Calvet | Cayrou | Patenschaft | C1739-23 |
 | Calvet | Delmas | Patenschaft | C1739-93 |
-| Calvet | Delteil | Zeuge oder Amt | C1737a-74, C1738-50 |
+| Calvet | Delteil | Zeuge oder Amt | C1737a-74, C1738-50, C1739-164 |
 | Calvet | Ginvilhac | Ehe, Zeuge oder Amt | C1738-50 |
 | Calvet | Lacoste / Lacau | Patenschaft, Zeuge oder Amt | C1737a-74, C1739-23 |
 | Calvet | Massip | Patenschaft | C1738-72 |
+| Calvet | Miramon / Miramond | Zeuge oder Amt | C1739-188 |
 | Calvet | Quercy | Zeuge oder Amt | C1739-61 |
 | Calvet | Sabatié | Patenschaft | C1738-72 |
+| Calvet | Sarroubert / Sarrobert | Zeuge oder Amt | C1739-188 |
 | Calvet | Thuet | Arbeit | C1797-2 |
 | Calvet | Treilles / Treilhes / Treille | Ehe, Verwandtschaft | C1737-15, C1739-23 |
 | Cam | Flourens | Patenschaft | MS1732-10 |
@@ -932,21 +1004,24 @@ graph LR
 | Capsal | Teulières | Patenschaft | C1737a-21, C1739-78 |
 | Capsal | Thuet | Patenschaft | C1737b-29 |
 | Capy | Viales | Ehe | R1731-10 |
+| Carbonnel / Carbonel | Cayla | Patenschaft | C1739-137 |
 | Carbonnel / Carbonel | Combarieu / Combarrieu | Zeuge oder Amt | MS1787-7 |
 | Carbonnel / Carbonel | Dolet / Doulet | Zeuge oder Amt | MS1737-15 |
 | Carbonnel / Carbonel | Dubroy | Ehe, Verwandtschaft | C1737-12 |
 | Carbonnel / Carbonel | Francoequot | Patenschaft | MS1732-9 |
-| Carbonnel / Carbonel | Grimal | Verwandtschaft | MS1737-13 |
+| Carbonnel / Carbonel | Grimal | Verwandtschaft, Zeuge oder Amt | C1740-18, MS1737-13 |
 | Carbonnel / Carbonel | Lombral / Lombrat | Ehe, Verwandtschaft, Patenschaft | MS1787-7 |
 | Carbonnel / Carbonel | Pau | Patenschaft | C1739-105 |
 | Carbonnel / Carbonel | Perry / Périé / Periés / Perri | Ehe | MS1755-1 |
+| Carbonnel / Carbonel | Pradines | Zeuge oder Amt | C1740-18 |
 | Carbonnel / Carbonel | Raynal / Reynal | Patenschaft | MS1735-24 |
 | Carbonnel / Carbonel | Ruamps / Ruans | Patenschaft | MS1735-24 |
 | Carbonnel / Carbonel | Sicard / de Sicard / Ricard | Patenschaft | MS1732-9 |
 | Cariol | Tierdebart | Patenschaft | C1738-83 |
-| Carnéjac | Delteil | Zeuge oder Amt | C1738b-41 |
-| Carnéjac | Gardes | Ehe, Verwandtschaft | C1738b-28, C1738b-41 |
+| Carnéjac | Delteil | Zeuge oder Amt | C1738b-41, C1739-163 |
+| Carnéjac | Gardes | Ehe, Verwandtschaft | C1738b-28, C1738b-41, C1739-163 |
 | Carnéjac | Michel / Miquel | Patenschaft | C1738b-28 |
+| Carrat | Cayla | Patenschaft | C1739-137 |
 | Carrel / Charrel | Natalis | Patenschaft | R1730-24 |
 | Carrel / Charrel | Petillan | Verwandtschaft, Patenschaft | R1771-6 |
 | Carrié | David | Patenschaft | C1738b-40 |
@@ -957,14 +1032,14 @@ graph LR
 | Cassaignes | Lacombe | Patenschaft | C1737a-4 |
 | Cassaignes | Liausu | Patenschaft | C1737a-4 |
 | Cassaignes | Prunes / Prunet | Zeuge oder Amt | C1738-26 |
-| Cassan | Combettes | Patenschaft | MS1735-15 |
+| Cassan | Combettes / Combes | Patenschaft | MS1735-15 |
 | Cassan | Denayrou | Patenschaft | C1738-67, C1739-84 |
 | Cassan | Queilles | Zeuge oder Amt | C1738-104 |
 | Cassan | Roques | Ehe, Verwandtschaft | C1737b-12, C1738-104 |
 | Cassan | Roujol | Patenschaft | C1737b-53 |
 | Cassan | Secue / Sicue | Patenschaft | C1739-41 |
 | Cassan | Souillé | Patenschaft | C1738-7 |
-| Cassan | Vigouroux / Vigourdoux | Ehe, Verwandtschaft | C1737b-15, C1737b-39 |
+| Cassan | Vigouroux / Vigourdoux | Ehe, Verwandtschaft | C1737b-15, C1737b-39, C1739-192 |
 | Cassan | Vitrac | Zeuge oder Amt | C1738-104 |
 | Cassier | Claris / Daris | Ehe, Verwandtschaft | C1737a-23, C1739-73 |
 | Cassier | Eché / Eches / Echés | Zeuge oder Amt | C1739-73 |
@@ -999,7 +1074,7 @@ graph LR
 | Caubin / Chaubin | Grieumard | Patenschaft | C1738-16 |
 | Caubin / Chaubin | Grimal | Zeuge oder Amt | C1739-52 |
 | Caubin / Chaubin | Molinié | Patenschaft | C1738-157 |
-| Caubin / Chaubin | Roumeguié / Rouméguié | Ehe, Verwandtschaft | C1738-157, C1739-52 |
+| Caubin / Chaubin | Roumeguié / Rouméguié | Ehe, Verwandtschaft | C1738-157, C1739-52, C1740-20 |
 | Caubin / Chaubin | Saleles / Salèles | Patenschaft | C1738-157 |
 | Cauly | Cayla | Zeuge oder Amt | MS1737-3 |
 | Cauly | Delpech | Zeuge oder Amt | MS1737-3 |
@@ -1011,8 +1086,8 @@ graph LR
 | Cavaillé | Gerlié | Zeuge oder Amt | C1737a-26 |
 | Cavaillé | Perry / Périé / Periés / Perri | Patenschaft | C1737a-26 |
 | Cavaillé | Teulières | Patenschaft | MS1787-12 |
-| Cavalié | Caysac | Patenschaft | C1737b-35 |
-| Cavalié | Combarieu / Combarrieu | Ehe, Verwandtschaft, Patenschaft | C1737-18, C1737-26, C1737b-18, C1739-131 |
+| Cavalié | Caysac / Cayssac | Patenschaft | C1737b-35 |
+| Cavalié | Combarieu / Combarrieu | Ehe, Verwandtschaft, Patenschaft | C1737-18, C1737-26, C1737b-18, C1739-131, C1739-159 |
 | Cavalié | Courpetis | Zeuge oder Amt | C1738-9 |
 | Cavalié | Delart | Ehe, Zeuge oder Amt | C1738-9 |
 | Cavalié | Delpech | Ehe, Verwandtschaft, Patenschaft | C1738-97 |
@@ -1026,11 +1101,12 @@ graph LR
 | Cavalié | Molinié | Patenschaft | C1739-28 |
 | Cavalié | Perry / Périé / Periés / Perri | Ehe, Verwandtschaft | C1738b-27 |
 | Cavalié | Picou / Pichou | Patenschaft | C1739-55 |
+| Cavalié | Roconière / Roconières | Patenschaft | C1739-179 |
 | Cavalié | Roques | Patenschaft | C1739-28 |
 | Cavalié | Valdiguié | Ehe, Verwandtschaft | C1738-9 |
 | Cavalié | Veyrès / Vayrès | Ehe, Verwandtschaft, Patenschaft | C1737b-31, C1738-18 |
 | Cavalié | Vitrac | Zeuge oder Amt | C1738-81 |
-| Cayla | Combettes | Zeuge oder Amt | MS1737-25 |
+| Cayla | Combettes / Combes | Zeuge oder Amt | MS1737-25 |
 | Cayla | Delpech | Patenschaft | MS1737-25 |
 | Cayla | Gaugerans / Gaujeran | Ehe, Verwandtschaft | MS1737-25, R1729-2 |
 | Cayla | Laffite / Lafite | Zeuge oder Amt | MS1737-25 |
@@ -1046,13 +1122,13 @@ graph LR
 | Cayrou | Michel / Miquel | Zeuge oder Amt | C1737-5 |
 | Cayrou | Moles / Molès / Molas | Zeuge oder Amt | C1739-76 |
 | Cayrou | Virac | Patenschaft | C1737a-70 |
-| Caysac | Lacombe | Ehe, Verwandtschaft, Patenschaft | C1737b-35 |
-| Cebrié | Poujol | Zeuge oder Amt | U1730-7 |
+| Caysac / Cayssac | Daunac | Patenschaft | C1739-146 |
+| Caysac / Cayssac | Lacombe | Ehe, Verwandtschaft, Patenschaft | C1737b-35 |
 | Chacala | Lacassaigne | Ehe, Verwandtschaft | C1738-140, C1739-124 |
 | Chalone | Delmas | Verwandtschaft | LC1730-2 |
 | Chastain | Delteil | Zeuge oder Amt | C1738-138 |
 | Chastain | Michel / Miquel | Ehe, Verwandtschaft | C1738-138 |
-| Chaubard | Combettes | Verwandtschaft | MS1787-3 |
+| Chaubard | Combettes / Combes | Verwandtschaft | MS1787-3 |
 | Chaubard | Laussagrives | Ehe, Verwandtschaft | MS1787-3 |
 | Clamans / Clamens / Clemans | Couderc | Patenschaft | MS1731-4 |
 | Clamans / Clamens / Clemans | Linon | Ehe, Verwandtschaft | C1737a-36, C1737b-56 |
@@ -1073,25 +1149,30 @@ graph LR
 | Coignet | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | MS1735-5 |
 | Combarieu / Combarrieu | Delteil | Zeuge oder Amt | C1737-18, C1739-131 |
 | Combarieu / Combarrieu | Lavernhe | Patenschaft | C1737b-18 |
-| Combettes | Conte / Conté | Ehe, Verwandtschaft | MS1787-41 |
-| Combettes | Gaben | Zeuge oder Amt | MS1735-3 |
-| Combettes | Gautier | Zeuge oder Amt | MS1787-39, MS1787-41 |
-| Combettes | Lacoste / Lacau | Patenschaft, Zeuge oder Amt | MS1787-14, MS1787-41 |
-| Combettes | Laffite / Lafite | Zeuge oder Amt | MS1731-15 |
-| Combettes | Lhospital / Lhôpital | Patenschaft, Arbeit | MS1737-22 |
-| Combettes | Massip | Ehe, Verwandtschaft | MS1732-6, MS1735-15 |
-| Combettes | Rousset / Rouzet / de Rouzet / Roux | Patenschaft | MS1732-14 |
-| Combettes | Soulié | Zeuge oder Amt | MS1732-26, MS1737-10 |
-| Combettes | Teulières | Patenschaft | MS1787-14 |
+| Combettes / Combes | Conte / Conté | Ehe, Verwandtschaft | MS1787-41 |
+| Combettes / Combes | Gaben | Zeuge oder Amt | MS1735-3 |
+| Combettes / Combes | Gautier | Zeuge oder Amt | MS1787-39, MS1787-41 |
+| Combettes / Combes | Lacoste / Lacau | Patenschaft, Zeuge oder Amt | MS1787-14, MS1787-41 |
+| Combettes / Combes | Laffite / Lafite | Zeuge oder Amt | MS1731-15 |
+| Combettes / Combes | Lhospital / Lhôpital | Patenschaft, Arbeit | MS1737-22 |
+| Combettes / Combes | Massip | Ehe, Verwandtschaft | MS1732-6, MS1735-15 |
+| Combettes / Combes | Rousset / Rouzet / de Rouzet / Roux / Roudès | Patenschaft | MS1732-14 |
+| Combettes / Combes | Soulié | Zeuge oder Amt | MS1732-26, MS1737-10 |
+| Combettes / Combes | Teulières | Patenschaft | MS1787-14 |
+| Condi / Coudi | Delteil | Zeuge oder Amt | C1739-170 |
 | Condi / Coudi | Moles / Molès / Molas | Zeuge oder Amt | C1738-70 |
 | Condi / Coudi | Nouailles | Zeuge oder Amt | B1771-11 |
 | Condi / Coudi | Rebières / Ribières | Ehe, Verwandtschaft | C1738-70 |
-| Condi / Coudi | Teulières | Ehe, Verwandtschaft | MS1737-14 |
+| Condi / Coudi | Rivière / Rivières | Ehe, Verwandtschaft | C1739-144 |
+| Condi / Coudi | Teulières | Ehe, Verwandtschaft, Patenschaft | C1739-144, MS1737-14 |
 | Condi / Coudi | Verlhac | Patenschaft | C1738-5 |
 | Constans | Resseguié | Patenschaft | R1731-33 |
 | Conte / Conté | Granes / Grand | Patenschaft | C1739-99 |
 | Conte / Conté | Guibert | Verwandtschaft | C1797-5 |
-| Conte / Conté | Reillé | Ehe, Verwandtschaft | C1738-19 |
+| Conte / Conté | Michel / Miquel | Ehe | C1739-141 |
+| Conte / Conté | Murat | Ehe, Verwandtschaft | C1739-141 |
+| Conte / Conté | Poujard | Patenschaft | C1739-150 |
+| Conte / Conté | Reillé | Ehe, Verwandtschaft | C1738-19, C1739-184 |
 | Conte / Conté | Relié | Ehe | C1737a-38 |
 | Cordes | Delmas | Ehe, Verwandtschaft | C1738-105, C1739-93 |
 | Costes | Fourès / Fourés / Faurès / Faurés / Fourtet | Ehe | U1730-8 |
@@ -1101,12 +1182,12 @@ graph LR
 | Couderc | Laffite / Lafite | Ehe, Verwandtschaft | MS1735-16 |
 | Couderc | Palmié | Arbeit | MS1731-4, MS1732-13 |
 | Couderc | Palot / Patot | Patenschaft | MS1732-13 |
-| Couderc | Rousset / Rouzet / de Rouzet / Roux | Ehe, Verwandtschaft, Patenschaft | MS1731-4, MS1732-13 |
+| Couderc | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe, Verwandtschaft, Patenschaft | MS1731-4, MS1732-13 |
 | Couffignal | Souillé | Zeuge oder Amt | R1771-2 |
 | Couffinhal | Delgal | Patenschaft | R1730-8 |
 | Couffinhal | Firme | Ehe, Verwandtschaft | R1729b-7 |
 | Couffinhal | Gardes | Patenschaft | R1730-51 |
-| Couffinhal | Larroque | Patenschaft | R1730-53 |
+| Couffinhal | Laroque / Larroque | Patenschaft | R1730-53 |
 | Couffinhal | Laëns | Patenschaft | R1729b-7 |
 | Couffinhal | Porramon | Ehe, Verwandtschaft | R1730-53 |
 | Couffinhal | Serres | Patenschaft | R1731-2 |
@@ -1117,13 +1198,13 @@ graph LR
 | Courcières | Lavernhe | Zeuge oder Amt | C1738b-23 |
 | Courcières | Maurier | Zeuge oder Amt | C1738b-23 |
 | Courcières | Mourgués | Zeuge oder Amt | C1738b-23 |
-| Courcières | Rousset / Rouzet / de Rouzet / Roux | Ehe | C1738b-23 |
+| Courcières | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe | C1738b-23 |
 | Cournil | Lacassaigne | Patenschaft | C1738-140 |
-| Cournut | Fonlongue | Ehe, Verwandtschaft | C1737a-27 |
+| Cournut | Fonlongue | Ehe, Verwandtschaft | C1737a-27, C1739-153 |
 | Cournut | Moulet / Mousset | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-88, C1739-109 |
 | Cournut | Rival | Ehe, Verwandtschaft | C1738-88 |
 | Couronne | Delher | Patenschaft | C1737b-27 |
-| Couronne | Delluc | Ehe, Verwandtschaft | C1737-16, C1738-130 |
+| Couronne | Delluc | Ehe, Verwandtschaft | C1737-16, C1738-130, C1740-10 |
 | Couronne | Massip | Zeuge oder Amt | C1739-129 |
 | Couronne | Moles / Molès / Molas | Zeuge oder Amt | C1739-46 |
 | Courpetis | Vidal / Vidalet | Zeuge oder Amt | C1739-112 |
@@ -1141,13 +1222,20 @@ graph LR
 | Crabié | Matet | Ehe, Verwandtschaft | C1738-46 |
 | Crantelle / Crantele | Roques | Patenschaft | C1737a-6 |
 | Crantelle / Crantele | Ruamps / Ruans | Ehe, Verwandtschaft | C1737a-6, C1738-49 |
+| Crays | Fonsagrive | Zeuge oder Amt | C1739-168 |
+| Crays | Grieumard | Zeuge oder Amt | C1739-168 |
+| Crays | Vidal / Vidalet | Ehe | C1739-168 |
+| Crayssac | Feyt / de Feyt | Ehe, Verwandtschaft | C1739-193 |
+| Crespi | Jougla | Patenschaft | C1739-157 |
+| Cros | Deilhes / Deilles / Deille | Patenschaft | C1739-196 |
 | Cros | Delpech | Ehe, Verwandtschaft, Patenschaft | C1738-78, C1738b-2, C1739-72 |
-| Cros | Delteil | Zeuge oder Amt | C1738-13, C1738b-2 |
+| Cros | Delrieu | Zeuge oder Amt | C1739-166 |
+| Cros | Delteil | Zeuge oder Amt | C1738-13, C1738b-2, C1739-166 |
 | Cros | Gali | Ehe, Verwandtschaft | C1738-134, C1739-37 |
 | Cros | Gouzes / Gouses | Patenschaft | C1737a-71 |
 | Cros | Pauliet | Patenschaft | C1737b-60 |
 | Cros | Prunes / Prunet | Patenschaft | C1738b-37 |
-| Cros | Roujol | Ehe, Verwandtschaft | C1737b-53, C1739-132 |
+| Cros | Roujol | Ehe, Verwandtschaft | C1737b-53, C1739-132, C1739-171 |
 | Crouzou | Valès / Valette | Ehe, Verwandtschaft | R1729b-5 |
 | Cuquel | Larrieu | Patenschaft | R1730-16 |
 | Cuquel | Maniau | Patenschaft | C1739-40 |
@@ -1162,6 +1250,7 @@ graph LR
 | Daguié | Grimal | Zeuge oder Amt | C1739-20 |
 | Daix | Martin | Patenschaft | C1737a-18 |
 | Dalcoffe | Grieumard | Patenschaft | C1738-45 |
+| Dalcosse | Grieumard | Patenschaft | C1740-15 |
 | Dalmus | Lonjoun | Ehe, Verwandtschaft | C1738-20 |
 | Dambayrac | Delpech | Ehe, Verwandtschaft | C1739-110 |
 | Dambrés | Soulié | Ehe, Verwandtschaft, Patenschaft | C1738-116 |
@@ -1171,21 +1260,27 @@ graph LR
 | Darquier | Palmié | Verwandtschaft, Arbeit | S1908-20 |
 | Darquier | Virac | Zeuge oder Amt | C1737a-69 |
 | Dasan | Delmas | Zeuge oder Amt | LC1730-24 |
+| Daunac | Lacombe | Ehe, Verwandtschaft | C1739-146 |
+| Daunac | Michel / Miquel | Patenschaft | C1739-146 |
 | Dautry | Prunières | Patenschaft | R1731-4 |
 | David | Donadieu / Donnedieu | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-5, C1738-12, C1738b-40 |
 | David | Goutières | Patenschaft | C1738-64 |
 | David | Grieumard | Zeuge oder Amt | C1737a-42 |
 | David | Grimal | Ehe, Verwandtschaft, Patenschaft | R1730-26 |
 | David | Michel / Miquel | Patenschaft | C1737a-5 |
-| Daynés / Dainés / Dagnés | Donadieu / Donnedieu | Patenschaft | C1737b-28 |
-| Daynés / Dainés / Dagnés | Ratié | Ehe, Verwandtschaft | C1737a-82 |
-| Daynés / Dainés / Dagnés | Rucapel | Ehe, Verwandtschaft | C1737b-28 |
-| Daynés / Dainés / Dagnés | Timbal | Ehe, Verwandtschaft | C1737-17 |
+| Daynés / Dagnès / Dagnés / Dainés | Donadieu / Donnedieu | Patenschaft | C1737b-28 |
+| Daynés / Dagnès / Dagnés / Dainés | Ratié | Ehe, Verwandtschaft | C1737a-82 |
+| Daynés / Dagnès / Dagnés / Dainés | Rucapel | Ehe, Verwandtschaft | C1737b-28 |
+| Daynés / Dagnès / Dagnés / Dainés | Théron | Patenschaft | C1739-152 |
+| Daynés / Dagnès / Dagnés / Dainés | Timbal | Ehe, Verwandtschaft | C1737-17 |
 | Debernard | Laporte | Zeuge oder Amt | U1730-2 |
 | Debernard | Loniou / Lonjou | Ehe | U1730-2 |
-| Deilles / Deille | Guilhau | Patenschaft | C1738-40 |
-| Deilles / Deille | Molinié | Patenschaft | C1737b-33 |
-| Deilles / Deille | Palot / Patot | Patenschaft | C1738b-31 |
+| Deilhes / Deilles / Deille | Delteil | Zeuge oder Amt | C1740-3 |
+| Deilhes / Deilles / Deille | Grieumard | Patenschaft | C1739-196 |
+| Deilhes / Deilles / Deille | Guilhau | Patenschaft | C1738-40 |
+| Deilhes / Deilles / Deille | Molinié | Patenschaft | C1737b-33 |
+| Deilhes / Deilles / Deille | Palot / Patot | Patenschaft | C1738b-31 |
+| Deilhes / Deilles / Deille | Valès / Valette | Ehe, Verwandtschaft | C1739-196, C1740-3 |
 | Dejean | Martin | Ehe, Verwandtschaft | C1737a-39 |
 | Dejean | Treillou | Zeuge oder Amt | C1738b-7 |
 | Delabelle | Fourès / Fourés / Faurès / Faurés / Fourtet | Ehe, Verwandtschaft | U1730-5 |
@@ -1211,7 +1306,7 @@ graph LR
 | Delmas | Pecholier / Pécholier | Patenschaft | C1739-93 |
 | Delmas | Perbosc | Zeuge oder Amt | LC1730-13 |
 | Delmas | Petit | Ehe, Verwandtschaft, Patenschaft | LC1730-19 |
-| Delmas | Rousset / Rouzet / de Rouzet / Roux | Zeuge oder Amt | LC1730-10 |
+| Delmas | Rousset / Rouzet / de Rouzet / Roux / Roudès | Zeuge oder Amt | LC1730-10 |
 | Delmas | Saiset / Seysset | Zeuge oder Amt | LC1730-18 |
 | Delmas | Serni / Sarni | Zeuge oder Amt | LC1730-15 |
 | Delon | Massip | Zeuge oder Amt | C1739-129 |
@@ -1228,6 +1323,8 @@ graph LR
 | Delpech | Grieumard | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1737b-8, C1739-77, C1739-97 |
 | Delpech | Lacombe | Patenschaft | C1737b-44 |
 | Delpech | Laffite / Lafite | Ehe, Verwandtschaft, Zeuge oder Amt | MS1735-4, MS1787-22, MS1787-43 |
+| Delpech | Lagane | Ehe, Zeuge oder Amt | C1739-180 |
+| Delpech | Laroque / Larroque | Ehe, Verwandtschaft | C1739-180 |
 | Delpech | Lavassagne | Patenschaft | C1737b-44 |
 | Delpech | Lhospital / Lhôpital | Zeuge oder Amt | MS1737-22 |
 | Delpech | Longagne | Zeuge oder Amt | MS1737-5 |
@@ -1238,14 +1335,14 @@ graph LR
 | Delpech | Miramon / Miramond | Zeuge oder Amt | C1738-69, C1738-74 |
 | Delpech | Molinié | Patenschaft, Zeuge oder Amt | C1737a-33, MS1732-25 |
 | Delpech | Narbes | Ehe | R1731-11 |
-| Delpech | Neuville | Patenschaft | C1738-11 |
+| Delpech | Neuville / Nauville | Patenschaft | C1738-11 |
 | Delpech | Paris | Ehe, Verwandtschaft, Patenschaft | C1737b-58, C1738-147, C1739-108 |
 | Delpech | Pouselgues / Pouzelgues | Patenschaft | C1739-110 |
 | Delpech | Prevot / Prévôt / de Prévôt | Ehe | C1737a-76 |
 | Delpech | Prunes / Prunet | Patenschaft | R1730-11 |
 | Delpech | Rafi | Zeuge oder Amt | C1737a-68 |
 | Delpech | Richard | Ehe, Zeuge oder Amt | C1739-102, C1739-82 |
-| Delpech | Rigou | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-100, C1738-94, C1739-27 |
+| Delpech | Rigou | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-100, C1738-94, C1739-160, C1739-27 |
 | Delpech | Sabatié | Zeuge oder Amt | C1737b-48 |
 | Delpech | Sirech | Zeuge oder Amt | C1737a-45 |
 | Delpech | Sol / de Sol | Zeuge oder Amt | C1739-103 |
@@ -1264,7 +1361,7 @@ graph LR
 | Delrieu | Pecoul | Ehe, Zeuge oder Amt | C1737a-12 |
 | Delrieu | Prevot / Prévôt / de Prévôt | Ehe, Verwandtschaft, Patenschaft | C1737b-36, C1739-100 |
 | Delrieu | Sirech | Zeuge oder Amt | C1738-33 |
-| Delrieu | Touzéry | Ehe, Verwandtschaft | MS1731-7 |
+| Delrieu | Touzéry / Tousseri | Ehe, Verwandtschaft | MS1731-7 |
 | Delteil | Denayrou | Zeuge oder Amt | C1738b-9 |
 | Delteil | Dolet / Doulet | Zeuge oder Amt | C1737a-55 |
 | Delteil | Dougat | Zeuge oder Amt | C1739-47 |
@@ -1272,6 +1369,7 @@ graph LR
 | Delteil | Dubroy | Zeuge oder Amt | C1739-39 |
 | Delteil | Dutille / Dutil | Zeuge oder Amt | C1738-137 |
 | Delteil | Eché / Eches / Echés | Zeuge oder Amt | C1738-129 |
+| Delteil | Feyt / de Feyt | Zeuge oder Amt | C1739-193 |
 | Delteil | Fournier / Fournié | Zeuge oder Amt | C1739-43 |
 | Delteil | Fourès / Fourés / Faurès / Faurés / Fourtet | Zeuge oder Amt | C1738b-13 |
 | Delteil | Gali | Zeuge oder Amt | C1739-37 |
@@ -1279,27 +1377,34 @@ graph LR
 | Delteil | Gerlié | Zeuge oder Amt | C1737b-1, C1737b-63 |
 | Delteil | Goutières | Zeuge oder Amt | C1739-7 |
 | Delteil | Gouzes / Gouses | Patenschaft | C1738-115 |
+| Delteil | Gray | Zeuge oder Amt | C1739-185 |
 | Delteil | Grieumard | Zeuge oder Amt | C1737b-8, C1738b-17, C1738b-21, C1739-115, C1739-45, C1739-77 |
 | Delteil | Guy | Zeuge oder Amt | C1739-81 |
 | Delteil | Hommé | Zeuge oder Amt | C1738b-45 |
 | Delteil | Labroue | Zeuge oder Amt | C1738b-11 |
 | Delteil | Lacombe | Patenschaft, Zeuge oder Amt | C1738-144, C1738-57 |
+| Delteil | Lacoste / Lacau | Zeuge oder Amt | C1739-145 |
 | Delteil | Ladoux | Zeuge oder Amt | C1737-14 |
 | Delteil | Lafargue | Zeuge oder Amt | C1739-80 |
 | Delteil | Laffite / Lafite | Zeuge oder Amt | C1738-2 |
+| Delteil | Lagane | Zeuge oder Amt | C1739-180 |
 | Delteil | Lamouroux | Zeuge oder Amt | C1738-158 |
+| Delteil | Lavernhe | Zeuge oder Amt | C1739-151 |
 | Delteil | Linon | Zeuge oder Amt | C1738-106 |
 | Delteil | Lugan | Zeuge oder Amt | C1737a-75, C1738-10, C1738-80 |
-| Delteil | Marciel | Zeuge oder Amt | C1737-9 |
+| Delteil | Marciel | Zeuge oder Amt | C1737-9, C1739-154, C1740-16 |
 | Delteil | Marnières | Zeuge oder Amt | C1737b-17 |
+| Delteil | Martin | Zeuge oder Amt | C1739-142 |
 | Delteil | Massip | Zeuge oder Amt | C1739-35 |
+| Delteil | Maynard / Meynard | Zeuge oder Amt | C1740-8 |
 | Delteil | Michel / Miquel | Zeuge oder Amt | C1738-126 |
-| Delteil | Moisset / Moysset | Zeuge oder Amt | C1737-3 |
+| Delteil | Moisset / Moysset | Zeuge oder Amt | C1737-3, C1739-186 |
 | Delteil | Moles / Molès / Molas | Zeuge oder Amt | C1739-76 |
-| Delteil | Moret | Zeuge oder Amt | C1738-151 |
+| Delteil | Moret / de Moret | Zeuge oder Amt | C1738-151 |
 | Delteil | Moulet / Mousset | Zeuge oder Amt | C1738-135 |
 | Delteil | Mourgués | Zeuge oder Amt | C1739-117 |
 | Delteil | Mouysset | Zeuge oder Amt | C1737b-52 |
+| Delteil | Neuville / Nauville | Zeuge oder Amt | C1739-161 |
 | Delteil | Ouvrié | Zeuge oder Amt | C1739-83 |
 | Delteil | Pagès / Pagés | Zeuge oder Amt | C1738b-35 |
 | Delteil | Palot / Patot | Zeuge oder Amt | C1738b-34 |
@@ -1314,25 +1419,29 @@ graph LR
 | Delteil | Raynal / Reynal | Zeuge oder Amt | C1739-66 |
 | Delteil | Rigal | Zeuge oder Amt | C1738-133, C1739-134 |
 | Delteil | Rigou | Zeuge oder Amt | C1738-94 |
+| Delteil | Roconière / Roconières | Zeuge oder Amt | C1739-181 |
 | Delteil | Roques | Zeuge oder Amt | C1737b-12 |
 | Delteil | Roujol | Zeuge oder Amt | C1739-132 |
 | Delteil | Roumégous | Zeuge oder Amt | C1739-89 |
-| Delteil | Rousset / Rouzet / de Rouzet / Roux | Zeuge oder Amt | C1737b-19 |
+| Delteil | Rousset / Rouzet / de Rouzet / Roux / Roudès | Zeuge oder Amt | C1737b-19 |
 | Delteil | Rouzau / Rousseau | Zeuge oder Amt | C1738-24 |
 | Delteil | Ruamps / Ruans | Zeuge oder Amt | C1739-92 |
+| Delteil | Sales / Salès / Sabès | Zeuge oder Amt | C1740-13 |
 | Delteil | Salvi | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-63, C1738-125 |
 | Delteil | Segui / Seguy | Zeuge oder Amt | C1739-69 |
 | Delteil | Serres | Ehe, Verwandtschaft | R1731-2 |
 | Delteil | Sol / de Sol | Zeuge oder Amt | C1739-36 |
 | Delteil | Soulinhac | Zeuge oder Amt | C1738b-44 |
+| Delteil | Soulié | Zeuge oder Amt | C1739-174 |
 | Delteil | Teulières | Zeuge oder Amt | C1738-103 |
 | Delteil | Thuet | Zeuge oder Amt | C1738-118 |
 | Delteil | Théron | Zeuge oder Amt | C1738-111, C1738-123, C1738-131 |
-| Delteil | Vaysset / Vaysse | Zeuge oder Amt | C1738b-4 |
-| Delteil | Verliac | Zeuge oder Amt | C1737a-29 |
-| Delteil | Veyrès / Vayrès | Zeuge oder Amt | C1738-32, C1739-133 |
+| Delteil | Vaysset / Vaysse | Zeuge oder Amt | C1738b-4, C1740-4 |
+| Delteil | Verlihac / Verliac | Zeuge oder Amt | C1737a-29 |
+| Delteil | Veyrès / Vayrès | Zeuge oder Amt | C1738-32, C1739-133, C1739-167 |
 | Delteil | Vidal / Vidalet | Zeuge oder Amt | C1738-150, C1738-154, C1739-112 |
 | Delteil | Vigouroux / Vigourdoux | Zeuge oder Amt | C1737b-15 |
+| Delteil | Viguier | Zeuge oder Amt | C1739-177 |
 | Delteil | de Longueval de Nicourbi | Zeuge oder Amt | C1737b-41 |
 | Denayrou | Michel / Miquel | Ehe, Verwandtschaft, Patenschaft | C1739-84 |
 | Depalis | Grimal | Ehe, Verwandtschaft | C1738-120 |
@@ -1351,11 +1460,12 @@ graph LR
 | Dolet / Doulet | Michel / Miquel | Patenschaft | MS1737-15 |
 | Dolet / Doulet | Petillan | Ehe, Verwandtschaft, Patenschaft | R1771-6 |
 | Donadieu / Donnedieu | Grimal | Zeuge oder Amt | C1737a-7 |
-| Donadieu / Donnedieu | Lasserre / Laserre | Zeuge oder Amt | C1737a-7 |
+| Donadieu / Donnedieu | Laserre / Lasserre | Zeuge oder Amt | C1737a-7 |
 | Donadieu / Donnedieu | Lonjoun | Zeuge oder Amt | C1738-20 |
 | Donadieu / Donnedieu | Maniau | Zeuge oder Amt | C1738-27, C1739-44 |
-| Donadieu / Donnedieu | Martin | Ehe, Verwandtschaft, Zeuge oder Amt | C1737-21, C1737a-7 |
+| Donadieu / Donnedieu | Martin | Ehe, Verwandtschaft, Zeuge oder Amt | C1737-21, C1737a-7, C1739-195 |
 | Donadieu / Donnedieu | Mourliou | Patenschaft | C1738-38 |
+| Donadieu / Donnedieu | Ratié | Patenschaft | C1739-195 |
 | Donadieu / Donnedieu | Sarroubert / Sarrobert | Zeuge oder Amt | C1737-21 |
 | Dougat | Goutières | Ehe, Zeuge oder Amt | C1739-47, C1739-7 |
 | Douliac | Lugan | Zeuge oder Amt | C1737a-75 |
@@ -1378,7 +1488,7 @@ graph LR
 | Dumas | Sol / de Sol | Zeuge oder Amt | C1739-5 |
 | Dumas | Valade / Valada | Patenschaft | C1739-2 |
 | Duperié | Rouzau / Rousseau | Patenschaft | R1730-55 |
-| Dupeyré | Grieumard | Ehe, Verwandtschaft | C1737a-40 |
+| Dupeyré | Grieumard | Ehe, Verwandtschaft | C1737a-40, C1740-15 |
 | Duranfort | Fau / Faux | Ehe, Verwandtschaft | LC1730-12 |
 | Durou | Gary / Gari | Patenschaft | LC1730-7 |
 | Durou | Marciel | Ehe, Verwandtschaft | LC1730-17 |
@@ -1390,7 +1500,7 @@ graph LR
 | Eché / Eches / Echés | Massip | Ehe, Zeuge oder Amt | C1739-129 |
 | Eché / Eches / Echés | Segond | Ehe, Verwandtschaft | C1739-129 |
 | Eché / Eches / Echés | Souillé | Patenschaft | C1738-7 |
-| Elie | Massip | Ehe, Verwandtschaft | C1738-101 |
+| Elie | Massip | Ehe, Verwandtschaft, Patenschaft | C1738-101, C1740-7 |
 | Esclabissat | Marcou | Patenschaft | R1730-42 |
 | Esclabissat | Marty | Patenschaft | R1730-42 |
 | Esclabissat | Nontou | Patenschaft | R1730-42 |
@@ -1399,7 +1509,7 @@ graph LR
 | Espanel | Lacombe | Zeuge oder Amt | R1771-4 |
 | Espanel | Lafon / Lafond / Lafont | Ehe, Verwandtschaft | R1730-45 |
 | Espanel | Lhospital / Lhôpital | Zeuge oder Amt | MS1737-22 |
-| Estaries | Lavernhe | Ehe, Verwandtschaft, Patenschaft | C1737b-9 |
+| Estaries / Estariès | Lavernhe | Ehe, Verwandtschaft, Patenschaft | C1737b-9, C1739-151, C1740-6 |
 | Fabre | Fonsagrive | Zeuge oder Amt | C1737b-7 |
 | Fachélange | Feuillières | Ehe, Verwandtschaft | B1771-4 |
 | Fachélange | Nouailles | Zeuge oder Amt | B1771-4 |
@@ -1417,12 +1527,16 @@ graph LR
 | Flourens | Gary / Gari | Patenschaft | MS1732-10 |
 | Flourens | Teulières | Ehe, Verwandtschaft | MS1732-10 |
 | Fonlongue | Michel / Miquel | Patenschaft | C1737a-27 |
-| Fonlongue | Moret | Zeuge oder Amt | C1738-151 |
+| Fonlongue | Moisset / Moysset | Zeuge oder Amt | C1739-186 |
+| Fonlongue | Moret / de Moret | Zeuge oder Amt | C1738-151 |
+| Fonlongue | Rolland | Patenschaft | C1739-153 |
 | Fonsagrive | Fourniols | Ehe, Verwandtschaft, Patenschaft | C1737b-7, C1739-6 |
+| Fonsagrive | Laserre / Lasserre | Zeuge oder Amt | C1739-165 |
 | Fonsagrive | Molinier | Zeuge oder Amt | C1737b-7 |
 | Fonsagrive | Richard | Zeuge oder Amt | C1739-82 |
+| Fonsagrive | Tierdebart | Patenschaft | C1739-187 |
 | Fontalba / Fontalbe | Lugan | Zeuge oder Amt | C1737-11 |
-| Fontalba / Fontalbe | Massip | Ehe, Verwandtschaft, Zeuge oder Amt | C1737b-10, C1738-121 |
+| Fontalba / Fontalbe | Massip | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1737b-10, C1738-121, C1740-7 |
 | Fontalba / Fontalbe | Sicard / de Sicard / Ricard | Zeuge oder Amt | C1737b-10 |
 | Fontet | Gary / Gari | Ehe, Verwandtschaft | C1739-57 |
 | Fontet | Lacoste / Lacau | Zeuge oder Amt | C1739-57, C1739-58 |
@@ -1432,6 +1546,7 @@ graph LR
 | Fournier / Fournié | Fregevise / Frègevise | Verwandtschaft | S1760-1 |
 | Fournier / Fournié | Goutières | Zeuge oder Amt | C1739-7 |
 | Fournier / Fournié | Grieumard | Patenschaft | C1738-45 |
+| Fournier / Fournié | Lagane | Ehe, Verwandtschaft | C1739-180 |
 | Fournier / Fournié | Pau | Zeuge oder Amt | C1738b-15 |
 | Fournier / Fournié | Sol / de Sol | Patenschaft | C1737b-32 |
 | Fournier / Fournié | Teissedou | Zeuge oder Amt | C1737b-51 |
@@ -1440,15 +1555,16 @@ graph LR
 | Fournier / Fournié | Thuet | Ehe, Verwandtschaft | C1737b-29, C1738-118, S1760-1 |
 | Fournier / Fournié | Treilles / Treilhes / Treille | Zeuge oder Amt | C1737b-37 |
 | Fournier / Fournié | Veyrès / Vayrès | Ehe, Verwandtschaft, Patenschaft | C1737a-44, C1738-32, C1739-126 |
+| Fourniols | Tierdebart | Patenschaft | C1739-187 |
 | Fourès / Fourés / Faurès / Faurés / Fourtet | Gautier | Zeuge oder Amt | MS1787-21 |
 | Fourès / Fourés / Faurès / Faurés / Fourtet | Lagarde | Ehe, Verwandtschaft | C1737b-25, C1738-33 |
 | Fourès / Fourés / Faurès / Faurés / Fourtet | Laporte | Zeuge oder Amt | U1730-5 |
 | Fourès / Fourés / Faurès / Faurés / Fourtet | Sirech | Ehe, Verwandtschaft | C1738-33, C1738b-48 |
 | Fourès / Fourés / Faurès / Faurés / Fourtet | Valès / Valette | Ehe, Verwandtschaft | MS1787-21 |
-| Fraysse / Frayssé / de Fraysse | Molinié | Ehe, Verwandtschaft | C1737a-33, C1739-18 |
-| Fraysse / Frayssé / de Fraysse | Parrau / de Parrau | Zeuge oder Amt | C1738b-29 |
-| Fraysse / Frayssé / de Fraysse | Ruamps / Ruans | Zeuge oder Amt | U1730-4 |
-| Fraysse / Frayssé / de Fraysse | Théron | Ehe, Verwandtschaft, Patenschaft | C1737a-13, C1738-111, C1738-123, C1738-131, C1738-63 |
+| Fraysse / Frayssé / de Fraysse / de Frayssé | Molinié | Ehe, Verwandtschaft | C1737a-33, C1739-18 |
+| Fraysse / Frayssé / de Fraysse / de Frayssé | Parrau / de Parrau | Zeuge oder Amt | C1738b-29 |
+| Fraysse / Frayssé / de Fraysse / de Frayssé | Ruamps / Ruans | Zeuge oder Amt | U1730-4 |
+| Fraysse / Frayssé / de Fraysse / de Frayssé | Théron | Ehe, Verwandtschaft, Patenschaft | C1737a-13, C1738-111, C1738-123, C1738-131, C1738-63, C1739-152 |
 | Fregevise / Frègevise | Pecholier / Pécholier | Ehe, Verwandtschaft | C1738-127 |
 | Frezal | Pelissié | Ehe, Verwandtschaft | C1737b-22 |
 | Froun | Lombral / Lombrat | Ehe, Verwandtschaft, Patenschaft | R1729b-16, R1731-16 |
@@ -1468,7 +1584,7 @@ graph LR
 | Gardes | Lugan | Ehe, Verwandtschaft | C1738-10, C1738-80 |
 | Gardes | Marnières | Zeuge oder Amt | C1738-155 |
 | Gardes | Moulet / Mousset | Patenschaft | C1737a-54 |
-| Gardes | Prevot / Prévôt / de Prévôt | Ehe | C1738b-25 |
+| Gardes | Prevot / Prévôt / de Prévôt | Ehe, Verwandtschaft | C1738b-25, C1739-148 |
 | Gardes | Richard | Ehe, Verwandtschaft | C1739-82 |
 | Gardes | Savi / Savimurguet | Verwandtschaft | MS1787-1 |
 | Gardes | Sirech | Patenschaft | C1738b-48 |
@@ -1488,12 +1604,15 @@ graph LR
 | Gautier | Soulié | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | R1729b-4 |
 | Gautier | Teysseyre | Ehe | MS1787-34 |
 | Gautié | Seinchet | Ehe, Verwandtschaft | C1739-62 |
+| Geremie | Michel / Miquel | Ehe, Verwandtschaft | C1739-141 |
+| Gerlié | Linon | Patenschaft | C1739-147 |
 | Gerlié | Rival | Zeuge oder Amt | C1737a-59 |
 | Gerlié | Salvi | Patenschaft | C1739-111 |
 | Gerlié | Sarroubert / Sarrobert | Zeuge oder Amt | C1737b-63 |
 | Gibert | Perry / Périé / Periés / Perri | Patenschaft | C1738-79 |
-| Gibilie / Gibily | Michel / Miquel | Ehe, Verwandtschaft | C1737b-43 |
-| Gibilie / Gibily | Soulié | Patenschaft | R1730-36 |
+| Gibert | Verlihac / Verliac | Patenschaft | C1739-182 |
+| Gibilie / Gibily / Gibili | Michel / Miquel | Ehe, Verwandtschaft | C1737b-43, C1740-1 |
+| Gibilie / Gibily / Gibili | Soulié | Patenschaft | R1730-36 |
 | Gilet / Gilles | Pagès / Pagés | Ehe, Verwandtschaft | C1738-139 |
 | Gilis | Pouselgues / Pouzelgues | Patenschaft | C1738-28 |
 | Girbau | Mounié | Patenschaft | R1730-39 |
@@ -1519,20 +1638,22 @@ graph LR
 | Gouzes / Gouses | Rau | Patenschaft | C1738-115 |
 | Gouzes / Gouses | Roujol | Ehe, Verwandtschaft | C1737a-71, C1738-115, C1739-101 |
 | Gouzes / Gouses | Souliagou | Zeuge oder Amt | C1739-101 |
-| Granes / Grand | Michel / Miquel | Ehe, Verwandtschaft, Patenschaft | C1739-99 |
+| Granes / Grand | Michel / Miquel | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1739-141, C1739-99 |
+| Granes / Grand | Miramon / Miramond | Zeuge oder Amt | C1739-189 |
 | Granes / Grand | Moulet / Mousset | Zeuge oder Amt | C1738-135 |
 | Granes / Grand | Poujard | Zeuge oder Amt | C1738b-19 |
 | Granes / Grand | Rebières / Ribières | Ehe, Verwandtschaft | C1738-119 |
 | Granes / Grand | Roques | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-119, C1739-49 |
-| Gray | Pau | Ehe, Zeuge oder Amt | C1738b-15 |
+| Gray | Pau | Ehe, Verwandtschaft, Zeuge oder Amt | C1738b-15, C1739-185 |
 | Grelou | Miramon / Miramond | Ehe, Verwandtschaft, Patenschaft | R1730-41 |
 | Grieumard | Lugan | Zeuge oder Amt | C1737-11 |
 | Grieumard | Massip | Ehe, Verwandtschaft, Patenschaft | C1737a-62, C1739-115, C1739-45, C1739-97 |
-| Grieumard | Mauruc / Maurue | Patenschaft | C1739-136 |
+| Grieumard | Maurue / Mauruc | Patenschaft | C1739-136 |
 | Grieumard | Michel / Miquel | Ehe, Verwandtschaft | C1738-45 |
 | Grieumard | Miramon / Miramond | Zeuge oder Amt | C1739-77 |
 | Grieumard | Molinié | Patenschaft | C1737b-33 |
 | Grieumard | Paris | Patenschaft | C1739-108 |
+| Grieumard | Pomiès / Pomiés | Patenschaft | C1739-173 |
 | Grieumard | Quercy | Ehe, Verwandtschaft, Zeuge oder Amt | C1738b-10, C1738b-17 |
 | Grieumard | Richard | Zeuge oder Amt | C1739-102 |
 | Grieumard | Roulre | Ehe, Verwandtschaft | B1771-9 |
@@ -1567,14 +1688,18 @@ graph LR
 | Guilhau | Mourgués | Zeuge oder Amt | C1738-55 |
 | Guy | Natalis | Ehe, Verwandtschaft, Patenschaft | R1730-24 |
 | Guy | Senil | Ehe, Verwandtschaft | R1730-6 |
+| Guy | Veyrès / Vayrès | Zeuge oder Amt | C1740-5 |
 | Hermein / Hermène / Ermein | Laporte | Zeuge oder Amt | U1730-1 |
-| Hermein / Hermène / Ermein | Rousset / Rouzet / de Rouzet / Roux | Patenschaft | U1730-1 |
+| Hermein / Hermène / Ermein | Rousset / Rouzet / de Rouzet / Roux / Roudès | Patenschaft | U1730-1 |
 | Hermein / Hermène / Ermein | Segui / Seguy | Patenschaft | C1737a-46 |
 | Hermein / Hermène / Ermein | Sol / de Sol | Patenschaft | C1739-106 |
 | Hermein / Hermène / Ermein | Soulié | Ehe, Verwandtschaft | U1730-1 |
+| Hermein / Hermène / Ermein | Thuet | Patenschaft | C1739-176 |
 | Hermin | Moles / Molès / Molas | Patenschaft | C1738-36 |
 | Jacot / Jaquot | Lhospital / Lhôpital | Ehe, Verwandtschaft | MS1732-19, MS1737-22 |
 | Jammé | Mounié | Patenschaft | R1730-39 |
+| Jougla | Maurue / Mauruc | Ehe, Verwandtschaft, Patenschaft | C1739-157 |
+| Jougla | Sabatié | Patenschaft | C1739-157 |
 | Jérémie | Michel / Miquel | Ehe, Verwandtschaft | C1738b-19 |
 | Jérémie | Poujol | Zeuge oder Amt | C1738-148 |
 | Labelle | Prevot / Prévôt / de Prévôt | Patenschaft | MS1732-24 |
@@ -1583,8 +1708,8 @@ graph LR
 | Lacan / Lacam | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | C1738b-25 |
 | Lacan / Lacam | Rafi | Zeuge oder Amt | C1738b-24 |
 | Lacan / Lacam | Raynal / Reynal | Patenschaft | MS1735-13 |
-| Lacan / Lacam | Roconières | Zeuge oder Amt | C1738-14 |
-| Lacan / Lacam | Rousset / Rouzet / de Rouzet / Roux | Ehe, Verwandtschaft, Zeuge oder Amt | C1737b-19, C1738-14, C1739-16 |
+| Lacan / Lacam | Roconière / Roconières | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1738-14, C1739-179, C1739-181 |
+| Lacan / Lacam | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe, Verwandtschaft, Zeuge oder Amt | C1737b-19, C1738-14, C1739-16 |
 | Lacan / Lacam | Vidal / Vidalet | Ehe, Verwandtschaft | C1738-14 |
 | Lacassaigne | Moles / Molès / Molas | Patenschaft | C1738-140 |
 | Lacombe | Lafargue | Ehe, Verwandtschaft | C1739-80 |
@@ -1594,7 +1719,7 @@ graph LR
 | Lacombe | Marnières | Ehe, Verwandtschaft | C1737b-17, C1738-112 |
 | Lacombe | Michel / Miquel | Patenschaft | MS1732-22 |
 | Lacombe | Miramon / Miramond | Zeuge oder Amt | C1738-57 |
-| Lacombe | Moret | Patenschaft | C1739-75 |
+| Lacombe | Moret / de Moret | Patenschaft | C1739-75 |
 | Lacombe | Pechcontal | Ehe, Verwandtschaft | MS1732-22 |
 | Lacombe | Pichon | Zeuge oder Amt | C1737b-57 |
 | Lacombe | Picontal | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1738-144, C1738-98, C1739-14, C1739-32, C1739-91 |
@@ -1607,7 +1732,7 @@ graph LR
 | Lacoste / Lacau | Laporte | Ehe, Verwandtschaft | C1739-11, MS1787-40 |
 | Lacoste / Lacau | Loubradou | Zeuge oder Amt | R1771-5 |
 | Lacoste / Lacau | Marty | Verwandtschaft | B1771-2 |
-| Lacoste / Lacau | Maynard / Meynard | Ehe, Verwandtschaft | C1737-13 |
+| Lacoste / Lacau | Maynard / Meynard | Ehe, Verwandtschaft, Patenschaft | C1737-13, C1739-145, C1739-178 |
 | Lacoste / Lacau | Michel / Miquel | Patenschaft | C1737a-22 |
 | Lacoste / Lacau | Nelles | Ehe, Verwandtschaft | MS1787-9 |
 | Lacoste / Lacau | Pagès / Pagés | Ehe, Verwandtschaft | C1737a-22 |
@@ -1616,6 +1741,7 @@ graph LR
 | Lacoste / Lacau | Savi / Savimurguet | Ehe, Verwandtschaft, Patenschaft | C1737a-16, C1739-58 |
 | Lacoste / Lacau | Serrières / Sevières | Zeuge oder Amt | R1771-5 |
 | Lacoste / Lacau | Teulières | Ehe, Verwandtschaft, Patenschaft | C1737a-22, MS1787-14, MS1787-42 |
+| Lacoste-Monlauzun | Viguier | Ehe | C1739-177 |
 | Ladauge | Laffite / Lafite | Arbeit | MS1735-16 |
 | Ladoux | Palafré | Ehe, Verwandtschaft | C1737-14, C1737a-58 |
 | Ladoux | Poujol | Patenschaft | C1737a-58 |
@@ -1648,6 +1774,7 @@ graph LR
 | Lafon / Lafond / Lafont | Mercadier / Mercadié | Ehe | R1731-10 |
 | Lafon / Lafond / Lafont | Molinié | Patenschaft | C1737a-33 |
 | Laforêt | Segui / Seguy | Patenschaft | C1737a-46 |
+| Laforêt | Thuet | Patenschaft | C1739-176 |
 | Lagane | Veyrès / Vayrès | Patenschaft | MS1731-12 |
 | Lagarde | Rochin | Zeuge oder Amt | R1730-37, R1730-48 |
 | Lagentié | Massip | Ehe, Verwandtschaft | MS1755-5 |
@@ -1661,36 +1788,39 @@ graph LR
 | Lapeile | Michel / Miquel | Zeuge oder Amt | C1738b-47 |
 | Lapeile | Pellegarric | Zeuge oder Amt | C1739-24 |
 | Lapeile | Pujol | Zeuge oder Amt | C1737b-34 |
-| Lapise | Tierdebart | Ehe, Verwandtschaft | C1738-83 |
+| Lapise | Tierdebart | Ehe, Verwandtschaft | C1738-83, C1739-187 |
 | Laporte | Ruamps / Ruans | Zeuge oder Amt | U1730-3, U1730-9 |
-| Lasserre / Laserre | Vayssière / Vaissière | Ehe, Zeuge oder Amt | C1738-15 |
-| Lasserre / Laserre | de Longueval de Nicourbi | Zeuge oder Amt | C1737b-41 |
+| Laserre / Lasserre | Vayssière / Vaissière | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-15, C1739-139 |
+| Laserre / Lasserre | de Longueval de Nicourbi | Zeuge oder Amt | C1737b-41 |
 | Laujou | Nouailles | Zeuge oder Amt | B1771-11 |
 | Laurens | Massip | Ehe, Verwandtschaft | C1738-141 |
-| Laurens | Mauruc / Maurue | Patenschaft | C1738-141 |
+| Laurens | Maurue / Mauruc | Patenschaft | C1738-141 |
 | Laval | Perry / Périé / Periés / Perri | Zeuge oder Amt | MS1755-1 |
 | Lavernhe | Lugan | Zeuge oder Amt | C1737-11 |
-| Lavernhe | Prevot / Prévôt / de Prévôt | Patenschaft, Zeuge oder Amt | C1737b-9, C1738b-25, MS1735-5 |
+| Lavernhe | Prevot / Prévôt / de Prévôt | Patenschaft, Zeuge oder Amt | C1737b-9, C1738b-25, C1740-6, MS1735-5 |
 | Lavernhe | Rafi | Zeuge oder Amt | C1738b-24 |
+| Lavernhe | Sabatié | Patenschaft | C1740-6 |
 | Lavernhe | Teulières | Patenschaft | C1739-78 |
 | Laveyrie | Mour | Ehe, Verwandtschaft | C1737b-45 |
 | Laëns | Natalis | Patenschaft | R1730-24 |
 | Laëns | Rouzau / Rousseau | Patenschaft | R1730-55 |
-| Lengou | Sales / Sabès | Patenschaft | R1730-15 |
+| Lengou | Sales / Salès / Sabès | Patenschaft | R1730-15 |
 | Lengou | Souliac | Patenschaft | R1730-15 |
 | Lengou | Thou | Ehe, Verwandtschaft | R1730-15 |
-| Leris | Pagès / Pagés | Ehe, Verwandtschaft | C1737-20 |
+| Leris | Pagès / Pagés | Ehe, Verwandtschaft, Zeuge oder Amt | C1737-20, C1739-143 |
 | Lescot | Souloumiac | Ehe, Verwandtschaft | C1797-3 |
 | Lhospital / Lhôpital | Pionche | Arbeit | S1908-29 |
 | Lhospital / Lhôpital | Sabatié | Patenschaft | MS1732-19 |
 | Liausu | Michel / Miquel | Patenschaft | C1737b-43 |
 | Liausu | Pagès / Pagés | Zeuge oder Amt | C1737a-72 |
+| Lieutard | Prunes / Prunet | Patenschaft | C1740-12 |
 | Limonnés | Teulières | Ehe, Verwandtschaft | C1738-113 |
 | Linon | Massip | Ehe, Verwandtschaft | C1737a-36 |
-| Linon | Queilles | Ehe, Verwandtschaft | C1737-4, C1738-106, C1747-1 |
+| Linon | Queilles | Ehe, Verwandtschaft | C1737-4, C1738-106, C1739-147, C1747-1 |
 | Linon | Relié | Zeuge oder Amt | C1737a-36 |
-| Linon | Rousset / Rouzet / de Rouzet / Roux | Patenschaft | C1737-4 |
+| Linon | Rousset / Rouzet / de Rouzet / Roux / Roudès | Patenschaft | C1737-4, C1739-147 |
 | Linon | Sicard / de Sicard / Ricard | Patenschaft | C1737b-56 |
+| Linon | de Lauzières | Patenschaft | C1739-147 |
 | Lombral / Lombrat | Michel / Miquel | Ehe, Verwandtschaft | MS1737-4 |
 | Lombral / Lombrat | Prunes / Prunet | Ehe, Verwandtschaft | R1730-11 |
 | Lombral / Lombrat | Terrieux / Terrieu | Ehe, Verwandtschaft | C1737b-50 |
@@ -1711,7 +1841,7 @@ graph LR
 | Longueville | Valade / Valada | Arbeit | MS1732-4, MS1732-8 |
 | Lonjon | Massip | Patenschaft | C1737b-11 |
 | Lonjoun | Massip | Ehe, Verwandtschaft | C1737b-11 |
-| Loubières | Neuville | Ehe, Verwandtschaft | C1738-11 |
+| Loubières | Neuville / Nauville | Ehe, Verwandtschaft | C1738-11, C1739-161 |
 | Loubradou | Resseguié | Patenschaft | R1730-35 |
 | Loubradou | Rey | Patenschaft | R1731-31 |
 | Loubradou | Rouzel | Patenschaft | R1731-19 |
@@ -1735,11 +1865,12 @@ graph LR
 | Marciel | Moles / Molès / Molas | Zeuge oder Amt | C1737-9 |
 | Marciel | Perry / Périé / Periés / Perri | Ehe, Verwandtschaft, Patenschaft | C1737-8, C1738-79, C1739-123, C1739-86 |
 | Marciel | Relié | Zeuge oder Amt | C1737a-38 |
-| Marciel | Sales / Sabès | Ehe, Verwandtschaft | C1737-8 |
+| Marciel | Sales / Salès / Sabès | Ehe, Verwandtschaft | C1737-8 |
 | Marciel | Veyrès / Vayrès | Patenschaft | C1738-51 |
 | Marciel | Vialard / Vialars | Ehe, Verwandtschaft, Patenschaft | C1738-122 |
-| Marciel | Vidal / Vidalet | Ehe, Verwandtschaft | C1738-51 |
+| Marciel | Vidal / Vidalet | Ehe, Verwandtschaft | C1738-51, C1739-154 |
 | Marcilhac / Marcillac | Martin | Ehe, Verwandtschaft | C1747-2 |
+| Marcilhac / Marcillac | Maynard / Meynard | Patenschaft | C1739-178 |
 | Marcilhac / Marcillac | Rebellet / Rebellat | Ehe | C1739-50 |
 | Marcilhac / Marcillac | Vaysset / Vaysse | Ehe, Verwandtschaft | C1739-50 |
 | Marconié | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | MS1735-5 |
@@ -1754,8 +1885,10 @@ graph LR
 | Martin | Selavessat | Ehe, Verwandtschaft | C1739-79 |
 | Martin | Soulié | Patenschaft | C1738-116 |
 | Martin | Teulières | Patenschaft | C1737a-21 |
+| Martin | Vigouroux / Vigourdoux | Patenschaft | C1739-192 |
 | Massieye | Moisset / Moysset | Patenschaft | C1737a-50 |
 | Massieye | Ouvrié | Ehe, Zeuge oder Amt | C1737a-81, C1739-83 |
+| Massieye | Roujol | Patenschaft | C1739-171 |
 | Massieye | Saint-Geniès / Saint-Géniès | Zeuge oder Amt | C1737a-81 |
 | Massieye | Souillé | Zeuge oder Amt | C1737a-81 |
 | Massip | Michel / Miquel | Patenschaft | MS1735-25 |
@@ -1768,32 +1901,37 @@ graph LR
 | Massip | Sol / de Sol | Patenschaft | C1737b-55 |
 | Massip | Soulié | Patenschaft | MS1737-10 |
 | Massip | Teissedou | Patenschaft, Zeuge oder Amt | C1737b-51, C1738-149 |
-| Massip | Touzéry | Patenschaft | MS1735-25 |
+| Massip | Touzéry / Tousseri | Patenschaft | MS1735-25 |
 | Massip | Vigourdan | Zeuge oder Amt | C1739-62 |
 | Massipou | Mestre | Verwandtschaft | MS1732-26 |
+| Masuc | Palesi | Patenschaft | C1739-169 |
 | Masuc | Prevot / Prévôt / de Prévôt | Ehe, Verwandtschaft, Patenschaft | C1738-61 |
 | Masuc | Valade / Valada | Patenschaft | C1739-2 |
 | Matares | Prunières | Ehe, Verwandtschaft, Patenschaft | R1731-4 |
 | Maurel | Vernhes | Patenschaft | R1729b-1 |
 | Maurier | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | C1738b-25 |
-| Mauruc / Maurue | Rigal | Patenschaft | C1739-130 |
+| Maurue / Mauruc | Rigal | Patenschaft | C1739-130 |
 | Maynard / Meynard | Perry / Périé / Periés / Perri | Patenschaft | C1739-114 |
 | Maynard / Meynard | Peyroutou | Patenschaft | MS1735-14 |
 | Maynard / Meynard | Queilles | Patenschaft | MS1731-14 |
 | Maynard / Meynard | Rebellet / Rebellat | Ehe, Zeuge oder Amt | C1739-26, C1739-50 |
 | Maynard / Meynard | Valès / Valette | Ehe, Verwandtschaft | MS1787-19 |
+| Maynard / Meynard | Vivens | Ehe, Verwandtschaft | C1739-178, C1740-8 |
 | Mazue | Palmié | Zeuge oder Amt | MS1787-18 |
 | Mercadier / Mercadié | Prevot / Prévôt / de Prévôt | Ehe, Verwandtschaft | C1738-76, C1738b-33 |
 | Merveilles | Prunes / Prunet | Patenschaft | C1737-25 |
 | Mestre | Soulié | Ehe, Verwandtschaft | MS1732-26, MS1737-10 |
-| Michel / Miquel | Poujard | Ehe, Zeuge oder Amt | C1738b-19 |
+| Michel / Miquel | Poujard | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1738b-19, C1739-150 |
 | Michel / Miquel | Prevot / Prévôt / de Prévôt | Ehe, Verwandtschaft | C1737a-59 |
 | Michel / Miquel | Queilles | Patenschaft | C1737-5 |
+| Michel / Miquel | Ratié | Patenschaft | C1739-175 |
 | Michel / Miquel | Rival | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-59, C1738-90 |
 | Michel / Miquel | Rouyré | Ehe, Verwandtschaft | C1738b-47 |
 | Michel / Miquel | Sabatié | Ehe, Verwandtschaft | C1738-85 |
 | Michel / Miquel | Terrieux / Terrieu | Zeuge oder Amt | LC1730-1 |
 | Michel / Miquel | Teulières | Patenschaft | C1738-113 |
+| Michel / Miquel | Touzéry / Tousseri | Ehe, Verwandtschaft | C1739-175 |
+| Michel / Miquel | Vaysset / Vaysse | Ehe | C1740-4 |
 | Michel / Miquel | Vayssière / Vaissière | Zeuge oder Amt | LC1730-26 |
 | Michel / Miquel | de Lolmie | Arbeit | LC1730-26 |
 | Mieu | Perry / Périé / Periés / Perri | Ehe, Verwandtschaft | C1737-8 |
@@ -1806,7 +1944,7 @@ graph LR
 | Miramon / Miramond | Teulières | Zeuge oder Amt | C1738-103 |
 | Miramon / Miramond | Vignardou | Zeuge oder Amt | C1739-59 |
 | Moisset / Moysset | Ouvrié | Patenschaft | C1737a-50 |
-| Moisset / Moysset | Vigourdan | Ehe, Verwandtschaft | C1739-62 |
+| Moisset / Moysset | Vigourdan | Ehe, Verwandtschaft | C1739-186, C1739-62 |
 | Moles / Molès / Molas | Mourgués | Zeuge oder Amt | C1738-75 |
 | Moles / Molès / Molas | Pelissié | Zeuge oder Amt | C1737b-22 |
 | Moles / Molès / Molas | Perry / Périé / Periés / Perri | Zeuge oder Amt | C1739-67 |
@@ -1819,7 +1957,7 @@ graph LR
 | Molinié | Pradines | Ehe, Verwandtschaft | C1739-13 |
 | Molinié | Richard | Zeuge oder Amt | C1739-102 |
 | Molinié | Rival | Zeuge oder Amt | C1737a-59 |
-| Molinié | Roques | Ehe | C1739-13 |
+| Molinié | Roques | Ehe, Verwandtschaft | C1739-13, C1739-172 |
 | Molinié | Saleles / Salèles | Ehe, Verwandtschaft, Patenschaft | C1737a-14, C1737b-40, C1739-1 |
 | Molinié | Sol / de Sol | Zeuge oder Amt | C1739-103 |
 | Molinié | Teulières | Zeuge oder Amt | MS1732-25 |
@@ -1830,7 +1968,8 @@ graph LR
 | Mondot | Panissart | Ehe, Verwandtschaft | C1738b-26 |
 | Monmoutou | Sarramégane | Arbeit | LC1730-3 |
 | Montet | Per | Ehe, Verwandtschaft, Patenschaft | C1737a-34 |
-| Moret | Soulié | Zeuge oder Amt | MS1731-18 |
+| Moret / de Moret | Rigou | Patenschaft | C1739-160 |
+| Moret / de Moret | Soulié | Zeuge oder Amt | MS1731-18 |
 | Moulet / Mousset | Olié | Ehe, Verwandtschaft, Patenschaft | MS1732-3 |
 | Moulet / Mousset | Rival | Patenschaft | C1739-109 |
 | Moulet / Mousset | Savi / Savimurguet | Ehe, Verwandtschaft, Patenschaft | MS1787-31 |
@@ -1844,11 +1983,12 @@ graph LR
 | Mourgués | Sabatié | Patenschaft | C1739-15 |
 | Narbes | Secoundat | Zeuge oder Amt | R1731-11 |
 | Narbes | Soulié | Zeuge oder Amt | R1731-11 |
-| Neuville | Roujol | Patenschaft | C1737b-53 |
+| Neuville / Nauville | Pradines | Zeuge oder Amt | C1739-161 |
+| Neuville / Nauville | Roujol | Patenschaft | C1737b-53 |
 | Nonals | Portal | Ehe, Verwandtschaft | MS1787-23 |
 | Nouailles | Roulre | Zeuge oder Amt | B1771-9 |
 | Novalles | Valès / Valette | Ehe, Verwandtschaft, Patenschaft | R1729b-17 |
-| Noyé | Verliac | Ehe, Verwandtschaft | C1737a-29 |
+| Noyé | Verlihac / Verliac | Ehe, Verwandtschaft | C1737a-29, C1739-182 |
 | Olieu / Oulieu | Pouselgues / Pouzelgues | Patenschaft | MS1732-21 |
 | Oustry | Tournon | Ehe, Verwandtschaft, Patenschaft | C1738-66 |
 | Ouvrié | Sudre / Sudré | Ehe, Verwandtschaft | C1737a-81 |
@@ -1856,6 +1996,7 @@ graph LR
 | Pagès / Pagés | Saint-Jean / de Saint-Jean | Zeuge oder Amt | C1738-139 |
 | Pagès / Pagés | Saleles / Salèles | Zeuge oder Amt | C1737a-72 |
 | Pagès / Pagés | Sarroubert / Sarrobert | Zeuge oder Amt | C1738b-35 |
+| Pagès / Pagés | Sirech | Patenschaft | C1740-9 |
 | Pagès / Pagés | Sol / de Sol | Ehe, Verwandtschaft | C1737b-55, C1739-106 |
 | Pagès / Pagés | Souillé | Ehe, Zeuge oder Amt | C1738-139 |
 | Pagès / Pagés | Vayssière / Vaissière | Zeuge oder Amt | C1738-139 |
@@ -1863,7 +2004,7 @@ graph LR
 | Palmié | Rey | Verwandtschaft | S1908-10 |
 | Palmié | Rossal-Delisle | Verwandtschaft | S1908-23 |
 | Palmié | Serres | Ehe, Verwandtschaft, Patenschaft | MS1787-15, MS1787-18 |
-| Palmié | Thuet | Verwandtschaft | S1907-2, S1908-2 |
+| Palmié | Thuet | Ehe, Verwandtschaft | C1739-176, S1907-2, S1908-2 |
 | Palot / Patot | Reillé | Patenschaft | C1738b-31 |
 | Palot / Patot | Vignals | Patenschaft | C1738b-31 |
 | Panissart | Perry / Périé / Periés / Perri | Ehe, Patenschaft, Zeuge oder Amt | C1738b-26, C1739-67 |
@@ -1879,17 +2020,19 @@ graph LR
 | Parrau / de Parrau | de Laborie | Ehe, Verwandtschaft | C1738b-29 |
 | Parre | Rey | Patenschaft | C1737a-41 |
 | Parre | Soulinhac | Zeuge oder Amt | C1738-62 |
+| Payon | Pomiès / Pomiés | Patenschaft | C1739-173 |
 | Pecoul | Rebières / Ribières | Zeuge oder Amt | C1737a-12 |
 | Peirade | Resseguié | Patenschaft | R1730-49 |
 | Pellegarric | Ramondou | Patenschaft | C1738b-1 |
 | Per | Treilles / Treilhes / Treille | Ehe, Verwandtschaft, Patenschaft | MS1787-13 |
 | Perbosc | Quercy | Ehe, Verwandtschaft | R1731-32 |
 | Perbosc | Ramounichou | Zeuge oder Amt | LC1730-23 |
+| Perges | Veyrès / Vayrès | Ehe, Verwandtschaft | C1740-5 |
 | Perry / Périé / Periés / Perri | Portal | Ehe, Verwandtschaft | MS1787-8 |
 | Perry / Périé / Periés / Perri | Pouselgues / Pouzelgues | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1737-2, C1737a-32, C1738-34 |
 | Perry / Périé / Periés / Perri | Queilles | Patenschaft | C1737-2 |
 | Perry / Périé / Periés / Perri | Roques | Patenschaft | C1739-86 |
-| Perry / Périé / Periés / Perri | Sales / Sabès | Patenschaft | C1739-86 |
+| Perry / Périé / Periés / Perri | Sales / Salès / Sabès | Patenschaft | C1739-86 |
 | Petillan | Serrières / Sevières | Zeuge oder Amt | R1771-6 |
 | Peyrières | Raynal / Reynal | Ehe, Verwandtschaft | C1738-87, C1739-66, MS1735-13 |
 | Pichon | Raf | Ehe, Verwandtschaft | C1737b-57 |
@@ -1901,11 +2044,13 @@ graph LR
 | Picou / Pichou | Sol / de Sol | Ehe, Verwandtschaft | C1739-103 |
 | Plainecassagne | Secue / Sicue | Patenschaft | C1739-41 |
 | Plantade | Poulard | Patenschaft | C1737b-42 |
-| Pomiès / Pomiés | Rousset / Rouzet / de Rouzet / Roux | Ehe, Verwandtschaft | C1739-118 |
+| Pomiès / Pomiés | Rousset / Rouzet / de Rouzet / Roux / Roudès | Ehe, Verwandtschaft | C1739-118 |
 | Pomiès / Pomiés | Saleles / Salèles | Patenschaft | C1739-1 |
+| Pomiès / Pomiés | Sol / de Sol | Ehe, Verwandtschaft | C1739-173 |
 | Pomiès / Pomiés | Solm | Ehe, Verwandtschaft | C1737b-49 |
 | Pomiès / Pomiés | Solviès | Ehe, Verwandtschaft | C1738b-42 |
 | Pomiès / Pomiés | Souliagou | Patenschaft | C1737b-49 |
+| Portal | Reillé | Patenschaft | C1739-184 |
 | Portal | Relié | Ehe, Verwandtschaft | C1737a-38 |
 | Portal | Saleles / Salèles | Arbeit | MS1787-8 |
 | Portal | Soubry | Patenschaft | R1730-18 |
@@ -1913,15 +2058,19 @@ graph LR
 | Portal | Théron | Patenschaft | MS1787-8 |
 | Portal | Verdié | Ehe, Verwandtschaft, Patenschaft | R1730-33 |
 | Poujard | Prevot / Prévôt / de Prévôt | Zeuge oder Amt | C1738b-19 |
+| Poujard | Sarroubert / Sarrobert | Patenschaft | C1739-150 |
 | Poujol | Serres | Patenschaft | U1730-7 |
 | Poujol | Vialard / Vialars | Zeuge oder Amt | U1730-7 |
 | Pouselgues / Pouzelgues | Prunières | Zeuge oder Amt | C1737b-6 |
 | Pouselgues / Pouzelgues | Souillé | Patenschaft | C1739-29 |
 | Pouzergues | Quercy | Zeuge oder Amt | R1730-7 |
-| Pradines | Roques | Zeuge oder Amt | C1739-13 |
+| Pradal | Soulié | Ehe, Verwandtschaft | C1739-174 |
+| Pradines | Roques | Zeuge oder Amt | C1739-13, C1739-172 |
+| Pradines | Rucapel | Patenschaft | C1739-149 |
 | Pradines | Souliniac | Patenschaft | C1738-25 |
 | Pradines | Treillou | Zeuge oder Amt | C1738b-7 |
 | Pradines | Valès / Valette | Ehe, Verwandtschaft | C1738b-7 |
+| Prevot / Prévôt / de Prévôt | Prouysset | Patenschaft | C1739-148 |
 | Prevot / Prévôt / de Prévôt | Pujol | Patenschaft | MS1732-24 |
 | Prevot / Prévôt / de Prévôt | Richard | Ehe, Verwandtschaft | C1739-102 |
 | Prevot / Prévôt / de Prévôt | Rieucau | Patenschaft | MS1755-4 |
@@ -1930,7 +2079,7 @@ graph LR
 | Prevot / Prévôt / de Prévôt | Sicard / de Sicard / Ricard | Zeuge oder Amt | MS1735-5 |
 | Prevot / Prévôt / de Prévôt | Théron | Patenschaft | C1737a-13, C1738-63 |
 | Prevot / Prévôt / de Prévôt | Venerailles / Vénérailles | Ehe, Verwandtschaft | C1738b-25 |
-| Prunes / Prunet | Souillé | Ehe, Verwandtschaft | C1737-25, C1738-139 |
+| Prunes / Prunet | Souillé | Ehe, Verwandtschaft, Patenschaft | C1737-25, C1738-139, C1740-12 |
 | Prunes / Prunet | Tibaudet | Patenschaft | R1730-11 |
 | Prunes / Prunet | Vigourdan | Patenschaft | C1738-77 |
 | Quandh / Quans | Viguié | Zeuge oder Amt | LC1730-8 |
@@ -1952,6 +2101,7 @@ graph LR
 | Rigail | Valade / Valada | Verwandtschaft | S1908-30 |
 | Rigal | Souliagou | Patenschaft | C1738-17 |
 | Rigal | Teulières | Ehe, Verwandtschaft | C1738-133, C1738-17, C1739-130, C1739-134 |
+| Rigou | de Saint-Vincent de la Bastide d'Antejac | Patenschaft | C1739-160 |
 | Rival | Rochin | Zeuge oder Amt | R1730-37 |
 | Rival | Salvi | Patenschaft | C1739-111 |
 | Rival | Veyrès / Vayrès | Ehe | C1739-133 |
@@ -1963,13 +2113,14 @@ graph LR
 | Roumégous | Sicard / de Sicard / Ricard | Ehe, Verwandtschaft, Patenschaft | C1738b-16, C1739-88 |
 | Roumégous | Vigourdan | Zeuge oder Amt | C1739-62 |
 | Rouquier | Souloumiac | Patenschaft | B1771-8 |
-| Rousset / Rouzet / de Rouzet / Roux | Vayssière / Vaissière | Zeuge oder Amt | LC1730-10 |
-| Rousset / Rouzet / de Rouzet / Roux | de Lolmie | Ehe, Verwandtschaft | LC1730-10, S1908-32 |
+| Rousset / Rouzet / de Rouzet / Roux / Roudès | Vayssière / Vaissière | Zeuge oder Amt | LC1730-10 |
+| Rousset / Rouzet / de Rouzet / Roux / Roudès | de Lolmie | Ehe, Verwandtschaft | LC1730-10, S1908-32 |
 | Ruamps / Ruans | Serni / Sarni | Patenschaft | U1730-3 |
 | Ruamps / Ruans | Soulié | Patenschaft | MS1735-19 |
 | Ruamps / Ruans | Vidal / Vidalet | Patenschaft | C1739-96 |
 | Rulié / Rullié | Vigourdan | Ehe, Verwandtschaft, Patenschaft | C1738-77 |
 | Sabatié | Soulié | Ehe, Verwandtschaft | MS1731-18, MS1735-19 |
+| Sabatié | Vaysset / Vaysse | Zeuge oder Amt | C1740-4 |
 | Sabatié | Veyrès / Vayrès | Ehe, Verwandtschaft, Zeuge oder Amt | C1737a-52 |
 | Saclet | Soulinhac | Ehe, Zeuge oder Amt | C1738-31 |
 | Saiset / Seysset | Treillou | Patenschaft | C1739-12 |
@@ -1990,6 +2141,7 @@ graph LR
 | Sol / de Sol | Teulières | Ehe, Patenschaft, Zeuge oder Amt | C1739-103, C1739-64 |
 | Sol / de Sol | Treilles / Treilhes / Treille | Zeuge oder Amt | C1737b-37 |
 | Sol / de Sol | Valade / Valada | Zeuge oder Amt | C1739-5 |
+| Souillé | Verlihac / Verliac | Patenschaft | C1739-182 |
 | Soulinhac | Vidal / Vidalet | Patenschaft | C1738b-32 |
 | Soulinhac | Vignardou | Patenschaft | C1739-53 |
 | Soulinhac | de Brun | Ehe, Verwandtschaft | C1738b-32, C1739-21 |
@@ -1999,13 +2151,14 @@ graph LR
 | Teissedou | Vayssière / Vaissière | Zeuge oder Amt | C1738-15 |
 | Teissedou | de Crozat | Ehe, Verwandtschaft | C1737b-51 |
 | Terral | Teysseyre | Zeuge oder Amt | MS1787-34 |
-| Teulières | Touzéry | Arbeit | MS1731-7 |
+| Teulières | Touzéry / Tousseri | Arbeit | MS1731-7 |
 | Teysseyre | Valès / Valette | Zeuge oder Amt | MS1787-34 |
+| Théron | de Dupré | Patenschaft | C1739-152 |
 | Timbal | Valès / Valette | Patenschaft | R1729b-17 |
 | Treilles / Treilhes / Treille | Vigouroux / Vigourdoux | Patenschaft | C1737b-39 |
-| Treillou | Valès / Valette | Ehe, Verwandtschaft | C1738b-7, C1739-12 |
+| Treillou | Valès / Valette | Ehe, Verwandtschaft | C1738b-7, C1739-12, C1739-138 |
 | Treillou | Vidau | Ehe, Verwandtschaft, Patenschaft | C1737a-9 |
 | Treillou | Viguié | Zeuge oder Amt | C1738b-7 |
 | Valade / Valada | Veyrès / Vayrès | Arbeit | MS1731-12 |
-| Vayssière / Vaissière | Veyriou | Ehe, Verwandtschaft, Zeuge oder Amt | C1738-15 |
+| Vayssière / Vaissière | Veyriou / Vayriou | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1738-15, C1739-139 |
 | Veyrès / Vayrès | Vigourdan | Patenschaft | C1738-18 |

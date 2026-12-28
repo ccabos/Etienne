@@ -284,7 +284,7 @@ ffonsagrive   françois fabre   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-7.1 | françois fonsagrive | Bräutigam | marchand (Kaufmann); Sieur; Caussade; unterschreibt | François Fonsagrive, Kaufmann |
-| C1737b-7.2 | antoine fonsagrive | Vater des Bräutigams | marchand (Kaufmann); Caussade; Der Beruf ist aus dem Stand des Sohnes erschlossen |  |
+| C1737b-7.2 | antoine fonsagrive | Vater des Bräutigams | marchand (Kaufmann); Caussade; Der Beruf ist aus dem Stand des Sohnes erschlossen | Antoine Fonsagrive, Kaufmann für Nadeln und Kurzwaren |
 | C1737b-7.3 | catherine fourniols | Braut | Caussade | Catherine Fourniols, verh. Fonsagrive |
 | C1737b-7.4 | jean fourniols | Vater der Braut | Caussade |  |
 | C1737b-7.5 | jean Molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
@@ -337,9 +337,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-9.1 | Marie Lavernhe | Kind | Caussade |  |
-| C1737b-9.2 | jean Lavernhe | Vater | chapelier (Hutmacher); Caussade |  |
-| C1737b-9.3 | susanne Estaries | Mutter | Caussade |  |
+| C1737b-9.1 | Marie Lavernhe | Kind | Caussade | Marie Lavernhe (Kind) |
+| C1737b-9.2 | jean Lavernhe | Vater | chapelier (Hutmacher); Caussade | Jean Lavernhe, Hutmacher |
+| C1737b-9.3 | susanne Estaries | Mutter | Caussade | Suzanne Estaries, verh. Lavernhe |
 | C1737b-9.4 | jean Estaries | Pate | marchand (Kaufmann); kann nicht unterschreiben |  |
 | C1737b-9.5 | marie prevot | Patin | kann nicht unterschreiben |  |
 
@@ -490,7 +490,7 @@ Lacroix vic‹aire›
 | C1737b-14.1 | catherine berbié | Kind | Caussade | Catherine Berbié (Kind) |
 | C1737b-14.2 | guillaume berbié | Vater | tailleur (Schneider); Caussade | Guillaume Berbié, Schneider |
 | C1737b-14.3 | toinete Laserre | Mutter | Caussade | Antoinette Laserre, verh. Berbié |
-| C1737b-14.4 | maffré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben |  |
+| C1737b-14.4 | maffré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben | Maffre Prévôt, Wollkämmer |
 | C1737b-14.5 | jeanne mauruc | Patin | kann nicht unterschreiben; Lesung unsicher |  |
 
 
@@ -658,7 +658,7 @@ Lacroix vic‹aire›   Joseph Lasserre.
 | C1737b-20.2 | pierre cabos | Vater | tisserand (Weber); Caussade | Pierre Cabos, Weber |
 | C1737b-20.3 | jeanne segond | Mutter | Caussade | Jeanne Segond, verh. Cabos |
 | C1737b-20.4 | joseph Lasserre | Pate | boulanger (Bäcker); unterschreibt |  |
-| C1737b-20.5 | Marguerite cabos | Patin | kann nicht unterschreiben | Marguerite Cabos, Patin 1737 |
+| C1737b-20.5 | Marguerite cabos | Patin | kann nicht unterschreiben | Marguerite Cabos, verh. Veyrès |
 
 
 ## C1737b-21 · Begräbnis · Marie-Jeanne Doumerc (Kind)
@@ -1086,7 +1086,7 @@ Lacroix vic‹aire›
 | C1737b-36.1 | Anne delrieu | Kind | Caussade |  |
 | C1737b-36.2 | jean delrieu | Vater | tisserand (Weber); Caussade | Jean Delrieu, Weber |
 | C1737b-36.3 | marie prevot | Mutter | Caussade | Marie Prevot, verh. Delrieu |
-| C1737b-36.4 | mafré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben |  |
+| C1737b-36.4 | mafré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben | Maffre Prévôt, Wollkämmer |
 | C1737b-36.5 | Anne delrieu | Patin | Caussade; kann nicht unterschreiben |  |
 
 
@@ -1286,9 +1286,9 @@ Lacroix vic‹aire›   Margueritte de liau‹su›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-43.1 | joseph Miquel | Kind | Caussade |  |
-| C1737b-43.2 | jean miquel | Vater | peigneur de laine (Wollkämmer); Caussade |  |
-| C1737b-43.3 | Marguerite gibili[e?] | Mutter | Caussade; Lesung unsicher |  |
+| C1737b-43.1 | joseph Miquel | Kind | Caussade | Joseph Miquel (Kind) |
+| C1737b-43.2 | jean miquel | Vater | peigneur de laine (Wollkämmer); Caussade | Jean Miquel, Wollkämmer |
+| C1737b-43.3 | Marguerite gibili[e?] | Mutter | Caussade; Lesung unsicher | Marguerite Gibilie, verh. Miquel |
 | C1737b-43.4 | joseph Liausu | Pate | licencié en droit (Lizenziat der Rechte); Monsieur; unterschreibt | Joseph Liausu, Lizenziat der Rechte |
 | C1737b-43.5 | Marguerite Liausu | Patin | Demoiselle; Caussade; unterschreibt | Marguerite Liausu |
 
@@ -1559,7 +1559,7 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-52.1 | jacques mouysset | verstorben | maître d'école (Schulmeister); Caussade; 40 Jahre alt |  |
+| C1737b-52.1 | jacques mouysset | verstorben | maître d'école (Schulmeister); Caussade; 40 Jahre alt | Jacques Moysset, Schulmeister |
 | C1737b-52.2 | françois grimal | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
 | C1737b-52.3 | jean delteil | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
 

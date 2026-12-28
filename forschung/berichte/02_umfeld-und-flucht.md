@@ -21,9 +21,9 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 
 **Schnell getauft.** In Caussade lagen 1737, 1738 und 1747 bei 118 von 167 Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als sechs. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
 
-**Früh gestorben.** Von 99 Kindern, die 1737 in Caussade getauft wurden, waren im September 1738 mindestens 26 tot ([Bericht 09](09_caussade-1737-1738.md)), im Oktober 1740 mindestens 43 ([Bericht 11](11_caussade-1740.md)). In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
+**Früh gestorben.** Von 99 Kindern, die 1737 in Caussade getauft wurden, waren im September 1738 mindestens 26 tot ([Bericht 09](09_caussade-1737-1738.md)), im September 1741 mindestens 44 ([Bericht 12](12_caussade-1740-1741.md)). In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
 
-**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Handwerk und Textil prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. Unter den 325 Vätern und Bräutigamen von Januar 1737 bis Oktober 1740 sind Tagelöhner (50) sowie Bauern und Pächter (44) am häufigsten, dann Weber (24), Schuhmacher (23), Zimmerleute (12), Maurer (11) und Müller (10). Alle Berufe mit Belegen stehen in [berufe.md](../personen/berufe.md). [Beleg]
+**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Handwerk und Textil prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. Unter den 381 Vätern und Bräutigamen von Januar 1737 bis September 1741 sind Tagelöhner und Landarbeiter (72) sowie Bauern und Pächter (45) am häufigsten, dann Weber (29), Schuhmacher (26), Kaufleute (20), Zimmerleute, Maurer, Wollkämmer und Müller (je 12). Alle Berufe mit Belegen stehen in [berufe.md](../personen/berufe.md). [Beleg]
 
 **Schreiben trennt die Schichten.** Auf den Seiten von Januar 1737 bis September 1738 und von 1747 ist für 478 unterscheidbare Personen vermerkt, ob sie unterschreiben: 123 können es, 345 nicht, bei zehn schwankt es. Im engsten Umkreis von Laurens und Marie unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
 
@@ -40,17 +40,17 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 | 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
 | 1771 | **bourgeois**, verstorben | Tochter heiratet den Sohn eines königlichen Notars |
 
-**Vergleich mit den Nachbarn.** Die Seiten aus Caussade vom 3. Januar 1737 bis zum 3. Oktober 1740 nennen 325 verschiedene Väter und Bräutigame. Zugrunde liegen Taufen, Hochzeiten und Begräbnisse; wer mehrfach vorkommt, zählt einmal. Die Liste entsteht bei jedem `bauen` neu: [berufe.md](../personen/berufe.md). [Beleg]
+**Vergleich mit den Nachbarn.** Die Seiten aus Caussade vom 3. Januar 1737 bis zum 26. September 1741 nennen 381 verschiedene Väter und Bräutigame. Zugrunde liegen Taufen, Hochzeiten und Begräbnisse; wer mehrfach vorkommt, zählt einmal. Die Liste entsteht bei jedem `bauen` neu: [berufe.md](../personen/berufe.md). [Beleg]
 
 | Gruppe | Männer | Anteil |
 |---|---|---|
 | Adel („noble“) | 1 | unter 1 % |
-| Anrede „Sieur“ oder „Maître“: Kaufleute, Bürger, Advokat, Notar, Prokurator, Gerichtsschreiber, zwei Wundärzte, Schulmeister | 39, darunter Laurens Cabos | 12 % |
-| Händler ohne diese Anrede | 5 | 2 % |
-| Handwerker, Müller, Gastwirte, Fuhrmann | 168 | 52 % |
-| Bauern und Pächter | 44 | 14 % |
-| Tagelöhner | 50 | 15 % |
-| ohne Angabe | 18 | 6 % |
+| Anrede „Sieur“ oder „Maître“: Kaufleute, Bürger, Advokat, Notar, Prokurator, Gerichtsschreiber, zwei Wundärzte, Schulmeister | 45, darunter Laurens Cabos | 12 % |
+| Händler ohne diese Anrede | 5 | 1 % |
+| Handwerker, Müller, Gastwirte, Fuhrmann | 189 | 50 % |
+| Bauern und Pächter | 45 | 12 % |
+| Tagelöhner und Landarbeiter | 72 | 19 % |
+| ohne Angabe | 24 | 6 % |
 
 Eine frühere Zählung bis Mitte Juli 1737 kam auf 75 Männer, davon ebenfalls elf mit Anrede und zehn Tagelöhner. Einige Männer ohne Beruf ließen sich seither durch spätere Einträge zuordnen.
 
@@ -135,14 +135,14 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft; der Notar Antoine und Marthe Lafon, Annes spätere Schwiegereltern, lassen 1738 eine Tochter taufen | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
 | **Larrieu** | „Larieu de cabos“ unterschreibt 1730 in Réalville und 1739 in Caussade, „Cabos de Larrieu“ 1771 | wohl zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
 | **Laëns, Alauzet, Rochin** | Trauzeugen 1729; Laëns ist 1730 Pate neben Marianne Larrieu | führende Schicht von Réalville; Alauzets Akten könnten den Ehevertrag enthalten |
-| **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche; Jeannes Sohn Pierre stirbt 1738 |
+| **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche; Jeannes Sohn Pierre stirbt 1738, im Juli 1741 kommt die Tochter Jeanne zur Welt |
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
 | **Thuet** | Antoine, Onkel von Jeans Frau, war selbst mit einer Fournier verheiratet | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für das, was über Etienne gedruckt wurde (S. 263); in Caussade seit 1455 genannt (S. 387) |
 | **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
-| **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
-| **Prunes** | Etiennes Pate, Wundarzt; seine Tochter wird 1738 in der Pfarrkirche begraben | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
+| **Saint-Geniès** | Patin Etiennes 1737, Tochter des Kaufmanns Antoine; sie heiratet im November 1740 den Schulmeister ([Bericht 12](12_caussade-1740-1741.md)) | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
+| **Prunes** | Etiennes Pate, Wundarzt; er stirbt am 28. April 1741 mit etwa 47 Jahren und wird wie seine Tochter in der Pfarrkirche begraben | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld. Bei seinem Paten kann er nicht gelernt haben: Er war beim Tod des Paten noch keine vier Jahre alt |
 
 ### Die Handelsstraße der Leute aus Caussade
 
@@ -159,13 +159,13 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
-**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (Januar 1737 bis Oktober 1740, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (Januar 1737 bis September 1741, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
 
 | Name | Fund | Einordnung |
 |---|---|---|
 | Thuet | 1737 Taufe der Jeanne, 1738 Tod der Elisabeth, Töchter des Tuchunternehmers Antoine Thuet und der Jeanne Fournier ([C1737b-29](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-118](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md)) | wahrscheinlich der Onkel von Jean Cabos’ Braut ([Bericht 09](09_caussade-1737-1738.md)) |
 | **Thuet und Palmié** | 16. November 1739 Taufe der Jeanne, Tochter des Perückenmachers Sieur Jacques Thuet und der Demoiselle Palmié ([C1739-176](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md)) | erste Ehe zwischen beiden Familien, die ein Kirchenbuch belegt ([Bericht 10, Abschnitt 2](10_caussade-1738-1740.md)) |
-| Thuet | 29. Mai 1740 Taufe einer zweiten Jeanne, Tochter von Antoine Thuet und Jeanne Fournier; Paten sind dieselben wie bei der Tochter von Jacques Thuet und Demoiselle Palmié ([C1740-84](../kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md)) | erste Spur zwischen den beiden Haushalten Thuet ([Bericht 11, Abschnitt 2](11_caussade-1740.md)) |
+| Thuet | 29. Mai 1740 Taufe einer zweiten Jeanne, Tochter von Antoine Thuet und Jeanne Fournier; Paten sind dieselben wie bei der Tochter von Jacques Thuet und Demoiselle Palmié ([C1740-84](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md)) | erste Spur zwischen den beiden Haushalten Thuet ([Bericht 11, Abschnitt 2](11_caussade-1740.md)) |
 | Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1731 „Mr palmié bourgéois“ ([MS1731-4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md)) und 1733 „sieur palmié“ ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) als Besitzer eines Pachthofs in Saint-Sernin, mit denselben Halbpächtern | die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1736 „sieur palmié medecin“ als Besitzer eines Pachthofs dort ([MS1735-25](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md)) | der Arzt Thomas, der 1733 das Gut Campieu von seinem Bruder in La Rochelle kaufte; der Hof ist wahrscheinlich Campieu |

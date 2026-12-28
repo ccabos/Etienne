@@ -14,18 +14,18 @@ familien:
   - name: Palmié
     konfession: protestantisch, ein Zweig später katholisch
     bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; ein Palmié hat 1731, 1733 und 1736 Halbpächter in Saint-Sernin de Montevols, 1736 ausdrücklich der Arzt; 1782 Bruch zwischen Berlin und Campieu"
-    vorbehalt: "Pierre Palmié in Malmary (Montevols, 1788) kann nicht schreiben; eine Verwandtschaft mit den Kaufleuten ist nicht belegt"
-    belege: [S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1731-4, MS1732-13, MS1735-25, MS1787-15]
+    vorbehalt: "Pierre Palmié in Malmary (Montevols, 1788) kann nicht schreiben; eine Verwandtschaft mit den Kaufleuten ist nicht belegt; dasselbe gilt für Catherine Palmié, die 1741 in Caussade Patin beim Kind eines Wollkämmers ist"
+    belege: [C1741-115, S1908-2, S1908-3, S2019-1, S1907-2, S1908-19, S1908-21, S1908-24, S1908-26, MS1731-4, MS1732-13, MS1735-25, MS1787-15]
   - name: Fournier
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade; eine Jeanne Fournier ist 1737 die Frau des Antoine Thuet, der 1760 Onkel von Jean Cabos’ Braut heißt"
+    bekannt: "ein Fournié war bis 1682 protestantischer Konsul, Jean Fournier flog 1717 als Neubekehrter aus dem Rat; Jeanne heiratete 1760 vor einem reformierten Pastor; 1737 ist ein Pierre Fournié Gerichtsschreiber in Caussade; eine Jeanne Fournier ist 1737 die Frau des Antoine Thuet, der 1760 Onkel von Jean Cabos’ Braut heißt; der Schuhmacher Paul Fournié stirbt 1741 „in der Gemeinschaft der Kirche“, der Schuhmacher Raymond ist Sohn eines Abraham"
     vorbehalt: "Verwandtschaft zwischen diesen Personen nicht belegt"
-    belege: [S2019-1, S1908-3, S1760-1, S1760-2, C1737a-49, C1737b-29]
+    belege: [S2019-1, S1908-3, S1760-1, S1760-2, C1737a-49, C1737b-29, C1741-84, C1741-119]
   - name: Teulières
     konfession: neubekehrt, protestantischer Hintergrund
-    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1731 und 1733 hat der Advokat Teulières Halbpächter in Saint-Sernin de Montevols; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen, der am 19. Juni 1738 stirbt; im September 1737 unterschreibt er in Saint-Sernin als Taufzeuge; 1738 haben dort der Advokat und ein Notar Teulières je einen Pachthof; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
+    bekannt: "Jean Teuillères flog 1717 als Neubekehrter aus dem Rat; 1731 und 1733 hat der Advokat Teulières Halbpächter in Saint-Sernin de Montevols; 1737 lässt der Advokat Jean Teulières mit Jeanne Cabos einen Sohn Pierre taufen, der am 19. Juni 1738 stirbt; im September 1737 unterschreibt er in Saint-Sernin als Taufzeuge; 1738 haben dort der Advokat und ein Notar Teulières je einen Pachthof; im Juli 1741 wird die Tochter Jeanne getauft, Patin ist zum dritten Mal Jeanne Capsal; 1743 wird ein Advokat Jean Teuillères ohne kirchliche Ehren begraben, sehr wahrscheinlich derselbe"
     vorbehalt: "Ob der Stadtrat von 1717 derselbe Mann oder sein Vater ist, ist offen; wie Notar und Advokat verwandt waren, ist offen; die Bauern und Ziegler Teulières in Saint-Sernin de Montevols (1737, 1755, 1787–1789) sind eine andere Schicht"
-    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, C1738-103, MS1731-7, MS1732-16, MS1737-14, MS1737-25, MS1787-32, MS1787-42]
+    belege: [S1908-3, S1908-17, S1760-1, C1737a-21, C1738-103, C1741-102, MS1731-7, MS1732-16, MS1737-14, MS1737-25, MS1787-32, MS1787-42]
   - name: Delpech
     konfession: überwiegend katholisch
     bekannt: "1717 einer der wenigen Altkatholiken im Rat; 1761 führte Raymond Delpech Saint-Maurice die Streife, die Rochette festnahm; ein Zweig lebte auf Grenada; 1737 stirbt Elisabeth Delpech, Frau des Kaufmanns Jean Prévôt, „in der Gemeinschaft der heiligen Kirche“; 1738 ist der Bürger Jean Delpech in Saint-Sernin Zeuge beim Sohn des Lhospital in Gouzes"
@@ -33,14 +33,14 @@ familien:
     belege: [S1908-3, S1908-5, S1908-7, C1747-7, C1737a-76, MS1737-22]
   - name: Saint-Geniès
     konfession: nicht genannt
-    bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde; 1737 ist ein Wundarzt Etienne Saint-Geniès Trauzeuge eines Kaufmanns"
+    bekannt: "Etienne Saint-Géniès, Wundarzt, war 1761 Konsul, als Rochette verhaftet wurde; 1737 ist ein Wundarzt Etienne Saint-Geniès Trauzeuge eines Kaufmanns; Claire, Etiennes Patin, ist die Tochter des Kaufmanns Antoine und der Marie Prévôt und heiratet 1740 den Schulmeister Lacoste-Monlauzun; ein zweiter Kaufmann Antoine ist 1741 mit Marguerite de Murat verheiratet"
     vorbehalt: "Verwandtschaft mit Etiennes Patin Claire nicht belegt"
-    belege: [S1908-5, C1737-6, C1737a-81]
+    belege: [S1908-5, C1737-6, C1737a-81, C1740-153, C1741-100]
   - name: Rey
     konfession: unbekannt
-    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié; 1737 und 1740 lässt in Caussade der Weber Thomas Rey Töchter taufen, Marie und Elisabeth"
+    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié; 1737 und 1740 lässt in Caussade der Weber Thomas Rey Töchter taufen, Marie und Elisabeth; 1741 heiratet dort eine Marie Rey, Tochter des Webers Jean, einen Jean Palot"
     vorbehalt: "häufiger Name; keine dieser Verwandtschaften mit Marie ist belegt"
-    belege: [S1908-10, R1729-1, R1730-9, R1731-31, C1737a-41, C1740-112]
+    belege: [C1741-83, S1908-10, R1729-1, R1730-9, R1731-31, C1737a-41, C1740-112]
   - name: Larrieu
     konfession: nicht genannt
     bekannt: "In Réalville zweimal mit den Cabos verbunden: 1730 unterschreibt Marianne Larrieu als „Larieu de cabos“, 1771 eine Cabos als „Cabos de larrieu“ neben dem Notar Pierre Larrieu; Antoine Larrieu ist 1729 Zeuge beim Notar Alauzet"
@@ -57,8 +57,8 @@ familien:
     belege: [R1729-1, R1729b-6, R1729b-15, R1731-6]
   - name: Boudet
     konfession: protestantisch
-    bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle; 1737 stirbt in Caussade ein Kind des Bürgers Pierre Calvet und der Anne Boudet, 1738 wird eine Tochter getauft, beide Paten schreibunkundig"
-    belege: [S2019-1, S2019-3, S1908-4, C1737a-74, C1738-72]
+    bekannt: "führende Kaufmannsfamilie; 1753 ein Boudet in Rotterdam; Pierre Boudet (1705–1780) war Reeder in La Rochelle; 1737 stirbt in Caussade ein Kind des Bürgers Pierre Calvet und der Anne Boudet, 1738 und 1741 werden Töchter getauft, die Paten sind jedes Mal schreibunkundig; Marie Conté ist 1740 beim Kaufmann Pierre Boudet und 1741 bei Anne Boudet Patin"
+    belege: [S2019-1, S2019-3, S1908-4, C1737a-74, C1738-72, C1740-100, C1741-47]
   - name: Lacombe
     konfession: katholisch
     bekannt: "Notare in Caussade, die 150 Jahre lang die Stadtereignisse aufschrieben; die adligen Lacombe de Monteils stiegen aus dem Bürgertum von Caussade auf (Galabert/Boscus, S. 224); ein Géraud Lacombe ist 1737 zweimal Pate neben einer Liausu; der Notar Antoine und Marthe Lafon lassen 1738 eine Tochter taufen, Pate ist der Apotheker Jean Lacombe"
@@ -89,14 +89,14 @@ familien:
     belege: [C1737a-35, R1730-6, R1730-25]
   - name: Prunes
     konfession: nicht genannt
-    bekannt: "Etienne, Meister-Wundarzt, ist 1737 Pate Etiennes; im selben Jahr unterschreibt eine Patin „perete de prunes“; Etiennes Tochter Pétronille stirbt 1738 mit 19 Jahren und wird in der Pfarrkirche begraben"
+    bekannt: "Etienne, Meister-Wundarzt, ist 1737 Pate Etiennes; im selben Jahr unterschreibt eine Patin „perete de prunes“; seine Tochter Pétronille stirbt 1738 mit 19 Jahren, er selbst am 28. April 1741 mit etwa 47; beide liegen in der Pfarrkirche"
     vorbehalt: "Perrette ist vielleicht Pétronille, der Name ist eine Kurzform; belegt ist es nicht"
-    belege: [C1737-6, C1737a-58, C1738-26]
+    belege: [C1737-6, C1737a-58, C1738-26, C1741-69]
   - name: Liausu
     konfession: nicht genannt
-    bekannt: "stellt den königlichen Richter, der die Kirchenbücher von Caussade abzeichnet: 1737 Raymond, 1788/89 Jean; ein Liausu ohne Vornamen zeichnet schon 1730 und noch 1755 ab"
+    bekannt: "stellt den königlichen Richter, der die Kirchenbücher von Caussade abzeichnet: 1737 Raymond, 1788/89 Jean; ein Liausu ohne Vornamen zeichnet schon 1730 und noch 1755 ab; Raymonds Tochter Marguerite heiratet 1741 Pierre de Méric de Bellefon"
     vorbehalt: "Verwandtschaft zwischen beiden nicht belegt"
-    belege: [C1737a-72, C1737a-4, C1737a-23, LC1730-0, MS1755-0]
+    belege: [C1737a-72, C1737a-4, C1737a-23, LC1730-0, MS1755-0, C1741-90]
   - name: Dumas
     konfession: nicht genannt
     bekannt: "Jean, Bürger und Kaufmann, und Renée Pomiés verlieren 1737 eine Tochter; 1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade"

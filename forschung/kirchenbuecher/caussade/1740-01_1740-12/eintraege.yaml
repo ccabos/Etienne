@@ -1,6 +1,6 @@
 seite:
   id: C1740
-  titel: "Caussade, 4. Januar bis 3. Oktober 1740"
+  titel: "Caussade, 4. Januar bis 30. Dezember 1740 (ganzes Jahr)"
   ort: Caussade
   quellenart: Kirchenbuch (katholisch)
   jahr: 1740
@@ -28,15 +28,23 @@ seite:
     - {datei: seite-18.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 0", original: "i1686358-00000.jpg"}
     - {datei: seite-19.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 1", original: "i1686358-00001.jpg"}
     - {datei: seite-20.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 2", original: "i1686358-00002.jpg"}
+    - {datei: seite-21.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 3", original: "i1686358-00003.jpg"}
+    - {datei: seite-22.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 4", original: "i1686358-00004.jpg"}
+    - {datei: seite-23.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 5", original: "i1686358-00005.jpg"}
+    - {datei: seite-24.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 6", original: "i1686358-00006.jpg"}
+    - {datei: seite-25.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 7", original: "i1686358-00007.jpg"}
+    - {datei: seite-26.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 8", original: "i1686358-00008.jpg"}
+    - {datei: seite-27.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 9", original: "i1686358-00009.jpg"}
+    - {datei: seite-28.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686358, Bild 10", original: "i1686358-00010.jpg"}
   archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
   signatur: null
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00483"
   status: "vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft"
   bemerkungen:
-    - "Zwanzig Seiten ohne Lücke, das Heft beginnt mit dem Jahr. Mit Seite 18 wechselt der Ancestry-Film: Film i1686357 endet mit Bild 499, das Heft geht auf Bild i1686358-00000 weiter. Die Fortsetzung steht auf Bild i1686358-00003."
+    - "Achtundzwanzig Seiten ohne Lücke, das Heft beginnt und endet mit dem Jahr. Damit ist das Jahr 1740 vollständig erfasst; der Rest der letzten Seite ist leer. Mit Seite 18 wechselt der Ancestry-Film: Film i1686357 endet mit Bild 499, das Heft geht auf Bild i1686358-00000 weiter. Das Heft von 1741 beginnt auf Bild i1686358-00011."
     - "Kopf von Seite 1: „veu pour servir de registre a l'eglise de notre dame del fraisse de caussade pour l'année mil sept cens quarante par nous juge royal de caussade et commissaire soussigné. Liausu commissaire“."
-    - "Die Seiten 1, 3, 5, 7, 9 und 11 tragen oben die Blattnummer („premiere fueille“ bis „sixieme fueille“) und unten „ne varietur Liausu commissaire“. Ab Seite 12 fehlt beides, wie schon im zweiten Teil des Hefts von 1739."
-    - "Sechs Einträge sind von Pfarrer Feyt (Nr. 71, 79, 80, 98, 99 und 134), alle anderen von Vikar Lacroix."
+    - "Die Seiten 1, 3, 5, 7, 9 und 11 tragen oben die Blattnummer („premiere fueille“ bis „sixieme fueille“) und unten „ne varietur Liausu commissaire“. Danach fehlt beides, nur Seite 25 trägt noch einmal „septieme fueille“ und den Vermerk des Richters."
+    - "Zehn Einträge sind von Pfarrer Feyt (Nr. 71, 79, 80, 98, 99 und 134 bis 138), alle anderen von Vikar Lacroix."
 eintraege:
   - nr: 0
     art: amtspersonen
@@ -3085,3 +3093,1107 @@ eintraege:
       - {nr: 1, name: "Catherine Delteil", vn: Catherine, nn: Delteil, rolle: verstorben, g: w, alter: 14, ort: "Caussade"}
       - {nr: 2, name: "pierre Delteil", vn: Pierre, nn: Delteil, rolle: vater, g: m, beruf: "maréchal ferrant (Hufschmied)", ort: "Caussade"}
       - {nr: 3, name: "marie Bonhommé", vn: Marie, nn: Bonhommé, rolle: mutter, g: w, ort: "Caussade"}
+  - nr: 135
+    art: begraebnis
+    datum: 1740-10-09
+    ereignis: 1740-10-08
+    bild: [21]
+    rand: "[am Falz angeschnitten:] pul."
+    titel: "Jeanne Ambayrac"
+    original: |-
+      Jeanne d'ambayrac veuve d'antoine Barros cordonnier est decedée agée
+      d'anviron quatrevingts ans, aprés avoir reçu tous ses sacrements le huitiéme
+      octobre mille sept cens quarante, et a êté enterrée le Lendemain dans le —
+      cimetiere de la presente parroisse, presents jean Bacala, jean almayrac, et
+      autres parents, non signés pour ne sçavoir de ce requis par moy,
+      Feyt curé
+    uebersetzung: |-
+      Jeanne Ambayrac, Witwe des Antoine Barros (Schuhmacher), 80 Jahre alt, ist am 8. Oktober 1740 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Bacala und des Jean Almayrac. Auch andere Verwandte waren zugegen. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
+    anmerkungen:
+      - "Bis zum 13. Oktober schreibt wieder Pfarrer Feyt selbst."
+    personen:
+      - {nr: 1, name: "Jeanne d'ambayrac", vn: Jeanne, nn: Ambayrac, rolle: verstorben, g: w, alter: 80, ort: "Caussade"}
+      - {nr: 2, name: "d'antoine Barros", vn: Antoine, nn: Barros, rolle: ehemann, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade", lebt: nein}
+      - {nr: 3, name: "jean Bacala", vn: Jean, nn: Bacala, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean almayrac", vn: Jean, nn: Almayrac, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 136
+    art: taufe
+    datum: 1740-10-11
+    ereignis: 1740-10-09
+    bild: [21]
+    rand: "Bapt."
+    titel: "Pierre und Antoine Bée (Zwillinge)"
+    original: |-
+      pierre, et antoine frères jumaux fils de jean Bée tisserend, et d'anne
+      Rucapel mariés de cette ville, sont nés le neuvieme octobre mille sept cens —
+      quarante, et ont eté baptisés le onziéme des mêmes mois et an. parrain dud<it> pierre,
+      pierre Bories paigneur de laine, et marraine gabriele Delanis. parrain dud<it>
+      antoine, antoine Soulié sarger, et marraine jeanne de Bée, tous de la présente
+      ville, Les deux parrains signés avec moy, non les deux marraines, pour
+      ne sçavoir de ce requises, par moy —
+      pierre bories   Antoine Soulié.   Feyt curé
+    uebersetzung: |-
+      Pierre und Antoine, Zwillingsbrüder, Söhne des Jean Bée (Weber) und der Anne Rucapel, Eheleute in hiesiger Stadt, sind am 9. Oktober 1740 geboren und am 11. desselben Monats getauft worden. Pate des Pierre: Pierre Bories (Wollkämmer). Patin: Gabrielle Delanis. Pate des Antoine: Antoine Soulié (Sergeweber). Patin: Jeanne Bée. Alle sind aus hiesiger Stadt. Die beiden Paten haben mit mir unterschrieben, die beiden Patinnen nicht, weil sie es nicht können. Feyt, Pfarrer.
+    anmerkungen:
+      - "Ein Eintrag für zwei Kinder. Pierre Bories und Gabrielle Delanis gehören zu Pierre, Antoine Soulié und Jeanne Bée zu Antoine."
+      - "Beide Brüder sterben im Juli 1741, zehn Tage nacheinander (C1741-103, C1741-105)."
+    personen:
+      - {nr: 1, name: "pierre, et antoine frères jumaux", vn: Pierre, nn: Bée, rolle: kind, g: m, ort: "Caussade", bemerkung: "Zwilling des Antoine"}
+      - {nr: 2, name: "pierre, et antoine frères jumaux", vn: Antoine, nn: Bée, rolle: kind, g: m, ort: "Caussade", bemerkung: "Zwilling des Pierre"}
+      - {nr: 3, name: "jean Bée", vn: Jean, nn: Bée, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
+      - {nr: 4, name: "d'anne Rucapel", vn: Anne, nn: Rucapel, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 5, name: "pierre Bories", vn: Pierre, nn: Bories, rolle: pate, g: m, beruf: "peigneur de laine (Wollkämmer)", unterschrift: ja, bemerkung: "Pate des Pierre"}
+      - {nr: 6, name: "gabriele Delanis", vn: Gabrielle, nn: Delanis, rolle: patin, g: w, unterschrift: nein, lesung: unsicher, bemerkung: "Patin des Pierre"}
+      - {nr: 7, name: "antoine Soulié", vn: Antoine, nn: Soulié, rolle: pate, g: m, beruf: "sarger (Sergeweber)", unterschrift: ja, bemerkung: "Pate des Antoine"}
+      - {nr: 8, name: "jeanne de Bée", vn: Jeanne, nn: Bée, rolle: patin, g: w, unterschrift: nein, bemerkung: "Patin des Antoine"}
+  - nr: 137
+    art: taufe
+    datum: 1740-10-12
+    ereignis: 1740-10-09
+    bild: [21]
+    rand: "Bapt."
+    titel: "Jean Quercy"
+    original: |-
+      jean quercy fils de pierre Brassier, et de marie d'Arados mariés du lieu du —
+      Bouys presente parroisse est né le neuviéme octobre 1740, et a eté baptisé le —
+      douziéme dud<it> mois et an. parrain jean Arados de la parroisse de la beneche, —
+      et marraine anne Treilhes femme d'antoine Calvet presente parroisse, qui n'ont
+      signé pour ne sçavoir de ce requis par moy
+      Feyt curé
+    uebersetzung: |-
+      Jean Quercy, Sohn des Pierre Quercy (Tagelöhner) und der Marie Arados, Eheleute im Dorf Bouys in dieser Pfarrei, ist am 9. Oktober 1740 geboren und am 12. Oktober getauft worden. Pate: Jean Arados aus Labenche. Patin: Anne Treilles, Ehefrau des Antoine Calvet. Feyt, Pfarrer.
+    anmerkungen:
+      - "Beim Vater fehlt der Familienname, weil er derselbe ist wie beim Kind."
+    personen:
+      - {nr: 1, name: "jean quercy", vn: Jean, nn: Quercy, rolle: kind, g: m, ort: "Bouys (Caussade)"}
+      - {nr: 2, name: "pierre", vn: Pierre, nn: Quercy, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Bouys (Caussade)"}
+      - {nr: 3, name: "marie d'Arados", vn: Marie, nn: Arados, rolle: mutter, g: w, ort: "Bouys (Caussade)"}
+      - {nr: 4, name: "jean Arados", vn: Jean, nn: Arados, rolle: pate, g: m, ort: "Labenche"}
+      - {nr: 5, name: "anne Treilhes", vn: Anne, nn: Treilles, rolle: patin, g: w}
+      - {nr: 6, name: "d'antoine Calvet", vn: Antoine, nn: Calvet, rolle: erwaehnt, g: m}
+  - nr: 138
+    art: taufe
+    datum: 1740-10-13
+    ereignis: 1740-10-11
+    bild: [21]
+    rand: "Bapt."
+    titel: "Marguerite Gouzes"
+    original: |-
+      Margueritte gouzes fille d'antoine gouzes tisserend, et de Guillaumette Roujol
+      mariés de la presente ville est née le onziéme octobre 1740, et a eté baptisée le 13.<ème> —
+      dud<it> mois et an. parrain jean Grieumard boulanger, et marraine margueritte
+      d'archetes femme de pierre Rival non signée pour ne sçavoir de ce requise
+      par moy
+      Feyt curé   J: Grieumard
+    uebersetzung: |-
+      Marguerite Gouzes, Tochter des Antoine Gouzes (Weber) und der Guillaumette Roujol, Eheleute in hiesiger Stadt, ist am 11. Oktober 1740 geboren und am 13. Oktober getauft worden. Pate: Jean Grieumard (Bäcker). Patin: Marguerite Archetes, Ehefrau des Pierre Rival. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Feyt, Pfarrer.
+    anmerkungen:
+      - "Das erste Kind des Paares seit der Trauung mit Glaubensschwur im Juli 1739 (C1739-101). Bei den beiden älteren Töchtern hießen die Eltern noch „Verlobte“ (C1737a-71, C1738-115), jetzt stehen sie als Eheleute im Buch. Getauft hat der Pfarrer selbst."
+    personen:
+      - {nr: 1, name: "Margueritte gouzes", vn: Marguerite, nn: Gouzes, rolle: kind, g: w, ort: "Caussade"}
+      - {nr: 2, name: "d'antoine gouzes", vn: Antoine, nn: Gouzes, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
+      - {nr: 3, name: "Guillaumette Roujol", vn: Guillaumette, nn: Roujol, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean Grieumard", vn: Jean, nn: Grieumard, rolle: pate, g: m, beruf: "boulanger (Bäcker)", unterschrift: ja}
+      - {nr: 5, name: "margueritte d'archetes", vn: Marguerite, nn: Archetes, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "pierre Rival", vn: Pierre, nn: Rival, rolle: erwaehnt, g: m}
+  - nr: 139
+    art: taufe
+    datum: 1740-10-16
+    ereignis: 1740-10-11
+    bild: [21]
+    rand: "Bat."
+    titel: "Pierre Fontalba"
+    original: |-
+      pierre fontalba fils de jean fontalba cordonier et de toinette massip —
+      mariés de cette ville est né le onsieme octobre mil sept cents quarante et a été
+      baptisé le seizieme du meme mois et an, parrain pierre massip tisserand
+      marraine barthelemie bartas non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Pierre Fontalba, Sohn des Jean Fontalba (Schuhmacher) und der Antoinette Massip, Eheleute in hiesiger Stadt, ist am 11. Oktober 1740 geboren und am 16. Oktober getauft worden. Pate: Pierre Massip (Weber). Patin: Barthélemie Bartas. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "pierre fontalba", vn: Pierre, nn: Fontalba, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean fontalba", vn: Jean, nn: Fontalba, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
+      - {nr: 3, name: "toinette massip", vn: Antoinette, nn: Massip, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre massip", vn: Pierre, nn: Massip, rolle: pate, g: m, beruf: "tisserand (Weber)", unterschrift: nein}
+      - {nr: 5, name: "barthelemie bartas", vn: Barthélemie, nn: Bartas, rolle: patin, g: w, unterschrift: nein}
+  - nr: 140
+    art: taufe
+    datum: 1740-10-17
+    ereignis: 1740-10-14
+    bild: [21]
+    rand: "Bat."
+    titel: "Pierre-Joseph Roques"
+    original: |-
+      pierre joseph Roques fils de jean roques cordonier et de jeanne granes —
+      mariés est né le quatorsieme octobre 1740 et a été baptisé le dixsept du meme —
+      mois et an, parrain le sieur pierre joseph Lacoste monlausun, marraine
+      demoiselle claire st geniés soussignés.   Lacroix vic.   Lacostemonlauzun
+      claire saint genies
+    uebersetzung: |-
+      Pierre-Joseph Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, ist am 14. Oktober 1740 geboren und am 17. Oktober getauft worden. Pate: der Sieur Pierre-Joseph Lacoste-Monlauzun. Patin: die Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+    anmerkungen:
+      - "Die Patin ist Claire Saint-Geniès, die 1737 Etienne Cabos über die Taufe hielt (C1737-6): Name, Titel und Unterschrift stimmen überein."
+      - "Pate und Patin heiraten zwei Wochen später (am 3. November, Nr. 153). Der Vater ist Schuhmacher."
+    personen:
+      - {nr: 1, name: "pierre joseph Roques", vn: Pierre-Joseph, nn: Roques, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean roques", vn: Jean, nn: Roques, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
+      - {nr: 3, name: "jeanne granes", vn: Jeanne, nn: Granes, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlauzun", rolle: pate, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 5, name: "claire st geniés", vn: Claire, nn: "Saint-Geniès", rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
+  - nr: 141
+    art: taufe
+    datum: 1740-10-18
+    ereignis: 1740-10-16
+    bild: [22]
+    rand: "Bat."
+    titel: "Pierre Fournié"
+    original: |-
+      pierre fournié fils du sieur pierre fournié greffier et de demoiselle
+      marie aliés mariés de cette ville est né le seisieme octobre mil sept cents quarante
+      et a été baptisé le dixhuitieme du meme mois et an, parrain pierre cabos —
+      cordonier soussigné, marraine marie catusse qui n'a signé pour ne sçavoir.
+      Lacroix vic.   pierre cabos
+    uebersetzung: |-
+      Pierre Fournié, Sohn des Sieur Pierre Fournié (Gerichtsschreiber) und der Demoiselle Marie Aliès, Eheleute in hiesiger Stadt, ist am 16. Oktober 1740 geboren und am 18. Oktober getauft worden. Pate: Pierre Cabos (Schuhmacher). Patin: Marie Catusse. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Der Pate ist der Schuhmacher Pierre Cabos. Das Kind ist der Sohn des Gerichtsschreibers, der den Titel „Sieur“ trägt."
+    personen:
+      - {nr: 1, name: "pierre fournié", vn: Pierre, nn: Fournié, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "pierre fournié", vn: Pierre, nn: Fournié, rolle: vater, g: m, beruf: "greffier (Gerichtsschreiber)", stand: Sieur, ort: "Caussade"}
+      - {nr: 3, name: "marie aliés", vn: Marie, nn: Aliès, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
+      - {nr: 4, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: pate, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: ja}
+      - {nr: 5, name: "marie catusse", vn: Marie, nn: Catusse, rolle: patin, g: w, unterschrift: nein}
+  - nr: 142
+    art: taufe
+    datum: 1740-10-19
+    ereignis: 1740-10-16
+    bild: [22]
+    rand: "Bat."
+    titel: "François Théron"
+    original: |-
+      françois theron fils du sieur jean theron marchand et de demoiselle
+      jeanne frayssé mariés de cette ville est né le seisieme octobre mil sept cents
+      quarante et a été baptisé le dixneuvieme du meme mois et an parrain —
+      noble françois de pertenais ancien capitoul de toulouse absent, marraine —
+      demoiselle Margueritte de pecholier epouse du sieur briquet de bieulé —
+      aussi absente et a été presenté par le sieur jean Lacombe m<ar>c<han>d apotiquaire
+      et demoiselle Anne pradal son epouse soussignés.
+      Lacroix vic.   anne Pradal   Lacombe
+      Theron
+    uebersetzung: |-
+      François Théron, Sohn des Sieur Jean Théron (Kaufmann) und der Demoiselle Jeanne Frayssé, Eheleute in hiesiger Stadt, ist am 16. Oktober 1740 geboren und am 19. Oktober getauft worden. Pate: der adlige Herr François de Pertenais (ehemaliger Ratsherr von Toulouse), vertreten durch den Sieur Jean Lacombe (Apotheker). Patin: die Demoiselle Marguerite de Pecholier, Ehefrau des Sieur Briquet aus Bioule, vertreten durch die Demoiselle Anne Pradal (seine Frau). Sie haben mit mir unterschrieben. Lacroix, Vikar.
+    anmerkungen:
+      - "Der Pate war „capitoul“, Ratsherr von Toulouse. Dieses Amt brachte den erblichen Adel mit sich. Pate und Patin fehlen beide, ein Apotheker und seine Frau stehen für sie am Taufbecken."
+      - "„bieulé“ ist Bioule. Der Name der Patin ist verbessert und schlecht zu lesen, wahrscheinlich „pecholier“ wie der Prokurator des Königs."
+      - "Im Juli 1738 hatte die Familie Théron binnen drei Wochen drei Kinder verloren."
+    personen:
+      - {nr: 1, name: "françois theron", vn: François, nn: Théron, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean theron", vn: Jean, nn: Théron, rolle: vater, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: "Caussade", unterschrift: ja}
+      - {nr: 3, name: "jeanne frayssé", vn: Jeanne, nn: Frayssé, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
+      - {nr: 4, name: "noble françois de pertenais", vn: François, nn: de Pertenais, rolle: pate, g: m, beruf: "ancien capitoul de Toulouse (ehemaliger Ratsherr von Toulouse)", stand: Adel, bemerkung: "abwesend"}
+      - {nr: 5, name: "jean Lacombe", vn: Jean, nn: Lacombe, rolle: pate_vertreter, g: m, beruf: "apothicaire (Apotheker)", stand: Sieur, unterschrift: ja}
+      - {nr: 6, name: "Margueritte de pecholier", vn: Marguerite, nn: Pecholier, rolle: patin, g: w, stand: Demoiselle, ort: "Bioule", lesung: unsicher, bemerkung: "abwesend"}
+      - {nr: 7, name: "Anne pradal", vn: Anne, nn: Pradal, rolle: patin_vertreterin, g: w, stand: Demoiselle, unterschrift: ja}
+      - {nr: 8, name: "briquet", nn: Briquet, rolle: erwaehnt, g: m, stand: Sieur, ort: "Bioule"}
+  - nr: 143
+    art: taufe
+    datum: 1740-10-23
+    ereignis: 1740-10-20
+    bild: [22]
+    rand: "Bat."
+    titel: "Elisabeth Massip"
+    original: |-
+      Elizabeth massip fille de jean massip travailleur et de jeanne —
+      Lonjou mariés au village des granges de cette par<oisse> est née le vingtieme
+      octobre mil sept cents quarante et a été baptisée le vingtroisieme du meme
+      mois et an parrain jean massip marraine Elizabeth Lonjou qui n'ont sçu signe<r>
+      Lacroix vic.
+    uebersetzung: |-
+      Elisabeth Massip, Tochter des Jean Massip (Arbeiter) und der Jeanne Lonjou, Eheleute im Dorf Les Granges in dieser Pfarrei, ist am 20. Oktober 1740 geboren und am 23. Oktober getauft worden. Pate: Jean Massip. Patin: Elisabeth Lonjou. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Elizabeth massip", vn: Elisabeth, nn: Massip, rolle: kind, g: w, ort: "Les Granges (Caussade)"}
+      - {nr: 2, name: "jean massip", vn: Jean, nn: Massip, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Les Granges (Caussade)"}
+      - {nr: 3, name: "jeanne Lonjou", vn: Jeanne, nn: Lonjou, rolle: mutter, g: w, ort: "Les Granges (Caussade)"}
+      - {nr: 4, name: "jean massip", vn: Jean, nn: Massip, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Elizabeth Lonjou", vn: Elisabeth, nn: Lonjou, rolle: patin, g: w, unterschrift: nein}
+  - nr: 144
+    art: taufe
+    datum: 1740-10-23
+    ereignis: 1740-10-23
+    bild: [22]
+    rand: "Bat."
+    titel: "Hugues Teyssedou"
+    original: |-
+      hugues teyssedou fils de jean teyssedou tisseran et de toinette teulieres —
+      mariés de cette ville est né le vingtroisieme octobre mil sept cents quarante et
+      a été baptisé le meme jour parrain hugues teulieres, marraine jeanne —
+      delpech et a été presenté par marthe grieumard sa fille non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Hugues Teyssedou, Sohn des Jean Teyssedou (Weber) und der Antoinette Teulières, Eheleute in hiesiger Stadt, ist am 23. Oktober 1740 geboren und am selben Tag getauft worden. Pate: Hugues Teulières. Patin: Jeanne Delpech, vertreten durch Marthe Grieumard (ihre Tochter). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "hugues teyssedou", vn: Hugues, nn: Teyssedou, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean teyssedou", vn: Jean, nn: Teyssedou, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
+      - {nr: 3, name: "toinette teulieres", vn: Antoinette, nn: Teulières, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "hugues teulieres", vn: Hugues, nn: Teulières, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "jeanne delpech", vn: Jeanne, nn: Delpech, rolle: patin, g: w}
+      - {nr: 6, name: "marthe grieumard", vn: Marthe, nn: Grieumard, rolle: patin_vertreterin, g: w, unterschrift: nein}
+  - nr: 145
+    art: taufe
+    datum: 1740-10-25
+    ereignis: 1740-10-25
+    bild: [22]
+    rand: "Bat."
+    titel: "François Guibert"
+    original: |-
+      françois guibert fils de pierre guibert Laboureur et de jeanne gleyes —
+      mariés au village de janicou de cette par<oisse> est né le vingtcinquieme octobre —
+      mil sept cents quarante et a été baptisé le meme jour, parrain françois —
+      guibert son grandpere, marraine marie souillé de gleye non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      François Guibert, Sohn des Pierre Guibert (Bauer mit eigenem Gespann) und der Jeanne Gleyes, Eheleute im Dorf Janicou in dieser Pfarrei, ist am 25. Oktober 1740 geboren und am selben Tag getauft worden. Pate: François Guibert (sein Großvater). Patin: Marie Souillé, verheiratete Gleyes. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "françois guibert", vn: François, nn: Guibert, rolle: kind, g: m, ort: "Janicou (Caussade)"}
+      - {nr: 2, name: "pierre guibert", vn: Pierre, nn: Guibert, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Janicou (Caussade)"}
+      - {nr: 3, name: "jeanne gleyes", vn: Jeanne, nn: Gleyes, rolle: mutter, g: w, ort: "Janicou (Caussade)"}
+      - {nr: 4, name: "françois guibert", vn: François, nn: Guibert, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "marie souillé de gleye", vn: Marie, nn: Souillé, rolle: patin, g: w, unterschrift: nein}
+  - nr: 146
+    art: begraebnis
+    datum: 1740-10-25
+    ereignis: 1740-10-25
+    bild: [22]
+    rand: "Sep."
+    titel: "Elisabeth Bosq (Kind)"
+    original: |-
+      Elizabeth bosq fille de jean bosq brassier et de jeanne cassaignes mariés
+      de cette ville agée de vingt six mois ou environ est decedée le vingtcinquieme
+      octobre mil sept cents quarante et a été ensevelie le meme jour dans le cimetiere
+      de cette par<oisse> en presence de jean bosq son pere et de jean delteil qui n'ont sçu signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Elisabeth Bosq, Tochter des Jean Bosq (Tagelöhner) und der Jeanne Cassaignes, Eheleute in hiesiger Stadt, etwa 26 Monate alt, ist am 25. Oktober 1740 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Bosq (ihr Vater) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Elizabeth bosq", vn: Elisabeth, nn: Bosq, rolle: verstorben, g: w, alter: 2.167, ort: "Caussade"}
+      - {nr: 2, name: "jean bosq", vn: Jean, nn: Bosq, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Caussade"}
+      - {nr: 3, name: "jeanne cassaignes", vn: Jeanne, nn: Cassaignes, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean bosq", vn: Jean, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 147
+    art: taufe
+    datum: 1740-10-26
+    ereignis: 1740-10-24
+    bild: [22]
+    rand: "Bat."
+    titel: "Géraud Rigal"
+    original: |-
+      geraud Rigal fils du sieur jean Rigal et de demoiselle marie teulieres —
+      mariés de cette ville est né le vingtquatrieme octobre mil sept cents quarante
+      et a été baptisé le vingtsix du meme mois et an, parrain Le sieur geraud
+      teulieres, marraine demoiselle marie jeanne prevost de vaudricourd
+      son êpouse absents et a été presenté par jean baptiste gerlié soussigné et marie
+      jeanne roumegous qui n'a sçu [Rand beschädigt]   Gerlié   Lacroix vic.
+    uebersetzung: |-
+      Géraud Rigal, Sohn des Sieur Jean Rigal und der Demoiselle Marie Teulières, Eheleute in hiesiger Stadt, ist am 24. Oktober 1740 geboren und am 26. Oktober getauft worden. Pate: der Sieur Géraud Teulières, vertreten durch Jean-Baptiste Gerlié. Patin: die Demoiselle Marie-Jeanne Prévost de Vaudricourt, vertreten durch Marie-Jeanne Roumégous. Der Vertreter des Paten hat mit mir unterschrieben, die Vertreterin der Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Der Pate Sieur Géraud Teulières ist wohl ein Verwandter der Mutter. Er und seine Frau sind abwesend, wo sie leben, steht nicht da. Der Name „de Vaudricourt“ weist nach Nordfrankreich."
+      - "Ein Jahr zuvor war der Küfer Thomas Dubroy Pate beim älteren Kind dieser Eltern (C1739-130)."
+    personen:
+      - {nr: 1, name: "geraud Rigal", vn: Géraud, nn: Rigal, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean Rigal", vn: Jean, nn: Rigal, rolle: vater, g: m, stand: Sieur, ort: "Caussade"}
+      - {nr: 3, name: "marie teulieres", vn: Marie, nn: Teulières, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
+      - {nr: 4, name: "geraud teulieres", vn: Géraud, nn: Teulières, rolle: pate, g: m, stand: Sieur, bemerkung: "abwesend"}
+      - {nr: 5, name: "jean baptiste gerlié", vn: Jean-Baptiste, nn: Gerlié, rolle: pate_vertreter, g: m, unterschrift: ja}
+      - {nr: 6, name: "marie jeanne prevost de vaudricourd", vn: Marie-Jeanne, nn: Prévost de Vaudricourt, rolle: patin, g: w, stand: Demoiselle, bemerkung: "Ehefrau des Paten, abwesend"}
+      - {nr: 7, name: "marie jeanne roumegous", vn: Marie-Jeanne, nn: Roumégous, rolle: patin_vertreterin, g: w, unterschrift: nein}
+  - nr: 148
+    art: begraebnis
+    datum: 1740-10-29
+    ereignis: 1740-10-28
+    bild: [23]
+    rand: "Sep."
+    titel: "Jeanne Grieumard"
+    original: |-
+      Jeanne grieumard veuve de jacques noyé travailleur du village de —
+      grieumard de cette par<oisse> agée de prés de quatrevingt quinse ans est decedée
+      subitement le vingthuitieme octobre mil sept cents quarante et a été ensevelie
+      le Lendemain dans le cimetiere de cette par<oisse> en presence de françois noyé son fils
+      et d'Antoine cagnhac non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jeanne Grieumard, Witwe des Jacques Noyé (Arbeiter), aus dem Dorf Grieumard in dieser Pfarrei, fast 95 Jahre alt, ist am 28. Oktober 1740 plötzlich verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des François Noyé (ihr Sohn) und des Antoine Cagnac. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jeanne grieumard", vn: Jeanne, nn: Grieumard, rolle: verstorben, g: w, alter: 95, ort: "Grieumard (Caussade)"}
+      - {nr: 2, name: "jacques noyé", vn: Jacques, nn: Noyé, rolle: ehemann, g: m, beruf: "travailleur (Arbeiter)", ort: "Grieumard (Caussade)", lebt: nein}
+      - {nr: 3, name: "françois noyé", vn: François, nn: Noyé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "Antoine cagnhac", vn: Antoine, nn: Cagnac, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 149
+    art: taufe
+    datum: 1740-10-30
+    ereignis: 1740-10-27
+    bild: [23]
+    rand: "Bat."
+    titel: "Jean Tierdebars"
+    original: |-
+      Jean tierdebars fils de pierre tierdebars marseilles et de jeanne Lapise
+      mariés de cette ville est né le vingtseptieme octobre mil sept cents quarante
+      et a été baptisé le trentieme du meme mois et an, parrain jean grieumard
+      boulanger soussigné, marraine Margueritte d'archetes de rival qui n'a sçu signer.
+      Lacroix vic.   J: Grieumard
+    uebersetzung: |-
+      Jean Tierdebars, Sohn des Pierre Tierdebars und der Jeanne Lapise, Eheleute in hiesiger Stadt, ist am 27. Oktober 1740 geboren und am 30. Oktober getauft worden. Pate: Jean Grieumard (Bäcker). Patin: Marguerite Archetes, verheiratete Rival. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Dieselben Paten wie am 13. Oktober bei der Tochter des Antoine Gouzes."
+    personen:
+      - {nr: 1, name: "Jean tierdebars", vn: Jean, nn: Tierdebars, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "pierre tierdebars marseilles", vn: Pierre, nn: Tierdebars, rolle: vater, g: m, beiname: "Marseilles", ort: "Caussade", lesung: unsicher}
+      - {nr: 3, name: "jeanne Lapise", vn: Jeanne, nn: Lapise, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean grieumard", vn: Jean, nn: Grieumard, rolle: pate, g: m, beruf: "boulanger (Bäcker)", unterschrift: ja}
+      - {nr: 5, name: "Margueritte d'archetes de rival", vn: Marguerite, nn: Archetes, rolle: patin, g: w, unterschrift: nein}
+  - nr: 150
+    art: taufe
+    datum: 1740-11-01
+    ereignis: 1740-10-30
+    bild: [23]
+    rand: "Bat."
+    titel: "Jacques Terrieu"
+    original: |-
+      Jacques terrieu fils de Raymond terrieu brassier et d'Anne Lombral
+      mariés de cette ville est né trentieme octobre mil sept cents quarante et a été
+      baptisé le premier novembre de La meme année parrain jacques miquel
+      brassier, marraine jeanne cayla non signés pour ne sçavoir.
+      Lacroix vic
+    uebersetzung: |-
+      Jacques Terrieu, Sohn des Raymond Terrieu (Tagelöhner) und der Anne Lombral, Eheleute in hiesiger Stadt, ist am 30. Oktober 1740 geboren und am 1. November getauft worden. Pate: Jacques Miquel (Tagelöhner). Patin: Jeanne Cayla. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jacques terrieu", vn: Jacques, nn: Terrieu, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "Raymond terrieu", vn: Raymond, nn: Terrieu, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Caussade"}
+      - {nr: 3, name: "d'Anne Lombral", vn: Anne, nn: Lombral, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jacques miquel", vn: Jacques, nn: Miquel, rolle: pate, g: m, beruf: "brassier (Tagelöhner)", unterschrift: nein}
+      - {nr: 5, name: "jeanne cayla", vn: Jeanne, nn: Cayla, rolle: patin, g: w, unterschrift: nein}
+  - nr: 151
+    art: taufe
+    datum: 1740-11-02
+    ereignis: 1740-10-30
+    bild: [23]
+    rand: "Bat."
+    titel: "Marie Roc"
+    original: |-
+      Marie roc fille de françois roc brassier et de Marie dutil mariés au —
+      village du grifolet de cette par<oisse> est née le trentieme octobre mil sept cents —
+      quarante et a été batisée le second novembre de La meme année, parrain —
+      jean Malessaigne soussigné, marraine marie roques sa grandemere qui n'a sçu
+      signer.
+      Lacroix vic.   Jean Malessaigne
+    uebersetzung: |-
+      Marie Roc, Tochter des François Roc (Tagelöhner) und der Marie Dutil, Eheleute im Dorf Le Grifolet in dieser Pfarrei, ist am 30. Oktober 1740 geboren und am 2. November getauft worden. Pate: Jean Malessaigne. Patin: Marie Roques (ihre Großmutter). Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Marie roc", vn: Marie, nn: Roc, rolle: kind, g: w, ort: "Grifolet (Caussade)"}
+      - {nr: 2, name: "françois roc", vn: François, nn: Roc, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Grifolet (Caussade)"}
+      - {nr: 3, name: "Marie dutil", vn: Marie, nn: Dutil, rolle: mutter, g: w, ort: "Grifolet (Caussade)"}
+      - {nr: 4, name: "jean Malessaigne", vn: Jean, nn: Malessaigne, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "marie roques", vn: Marie, nn: Roques, rolle: patin, g: w, unterschrift: nein}
+  - nr: 152
+    art: taufe
+    datum: 1740-11-02
+    ereignis: 1740-11-01
+    bild: [23]
+    rand: "Bat."
+    titel: "Marguerite Pichon"
+    original: |-
+      Margueritte pichon fille de charles pichon cordonier et de marie rafi —
+      mariés de cette ville est née le premier novembre mil sept cents quarante et le meme
+      jour elle a été ondoyée a la maison par Elizabeth cayrou sagefemme, le Lendemain
+      les seremonies du bapteme lui on été supplées parrain jean Malessaigne —
+      soussigné, marraine Margueritte gerlié qui n'a signé pour ne sçavoir.
+      Lacroix vic.   Jean Malèssaigne
+    uebersetzung: |-
+      Marguerite Pichon, Tochter des Charles Pichon (Schuhmacher) und der Marie Rafi, Eheleute in hiesiger Stadt, ist am 1. November 1740 geboren und am selben Tag zu Hause von der Hebamme Elisabeth Cayrou notgetauft worden. Am folgenden Tag sind die Taufzeremonien nachgeholt worden. Pate: Jean Malessaigne. Patin: Marguerite Gerlié. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Margueritte pichon", vn: Marguerite, nn: Pichon, rolle: kind, g: w, ort: "Caussade"}
+      - {nr: 2, name: "charles pichon", vn: Charles, nn: Pichon, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
+      - {nr: 3, name: "marie rafi", vn: Marie, nn: Rafi, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean Malessaigne", vn: Jean, nn: Malessaigne, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "Margueritte gerlié", vn: Marguerite, nn: Gerlié, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "Elizabeth cayrou", vn: Elisabeth, nn: Cayrou, rolle: hebamme, g: w, beruf: "sage-femme (Hebamme)"}
+  - nr: 153
+    art: heirat
+    datum: 1740-11-03
+    bild: [23]
+    titel: "Pierre-Joseph Lacoste-Monlauzun und Claire Saint-Geniès"
+    original: |-
+      Le troisième novembre mil sept cents quarante aprés La publication des
+      bans de mariage duement faite ne s'étant decouvert aucun empechement
+      canonique ni autre opposition La benediction nuptiale a été donnée dans
+      cette eglise au sieur pierre joseph Lacoste monlausun habitant de la p<résen>te
+      ville et a demoiselle claire st geniés fille du sieur Antoine st geniés marchan<d>
+      et de demoiselle marie prevôt aussi mariés et de cette ville, presents le sieur
+      Antoine st geniés pere, maitre Louis souliagou avocat et N<otai>re royal, le
+      sieur Antoine delluc et le sieur jean st geniés soussignés. Lacroix vic.
+      Lacostemonlauzun   Souliagou   Saintgenies   Feyt curé
+      claire st genies   Delluc   J Saléles
+      [am linken Rand, längs:] Delluc   St geniés   [eine Unterschrift unleserlich]
+    uebersetzung: |-
+      Am 3. November 1740, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre-Joseph Lacoste-Monlauzun, in hiesiger Stadt, und der Demoiselle Claire Saint-Geniès, Tochter des Sieur Antoine Saint-Geniès (Kaufmann) und der Demoiselle Marie Prévôt, Eheleute in hiesiger Stadt, in Gegenwart des Sieur Antoine Saint-Geniès (Vater der Braut), des Louis Souliagou (königlicher Notar und Advokat), des Sieur Antoine Delluc und des Sieur Jean Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+    anmerkungen:
+      - "Die Braut ist Etiennes Patin. Ihre Unterschrift hat dieselben Buchstabenformen wie 1737 unter Etiennes Taufe (C1737-6). Dieser Eintrag nennt zum ersten Mal ihre Eltern: den Kaufmann Antoine Saint-Geniès und Marie Prévôt."
+      - "Der Bräutigam ist der Schulmeister; seine erste Frau war am 19. November 1739 begraben worden (C1739-177). Zwei Wochen vor der Hochzeit standen beide Brautleute zusammen Pate."
+      - "Unter den Zeugen ist der Advokat und königliche Notar Louis Souliagou, der auch die Glaubensschwüre vom Juli 1739 bezeugt hatte. Auch Pfarrer Feyt unterschreibt."
+      - "Der Vikar nennt nur die Eltern der Braut."
+    personen:
+      - {nr: 1, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlauzun", rolle: braeutigam, g: m, stand: Sieur, ort: "Caussade", unterschrift: ja}
+      - {nr: 2, name: "claire st geniés", vn: Claire, nn: "Saint-Geniès", rolle: braut, g: w, stand: Demoiselle, ort: "Caussade", unterschrift: ja}
+      - {nr: 3, name: "Antoine st geniés", vn: Antoine, nn: "Saint-Geniès", rolle: vater_braut, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: "Caussade"}
+      - {nr: 4, name: "marie prevôt", vn: Marie, nn: Prévôt, rolle: mutter_braut, g: w, stand: Demoiselle, ort: "Caussade"}
+      - {nr: 5, name: "Antoine st geniés pere", vn: Antoine, nn: "Saint-Geniès", rolle: zeuge, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 6, name: "Louis souliagou", vn: Louis, nn: Souliagou, rolle: zeuge, g: m, beruf: "notaire royal et avocat (königlicher Notar und Advokat)", stand: Maître, unterschrift: ja}
+      - {nr: 7, name: "Antoine delluc", vn: Antoine, nn: Delluc, rolle: zeuge, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 8, name: "jean st geniés", vn: Jean, nn: "Saint-Geniès", rolle: zeuge, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 9, name: "J Saléles", vn: Jean, nn: Salèles, rolle: unterzeichner, g: m, unterschrift: ja}
+      - {nr: 10, name: "Feyt curé", vn: Joseph, nn: Feyt, rolle: priester, g: m, beruf: "curé (Pfarrer)", unterschrift: ja}
+  - nr: 154
+    art: taufe
+    datum: 1740-11-04
+    ereignis: 1740-11-01
+    bild: [24]
+    rand: "Bat."
+    titel: "Marie Salèles"
+    original: |-
+      Marie salelles fille du sieur jean salelles marchand et de demoiselle
+      renée Molinié mariés de cette ville est née le premier novembre mil sept
+      cents quarante et a été baptisée le quatrieme du meme mois et an parrain
+      le sieur jean Molinié absent et a été presentée par le sieur guillaume —
+      Molinié son frere marraine demoiselle marie salelles soussignés.
+      Lacroix vic.   marie Saléles   G Molinié
+      J Saléles
+    uebersetzung: |-
+      Marie Salèles, Tochter des Sieur Jean Salèles (Kaufmann) und der Demoiselle Renée Molinié, Eheleute in hiesiger Stadt, ist am 1. November 1740 geboren und am 4. November getauft worden. Pate: der Sieur Jean Molinié, vertreten durch den Sieur Guillaume Molinié (sein Bruder). Patin: die Demoiselle Marie Salèles. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Marie salelles", vn: Marie, nn: Salèles, rolle: kind, g: w, ort: "Caussade"}
+      - {nr: 2, name: "jean salelles", vn: Jean, nn: Salèles, rolle: vater, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: "Caussade", unterschrift: ja}
+      - {nr: 3, name: "renée Molinié", vn: Renée, nn: Molinié, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
+      - {nr: 4, name: "jean Molinié", vn: Jean, nn: Molinié, rolle: pate, g: m, stand: Sieur, bemerkung: "abwesend"}
+      - {nr: 5, name: "guillaume Molinié", vn: Guillaume, nn: Molinié, rolle: pate_vertreter, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 6, name: "marie salelles", vn: Marie, nn: Salèles, rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
+  - nr: 155
+    art: taufe
+    datum: 1740-11-05
+    ereignis: 1740-11-01
+    bild: [24]
+    rand: "Bat."
+    titel: "Jean Aurel"
+    original: |-
+      Jean Aurel fils d'autre jean Aurel tailleur et de françoise sol mariés —
+      de cette ville est né le premier novembre mil sept cents quarante et a été baptisé —
+      le cinquieme du meme mois et an, parrain jean Aurel tailleur son oncle —
+      marraine marie Aurel sa tante non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jean Aurel, Sohn des Jean Aurel (Schneider) und der Françoise Sol, Eheleute in hiesiger Stadt, ist am 1. November 1740 geboren und am 5. November getauft worden. Pate: Jean Aurel (Schneider) (sein Onkel). Patin: Marie Aurel (seine Tante). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean Aurel", vn: Jean, nn: Aurel, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "Jean Aurel", vn: Jean, nn: Aurel, rolle: vater, g: m, beruf: "tailleur (Schneider)", ort: "Caussade"}
+      - {nr: 3, name: "françoise sol", vn: Françoise, nn: Sol, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "Jean Aurel", vn: Jean, nn: Aurel, rolle: pate, g: m, beruf: "tailleur (Schneider)", unterschrift: nein}
+      - {nr: 5, name: "marie Aurel", vn: Marie, nn: Aurel, rolle: patin, g: w, unterschrift: nein}
+  - nr: 156
+    art: taufe
+    datum: 1740-11-06
+    ereignis: 1740-11-03
+    bild: [24]
+    rand: "Bat."
+    titel: "Jean Longairou"
+    original: |-
+      Jean Longuairou fils de ponset Longuairou Laboureur et de marie baduel —
+      mariés au village de sol de cette par<oisse> est né le troisieme novembre mil sept —
+      cents quarante et a été baptisé le sixieme du meme mois et an, parrain jean
+      baduel de la par<oisse> de st vincent, marraine petronille Longuairou sa sœur non
+      signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jean Longairou, Sohn des Ponset Longairou (Bauer mit eigenem Gespann) und der Marie Baduel, Eheleute im Dorf Sol in dieser Pfarrei, ist am 3. November 1740 geboren und am 6. November getauft worden. Pate: Jean Baduel aus Saint-Vincent. Patin: Pétronille Longairou (seine Schwester). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean Longuairou", vn: Jean, nn: Longairou, rolle: kind, g: m, ort: "Sol (Caussade)"}
+      - {nr: 2, name: "ponset Longuairou", vn: Ponset, nn: Longairou, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Sol (Caussade)"}
+      - {nr: 3, name: "marie baduel", vn: Marie, nn: Baduel, rolle: mutter, g: w, ort: "Sol (Caussade)"}
+      - {nr: 4, name: "jean baduel", vn: Jean, nn: Baduel, rolle: pate, g: m, ort: "Saint-Vincent", unterschrift: nein}
+      - {nr: 5, name: "petronille Longuairou", vn: Pétronille, nn: Longairou, rolle: patin, g: w, unterschrift: nein}
+  - nr: 157
+    art: taufe
+    datum: 1740-11-07
+    ereignis: 1740-11-06
+    bild: [24]
+    rand: "Bat."
+    titel: "Elisabeth Cavalié"
+    original: |-
+      Elizabeth cavalié fille d'Antoine cavalié et de jeanne delpech mariés
+      de cette ville est née le sixieme novembre mil sept cents quarante et a été
+      baptisée le Lendemain parrain pierre roconieres forgeron soussigné —
+      marraine Elizabeth delpech qui n'a signé pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Elisabeth Cavalié, Tochter des Antoine Cavalié (Schneider) und der Jeanne Delpech, Eheleute in hiesiger Stadt, ist am 6. November 1740 geboren und am folgenden Tag getauft worden. Pate: Pierre Roconières (Schmied). Patin: Elisabeth Delpech. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Zwillingsschwester der Anne im nächsten Eintrag. Der Pate soll unterschrieben haben, seine Unterschrift fehlt aber."
+    personen:
+      - {nr: 1, name: "Elizabeth cavalié", vn: Elisabeth, nn: Cavalié, rolle: kind, g: w, ort: "Caussade", bemerkung: "Zwillingsschwester der Anne"}
+      - {nr: 2, name: "d'Antoine cavalié", vn: Antoine, nn: Cavalié, rolle: vater, g: m, beruf: "tailleur (Schneider)", ort: "Caussade"}
+      - {nr: 3, name: "jeanne delpech", vn: Jeanne, nn: Delpech, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre roconieres", vn: Pierre, nn: Roconières, rolle: pate, g: m, beruf: "forgeron (Schmied)", unterschrift: ja}
+      - {nr: 5, name: "Elizabeth delpech", vn: Elisabeth, nn: Delpech, rolle: patin, g: w, unterschrift: nein}
+  - nr: 158
+    art: taufe
+    datum: 1740-11-07
+    ereignis: 1740-11-06
+    bild: [24]
+    rand: "Bat."
+    titel: "Anne Cavalié"
+    original: |-
+      Anne cavalié fille d'Antoine cavalié tailleur et de jeanne delpech
+      mariés de cette ville est née le sixieme novembre mil sept cents quarante et
+      a été baptisée le Lendemain, parrain Antoine cros soussigné marraine
+      Anne delpech qui n'a signé pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Anne Cavalié, Tochter des Antoine Cavalié (Schneider) und der Jeanne Delpech, Eheleute in hiesiger Stadt, ist am 6. November 1740 geboren und am folgenden Tag getauft worden. Pate: Antoine Cros. Patin: Anne Delpech. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Zwillingsschwester der Elisabeth im vorigen Eintrag. Auch hier fehlt die angekündigte Unterschrift des Paten."
+    personen:
+      - {nr: 1, name: "Anne cavalié", vn: Anne, nn: Cavalié, rolle: kind, g: w, ort: "Caussade", bemerkung: "Zwillingsschwester der Elisabeth"}
+      - {nr: 2, name: "d'Antoine cavalié", vn: Antoine, nn: Cavalié, rolle: vater, g: m, beruf: "tailleur (Schneider)", ort: "Caussade"}
+      - {nr: 3, name: "jeanne delpech", vn: Jeanne, nn: Delpech, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "Antoine cros", vn: Antoine, nn: Cros, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "Anne delpech", vn: Anne, nn: Delpech, rolle: patin, g: w, unterschrift: nein}
+  - nr: 159
+    art: begraebnis
+    datum: 1740-11-10
+    ereignis: 1740-11-08
+    bild: [24]
+    rand: "Sep."
+    titel: "Pierre Roques"
+    original: |-
+      pierre roques crusel brassier du village de sol de cette par<oisse> agé de —
+      soixante cinq ans ou environ est decedé subitement le huitieme novembre
+      mil sept cents quarante et a été enseveli le dixieme dans le cimetiere de cette
+      par<oisse> en presence de thomas pau son gendre et de jean delteil qui n'ont sçu —
+      signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Pierre Roques (Tagelöhner), aus dem Dorf Sol in dieser Pfarrei, etwa 65 Jahre alt, ist am 8. November 1740 plötzlich verstorben und am 10. November auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Thomas Pau (sein Schwiegersohn) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "pierre roques crusel", vn: Pierre, nn: Roques, rolle: verstorben, g: m, alter: 65, beruf: "brassier (Tagelöhner)", beiname: "Crusel", ort: "Sol (Caussade)"}
+      - {nr: 2, name: "thomas pau", vn: Thomas, nn: Pau, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 160
+    art: begraebnis
+    datum: 1740-11-10
+    ereignis: 1740-11-10
+    bild: [24]
+    rand: "Sep."
+    titel: "Elisabeth und Anne Cavalié (Kinder, Zwillinge)"
+    original: |-
+      Elizabeth cavalié et Anne cavalié soeurs jumeles et filles d'Antoine
+      cavalié tailleur et de jeanne delpech mariés de cette ville agées de quatre
+      jours sont decedées le dixieme novembre mil sept cents quarante et
+      ont été ensevelies le meme jour dans le cimetiere de cette par<oisse> en presence
+      d'Antoine cavalié leur pere et de jean delteil non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Elisabeth Cavalié und Anne Cavalié, Zwillingsschwestern, Töchter des Antoine Cavalié (Schneider) und der Jeanne Delpech, Eheleute in hiesiger Stadt, vier Tage alt, sind am 10. November 1740 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Cavalié (ihr Vater) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Elizabeth cavalié", vn: Elisabeth, nn: Cavalié, rolle: verstorben, g: w, alter: 0.011, ort: "Caussade", bemerkung: "Zwillingsschwester der Anne"}
+      - {nr: 2, name: "Anne cavalié", vn: Anne, nn: Cavalié, rolle: verstorben, g: w, alter: 0.011, ort: "Caussade", bemerkung: "Zwillingsschwester der Elisabeth"}
+      - {nr: 3, name: "d'Antoine cavalié", vn: Antoine, nn: Cavalié, rolle: vater, g: m, beruf: "tailleur (Schneider)", ort: "Caussade"}
+      - {nr: 4, name: "jeanne delpech", vn: Jeanne, nn: Delpech, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 5, name: "d'Antoine cavalié", vn: Antoine, nn: Cavalié, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 6, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 161
+    art: begraebnis
+    datum: 1740-11-12
+    ereignis: 1740-11-11
+    bild: [25]
+    rand: "Sep."
+    titel: "Pierre Dumas"
+    original: |-
+      [Kopf der Seite:] septiemé fueille
+      pierre dumas Laboureur du village de raniés agé de prés de quatre vingt
+      ans aprés avoir reçu les sacrements est decedé le onsieme novembre mil sept
+      cents quarante et a été enseveli le lendemain dans le cimetiere de cette par<oisse> en
+      presence de jean dumas son fils et de jean pierre bosq qui n'ont sçu signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Pierre Dumas (Bauer mit eigenem Gespann), aus dem Dorf Raniés in dieser Pfarrei, fast achtzig Jahre alt, ist am 11. November 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Dumas (sein Sohn) und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "pierre dumas", vn: Pierre, nn: Dumas, rolle: verstorben, g: m, alter: 80, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Raniés (Caussade)"}
+      - {nr: 2, name: "jean dumas", vn: Jean, nn: Dumas, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 162
+    art: begraebnis
+    datum: 1740-11-15
+    ereignis: 1740-11-14
+    bild: [25]
+    rand: "Sep."
+    titel: "Marguerite Alause"
+    original: |-
+      Margueritte Alause dite henriquette êpouse de jacques gerard valet de ville
+      agée de soixante ans ou environ aprés avoir reçu les sacrements est decedée le
+      quatorsiême novembre mil sept cents quarante et a été ensevelie le lendemain
+      dans le cimetiere de cette par<oisse> en presence de jean pierre bosq et de jean delteil
+      non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Marguerite Alause, Ehefrau des Jacques Gérard (Stadtdiener), etwa 60 Jahre alt, ist am 14. November 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean-Pierre Bosq und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Margueritte Alause", vn: Marguerite, nn: Alause, rolle: verstorben, g: w, alter: 60, beiname: "Henriquette", ort: "Caussade"}
+      - {nr: 2, name: "jacques gerard", vn: Jacques, nn: Gérard, rolle: ehemann, g: m, beruf: "valet de ville (Stadtdiener)", ort: "Caussade"}
+      - {nr: 3, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 163
+    art: begraebnis
+    datum: 1740-11-16
+    ereignis: 1740-11-15
+    bild: [25]
+    rand: "Sep."
+    titel: "Jeanne Calvet"
+    original: |-
+      Jeanne calvet dite de crantele êpouse de jacques prunes dit cantayré agée
+      de quatre vingt quinse ans ou environ est decedée dans la communion de
+      L'église le quinsieme novembre mil sept cents quarante aprés avoir reçu les —
+      sacrements et a été ensevelie le Lendemain dans le cimetiere de cette par<oisse> en presence
+      de jean pierre bosq et de jean delteil non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jeanne Calvet, Ehefrau des Jacques Prunès, etwa 95 Jahre alt, ist am 15. November 1740 in der Gemeinschaft der Kirche nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean-Pierre Bosq und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    anmerkungen:
+      - "Wieder die Worte „dans la communion de l'église“, ohne ausdrücklichen Übertritt. Die Frau wurde um 1645 geboren, vierzig Jahre vor dem Verbot der reformierten Kirche. Verwandte nennt der Eintrag nicht als Zeugen."
+    personen:
+      - {nr: 1, name: "Jeanne calvet", vn: Jeanne, nn: Calvet, rolle: verstorben, g: w, alter: 95, beiname: "de Crantele", ort: "Caussade"}
+      - {nr: 2, name: "jacques prunes", vn: Jacques, nn: Prunès, rolle: ehemann, g: m, beiname: "Cantayré", ort: "Caussade"}
+      - {nr: 3, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 164
+    art: begraebnis
+    datum: 1740-11-17
+    ereignis: 1740-11-16
+    bild: [25]
+    rand: "Sep."
+    titel: "Paule Zafanel"
+    original: |-
+      paule zafanel veuve de jean sales brassier agée de quatre vingt douse
+      ans ou environ apres avoir reçu tous les sacrements est decedée le seisieme
+      novembre mil sept cents quarante et a été ensevelie le Lendemain dans le
+      cimetiere de cette par<oisse> en presence de jean pierre bosq et de jean delteil qui n'ont
+      sçu signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Paule Zafanel, Witwe des Jean Salles (Tagelöhner), etwa 92 Jahre alt, ist am 16. November 1740 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean-Pierre Bosq und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "paule zafanel", vn: Paule, nn: Zafanel, rolle: verstorben, g: w, alter: 92, ort: "Caussade", lesung: unsicher}
+      - {nr: 2, name: "jean sales", vn: Jean, nn: Salles, rolle: ehemann, g: m, beruf: "brassier (Tagelöhner)", ort: "Caussade", lebt: nein}
+      - {nr: 3, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 165
+    art: begraebnis
+    datum: 1740-11-17
+    ereignis: 1740-11-16
+    bild: [25]
+    rand: "Sep."
+    titel: "Françoise Souillé (Kind)"
+    original: |-
+      françoise souillé fille de pierre souillé maçon et de françoise bessede
+      mariés de cette ville agée de pres de trois ans est decedée le seizieme novembre
+      mil sept cents quarante et a été ensevelie le Lendemain dans le cimetiere de
+      cette par<oisse> en presence de pierre souillé son pere et de jean delteil qui n'ont sçu signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Françoise Souillé, Tochter des Pierre Souillé (Maurer) und der Françoise Bessède, Eheleute in hiesiger Stadt, fast drei Jahre alt, ist am 16. November 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pierre Souillé (ihr Vater) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "françoise souillé", vn: Françoise, nn: Souillé, rolle: verstorben, g: w, alter: 3, ort: "Caussade"}
+      - {nr: 2, name: "pierre souillé", vn: Pierre, nn: Souillé, rolle: vater, g: m, beruf: "maçon (Maurer)", ort: "Caussade"}
+      - {nr: 3, name: "françoise bessede", vn: Françoise, nn: Bessède, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre souillé", vn: Pierre, nn: Souillé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 166
+    art: begraebnis
+    datum: 1740-11-24
+    ereignis: 1740-11-23
+    bild: [25]
+    rand: "Sep."
+    titel: "Marguerite Bosq (Kind)"
+    original: |-
+      Margueritte bosq fille de jean bosq brassier et de jeanne cassaignes —
+      mariés de cette ville agée de pres de cinq ans est decedée le vingtroisieme —
+      novembre mil sept cents quarante et a été ensevelie le Lendemain dans Le —
+      cimetiere de cette par<oisse> en presence de jean bosq son pere et de pierre —
+      bosq son frere non signés pour ne sçavoir.
+      Lacroix vic.
+      [Fuß der Seite:] ne varietur   Liausu commissaire
+    uebersetzung: |-
+      Marguerite Bosq, Tochter des Jean Bosq (Tagelöhner) und der Jeanne Cassaignes, Eheleute in hiesiger Stadt, fast fünf Jahre alt, ist am 23. November 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Bosq (ihr Vater) und des Pierre Bosq (ihr Bruder). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    anmerkungen:
+      - "Vier Wochen nach der zweijährigen Schwester Elisabeth."
+    personen:
+      - {nr: 1, name: "Margueritte bosq", vn: Marguerite, nn: Bosq, rolle: verstorben, g: w, alter: 5, ort: "Caussade"}
+      - {nr: 2, name: "jean bosq", vn: Jean, nn: Bosq, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Caussade"}
+      - {nr: 3, name: "jeanne cassaignes", vn: Jeanne, nn: Cassaignes, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean bosq", vn: Jean, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "pierre bosq", vn: Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 167
+    art: taufe
+    datum: 1740-11-27
+    ereignis: 1740-11-24
+    bild: [26]
+    rand: "Bat."
+    titel: "Jean-Joseph Grieumard"
+    original: |-
+      Jean joseph grieumard fils de jean grieumard boulanger de marie
+      massip mariés de cette ville est né le vingtquatrieme novembre mil sept cents
+      quarante et a été baptisé le vingtseptieme du meme mois et an, parrain —
+      maitre jean joseph segur apresent superieur de la mission a besiés, et a été —
+      presenté par jean grieumard son grandpere soussigné, marraine —
+      anne delpech de massip qui n'a signé pour ne sçavoir.
+      Lacroix vic.   jean griumard
+    uebersetzung: |-
+      Jean-Joseph Grieumard, Sohn des Jean Grieumard (Bäcker) und der Marie Massip, Eheleute in hiesiger Stadt, ist am 24. November 1740 geboren und am 27. November getauft worden. Pate: Jean-Joseph Ségur (Superior des Missionshauses) aus Béziers, vertreten durch Jean Grieumard (Großvater des Kindes). Patin: Anne Delpech, verheiratete Massip. Der Vertreter des Paten hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Der Pate leitet das Haus der Missionspriester in Béziers. Vorher war er wohl in Caussade oder Umgebung."
+    personen:
+      - {nr: 1, name: "Jean joseph grieumard", vn: Jean-Joseph, nn: Grieumard, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "jean grieumard", vn: Jean, nn: Grieumard, rolle: vater, g: m, beruf: "boulanger (Bäcker)", ort: "Caussade"}
+      - {nr: 3, name: "marie massip", vn: Marie, nn: Massip, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean joseph segur", vn: Jean-Joseph, nn: Ségur, rolle: pate, g: m, beruf: "supérieur de la mission (Superior des Missionshauses)", stand: Maître, ort: "Béziers", bemerkung: "abwesend"}
+      - {nr: 5, name: "jean grieumard", vn: Jean, nn: Grieumard, rolle: pate_vertreter, g: m, unterschrift: ja}
+      - {nr: 6, name: "anne delpech de massip", vn: Anne, nn: Delpech, rolle: patin, g: w, unterschrift: nein}
+  - nr: 168
+    art: taufe
+    datum: 1740-11-27
+    ereignis: 1740-11-26
+    bild: [26]
+    rand: "Bat."
+    titel: "Anne Marciel"
+    original: |-
+      Anne Marciel fille d'Antoine Marciel brassier et de susanne vidal —
+      mariés au village des granges de cette par<oisse> est née le vingtsixieme novembre
+      mil sept cents quarante et a été baptisée le lendemain parrain raymond —
+      grieumard travailleur, marraine Anne couronne non signés pour ne sçavoir
+      Lacroix vic.
+    uebersetzung: |-
+      Anne Marciel, Tochter des Antoine Marciel (Tagelöhner) und der Suzanne Vidal, Eheleute im Dorf Les Granges in dieser Pfarrei, ist am 26. November 1740 geboren und am folgenden Tag getauft worden. Pate: Raymond Grieumard (Arbeiter). Patin: Anne Couronne. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Anne Marciel", vn: Anne, nn: Marciel, rolle: kind, g: w, ort: "Les Granges (Caussade)"}
+      - {nr: 2, name: "d'Antoine Marciel", vn: Antoine, nn: Marciel, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Les Granges (Caussade)"}
+      - {nr: 3, name: "susanne vidal", vn: Suzanne, nn: Vidal, rolle: mutter, g: w, ort: "Les Granges (Caussade)"}
+      - {nr: 4, name: "raymond grieumard", vn: Raymond, nn: Grieumard, rolle: pate, g: m, beruf: "travailleur (Arbeiter)", unterschrift: nein}
+      - {nr: 5, name: "Anne couronne", vn: Anne, nn: Couronne, rolle: patin, g: w, unterschrift: nein}
+  - nr: 169
+    art: taufe
+    datum: 1740-11-30
+    ereignis: 1740-11-27
+    bild: [26]
+    rand: "Bat."
+    titel: "Jean Roques"
+    original: |-
+      Jean roques fils d'autre jean roques boulanger et de toinette Molinié
+      mariés de cette ville est né le vingtseptieme novembre mil sept cents quarant<e>
+      et a été baptisé le trentieme du meme mois et an parrain jean roques son
+      grand pere, marraine jeanne pradines sa grandemere qui n'a sçu signer.
+      Lacroix vic.   Jean rocques
+    uebersetzung: |-
+      Jean Roques, Sohn des Jean Roques (Bäcker) und der Antoinette Molinié, Eheleute in hiesiger Stadt, ist am 27. November 1740 geboren und am 30. November getauft worden. Pate: Jean Roques (sein Großvater). Patin: Jeanne Pradines (seine Großmutter). Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean roques", vn: Jean, nn: Roques, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "Jean roques", vn: Jean, nn: Roques, rolle: vater, g: m, beruf: "boulanger (Bäcker)", ort: "Caussade"}
+      - {nr: 3, name: "toinette Molinié", vn: Antoinette, nn: Molinié, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "Jean roques", vn: Jean, nn: Roques, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "jeanne pradines", vn: Jeanne, nn: Pradines, rolle: patin, g: w, unterschrift: nein}
+  - nr: 170
+    art: taufe
+    datum: 1740-11-30
+    ereignis: 1740-11-28
+    bild: [26]
+    rand: "Bat."
+    titel: "Pierre Souillé"
+    original: |-
+      pierre souillé fils d'autre pierre souillé maçon et de françoise bessede
+      mariés de cette ville est né le vingthuitieme novembre mil sept cents quarante
+      et a été baptisé le trentieme du meme mois et an, parrain pierre vigourdan
+      soussigné, marraine jeanne maurue qui n'a signé pour ne sçavoir.
+      Lacroix vic.   pierre vigourdan
+    uebersetzung: |-
+      Pierre Souillé, Sohn des Pierre Souillé (Maurer) und der Françoise Bessède, Eheleute in hiesiger Stadt, ist am 28. November 1740 geboren und am 30. November getauft worden. Pate: Pierre Vigourdan. Patin: Jeanne Maurue. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Zwölf Tage nach dem Tod der Schwester Françoise."
+    personen:
+      - {nr: 1, name: "pierre souillé", vn: Pierre, nn: Souillé, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "pierre souillé", vn: Pierre, nn: Souillé, rolle: vater, g: m, beruf: "maçon (Maurer)", ort: "Caussade"}
+      - {nr: 3, name: "françoise bessede", vn: Françoise, nn: Bessède, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre vigourdan", vn: Pierre, nn: Vigourdan, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "jeanne maurue", vn: Jeanne, nn: Maurue, rolle: patin, g: w, unterschrift: nein}
+  - nr: 171
+    art: begraebnis
+    datum: 1740-12-07
+    ereignis: 1740-12-06
+    bild: [26]
+    rand: "Sep."
+    titel: "Marguerite Perry"
+    original: |-
+      Margueritte perry veuve de pierre bonhommé dit cassel du village de
+      sartré de cette par<oisse> agée de soixante sept ans ou environ aprés avoir reçu
+      les sacrements est decedée le sixieme decembre mil sept cents quarante et a
+      été ensevelie Le Lendemain dans le cimetiere de cette par<oisse> en presence de jean
+      bonhommé son fils et de jean desquines non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Marguerite Perry, Witwe des Pierre Bonhommé, aus dem Dorf Sartré in dieser Pfarrei, etwa 67 Jahre alt, ist am 6. Dezember 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Bonhommé (ihr Sohn) und des Jean Desquines. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Margueritte perry", vn: Marguerite, nn: Perry, rolle: verstorben, g: w, alter: 67, ort: "Sartré (Caussade)"}
+      - {nr: 2, name: "pierre bonhommé", vn: Pierre, nn: Bonhommé, rolle: ehemann, g: m, beiname: "Cassel", ort: "Sartré (Caussade)", lebt: nein}
+      - {nr: 3, name: "jean bonhommé", vn: Jean, nn: Bonhommé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean desquines", vn: Jean, nn: Desquines, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 172
+    art: taufe
+    datum: 1740-12-08
+    ereignis: 1740-12-06
+    bild: [26]
+    rand: "Bat."
+    titel: "Pétronille Dubroy"
+    original: |-
+      petronille dubroy fille de jacques dubroy toneiller et de catherine —
+      delbrueil mariés de cette ville est née le sixieme decembre mil sept cents —
+      quarante et a été baptisée le huitieme du meme mois et an parrain raymond
+      fournié cordonier, marraine petronille delbrueil non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Pétronille Dubroy, Tochter des Jacques Dubroy (Küfer) und der Catherine Delbreil, Eheleute in hiesiger Stadt, ist am 6. Dezember 1740 geboren und am 8. Dezember getauft worden. Pate: Raymond Fournié (Schuhmacher). Patin: Pétronille Delbreil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    anmerkungen:
+      - "Pate ist der Schuhmacher Raymond Fournié, der Witwer von Rose Dubroy (Nr. 127). Sein Schwager Jacques, der Küfer, ist hier der Vater."
+    personen:
+      - {nr: 1, name: "petronille dubroy", vn: Pétronille, nn: Dubroy, rolle: kind, g: w, ort: "Caussade"}
+      - {nr: 2, name: "jacques dubroy", vn: Jacques, nn: Dubroy, rolle: vater, g: m, beruf: "tonnelier (Küfer)", ort: "Caussade"}
+      - {nr: 3, name: "catherine — delbrueil", vn: Catherine, nn: Delbreil, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "raymond fournié", vn: Raymond, nn: Fournié, rolle: pate, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: nein}
+      - {nr: 5, name: "petronille delbrueil", vn: Pétronille, nn: Delbreil, rolle: patin, g: w, unterschrift: nein}
+  - nr: 173
+    art: begraebnis
+    datum: 1740-12-09
+    ereignis: 1740-12-08
+    bild: [27]
+    rand: "Sep."
+    titel: "Jeanne Vidal"
+    original: |-
+      Jeanne vidal êpouse de pierre fabré hôte agée de soixante un an ou —
+      environ, aprés avoir reçue L'extremonction est decedée le huitieme decembre
+      mil sept cents quarante et a été ensevelie Le Lendemain dans L'église des —
+      recolets de cette ville en presence de pierre sabatié et de jean delteil qui n'ont
+      sçu signer.
+      Lacroix vic.
+    uebersetzung: |-
+      Jeanne Vidal, Ehefrau des Pierre Fabré (Gastwirt), etwa 61 Jahre alt, ist am 8. Dezember 1740 nach Empfang der Letzten Ölung verstorben und am folgenden Tag in der Kirche der Rekollekten dieser Stadt begraben worden, in Gegenwart des Pierre Sabatié und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jeanne vidal", vn: Jeanne, nn: Vidal, rolle: verstorben, g: w, alter: 61, ort: "Caussade"}
+      - {nr: 2, name: "pierre fabré", vn: Pierre, nn: Fabré, rolle: ehemann, g: m, beruf: "hôte (Gastwirt)", ort: "Caussade"}
+      - {nr: 3, name: "pierre sabatié", vn: Pierre, nn: Sabatié, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 174
+    art: taufe
+    datum: 1740-12-12
+    ereignis: 1740-12-10
+    bild: [27]
+    rand: "Bat."
+    titel: "Jean Alard"
+    original: |-
+      Jean Alard fils d'autre jean Alard maçon et de Marianne belaigue
+      mariés de cette ville est né le dixieme decembre mil sept cents quarante et a
+      été baptisé le dousieme du meme mois et an, parrain jean belaigue
+      son oncle, marraine Marie Alard sa tante non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jean Alard, Sohn des Jean Alard (Maurer) und der Marianne Belaygue, Eheleute in hiesiger Stadt, ist am 10. Dezember 1740 geboren und am 12. Dezember getauft worden. Pate: Jean Belaygue (sein Onkel). Patin: Marie Alard (seine Tante). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean Alard", vn: Jean, nn: Alard, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "Jean Alard", vn: Jean, nn: Alard, rolle: vater, g: m, beruf: "maçon (Maurer)", ort: "Caussade"}
+      - {nr: 3, name: "Marianne belaigue", vn: Marianne, nn: Belaygue, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean belaigue", vn: Jean, nn: Belaygue, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Marie Alard", vn: Marie, nn: Alard, rolle: patin, g: w, unterschrift: nein}
+  - nr: 175
+    art: begraebnis
+    datum: 1740-12-15
+    ereignis: 1740-12-14
+    bild: [27]
+    rand: "Sep."
+    titel: "Jean Audouy"
+    original: |-
+      Jean Audoui munier agé de cinquante un an ou environ aprés avoir
+      reçu tous les sacrements est decedé le quatorsieme decembre mil sept cents
+      quarante et a été enseveli le lendemain dans le cimetiere de cette par<oisse> en presence
+      de jean delteil et de raymond fournié cordonier non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Jean Audouy (Müller), etwa 51 Jahre alt, ist am 14. Dezember 1740 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Raymond Fournié (Schuhmacher). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean Audoui", vn: Jean, nn: Audouy, rolle: verstorben, g: m, alter: 51, beruf: "meunier (Müller)", ort: "Caussade"}
+      - {nr: 2, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "raymond fournié", vn: Raymond, nn: Fournié, rolle: zeuge, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: nein}
+  - nr: 176
+    art: taufe
+    datum: 1740-12-18
+    ereignis: 1740-12-16
+    bild: [27]
+    rand: "Bat."
+    titel: "Jean Cavalié"
+    original: |-
+      Jean cavalié fils de raymond cavalié forgeron et de therese veyrés —
+      mariés de cette ville est né le seisieme decembre mil sept cents quarante et a
+      été baptisé le dixhuitieme du meme mois et an, parrain jean veyrés —
+      boulanger son oncle et a été presenté par jean cavalié forgeron soussigné
+      marraine petronille cavalié de pradines qui n'a signé pour ne sçavoir.
+      Lacroix vic.   Jean Cavaliés
+    uebersetzung: |-
+      Jean Cavalié, Sohn des Raymond Cavalié (Schmied) und der Thérèse Veyrès, Eheleute in hiesiger Stadt, ist am 16. Dezember 1740 geboren und am 18. Dezember getauft worden. Pate: Jean Veyrès (Bäcker) (sein Onkel), vertreten durch Jean Cavalié (Schmied). Patin: Pétronille Cavalié, verheiratete Pradines. Der Vertreter des Paten hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "Jean cavalié", vn: Jean, nn: Cavalié, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "raymond cavalié", vn: Raymond, nn: Cavalié, rolle: vater, g: m, beruf: "forgeron (Schmied)", ort: "Caussade"}
+      - {nr: 3, name: "therese veyrés", vn: Thérèse, nn: Veyrès, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean veyrés", vn: Jean, nn: Veyrès, rolle: pate, g: m, beruf: "boulanger (Bäcker)"}
+      - {nr: 5, name: "Jean cavalié", vn: Jean, nn: Cavalié, rolle: pate_vertreter, g: m, beruf: "forgeron (Schmied)", unterschrift: ja}
+      - {nr: 6, name: "petronille cavalié de pradines", vn: Pétronille, nn: Cavalié, rolle: patin, g: w, unterschrift: nein}
+  - nr: 177
+    art: taufe
+    datum: 1740-12-19
+    ereignis: 1740-12-18
+    bild: [27]
+    rand: "Bat."
+    titel: "Pierre Bories"
+    original: |-
+      pierre bories fils de joseph bories peigneur de Laine et de toinette
+      Alvie mariés de cette ville est né dixhuitieme decembre mil sept cents —
+      quarante et a été le meme jour ondoyé a La maison par catherine sarrobert
+      sagefemme les seremonies du bapteme lui ont été supplées le Lendemain
+      parrain pierre bories son grand pere soussigné, marraine jeanne bec qui
+      n'a sçu signer.
+      Lacroix vic.   pierre bories
+    uebersetzung: |-
+      Pierre Bories, Sohn des Joseph Bories (Wollkämmer) und der Antoinette Alvie, Eheleute in hiesiger Stadt, ist am 18. Dezember 1740 geboren und am selben Tag zu Hause von der Hebamme Catherine Sarrobert notgetauft worden. Am folgenden Tag sind die Taufzeremonien nachgeholt worden. Pate: Pierre Bories (sein Großvater). Patin: Jeanne Bec. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "pierre bories", vn: Pierre, nn: Bories, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "joseph bories", vn: Joseph, nn: Bories, rolle: vater, g: m, beruf: "peigneur de laine (Wollkämmer)", ort: "Caussade"}
+      - {nr: 3, name: "toinette Alvie", vn: Antoinette, nn: Alvie, rolle: mutter, g: w, ort: "Caussade", lesung: unsicher}
+      - {nr: 4, name: "pierre bories", vn: Pierre, nn: Bories, rolle: pate, g: m, unterschrift: ja}
+      - {nr: 5, name: "jeanne bec", vn: Jeanne, nn: Bec, rolle: patin, g: w, unterschrift: nein}
+      - {nr: 6, name: "catherine sarrobert", vn: Catherine, nn: Sarrobert, rolle: hebamme, g: w, beruf: "sage-femme (Hebamme)"}
+  - nr: 178
+    art: taufe
+    datum: 1740-12-24
+    ereignis: 1740-12-22
+    bild: [27]
+    rand: "Bat."
+    titel: "Hugues Bouys"
+    original: |-
+      hugues bouys fils d'autre hugues bouys tisseran et de Margueritte
+      rau mariés de cette ville est né le vingtdeux dexembre mil sept cents
+      quarante et a été baptisé le vingtquatrieme du meme mois et an, parrain
+      hugues bardou, marraine rose bouys sa sœur non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Hugues Bouys, Sohn des Hugues Bouys (Weber) und der Marguerite Rau, Eheleute in hiesiger Stadt, ist am 22. Dezember 1740 geboren und am 24. Dezember getauft worden. Pate: Hugues Bardou. Patin: Rose Bouys (seine Schwester). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: kind, g: m, ort: "Caussade"}
+      - {nr: 2, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
+      - {nr: 3, name: "Margueritte rau", vn: Marguerite, nn: Rau, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "hugues bardou", vn: Hugues, nn: Bardou, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "rose bouys", vn: Rose, nn: Bouys, rolle: patin, g: w, unterschrift: nein}
+  - nr: 179
+    art: taufe
+    datum: 1740-12-25
+    ereignis: 1740-12-23
+    bild: [27, 28]
+    rand: "Bat."
+    titel: "Marie Veyrès"
+    original: |-
+      Marie veyrés fille de jean veyrés cordonier et de Margueritte cabos
+      mariés de cette ville est née le vingtroisieme decembre mil sept cents quarante ||
+      et a été baptisée le vingtcinquieme du meme mois et an parrain —
+      pierre cabos cordonier son oncle, marraine marie veyrés sa tante qui n'a —
+      sçu signer.
+      Lacroix vic.   pierre cabos
+    uebersetzung: |-
+      Marie Veyrès, Tochter des Jean Veyrès (Schuhmacher) und der Marguerite Cabos, Eheleute in hiesiger Stadt, ist am 23. Dezember 1740 geboren und am 25. Dezember getauft worden. Pate: Pierre Cabos (Schuhmacher) (ihr Onkel). Patin: Marie Veyrès (ihre Tante). Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+    anmerkungen:
+      - "Das erste Kind von Marguerite Cabos und dem Schuhmacher Jean Veyrès, elf Monate nach ihrer Hochzeit (Nr. 5). Der Pate ist ausdrücklich ihr Onkel, der Bruder der Mutter. Das ist der Zweig des Gerichtsdieners Joseph Cabos, nicht Etiennes Familie."
+    personen:
+      - {nr: 1, name: "Marie veyrés", vn: Marie, nn: Veyrès, rolle: kind, g: w, ort: "Caussade"}
+      - {nr: 2, name: "jean veyrés", vn: Jean, nn: Veyrès, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
+      - {nr: 3, name: "Margueritte cabos", vn: Marguerite, nn: Cabos, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: pate, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: ja}
+      - {nr: 5, name: "Marie veyrés", vn: Marie, nn: Veyrès, rolle: patin, g: w, unterschrift: nein}
+  - nr: 180
+    art: begraebnis
+    datum: 1740-12-27
+    ereignis: 1740-12-26
+    bild: [28]
+    rand: "Sep."
+    titel: "Thérèse Prévôt"
+    original: |-
+      therese prevot êpouse de pierre delreuil tonnelier agée de cinquante
+      cinq ans ou environ aprés avoir reçu tous les sacrements est decedée le —
+      vingtsixieme decembre mil sept cents quarante et a été ensevelie le Lendemain
+      dans Le cimetiere de cette par<oisse> en presence de pierre delbreil son fils et de —
+      michel Lavergne chapelier son beaufrere non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Thérèse Prévôt, Ehefrau des Pierre Delbreil (Küfer), etwa 55 Jahre alt, ist am 26. Dezember 1740 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pierre Delbreil (ihr Sohn) und des Michel Lavergne (Hutmacher) (ihr Schwager). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    anmerkungen:
+      - "Der Ehemann heißt im Text „delreuil“, der Sohn „delbreil“; das erste ist wohl ein Schreibfehler."
+    personen:
+      - {nr: 1, name: "therese prevot", vn: Thérèse, nn: Prévôt, rolle: verstorben, g: w, alter: 55, ort: "Caussade"}
+      - {nr: 2, name: "pierre delreuil", vn: Pierre, nn: Delbreil, rolle: ehemann, g: m, beruf: "tonnelier (Küfer)", ort: "Caussade"}
+      - {nr: 3, name: "pierre delbreil", vn: Pierre, nn: Delbreil, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "michel Lavergne", vn: Michel, nn: Lavergne, rolle: zeuge, g: m, beruf: "chapelier (Hutmacher)", unterschrift: nein}
+  - nr: 181
+    art: begraebnis
+    datum: 1740-12-29
+    ereignis: 1740-12-29
+    bild: [28]
+    rand: "Sep."
+    titel: "Catherine Poujar (Kind)"
+    original: |-
+      catherine poujar fille de jean poujar serrurier et de Marie Miquel
+      mariés de cette ville agée de quinse mois ou environ est decedée le vingt
+      neuvieme decembre mil sept cents quarante et a été ensevelie le meme jour
+      dans le cimetiere de cette par<oisse> en presence de jean poujar son pere et de —
+      jacques Miquel son grandpere non signés pour ne sçavoir.
+      Lacroix vic.
+    uebersetzung: |-
+      Catherine Poujar, Tochter des Jean Poujar (Schlosser) und der Marie Miquel, Eheleute in hiesiger Stadt, etwa 15 Monate alt, ist am 29. Dezember 1740 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Poujar (ihr Vater) und des Jacques Miquel (ihr Großvater). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    personen:
+      - {nr: 1, name: "catherine poujar", vn: Catherine, nn: Poujar, rolle: verstorben, g: w, alter: 1.25, ort: "Caussade"}
+      - {nr: 2, name: "jean poujar", vn: Jean, nn: Poujar, rolle: vater, g: m, beruf: "serrurier (Schlosser)", ort: "Caussade"}
+      - {nr: 3, name: "Marie Miquel", vn: Marie, nn: Miquel, rolle: mutter, g: w, ort: "Caussade"}
+      - {nr: 4, name: "jean poujar", vn: Jean, nn: Poujar, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jacques Miquel", vn: Jacques, nn: Miquel, rolle: zeuge, g: m, unterschrift: nein}
+  - nr: 182
+    art: begraebnis
+    datum: 1740-12-30
+    ereignis: 1740-12-29
+    bild: [28]
+    rand: "Sep."
+    titel: "Antoinette Desars"
+    original: |-
+      toinette desars veuve d'hugues pelissier serrurier de La par<oisse> de notre
+      dame des miseres agée de prés de quatre vingt dixhuit ans apres avoir —
+      reçu les sacrements est decedée le vingtneuvieme decembre mil sept
+      cents quarante et a été ensevelie le Lendemain dans le cimetiere de cette —
+      par<oisse> en presence de jean pelissier charron son fils et d'etienne fresals
+      peigneur de Laine L'un et Lautre habitants de cette par<oisse> non signés pour ne sçavoir
+      Lacroix vicaire
+    uebersetzung: |-
+      Antoinette Desars, Witwe des Hugues Pélissier (Schlosser), aus der Pfarrei Notre-Dame-des-Misères, fast 98 Jahre alt, ist am 29. Dezember 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Pélissier (Wagner) (ihr Sohn) und des Etienne Fresals (Wollkämmer). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+    anmerkungen:
+      - "Der letzte Eintrag des Jahres. Der Vikar schreibt „vicaire“ aus und zieht einen Strich, die restliche Seite ist leer."
+    personen:
+      - {nr: 1, name: "toinette desars", vn: Antoinette, nn: Desars, rolle: verstorben, g: w, alter: 98, ort: "Notre-Dame-des-Misères", lesung: unsicher}
+      - {nr: 2, name: "d'hugues pelissier", vn: Hugues, nn: Pélissier, rolle: ehemann, g: m, beruf: "serrurier (Schlosser)", ort: "Notre-Dame-des-Misères", lebt: nein}
+      - {nr: 3, name: "jean pelissier", vn: Jean, nn: Pélissier, rolle: zeuge, g: m, beruf: "charron (Wagner)", unterschrift: nein}
+      - {nr: 4, name: "d'etienne fresals", vn: Etienne, nn: Fresals, rolle: zeuge, g: m, beruf: "peigneur de laine (Wollkämmer)", unterschrift: nein}

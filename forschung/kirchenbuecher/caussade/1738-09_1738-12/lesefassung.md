@@ -132,8 +132,8 @@ Lacroix vic.   Jaquot
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738b-3.1 | guillaumette dumas | Kind | Raniés (Caussade) |  |
-| C1738b-3.2 | jean dumas | Vater | laboureur (Bauer mit eigenem Gespann); Raniés (Caussade) |  |
-| C1738b-3.3 | marie yacot | Mutter | Raniés (Caussade) |  |
+| C1738b-3.2 | jean dumas | Vater | laboureur (Bauer mit eigenem Gespann); Raniés (Caussade) | Jean Dumas, Bauer mit eigenem Gespann |
+| C1738b-3.3 | marie yacot | Mutter | Raniés (Caussade) | Marie Jacot, verh. Dumas |
 | C1738b-3.4 | pierre yacot | Pate | Lapenche; unterschreibt |  |
 | C1738b-3.5 | guillaumette dumas | Patin | kann nicht unterschreiben |  |
 
@@ -1147,8 +1147,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738b-37.1 | pierre prunes | Kind | Caussade |  |
-| C1738b-37.2 | guillaume prunes | Vater | meunier (Müller); Caussade |  |
-| C1738b-37.3 | marie bernadou | Mutter | Caussade |  |
+| C1738b-37.2 | guillaume prunes | Vater | meunier (Müller); Caussade | Guillaume Prunes, Müller |
+| C1738b-37.3 | marie bernadou | Mutter | Caussade | Marie Bernadou, verh. Prunes |
 | C1738b-37.4 | pierre bergines | Pate | laboureur (Bauer mit eigenem Gespann); Caussade; kann nicht unterschreiben |  |
 | C1738b-37.5 | françoise cros | Patin | Caussade; kann nicht unterschreiben |  |
 

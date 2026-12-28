@@ -193,9 +193,9 @@ Lacroix vic‹aire›   Cournitt
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-3.1 | jeanne Anglars | Kind | Cos |  |
-| C1738-3.2 | Antoine Anglars | Vater | boulanger (Bäcker); Cos |  |
-| C1738-3.3 | Margueritte cournut | Mutter | Cos |  |
-| C1738-3.4 | joseph cournut | Pate | voiturier (Fuhrmann); unterschreibt |  |
+| C1738-3.2 | Antoine Anglars | Vater | boulanger (Bäcker); Cos | Antoine Anglars, Bäcker |
+| C1738-3.3 | Margueritte cournut | Mutter | Cos | Marguerite Cournut, verh. Anglars |
+| C1738-3.4 | joseph cournut | Pate | voiturier (Fuhrmann); unterschreibt | Joseph Cournut, Händler |
 | C1738-3.5 | jeanne Anglars | Patin | Cos; kann nicht unterschreiben |  |
 
 
@@ -305,9 +305,9 @@ ne varietur   Liausu commissaire
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-7.1 | françoise souillé | Kind | Caussade |  |
-| C1738-7.2 | pierre souille | Vater | maçon (Maurer); Caussade |  |
-| C1738-7.3 | françoise bessede | Mutter | Caussade |  |
+| C1738-7.1 | françoise souillé | Kind | Caussade | Françoise Souillé (Kind) |
+| C1738-7.2 | pierre souille | Vater | maçon (Maurer); Caussade | Pierre Souillé, Maurer |
+| C1738-7.3 | françoise bessede | Mutter | Caussade | Françoise Bessede, verh. Souillé |
 | C1738-7.4 | pierre Echés | Pate | charpentier (Zimmermann); unterschreibt |  |
 | C1738-7.5 | françoise cassan | Patin | kann nicht unterschreiben |  |
 
@@ -424,10 +424,10 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-11.1 | Marie Anne Nauville | Kind | Caussade |  |
-| C1738-11.2 | jean Nauville | Vater | faiseur de sabots (Holzschuhmacher); Caussade |  |
-| C1738-11.3 | jeanne Loubieres | Mutter | Caussade |  |
-| C1738-11.4 | françois delpech | Pate | unterschreibt |  |
+| C1738-11.1 | Marie Anne Nauville | Kind | Caussade | Marie-Anne Neuville (Kind) |
+| C1738-11.2 | jean Nauville | Vater | faiseur de sabots (Holzschuhmacher); Caussade | Jean Neuville, Holzschuhmacher |
+| C1738-11.3 | jeanne Loubieres | Mutter | Caussade | Jeanne Loubières, verh. Neuville |
+| C1738-11.4 | françois delpech | Pate | unterschreibt | François Delpech, Rechtskundiger |
 | C1738-11.5 | Marie Anne delpech | Patin | kann nicht unterschreiben |  |
 
 
@@ -523,7 +523,7 @@ Lacroix vic   jean bosq
 | C1738-14.4 | françoise Rousset | Braut | Caussade | Françoise Rousset, verh. Lacan |
 | C1738-14.5 | jean Rousset | Vater der Braut | huissier (Gerichtsvollzieher); Caussade | Jean Rousset, Gerichtsvollzieher |
 | C1738-14.6 | marie de duran[?] | Mutter der Braut | Caussade; Lesung unsicher | Marie Duran, verh. Rousset |
-| C1738-14.7 | henry Lacan | Zeuge/Zeugin | forgeron (Schmied); unterschreibt |  |
+| C1738-14.7 | henry Lacan | Zeuge/Zeugin | forgeron (Schmied); unterschreibt | Henri Lacan, Schmied |
 | C1738-14.8 | jean besse | Zeuge/Zeugin | marchand facturier (Tuchhersteller und Händler); unterschreibt |  |
 | C1738-14.9 | jean bosq | Zeuge/Zeugin | unterschreibt |  |
 | C1738-14.10 | pierre roconieres | Zeuge/Zeugin | forgeron (Schmied); unterschreibt |  |
@@ -591,8 +591,8 @@ Lacroix vic
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-16.1 | Antoine chaubin | Kind | Caussade |  |
-| C1738-16.2 | jean chaubain | Vater | menuisier (Tischler); Caussade |  |
-| C1738-16.3 | françoise cuquel | Mutter | Caussade |  |
+| C1738-16.2 | jean chaubain | Vater | menuisier (Tischler); Caussade | Jean Chaubin, Tischler |
+| C1738-16.3 | françoise cuquel | Mutter | Caussade | Françoise Cuquel, verh. Chaubin |
 | C1738-16.4 | Antoine grieumard | Pate | menuisier (Tischler); unterschreibt |  |
 | C1738-16.5 | catherine debosque | Patin | kann nicht unterschreiben |  |
 
@@ -705,10 +705,10 @@ Lacroix vic.   jean bosq
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-20.1 | Antoine Lonjou | Bräutigam | maréchal (Hufschmied); Caussade |  |
+| C1738-20.1 | Antoine Lonjou | Bräutigam | maréchal (Hufschmied); Caussade | Antoine Lonjoun, Hufschmied |
 | C1738-20.2 | Etiene Lonjou | Vater des Bräutigams | maréchal (Hufschmied); Caussade |  |
 | C1738-20.3 | toinete d'Almus | Mutter des Bräutigams | Caussade |  |
-| C1738-20.4 | Margueritte bonet | Braut | Caussade |  |
+| C1738-20.4 | Margueritte bonet | Braut | Caussade | Marguerite Bonet, verh. Lonjoun |
 | C1738-20.5 | Antoine bonet | Vater der Braut | cordier (Seiler); Caussade |  |
 | C1738-20.6 | margueritte faurés | Mutter der Braut | Caussade |  |
 | C1738-20.7 | Antoine bonet | Zeuge/Zeugin | cordier (Seiler); kann nicht unterschreiben |  |
@@ -980,7 +980,7 @@ signer.   Feyt Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-29.1 | jean pierre Benech | Bräutigam | cordonnier (Schuhmacher); Caussade; Pechbas |  |
+| C1738-29.1 | jean pierre Benech | Bräutigam | cordonnier (Schuhmacher); Caussade; Pechbas | Jean-Pierre Benech, Schuhmacher |
 | C1738-29.2 | jeanne periés | Braut | Caussade |  |
 | C1738-29.3 | antoine Barthe | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1738-29.4 | jean dumas | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
@@ -1245,8 +1245,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-38.1 | pierre Mourliou | Kind | Caussade |  |
-| C1738-38.2 | pierre Mourliou | Vater | marchand verrier (Glashändler); Caussade |  |
-| C1738-38.3 | jeanne grimal | Mutter | Caussade |  |
+| C1738-38.2 | pierre Mourliou | Vater | marchand verrier (Glashändler); Caussade | Pierre Mourliou, Glashändler |
+| C1738-38.3 | jeanne grimal | Mutter | Caussade | Jeanne Grimal, verh. Mourliou |
 | C1738-38.4 | pierre Mourliou | Pate | Menmert? (Bistum Rodez) |  |
 | C1738-38.5 | jean donnedieu | Vertreter des Paten | charpentier (Zimmermann); kann nicht unterschreiben |  |
 | C1738-38.6 | catherine grimal | Patin | Caussade; kann nicht unterschreiben |  |
@@ -1351,8 +1351,8 @@ signer.   Lacroix vic
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-42.1 | pierre bessede | Kind | Caussade |  |
-| C1738-42.2 | d'Antoine bessede | Vater | maçon (Maurer); Caussade |  |
-| C1738-42.3 | marie grimal | Mutter | Caussade |  |
+| C1738-42.2 | d'Antoine bessede | Vater | maçon (Maurer); Caussade | Antoine Bessede, Maurer |
+| C1738-42.3 | marie grimal | Mutter | Caussade | Marie Grimal, verh. Bessede |
 | C1738-42.4 | pierre rival | Pate | die angekündigte Unterschrift fehlt auf der Seite; unterschreibt |  |
 | C1738-42.5 | jeanne bayol | Patin | kann nicht unterschreiben |  |
 
@@ -1381,7 +1381,7 @@ Lacroix vic.   Grieumard
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-43.1 | jean grieumard | Kind | Julia (Caussade) |  |
+| C1738-43.1 | jean grieumard | Kind | Julia (Caussade) | Jean Grieumard (Kind) |
 | C1738-43.2 | guillaume grieumard | Vater | brassier (Tagelöhner); Julia (Caussade) | Guillaume Grieumard, Tagelöhner |
 | C1738-43.3 | catherine andrieu | Mutter | Julia (Caussade) | Catherine Andrieu, verh. Grieumard |
 | C1738-43.4 | jean grieumard | Pate |  |  |
@@ -1439,8 +1439,8 @@ signés pour ne sçavoir.   Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-45.1 | jean baptiste grieumard | Kind | Caussade |  |
-| C1738-45.2 | jean pierre grieumard | Vater | menuisier (Tischler); Caussade |  |
-| C1738-45.3 | susanne miquel | Mutter | Caussade |  |
+| C1738-45.2 | jean pierre grieumard | Vater | menuisier (Tischler); Caussade | Jean Pierre Grieumard, Tischler |
+| C1738-45.3 | susanne miquel | Mutter | Caussade | Suzanne Miquel, verh. Grieumard |
 | C1738-45.4 | jean fournié | Pate | tisserand (Weber); kann nicht unterschreiben | Jean Fournié, Weber |
 | C1738-45.5 | magdelaine dalcoffe | Patin | kann nicht unterschreiben; Lesung unsicher |  |
 
@@ -1465,9 +1465,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-46.1 | jean crabié | Kind | Boyse (Caussade) |  |
-| C1738-46.2 | pierre crabié | Vater | charpentier (Zimmermann); Boyse (Caussade) |  |
-| C1738-46.3 | marie mateth | Mutter | Boyse (Caussade) |  |
+| C1738-46.1 | jean crabié | Kind | Boyse (Caussade) | Jean Crabié (Kind) |
+| C1738-46.2 | pierre crabié | Vater | charpentier (Zimmermann); Boyse (Caussade) | Pierre Crabié, Zimmermann |
+| C1738-46.3 | marie mateth | Mutter | Boyse (Caussade) | Marie Matet, verh. Crabié |
 | C1738-46.4 | jean crabié | Pate | Réalville; kann nicht unterschreiben |  |
 | C1738-46.5 | marie crabié | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -1799,9 +1799,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-58.1 | Marie desquines | Kind | Sartré (Caussade) |  |
-| C1738-58.2 | jean desquines | Vater | brassier (Tagelöhner); Sartré (Caussade) |  |
-| C1738-58.3 | marie fau | Mutter | Sartré (Caussade) |  |
+| C1738-58.1 | Marie desquines | Kind | Sartré (Caussade) | Marie Desquines (Kind) |
+| C1738-58.2 | jean desquines | Vater | brassier (Tagelöhner); Sartré (Caussade) | Jean Desquines, Tagelöhner |
+| C1738-58.3 | marie fau | Mutter | Sartré (Caussade) | Marie Fau, verh. Desquines |
 | C1738-58.4 | guillaume desquines | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1738-58.5 | marie perry | Patin | Monteils; kann nicht unterschreiben |  |
 
@@ -1879,8 +1879,8 @@ Lacroix vic.   jean prevost
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-61.1 | toinete prevot | Kind | Huguenot (Caussade) |  |
-| C1738-61.2 | pierre prevot | Vater | laboureur (Bauer mit eigenem Gespann); Huguenot (Caussade) |  |
-| C1738-61.3 | françoise masuc | Mutter | Huguenot (Caussade) |  |
+| C1738-61.2 | pierre prevot | Vater | laboureur (Bauer mit eigenem Gespann); Huguenot (Caussade) | Pierre Prevot, Bauer mit eigenem Gespann |
+| C1738-61.3 | françoise masuc | Mutter | Huguenot (Caussade) | Françoise Masuc, verh. Prevot |
 | C1738-61.4 | jean prevot | Pate | laboureur (Bauer mit eigenem Gespann); unterschreibt |  |
 | C1738-61.5 | toinete masuc | Patin | Saint-Martin; kann nicht unterschreiben |  |
 
@@ -2576,7 +2576,7 @@ ne varietur   Liausu commissaire
 | C1738-85.2 | piere sabatié | Vater | forgeron (Schmied); Caussade | Pierre Sabatié, Schmied |
 | C1738-85.3 | perrete miquel | Mutter | Caussade |  |
 | C1738-85.4 | piere sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
-| C1738-85.5 | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
+| C1738-85.5 | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Antoine Sabatié, Schmied |
 
 
 ## C1738-86 · Begräbnis · Catherine Berbié (Kind)
@@ -2665,7 +2665,7 @@ Lacroix vic   Moulet   Cournut   Gallot   Moulet   Delbes[?]   Anglas   Fasseize
 | C1738-88.2 | jacques moulet | Vater des Bräutigams | Monteils |  |
 | C1738-88.3 | Louise de sicard | Mutter des Bräutigams | Monteils |  |
 | C1738-88.4 | marie cournut | Braut | Caussade | Marie Cournut, verh. Moulet |
-| C1738-88.5 | joseph cournut | Vater der Braut | trafiquant (Händler); Caussade |  |
+| C1738-88.5 | joseph cournut | Vater der Braut | trafiquant (Händler); Caussade | Joseph Cournut, Händler |
 | C1738-88.6 | margueritte de rival | Mutter der Braut | Caussade |  |
 | C1738-88.7 | jacques moulet | Zeuge/Zeugin | unterschreibt |  |
 | C1738-88.8 | joseph cournut | Zeuge/Zeugin | unterschreibt |  |
@@ -2888,8 +2888,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-96.1 | jean delpech | Kind | Pech de Lale (Caussade) |  |
-| C1738-96.2 | françois delpech | Vater | laboureur (Bauer mit eigenem Gespann); Pech de Lale (Caussade) |  |
-| C1738-96.3 | toinette veyrés | Mutter | Pech de Lale (Caussade) |  |
+| C1738-96.2 | françois delpech | Vater | laboureur (Bauer mit eigenem Gespann); Pech de Lale (Caussade) | François Delpech, Bauer mit eigenem Gespann |
+| C1738-96.3 | toinette veyrés | Mutter | Pech de Lale (Caussade) | Antoinette Veyrès, verh. Delpech |
 | C1738-96.4 | jean Andrieu | Pate | laboureur (Bauer mit eigenem Gespann); Caussade; kann nicht unterschreiben |  |
 | C1738-96.5 | marie belregard | Patin | kann nicht unterschreiben |  |
 
@@ -2917,7 +2917,7 @@ Lacroix vic.   f. Delpech
 | C1738-97.1 | jeanne cavalié | Kind | Caussade |  |
 | C1738-97.2 | Antoine cavalié | Vater | tailleur (Schneider); Caussade | Antoine Cavalié, Schneider |
 | C1738-97.3 | jeanne delpech | Mutter | Caussade | Jeanne Delpech, verh. Cavalié |
-| C1738-97.4 | françois delpech | Pate | praticien (Rechtskundiger); unterschreibt |  |
+| C1738-97.4 | françois delpech | Pate | praticien (Rechtskundiger); unterschreibt | François Delpech, Rechtskundiger |
 | C1738-97.5 | jeanne fabre | Patin | kann nicht unterschreiben |  |
 
 
@@ -3370,8 +3370,8 @@ Antoie Soulié   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-113.1 | Antoine Teulieres | Kind | Caussade |  |
-| C1738-113.2 | jean Teulieres | Vater | faiseur de chandelles (Kerzenmacher); Caussade |  |
-| C1738-113.3 | françoise Limonnés | Mutter | Caussade; Lesung unsicher (auch: Simonnés) |  |
+| C1738-113.2 | jean Teulieres | Vater | faiseur de chandelles (Kerzenmacher); Caussade | Jean Teulières, Kerzenmacher |
+| C1738-113.3 | françoise Limonnés | Mutter | Caussade; Lesung unsicher (auch: Simonnés) | Françoise Limonnés, verh. Teulières |
 | C1738-113.4 | Antoine Soulié | Pate | sarger (Sergeweber); unterschreibt |  |
 | C1738-113.5 | jeanne Miquel | Patin | kann nicht unterschreiben |  |
 
@@ -3639,8 +3639,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-122.1 | Antoine Marciel | Kind | Janicou (Caussade) |  |
-| C1738-122.2 | Raymond Marciel | Vater | brassier (Tagelöhner); Janicou (Caussade) |  |
-| C1738-122.3 | toinete vialard | Mutter | Janicou (Caussade) |  |
+| C1738-122.2 | Raymond Marciel | Vater | brassier (Tagelöhner); Janicou (Caussade) | Raymond Marciel |
+| C1738-122.3 | toinete vialard | Mutter | Janicou (Caussade) | Antoinette Vialard, verh. Marciel |
 | C1738-122.4 | Antoine vialard | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1738-122.5 | marie guibert | Patin | kann nicht unterschreiben |  |
 
@@ -4179,7 +4179,7 @@ Lacroix vic.   jean Laurens   Antoinne Laurense
 | C1738-141.2 | jean Laurens | Vater | maréchal (Hufschmied); Caussade; unterschreibt | Jean Laurens, Hufschmied |
 | C1738-141.3 | jeanne massip | Mutter | Caussade | Jeanne Massip, verh. Laurens |
 | C1738-141.4 | Antoine Laurens | Pate | maréchal (Hufschmied); Montauban; unterschreibt |  |
-| C1738-141.5 | jeanne maurue | Patin | kann nicht unterschreiben |  |
+| C1738-141.5 | jeanne maurue | Patin | kann nicht unterschreiben | Jeanne Mauruc |
 
 
 ## C1738-142 · Taufe · Marie Darquier
@@ -4206,7 +4206,7 @@ g‹uillaume› Molinié   Darquier
 | C1738-142.1 | Marie darquier | Kind | Caussade |  |
 | C1738-142.2 | jacques darquier | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Jacques Darquier, Kaufmann |
 | C1738-142.3 | Anne \|\| barthoumieu | Mutter | Caussade | Anne Barthoumieu, verh. Darquier |
-| C1738-142.4 | guillaume Molinié | Pate | Sieur; unterschreibt |  |
+| C1738-142.4 | guillaume Molinié | Pate | Sieur; unterschreibt | Guillaume Molinié |
 | C1738-142.5 | marie barthoumieu | Patin | unterschreibt |  |
 
 
@@ -4480,8 +4480,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-152.1 | François bouys | Kind | Caussade |  |
-| C1738-152.2 | d'hugues bouys | Vater | tisserand (Weber); Caussade |  |
-| C1738-152.3 | margueritte rau | Mutter | Caussade |  |
+| C1738-152.2 | d'hugues bouys | Vater | tisserand (Weber); Caussade | Hugues Bouys, Weber |
+| C1738-152.3 | margueritte rau | Mutter | Caussade | Marguerite Rau, verh. Bouys |
 | C1738-152.4 | françois quilhau boulanger | Pate | boulanger (Bäcker); die angekündigte Unterschrift fehlt auf der Seite; unterschreibt |  |
 | C1738-152.5 | jeanne bayol | Patin |  |  |
 | C1738-152.6 | marguerite gerlié | Vertreterin der Patin | kann nicht unterschreiben |  |
@@ -4591,9 +4591,9 @@ sçu signer.   Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-156.1 | Elizabeth bosq | Kind | Caussade |  |
-| C1738-156.2 | jean bosq | Vater | charpentier (Zimmermann); Caussade |  |
-| C1738-156.3 | jeanne cassaignes | Mutter | Caussade |  |
+| C1738-156.1 | Elizabeth bosq | Kind | Caussade | Elisabeth Bosq (Kind) |
+| C1738-156.2 | jean bosq | Vater | charpentier (Zimmermann); Caussade | Jean Bosq, Zimmermann |
+| C1738-156.3 | jeanne cassaignes | Mutter | Caussade | Jeanne Cassaignes, verh. Bosq |
 | C1738-156.4 | françois pouselgues | Pate | charpentier (Zimmermann) |  |
 | C1738-156.5 | jean miquel | Vertreter des Paten | peigneur de laine (Wollkämmer); kann nicht unterschreiben |  |
 | C1738-156.6 | Elizabeth puecheharman | Patin | kann nicht unterschreiben; Lesung unsicher |  |

@@ -190,7 +190,7 @@ Lacroix vic‹aire›   Lacombe   margeritte deliausu
 | C1737a-4.2 | Etiene cassaignes charpantier | Vater | charpentier (Zimmermann); Caussade |  |
 | C1737a-4.3 | Anne ver[...] | Mutter | Caussade; Lesung unsicher |  |
 | C1737a-4.4 | sieur Geraud Lacombe | Pate | Sieur; unterschreibt | Géraud Lacombe |
-| C1737a-4.5 | demoiselle Marguerite Liausu | Patin | Demoiselle; unterschreibt „margeritte deliausu“; unterschreibt | Marguerite Liausu |
+| C1737a-4.5 | demoiselle Marguerite Liausu | Patin | Demoiselle; unterschreibt „margeritte deliausu“; unterschreibt | Marguerite Liausu, verh. de Bellefon |
 
 
 ## C1737a-5 · Taufe · Jacques David
@@ -681,7 +681,7 @@ Lacroix vic‹aire›
 | C1737a-21.2 | maitre jean Teulieres avocat en parlement | Vater | avocat en parlement (Advokat am Parlament); Maître; Caussade | Jean Teulières, Advokat |
 | C1737a-21.3 | demoiselle jeanne cabos | Mutter | Demoiselle; Caussade | Jeanne Cabos, verh. Teulières |
 | C1737a-21.4 | pierre martin brassier | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
-| C1737a-21.5 | jeanne capsal | Patin | kann nicht unterschreiben | Jeanne Capsal, Patin |
+| C1737a-21.5 | jeanne capsal | Patin | kann nicht unterschreiben | Jeanne Capsal, verh. Ro |
 
 
 ## C1737a-22 · Taufe · Hugues Daniel Lacoste
@@ -875,8 +875,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-28.1 | Guillaume Longairou | Kind | Sol (Caussade) |  |
-| C1737a-28.2 | pierre Longairou laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) |  |
-| C1737a-28.3 | marie periés | Mutter | Sol (Caussade) |  |
+| C1737a-28.2 | pierre Longairou laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) | Pierre Longairou, Bauer mit eigenem Gespann |
+| C1737a-28.3 | marie periés | Mutter | Sol (Caussade) | Marie Périé, verh. Longairou |
 | C1737a-28.4 | guillaume periés | Pate | Monteils; kann nicht unterschreiben |  |
 | C1737a-28.5 | petronille baldiguié | Patin | kann nicht unterschreiben |  |
 
@@ -931,7 +931,7 @@ Lacroix vic‹aire›   marie saleles
 | C1737a-30.2 | pierre caubain dit Labute brassier | Vater | brassier (Tagelöhner); Benech (Caussade); dit Labute | Pierre Caubain, Tagelöhner |
 | C1737a-30.3 | marie rouméguié | Mutter | Benech (Caussade) | Marie Rouméguié, verh. Caubain |
 | C1737a-30.4 | sieur jean saleles marchand taneur | Pate | marchand tanneur (Gerber und Händler); Sieur; unterschreibt | Jean Salèles, Gerber und Händler |
-| C1737a-30.5 | demoiselle marie saleles | Patin | Demoiselle; unterschreibt |  |
+| C1737a-30.5 | demoiselle marie saleles | Patin | Demoiselle; unterschreibt | Marie Salèles |
 
 
 ## C1737a-31 · Taufe · Jean Belcastel
@@ -1440,7 +1440,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737a-46.1 | jean | Kind | Caussade; unehelich |  |
 | C1737a-46.2 | demoiselle Louise segui | Mutter | Demoiselle; Caussade |  |
-| C1737a-46.3 | jean hermein garçon cordonier | Pate | garçon cordonnier (Schuhmachergeselle); Caussade; kann nicht unterschreiben |  |
+| C1737a-46.3 | jean hermein garçon cordonier | Pate | garçon cordonnier (Schuhmachergeselle); Caussade; kann nicht unterschreiben | Jean Hermène, Schuhmacher |
 | C1737a-46.4 | jeanne de Laforet | Patin | Caussade; kann nicht unterschreiben | Jeanne Laforêt |
 
 
@@ -1523,8 +1523,8 @@ Lacroix vic‹aire›   caunesié [?]
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-49.1 | Antoine fournier | Kind | Caussade |  |
-| C1737a-49.2 | sieur pierre fournier grefier | Vater | greffier (Gerichtsschreiber); Sieur; Caussade |  |
-| C1737a-49.3 | demoiselle marie aliés | Mutter | Demoiselle; Caussade |  |
+| C1737a-49.2 | sieur pierre fournier grefier | Vater | greffier (Gerichtsschreiber); Sieur; Caussade | Pierre Fournié, Gerichtsschreiber |
+| C1737a-49.3 | demoiselle marie aliés | Mutter | Demoiselle; Caussade | Marie Aliès, verh. Fournié |
 | C1737a-49.4 | Antoine caunesie tailleur d'habits | Pate | tailleur d'habits (Schneider); unterschreibt; Lesung unsicher (auch: Cauzelié) |  |
 | C1737a-49.5 | marie terreblanche | Patin | kann nicht unterschreiben |  |
 
@@ -1810,8 +1810,8 @@ Lacombe
 |---|---|---|---|---|
 | C1737a-59.1 | jean rival chaudronier | Bräutigam | chaudronnier (Kesselschmied); Caussade; unterschreibt | Jean Rival, Kesselschmied |
 | C1737a-59.2 | jeanne Miquel | Braut | Grinhard (Monteils) | Jeanne Miquel, verh. Rival |
-| C1737a-59.3 | pierre rival hôte | Vater des Bräutigams | hôte (Gastwirt); Caussade |  |
-| C1737a-59.4 | marguerite d'archetes [?] | Mutter des Bräutigams | Caussade; Lesung unsicher |  |
+| C1737a-59.3 | pierre rival hôte | Vater des Bräutigams | hôte (Gastwirt); Caussade | Pierre Rival, Gastwirt |
+| C1737a-59.4 | marguerite d'archetes [?] | Mutter des Bräutigams | Caussade; Lesung unsicher | Marguerite Archetes, verh. Rival |
 | C1737a-59.5 | pierre miquel | Vater der Braut | Grinhard (Monteils) |  |
 | C1737a-59.6 | marie prevot | Mutter der Braut | Grinhard (Monteils) |  |
 | C1737a-59.7 | pierre rival hote | Zeuge/Zeugin | hôte (Gastwirt); unterschreibt |  |
@@ -1929,7 +1929,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737a-63.1 | catherine delteil | Kind | Caussade |  |
 | C1737a-63.2 | jean delteil brassier | Vater | brassier (Tagelöhner); Caussade | Jean Delteil |
-| C1737a-63.3 | marguerite salvi | Mutter | Caussade |  |
+| C1737a-63.3 | marguerite salvi | Mutter | Caussade | Marguerite Salvi, verh. Delteil |
 | C1737a-63.4 | jacques delteil | Pate | kann nicht unterschreiben |  |
 | C1737a-63.5 | françoise delteil | Patin | kann nicht unterschreiben |  |
 
@@ -2187,7 +2187,7 @@ Feyt curé   J. Saléles   G. molinié
 | C1737a-72.5 | joseph [bec] tailleur | Vater der Braut | tailleur (Schneider); Caussade |  |
 | C1737a-72.6 | feue jeanne gouzes | Mutter der Braut | Caussade |  |
 | C1737a-72.7 | Monsieur jean Molinié | Zeuge/Zeugin | marchand (Kaufmann); unterschreibt | Jean Molinié, Kaufmann |
-| C1737a-72.8 | joseph Molinié | Zeuge/Zeugin | marchand (Kaufmann); unterschreibt |  |
+| C1737a-72.8 | joseph Molinié | Zeuge/Zeugin | marchand (Kaufmann); unterschreibt | Joseph Molinié, Kaufmann |
 | C1737a-72.9 | maitre Raymond Liausu conseiller du Roy et son juge | Zeuge/Zeugin | conseiller du roi et juge (königlicher Rat und Richter von Caussade); Maître; Caussade; unterschreibt | Raymond Liausu, Richter von Caussade |
 | C1737a-72.10 | sieur jean saleles marchand | Zeuge/Zeugin | marchand tanneur (Gerber und Händler); Sieur; unterschreibt | Jean Salèles, Gerber und Händler |
 | C1737a-72.11 | G. molinié | unterschreibt mit | unterschreibt; Lesung unsicher |  |

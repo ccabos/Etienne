@@ -288,7 +288,7 @@ ffonsagrive   françois fabre   Feyt Curé
 | C1737b-7.3 | catherine fourniols | Braut | Caussade | Catherine Fourniols, verh. Fonsagrive |
 | C1737b-7.4 | jean fourniols | Vater der Braut | Caussade | Jean Fourniols, Kaufmann |
 | C1737b-7.5 | jean Molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
-| C1737b-7.6 | guillaume molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
+| C1737b-7.6 | guillaume molinier | Zeuge/Zeugin | Monsieur; unterschreibt | Guillaume Molinié |
 | C1737b-7.7 | françois fabre | unterschreibt mit | unterschreibt |  |
 
 
@@ -404,8 +404,8 @@ Lacroix vic‹aire›   Delpech
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-11.1 | catherine Massip | Kind | Les Granges (Caussade) |  |
-| C1737b-11.2 | jean Massip | Vater | laboureur (Bauer mit eigenem Gespann); Les Granges (Caussade) |  |
-| C1737b-11.3 | jeanne Lonjoun | Mutter | Les Granges (Caussade) |  |
+| C1737b-11.2 | jean Massip | Vater | laboureur (Bauer mit eigenem Gespann); Les Granges (Caussade) | Jean Massip, Bauer mit eigenem Gespann |
+| C1737b-11.3 | jeanne Lonjoun | Mutter | Les Granges (Caussade) | Jeanne Lonjoun, verh. Massip |
 | C1737b-11.4 | Etiene cabos | Pate | laboureur (Bauer mit eigenem Gespann); Caussade | Etienne Cabos, Bauer |
 | C1737b-11.5 | catherine Lonjon | Patin | Saint-Martin |  |
 | C1737b-11.6 | Antoine delpech | unterschreibt mit | bringt das Kind zur Taufe; unterschreibt |  |
@@ -491,7 +491,7 @@ Lacroix vic‹aire›
 | C1737b-14.2 | guillaume berbié | Vater | tailleur (Schneider); Caussade | Guillaume Berbié, Schneider |
 | C1737b-14.3 | toinete Laserre | Mutter | Caussade | Antoinette Laserre, verh. Berbié |
 | C1737b-14.4 | maffré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben | Maffre Prévôt, Wollkämmer |
-| C1737b-14.5 | jeanne mauruc | Patin | kann nicht unterschreiben; Lesung unsicher |  |
+| C1737b-14.5 | jeanne mauruc | Patin | kann nicht unterschreiben; Lesung unsicher | Jeanne Mauruc |
 
 
 ## C1737b-15 · Begräbnis · André Vigouroux (Kind)
@@ -864,8 +864,8 @@ Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-28.1 | jean dainés | Kind | Caussade |  |
-| C1737b-28.2 | jean dainés | Vater | tisserand (Weber); Caussade |  |
-| C1737b-28.3 | d'antoinette Rucapel | Mutter | Caussade; Lesung unsicher |  |
+| C1737b-28.2 | jean dainés | Vater | tisserand (Weber); Caussade | Jean Dainés, Weber |
+| C1737b-28.3 | d'antoinette Rucapel | Mutter | Caussade; Lesung unsicher | Antoinette Rucapel, verh. Dainés |
 | C1737b-28.4 | jean donadieu | Pate | charpentier (Zimmermann); kann nicht unterschreiben |  |
 | C1737b-28.5 | anne dagnés | Patin | kann nicht unterschreiben |  |
 
@@ -898,7 +898,7 @@ Feyt Curé
 | C1737b-29.2 | antoine thuét | Vater | Sieur; Caussade | Antoine Thuet, Tuchunternehmer |
 | C1737b-29.3 | jeanne fournier | Mutter | Demoiselle; Caussade | Jeanne Fournier, verh. Thuet |
 | C1737b-29.4 | françois andrieu | Pate | kann nicht unterschreiben |  |
-| C1737b-29.5 | jeanne capsal | Patin | kann nicht unterschreiben | Jeanne Capsal, Patin |
+| C1737b-29.5 | jeanne capsal | Patin | kann nicht unterschreiben | Jeanne Capsal, verh. Ro |
 
 
 ## C1737b-30 · Taufe · Claude Adamard (uneheliches Kind)
@@ -948,8 +948,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-31.1 | jeanne cavalié | Kind | Caussade |  |
-| C1737b-31.2 | Raymond cavalié | Vater | forgeron (Schmied); Caussade |  |
-| C1737b-31.3 | therese Veyrés | Mutter | Caussade |  |
+| C1737b-31.2 | Raymond cavalié | Vater | forgeron (Schmied); Caussade | Raymond Cavalié, Schmied |
+| C1737b-31.3 | therese Veyrés | Mutter | Caussade | Thérèse Veyrès, verh. Cavalié |
 | C1737b-31.4 | jean cavalié | Pate | unterschreibt |  |
 | C1737b-31.5 | jeanne cavalié | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -1143,7 +1143,7 @@ jean bosq.
 | C1737b-38.3 | d'étiene Lonjoun | Ehemann | Faubourg (Caussade) |  |
 | C1737b-38.4 | d'antoine Lonjoun | Zeuge/Zeugin | maréchal (Hufschmied); kann nicht unterschreiben |  |
 | C1737b-38.5 | Antoine grieumard | Zeuge/Zeugin | menuisier (Tischler); unterschreibt |  |
-| C1737b-38.6 | guillaume fournié | Zeuge/Zeugin | tisserand (Weber); unterschreibt |  |
+| C1737b-38.6 | guillaume fournié | Zeuge/Zeugin | tisserand (Weber); unterschreibt | Guillaume Fournié, Weber |
 | C1737b-38.7 | jean bosq | Zeuge/Zeugin | clerc (Kleriker); unterschreibt |  |
 
 
@@ -1202,8 +1202,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-40.1 | susanne saleles | Kind | Caussade |  |
-| C1737b-40.2 | françois saleles | Vater | marchand tanneur (Gerber und Händler); Sieur; Caussade |  |
-| C1737b-40.3 | jeanne Molinié | Mutter | Demoiselle; Caussade |  |
+| C1737b-40.2 | françois saleles | Vater | marchand tanneur (Gerber und Händler); Sieur; Caussade | François Saleles, Gerber und Händler |
+| C1737b-40.3 | jeanne Molinié | Mutter | Demoiselle; Caussade | Jeanne Molinié, verh. Saleles |
 | C1737b-40.4 | Louis saleles | Pate | étudiant (Student); Sieur |  |
 | C1737b-40.5 | jean saleles | Vertreter des Paten | marchand tanneur (Gerber und Händler); Sieur; unterschreibt |  |
 | C1737b-40.6 | susanne Molinié | Patin | Demoiselle; unterschreibt |  |
@@ -1290,7 +1290,7 @@ Lacroix vic‹aire›   Margueritte de liau‹su›
 | C1737b-43.2 | jean miquel | Vater | peigneur de laine (Wollkämmer); Caussade | Jean Miquel, Wollkämmer |
 | C1737b-43.3 | Marguerite gibili[e?] | Mutter | Caussade; Lesung unsicher | Marguerite Gibilie, verh. Miquel |
 | C1737b-43.4 | joseph Liausu | Pate | licencié en droit (Lizenziat der Rechte); Monsieur; unterschreibt | Joseph Liausu, Lizenziat der Rechte |
-| C1737b-43.5 | Marguerite Liausu | Patin | Demoiselle; Caussade; unterschreibt | Marguerite Liausu |
+| C1737b-43.5 | Marguerite Liausu | Patin | Demoiselle; Caussade; unterschreibt | Marguerite Liausu, verh. de Bellefon |
 
 
 ## C1737b-44 · Taufe · Marie-Marthe Delpech
@@ -1434,7 +1434,7 @@ Lacroix vic‹aire›
 | C1737b-48.1 | Marguerite delpech | verstorben | Caussade; 80 Jahre alt |  |
 | C1737b-48.2 | hugues maurel | Ehemann | tailleur (Schneider); Caussade |  |
 | C1737b-48.3 | jean delteil | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
-| C1737b-48.4 | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
+| C1737b-48.4 | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Antoine Sabatié, Schmied |
 
 
 ## C1737b-49 · Taufe · Jean-Thomas Pomiés
@@ -1488,8 +1488,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-50.1 | jean terrieux | Kind | Caussade |  |
-| C1737b-50.2 | Raymond terrieux | Vater | brassier (Tagelöhner); Caussade |  |
-| C1737b-50.3 | Anne Lombral | Mutter | Caussade |  |
+| C1737b-50.2 | Raymond terrieux | Vater | brassier (Tagelöhner); Caussade | Raymond Terrieux, Tagelöhner |
+| C1737b-50.3 | Anne Lombral | Mutter | Caussade | Anne Lombral, verh. Terrieux |
 | C1737b-50.4 | jean bergines | Pate | tisserand (Weber); kann nicht unterschreiben |  |
 | C1737b-50.5 | catherine Lacombe | Patin | kann nicht unterschreiben |  |
 
@@ -1668,7 +1668,7 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-56.1 | Raymond Linon | Kind | Caussade |  |
+| C1737b-56.1 | Raymond Linon | Kind | Caussade | Raymond Linon (Kind) |
 | C1737b-56.2 | françois Linon | Vater | charron (Wagner); Caussade | François Linon, Wagner |
 | C1737b-56.3 | jeanne clemans | Mutter | Caussade | Jeanne Clamans, verh. Linon |
 | C1737b-56.4 | Raymond Lilon | Pate | kann nicht unterschreiben |  |
@@ -1754,7 +1754,7 @@ Lacroix vic‹aire›
 | C1737b-59.2 | pierre bosq | Vater | maçon (Maurer); Caussade | Pierre Bosq, Maurer |
 | C1737b-59.3 | perrete rebellat | Mutter | Caussade | Perrette Rebellat, verh. Bosq |
 | C1737b-59.4 | Antoine estaries | Pate | forgeron (Schmied); unterschreibt |  |
-| C1737b-59.5 | Elizabeth courtés | Patin | kann nicht unterschreiben |  |
+| C1737b-59.5 | Elizabeth courtés | Patin | kann nicht unterschreiben | Elisabeth Courtés, verh. Fournié |
 
 
 ## C1737b-60 · Taufe · Pierre Cros

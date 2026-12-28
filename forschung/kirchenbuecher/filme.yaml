@@ -7,7 +7,7 @@ filme:
     gesucht: []  # Der Film endet mit Bild 499, das Heft geht in i1686358 weiter.
   i1686358:
     gesucht:
-      - {von: 0, bis: 86, was: "Caussade, Oktober 1740 bis etwa Ende 1743 (geschätzt): jüngere Geschwister von Etienne. **Am wichtigsten**"}
+      - {von: 36, bis: 110, was: "Caussade, Ende September 1741 bis etwa Ende 1743 (geschätzt): jüngere Geschwister von Etienne, vor allem Anne (um 1742). **Am wichtigsten**"}
   i1687280:
     gesucht:
       - {von: 326, bis: 425, was: "Saint-Sernin, Februar 1738 bis Ende 1754: Vorname des Sieur Cabos und Name seines Hofs"}

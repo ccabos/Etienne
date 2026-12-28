@@ -1,6 +1,6 @@
 # Bericht 11: Caussade, Februar bis Oktober 1740
 
-Stand: 28. Dezember 2026. Grundlage sind 17 neue Seiten, die ohne Lücke an [Bericht 10](10_caussade-1738-1740.md) anschließen. Sie stehen im selben Heft wie der Januar: [Caussade, 4. Januar bis 3. Oktober 1740](../kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) (C1740, neu sind die Einträge 21 bis 134).
+Stand: 28. Dezember 2026. Grundlage sind 17 neue Seiten, die ohne Lücke an [Bericht 10](10_caussade-1738-1740.md) anschließen. Sie stehen im selben Heft wie der Januar: [Caussade, 4. Januar bis 3. Oktober 1740](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) (C1740, neu sind die Einträge 21 bis 134).
 
 **[Beleg]** steht im Register, **[Schluss]** ist daraus abgeleitet, **[Hypothese]** ist offen.
 
@@ -55,6 +55,7 @@ Stand: 28. Dezember 2026. Grundlage sind 17 neue Seiten, die ohne Lücke an [Ber
 
 - **Pierre Grand und Claire Delpech waren ein Ehepaar.** Er starb „in der Gemeinschaft der Kirche“, sie zwei Monate später nach einem ausdrücklichen Übertritt. Das stützt die Vermutung aus [Bericht 10](10_caussade-1738-1740.md): Die kurze Formel meint wohl dasselbe. [Schluss]
 - **Pierre Gouzes war sehr wahrscheinlich der Vater des Antoine Gouzes.** Der Sohn, ebenfalls Weber, legte im Juli 1739 vor der Trauung sein Glaubensbekenntnis ab; sein Vater Pierre, Weber, stand dabei (C1739-101). Vater und Sohn hätten dann innerhalb von neun Monaten nachgegeben, der eine für die Ehe, der andere für ein kirchliches Begräbnis. [Schluss]
+- **Nachtrag:** Bis September 1741 kommen Jeanne Calvet und der Schuhmacher Paul Fournié dazu ([Bericht 12, Abschnitt 4](12_caussade-1740-1741.md)).
 - **Acht der neun wurden vor 1685 geboren.** Rose Dubroy ist die Ausnahme: Sie kam um 1698 zur Welt, als es in Frankreich offiziell längst keine Protestanten mehr gab. [Schluss aus den Altersangaben]
 
 ### Die Familie Dubroy
@@ -151,7 +152,7 @@ Jeanne Cabos und der Advokat Teulières, Marie Cabos und der Färber Bribes sowi
 
 | Frage | Wo die Antwort liegen könnte |
 |---|---|
-| Kamen nach Etienne weitere Kinder? | Film **i1686358 ab Bild 3**, also ab Oktober 1740. Anne wurde wohl um 1742 geboren, Pierre im November 1747 |
+| Kamen nach Etienne weitere Kinder? | Bis zum 26. September 1741 keines ([Bericht 12](12_caussade-1740-1741.md)); weiter mit Film **i1686358 ab Bild 36**. Anne wurde wohl um 1742 geboren, Pierre im November 1747 |
 | Wie waren Antoine und Jacques Thuet verwandt? | Heiraten Thuet × Fournier und Thuet × Palmié, vor 1737 und vor 1739 |
 | War Pierre Gouzes mit den Bauern Gouzes in Saint-Sernin verwandt? | Heirat des Pierre Gouzes, etwa 1690–1710 |
 | Wie starben Laurens Cabos und Marie Rey? | Begräbnisse Caussade und Réalville 1760–1771 |

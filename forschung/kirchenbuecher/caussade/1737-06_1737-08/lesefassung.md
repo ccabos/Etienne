@@ -227,7 +227,7 @@ Cabos
 | C1737-6.2 | sieur Laurens cabos | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Laurens Cabos |
 | C1737-6.3 | demoiselle Marie Rey | Mutter | Demoiselle; Caussade | Marie Rey |
 | C1737-6.4 | sieur Etiene prunes | Pate | maître chirurgien (Meister-Wundarzt); Sieur; unterschreibt | Etienne Prunes, Wundarzt |
-| C1737-6.5 | claire st geniés / claire sainct genies | Patin | Demoiselle; unterschreibt |  |
+| C1737-6.5 | claire st geniés / claire sainct genies | Patin | Demoiselle; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlauzun |
 
 
 ## C1737-7 · Taufe · Guillaume Henry Bernadou
@@ -261,7 +261,7 @@ G Molinié
 | C1737-7.3 | marie Audouy | Mutter | Caussade | Marie Audouy, verh. Bernadou |
 | C1737-7.4 | noble guillaume henry durieu | Pate | Adel, seigneur de Ségadènes |  |
 | C1737-7.5 | demoiselle marguerite de Lanause | Patin | Adel, Demoiselle |  |
-| C1737-7.6 | sieur guillaume Molinié | Vertreter des Paten | Sieur; unterschreibt |  |
+| C1737-7.6 | sieur guillaume Molinié | Vertreter des Paten | Sieur; unterschreibt | Guillaume Molinié |
 | C1737-7.7 | françoise berbié | Vertreterin der Patin | kann nicht unterschreiben |  |
 
 

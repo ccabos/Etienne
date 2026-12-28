@@ -25,6 +25,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/09_caussade-1737-1738.md](berichte/09_caussade-1737-1738.md) | Das Jahr nach Etiennes Geburt: Tod des kleinen Vetters Teulières, Antoine Thuet und seine Frau Fournier, neue Cabos, das Kindersterben im Sommer 1738 |
 | [berichte/10_caussade-1738-1740.md](berichte/10_caussade-1738-1740.md) | Ehe zwischen Thuet und Palmié, drei weitere Hochzeiten mit Schwur, ein Übertritt auf dem Sterbebett, die Familie des Gerichtsdieners Joseph Cabos |
 | [berichte/11_caussade-1740.md](berichte/11_caussade-1740.md) | dieselben Paten in beiden Familien Thuet, weitere Übertritte auf dem Sterbebett, die Küferfamilie Dubroy; bis Oktober 1740 kein jüngeres Geschwister von Etienne |
+| [berichte/12_caussade-1740-1741.md](berichte/12_caussade-1740-1741.md) | Etiennes Patin heiratet den Schulmeister, sein Pate Prunes stirbt 1741; die einfachen Paten der Häuser Teulières, Thuet und Boudet kannten sich; Kindersterben im Spätsommer 1741 |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |

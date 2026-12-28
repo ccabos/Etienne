@@ -16,6 +16,7 @@ Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die 
 | J.-M. Palmié als Briefpartner | Nachtrag auf der Seite „Bulletin 1907“ |
 | Neue Funde aus Saint-Sernin, Réalville und Caussade 1737 (Berichte 04 bis 06) | in den Kapiteln Caussade und Netzwerk, in der Netzwerkgrafik, im Stammbaum und im Forschungsausblick |
 | Quellenverzeichnis | ergänzt; vier Quellen ohne Nachweis sind dort eigens aufgeführt |
+| Heilkunde aus dem Umkreis des Paten | Am 28. Dezember 2026 auf den Seiten zur Taufe 1793 und zum Kirchenregister Juli 1737 eingeschränkt: Der Pate Prunes starb schon 1741 ([Bericht 12](12_caussade-1740-1741.md)) |
 
 Zwei Dateinamen sind absichtlich gleich geblieben, damit bestehende Links weiter funktionieren: `taufe-pierre-1740.*.md` und `1740-11-01-Geburt Pierre.jpg`. Dasselbe gilt für die drei falsch benannten Bilder zu Jean. `1796-11-04-Tod Jean.jpg` wird nirgends mehr angezeigt.
 

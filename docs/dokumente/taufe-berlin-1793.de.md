@@ -44,7 +44,7 @@ Dies wirft Fragen auf:
 - War "Dentiste" nur eine ehrenvollere Bezeichnung für seine Tätigkeit?
 - Hatte er bereits in Rotterdam oder Stettin medizinische Kenntnisse erworben?
 
-Die Verbindungen seiner Familie zu Chirurgen (sein Pate war Meisterchirurg, ebenso Joseph Laens bei der Hochzeit der Eltern) legen nahe, dass medizinisches Wissen in der Familie vorhanden war.
+Die Verbindungen seiner Familie zu Chirurgen (sein Pate war Meisterchirurg, ebenso Joseph Laens bei der Hochzeit der Eltern) zeigen, dass die Familie Heilkundige kannte. Beim Paten selbst kann er nicht gelernt haben: Prunes starb 1741, als Etienne noch keine vier Jahre alt war.
 
 ### Die hochrangigen Paten
 

@@ -32,10 +32,10 @@ On **July 9, 1737**, **Etienne Cabos** was born as the son of Laurens Cabos and 
 
 The choice of godparents shows the family's social standing:
 
-- **Etienne Prunes** - A master surgeon, after whom the baptized child was presumably named
-- **Claire Saint-Geniès** - A lady from the educated bourgeoisie
+- **Etienne Prunes** - A master surgeon, after whom the baptized child was presumably named. He died as early as April 28, 1741
+- **Claire Saint-Geniès** - Daughter of the merchant Antoine Saint-Geniès. In November 1740 she married the schoolmaster of Caussade
 
-Both names indicate connections to the medical profession and the upper middle class of the region.
+So the godparents came from the medical profession and from the merchant class, the upper middle class of the town.
 
 ### Historical Context
 

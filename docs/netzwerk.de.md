@@ -27,13 +27,13 @@ Vier Dinge fallen auf:
 | Familie | Verbindung zu den Cabos | Was wir sonst wissen |
 |---------|-------------------------|----------------------|
 | Lacombe | Vettern; Notar des Ehevertrags 1760; Pierre heiratet 1771 Anne Cabos | Notare in Caussade über mehrere Generationen; Pierres Eltern Antoine und Marthe Lafon verlieren 1738 eine drei Wochen alte Tochter |
-| Teulières | Jeanne Cabos ist 1737 die Frau des Advokaten Jean, ihr Sohn Pierre stirbt 1738, 1739 wird ein Sohn Jean getauft; Vettern, Zeugen 1760; Antoine meldet 1797 den Tod von Jeans Witwe | 1717 ein Teulières als "Neubekehrter" aus dem Rat geworfen; der Advokat wird 1743 wohl ohne kirchliche Ehren begraben |
+| Teulières | Jeanne Cabos ist 1737 die Frau des Advokaten Jean, ihr Sohn Pierre stirbt 1738, 1739 wird ein Sohn Jean getauft, 1741 eine Tochter Jeanne; Vettern, Zeugen 1760; Antoine meldet 1797 den Tod von Jeans Witwe | 1717 ein Teulières als "Neubekehrter" aus dem Rat geworfen; der Advokat wird 1743 wohl ohne kirchliche Ehren begraben |
 | Fournier | Jeanne heiratet 1760 Jean Cabos | 1682 und 1717 aus dem Rat |
-| Thuet | Antoine ist Onkel von Jeans Frau; seine eigene Frau heißt 1737 ebenfalls Jeanne Fournier | Tuchunternehmer und Kaufleute, Briefe über Etienne; dieselbe Taufpatin wie bei den Teulières; der Perückenmacher Jacques ist 1739 mit einer Palmié verheiratet |
+| Thuet | Antoine ist Onkel von Jeans Frau; seine eigene Frau heißt 1737 ebenfalls Jeanne Fournier | Tuchunternehmer und Kaufleute, Briefe über Etienne; dieselbe Taufpatin wie bei den Teulières; ihr Trauzeuge ist 1741 der Pate zweier Thuet-Kinder; der Perückenmacher Jacques ist 1739 mit einer Palmié verheiratet |
 | Palmié | Land in derselben Pfarrei wie die Cabos (1731-1736); Agnes ist 1793 Patin von Etiennes jüngstem Sohn | Ein Zweig blieb in Caussade, darunter der Arzt Thomas; ein anderer ging als Weinhändler nach Berlin; mit den Thuet wohl zweimal verschwägert |
 | Delpech | Paten von Pierre 1747: Jeanne und zwei Männer namens Pierre | Ein Delpech verhaftet 1761 Pastor Rochette |
-| Saint-Geniès | Claire ist 1737 Patin von Etienne | 1761 ein Wundarzt im Rat |
-| Prunes | Etienne Prunes ist 1737 Pate von Etienne | Wundarzt; eine Tochter wird 1738 in der Pfarrkirche begraben; Etienne Cabos wird später Barbier und Zahnarzt |
+| Saint-Geniès | Claire, Tochter des Kaufmanns Antoine, ist 1737 Patin von Etienne | Claire heiratet 1740 den Schulmeister Lacoste-Monlauzun; 1761 ein Wundarzt im Rat |
+| Prunes | Etienne Prunes ist 1737 Pate von Etienne | Wundarzt; stirbt im April 1741 und wird wie seine Tochter in der Pfarrkirche begraben. Etienne Cabos, später Barbier und Zahnarzt, kann also nicht bei ihm gelernt haben |
 | Rey | Familie der Mutter Marie; "M." oder "A. Rey" unterschreibt 1771 | 1771 leben Rey in Berlin, Onkel eines Palmié; Verwandtschaft offen |
 | Larrieu | 1730 in Réalville und 1739 in Caussade unterschreibt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos"), 1771 bei Annes Hochzeit eine "Cabos de Larrieu" | Notar in Réalville; wohl zweimal mit den Cabos verschwägert |
 | Bribes | Marie Cabos ist 1737 die Frau des Färbers Hugues | Vielleicht eine weitere Schwester von Laurens |

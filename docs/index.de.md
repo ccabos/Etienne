@@ -72,7 +72,7 @@ Der Schwur allein beweist wenig, denn in Paris verlangte man ihn auch von Kathol
 
 Etiennes Vater, **Laurens Cabos**, war Kaufmann. Am 14. Juli 1729 heiratete er **Marie Rey** aus dem nahen Réalville, in der katholischen Kirche ihres Heimatorts, wie es das Gesetz verlangte.
 
-Am Tag nach seiner Geburt, dem 10. Juli 1737, wurde der kleine Etienne getauft. Sein Pate war der Wundarzt Etienne Prunes, von dem er auch seinen Vornamen hat, seine Patin Claire Saint-Geniès.
+Am Tag nach seiner Geburt, dem 10. Juli 1737, wurde der kleine Etienne getauft. Sein Pate war der Wundarzt Etienne Prunes, von dem er auch seinen Vornamen hat, seine Patin Claire Saint-Geniès. Sie heiratete 1740 den Schulmeister der Stadt. Prunes [starb schon im April 1741](caussade.md#was-aus-etiennes-paten-wurde), als Etienne noch keine vier Jahre alt war.
 
 Dass Etienne groß wurde, war nicht selbstverständlich. Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im Februar 1740 mindestens 42 tot. Eines davon war Pierre, der Sohn der Jeanne Cabos und des Advokaten Jean Teulières, wahrscheinlich Etiennes Vetter.
 

@@ -148,7 +148,7 @@ At the baptism of **Etienne Cabos** (entry 6), everyone who took part signed:
 - the godfather **Etienne Prunes**, a master surgeon
 - the godmother **Claire Saint-Geniès**
 
-The mother is referred to as **"Demoiselle"** – an honorific title. The family thus belonged to the **literate bourgeoisie** of Caussade. The proximity to medical circles may help to explain why Etienne was able to establish himself decades later in Berlin as a **dentist ("Dentiste")**.
+The mother is referred to as **"Demoiselle"** – an honorific title. The family thus belonged to the **literate bourgeoisie** of Caussade. The proximity to medical circles may help to explain why Etienne was able to establish himself decades later in Berlin as a **dentist ("Dentiste")**. He cannot have learned anything from his godfather himself, though, as Prunes died in 1741.
 
 ---
 

@@ -148,7 +148,7 @@ Bei der Taufe von **Etienne Cabos** (Eintrag 6) unterschreiben alle, die dabei w
 - der Pate **Etienne Prunes**, ein Meister-Wundarzt
 - die Patin **Claire Saint-Geniès**
 
-Die Mutter wird als **„Demoiselle"** bezeichnet – ein Ehrentitel. Die Familie gehörte also zur **schreibkundigen Bürgerschicht** von Caussade. Die Nähe zu medizinischen Berufskreisen könnte miterklären, warum Etienne sich Jahrzehnte später in Berlin als **Zahnarzt ("Dentiste")** etablieren konnte.
+Die Mutter wird als **„Demoiselle"** bezeichnet – ein Ehrentitel. Die Familie gehörte also zur **schreibkundigen Bürgerschicht** von Caussade. Die Nähe zu medizinischen Berufskreisen könnte miterklären, warum Etienne sich Jahrzehnte später in Berlin als **Zahnarzt ("Dentiste")** etablieren konnte. Vom Paten selbst kann er allerdings nichts gelernt haben, denn Prunes starb schon 1741.
 
 ---
 

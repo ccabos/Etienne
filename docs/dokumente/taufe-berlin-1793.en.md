@@ -44,7 +44,7 @@ This raises questions:
 - Was "Dentiste" merely a more honorable designation for his work?
 - Had he already acquired medical knowledge in Rotterdam or Stettin?
 
-His family's connections to surgeons (his godfather was a master surgeon, as was Joseph Laens at his parents' wedding) suggest that medical knowledge was present in the family.
+His family's connections to surgeons (his godfather was a master surgeon, as was Joseph Laens at his parents' wedding) show that the family knew medical practitioners. He cannot have learned from his godfather himself: Prunes died in 1741, when Etienne was not yet four years old.
 
 ### The High-Ranking Godparents
 

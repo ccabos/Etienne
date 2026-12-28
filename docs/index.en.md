@@ -72,7 +72,7 @@ The oath alone proves little, because in Paris it was asked of Catholics as well
 
 Etienne's father, **Laurens Cabos**, was a merchant. On July 14, 1729 he married **Marie Rey** from nearby Réalville, in the Catholic church of her home town, as the law required.
 
-The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was the surgeon Etienne Prunes, from whom he also got his first name, and his godmother was Claire Saint-Geniès.
+The day after his birth, on July 10, 1737, little Etienne was baptized. His godfather was the surgeon Etienne Prunes, from whom he also got his first name, and his godmother was Claire Saint-Geniès. In 1740 she married the town's schoolmaster. Prunes [died as early as April 1741](caussade.md#what-became-of-etiennes-godparents), when Etienne was not yet four years old.
 
 It could not be taken for granted that Etienne would grow up. Of the 99 children baptized in Caussade in 1737, at least 42 were dead by February 1740. One of them was Pierre, the son of Jeanne Cabos and the lawyer Jean Teulières, probably Etienne's cousin.
 

@@ -32,10 +32,10 @@ Am **9. Juli 1737** wurde **Etienne Cabos** als Sohn von Laurens Cabos und Marie
 
 Die Wahl der Taufpaten zeigt die gesellschaftliche Stellung der Familie:
 
-- **Etienne Prunes** - Ein Meisterchirurg, nach dem der Täufling vermutlich seinen Namen erhielt
-- **Claire Saint-Geniès** - Eine Dame aus dem gebildeten Bürgertum
+- **Etienne Prunes** - Ein Meisterchirurg, nach dem der Täufling vermutlich seinen Namen erhielt. Er starb schon am 28. April 1741
+- **Claire Saint-Geniès** - Tochter des Kaufmanns Antoine Saint-Geniès. Sie heiratete im November 1740 den Schulmeister von Caussade
 
-Beide Namen deuten auf Verbindungen zum medizinischen Berufsstand und zum gehobenen Bürgertum der Region hin.
+Die Paten kamen also aus dem Heilberuf und aus der Kaufmannschaft, dem gehobenen Bürgertum der Stadt.
 
 ### Historischer Kontext
 

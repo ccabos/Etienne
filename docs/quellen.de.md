@@ -19,7 +19,7 @@
 | Quelle | Was dort steht | Zeitraum |
 |--------|----------------|----------|
 | Kirchenbuch Réalville | Hochzeiten und Taufen nach der Heirat der Eltern, zum Vergleich | Juli 1729 bis Juni 1731 |
-| Kirchenbuch Caussade | Alle Einträge vor und nach Etiennes Taufe, darunter Taufe und Tod des Pierre Teulières, die fünf Hochzeiten mit Schwur von 1737 und 1739, die Übertritte auf dem Sterbebett von 1740 und die Familien Thuet und Palmié | Januar 1737 bis Oktober 1740 |
+| Kirchenbuch Caussade | Alle Einträge vor und nach Etiennes Taufe, darunter Taufe und Tod des Pierre Teulières, die fünf Hochzeiten mit Schwur von 1737 und 1739, die Übertritte auf dem Sterbebett von 1740, die Heirat von Etiennes Patin, der Tod seines Paten und die Familien Thuet und Palmié | Januar 1737 bis September 1741 |
 | Kirchenbuch Saint-Sernin de Montevols | Der Pachthof des "Sieur Cabos" (1734), der Hof des Arztes Palmié (1736) | Januar 1731 bis Februar 1738 |
 | Kirchenbuch Saint-Sernin de Montevols | Einzelne Seiten zum Vergleich | Januar bis September 1755 |
 | Kirchenbuch Saint-Sernin de Montevols | Die Pfarrei kurz vor und zu Beginn der Revolution | September 1787 bis Dezember 1789 |

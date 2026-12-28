@@ -31,7 +31,7 @@ Dazu kamen 43 Bauern und Pächter, 48 Tagelöhner und 43 Männer, die von Handel
 
 ## Leben und Sterben im Kirchenbuch
 
-Bisher sind 921 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, fast zwei Drittel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 11. Februar 1740 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten zweieinhalb Jahre.
+Bisher sind mehr als 1200 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, fast drei Viertel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 26. September 1741 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten vier Jahre. Die folgenden Zahlen reichen bis Februar 1740.
 
 - **Schnell getauft:** In Caussade kamen 196 von 281 Kindern innerhalb von zwei Tagen zur Taufe, keines später als nach sieben. War ein Kind in Gefahr, taufte es die Hebamme gleich zu Hause. Auf dem Land wartete man oft auf den Sonntag.
 - **Früh gestorben:** Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im Februar 1740 mindestens 42 tot, also mehr als vier von zehn. Im Sommer 1738 starben 33 Kinder unter sieben Jahren, im Sommer davor elf. Der Kaufmann Jean Théron verlor in drei Wochen drei Kinder. Einen Grund nennt das Kirchenbuch nicht.
@@ -73,7 +73,7 @@ Drei Tage nach Carbonel starb Claire Delpech, etwa 80 Jahre alt und Witwe eines 
 
 Pierre Gouzes war sehr wahrscheinlich der Vater eines Bräutigams, der neun Monate zuvor vor der Gemeinde hatte schwören müssen. Von dieser Hochzeit ist weiter unten die Rede. Der Sohn gab also nach, als er heiraten wollte, der Vater erst kurz vor dem Tod.
 
-Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis Oktober 1740 nur bei neun von 304 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen sechs Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Acht der neun waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
+Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis September 1741 nur bei elf von 382 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen acht Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Zehn der elf waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
 
 **Es wurde langsam besser.** Ab 1763 führten die Protestanten von Caussade eigene Register, ohne auf eine Erlaubnis zu warten. 1787 gab ihnen das Toleranzedikt wieder einen gültigen Personenstand. Da lebte Etienne schon seit Jahren im Ausland.
 
@@ -148,7 +148,33 @@ Angesehene Familien wählten meist mindestens einen Paten, der den Taufeintrag a
 
 Teulières, Thuet, Fournier, Boudet und Palmié sind in Caussade Namen von Protestanten und "Neubekehrten". Zwei der Paare nahmen sogar dieselbe Patin. Und der Küfer Dubroy hatte 1737 selbst öffentlich schwören müssen. Vielleicht sollten diese Paten nur die Vorschrift erfüllen, damit der Eintrag gültig war. Beweisen lässt sich das nicht.
 
+**Einige dieser Paten kannten sich.** Jeanne Capsal hielt auch 1739 und 1741 Kinder der Jeanne Cabos über die Taufe. Raymond Hermène und Jeanne Laforêt standen 1740 noch einmal bei Antoine Thuet Pate. Und als Jeanne Capsal am 1. August 1741 heiratete, war Raymond Hermène einer ihrer vier Trauzeugen:
+
+![Heirat der Jeanne Capsal 1741](images/heirat-jeanne-capsal-1741.jpg)
+
+*"[...] jeanne capsal habitante de cette par[oisse] depuis plusieurs années": Die Braut war Waise. Ihre Eltern stammten aus der Pfarrei Cayriech, sie selbst wohnte seit mehreren Jahren in Caussade. Raymond Hermène, Wollkämmer, steht am Ende als letzter Zeuge.*
+
+Wahrscheinlich war Jeanne Capsal Magd in einem der Häuser, in denen sie Patin wurde. Die Familien Teulières und Thuet griffen also wohl auf denselben kleinen Kreis zurück.
+
 Etiennes Eltern machten es fünf Monate nach Jeanne Cabos anders. Der Wundarzt Prunes und Claire Saint-Geniès unterschrieben beide. Nach außen verhielten sich Laurens und Marie also wie eine angesehene katholische Familie.
+
+### Was aus Etiennes Paten wurde
+
+**Die Patin heiratete den Schulmeister.** Claire Saint-Geniès war die Tochter des Kaufmanns Antoine Saint-Geniès und der Marie Prévôt. Am 3. November 1740 wurde sie die Frau von Pierre-Joseph Lacoste-Monlauzun, der ein Jahr zuvor als Schulmeister von Caussade genannt wird. Dass es dieselbe Claire ist, dafür spricht ihre Unterschrift:
+
+![Drei Unterschriften der Claire Saint-Geniès](images/unterschriften-claire-saint-genies.jpg)
+
+*Oben die Unterschrift unter Etiennes Taufe von 1737, in der Mitte eine vom Oktober 1740, unten die von ihrer Hochzeit im November 1740.*
+
+Etienne war damals drei Jahre alt. Ob er später beim Mann seiner Patin lesen und schreiben lernte, wissen wir nicht.
+
+**Der Pate starb früh.** Etienne Prunes starb am 28. April 1741 mit etwa 47 Jahren. Er wurde in der Pfarrkirche begraben, wie drei Jahre zuvor seine Tochter:
+
+![Begräbnis des Etienne Prunes 1741](images/begraebnis-etienne-prunes-1741.jpg)
+
+*"Etienne prunes maitre chirurgien de cette ville agé de quarante sept ans ou environ [...]": Etienne Prunes, Meister-Wundarzt in dieser Stadt, etwa 47 Jahre alt.*
+
+Etienne Cabos war beim Tod seines Paten noch keine vier Jahre alt. Er wurde später Barbier und Zahnarzt, aber beim Paten kann er das Handwerk nicht gelernt haben.
 
 ### Ein Hof auf dem Land
 
@@ -249,7 +275,8 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1737 | Drei Brautleute schwören öffentlich, katholisch zu bleiben | Jeanne Cabos und Jean Teulières lassen einen Sohn taufen; Etienne wird geboren |
 | 1738 | Im Sommer sterben auffallend viele Kinder | Jeannes Sohn Pierre Teulières stirbt |
 | 1739 | Drei weitere Paare heiraten mit öffentlichem Schwur; ein Thuet und eine Palmié lassen eine Tochter taufen | Jeanne Cabos und Jean Teulières lassen einen Sohn Jean taufen |
-| 1740 | Drei alte Leute entsagen auf dem Sterbebett ihrer Religion | |
+| 1740 | Drei alte Leute entsagen auf dem Sterbebett ihrer Religion | Etiennes Patin heiratet den Schulmeister |
+| 1741 | | Etiennes Pate Prunes stirbt; Jeanne Cabos und Jean Teulières lassen eine Tochter Jeanne taufen |
 | 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
 | 1747 | | Pierre getauft, Pate auf Grenada |
 | 1760 | | Jean lässt sich protestantisch trauen |
@@ -266,7 +293,7 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 
 ## Quellen und offene Fragen
 
-- **Kirchenbücher:** Caussade Januar 1737 bis Oktober 1740 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
+- **Kirchenbücher:** Caussade Januar 1737 bis September 1741 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
 - **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-187, 227-268 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue)

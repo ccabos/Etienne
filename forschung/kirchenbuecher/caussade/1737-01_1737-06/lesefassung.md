@@ -156,8 +156,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-3.1 | Antoine Ailet | Kind | Caussade; Lesung unsicher (auch: Rilet) |  |
-| C1737a-3.2 | autre antoine Ailet charpantier | Vater | charpentier (Zimmermann); Caussade; Lesung unsicher (auch: Rilet) |  |
-| C1737a-3.3 | jeanne ginouilhac | Mutter | Caussade |  |
+| C1737a-3.2 | autre antoine Ailet charpantier | Vater | charpentier (Zimmermann); Caussade; Lesung unsicher (auch: Rilet) | Antoine Ailet, Zimmermann |
+| C1737a-3.3 | jeanne ginouilhac | Mutter | Caussade | Jeanne Ginouilhac, verh. Ailet |
 | C1737a-3.4 | Antoine ginouilhac | Pate | kann nicht unterschreiben |  |
 | C1737a-3.5 | jeanne calvet | Patin | kann nicht unterschreiben |  |
 
@@ -300,7 +300,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737a-8.1 | jean bedé munier | Bräutigam | meunier (Müller); Caussade | Jean Bedé, Müller |
 | C1737a-8.2 | françoise cas | Braut | Caussade | Françoise Cas, verh. Bedé |
-| C1737a-8.3 | pierre cas tisseran | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben |  |
+| C1737a-8.3 | pierre cas tisseran | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben | Pierre Cas, Weber |
 | C1737a-8.4 | raymond Relié | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737a-8.5 | jean Laserre boulanger | Zeuge/Zeugin | boulanger (Bäcker); kann nicht unterschreiben |  |
 | C1737a-8.6 | jean grimal tailleur | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
@@ -500,9 +500,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-15.1 | toinete courtés | Kind | Grifolet (Caussade) |  |
-| C1737a-15.2 | Antoine courtés brassier | Vater | brassier (Tagelöhner); Grifolet (Caussade) |  |
-| C1737a-15.3 | Marie queilles | Mutter | Grifolet (Caussade) |  |
+| C1737a-15.1 | toinete courtés | Kind | Grifolet (Caussade) | Antoinette Courtés (Kind) |
+| C1737a-15.2 | Antoine courtés brassier | Vater | brassier (Tagelöhner); Grifolet (Caussade) | Antoine Courtés, Tagelöhner |
+| C1737a-15.3 | Marie queilles | Mutter | Grifolet (Caussade) | Marie Queilles, verh. Courtés |
 | C1737a-15.4 | arnaud queilles | Pate | Saint-Cirq; kann nicht unterschreiben |  |
 | C1737a-15.5 | toinete espanel | Patin | kann nicht unterschreiben |  |
 
@@ -1300,8 +1300,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-41.1 | Marie Rey | Kind | Caussade |  |
-| C1737a-41.2 | thomas Rey tisseran | Vater | tisserand (Weber); Caussade |  |
-| C1737a-41.3 | catherine aliés | Mutter | Caussade |  |
+| C1737a-41.2 | thomas Rey tisseran | Vater | tisserand (Weber); Caussade | Thomas Rey, Weber |
+| C1737a-41.3 | catherine aliés | Mutter | Caussade | Catherine Aliès, verh. Rey |
 | C1737a-41.4 | arnaud richard tisserant | Pate | tisserand (Weber); kann nicht unterschreiben |  |
 | C1737a-41.5 | marie parre | Patin | kann nicht unterschreiben |  |
 
@@ -1441,7 +1441,7 @@ Lacroix vic‹aire›
 | C1737a-46.1 | jean | Kind | Caussade; unehelich |  |
 | C1737a-46.2 | demoiselle Louise segui | Mutter | Demoiselle; Caussade |  |
 | C1737a-46.3 | jean hermein garçon cordonier | Pate | garçon cordonnier (Schuhmachergeselle); Caussade; kann nicht unterschreiben |  |
-| C1737a-46.4 | jeanne de Laforet | Patin | Caussade; kann nicht unterschreiben |  |
+| C1737a-46.4 | jeanne de Laforet | Patin | Caussade; kann nicht unterschreiben | Jeanne Laforêt |
 
 
 ## C1737a-47 · Begräbnis · Jeanne Cambousas
@@ -1492,8 +1492,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-48.1 | jean Roques | Kind | Sol (Caussade) |  |
-| C1737a-48.2 | pierre roques laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) |  |
-| C1737a-48.3 | jeanne richard | Mutter | Sol (Caussade) |  |
+| C1737a-48.2 | pierre roques laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) | Pierre Roques, Bauer mit eigenem Gespann |
+| C1737a-48.3 | jeanne richard | Mutter | Sol (Caussade) | Jeanne Richard, verh. Roques |
 | C1737a-48.4 | jean richard brassier | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1737a-48.5 | jeanne roques | Patin | kann nicht unterschreiben |  |
 
@@ -1955,8 +1955,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-64.1 | jean gibert | Kind | Caussade |  |
-| C1737a-64.2 | guillaume gibert masson | Vater | maçon (Maurer); Caussade |  |
-| C1737a-64.3 | jeanne Ebrart | Mutter | Caussade |  |
+| C1737a-64.2 | guillaume gibert masson | Vater | maçon (Maurer); Caussade | Guillaume Gibert, Maurer |
+| C1737a-64.3 | jeanne Ebrart | Mutter | Caussade | Jeanne Ebrard, verh. Gibert |
 | C1737a-64.4 | jean gibert travailleur | Pate | travailleur (Arbeiter); Mirabel; kann nicht unterschreiben |  |
 | C1737a-64.5 | susanne Ebrart | Patin | kann nicht unterschreiben |  |
 
@@ -2449,7 +2449,7 @@ E Saintgeniés
 |---|---|---|---|---|
 | C1737a-81.1 | sieur jacques Massieye marchand | Bräutigam | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Jacques Massieye, Kaufmann aus der Dauphiné |
 | C1737a-81.2 | marguerite ouvrié | Braut | Caussade | Marguerite Ouvrié |
-| C1737a-81.3 | feu barthelemi massieye | Vater des Bräutigams | La Roche (Dauphiné) |  |
+| C1737a-81.3 | feu barthelemi massieye | Vater des Bräutigams | La Roche (Dauphiné) | Barthélemy Massieye |
 | C1737a-81.4 | catherine arduin | Mutter des Bräutigams | La Roche (Dauphiné) |  |
 | C1737a-81.5 | jean ouvrié marchand | Vater der Braut | marchand (Kaufmann); Caussade |  |
 | C1737a-81.6 | fue jeanne de sudre | Mutter der Braut | Caussade |  |

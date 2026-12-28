@@ -495,8 +495,8 @@ Lacroix vic.   Sicard
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738b-16.1 | Margueritte sicard | Kind | Caussade |  |
-| C1738b-16.2 | André sicard | Vater | maître cordonnier (Schuhmachermeister); Caussade; unterschreibt |  |
-| C1738b-16.3 | helene bassac | Mutter | Caussade |  |
+| C1738b-16.2 | André sicard | Vater | maître cordonnier (Schuhmachermeister); Caussade; unterschreibt | André Sicard, Schuhmachermeister |
+| C1738b-16.3 | helene bassac | Mutter | Caussade | Hélène Bassac, verh. Sicard |
 | C1738b-16.4 | jacques roumegous | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben | Jacques Roumégous, Schuhmachermeister |
 | C1738b-16.5 | margueritte bassac | Patin |  |  |
 | C1738b-16.6 | margueritte berbié | Vertreterin der Patin | kann nicht unterschreiben | Marguerite Berbié, verh. Lasserre |
@@ -594,7 +594,7 @@ Lacroix vic.
 | C1738b-19.7 | jacques miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738b-19.8 | pierre granes | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738b-19.9 | pierre miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
-| C1738b-19.10 | maffre prevot | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1738b-19.10 | maffre prevot | Zeuge/Zeugin | kann nicht unterschreiben | Maffre Prévôt, Wollkämmer |
 
 
 ## C1738b-20 · Taufe · Raymond Longairou
@@ -713,10 +713,10 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738b-23.1 | Antoine courcieres | Bräutigam | maçon (Maurer); Caussade |  |
-| C1738b-23.2 | pierre courcieres | Vater des Bräutigams | Caussade |  |
+| C1738b-23.1 | Antoine courcieres | Bräutigam | maçon (Maurer); Caussade | Antoine Courcières, Maurer |
+| C1738b-23.2 | pierre courcieres | Vater des Bräutigams | Caussade | Pierre Courcières |
 | C1738b-23.3 | jeanne bés | Mutter des Bräutigams | Caussade |  |
-| C1738b-23.4 | jeanne rousset | Braut | Caussade |  |
+| C1738b-23.4 | jeanne rousset | Braut | Caussade | Jeanne Rousset, verh. Courcières |
 | C1738b-23.5 | jean rousset | Vater der Braut | huissier (Gerichtsvollzieher); Caussade | Jean Rousset, Gerichtsvollzieher |
 | C1738b-23.6 | marie durand | Mutter der Braut | Caussade | Marie Duran, verh. Rousset |
 | C1738b-23.7 | Loüis Lacan | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Louis Lacan, Schmied |

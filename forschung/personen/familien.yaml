@@ -8,9 +8,9 @@ familien:
     belege: [S1908-1, R1729-1, R1730-13, R1730-20, R1730-29, S1760-2, R1771-4, S1908-11, C1737a-21, C1737a-35, C1737-22, C1737b-11, C1737b-20, C1738-4, MS1732-21, MS1735-18]
   - name: Thuet
     konfession: protestantisch, Kinder katholisch getauft
-    bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville; 1455 und 1505 als Tuet in Caussade, im 17. Jahrhundert Jacques als Chronist der Religionskriege; Familiengrab in Gouzes; 1737 und 1738 der Tuchunternehmer Antoine mit seiner Frau Jeanne Fournier; 1739 der Perückenmacher Jacques mit einer Demoiselle Palmié"
-    vorbehalt: "1733/34 kommt der Name im Kirchenbuch von Gouzes nicht vor. Durchgehende Abstammung seit 1455 nicht belegt. Wie Antoine mit Thomas verwandt war, ist offen"
-    belege: [S1908-8, S2019-2, S1907-2, S1908-18, S1908-22, S1908-25, S1760-1, C1737b-29, C1738-118, C1797-2]
+    bekannt: "Kaufleute zwischen Caussade, Cap-Français und Berlin; Wein nach Stettin und Berlin, Waren in die Karibik, zwei Fahrten auf Sklavenschiffen; verschwägert mit Palmié, Boudet und Maleville; 1455 und 1505 als Tuet in Caussade, im 17. Jahrhundert Jacques als Chronist der Religionskriege; Familiengrab in Gouzes; 1737 und 1738 der Tuchunternehmer Antoine mit seiner Frau Jeanne Fournier; 1739 der Perückenmacher Jacques mit einer Demoiselle Palmié; 1740 bekommt Antoine eine zweite Jeanne, mit denselben zwei Paten wie Jacques"
+    vorbehalt: "1733/34 kommt der Name im Kirchenbuch von Gouzes nicht vor. Durchgehende Abstammung seit 1455 nicht belegt. Wie Antoine mit Thomas und mit Jacques verwandt war, ist offen"
+    belege: [S1908-8, S2019-2, S1907-2, S1908-18, S1908-22, S1908-25, S1760-1, C1737b-29, C1738-118, C1739-176, C1740-84, C1797-2]
   - name: Palmié
     konfession: protestantisch, ein Zweig später katholisch
     bekannt: "Konsul bis 1682, Stadtrat bis 1717; Antoine, seit 1686 in Berlin, und sein Neffe Jean-Michel stammen aus Caussade; schon 1588 und um 1669 Bürger der Stadt; Gut Campieu mit Familiengrab, 1733 von Etienne in La Rochelle an den Arzt Thomas verkauft; ein Palmié hat 1731, 1733 und 1736 Halbpächter in Saint-Sernin de Montevols, 1736 ausdrücklich der Arzt; 1782 Bruch zwischen Berlin und Campieu"
@@ -38,9 +38,9 @@ familien:
     belege: [S1908-5, C1737-6, C1737a-81]
   - name: Rey
     konfession: unbekannt
-    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié; 1737 lässt in Caussade der Weber Thomas Rey eine Tochter Marie taufen"
+    bekannt: "Marie Rey kommt 1729 aus Réalville. Dort leben 1730/31 auch Jeanne Rey und Antoine Rey mit Jacquette Soubry; ihr Pate Pierre Rey wohnt in Bruniquel. 1771 lebten in Berlin Rey, Onkel des Antoine-Thomas Palmié; 1737 und 1740 lässt in Caussade der Weber Thomas Rey Töchter taufen, Marie und Elisabeth"
     vorbehalt: "häufiger Name; keine dieser Verwandtschaften mit Marie ist belegt"
-    belege: [S1908-10, R1729-1, R1730-9, R1731-31, C1737a-41]
+    belege: [S1908-10, R1729-1, R1730-9, R1731-31, C1737a-41, C1740-112]
   - name: Larrieu
     konfession: nicht genannt
     bekannt: "In Réalville zweimal mit den Cabos verbunden: 1730 unterschreibt Marianne Larrieu als „Larieu de cabos“, 1771 eine Cabos als „Cabos de larrieu“ neben dem Notar Pierre Larrieu; Antoine Larrieu ist 1729 Zeuge beim Notar Alauzet"
@@ -118,6 +118,11 @@ familien:
     belege: [MS1731-0, MS1731-2, MS1732-0, MS1735-21, MS1735-27, C1737a-26, S1908-28, MS1787-7]
   - name: Carbonnel
     konfession: in Gouzes 1732 „Neukatholiken“, also protestantischer Hintergrund
-    bekannt: "1732 müssen Jean Carbonnel und Catherine Bec vor der Trauung öffentlich abschwören; 1736 leben sie in Gouzes; Beiname „Beletou“ in einem Zweig"
+    bekannt: "1732 müssen Jean Carbonnel und Catherine Bec vor der Trauung öffentlich abschwören; 1736 leben sie in Gouzes; Beiname „Beletou“ in einem Zweig; in Caussade ist Jeanne Carbonel die Mutter des Küfers Thomas Dubroy, der 1737 schwören muss, und der Schneider Jacques Carbonel entsagt 1740 auf dem Sterbebett seiner Religion"
     vorbehalt: "Der Name ist häufig; nicht jede Familie Carbonnel muss denselben Hintergrund haben"
-    belege: [MS1731-21, MS1731-6, MS1732-9, MS1735-24]
+    belege: [MS1731-21, MS1731-6, MS1732-9, MS1735-24, C1737-12, C1740-18]
+  - name: Dubroy
+    konfession: protestantischer Hintergrund (Schluss)
+    bekannt: "Küfer in Caussade. Thomas, Sohn des Küfers Jean und der Jeanne Carbonel, muss 1737 vor der Trauung schwören; er ist 1738 Zeuge am Grab des Joseph Cabos und 1739 Pate bei Rigal und Teulières. Rose, Frau des Schuhmachers Raymond Fournié, stirbt 1740 „in der Gemeinschaft der Kirche“; ihr Bruder heißt Jacques"
+    vorbehalt: "Dass Thomas und Jacques Brüder waren, folgt nur aus Beruf und Vornamen; ob die Mutter mit dem Schneider Jacques Carbonel verwandt war, der 1740 übertrat, ist offen"
+    belege: [C1737-12, C1737a-43, C1738-4, C1739-39, C1739-130, C1740-18, C1740-124, C1740-127]

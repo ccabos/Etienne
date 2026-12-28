@@ -1190,8 +1190,8 @@ C1737a-2.4,1737-01-04,taufe,Caussade,gabert cayrou,Gabert,Cayrou,pate,m,,,,,,,si
 C1737a-2.5,1737-01-04,taufe,Caussade,jean vigourdou[x?],Jean,Vigourdoux,pate_vertreter,m,,,,,nein,,sicher,,1652,1725,
 C1737a-2.6,1737-01-04,taufe,Caussade,françoise cassan,Françoise,Cassan,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-3.1,1737-01-07,taufe,Caussade,Antoine Ailet,Antoine,Ailet,kind,m,,,,Caussade,,,unsicher,Rilet,1737,1737,
-C1737a-3.2,1737-01-07,taufe,Caussade,autre antoine Ailet charpantier,Antoine,Ailet,vater,m,,charpentier (Zimmermann),,Caussade,,,unsicher,Rilet,1662,1721,
-C1737a-3.3,1737-01-07,taufe,Caussade,jeanne ginouilhac,Jeanne,Ginouilhac,mutter,w,,,,Caussade,,,sicher,,1687,1722,
+C1737a-3.2,1737-01-07,taufe,Caussade,autre antoine Ailet charpantier,Antoine,Ailet,vater,m,,charpentier (Zimmermann),,Caussade,,,unsicher,Rilet,1662,1721,antoine-ailet
+C1737a-3.3,1737-01-07,taufe,Caussade,jeanne ginouilhac,Jeanne,Ginouilhac,mutter,w,,,,Caussade,,,sicher,,1687,1722,jeanne-ginouilhac
 C1737a-3.4,1737-01-07,taufe,Caussade,Antoine ginouilhac,Antoine,Ginouilhac,pate,m,,,,,nein,,sicher,,1652,1730,
 C1737a-3.5,1737-01-07,taufe,Caussade,jeanne calvet,Jeanne,Calvet,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-4.1,1737-01-06,taufe,Caussade,Marguerite cassaignes,Marguerite,Cassaignes,kind,w,,,,Caussade,,,sicher,,1737,1737,
@@ -1217,7 +1217,7 @@ C1737a-7.5,1737-01-15,heirat,Caussade,jean grimal tailleur,Jean,Grimal,zeuge,m,,
 C1737a-7.6,1737-01-15,heirat,Caussade,jean Laserre boulanger,Jean,Laserre,zeuge,m,,boulanger (Bäcker),,,nein,,sicher,,1647,1723,
 C1737a-8.1,1737-01-15,heirat,Caussade,jean bedé munier,Jean,Bedé,braeutigam,m,,meunier (Müller),,Caussade,,,sicher,,1667,1722,jean-bede
 C1737a-8.2,1737-01-15,heirat,Caussade,françoise cas,Françoise,Cas,braut,w,,,,Caussade,,,sicher,,1677,1724,francoise-cas
-C1737a-8.3,1737-01-15,heirat,Caussade,pierre cas tisseran,Pierre,Cas,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1647,1723,
+C1737a-8.3,1737-01-15,heirat,Caussade,pierre cas tisseran,Pierre,Cas,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1647,1723,pierre-cas-weber
 C1737a-8.4,1737-01-15,heirat,Caussade,raymond Relié,Raymond,Relié,zeuge,m,,,,,nein,,sicher,,1647,1723,
 C1737a-8.5,1737-01-15,heirat,Caussade,jean Laserre boulanger,Jean,Laserre,zeuge,m,,boulanger (Bäcker),,,nein,,sicher,,1647,1723,
 C1737a-8.6,1737-01-15,heirat,Caussade,jean grimal tailleur,Jean,Grimal,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1647,1723,
@@ -1253,9 +1253,9 @@ C1737a-14.2,1737-01-24,taufe,Caussade,sieur jean saleles marchand taneur,Jean,Sa
 C1737a-14.3,1737-01-24,taufe,Caussade,demoiselle Renée Molinié,Renée,Molinié,mutter,w,,,Demoiselle,Caussade,,,sicher,,1687,1722,renee-molinie
 C1737a-14.4,1737-01-24,taufe,Caussade,sieur jean molinié bourgeois et Marchand,Jean,Molinié,pate,m,,bourgeois et marchand (Bürger und Kaufmann),Sieur,,ja,,sicher,,1652,1730,jean-molinie-kaufmann
 C1737a-14.5,1737-01-24,taufe,Caussade,demoiselle jeanne de descousis,Jeanne,Descousis,patin,w,,,Demoiselle,,nein,,sicher,,1652,1730,
-C1737a-15.1,1737-01-27,taufe,Caussade,toinete courtés,Antoinette,Courtés,kind,w,,,,Grifolet (Caussade),,,sicher,,1737,1737,
-C1737a-15.2,1737-01-27,taufe,Caussade,Antoine courtés brassier,Antoine,Courtés,vater,m,,brassier (Tagelöhner),,Grifolet (Caussade),,,sicher,,1662,1721,
-C1737a-15.3,1737-01-27,taufe,Caussade,Marie queilles,Marie,Queilles,mutter,w,,,,Grifolet (Caussade),,,sicher,,1687,1722,
+C1737a-15.1,1737-01-27,taufe,Caussade,toinete courtés,Antoinette,Courtés,kind,w,,,,Grifolet (Caussade),,,sicher,,1737,1737,antoinette-courtes-kind
+C1737a-15.2,1737-01-27,taufe,Caussade,Antoine courtés brassier,Antoine,Courtés,vater,m,,brassier (Tagelöhner),,Grifolet (Caussade),,,sicher,,1662,1721,antoine-courtes
+C1737a-15.3,1737-01-27,taufe,Caussade,Marie queilles,Marie,Queilles,mutter,w,,,,Grifolet (Caussade),,,sicher,,1687,1722,marie-queilles
 C1737a-15.4,1737-01-27,taufe,Caussade,arnaud queilles,Arnaud,Queilles,pate,m,,,,Saint-Cirq,nein,,sicher,,1652,1730,
 C1737a-15.5,1737-01-27,taufe,Caussade,toinete espanel,Antoinette,Espanel,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-16.1,1737-01-29,taufe,Caussade,Anne Lacoste,Anne,Lacoste,kind,w,,,,La Rengade (Caussade),,,sicher,,1737,1737,anne-lacoste-kind
@@ -1412,8 +1412,8 @@ C1737a-40.4,1737-03-05,taufe,Caussade,jean grieumard menuisier,Jean,Grieumard,pa
 C1737a-40.5,1737-03-05,taufe,Caussade,jeanne grieumard de delteil,Jeanne,Grieumard,patin,w,,,,,,,sicher,,1652,1730,
 C1737a-40.6,1737-03-05,taufe,Caussade,françoise grieumard,Françoise,Grieumard,patin_vertreterin,w,,,,,nein,,sicher,,1652,1725,
 C1737a-41.1,1737-03-08,taufe,Caussade,Marie Rey,Marie,Rey,kind,w,,,,Caussade,,,sicher,,1737,1737,
-C1737a-41.2,1737-03-08,taufe,Caussade,thomas Rey tisseran,Thomas,Rey,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1662,1721,
-C1737a-41.3,1737-03-08,taufe,Caussade,catherine aliés,Catherine,Aliès,mutter,w,,,,Caussade,,,sicher,,1687,1722,
+C1737a-41.2,1737-03-08,taufe,Caussade,thomas Rey tisseran,Thomas,Rey,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1662,1721,thomas-rey
+C1737a-41.3,1737-03-08,taufe,Caussade,catherine aliés,Catherine,Aliès,mutter,w,,,,Caussade,,,sicher,,1687,1722,catherine-alies
 C1737a-41.4,1737-03-08,taufe,Caussade,arnaud richard tisserant,Arnaud,Richard,pate,m,,tisserand (Weber),,,nein,,sicher,,1652,1730,
 C1737a-41.5,1737-03-08,taufe,Caussade,marie parre,Marie,Parre,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-42.1,1737-03-11,begraebnis,Caussade,jean david brassier,Jean,David,verstorben,m,72,brassier (Tagelöhner),,Caussade,,,sicher,,1656,1674,
@@ -1435,14 +1435,14 @@ C1737a-45.3,1737-03-21,begraebnis,Caussade,jean delteil soneur des cloches,Jean,
 C1737a-46.1,1737-03-22,taufe,Caussade,jean,Jean,Segui,kind,m,,,,Caussade,,,sicher,,1737,1737,
 C1737a-46.2,1737-03-22,taufe,Caussade,demoiselle Louise segui,Louise,Segui,mutter,w,,,Demoiselle,Caussade,,,sicher,,1687,1722,
 C1737a-46.3,1737-03-22,taufe,Caussade,jean hermein garçon cordonier,Jean,Hermein,pate,m,,garçon cordonnier (Schuhmachergeselle),,Caussade,nein,,sicher,,1652,1730,
-C1737a-46.4,1737-03-22,taufe,Caussade,jeanne de Laforet,Jeanne,Laforêt,patin,w,,,,Caussade,nein,,sicher,,1652,1730,
+C1737a-46.4,1737-03-22,taufe,Caussade,jeanne de Laforet,Jeanne,Laforêt,patin,w,,,,Caussade,nein,,sicher,,1652,1730,jeanne-laforet
 C1737a-47.1,1737-03-29,begraebnis,Caussade,jeanne Cambousas,Jeanne,Cambousas,verstorben,w,80,,,Caussade,,,sicher,,1647,1667,
 C1737a-47.2,1737-03-29,begraebnis,Caussade,jean peyrieres sarger,Jean,Peyrières,ehemann,m,,sarger (Sergeweber),,Caussade,,nein,sicher,,1607,1719,
 C1737a-47.3,1737-03-29,begraebnis,Caussade,pierre peyrieres,Pierre,Peyrières,zeuge,m,,,,,nein,,sicher,,1647,1723,
 C1737a-47.4,1737-03-29,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1647,1723,jean-delteil
 C1737a-48.1,1737-04-04,taufe,Caussade,jean Roques,Jean,Roques,kind,m,,,,Sol (Caussade),,,sicher,,1737,1737,
-C1737a-48.2,1737-04-04,taufe,Caussade,pierre roques laboureur,Pierre,Roques,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sol (Caussade),,,sicher,,1662,1721,
-C1737a-48.3,1737-04-04,taufe,Caussade,jeanne richard,Jeanne,Richard,mutter,w,,,,Sol (Caussade),,,sicher,,1687,1722,
+C1737a-48.2,1737-04-04,taufe,Caussade,pierre roques laboureur,Pierre,Roques,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sol (Caussade),,,sicher,,1662,1721,pierre-roques
+C1737a-48.3,1737-04-04,taufe,Caussade,jeanne richard,Jeanne,Richard,mutter,w,,,,Sol (Caussade),,,sicher,,1687,1722,jeanne-richard
 C1737a-48.4,1737-04-04,taufe,Caussade,jean richard brassier,Jean,Richard,pate,m,,brassier (Tagelöhner),,,nein,,sicher,,1652,1730,
 C1737a-48.5,1737-04-04,taufe,Caussade,jeanne roques,Jeanne,Roques,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-49.1,1737-04-06,taufe,Caussade,Antoine fournier,Antoine,Fournié,kind,m,,,,Caussade,,,sicher,,1737,1737,
@@ -1527,8 +1527,8 @@ C1737a-63.3,1737-05-25,taufe,Caussade,marguerite salvi,Marguerite,Salvi,mutter,w
 C1737a-63.4,1737-05-25,taufe,Caussade,jacques delteil,Jacques,Delteil,pate,m,,,,,nein,,sicher,,1652,1730,
 C1737a-63.5,1737-05-25,taufe,Caussade,françoise delteil,Françoise,Delteil,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-64.1,1737-05-30,taufe,Caussade,jean gibert,Jean,Gibert,kind,m,,,,Caussade,,,sicher,,1737,1737,
-C1737a-64.2,1737-05-30,taufe,Caussade,guillaume gibert masson,Guillaume,Gibert,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1662,1721,
-C1737a-64.3,1737-05-30,taufe,Caussade,jeanne Ebrart,Jeanne,Ebrard,mutter,w,,,,Caussade,,,sicher,,1687,1722,
+C1737a-64.2,1737-05-30,taufe,Caussade,guillaume gibert masson,Guillaume,Gibert,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1662,1721,guillaume-gibert
+C1737a-64.3,1737-05-30,taufe,Caussade,jeanne Ebrart,Jeanne,Ebrard,mutter,w,,,,Caussade,,,sicher,,1687,1722,jeanne-ebrard
 C1737a-64.4,1737-05-30,taufe,Caussade,jean gibert travailleur,Jean,Gibert,pate,m,,travailleur (Arbeiter),,Mirabel,nein,,sicher,,1652,1730,
 C1737a-64.5,1737-05-30,taufe,Caussade,susanne Ebrart,Suzanne,Ebrard,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-65.1,1737-05-30,taufe,Caussade,Marie Anne Auteserre,Marie Anne,Auteserre,kind,w,,,,Caussade,,,sicher,,1737,1737,
@@ -1612,7 +1612,7 @@ C1737a-80.4,1737-06-24,taufe,Caussade,guillaume massip sarger,Guillaume,Massip,p
 C1737a-80.5,1737-06-24,taufe,Caussade,marie prevot,Marie,Prévôt,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-81.1,1737-06-25,heirat,Caussade,sieur jacques Massieye marchand,Jacques,Massieye,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,ja,,sicher,,1667,1722,jacques-massieye
 C1737a-81.2,1737-06-25,heirat,Caussade,marguerite ouvrié,Marguerite,Ouvrié,braut,w,,,,Caussade,,,sicher,,1677,1724,marguerite-ouvrie
-C1737a-81.3,1737-06-25,heirat,Caussade,feu barthelemi massieye,Barthélemy,Massieye,vater_braeutigam,m,,,,La Roche (Dauphiné),,nein,sicher,,1607,1705,
+C1737a-81.3,1737-06-25,heirat,Caussade,feu barthelemi massieye,Barthélemy,Massieye,vater_braeutigam,m,,,,La Roche (Dauphiné),,nein,sicher,,1607,1705,barthelemy-massieye
 C1737a-81.4,1737-06-25,heirat,Caussade,catherine arduin,Catherine,Arduin,mutter_braeutigam,w,,,,La Roche (Dauphiné),,,sicher,,1627,1707,
 C1737a-81.5,1737-06-25,heirat,Caussade,jean ouvrié marchand,Jean,Ouvrié,vater_braut,m,,marchand (Kaufmann),,Caussade,,,sicher,,1627,1705,
 C1737a-81.6,1737-06-25,heirat,Caussade,fue jeanne de sudre,Jeanne,Sudre,mutter_braut,w,,,,Caussade,,nein,sicher,,1607,1707,
@@ -1644,8 +1644,8 @@ C1737b-1.3,1737-08-21,begraebnis,Caussade,jeanne archetes,Jeanne,Archetes,mutter
 C1737b-1.4,1737-08-21,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1647,1723,jacques-delteil
 C1737b-1.5,1737-08-21,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1647,1723,jean-pierre-bosq-zeuge
 C1737b-2.1,1737-08-25,taufe,Caussade,Marguerite bonhommé,Marguerite,Bonhomme,kind,w,,,,Sartré (Caussade),,,sicher,,1737,1737,
-C1737b-2.2,1737-08-25,taufe,Caussade,jean bonhomé,Jean,Bonhomme,vater,m,,brassier (Tagelöhner),,Sartré (Caussade),,,sicher,,1662,1721,
-C1737b-2.3,1737-08-25,taufe,Caussade,jeanne vignes,Jeanne,Vignes,mutter,w,,,,Sartré (Caussade),,,sicher,,1687,1722,
+C1737b-2.2,1737-08-25,taufe,Caussade,jean bonhomé,Jean,Bonhomme,vater,m,,brassier (Tagelöhner),,Sartré (Caussade),,,sicher,,1662,1721,jean-bonhomme
+C1737b-2.3,1737-08-25,taufe,Caussade,jeanne vignes,Jeanne,Vignes,mutter,w,,,,Sartré (Caussade),,,sicher,,1687,1722,jeanne-vignes
 C1737b-2.4,1737-08-25,taufe,Caussade,Antoine vignes,Antoine,Vignes,pate,m,,,,Saint-Vincent,nein,,sicher,,1652,1730,
 C1737b-2.5,1737-08-25,taufe,Caussade,marguerite perri,Marguerite,Perri,patin,w,,,,Caussade,nein,,sicher,,1652,1730,
 C1737b-3.1,1737-08-27,begraebnis,Caussade,Anne coutarel,Anne,Coutarel,verstorben,w,70,,,Caussade,,,sicher,,1658,1676,
@@ -1659,7 +1659,7 @@ C1737b-4.4,1737-08-29,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,
 C1737b-5.1,1737-09-03,heirat,Caussade,Pierre Calmettes,Pierre,Calmettes,braeutigam,m,,trafiquant (Händler),,Faubourg (Caussade),ja,,sicher,,1667,1722,pierre-calmettes-haendler
 C1737b-5.2,1737-09-03,heirat,Caussade,claude calmetes,Claude,Calmettes,vater_braeutigam,m,,,,Faubourg (Caussade),,,sicher,,1627,1705,claude-calmettes
 C1737b-5.3,1737-09-03,heirat,Caussade,jeanne d'anduran,Jeanne,Anduran,mutter_braeutigam,w,,,,Faubourg (Caussade),,,sicher,,1627,1707,jeanne-anduran
-C1737b-5.4,1737-09-03,heirat,Caussade,jeanne prunieres,Jeanne,Prunières,braut,w,,,,Les Ombrals (Nègrepelisse),,,sicher,,1677,1724,
+C1737b-5.4,1737-09-03,heirat,Caussade,jeanne prunieres,Jeanne,Prunières,braut,w,,,,Les Ombrals (Nègrepelisse),,,sicher,,1677,1724,jeanne-prunieres
 C1737b-5.5,1737-09-03,heirat,Caussade,jean prunieres,Jean,Prunières,vater_braut,m,,,,Les Ombrals (Nègrepelisse),,nein,sicher,,1607,1705,jean-prunieres
 C1737b-5.6,1737-09-03,heirat,Caussade,catherine Lafite,Catherine,Lafite,mutter_braut,w,,,,Les Ombrals (Nègrepelisse),,nein,sicher,,1607,1707,catherine-lafite
 C1737b-5.7,1737-09-03,heirat,Caussade,claude calmetes,Claude,Calmettes,zeuge,m,,,,Faubourg (Caussade),nein,,sicher,,1647,1723,
@@ -1670,7 +1670,7 @@ C1737b-5.11,1737-09-03,heirat,Caussade,mr desclauds curé,,Desclauds,erwaehnt,m,
 C1737b-6.1,1737-09-03,heirat,Caussade,jean prunieres,Jean,Prunières,braeutigam,m,,,,Les Ombrals (Nègrepelisse),ja,,sicher,,1667,1722,
 C1737b-6.2,1737-09-03,heirat,Caussade,jean prunieres,Jean,Prunières,vater_braeutigam,m,,,,Les Ombrals (Nègrepelisse),,nein,sicher,,1607,1705,jean-prunieres
 C1737b-6.3,1737-09-03,heirat,Caussade,catherine Lafite,Catherine,Lafite,mutter_braeutigam,w,,,,Les Ombrals (Nègrepelisse),,nein,sicher,,1607,1707,catherine-lafite
-C1737b-6.4,1737-09-03,heirat,Caussade,marguerite calmetes,Marguerite,Calmettes,braut,w,,,,Faubourg (Caussade),,,sicher,,1677,1724,
+C1737b-6.4,1737-09-03,heirat,Caussade,marguerite calmetes,Marguerite,Calmettes,braut,w,,,,Faubourg (Caussade),,,sicher,,1677,1724,marguerite-calmettes
 C1737b-6.5,1737-09-03,heirat,Caussade,claude calmetes,Claude,Calmettes,vater_braut,m,,,,Faubourg (Caussade),,,sicher,,1627,1705,claude-calmettes
 C1737b-6.6,1737-09-03,heirat,Caussade,jeanne d'anduran,Jeanne,Anduran,mutter_braut,w,,,,Faubourg (Caussade),,,sicher,,1627,1707,jeanne-anduran
 C1737b-6.7,1737-09-03,heirat,Caussade,claude calmetes,Claude,Calmettes,zeuge,m,,,,Faubourg (Caussade),nein,,sicher,,1647,1723,
@@ -1681,7 +1681,7 @@ C1737b-6.11,1737-09-03,heirat,Caussade,mr desclaus curé,,Desclauds,erwaehnt,m,,
 C1737b-7.1,1737-09-04,heirat,Caussade,françois fonsagrive,François,Fonsagrive,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,ja,,sicher,,1667,1722,francois-fonsagrive
 C1737b-7.2,1737-09-04,heirat,Caussade,antoine fonsagrive,Antoine,Fonsagrive,vater_braeutigam,m,,marchand (Kaufmann),,Caussade,,ja,sicher,,1627,1705,antoine-fonsagrive
 C1737b-7.3,1737-09-04,heirat,Caussade,catherine fourniols,Catherine,Fourniols,braut,w,,,,Caussade,,,sicher,,1677,1724,catherine-fourniols
-C1737b-7.4,1737-09-04,heirat,Caussade,jean fourniols,Jean,Fourniols,vater_braut,m,,,,Caussade,,ja,sicher,,1627,1705,
+C1737b-7.4,1737-09-04,heirat,Caussade,jean fourniols,Jean,Fourniols,vater_braut,m,,,,Caussade,,ja,sicher,,1627,1705,jean-fourniols
 C1737b-7.5,1737-09-04,heirat,Caussade,jean Molinier,Jean,Molinier,zeuge,m,,,Monsieur,,ja,,sicher,,1647,1723,
 C1737b-7.6,1737-09-04,heirat,Caussade,guillaume molinier,Guillaume,Molinier,zeuge,m,,,Monsieur,,ja,,sicher,,1647,1723,
 C1737b-7.7,1737-09-04,heirat,Caussade,françois fabre,François,Fabre,unterzeichner,m,,,,,ja,,sicher,,1647,1723,
@@ -1751,7 +1751,7 @@ C1737b-19.3,1737-09-25,begraebnis,Caussade,Loüis Lacan,Louis,Lacan,zeuge,m,,for
 C1737b-20.1,1737-09-30,taufe,Caussade,Marguerite cabos,Marguerite,Cabos,kind,w,,,,Caussade,,,sicher,,1737,1737,marguerite-cabos-1737
 C1737b-20.2,1737-09-30,taufe,Caussade,pierre cabos,Pierre,Cabos,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1662,1721,pierre-cabos-weber
 C1737b-20.3,1737-09-30,taufe,Caussade,jeanne segond,Jeanne,Segond,mutter,w,,,,Caussade,,,sicher,,1687,1722,jeanne-segond-cabos
-C1737b-20.4,1737-09-30,taufe,Caussade,joseph Lasserre,Joseph,Lasserre,pate,m,,boulanger (Bäcker),,,ja,,sicher,,1652,1730,
+C1737b-20.4,1737-09-30,taufe,Caussade,joseph Lasserre,Joseph,Lasserre,pate,m,,boulanger (Bäcker),,,ja,,sicher,,1652,1730,joseph-lasserre-baecker
 C1737b-20.5,1737-09-30,taufe,Caussade,Marguerite cabos,Marguerite,Cabos,patin,w,,,,,nein,,sicher,,1652,1730,marguerite-cabos-patin
 C1737b-21.1,1737-10-01,begraebnis,Caussade,Marie jeanne doumerc,Marie-Jeanne,Doumerc,verstorben,w,0.292,,,Caussade,,,sicher,,1735,1738,marie-jeanne-doumerc-kind
 C1737b-21.2,1737-10-01,begraebnis,Caussade,jean doumerc,Jean,Doumerc,vater,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1662,1721,jean-doumerc
@@ -1807,7 +1807,7 @@ C1737b-31.5,1737-10-27,taufe,Caussade,jeanne cavalié,Jeanne,Cavalié,patin,w,,,
 C1737b-32.1,1737-10-27,taufe,Caussade,Elizabeth sol,Elisabeth,Sol,kind,w,,,,Bouys (Caussade),,,sicher,,1737,1737,
 C1737b-32.2,1737-10-27,taufe,Caussade,jean sol,Jean,Sol,vater,m,,laboureur (Bauer mit eigenem Gespann),,Bouys (Caussade),,,sicher,,1662,1721,jean-sol
 C1737b-32.3,1737-10-27,taufe,Caussade,marguerite souillé,Marguerite,Souillé,mutter,w,,,,Bouys (Caussade),,,sicher,,1687,1722,marguerite-souille
-C1737b-32.4,1737-10-27,taufe,Caussade,jean fournié,Jean,Fournié,pate,m,,tisserand (Weber),,Caussade,nein,,sicher,,1652,1730,
+C1737b-32.4,1737-10-27,taufe,Caussade,jean fournié,Jean,Fournié,pate,m,,tisserand (Weber),,Caussade,nein,,sicher,,1652,1730,jean-fournie-weber
 C1737b-32.5,1737-10-27,taufe,Caussade,Elizabeth souillé,Elisabeth,Souillé,patin,w,,,,Cayrac,nein,,sicher,,1652,1730,
 C1737b-33.1,1737-10-27,taufe,Caussade,jean Thomas Molinié,Jean-Thomas,Molinié,kind,m,,,,Caussade,,,sicher,,1737,1737,
 C1737b-33.2,1737-10-27,taufe,Caussade,Thomas Molinié,Thomas,Molinié,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1662,1721,
@@ -2239,8 +2239,8 @@ C1738-17.3,1738-02-02,taufe,Caussade,marie teulieres,Marie,Teulières,mutter,w,,
 C1738-17.4,1738-02-02,taufe,Caussade,jean Etiene souillagou,Jean-Etienne,Souliagou,pate,m,,,Sieur,,ja,,sicher,,1653,1731,jean-etienne-souliagou
 C1738-17.5,1738-02-02,taufe,Caussade,guillaumette souliagou,Guillaumette,Souliagou,patin,w,,,Demoiselle,,ja,,sicher,,1653,1731,
 C1738-18.1,1738-02-03,taufe,Caussade,jean veyrés,Jean,Veyrès,kind,m,,,,Caussade,,,sicher,,1738,1738,
-C1738-18.2,1738-02-03,taufe,Caussade,françois veyrés,François,Veyrès,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1663,1722,
-C1738-18.3,1738-02-03,taufe,Caussade,marguerite barthes,Marguerite,Barthes,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-18.2,1738-02-03,taufe,Caussade,françois veyrés,François,Veyrès,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1663,1722,francois-veyres
+C1738-18.3,1738-02-03,taufe,Caussade,marguerite barthes,Marguerite,Barthes,mutter,w,,,,Caussade,,,sicher,,1688,1723,marguerite-barthes
 C1738-18.4,1738-02-03,taufe,Caussade,jean vigourdan,Jean,Vigourdan,pate,m,,cordonnier (Schuhmacher),,,ja,,sicher,,1653,1731,
 C1738-18.5,1738-02-03,taufe,Caussade,jeanne cavalié,Jeanne,Cavalié,patin,w,,,,Saint-Julien,nein,,sicher,,1653,1731,
 C1738-19.1,1738-02-03,taufe,Caussade,jeanne Reillé,Jeanne,Reillé,kind,w,,,,Mühle Ratié (Caussade),,,sicher,,1738,1738,
@@ -2349,8 +2349,8 @@ C1738-35.3,1738-02-23,taufe,Caussade,Marie baduel,Marie,Baduel,mutter,w,,,,Sol (
 C1738-35.4,1738-02-23,taufe,Caussade,jean teulieres,Jean,Teulières,pate,m,,,,Saint-Martin,nein,,sicher,,1653,1731,
 C1738-35.5,1738-02-23,taufe,Caussade,toinete baduel,Antoinette,Baduel,patin,w,,,,Auty,nein,,sicher,,1653,1731,
 C1738-36.1,1738-02-24,taufe,Caussade,Anne Moles,Anne,Molès,kind,w,,,,Sartré (Caussade),,,sicher,,1738,1738,
-C1738-36.2,1738-02-24,taufe,Caussade,jean Moles,Jean,Molès,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sartré (Caussade),,,sicher,,1663,1722,
-C1738-36.3,1738-02-24,taufe,Caussade,Marie guibert,Marie,Guibert,mutter,w,,,,Sartré (Caussade),,,unsicher,,1688,1723,
+C1738-36.2,1738-02-24,taufe,Caussade,jean Moles,Jean,Molès,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sartré (Caussade),,,sicher,,1663,1722,jean-moles
+C1738-36.3,1738-02-24,taufe,Caussade,Marie guibert,Marie,Guibert,mutter,w,,,,Sartré (Caussade),,,unsicher,,1688,1723,marie-guibert
 C1738-36.4,1738-02-24,taufe,Caussade,jean hermin,Jean,Hermin,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1653,1731,
 C1738-36.5,1738-02-24,taufe,Caussade,Anne rival,Anne,Rival,patin,w,,,,Caussade,nein,,sicher,,1653,1731,
 C1738-37.1,1738-02-27,taufe,Caussade,jean pierre bosq,Jean-Pierre,Bosq,kind,m,,,,Caussade,,,sicher,,1738,1738,
@@ -2397,7 +2397,7 @@ C1738-44.4,1738-03-09,begraebnis,Caussade,jean grieumard,Jean,Grieumard,zeuge,m,
 C1738-45.1,1738-03-09,taufe,Caussade,jean baptiste grieumard,Jean-Baptiste,Grieumard,kind,m,,,,Caussade,,,sicher,,1738,1738,
 C1738-45.2,1738-03-09,taufe,Caussade,jean pierre grieumard,Jean-Pierre,Grieumard,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1663,1722,
 C1738-45.3,1738-03-09,taufe,Caussade,susanne miquel,Suzanne,Miquel,mutter,w,,,,Caussade,,,sicher,,1688,1723,
-C1738-45.4,1738-03-09,taufe,Caussade,jean fournié,Jean,Fournié,pate,m,,tisserand (Weber),,,nein,,sicher,,1653,1731,
+C1738-45.4,1738-03-09,taufe,Caussade,jean fournié,Jean,Fournié,pate,m,,tisserand (Weber),,,nein,,sicher,,1653,1731,jean-fournie-weber
 C1738-45.5,1738-03-09,taufe,Caussade,magdelaine dalcoffe,Madeleine,Dalcoffe,patin,w,,,,,nein,,unsicher,,1653,1731,
 C1738-46.1,1738-03-09,taufe,Caussade,jean crabié,Jean,Crabié,kind,m,,,,Boyse (Caussade),,,sicher,,1738,1738,
 C1738-46.2,1738-03-09,taufe,Caussade,pierre crabié,Pierre,Crabié,vater,m,,charpentier (Zimmermann),,Boyse (Caussade),,,sicher,,1663,1722,
@@ -2559,8 +2559,8 @@ C1738-76.3,1738-05-04,taufe,Caussade,françoise mercadié,Françoise,Mercadié,m
 C1738-76.4,1738-05-04,taufe,Caussade,pierre Lamolinerie,Pierre,Lamolinerie,pate,m,,travailleur (Arbeiter),,Réalville,nein,,sicher,,1653,1731,
 C1738-76.5,1738-05-04,taufe,Caussade,jeanne massip,Jeanne,Massip,patin,w,,,,Castaude,nein,,sicher,,1653,1731,
 C1738-77.1,1738-05-04,taufe,Caussade,pierre vigourdan,Pierre,Vigourdan,kind,m,,,,Caussade,,,sicher,,1738,1738,
-C1738-77.2,1738-05-04,taufe,Caussade,joseph vigourdan,Joseph,Vigourdan,vater,m,,marchand (Kaufmann),Sieur,Caussade,ja,,sicher,,1663,1722,
-C1738-77.3,1738-05-04,taufe,Caussade,jeanne rulié,Jeanne,Rulié,mutter,w,,,Demoiselle,Caussade,,,sicher,,1688,1723,
+C1738-77.2,1738-05-04,taufe,Caussade,joseph vigourdan,Joseph,Vigourdan,vater,m,,marchand (Kaufmann),Sieur,Caussade,ja,,sicher,,1663,1722,joseph-vigourdan
+C1738-77.3,1738-05-04,taufe,Caussade,jeanne rulié,Jeanne,Rulié,mutter,w,,,Demoiselle,Caussade,,,sicher,,1688,1723,jeanne-rulie
 C1738-77.4,1738-05-04,taufe,Caussade,pierre rulié,Pierre,Rulié,pate,m,,maître chirurgien (Meister-Wundarzt),Sieur,L'Hospitalet,ja,,sicher,,1653,1731,
 C1738-77.5,1738-05-04,taufe,Caussade,Elizabeth prunes,Elisabeth,Prunes,patin,w,,,Demoiselle,Caussade,nein,,sicher,,1653,1731,
 C1738-78.1,1738-05-04,taufe,Caussade,Anne cros,Anne,Cros,kind,w,,,,Caussade,,,sicher,,1738,1738,
@@ -2593,8 +2593,8 @@ C1738-83.3,1738-05-26,taufe,Caussade,jeanne Lapise,Jeanne,Lapise,mutter,w,,,,Cau
 C1738-83.4,1738-05-26,taufe,Caussade,françois saleles,François,Salèles,pate,m,,marchand tanneur (Gerber und Händler),Sieur,,ja,,sicher,,1653,1731,
 C1738-83.5,1738-05-26,taufe,Caussade,catherine cariol,Catherine,Cariol,patin,w,,,Demoiselle,,ja,,sicher,,1653,1731,
 C1738-84.1,1738-05-27,taufe,Caussade,Marie pichon,Marie,Pichon,kind,w,,,,Caussade,,,sicher,,1738,1738,
-C1738-84.2,1738-05-27,taufe,Caussade,pierre pichon,Pierre,Pichon,vater,m,,tailleur d'habits (Schneider),,Caussade,,,sicher,,1663,1722,
-C1738-84.3,1738-05-27,taufe,Caussade,perrete delluc,Pierrette,Delluc,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-84.2,1738-05-27,taufe,Caussade,pierre pichon,Pierre,Pichon,vater,m,,tailleur d'habits (Schneider),,Caussade,,,sicher,,1663,1722,pierre-pichon
+C1738-84.3,1738-05-27,taufe,Caussade,perrete delluc,Pierrette,Delluc,mutter,w,,,,Caussade,,,sicher,,1688,1723,pierrette-delluc
 C1738-84.4,1738-05-27,taufe,Caussade,Antoine saint geniés,Antoine,Saint-Géniès,pate,m,,,Sieur,,ja,,sicher,,1653,1731,
 C1738-84.5,1738-05-27,taufe,Caussade,marie Martin,Marie,Martin,patin,w,,,Demoiselle,,ja,,sicher,,1653,1731,
 C1738-85.1,1738-05-29,begraebnis,Caussade,Marie Anne sabatié,Marie-Anne,Sabatié,verstorben,w,3.5,,,Caussade,,,sicher,,1733,1736,
@@ -2620,7 +2620,7 @@ C1738-88.5,1738-06-03,heirat,Caussade,joseph cournut,Joseph,Cournut,vater_braut,
 C1738-88.6,1738-06-03,heirat,Caussade,margueritte de rival,Marguerite,Rival,mutter_braut,w,,,,Caussade,,,sicher,,1628,1708,
 C1738-88.7,1738-06-03,heirat,Caussade,jacques moulet,Jacques,Moulet,zeuge,m,,,,,ja,,sicher,,1648,1724,
 C1738-88.8,1738-06-03,heirat,Caussade,joseph cournut,Joseph,Cournut,zeuge,m,,,,,ja,,sicher,,1648,1724,
-C1738-88.9,1738-06-03,heirat,Caussade,denis galaut,Denis,Galaut,zeuge,m,,,,,ja,,sicher,,1648,1724,
+C1738-88.9,1738-06-03,heirat,Caussade,denis galaut,Denis,Galaut,zeuge,m,,,,,ja,,sicher,,1648,1724,denis-gallot
 C1738-88.10,1738-06-03,heirat,Caussade,Antoine Anglars,Antoine,Anglars,zeuge,m,,,,,ja,,sicher,,1648,1724,
 C1738-88.11,1738-06-03,heirat,Caussade,Delbes,,Delbes,unterzeichner,m,,,,,ja,,unsicher,,1648,1724,
 C1738-88.12,1738-06-03,heirat,Caussade,Fasseize,,Fasseize,unterzeichner,m,,,,,ja,,unsicher,,1648,1724,
@@ -2689,8 +2689,8 @@ C1738-101.3,1738-06-18,begraebnis,Caussade,françoise Elie,Françoise,Elie,mutte
 C1738-101.4,1738-06-18,begraebnis,Caussade,pierre massip,Pierre,Massip,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-101.5,1738-06-18,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge
 C1738-102.1,1738-06-18,begraebnis,Caussade,Catherine grimal,Catherine,Grimal,verstorben,w,1.5,,,Caussade,,,sicher,,1735,1738,
-C1738-102.2,1738-06-18,begraebnis,Caussade,Raymond Grimal,Raymond,Grimal,vater,m,,chapelier (Hutmacher),,Caussade,,,sicher,,1663,1722,
-C1738-102.3,1738-06-18,begraebnis,Caussade,françoise periés,Françoise,Periés,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-102.2,1738-06-18,begraebnis,Caussade,Raymond Grimal,Raymond,Grimal,vater,m,,chapelier (Hutmacher),,Caussade,,,sicher,,1663,1722,raymond-grimal
+C1738-102.3,1738-06-18,begraebnis,Caussade,françoise periés,Françoise,Periés,mutter,w,,,,Caussade,,,sicher,,1688,1723,francoise-peries
 C1738-102.4,1738-06-18,begraebnis,Caussade,raigmon grimal,Raymond,Grimal,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-102.5,1738-06-18,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge
 C1738-103.1,1738-06-20,begraebnis,Caussade,Pierre teulieres,Pierre,Teulières,verstorben,m,1.375,,,Caussade,,,sicher,,1735,1738,pierre-teulieres-1737
@@ -2864,7 +2864,7 @@ C1738-134.4,1738-07-25,taufe,Caussade,Antoine Lafargue,Antoine,Lafargue,pate,m,,
 C1738-134.5,1738-07-25,taufe,Caussade,Marthe boyé,Marthe,Boyé,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-135.1,1738-07-28,begraebnis,Caussade,Jean Moulet,Jean,Moulet,verstorben,m,80,brassier (Tagelöhner),,Caussade,,,sicher,,1648,1668,
 C1738-135.2,1738-07-28,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-delteil
-C1738-135.3,1738-07-28,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1648,1724,
+C1738-135.3,1738-07-28,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1648,1724,laurens-grand
 C1738-136.1,1738-07-30,begraebnis,Caussade,Guillaume bedenes,Guillaume,Bedenes,verstorben,m,4.667,,,Caussade,,,sicher,,1732,1735,
 C1738-136.2,1738-07-30,begraebnis,Caussade,jean bedenes,Jean,Bedenes,vater,m,,tonnelier (Küfer),,Caussade,,,sicher,,1663,1722,jean-bedenes
 C1738-136.3,1738-07-30,begraebnis,Caussade,d'Elizabeth massip,Elisabeth,Massip,mutter,w,,,,Caussade,,,sicher,,1688,1723,elisabeth-massip
@@ -2897,8 +2897,8 @@ C1738-140.3,1738-08-05,taufe,Caussade,marguerite chacala,Marguerite,Chacala,mutt
 C1738-140.4,1738-08-05,taufe,Caussade,joseph molas,Joseph,Molas,pate,m,,tisserand (Weber),,,nein,,sicher,,1653,1731,
 C1738-140.5,1738-08-05,taufe,Caussade,margueritte cournil,Marguerite,Cournil,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-141.1,1738-08-07,taufe,Caussade,Antoine Laurens,Antoine,Laurens,kind,m,,,,Caussade,,,sicher,,1738,1738,
-C1738-141.2,1738-08-07,taufe,Caussade,jean Laurens,Jean,Laurens,vater,m,,maréchal (Hufschmied),,Caussade,ja,,sicher,,1663,1722,
-C1738-141.3,1738-08-07,taufe,Caussade,jeanne massip,Jeanne,Massip,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-141.2,1738-08-07,taufe,Caussade,jean Laurens,Jean,Laurens,vater,m,,maréchal (Hufschmied),,Caussade,ja,,sicher,,1663,1722,jean-laurens
+C1738-141.3,1738-08-07,taufe,Caussade,jeanne massip,Jeanne,Massip,mutter,w,,,,Caussade,,,sicher,,1688,1723,jeanne-massip
 C1738-141.4,1738-08-07,taufe,Caussade,Antoine Laurens,Antoine,Laurens,pate,m,,maréchal (Hufschmied),,Montauban,ja,,sicher,,1653,1731,
 C1738-141.5,1738-08-07,taufe,Caussade,jeanne maurue,Jeanne,Maurue,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-142.1,1738-08-07,taufe,Caussade,Marie darquier,Marie,Darquier,kind,w,,,,Caussade,,,sicher,,1738,1738,
@@ -3059,8 +3059,8 @@ C1738b-15.2,1738-10-17,begraebnis,Caussade,jean gray,Jean,Gray,ehemann,m,,tisser
 C1738b-15.3,1738-10-17,begraebnis,Caussade,jean gray,Jean,Gray,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738b-15.4,1738-10-17,begraebnis,Caussade,jean fournié,Jean,Fournié,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738b-16.1,1738-10-19,taufe,Caussade,Margueritte sicard,Marguerite,Sicard,kind,w,,,,Caussade,,,sicher,,1738,1738,
-C1738b-16.2,1738-10-19,taufe,Caussade,André sicard,André,Sicard,vater,m,,maître cordonnier (Schuhmachermeister),,Caussade,ja,,sicher,,1663,1722,
-C1738b-16.3,1738-10-19,taufe,Caussade,helene bassac,Hélène,Bassac,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738b-16.2,1738-10-19,taufe,Caussade,André sicard,André,Sicard,vater,m,,maître cordonnier (Schuhmachermeister),,Caussade,ja,,sicher,,1663,1722,andre-sicard
+C1738b-16.3,1738-10-19,taufe,Caussade,helene bassac,Hélène,Bassac,mutter,w,,,,Caussade,,,sicher,,1688,1723,helene-bassac
 C1738b-16.4,1738-10-19,taufe,Caussade,jacques roumegous,Jacques,Roumégous,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1653,1731,jacques-roumegous
 C1738b-16.5,1738-10-19,taufe,Caussade,margueritte bassac,Marguerite,Bassac,patin,w,,,,,,,sicher,,1653,1731,
 C1738b-16.6,1738-10-19,taufe,Caussade,margueritte berbié,Marguerite,Berbié,patin_vertreterin,w,,,,,nein,,sicher,,1653,1726,marguerite-berbie
@@ -3082,7 +3082,7 @@ C1738b-19.6,1738-10-28,heirat,Caussade,marie geremie,Marie,Jérémie,mutter_brau
 C1738b-19.7,1738-10-28,heirat,Caussade,jacques miquel,Jacques,Miquel,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738b-19.8,1738-10-28,heirat,Caussade,pierre granes,Pierre,Granes,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738b-19.9,1738-10-28,heirat,Caussade,pierre miquel,Pierre,Miquel,zeuge,m,,,,,nein,,sicher,,1648,1724,
-C1738b-19.10,1738-10-28,heirat,Caussade,maffre prevot,Maffre,Prévôt,zeuge,m,,,,,nein,,sicher,,1648,1724,
+C1738b-19.10,1738-10-28,heirat,Caussade,maffre prevot,Maffre,Prévôt,zeuge,m,,,,,nein,,sicher,,1648,1724,maffre-prevot
 C1738b-20.1,1738-10-29,taufe,Caussade,Raymond Longayrou,Raymond,Longairou,kind,m,,,,Sol (Caussade),,,sicher,Longayrou,1738,1738,raymond-longairou-kind
 C1738b-20.2,1738-10-29,taufe,Caussade,pierre Longayrou,Pierre,Longairou,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sol (Caussade),,,sicher,,1663,1722,pierre-longairou
 C1738b-20.3,1738-10-29,taufe,Caussade,marie catusse,Marie,Catusse,mutter,w,,,,Sol (Caussade),,,sicher,,1688,1723,marie-catusse
@@ -3098,10 +3098,10 @@ C1738b-22.1,1738-11-09,begraebnis,Caussade,françoise besse,Françoise,Besse,ver
 C1738b-22.2,1738-11-09,begraebnis,Caussade,jean maffré,Jean,Maffré,ehemann,m,,cordonnier (Schuhmacher),,Caussade,,nein,sicher,,1608,1720,
 C1738b-22.3,1738-11-09,begraebnis,Caussade,jean fournié,Jean,Fournié,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738b-22.4,1738-11-09,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge
-C1738b-23.1,1738-11-11,heirat,Caussade,Antoine courcieres,Antoine,Courcières,braeutigam,m,,maçon (Maurer),,Caussade,,,sicher,,1668,1723,
-C1738b-23.2,1738-11-11,heirat,Caussade,pierre courcieres,Pierre,Courcières,vater_braeutigam,m,,,,Caussade,,,sicher,,1628,1706,
+C1738b-23.1,1738-11-11,heirat,Caussade,Antoine courcieres,Antoine,Courcières,braeutigam,m,,maçon (Maurer),,Caussade,,,sicher,,1668,1723,antoine-courcieres
+C1738b-23.2,1738-11-11,heirat,Caussade,pierre courcieres,Pierre,Courcières,vater_braeutigam,m,,,,Caussade,,,sicher,,1628,1706,pierre-courcieres-grossvater
 C1738b-23.3,1738-11-11,heirat,Caussade,jeanne bés,Jeanne,Bés,mutter_braeutigam,w,,,,Caussade,,,sicher,,1628,1708,
-C1738b-23.4,1738-11-11,heirat,Caussade,jeanne rousset,Jeanne,Rousset,braut,w,,,,Caussade,,,sicher,,1678,1725,
+C1738b-23.4,1738-11-11,heirat,Caussade,jeanne rousset,Jeanne,Rousset,braut,w,,,,Caussade,,,sicher,,1678,1725,jeanne-rousset
 C1738b-23.5,1738-11-11,heirat,Caussade,jean rousset,Jean,Rousset,vater_braut,m,,huissier (Gerichtsvollzieher),,Caussade,,nein,sicher,,1608,1706,jean-rousset
 C1738b-23.6,1738-11-11,heirat,Caussade,marie durand,Marie,Durand,mutter_braut,w,,,,Caussade,,,sicher,,1628,1708,marie-duran
 C1738b-23.7,1738-11-11,heirat,Caussade,Loüis Lacan,Louis,Lacan,zeuge,m,,forgeron (Schmied),,,nein,,sicher,,1648,1724,louis-lacan
@@ -3283,7 +3283,7 @@ C1739-6.6,1739-01-09,taufe,Caussade,jeanne de feyt,Jeanne,de Feyt,patin_vertrete
 C1739-7.1,1739-01-13,heirat,Caussade,jean gautieres,Jean,Goutières,braeutigam,m,,,,Caussade,,,sicher,,1669,1724,jean-goutieres
 C1739-7.2,1739-01-13,heirat,Caussade,margueritte dougat,Marguerite,Dougat,braut,w,,,,Caussade,,,sicher,,1660,1678,marguerite-dougat
 C1739-7.3,1739-01-13,heirat,Caussade,jean moulet,Jean,Moulet,ehemann,m,,,,,,nein,sicher,,1609,1721,
-C1739-7.4,1739-01-13,heirat,Caussade,jean fournié,Jean,Fournié,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1649,1725,
+C1739-7.4,1739-01-13,heirat,Caussade,jean fournié,Jean,Fournié,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1649,1725,jean-fournie-weber
 C1739-7.5,1739-01-13,heirat,Caussade,gabert rau,Gabert,Rau,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,
 C1739-7.6,1739-01-13,heirat,Caussade,jean delteil,Jean,Delteil,zeuge,m,,brassier (Tagelöhner),,,nein,,sicher,,1649,1725,jean-delteil
 C1739-7.7,1739-01-13,heirat,Caussade,pierre molinié,Pierre,Molinié,zeuge,m,,,,,nein,,sicher,,1649,1725,
@@ -3292,14 +3292,14 @@ C1739-8.2,1739-01-14,begraebnis,Caussade,jean granes,Jean,Granes,zeuge,m,,cordon
 C1739-8.3,1739-01-14,begraebnis,Caussade,pierre granes,Pierre,Granes,zeuge,m,,tanneur (Gerber),,,nein,,sicher,,1649,1725,pierre-granes
 C1739-9.1,1739-01-19,taufe,Caussade,pierre Lacombe,Pierre,Lacombe,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-9.2,1739-01-19,taufe,Caussade,jean Lacombe,Jean,Lacombe,vater,m,,maître apothicaire (Meister-Apotheker),Sieur,Caussade,,,sicher,,1664,1723,jean-lacombe-apotheker
-C1739-9.3,1739-01-19,taufe,Caussade,anne pradal,Anne,Pradal,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,
+C1739-9.3,1739-01-19,taufe,Caussade,anne pradal,Anne,Pradal,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,anne-pradal
 C1739-9.4,1739-01-19,taufe,Caussade,pierre Lacombe,Pierre,Lacombe,pate,m,,ci-devant ambulant (früherer Reisebeamter),Sieur,,,,sicher,,1654,1732,
 C1739-9.5,1739-01-19,taufe,Caussade,Antoine Lacombe,Antoine,Lacombe,pate_vertreter,m,,notaire (Notar),Sieur,,ja,,sicher,,1654,1727,antoine-lacombe
 C1739-9.6,1739-01-19,taufe,Caussade,marie d'elamolinairie,Marie,de Lamolinairie,patin,w,,,Demoiselle,,,,sicher,,1654,1732,
-C1739-9.7,1739-01-19,taufe,Caussade,petronille de besombes,Pétronille,de Besombes,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1654,1727,
+C1739-9.7,1739-01-19,taufe,Caussade,petronille de besombes,Pétronille,de Besombes,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1654,1727,petronille-de-besombes
 C1739-10.1,1739-01-19,taufe,Caussade,Raymond paris,Raymond,Paris,kind,m,,,,Caussade,,,sicher,,1739,1739,
-C1739-10.2,1739-01-19,taufe,Caussade,jean paris,Jean,Paris,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1664,1723,
-C1739-10.3,1739-01-19,taufe,Caussade,jeanne cuquel,Jeanne,Cuquel,mutter,w,,,,Caussade,,,sicher,,1689,1724,
+C1739-10.2,1739-01-19,taufe,Caussade,jean paris,Jean,Paris,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1664,1723,jean-paris
+C1739-10.3,1739-01-19,taufe,Caussade,jeanne cuquel,Jeanne,Cuquel,mutter,w,,,,Caussade,,,sicher,,1689,1724,jeanne-cuquel
 C1739-10.4,1739-01-19,taufe,Caussade,Raymond paris,Raymond,Paris,pate,m,,,,,ja,,sicher,,1654,1732,raymond-paris
 C1739-10.5,1739-01-19,taufe,Caussade,françoise monbrun,Françoise,Monbrun,patin,w,,,,,,,sicher,,1654,1732,
 C1739-10.6,1739-01-19,taufe,Caussade,françoise paris,Françoise,Paris,patin_vertreterin,w,,,,,nein,,sicher,,1654,1727,
@@ -3386,7 +3386,7 @@ C1739-26.2,1739-03-05,begraebnis,Caussade,jean rebellet,Jean,Rebellet,ehemann,m,
 C1739-26.3,1739-03-05,begraebnis,Caussade,jean rebellet,Jean,Rebellet,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-26.4,1739-03-05,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
 C1739-27.1,1739-03-06,begraebnis,Caussade,Jeanne delpech,Jeanne,Delpech,verstorben,w,60,,,Caussade,,,sicher,,1671,1687,
-C1739-27.2,1739-03-06,begraebnis,Caussade,pierre rigou,Pierre,Rigou,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1649,1725,
+C1739-27.2,1739-03-06,begraebnis,Caussade,pierre rigou,Pierre,Rigou,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1649,1725,pierre-rigou
 C1739-27.3,1739-03-06,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
 C1739-28.1,1739-03-08,taufe,Caussade,toinette cavalié,Antoinette,Cavalié,kind,w,,,,Caussade,,,sicher,,1739,1739,
 C1739-28.2,1739-03-08,taufe,Caussade,jean cavalié,Jean,Cavalié,vater,m,,serrurier (Schlosser),,Caussade,,,sicher,,1664,1723,jean-cavalie
@@ -3404,7 +3404,7 @@ C1739-30.3,1739-03-15,taufe,Caussade,Magdelaine dufour,Magdelaine,Dufour,mutter,
 C1739-30.4,1739-03-15,taufe,Caussade,jean delpech,Jean,Delpech,pate,m,,,Sieur,,,,sicher,,1654,1732,
 C1739-30.5,1739-03-15,taufe,Caussade,jean delpech,Jean,Delpech,pate_vertreter,m,,,Sieur,,ja,,sicher,,1654,1727,
 C1739-30.6,1739-03-15,taufe,Caussade,jeanne dufour,Jeanne,Dufour,patin,w,,,,,,,sicher,,1654,1732,
-C1739-30.7,1739-03-15,taufe,Caussade,Marie petronille delpech,Marie-Pétronille,Delpech,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1654,1727,
+C1739-30.7,1739-03-15,taufe,Caussade,Marie petronille delpech,Marie-Pétronille,Delpech,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1654,1727,marie-delpech-patin
 C1739-31.1,1739-03-15,taufe,Caussade,henry jacques clement,Henri-Jacques,Clément,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-31.2,1739-03-15,taufe,Caussade,jean clement,Jean,Clément,vater,m,,traiteur (Speisewirt),,Caussade,ja,,sicher,,1664,1723,
 C1739-31.3,1739-03-15,taufe,Caussade,jeanne dubaldé,Jeanne,Dubaldé,mutter,w,,,,Caussade,,,sicher,,1689,1724,
@@ -3485,13 +3485,13 @@ C1739-48.1,1739-04-11,begraebnis,Caussade,toinette fournié,Antoinette,Fournié,
 C1739-48.2,1739-04-11,begraebnis,Caussade,raymond fournié,Raymond,Fournié,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1664,1723,raymond-fournie
 C1739-48.3,1739-04-11,begraebnis,Caussade,roze dubroy,Rose,Dubroy,mutter,w,,,,Caussade,,,sicher,,1689,1724,rose-dubroy
 C1739-48.4,1739-04-11,begraebnis,Caussade,raymond fournié,Raymond,Fournié,zeuge,m,,,,,nein,,sicher,,1649,1725,
-C1739-48.5,1739-04-11,begraebnis,Caussade,jacques dubroy,Jacques,Dubroy,zeuge,m,,,,,nein,,sicher,,1649,1725,
+C1739-48.5,1739-04-11,begraebnis,Caussade,jacques dubroy,Jacques,Dubroy,zeuge,m,,,,,nein,,sicher,,1649,1725,jacques-dubroy
 C1739-49.1,1739-04-12,taufe,Caussade,Jean roques,Jean,Roques,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-49.2,1739-04-12,taufe,Caussade,Jean roques,Jean,Roques,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1664,1723,jean-roques
 C1739-49.3,1739-04-12,taufe,Caussade,jeanne granes,Jeanne,Granes,mutter,w,,,,Caussade,,,sicher,,1689,1724,jeanne-granes
 C1739-49.4,1739-04-12,taufe,Caussade,Jean roques,Jean,Roques,pate,m,,brassier (Tagelöhner),,Montalzat,nein,,sicher,,1654,1732,
 C1739-49.5,1739-04-12,taufe,Caussade,margueritte martin,Marguerite,Martin,patin,w,,,,,nein,,sicher,,1654,1732,
-C1739-50.1,1739-04-14,heirat,Caussade,jean rebellet,Jean,Rebellet,braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1669,1724,
+C1739-50.1,1739-04-14,heirat,Caussade,jean rebellet,Jean,Rebellet,braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1669,1724,jean-rebellet
 C1739-50.2,1739-04-14,heirat,Caussade,jean rebellet,Jean,Rebellet,vater_braeutigam,m,,,,Caussade,,,sicher,,1629,1707,
 C1739-50.3,1739-04-14,heirat,Caussade,paule de combe fort,Paule,de Combefort,mutter_braeutigam,w,,,,Caussade,,,sicher,,1629,1709,
 C1739-50.4,1739-04-14,heirat,Caussade,marie marcilhac,Marie,Marcilhac,braut,w,,,,Caussade,,,sicher,,1679,1726,marie-marcilhac
@@ -3502,8 +3502,8 @@ C1739-50.8,1739-04-14,heirat,Caussade,Antoine rebellet,Antoine,Rebellet,zeuge,m,
 C1739-50.9,1739-04-14,heirat,Caussade,jean maynard,Jean,Maynard,zeuge,m,,charron (Wagner),,,nein,,sicher,,1649,1725,jean-maynard
 C1739-50.10,1739-04-14,heirat,Caussade,pierre Lourmayrou,Pierre,Lourmayrou,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-51.1,1739-04-17,taufe,Caussade,Pierre Paul boudet,Pierre-Paul,Boudet,kind,m,,,,Caussade,,,sicher,,1739,1739,
-C1739-51.2,1739-04-17,taufe,Caussade,pierre boudet,Pierre,Boudet,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1664,1723,
-C1739-51.3,1739-04-17,taufe,Caussade,Anne duc,Anne,Duc,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,
+C1739-51.2,1739-04-17,taufe,Caussade,pierre boudet,Pierre,Boudet,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1664,1723,pierre-boudet
+C1739-51.3,1739-04-17,taufe,Caussade,Anne duc,Anne,Duc,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,anne-duc
 C1739-51.4,1739-04-17,taufe,Caussade,pierre delpech,Pierre,Delpech,pate,m,,,Sieur,,ja,,sicher,,1654,1732,pierre-delpech-caussade
 C1739-51.5,1739-04-17,taufe,Caussade,marianne Larieu,Marianne,Larrieu,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,marianne-larrieu
 C1739-52.1,1739-04-18,begraebnis,Caussade,Louis françois caubin,Louis-François,Caubin,verstorben,m,0.667,,,Caussade,,,sicher,,1737,1740,louis-francois-caubin-kind
@@ -3517,15 +3517,15 @@ C1739-53.3,1739-04-24,taufe,Caussade,jeanne campion,Jeanne,Campion,mutter,w,,,,C
 C1739-53.4,1739-04-24,taufe,Caussade,guillaume Solinhac,Guillaume,Soulinhac,pate,m,,sarger (Sergeweber),,,nein,,sicher,,1654,1732,
 C1739-53.5,1739-04-24,taufe,Caussade,marie campion,Marie,Campion,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-54.1,1739-04-25,begraebnis,Caussade,d'une fille,,Noyé,verstorben,w,0,,,Grieumard (Caussade),,,sicher,,1738,1740,
-C1739-54.2,1739-04-25,begraebnis,Caussade,françois noyé,François,Noyé,vater,m,,brassier (Tagelöhner),,Grieumard (Caussade),,,sicher,,1664,1723,
-C1739-54.3,1739-04-25,begraebnis,Caussade,Anne Andrieu,Anne,Andrieu,mutter,w,,,,Grieumard (Caussade),,,sicher,,1689,1724,
+C1739-54.2,1739-04-25,begraebnis,Caussade,françois noyé,François,Noyé,vater,m,,brassier (Tagelöhner),,Grieumard (Caussade),,,sicher,,1664,1723,francois-noye
+C1739-54.3,1739-04-25,begraebnis,Caussade,Anne Andrieu,Anne,Andrieu,mutter,w,,,,Grieumard (Caussade),,,sicher,,1689,1724,anne-andrieu
 C1739-54.4,1739-04-25,begraebnis,Caussade,françois noyé,François,Noyé,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-54.5,1739-04-25,begraebnis,Caussade,d'Antoine miramon,Antoine,Miramon,zeuge,m,,,,,nein,,sicher,,1649,1725,antoine-miramon
 C1739-55.1,1739-04-26,taufe,Caussade,Antoine pichou,Antoine,Pichou,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-55.2,1739-04-26,taufe,Caussade,charles pichou,Charles,Pichou,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1664,1723,charles-pichou
 C1739-55.3,1739-04-26,taufe,Caussade,marie rafi,Marie,Rafi,mutter,w,,,,Caussade,,,sicher,,1689,1724,marie-rafi
 C1739-55.4,1739-04-26,taufe,Caussade,Antoine cavalié,Antoine,Cavalié,pate,m,,serrurier (Schlosser),,,ja,,sicher,,1654,1732,
-C1739-55.5,1739-04-26,taufe,Caussade,jeanne calnettes,Jeanne,Calmettes,patin,w,,,,,nein,,sicher,,1654,1732,
+C1739-55.5,1739-04-26,taufe,Caussade,jeanne calnettes,Jeanne,Calmettes,patin,w,,,,,nein,,sicher,,1654,1732,jeanne-calmettes
 C1739-56.1,1739-05-01,taufe,Caussade,Anne Auteserre,Anne,Auteserre,kind,w,,,,Caussade,,,sicher,,1739,1739,
 C1739-56.2,1739-05-01,taufe,Caussade,françois Auteserre,François,Auteserre,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1664,1723,francois-auteserre
 C1739-56.3,1739-05-01,taufe,Caussade,Marie anne — dumas,Marie-Anne,Dumas,mutter,w,,,,Caussade,,,sicher,,1689,1724,marie-anne-dumas
@@ -3556,23 +3556,23 @@ C1739-61.1,1739-05-12,heirat,Caussade,pierre quercy,Pierre,Quercy,braeutigam,m,,
 C1739-61.2,1739-05-12,heirat,Caussade,marie d'arades,Marie,d'Arades,braut,w,,,,Montauban,,,sicher,,1679,1726,
 C1739-61.3,1739-05-12,heirat,Caussade,jean calvet,Jean,Calvet,zeuge,m,,brassier (Tagelöhner),,,nein,,sicher,,1649,1725,
 C1739-61.4,1739-05-12,heirat,Caussade,jacques roumegous,Jacques,Roumégous,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,jacques-roumegous
-C1739-61.5,1739-05-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,
+C1739-61.5,1739-05-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,jean-delon-schuhmacher
 C1739-61.6,1739-05-12,heirat,Caussade,jean massip,Jean,Massip,zeuge,m,,voiturier (Fuhrmann),,,nein,,sicher,,1649,1725,
-C1739-62.1,1739-05-12,heirat,Caussade,jean vigourdan,Jean,Vigourdan,braeutigam,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1669,1724,
+C1739-62.1,1739-05-12,heirat,Caussade,jean vigourdan,Jean,Vigourdan,braeutigam,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1669,1724,jean-vigourdan
 C1739-62.2,1739-05-12,heirat,Caussade,pierre vigourdan,Pierre,Vigourdan,vater_braeutigam,m,,voiturier (Fuhrmann),,Caussade,,nein,sicher,,1609,1707,pierre-vigourdan
 C1739-62.3,1739-05-12,heirat,Caussade,margueritte moisset,Marguerite,Moisset,mutter_braeutigam,w,,,,Caussade,,,sicher,,1629,1709,marguerite-moisset
-C1739-62.4,1739-05-12,heirat,Caussade,margueritte seinchet,Marguerite,Seinchet,braut,w,,,,Cazals,,,sicher,,1679,1726,
+C1739-62.4,1739-05-12,heirat,Caussade,margueritte seinchet,Marguerite,Seinchet,braut,w,,,,Cazals,,,sicher,,1679,1726,marguerite-seinchet
 C1739-62.5,1739-05-12,heirat,Caussade,jean seinchet,Jean,Seinchet,vater_braut,m,,forgeron (Schmied),,Cazals,,,sicher,,1629,1707,
 C1739-62.6,1739-05-12,heirat,Caussade,jeanne gautié,Jeanne,Gautié,mutter_braut,w,,,,Cazals,,,sicher,,1629,1709,
 C1739-62.7,1739-05-12,heirat,Caussade,jean seinchet,Jean,Seinchet,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-62.8,1739-05-12,heirat,Caussade,jacques roumegous,Jacques,Roumégous,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,jacques-roumegous
-C1739-62.9,1739-05-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,
+C1739-62.9,1739-05-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,jean-delon-schuhmacher
 C1739-62.10,1739-05-12,heirat,Caussade,pierre massip,Pierre,Massip,zeuge,m,,voiturier (Fuhrmann),,,nein,,sicher,,1649,1725,
 C1739-63.1,1739-05-12,taufe,Caussade,pierre Maffré bouys,Pierre-Maffré,Bouys,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-63.2,1739-05-12,taufe,Caussade,pierre bouys,Pierre,Bouys,vater,m,,peigneur de laine (Wollkämmer),,Caussade,,,sicher,,1664,1723,pierre-bouys
 C1739-63.3,1739-05-12,taufe,Caussade,marie bessede,Marie,Bessede,mutter,w,,,,Caussade,,,sicher,,1689,1724,marie-bessede
 C1739-63.4,1739-05-12,taufe,Caussade,Maffre delpech,Maffre,Delpech,pate,m,,,Sieur,,ja,,sicher,,1654,1732,
-C1739-63.5,1739-05-12,taufe,Caussade,Marthe gerlié,Marthe,Gerlié,patin,w,,,,,ja,,sicher,,1654,1732,
+C1739-63.5,1739-05-12,taufe,Caussade,Marthe gerlié,Marthe,Gerlié,patin,w,,,,,ja,,sicher,,1654,1732,marthe-gerlie
 C1739-64.1,1739-05-17,taufe,Caussade,jean bernard sol,Jean-Bernard,Sol,kind,m,,,,Bouys (Caussade),,,sicher,,1739,1739,
 C1739-64.2,1739-05-17,taufe,Caussade,jean sol,Jean,Sol,vater,m,,laboureur (Bauer mit eigenem Gespann),,Bouys (Caussade),,,sicher,,1664,1723,jean-sol
 C1739-64.3,1739-05-17,taufe,Caussade,Margueritte souillé,Marguerite,Souillé,mutter,w,,,,Bouys (Caussade),,,sicher,,1689,1724,marguerite-souille
@@ -3629,7 +3629,7 @@ C1739-75.1,1739-05-30,taufe,Caussade,Marie Lacombe,Marie,Lacombe,kind,w,,,,Causs
 C1739-75.2,1739-05-30,taufe,Caussade,Antoine Lacombe,Antoine,Lacombe,vater,m,,notaire (Notar),Maître,Caussade,,,sicher,,1664,1723,antoine-lacombe
 C1739-75.3,1739-05-30,taufe,Caussade,Marthe Lafon,Marthe,Lafon,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,marthe-lafon
 C1739-75.4,1739-05-30,taufe,Caussade,jean Lacombe,Jean,Lacombe,pate,m,,maître apothicaire (Meister-Apotheker),Sieur,,ja,,sicher,,1654,1732,jean-lacombe-apotheker
-C1739-75.5,1739-05-30,taufe,Caussade,Marieanne Moret,Marie-Anne,Moret,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,
+C1739-75.5,1739-05-30,taufe,Caussade,Marieanne Moret,Marie-Anne,Moret,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,marie-anne-de-moret
 C1739-76.1,1739-06-04,begraebnis,Caussade,d'un garçon,,Molès,verstorben,m,0,,,Les Granges (Caussade),,,sicher,,1738,1740,
 C1739-76.2,1739-06-04,begraebnis,Caussade,pierre Moles,Pierre,Molès,vater,m,,,,Les Granges (Caussade),,,sicher,,1664,1723,
 C1739-76.3,1739-06-04,begraebnis,Caussade,toinette benech,Antoinette,Benech,mutter,w,,,,Les Granges (Caussade),,,sicher,,1689,1724,
@@ -3647,11 +3647,11 @@ C1739-78.3,1739-06-08,taufe,Caussade,Jeanne cabos,Jeanne,Cabos,mutter,w,,,Demois
 C1739-78.4,1739-06-08,taufe,Caussade,jean Lavergnhe,Jean,Lavernhe,pate,m,,chapelier (Hutmacher),,,ja,,sicher,,1654,1732,jean-lavernhe-hutmacher
 C1739-78.5,1739-06-08,taufe,Caussade,jeanne capsal,Jeanne,Capsal,patin,w,,,,,nein,,sicher,,1654,1732,jeanne-capsal
 C1739-79.1,1739-06-09,heirat,Caussade,françois Andrieu,François,Andrieu,braeutigam,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1669,1724,francois-andrieu
-C1739-79.2,1739-06-09,heirat,Caussade,jean Andrieu,Jean,Andrieu,vater_braeutigam,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1629,1707,
+C1739-79.2,1739-06-09,heirat,Caussade,jean Andrieu,Jean,Andrieu,vater_braeutigam,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1629,1707,jean-andrieu-grossvater
 C1739-79.3,1739-06-09,heirat,Caussade,d'Elizabeth gardes,Elisabeth,Gardes,mutter_braeutigam,w,,,,Caussade,,,sicher,,1629,1709,
-C1739-79.4,1739-06-09,heirat,Caussade,margueritte martin,Marguerite,Martin,braut,w,,,,Caussade,,,sicher,,1679,1726,
+C1739-79.4,1739-06-09,heirat,Caussade,margueritte martin,Marguerite,Martin,braut,w,,,,Caussade,,,sicher,,1679,1726,marguerite-martin
 C1739-79.5,1739-06-09,heirat,Caussade,d'Antoine martin,Antoine,Martin,vater_braut,m,,meunier (Müller),,Caussade,,,sicher,,1629,1707,
-C1739-79.6,1739-06-09,heirat,Caussade,margueritte — selavessat,Marguerite,Selavessat,mutter_braut,w,,,,Caussade,,,unsicher,,1629,1709,
+C1739-79.6,1739-06-09,heirat,Caussade,margueritte — selavessat,Marguerite,Selavessat,mutter_braut,w,,,,Caussade,,,unsicher,,1629,1709,marguerite-selabissat
 C1739-79.7,1739-06-09,heirat,Caussade,jean Andrieu,Jean,Andrieu,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-79.8,1739-06-09,heirat,Caussade,jean Andrieu,Jean,Andrieu,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-79.9,1739-06-09,heirat,Caussade,bernard martin,Bernard,Martin,zeuge,m,,meunier (Müller),,,nein,,sicher,,1649,1725,bernard-martin
@@ -3671,10 +3671,10 @@ C1739-81.2,1739-06-10,begraebnis,Caussade,Abel guy,Abel,Guy,vater,m,,bourgeois (
 C1739-81.3,1739-06-10,begraebnis,Caussade,margueritte bernadou,Marguerite,Bernadou,mutter,w,,,Demoiselle,Caussade,,nein,sicher,,1609,1724,
 C1739-81.4,1739-06-10,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-delteil
 C1739-81.5,1739-06-10,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
-C1739-82.1,1739-06-11,heirat,Caussade,arnaud richard,Arnaud,Richard,braeutigam,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1669,1724,
+C1739-82.1,1739-06-11,heirat,Caussade,arnaud richard,Arnaud,Richard,braeutigam,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1669,1724,arnaud-richard
 C1739-82.2,1739-06-11,heirat,Caussade,hugues richard,Hugues,Richard,vater_braeutigam,m,,,,Caussade,,nein,sicher,,1609,1707,
 C1739-82.3,1739-06-11,heirat,Caussade,Louise gardes,Louise,Gardes,mutter_braeutigam,w,,,,Caussade,,,sicher,,1629,1709,
-C1739-82.4,1739-06-11,heirat,Caussade,marie delpech,Marie,Delpech,braut,w,,,,Monteils,,,sicher,,1679,1726,
+C1739-82.4,1739-06-11,heirat,Caussade,marie delpech,Marie,Delpech,braut,w,,,,Monteils,,,sicher,,1679,1726,marie-delpech
 C1739-82.5,1739-06-11,heirat,Caussade,pierre delpech,Pierre,Delpech,vater_braut,m,,,,Monteils,,,sicher,,1629,1707,
 C1739-82.6,1739-06-11,heirat,Caussade,françoise gasquet,Françoise,Gasquet,mutter_braut,w,,,,Monteils,,nein,sicher,,1609,1709,
 C1739-82.7,1739-06-11,heirat,Caussade,Antoine Lacombe,Antoine,Lacombe,zeuge,m,,notaire royal (königlicher Notar),Maître,,ja,,sicher,,1649,1725,antoine-lacombe
@@ -3694,7 +3694,7 @@ C1739-85.1,1739-06-24,taufe,Caussade,jean Loüis poujade,Jean-Louis,Poujade,kind
 C1739-85.2,1739-06-24,taufe,Caussade,Etiene poujade,Etienne,Poujade,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1664,1723,
 C1739-85.3,1739-06-24,taufe,Caussade,jeanne paris,Jeanne,Paris,mutter,w,,,,Caussade,,,sicher,,1689,1724,
 C1739-85.4,1739-06-24,taufe,Caussade,Loüis poujade,Louis,Poujade,pate,m,,,Sieur,,,,sicher,,1654,1732,
-C1739-85.5,1739-06-24,taufe,Caussade,Loüis besse,Louis,Besse,pate_vertreter,m,,,,,ja,,sicher,,1654,1727,
+C1739-85.5,1739-06-24,taufe,Caussade,Loüis besse,Louis,Besse,pate_vertreter,m,,,,,ja,,sicher,,1654,1727,louis-besse
 C1739-85.6,1739-06-24,taufe,Caussade,françoise paris,Françoise,Paris,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-86.1,1739-06-24,taufe,Caussade,jean periés,Jean,Périé,kind,m,,,,Caussade,,,sicher,,1739,1739,jean-perie-kind
 C1739-86.2,1739-06-24,taufe,Caussade,hugues periés,Hugues,Périé,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1664,1723,hugues-perie
@@ -3714,7 +3714,7 @@ C1739-87.10,1739-06-25,heirat,Caussade,autre jean gleye,Jean,Gleye,zeuge,m,,,,,n
 C1739-88.1,1739-06-26,taufe,Caussade,Marie roumegous,Marie,Roumégous,kind,w,,,,Caussade,,,sicher,,1739,1739,marie-roumegous-kind
 C1739-88.2,1739-06-26,taufe,Caussade,jacques roumegous,Jacques,Roumégous,vater,m,,maître cordonnier (Schuhmachermeister),,Caussade,,,sicher,,1664,1723,jacques-roumegous
 C1739-88.3,1739-06-26,taufe,Caussade,marie sicard,Marie,Sicard,mutter,w,,,,Caussade,,,sicher,,1689,1724,marie-sicard
-C1739-88.4,1739-06-26,taufe,Caussade,jean delon,Jean,Delon,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1654,1732,
+C1739-88.4,1739-06-26,taufe,Caussade,jean delon,Jean,Delon,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1654,1732,jean-delon-schuhmacher
 C1739-88.5,1739-06-26,taufe,Caussade,Marie roumegous,Marie,Roumégous,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-88.6,1739-06-26,taufe,Caussade,catherine sarrobert,Catherine,Sarrobert,hebamme,w,,sage-femme (Hebamme),,,,,sicher,,1649,1725,catherine-sarroubert
 C1739-89.1,1739-06-27,begraebnis,Caussade,elle,Marie,Roumégous,verstorben,w,0.003,,,Caussade,,,sicher,,1737,1740,marie-roumegous-kind
@@ -3731,8 +3731,8 @@ C1739-91.3,1739-06-30,begraebnis,Caussade,jeanne pecontal,Jeanne,Picontal,mutter
 C1739-91.4,1739-06-30,begraebnis,Caussade,guillaume Lacombe,Guillaume,Lacombe,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-91.5,1739-06-30,begraebnis,Caussade,jean pierre bosc,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
 C1739-92.1,1739-06-30,begraebnis,Caussade,pierre ruans,Pierre,Ruans,verstorben,m,1.75,,,Caussade,,,sicher,,1736,1739,
-C1739-92.2,1739-06-30,begraebnis,Caussade,pierre ruans,Pierre,Ruans,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1664,1723,
-C1739-92.3,1739-06-30,begraebnis,Caussade,jeanne bedé,Jeanne,Bedé,mutter,w,,,,Caussade,,,sicher,,1689,1724,
+C1739-92.2,1739-06-30,begraebnis,Caussade,pierre ruans,Pierre,Ruans,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1664,1723,pierre-ruans
+C1739-92.3,1739-06-30,begraebnis,Caussade,jeanne bedé,Jeanne,Bedé,mutter,w,,,,Caussade,,,sicher,,1689,1724,jeanne-bede-2
 C1739-92.4,1739-06-30,begraebnis,Caussade,pierre ruans,Pierre,Ruans,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-92.5,1739-06-30,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-delteil
 C1739-93.1,1739-07-03,taufe,Caussade,Marthe delmas,Marthe,Delmas,kind,w,,,,Caussade,,,sicher,,1739,1739,
@@ -3741,10 +3741,10 @@ C1739-93.3,1739-07-03,taufe,Caussade,marie cordes,Marie,Cordes,mutter,w,,,,Causs
 C1739-93.4,1739-07-03,taufe,Caussade,jean isaac blezi,Jean-Isaac,Blezi,pate,m,,étudiant en théologie (Student der Theologie),Sieur,,,,sicher,,1654,1732,
 C1739-93.5,1739-07-03,taufe,Caussade,jean françois pecholier,Jean-François,Pecholier,pate_vertreter,m,,,Sieur,,ja,,sicher,,1654,1727,jean-francois-pecholier
 C1739-93.6,1739-07-03,taufe,Caussade,Marthe calvet,Marthe,Calvet,patin,w,,,,,ja,,sicher,,1654,1732,
-C1739-94.1,1739-07-05,taufe,Caussade,pierre bedé,Pierre,Bedé,kind,m,,,,Caussade,,,sicher,,1739,1739,
+C1739-94.1,1739-07-05,taufe,Caussade,pierre bedé,Pierre,Bedé,kind,m,,,,Caussade,,,sicher,,1739,1739,pierre-bede-kind
 C1739-94.2,1739-07-05,taufe,Caussade,jean bedé,Jean,Bedé,vater,m,,meunier (Müller),,Caussade,,,sicher,,1664,1723,jean-bede
 C1739-94.3,1739-07-05,taufe,Caussade,françoise cas,Françoise,Cas,mutter,w,,,,Caussade,,,sicher,,1689,1724,francoise-cas
-C1739-94.4,1739-07-05,taufe,Caussade,pierre cas,Pierre,Cas,pate,m,,tisserand (Weber),,,nein,,sicher,,1654,1732,
+C1739-94.4,1739-07-05,taufe,Caussade,pierre cas,Pierre,Cas,pate,m,,tisserand (Weber),,,nein,,sicher,,1654,1732,pierre-cas-weber
 C1739-94.5,1739-07-05,taufe,Caussade,margueritte raynal,Marguerite,Reynal,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-95.1,1739-07-09,begraebnis,Caussade,Antoine cagnach,Antoine,Cagnac,verstorben,m,3.167,,,Grieumard (Caussade),,,sicher,,1734,1737,
 C1739-95.2,1739-07-09,begraebnis,Caussade,feu Antoine cagnach,Antoine,Cagnac,vater,m,,laboureur (Bauer mit eigenem Gespann),,Grieumard (Caussade),,nein,sicher,,1609,1723,antoine-cagnac
@@ -3777,7 +3777,7 @@ C1739-100.3,1739-07-19,taufe,Caussade,marie prevot,Marie,Prevot,mutter,w,,,,Caus
 C1739-100.4,1739-07-19,taufe,Caussade,jean delrieu,Jean,Delrieu,pate,m,,tanneur (Gerber),,,nein,,sicher,,1654,1732,
 C1739-100.5,1739-07-19,taufe,Caussade,toinette prevot,Antoinette,Prevot,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-101.1,1739-07-19,heirat,Caussade,Antoine gouses,Antoine,Gouzes,braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1669,1724,antoine-gouzes
-C1739-101.2,1739-07-19,heirat,Caussade,pierre gouses,Pierre,Gouzes,vater_braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1629,1707,
+C1739-101.2,1739-07-19,heirat,Caussade,pierre gouses,Pierre,Gouzes,vater_braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1629,1707,pierre-gouzes-weber
 C1739-101.3,1739-07-19,heirat,Caussade,Marthe Liausu,Marthe,Liausu,mutter_braeutigam,w,,,,Caussade,,nein,sicher,,1609,1709,
 C1739-101.4,1739-07-19,heirat,Caussade,guillaumette roujol,Guillaumette,Roujol,braut,w,,,,Caussade,,,sicher,,1679,1726,guillaumette-roujol
 C1739-101.5,1739-07-19,heirat,Caussade,André roujol,André,Roujol,vater_braut,m,,,,Caussade,,nein,sicher,,1609,1707,
@@ -3848,7 +3848,7 @@ C1739-110.5,1739-07-26,taufe,Caussade,jeanne pouselgues,Jeanne,Pouselgues,patin,
 C1739-111.1,1739-07-27,taufe,Caussade,jean pierre salvi,Jean-Pierre,Salvi,kind,m,,,,Caussade,,,sicher,,1739,1739,
 C1739-111.2,1739-07-27,taufe,Caussade,jean salvi,Jean,Salvi,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1664,1723,jean-salvi
 C1739-111.3,1739-07-27,taufe,Caussade,Marthe viguié,Marthe,Viguier,mutter,w,,,,Caussade,,,sicher,,1689,1724,marthe-viguier
-C1739-111.4,1739-07-27,taufe,Caussade,jean pierre rival,Jean-Pierre,Rival,pate,m,,,,,ja,,sicher,,1654,1732,
+C1739-111.4,1739-07-27,taufe,Caussade,jean pierre rival,Jean-Pierre,Rival,pate,m,,,,,ja,,sicher,,1654,1732,jean-pierre-rival-schuhmacher
 C1739-111.5,1739-07-27,taufe,Caussade,jeanne gerlié,Jeanne,Gerlié,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-112.1,1739-07-27,begraebnis,Caussade,jean pierre vidalet,Jean-Pierre,Vidalet,verstorben,m,0.038,,,Benech (Caussade),,,sicher,,1737,1740,jean-pierre-vidalet-kind
 C1739-112.2,1739-07-27,begraebnis,Caussade,jean vidalet,Jean,Vidalet,vater,m,,laboureur (Bauer mit eigenem Gespann),,Benech (Caussade),,,sicher,,1664,1723,jean-vidalet
@@ -3873,7 +3873,7 @@ C1739-115.5,1739-07-30,begraebnis,Caussade,jean pierre bosc,Jean-Pierre,Bosq,zeu
 C1739-116.1,1739-07-31,taufe,Caussade,Marie Margueritte gerlié,Marie-Marguerite,Gerlié,kind,w,,,,Caussade,,,sicher,,1739,1739,
 C1739-116.2,1739-07-31,taufe,Caussade,Arnaud gerlié,Arnaud,Gerlié,vater,m,,marchand facturier (Tuchunternehmer),Sieur,Caussade,,,sicher,,1664,1723,arnaud-gerlie-2
 C1739-116.3,1739-07-31,taufe,Caussade,jeanne d'Archetes,Jeanne,Archetes,mutter,w,,,,Caussade,,,sicher,,1689,1724,jeanne-archetes
-C1739-116.4,1739-07-31,taufe,Caussade,baptiste gerlié,Baptiste,Gerlié,pate,m,,,,,ja,,sicher,,1654,1732,
+C1739-116.4,1739-07-31,taufe,Caussade,baptiste gerlié,Baptiste,Gerlié,pate,m,,,,,ja,,sicher,,1654,1732,baptiste-gerlie
 C1739-116.5,1739-07-31,taufe,Caussade,Margueritte gerlié,Marguerite,Gerlié,patin,w,,,,,nein,,sicher,,1654,1732,
 C1739-117.1,1739-08-02,begraebnis,Caussade,Marie Mourgués,Marie,Mourgués,verstorben,w,0.583,,,Caussade,,,sicher,,1737,1740,marie-mourgues-kind
 C1739-117.2,1739-08-02,begraebnis,Caussade,barthelemi Mourgués,Barthélemy,Mourgués,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1664,1723,barthelemy-mourgues
@@ -3944,7 +3944,7 @@ C1739-129.6,1739-08-12,heirat,Caussade,lucie second,Lucie,Segond,mutter_braut,w,
 C1739-129.7,1739-08-12,heirat,Caussade,jean Eché,Jean,Eché,zeuge,m,,charpentier (Zimmermann),,,nein,,sicher,,1649,1725,
 C1739-129.8,1739-08-12,heirat,Caussade,pierre Eché,Pierre,Eché,zeuge,m,,charpentier (Zimmermann),,,nein,,sicher,,1649,1725,
 C1739-129.9,1739-08-12,heirat,Caussade,guillaume couronne,Guillaume,Couronne,zeuge,m,,peigneur de laine (Wollkämmer),,,nein,,sicher,,1649,1725,
-C1739-129.10,1739-08-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,
+C1739-129.10,1739-08-12,heirat,Caussade,jean delon,Jean,Delon,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1649,1725,jean-delon-schuhmacher
 C1739-130.1,1739-08-12,taufe,Caussade,jeanne Rigal,Jeanne,Rigal,kind,w,,,,Caussade,,,sicher,,1739,1739,jeanne-rigal-kind
 C1739-130.2,1739-08-12,taufe,Caussade,jean rigal,Jean,Rigal,vater,m,,,Sieur,Caussade,,,sicher,,1664,1723,jean-rigal
 C1739-130.3,1739-08-12,taufe,Caussade,marie teulieres,Marie,Teulières,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,marie-teulieres
@@ -4026,8 +4026,8 @@ C1739-145.3,1739-09-10,begraebnis,Caussade,Marie Magnard,Marie,Maynard,mutter,w,
 C1739-145.4,1739-09-10,begraebnis,Caussade,jean Lacoste,Jean,Lacoste,zeuge,m,,,,,nein,,sicher,,1649,1725,
 C1739-145.5,1739-09-10,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-delteil
 C1739-146.1,1739-09-21,taufe,Caussade,françoise daunac,Françoise,Daunac,kind,w,,,,Caussade,,,sicher,,1739,1739,
-C1739-146.2,1739-09-21,taufe,Caussade,Raymond daunac,Raymond,Daunac,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1664,1723,
-C1739-146.3,1739-09-21,taufe,Caussade,catherine Lacombe,Catherine,Lacombe,mutter,w,,,,Caussade,,,sicher,,1689,1724,
+C1739-146.2,1739-09-21,taufe,Caussade,Raymond daunac,Raymond,Daunac,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1664,1723,raymond-daunac
+C1739-146.3,1739-09-21,taufe,Caussade,catherine Lacombe,Catherine,Lacombe,mutter,w,,,,Caussade,,,sicher,,1689,1724,catherine-lacombe
 C1739-146.4,1739-09-21,taufe,Caussade,gabriel cayssac,Gabriel,Cayssac,pate,m,,cordonnier (Schuhmacher),,,,,sicher,,1654,1732,
 C1739-146.5,1739-09-21,taufe,Caussade,françoise Miquel,Françoise,Miquel,patin,w,,,,,,,sicher,,1654,1732,
 C1739-147.1,1739-09-21,taufe,Caussade,Marie jeanne Linon,Marie-Jeanne,Linon,kind,w,,,,Caussade,,,sicher,,1739,1739,
@@ -4065,7 +4065,7 @@ C1739-152.2,1739-10-01,taufe,Caussade,jean theron,Jean,Théron,vater,m,,marchand
 C1739-152.3,1739-10-01,taufe,Caussade,jeanne frayssé,Jeanne,Frayssé,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,jeanne-fraysse
 C1739-152.4,1739-10-01,taufe,Caussade,noble daniel de frayssé,Daniel,de Frayssé,pate,m,,"commandant d'un bataillon de milice du Quercy, chevalier de Saint-Louis (Kommandant eines Milizbataillons des Quercy, Ritter des Ordens vom heiligen Ludwig)",Adel,,ja,,sicher,,1654,1732,
 C1739-152.5,1739-10-01,taufe,Caussade,magdelaine dagnés,Madeleine,Dagnès,patin,w,,,Demoiselle,,,,sicher,,1654,1732,
-C1739-152.6,1739-10-01,taufe,Caussade,rose de duprai,Rose,de Dupré,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,Duprai Dupres,1654,1727,
+C1739-152.6,1739-10-01,taufe,Caussade,rose de duprai,Rose,de Dupré,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,Duprai Dupres,1654,1727,rose-de-dupre
 C1739-153.1,1739-10-06,taufe,Caussade,Marie Anne fonlongue,Marie-Anne,Fonlongue,kind,w,,,,Caussade,,,sicher,,1739,1739,
 C1739-153.2,1739-10-06,taufe,Caussade,pierre fonlongue,Pierre,Fonlongue,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1664,1723,pierre-fonlongue
 C1739-153.3,1739-10-06,taufe,Caussade,jeanne cournut,Jeanne,Cournut,mutter,w,,,,Caussade,,,sicher,,1689,1724,jeanne-cournut
@@ -4107,7 +4107,7 @@ C1739-160.1,1739-10-18,taufe,Caussade,Marie Anne Rigou,Marie-Anne,Rigou,kind,w,,
 C1739-160.2,1739-10-18,taufe,Caussade,pierre rigou,Pierre,Rigou,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1664,1723,pierre-rigou
 C1739-160.3,1739-10-18,taufe,Caussade,catherine delpech,Catherine,Delpech,mutter,w,,,,Caussade,,,sicher,,1689,1724,catherine-delpech
 C1739-160.4,1739-10-18,taufe,Caussade,noble Mathurin de st vincent de la bastide d'antegeat,Mathurin,de Saint-Vincent de la Bastide d'Antejac,pate,m,,lieutenant au régiment du Dauphin (Leutnant im Regiment des Dauphins),Adel,,ja,,sicher,,1654,1732,
-C1739-160.5,1739-10-18,taufe,Caussade,Marie Anne de Moret,Marie-Anne,de Moret,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,
+C1739-160.5,1739-10-18,taufe,Caussade,Marie Anne de Moret,Marie-Anne,de Moret,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,marie-anne-de-moret
 C1739-161.1,1739-10-18,begraebnis,Caussade,Marie jeanne nauville,Marie-Jeanne,Nauville,verstorben,w,1.75,,,Caussade,,,sicher,,1736,1739,
 C1739-161.2,1739-10-18,begraebnis,Caussade,jean nauville,Jean,Nauville,vater,m,,faiseur de sabots (Holzschuhmacher),,Caussade,,,sicher,,1664,1723,
 C1739-161.3,1739-10-18,begraebnis,Caussade,jeanne loubieres,Jeanne,Loubières,mutter,w,,,,Caussade,,,sicher,,1689,1724,
@@ -4132,11 +4132,11 @@ C1739-164.5,1739-10-20,begraebnis,Caussade,joseph berbié,Joseph,Berbié,zeuge,m
 C1739-165.1,1739-10-22,heirat,Caussade,jean Laserre,Jean,Laserre,braeutigam,m,,boulanger (Bäcker),,Caussade,,,sicher,,1669,1724,jean-laserre-junior
 C1739-165.2,1739-10-22,heirat,Caussade,jean Laserre,Jean,Laserre,vater_braeutigam,m,,boulanger (Bäcker),,Caussade,,,sicher,,1629,1707,jean-lasserre
 C1739-165.3,1739-10-22,heirat,Caussade,margueritte berbié,Marguerite,Berbié,mutter_braeutigam,w,,,,Caussade,,,sicher,,1629,1709,marguerite-berbie
-C1739-165.4,1739-10-22,heirat,Caussade,Marie bories,Marie,Bories,braut,w,,,,Caussade,,,sicher,,1679,1726,
+C1739-165.4,1739-10-22,heirat,Caussade,Marie bories,Marie,Bories,braut,w,,,,Caussade,,,sicher,,1679,1726,marie-bories
 C1739-165.5,1739-10-22,heirat,Caussade,pierre bories,Pierre,Bories,vater_braut,m,,peigneur de laine (Wollkämmer),,Caussade,,,sicher,,1629,1707,
 C1739-165.6,1739-10-22,heirat,Caussade,fuë Marthe cros,Marthe,Cros,mutter_braut,w,,,,Caussade,,nein,sicher,,1609,1709,
 C1739-165.7,1739-10-22,heirat,Caussade,jean Laserre,Jean,Laserre,zeuge,m,,,,,nein,,sicher,,1649,1725,
-C1739-165.8,1739-10-22,heirat,Caussade,joseph Laserre,Joseph,Laserre,zeuge,m,,,,,ja,,sicher,,1649,1725,
+C1739-165.8,1739-10-22,heirat,Caussade,joseph Laserre,Joseph,Laserre,zeuge,m,,,,,ja,,sicher,,1649,1725,joseph-lasserre-baecker
 C1739-165.9,1739-10-22,heirat,Caussade,pierre bories,Pierre,Bories,zeuge,m,,,,,ja,,sicher,,1649,1725,
 C1739-165.10,1739-10-22,heirat,Caussade,Antoine fonssagrive,Antoine,Fonsagrive,zeuge,m,,,Sieur,,ja,,sicher,,1649,1725,antoine-fonsagrive
 C1739-166.1,1739-10-23,begraebnis,Caussade,pierre cros,Pierre,Cros,verstorben,m,75,cordonnier (Schuhmacher),,Caussade,,,sicher,,1655,1673,
@@ -4147,10 +4147,10 @@ C1739-167.2,1739-10-26,begraebnis,Caussade,jean pierre veyrés,Jean-Pierre,Veyr�
 C1739-167.3,1739-10-26,begraebnis,Caussade,fue Elizabet — Archetes,Elisabeth,Archetes,mutter,w,,,,Laval (Castanède),,nein,sicher,,1609,1724,
 C1739-167.4,1739-10-26,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-delteil
 C1739-167.5,1739-10-26,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
-C1739-168.1,1739-10-27,heirat,Caussade,pierre crays,Pierre,Crays,braeutigam,m,,brassier (Tagelöhner),,La Grave (Monteils),,,sicher,,1669,1724,
+C1739-168.1,1739-10-27,heirat,Caussade,pierre crays,Pierre,Crays,braeutigam,m,,brassier (Tagelöhner),,La Grave (Monteils),,,sicher,,1669,1724,pierre-crays
 C1739-168.2,1739-10-27,heirat,Caussade,guillaume crays,Guillaume,Crays,vater_braeutigam,m,,,,La Grave (Monteils),,,sicher,,1629,1707,
 C1739-168.3,1739-10-27,heirat,Caussade,marie Aldouard,Marie,Aldouard,mutter_braeutigam,w,,,,La Grave (Monteils),,,sicher,,1629,1709,
-C1739-168.4,1739-10-27,heirat,Caussade,jeanne vidal,Jeanne,Vidal,braut,w,,,,Caussade,,,sicher,,1679,1726,
+C1739-168.4,1739-10-27,heirat,Caussade,jeanne vidal,Jeanne,Vidal,braut,w,,,,Caussade,,,sicher,,1679,1726,jeanne-vidal
 C1739-168.5,1739-10-27,heirat,Caussade,bernard vidal,Bernard,Vidal,vater_braut,m,,brassier (Tagelöhner),,Rieutord (Septfonds),,nein,sicher,,1609,1707,
 C1739-168.6,1739-10-27,heirat,Caussade,toinette bedé,Antoinette,Bedé,mutter_braut,w,,,,Rieutord (Septfonds),,,sicher,,1629,1709,
 C1739-168.7,1739-10-27,heirat,Caussade,Antoine — fonssagrive,Antoine,Fonsagrive,zeuge,m,,,Sieur,,ja,,sicher,,1649,1725,antoine-fonsagrive
@@ -4172,7 +4172,7 @@ C1739-171.1,1739-11-01,taufe,Caussade,Jeanne Roujol,Jeanne,Roujol,kind,w,,,,Caus
 C1739-171.2,1739-11-01,taufe,Caussade,jean Roujol,Jean,Roujol,vater,m,,hôte (Gastwirt),,Caussade,,,sicher,,1664,1723,jean-roujol
 C1739-171.3,1739-11-01,taufe,Caussade,Marthe cros,Marthe,Cros,mutter,w,,,,Caussade,,,sicher,,1689,1724,marthe-cros
 C1739-171.4,1739-11-01,taufe,Caussade,jacques Massieyie,Jacques,Massieye,pate,m,,marchand (Kaufmann),,,ja,,sicher,,1654,1732,jacques-massieye
-C1739-171.5,1739-11-01,taufe,Caussade,jeanne calmette,Jeanne,Calmettes,patin,w,,,,,nein,,sicher,,1654,1732,
+C1739-171.5,1739-11-01,taufe,Caussade,jeanne calmette,Jeanne,Calmettes,patin,w,,,,,nein,,sicher,,1654,1732,jeanne-calmettes
 C1739-172.1,1739-11-03,begraebnis,Caussade,d'un garçon,,Roques,verstorben,m,0.003,,,Caussade,,,sicher,,1737,1740,
 C1739-172.2,1739-11-03,begraebnis,Caussade,jean Roques,Jean,Roques,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1664,1723,jean-roques-3
 C1739-172.3,1739-11-03,begraebnis,Caussade,toinette Molinié,Antoinette,Molinié,mutter,w,,,,Caussade,,,sicher,,1689,1724,antoinette-molinie
@@ -4184,8 +4184,8 @@ C1739-173.3,1739-11-05,taufe,Caussade,Marie sol,Marie,Sol,mutter,w,,,Demoiselle,
 C1739-173.4,1739-11-05,taufe,Caussade,pierre grieumard,Pierre,Grieumard,pate,m,,menuisier (Tischler),,,ja,,sicher,,1654,1732,pierre-grieumard
 C1739-173.5,1739-11-05,taufe,Caussade,heleine payon de rigal,Hélène,Payon,patin,w,,,Demoiselle,,ja,,sicher,,1654,1732,
 C1739-174.1,1739-11-13,begraebnis,Caussade,Margueritte soulié,Marguerite,Soulié,verstorben,w,1.417,,,Caussade,,,sicher,,1736,1739,
-C1739-174.2,1739-11-13,begraebnis,Caussade,d'Antoine soulié,Antoine,Soulié,vater,m,,sarger (Sergeweber),,Caussade,,,sicher,,1664,1723,
-C1739-174.3,1739-11-13,begraebnis,Caussade,guillaumette pradal,Guillaumette,Pradal,mutter,w,,,,Caussade,,,sicher,,1689,1724,
+C1739-174.2,1739-11-13,begraebnis,Caussade,d'Antoine soulié,Antoine,Soulié,vater,m,,sarger (Sergeweber),,Caussade,,,sicher,,1664,1723,antoine-soulie
+C1739-174.3,1739-11-13,begraebnis,Caussade,guillaumette pradal,Guillaumette,Pradal,mutter,w,,,,Caussade,,,sicher,,1689,1724,guillaumette-pradal
 C1739-174.4,1739-11-13,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1649,1725,jacques-delteil
 C1739-174.5,1739-11-13,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
 C1739-175.1,1739-11-15,taufe,Caussade,Bernarde françoise Miquel,Bernarde-Françoise,Miquel,kind,w,,,,Caussade,,,sicher,,1739,1739,
@@ -4197,8 +4197,8 @@ C1739-175.6,1739-11-15,taufe,Caussade,françoise ratié,Françoise,Ratié,patin_
 C1739-176.1,1739-11-16,taufe,Caussade,Jeanne thuet,Jeanne,Thuet,kind,w,,,,Caussade,,,sicher,,1739,1739,jeanne-thuet-1739
 C1739-176.2,1739-11-16,taufe,Caussade,jacques thuet,Jacques,Thuet,vater,m,,maître perruquier (Perückenmachermeister),Sieur,Caussade,,,sicher,,1664,1723,jacques-thuet-perueckenmacher
 C1739-176.3,1739-11-16,taufe,Caussade,demoiselle palmié,,Palmié,mutter,w,,,Demoiselle,Caussade,,,sicher,,1689,1724,palmie-verh-thuet
-C1739-176.4,1739-11-16,taufe,Caussade,Raymond hermene,Raymond,Hermène,pate,m,,peigneur de laine (Wollkämmer),,,nein,,sicher,,1654,1732,
-C1739-176.5,1739-11-16,taufe,Caussade,jeanne Laforet,Jeanne,Laforêt,patin,w,,,,,nein,,sicher,,1654,1732,
+C1739-176.4,1739-11-16,taufe,Caussade,Raymond hermene,Raymond,Hermène,pate,m,,peigneur de laine (Wollkämmer),,,nein,,sicher,,1654,1732,raymond-hermene
+C1739-176.5,1739-11-16,taufe,Caussade,jeanne Laforet,Jeanne,Laforêt,patin,w,,,,,nein,,sicher,,1654,1732,jeanne-laforet
 C1739-177.1,1739-11-19,begraebnis,Caussade,Margueritte viguié,Marguerite,Viguier,verstorben,w,45,,Demoiselle,Caussade,,,sicher,,1688,1700,marguerite-viguier-lacoste
 C1739-177.2,1739-11-19,begraebnis,Caussade,pierre joseph Lacoste Monlausun,Pierre-Joseph,Lacoste-Monlauzun,ehemann,m,,maître d'école (Schulmeister),Sieur,Caussade,,,sicher,,1629,1721,pierre-joseph-lacoste-monlauzun
 C1739-177.3,1739-11-19,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,,,sicher,,1649,1725,jean-delteil
@@ -4268,8 +4268,8 @@ C1739-188.3,1739-12-11,begraebnis,Caussade,Anne boudet,Anne,Boudet,mutter,w,,,De
 C1739-188.4,1739-12-11,begraebnis,Caussade,catherine sarrobert,Catherine,Sarrobert,hebamme,w,,sage-femme (Hebamme),,,,,sicher,,1649,1725,catherine-sarroubert
 C1739-188.5,1739-12-11,begraebnis,Caussade,d'Antoine miramon,Antoine,Miramon,zeuge,m,,,,,nein,,sicher,,1649,1725,antoine-miramon
 C1739-188.6,1739-12-11,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1649,1725,jean-pierre-bosq-zeuge
-C1739-189.1,1739-12-12,begraebnis,Caussade,pierre grand,Pierre,Grand,verstorben,m,80,tailleur (Schneider),,Caussade,,,sicher,,1649,1669,
-C1739-189.2,1739-12-12,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1649,1725,
+C1739-189.1,1739-12-12,begraebnis,Caussade,pierre grand,Pierre,Grand,verstorben,m,80,tailleur (Schneider),,Caussade,,,sicher,,1649,1669,pierre-grand-schneider
+C1739-189.2,1739-12-12,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1649,1725,laurens-grand
 C1739-189.3,1739-12-12,begraebnis,Caussade,d'Antoine miramon,Antoine,Miramon,zeuge,m,,,,,nein,,sicher,,1649,1725,antoine-miramon
 C1739-190.1,1739-12-14,begraebnis,Caussade,Marie charlote barthe,Marie-Charlotte,Barthe,verstorben,w,1,,,Caussade,,,sicher,,1737,1739,marie-charlotte-barthe-kind
 C1739-190.2,1739-12-14,begraebnis,Caussade,jean barthe,Jean,Barthe,vater,m,,laboureur (Bauer mit eigenem Gespann),,Caussade,,,sicher,,1664,1723,jean-barthe
@@ -4309,6 +4309,7 @@ C1739-196.4,1739-12-27,taufe,Caussade,jean pierre grieumard,Jean-Pierre,Grieumar
 C1739-196.5,1739-12-27,taufe,Caussade,Anne cros de caissagne,Anne,Cros,patin,w,,,,,nein,,sicher,,1654,1732,
 C1740-0.1,1740-01-04,amtspersonen,Caussade,Lacroix vic,,Lacroix,priester,m,,vicaire (Vikar),,Caussade,ja,,sicher,,1652,1716,lacroix-vikar
 C1740-0.2,1740-01-04,amtspersonen,Caussade,Liausu commissaire,,Liausu,beamter,m,,juge royal et commissaire (königlicher Richter von Caussade),,Caussade,ja,,sicher,,1655,1716,raymond-liausu
+C1740-0.3,1740-01-04,amtspersonen,Caussade,Feyt Curé,,Feyt,priester,m,,curé (Pfarrer),,Caussade,ja,,sicher,,1652,1716,joseph-feyt
 C1740-1.1,1740-01-04,begraebnis,Caussade,Joseph Miquel,Joseph,Miquel,verstorben,m,2.167,,,Caussade,,,sicher,,1736,1739,joseph-miquel-kind
 C1740-1.2,1740-01-04,begraebnis,Caussade,jean Miquel,Jean,Miquel,vater,m,,peigneur de laine (Wollkämmer),,Caussade,,,sicher,,1665,1724,jean-miquel
 C1740-1.3,1740-01-04,begraebnis,Caussade,Margueritte gibili,Marguerite,Gibili,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-gibilie
@@ -4390,7 +4391,7 @@ C1740-15.5,1740-01-31,taufe,Caussade,magdelaine dalcosse,Madeleine,Dalcosse,pati
 C1740-16.1,1740-02-05,begraebnis,Caussade,guillaume Marciel,Guillaume,Marciel,verstorben,m,80,,,Saint-Cirguet,,,sicher,,1650,1670,
 C1740-16.2,1740-02-05,begraebnis,Caussade,jean bardou,Jean,Bardou,zeuge,m,,,,,,,sicher,,1650,1726,
 C1740-16.3,1740-02-05,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,,,sicher,,1650,1726,jean-delteil
-C1740-17.1,1740-02-10,taufe,Caussade,jeanne benech,Jeanne,Benech,kind,w,,,,Massal (Caussade),,,sicher,,1740,1740,
+C1740-17.1,1740-02-10,taufe,Caussade,jeanne benech,Jeanne,Benech,kind,w,,,,Massal (Caussade),,,sicher,,1740,1740,jeanne-benech-kind
 C1740-17.2,1740-02-10,taufe,Caussade,pierre vidalet,Pierre,Benech,vater,m,,laboureur (Bauer mit eigenem Gespann),,Massal (Caussade),,,sicher,Vidalet,1665,1724,pierre-benech
 C1740-17.3,1740-02-10,taufe,Caussade,jeanne Marnierés,Jeanne,Marnières,mutter,w,,,,Massal (Caussade),,,sicher,,1690,1725,jeanne-marnieres
 C1740-17.4,1740-02-10,taufe,Caussade,Raymond Lafargue,Raymond,Lafargue,pate,m,,,,,ja,,sicher,,1655,1733,
@@ -4408,6 +4409,584 @@ C1740-20.2,1740-02-11,taufe,Caussade,pierre caubin,Pierre,Caubin,vater,m,,brassi
 C1740-20.3,1740-02-11,taufe,Caussade,marie roumeguié,Marie,Roumeguié,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-roumeguie
 C1740-20.4,1740-02-11,taufe,Caussade,françois bourrel,François,Bourrel,pate,m,,,,,nein,,sicher,,1655,1733,
 C1740-20.5,1740-02-11,taufe,Caussade,françoise caubin,Françoise,Caubin,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-21.1,1740-02-11,begraebnis,Caussade,Claire delpech,Claire,Delpech,verstorben,w,80,,,Caussade,,,sicher,,1650,1670,claire-delpech-witwe-grand
+C1740-21.2,1740-02-11,begraebnis,Caussade,pierre grand,Pierre,Grand,ehemann,m,,tailleur (Schneider),,Caussade,,nein,sicher,,1610,1722,pierre-grand-schneider
+C1740-21.3,1740-02-11,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1650,1726,laurens-grand
+C1740-21.4,1740-02-11,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-22.1,1740-02-14,taufe,Caussade,Jean bonhommé,Jean,Bonhommé,kind,m,,,,Sartré (Caussade),,,sicher,,1740,1740,
+C1740-22.2,1740-02-14,taufe,Caussade,Jean bonhommé,Jean,Bonhommé,vater,m,,brassier (Tagelöhner),,Sartré (Caussade),,,sicher,,1665,1724,jean-bonhomme
+C1740-22.3,1740-02-14,taufe,Caussade,jeanne vignes,Jeanne,Vignes,mutter,w,,,,Sartré (Caussade),,,sicher,,1690,1725,jeanne-vignes
+C1740-22.4,1740-02-14,taufe,Caussade,Jean bonhommé,Jean,Bonhommé,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-22.5,1740-02-14,taufe,Caussade,Marie vignes,Marie,Vignes,patin,w,,,,Saint-Vincent,nein,,sicher,,1655,1733,
+C1740-23.1,1740-02-18,begraebnis,Caussade,Jeanne benech vidalet,Jeanne,Benech,verstorben,w,0.025,,,Massal (Caussade),,,sicher,,1738,1741,jeanne-benech-kind
+C1740-23.2,1740-02-18,begraebnis,Caussade,pierre vidalet,Pierre,Benech,vater,m,,laboureur (Bauer mit eigenem Gespann),,Massal (Caussade),,,sicher,,1665,1724,pierre-benech
+C1740-23.3,1740-02-18,begraebnis,Caussade,jeanne marnieres,Jeanne,Marnières,mutter,w,,,,Massal (Caussade),,,sicher,,1690,1725,jeanne-marnieres
+C1740-23.4,1740-02-18,begraebnis,Caussade,jean cros,Jean,Cros,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-23.5,1740-02-18,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-24.1,1740-02-20,taufe,Caussade,Marie jeanne souillé,Marie-Jeanne,Souillé,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-24.2,1740-02-20,taufe,Caussade,d'Antoine souillé,Antoine,Souillé,vater,m,,sarger (Sergeweber),,Caussade,,,sicher,,1665,1724,antoine-soulie
+C1740-24.3,1740-02-20,taufe,Caussade,guillaumette pradal,Guillaumette,Pradal,mutter,w,,,,Caussade,,,sicher,,1690,1725,guillaumette-pradal
+C1740-24.4,1740-02-20,taufe,Caussade,guillaume souille,Guillaume,Souillé,pate,m,,,,Réalville,ja,,sicher,,1655,1733,
+C1740-24.5,1740-02-20,taufe,Caussade,Marie jeanne roumegous,Marie-Jeanne,Roumégous,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-25.1,1740-02-27,begraebnis,Caussade,Margueritte bouys,Marguerite,Bouys,verstorben,w,60,,,Caussade,,,sicher,,1672,1688,
+C1740-25.2,1740-02-27,begraebnis,Caussade,jean Lafite,Jean,Lafite,ehemann,m,,tanneur (Gerber),,Caussade,,,sicher,,1630,1722,
+C1740-25.3,1740-02-27,begraebnis,Caussade,jean Lafite,Jean,Lafite,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-25.4,1740-02-27,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-26.1,1740-02-28,taufe,Caussade,Jean pichon,Jean,Pichon,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-26.2,1740-02-28,taufe,Caussade,pierre pichon,Pierre,Pichon,vater,m,,tailleur d'habits (Schneider),,Caussade,,,sicher,,1665,1724,pierre-pichon
+C1740-26.3,1740-02-28,taufe,Caussade,perrete delluc,Perrette,Delluc,mutter,w,,,,Caussade,,,sicher,,1690,1725,pierrette-delluc
+C1740-26.4,1740-02-28,taufe,Caussade,jean Lafon,Jean,Lafon,pate,m,,,,Réalville,ja,,sicher,,1655,1733,
+C1740-26.5,1740-02-28,taufe,Caussade,jeanne descousis de sables,Jeanne,Descousis,patin,w,,,,,nein,,unsicher,,1655,1733,
+C1740-27.1,1740-02-28,taufe,Caussade,Jeanne gibert,Jeanne,Gibert,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-27.2,1740-02-28,taufe,Caussade,guillaume gibert,Guillaume,Gibert,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1665,1724,guillaume-gibert
+C1740-27.3,1740-02-28,taufe,Caussade,jeanne Ebrard,Jeanne,Ebrard,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-ebrard
+C1740-27.4,1740-02-28,taufe,Caussade,jean Lagane,Jean,Lagane,pate,m,,,,Castanède,ja,,sicher,,1655,1733,
+C1740-27.5,1740-02-28,taufe,Caussade,jeanne Ebrard,Jeanne,Ebrard,patin,w,,,,Monteils,nein,,sicher,,1655,1733,
+C1740-28.1,1740-02-28,taufe,Caussade,Anne Moles,Anne,Molès,kind,w,,,,Sartré (Caussade),,,sicher,,1740,1740,
+C1740-28.2,1740-02-28,taufe,Caussade,jean Moles,Jean,Molès,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sartré (Caussade),,,sicher,,1665,1724,jean-moles
+C1740-28.3,1740-02-28,taufe,Caussade,Marie gibert,Marie,Gibert,mutter,w,,,,Sartré (Caussade),,,sicher,,1690,1725,marie-guibert
+C1740-28.4,1740-02-28,taufe,Caussade,pierre Moles,Pierre,Molès,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-28.5,1740-02-28,taufe,Caussade,Anne fourés,Anne,Fourés,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-29.1,1740-02-28,taufe,Caussade,Margueritte cabos,Marguerite,Cabos,kind,w,,,,Caussade,,,sicher,,1740,1740,marguerite-cabos-1740
+C1740-29.2,1740-02-28,taufe,Caussade,pierre cabos,Pierre,Cabos,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,pierre-cabos-weber
+C1740-29.3,1740-02-28,taufe,Caussade,jeanne segond,Jeanne,Segond,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-segond-cabos
+C1740-29.4,1740-02-28,taufe,Caussade,gabriel veyrés,Gabriel,Veyrès,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1655,1733,gabriel-veyres-schuhmacher
+C1740-29.5,1740-02-28,taufe,Caussade,Margueritte cabos,Marguerite,Cabos,patin,w,,,,,nein,,sicher,,1655,1733,marguerite-cabos-patin
+C1740-30.1,1740-02-29,taufe,Caussade,Jean Lacombe,Jean,Lacombe,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-30.2,1740-02-29,taufe,Caussade,Jean Lacombe,Jean,Lacombe,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,
+C1740-30.3,1740-02-29,taufe,Caussade,catherine pecontal,Catherine,Picontal,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-30.4,1740-02-29,taufe,Caussade,Jean Lacombe,Jean,Lacombe,pate,m,,,,,,,sicher,,1655,1733,
+C1740-30.5,1740-02-29,taufe,Caussade,Anne delrieu,Anne,Delrieu,patin,w,,,,,,,sicher,,1655,1733,
+C1740-31.1,1740-03-01,heirat,Caussade,henry Lacan,Henri,Lacan,braeutigam,m,,forgeron (Schmied),,Caussade,,,sicher,,1670,1725,
+C1740-31.2,1740-03-01,heirat,Caussade,françoise pecoul,Françoise,Pécoul,braut,w,,,,Saint-Cirguet,,,sicher,,1680,1727,
+C1740-31.3,1740-03-01,heirat,Caussade,pierre rouquette,Pierre,Rouquette,ehemann,m,,,,Saint-Cirguet,,nein,sicher,,1610,1722,
+C1740-31.4,1740-03-01,heirat,Caussade,Loüis Lacan,Louis,Lacan,zeuge,m,,forgeron (Schmied),,,nein,,sicher,,1650,1726,louis-lacan
+C1740-31.5,1740-03-01,heirat,Caussade,Jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-31.6,1740-03-01,heirat,Caussade,Louis cadene,Louis,Cadène,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-31.7,1740-03-01,heirat,Caussade,Etienne Massip,Etienne,Massip,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-31.8,1740-03-01,heirat,Caussade,mr ynard,,Ynard,erwaehnt,m,,vicaire (Vikar),Monsieur,Saint-Cirguet,,,sicher,,1650,1726,
+C1740-32.1,1740-03-01,begraebnis,Caussade,Margueritte cardin,Marguerite,Cardin,verstorben,w,80,,Demoiselle,Caussade,,,sicher,,1650,1670,
+C1740-32.2,1740-03-01,begraebnis,Caussade,jean delluc,Jean,Delluc,ehemann,m,,maître chirurgien (Meister-Wundarzt),Sieur,Caussade,,nein,sicher,,1610,1722,
+C1740-32.3,1740-03-01,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-32.4,1740-03-01,begraebnis,Caussade,françois grimal,François,Grimal,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1650,1726,francois-grimal-schneider
+C1740-33.1,1740-03-03,begraebnis,Caussade,Catherine Eché,Catherine,Eché,verstorben,w,85,,,Bouys (Caussade),,,sicher,,1644,1666,
+C1740-33.2,1740-03-03,begraebnis,Caussade,jean baysse,Jean,Baysse,ehemann,m,,brassier (Tagelöhner),,Bouys (Caussade),,nein,sicher,,1610,1722,
+C1740-33.3,1740-03-03,begraebnis,Caussade,d'Antoine baysse,Antoine,Baysse,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-33.4,1740-03-03,begraebnis,Caussade,pierre Longagne,Pierre,Longagne,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-34.1,1740-03-07,begraebnis,Caussade,Jean pradot,Jean,Pradot,verstorben,m,80,brassier (Tagelöhner),,Saint-Sernin,,,sicher,,1650,1670,
+C1740-34.2,1740-03-07,begraebnis,Caussade,jean grimal,Jean,Grimal,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1650,1726,
+C1740-34.3,1740-03-07,begraebnis,Caussade,jean vitrac,Jean,Vitrac,zeuge,m,,charron (Wagner),,,nein,,sicher,,1650,1726,
+C1740-35.1,1740-03-13,taufe,Caussade,André savi,André,Savi,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-35.2,1740-03-13,taufe,Caussade,jean savi,Jean,Savi,vater,m,,charpentier (Zimmermann),,Caussade,,,sicher,,1665,1724,
+C1740-35.3,1740-03-13,taufe,Caussade,d'Anne Marnieres,Anne,Marnières,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-35.4,1740-03-13,taufe,Caussade,André Marnieres,André,Marnières,pate,m,,tisserand (Weber),,,ja,,sicher,,1655,1733,
+C1740-35.5,1740-03-13,taufe,Caussade,Elizabeth bergon,Elisabeth,Bergon,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-36.1,1740-03-13,taufe,Caussade,Loüis françois vigourdan,Louis-François,Vigourdan,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-36.2,1740-03-13,taufe,Caussade,jean vigourdan,Jean,Vigourdan,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,jean-vigourdan
+C1740-36.3,1740-03-13,taufe,Caussade,Margueritte seinchet,Marguerite,Seinchet,mutter,w,,,,Caussade,,,unsicher,,1690,1725,marguerite-seinchet
+C1740-36.4,1740-03-13,taufe,Caussade,Loüis de fenelon,Louis,de Fénelon,pate,m,,mousquetaire de la garde du roy (Musketier der königlichen Garde),Adel,,,,sicher,,1655,1733,
+C1740-36.5,1740-03-13,taufe,Caussade,Elizabeth de Aubert,Elisabeth,d'Aubert,patin,w,,,Dame,,,,sicher,,1655,1733,
+C1740-36.6,1740-03-13,taufe,Caussade,françois Moret de st jean,François,Moret,pate_vertreter,m,,,Sieur,,ja,,sicher,,1655,1728,
+C1740-36.7,1740-03-13,taufe,Caussade,Marianne Moret de st jean,Marie-Anne,Moret,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1655,1728,marie-anne-de-moret
+C1740-37.1,1740-03-14,begraebnis,Caussade,Jean baptiste paris,Jean-Baptiste,Paris,verstorben,m,4,,,Caussade,,,sicher,,1735,1737,
+C1740-37.2,1740-03-14,begraebnis,Caussade,jean paris,Jean,Paris,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1665,1724,jean-paris
+C1740-37.3,1740-03-14,begraebnis,Caussade,jeanne cuquel,Jeanne,Cuquel,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-cuquel
+C1740-37.4,1740-03-14,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-37.5,1740-03-14,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-38.1,1740-03-21,taufe,Caussade,Marthe Linon,Marthe,Linon,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-38.2,1740-03-21,taufe,Caussade,françois Linon,François,Linon,vater,m,,charron (Wagner),,Caussade,,,sicher,,1665,1724,francois-linon
+C1740-38.3,1740-03-21,taufe,Caussade,jeanne clemens,Jeanne,Clémens,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-clamans
+C1740-38.4,1740-03-21,taufe,Caussade,jean Linon,Jean,Linon,pate,m,,laboureur (Bauer mit eigenem Gespann),,Saux,nein,,sicher,,1655,1733,
+C1740-38.5,1740-03-21,taufe,Caussade,Marthe sicard,Marthe,Sicard,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-39.1,1740-03-21,taufe,Caussade,Jeanne bernadou,Jeanne,Bernadou,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-39.2,1740-03-21,taufe,Caussade,pierre bernadou,Pierre,Bernadou,vater,m,,meunier (Müller),,Caussade,,,sicher,,1665,1724,pierre-bernadou
+C1740-39.3,1740-03-21,taufe,Caussade,Marie audouy,Marie,Audouy,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-audouy
+C1740-39.4,1740-03-21,taufe,Caussade,jean pierre rival,Jean-Pierre,Rival,pate,m,,cordonnier (Schuhmacher),,,ja,,sicher,,1655,1733,jean-pierre-rival-schuhmacher
+C1740-39.5,1740-03-21,taufe,Caussade,jeanne bayol,Jeanne,Bayol,patin,w,,,,,ja,,sicher,,1655,1733,jeanne-bayol
+C1740-40.1,1740-03-21,begraebnis,Caussade,Maffré daunac,Maffré,Daunac,verstorben,m,3.9,,,Caussade,,,sicher,,1735,1738,
+C1740-40.2,1740-03-21,begraebnis,Caussade,raymond daunac,Raymond,Daunac,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,raymond-daunac
+C1740-40.3,1740-03-21,begraebnis,Caussade,catherine Lacombe,Catherine,Lacombe,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-lacombe
+C1740-40.4,1740-03-21,begraebnis,Caussade,raymond daunac,Raymond,Daunac,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-40.5,1740-03-21,begraebnis,Caussade,jean Lacombe,Jean,Lacombe,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-41.1,1740-03-22,begraebnis,Caussade,heleine payen,Hélène,Payen,verstorben,w,64,,Demoiselle,Caussade,,,sicher,,1668,1684,
+C1740-41.2,1740-03-22,begraebnis,Caussade,rigal,,Rigal,ehemann,m,,maître chirurgien (Meister-Wundarzt),Sieur,Caussade,,nein,sicher,,1610,1722,
+C1740-41.3,1740-03-22,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-41.4,1740-03-22,begraebnis,Caussade,jean fournié,Jean,Fournié,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1650,1726,jean-fournie-weber
+C1740-42.1,1740-03-22,begraebnis,Caussade,Jean catusse,Jean,Catusse,verstorben,m,70,brassier (Tagelöhner),,Sartré (Caussade),,,sicher,,1661,1679,
+C1740-42.2,1740-03-22,begraebnis,Caussade,d'Antoine catusse,Antoine,Catusse,zeuge,m,,,,,nein,,sicher,,1650,1726,antoine-catusse
+C1740-42.3,1740-03-22,begraebnis,Caussade,pierre Longuairou,Pierre,Longairou,zeuge,m,,,,,nein,,sicher,,1650,1726,pierre-longairou-2
+C1740-43.1,1740-03-24,begraebnis,Caussade,jean pau,Jean,Pau,verstorben,m,6.9,,,Sol (Caussade),,,sicher,,1731,1736,
+C1740-43.2,1740-03-24,begraebnis,Caussade,thomas pau,Thomas,Pau,vater,m,,brassier (Tagelöhner),,Sol (Caussade),,,sicher,,1665,1724,
+C1740-43.3,1740-03-24,begraebnis,Caussade,marie roques,Marie,Roques,mutter,w,,,,Sol (Caussade),,,sicher,,1690,1725,
+C1740-43.4,1740-03-24,begraebnis,Caussade,thomas pau,Thomas,Pau,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-43.5,1740-03-24,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-44.1,1740-03-25,begraebnis,Caussade,guillaumette sicard,Guillaumette,Sicard,verstorben,w,3.45,,,Caussade,,,sicher,,1735,1738,
+C1740-44.2,1740-03-25,begraebnis,Caussade,d'André sicard,André,Sicard,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,andre-sicard
+C1740-44.3,1740-03-25,begraebnis,Caussade,d'heleine bassac,Hélène,Bassac,mutter,w,,,,Caussade,,,sicher,,1690,1725,helene-bassac
+C1740-44.4,1740-03-25,begraebnis,Caussade,jacques roumegous,Jacques,Roumégous,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1650,1726,
+C1740-44.5,1740-03-25,begraebnis,Caussade,jean delrieu,Jean,Delrieu,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1650,1726,
+C1740-45.1,1740-03-25,taufe,Caussade,pierre Laurens darquier,Pierre-Laurens,Darquier,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-45.2,1740-03-25,taufe,Caussade,jacques darquier,Jacques,Darquier,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1665,1724,jacques-darquier
+C1740-45.3,1740-03-25,taufe,Caussade,d'Anne bortoumieu,Anne,Barthoumieu,mutter,w,,,,Caussade,,,sicher,,1690,1725,anne-barthoumieu
+C1740-45.4,1740-03-25,taufe,Caussade,Laurens darquier,Laurens,Darquier,pate,m,,,,,,,sicher,,1655,1733,
+C1740-45.5,1740-03-25,taufe,Caussade,pierre miquel,Pierre,Miquel,pate_vertreter,m,,sarger (Sergeweber),,,nein,,sicher,,1655,1728,pierre-miquel-sergeweber
+C1740-45.6,1740-03-25,taufe,Caussade,catherine conté,Catherine,Conté,patin,w,,,,,nein,,sicher,,1655,1733,catherine-conte
+C1740-46.1,1740-03-26,begraebnis,Caussade,françoise bessede,Françoise,Bessède,verstorben,w,85,,,Caussade,,,sicher,,1644,1666,
+C1740-46.2,1740-03-26,begraebnis,Caussade,jean rau,Jean,Rau,ehemann,m,,tisserand (Weber),,Caussade,,nein,sicher,,1610,1722,
+C1740-46.3,1740-03-26,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-46.4,1740-03-26,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-47.1,1740-03-26,taufe,Caussade,Margueritte grimal,Marguerite,Grimal,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-47.2,1740-03-26,taufe,Caussade,Raymond grimal,Raymond,Grimal,vater,m,,chapelier (Hutmacher),,Caussade,,,sicher,,1665,1724,raymond-grimal
+C1740-47.3,1740-03-26,taufe,Caussade,françoise periés,Françoise,Périès,mutter,w,,,,Caussade,,,sicher,,1690,1725,francoise-peries
+C1740-47.4,1740-03-26,taufe,Caussade,geraud Lacombe,Géraud,Lacombe,pate,m,,hôte (Gastwirt),Sieur,,ja,,sicher,,1655,1733,
+C1740-47.5,1740-03-26,taufe,Caussade,Margueritte d'Archetes,Marguerite,Archètes,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-48.1,1740-03-27,begraebnis,Caussade,toinette courtés,Antoinette,Courtés,verstorben,w,3.2,,,Grifolet (Caussade),,,sicher,,1735,1738,antoinette-courtes-kind
+C1740-48.2,1740-03-27,begraebnis,Caussade,d'Antoine courtés,Antoine,Courtés,vater,m,,brassier (Tagelöhner),,Grifolet (Caussade),,,sicher,,1665,1724,antoine-courtes
+C1740-48.3,1740-03-27,begraebnis,Caussade,Marie queilles,Marie,Queilles,mutter,w,,,,Grifolet (Caussade),,,sicher,,1690,1725,marie-queilles
+C1740-48.4,1740-03-27,begraebnis,Caussade,d'Antoine courtés,Antoine,Courtés,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-48.5,1740-03-27,begraebnis,Caussade,françois courtés,François,Courtés,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-49.1,1740-03-27,taufe,Caussade,Jeraud bosq,Géraud,Bosq,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-49.2,1740-03-27,taufe,Caussade,Matthieu bosq,Matthieu,Bosq,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1665,1724,
+C1740-49.3,1740-03-27,taufe,Caussade,Marie vignes,Marie,Vignes,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-49.4,1740-03-27,taufe,Caussade,geraud Lacombe,Géraud,Lacombe,pate,m,,licencié en droit (Lizenziat der Rechte),Sieur,,ja,,sicher,,1655,1733,
+C1740-49.5,1740-03-27,taufe,Caussade,Marie Liausu,Marie,Liausu,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,
+C1740-50.1,1740-03-30,begraebnis,Caussade,pierre daunac,Pierre,Daunac,verstorben,m,8,,,Caussade,,,sicher,,1730,1734,
+C1740-50.2,1740-03-30,begraebnis,Caussade,raymond daunac,Raymond,Daunac,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,raymond-daunac
+C1740-50.3,1740-03-30,begraebnis,Caussade,catherine Lacombe,Catherine,Lacombe,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-lacombe
+C1740-50.4,1740-03-30,begraebnis,Caussade,raymond daunac,Raymond,Daunac,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-50.5,1740-03-30,begraebnis,Caussade,jean Lacombe,Jean,Lacombe,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-51.1,1740-03-30,begraebnis,Caussade,Antoine Raynal,Antoine,Raynal,verstorben,m,8,,,Raniés (Caussade),,,sicher,,1730,1734,
+C1740-51.2,1740-03-30,begraebnis,Caussade,pierre raynal,Pierre,Raynal,vater,m,,brassier (Tagelöhner),,Raniés (Caussade),,,sicher,,1665,1724,pierre-arnal
+C1740-51.3,1740-03-30,begraebnis,Caussade,marie donnedieu,Marie,Donnedieu,mutter,w,,,,Raniés (Caussade),,,sicher,,1690,1725,marie-donadieu
+C1740-51.4,1740-03-30,begraebnis,Caussade,pierre raynal,Pierre,Raynal,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-51.5,1740-03-30,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-52.1,1740-03-31,begraebnis,Caussade,Jean queilles,Jean,Queilles,verstorben,m,70,,,Caussade,,,sicher,,1661,1679,
+C1740-52.2,1740-03-31,begraebnis,Caussade,Louis Lacan,Louis,Lacan,zeuge,m,,forgeron (Schmied),,,nein,,sicher,,1650,1726,louis-lacan
+C1740-52.3,1740-03-31,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-53.1,1740-04-02,taufe,Caussade,Louise prevot,Louise,Prevot,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-53.2,1740-04-02,taufe,Caussade,jean prevot,Jean,Prevot,vater,m,,bourgeois (Bürger),Sieur,Caussade,,,sicher,,1665,1724,jean-jacques-prevot
+C1740-53.3,1740-04-02,taufe,Caussade,delphine seguy,Delphine,Séguy,mutter,w,,,Demoiselle,Caussade,,,sicher,,1690,1725,delphine-seguy
+C1740-53.4,1740-04-02,taufe,Caussade,guillaume fournié,Guillaume,Fournié,pate,m,,tisserand (Weber),,,ja,,sicher,,1655,1733,
+C1740-53.5,1740-04-02,taufe,Caussade,Louise poulard,Louise,Poulard,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-54.1,1740-04-03,taufe,Caussade,pierre Moles,Pierre,Molès,kind,m,,,,Sartré (Caussade),,,sicher,,1740,1740,
+C1740-54.2,1740-04-03,taufe,Caussade,raymond Moles,Raymond,Molès,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sartré (Caussade),,,sicher,,1665,1724,raymond-moles
+C1740-54.3,1740-04-03,taufe,Caussade,toinette sol,Antoinette,Sol,mutter,w,,,,Sartré (Caussade),,,sicher,,1690,1725,antoinette-sol
+C1740-54.4,1740-04-03,taufe,Caussade,pierre ruans,Pierre,Ruans,pate,m,,,,,nein,,unsicher,,1655,1733,
+C1740-54.5,1740-04-03,taufe,Caussade,jeanne delpech,Jeanne,Delpech,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-55.1,1740-04-04,begraebnis,Caussade,jacquette catusse,Jacquette,Catusse,verstorben,w,35,,,Sartré (Caussade),,,sicher,,1700,1710,jacquette-catusse
+C1740-55.2,1740-04-04,begraebnis,Caussade,pierre Longuayrou,Pierre,Longairou,ehemann,m,,laboureur (Bauer mit eigenem Gespann),,Sartré (Caussade),,,sicher,,1630,1722,pierre-longairou-2
+C1740-55.3,1740-04-04,begraebnis,Caussade,pierre Longuayrou,Pierre,Longairou,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-55.4,1740-04-04,begraebnis,Caussade,d'Antoine catusse,Antoine,Catusse,zeuge,m,,,,,nein,,sicher,,1650,1726,antoine-catusse
+C1740-56.1,1740-04-05,begraebnis,Caussade,Elizabeth claris,Elisabeth,Claris,verstorben,w,40,,,Caussade,,,sicher,,1695,1705,elisabeth-claris
+C1740-56.2,1740-04-05,begraebnis,Caussade,jean palot,Jean,Palot,ehemann,m,,tisserand (Weber),,Caussade,,,sicher,,1630,1722,jean-palot
+C1740-56.3,1740-04-05,begraebnis,Caussade,pierre Eché,Pierre,Eché,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-56.4,1740-04-05,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-57.1,1740-04-10,taufe,Caussade,Marie Anne Aillet,Marie-Anne,Aillet,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-57.2,1740-04-10,taufe,Caussade,d'Antoine Aillet,Antoine,Aillet,vater,m,,charpentier (Zimmermann),,Caussade,,,sicher,,1665,1724,antoine-ailet
+C1740-57.3,1740-04-10,taufe,Caussade,jeanne ginouilhac,Jeanne,Ginouilhac,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-ginouilhac
+C1740-57.4,1740-04-10,taufe,Caussade,guillaume Aillet,Guillaume,Aillet,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-57.5,1740-04-10,taufe,Caussade,marie beaulaguet,Marie,Beaulaguet,patin,w,,,,,,,sicher,,1655,1733,
+C1740-57.6,1740-04-10,taufe,Caussade,Anne Aillet,Anne,Aillet,patin_vertreterin,w,,,,,nein,,sicher,,1655,1728,
+C1740-58.1,1740-04-13,taufe,Caussade,Margueritte Andrieu,Marguerite,Andrieu,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-58.2,1740-04-13,taufe,Caussade,françois Andrieu,François,Andrieu,vater,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1665,1724,francois-andrieu
+C1740-58.3,1740-04-13,taufe,Caussade,Margueritte Martin,Marguerite,Martin,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-martin
+C1740-58.4,1740-04-13,taufe,Caussade,jean Andrieu,Jean,Andrieu,pate,m,,,,,nein,,sicher,,1655,1733,jean-andrieu-grossvater
+C1740-58.5,1740-04-13,taufe,Caussade,Margueritte selabissat de Martin,Marguerite,Sélabissat,patin,w,,,,,nein,,unsicher,,1655,1733,marguerite-selabissat
+C1740-59.1,1740-04-13,begraebnis,Caussade,Jean Molinié,Jean,Molinié,verstorben,m,7.167,,,Caussade,,,sicher,,1730,1735,
+C1740-59.2,1740-04-13,begraebnis,Caussade,pierre Molinié,Pierre,Molinié,vater,m,,hôte (Gastwirt),,Caussade,,,sicher,,1665,1724,pierre-molinie
+C1740-59.3,1740-04-13,begraebnis,Caussade,jeanne frayssé,Jeanne,Frayssé,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-fraysse-2
+C1740-59.4,1740-04-13,begraebnis,Caussade,pierre Molinié,Pierre,Molinié,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-59.5,1740-04-13,begraebnis,Caussade,françois grimal,François,Grimal,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1650,1726,francois-grimal-schneider
+C1740-60.1,1740-04-18,begraebnis,Caussade,Jean vaysset,Jean,Vaysset,verstorben,m,55,tisserand (Weber),,Caussade,,,sicher,,1678,1692,
+C1740-60.2,1740-04-18,begraebnis,Caussade,d'Antoine vaysset,Antoine,Vaysset,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-60.3,1740-04-18,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-61.1,1740-04-19,begraebnis,Caussade,pierre gouses,Pierre,Gouzes,verstorben,m,76,tisserand (Weber),,Caussade,,,sicher,,1654,1674,pierre-gouzes-weber
+C1740-61.2,1740-04-19,begraebnis,Caussade,jean rebellet,Jean,Rebellet,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-61.3,1740-04-19,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-62.1,1740-04-20,begraebnis,Caussade,clemence burguieres,Clémence,Burguières,verstorben,m,85,,Demoiselle,Saint-Antonin,,,sicher,,1644,1666,
+C1740-62.2,1740-04-20,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-62.3,1740-04-20,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-63.1,1740-04-20,taufe,Caussade,Louis Montagné,Louis,Montagné,kind,m,,,,Caussade,,,sicher,,1740,1740,louis-montagne-kind
+C1740-63.2,1740-04-20,taufe,Caussade,paul Montagné,Paul,Montagné,vater,m,,marchand (Kaufmann),Sieur,Montauban,,,sicher,,1665,1724,paul-montagne
+C1740-63.3,1740-04-20,taufe,Caussade,Marie Anne delpech,Marie-Anne,Delpech,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-anne-delpech
+C1740-63.4,1740-04-20,taufe,Caussade,Louis besse,Louis,Besse,pate,m,,garçon boulanger (Bäckergeselle),,,ja,,sicher,,1655,1733,louis-besse
+C1740-63.5,1740-04-20,taufe,Caussade,jeanne bec de berbié,Jeanne,Bec,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-64.1,1740-04-24,begraebnis,Caussade,Jean grimal,Jean,Grimal,verstorben,m,79,brassier (Tagelöhner),,Sol (Caussade),,,sicher,,1651,1671,
+C1740-64.2,1740-04-24,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-64.3,1740-04-24,begraebnis,Caussade,jean pierre Moles,Jean-Pierre,Molès,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-65.1,1740-04-24,taufe,Caussade,Elizabeth dumas,Elisabeth,Dumas,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-65.2,1740-04-24,taufe,Caussade,jean dumas,Jean,Dumas,vater,m,,négociant (Großhändler),Sieur,Caussade,,,sicher,,1665,1724,jean-dumas-kaufmann
+C1740-65.3,1740-04-24,taufe,Caussade,renée pomiés,Renée,Pomiés,mutter,w,,,Demoiselle,Caussade,,,sicher,,1690,1725,renee-pomies
+C1740-65.4,1740-04-24,taufe,Caussade,joseph bonet,Joseph,Bonet,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-65.5,1740-04-24,taufe,Caussade,Elizabeth dumas de guillou,Elisabeth,Dumas,patin,w,,,Demoiselle,,,,sicher,,1655,1733,
+C1740-65.6,1740-04-24,taufe,Caussade,toinette prevot,Antoinette,Prevot,patin_vertreterin,w,,,,,nein,,sicher,,1655,1728,
+C1740-66.1,1740-04-25,begraebnis,Caussade,Jean pau,Jean,Pau,verstorben,m,46,brassier (Tagelöhner),,Caussade,,,sicher,,1688,1700,
+C1740-66.2,1740-04-25,begraebnis,Caussade,Jean pau,Jean,Pau,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-66.3,1740-04-25,begraebnis,Caussade,jean rebellet,Jean,Rebellet,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-67.1,1740-04-25,begraebnis,Caussade,Louis Montagné,Louis,Montagné,verstorben,m,0.014,,,Caussade,,,sicher,,1738,1741,louis-montagne-kind
+C1740-67.2,1740-04-25,begraebnis,Caussade,paul Montagné,Paul,Montagné,vater,m,,marchand (Kaufmann),Sieur,Montauban,,,sicher,,1665,1724,paul-montagne
+C1740-67.3,1740-04-25,begraebnis,Caussade,Marie Anne delpech,Marie-Anne,Delpech,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-anne-delpech
+C1740-67.4,1740-04-25,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-67.5,1740-04-25,begraebnis,Caussade,pierre rigou,Pierre,Rigou,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1650,1726,pierre-rigou
+C1740-68.1,1740-04-28,begraebnis,Caussade,pierre bedé,Pierre,Bedé,verstorben,m,0.833,,,Caussade,,,sicher,,1738,1741,pierre-bede-kind
+C1740-68.2,1740-04-28,begraebnis,Caussade,jean bedé,Jean,Bedé,vater,m,,meunier (Müller),,Caussade,,,sicher,,1665,1724,jean-bede
+C1740-68.3,1740-04-28,begraebnis,Caussade,françoise cas,Françoise,Cas,mutter,w,,,,Caussade,,,sicher,,1690,1725,francoise-cas
+C1740-68.4,1740-04-28,begraebnis,Caussade,jean bedé,Jean,Bedé,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-68.5,1740-04-28,begraebnis,Caussade,pierre cas,Pierre,Cas,zeuge,m,,,,,nein,,sicher,,1650,1726,pierre-cas-weber
+C1740-69.1,1740-04-28,heirat,Caussade,pierre bouyssi,Pierre,Bouyssi,braeutigam,m,,laboureur (Bauer mit eigenem Gespann),,Foury (Mazerac),,,sicher,,1670,1725,
+C1740-69.2,1740-04-28,heirat,Caussade,jean bouyssi,Jean,Bouyssi,vater_braeutigam,m,,,,Foury (Mazerac),,nein,sicher,,1610,1708,
+C1740-69.3,1740-04-28,heirat,Caussade,fleurette veyssiere,Fleurette,Veyssière,mutter_braeutigam,w,,,,Foury (Mazerac),,,sicher,,1630,1710,
+C1740-69.4,1740-04-28,heirat,Caussade,Margueritte Leris,Marguerite,Léris,braut,w,,,,Sol (Caussade),,,sicher,,1680,1727,
+C1740-69.5,1740-04-28,heirat,Caussade,jean Leris,Jean,Léris,vater_braut,m,,,,Sol (Caussade),,nein,sicher,,1610,1708,
+C1740-69.6,1740-04-28,heirat,Caussade,Elizabeth de bournet,Elisabeth,de Bournet,mutter_braut,w,,,,Sol (Caussade),,nein,sicher,,1610,1710,
+C1740-69.7,1740-04-28,heirat,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-69.8,1740-04-28,heirat,Caussade,pierre cabos,Pierre,Cabos,zeuge,m,,,,,nein,,sicher,,1650,1726,pierre-cabos-weber
+C1740-69.9,1740-04-28,heirat,Caussade,jean pierre Moles,Jean-Pierre,Molès,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-69.10,1740-04-28,heirat,Caussade,pierre guardes,Pierre,Gardes,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-69.11,1740-04-28,heirat,Caussade,mr peyronene,,Peyronenc,erwaehnt,m,,vicaire (Vikar),Monsieur,Mazerac,,,sicher,,1650,1726,
+C1740-70.1,1740-04-29,begraebnis,Caussade,guillaume richaud,Guillaume,Richaud,verstorben,m,4.5,,,Caussade,,,sicher,,1734,1737,
+C1740-70.2,1740-04-29,begraebnis,Caussade,guillaume richaud,Guillaume,Richaud,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,
+C1740-70.3,1740-04-29,begraebnis,Caussade,petronille prevot,Pétronille,Prevot,mutter,w,,,,Caussade,,nein,sicher,,1610,1725,
+C1740-70.4,1740-04-29,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-70.5,1740-04-29,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-71.1,1740-04-29,taufe,Caussade,Bénard Lacombe,Bernard,Lacombe,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-71.2,1740-04-29,taufe,Caussade,jean Lacombe,Jean,Lacombe,vater,m,,maître apothicaire (Meister-Apotheker),Sieur,Caussade,,,sicher,,1665,1724,jean-lacombe-apotheker
+C1740-71.3,1740-04-29,taufe,Caussade,anne pradal,Anne,Pradal,mutter,w,,,Demoiselle,Caussade,,,sicher,,1690,1725,anne-pradal
+C1740-71.4,1740-04-29,taufe,Caussade,bénard pradal,Bernard,Pradal,pate,m,,bourgeois (Bürger),Sieur,Montauban,ja,,sicher,,1655,1733,
+C1740-71.5,1740-04-29,taufe,Caussade,petronille besombes,Pétronille,de Besombes,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,petronille-de-besombes
+C1740-72.1,1740-05-03,heirat,Caussade,jean cray,Jean,Crays,braeutigam,m,,tisserand (Weber),,Caussade,,,sicher,,1670,1725,
+C1740-72.2,1740-05-03,heirat,Caussade,toinette vinel,Antoinette,Vinel,braut,w,,,,Caussade,,,sicher,,1680,1727,
+C1740-72.3,1740-05-03,heirat,Caussade,pierre vinel,Pierre,Vinel,vater_braut,m,,travailleur (Arbeiter),,Caussade,,,sicher,,1630,1708,
+C1740-72.4,1740-05-03,heirat,Caussade,helene Lacombe,Hélène,Lacombe,mutter_braut,w,,,,Caussade,,nein,sicher,,1610,1710,
+C1740-72.5,1740-05-03,heirat,Caussade,pierre vinel,Pierre,Vinel,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-72.6,1740-05-03,heirat,Caussade,Maffré prevot,Maffré,Prevot,zeuge,m,,peigneur de laine (Wollkämmer),,,nein,,sicher,,1650,1726,maffre-prevot
+C1740-72.7,1740-05-03,heirat,Caussade,pierre courtés,Pierre,Courtés,zeuge,m,,tisserand (Weber),,,nein,,sicher,,1650,1726,
+C1740-72.8,1740-05-03,heirat,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-73.1,1740-05-08,taufe,Caussade,françoise treillou,Françoise,Treillou,kind,w,,,,Caussade,,,sicher,,1740,1740,francoise-treillou-kind
+C1740-73.2,1740-05-08,taufe,Caussade,jean treillou,Jean,Treillou,vater,m,,,,Caussade,,,sicher,,1665,1724,jean-treillou
+C1740-73.3,1740-05-08,taufe,Caussade,petronille balés,Pétronille,Valès,mutter,w,,,,Caussade,,,sicher,,1690,1725,petronille-vales
+C1740-73.4,1740-05-08,taufe,Caussade,pierre pradine,Pierre,Pradines,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1655,1733,
+C1740-73.5,1740-05-08,taufe,Caussade,françoise cassan,Françoise,Cassan,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-74.1,1740-05-12,taufe,Caussade,claude calmettes,Claude,Calmettes,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-74.2,1740-05-12,taufe,Caussade,pierre calmettes,Pierre,Calmettes,vater,m,,marchand ferratié (Eisenhändler),,Caussade,ja,,sicher,,1665,1724,pierre-calmettes-haendler
+C1740-74.3,1740-05-12,taufe,Caussade,jeanne prunieres,Jeanne,Prunières,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-prunieres
+C1740-74.4,1740-05-12,taufe,Caussade,claude calmettes,Claude,Calmettes,pate,m,,,,,nein,,sicher,,1655,1733,claude-calmettes
+C1740-74.5,1740-05-12,taufe,Caussade,Margueritte calmettes,Marguerite,Calmettes,patin,w,,,,,nein,,sicher,,1655,1733,marguerite-calmettes
+C1740-75.1,1740-05-15,taufe,Caussade,Jean ruans,Jean,Ruans,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-75.2,1740-05-15,taufe,Caussade,pierre ruans,Pierre,Ruans,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,pierre-ruans
+C1740-75.3,1740-05-15,taufe,Caussade,jeanne bedé,Jeanne,Bedé,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-bede-2
+C1740-75.4,1740-05-15,taufe,Caussade,jean bedé,Jean,Bedé,pate,m,,meunier (Müller),,,nein,,sicher,,1655,1733,
+C1740-75.5,1740-05-15,taufe,Caussade,marie periés,Marie,Périès,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-76.1,1740-05-15,begraebnis,Caussade,Jean prunes,Jean,Prunes,verstorben,m,85,,,Raniés (Caussade),,,sicher,,1644,1666,
+C1740-76.2,1740-05-15,begraebnis,Caussade,raymond prunes,Raymond,Prunes,zeuge,m,,,,,nein,,sicher,,1650,1726,raymond-prunes
+C1740-76.3,1740-05-15,begraebnis,Caussade,jean dumas,Jean,Dumas,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-77.1,1740-05-15,taufe,Caussade,Marie jeanne delpech,Marie-Jeanne,Delpech,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-77.2,1740-05-15,taufe,Caussade,jean delpech Ladaunague,Jean,Delpech,vater,m,,bourgeois (Bürger),Sieur,Caussade,ja,,sicher,,1665,1724,jean-delpech-ladaunague
+C1740-77.3,1740-05-15,taufe,Caussade,Magdelaine dufour,Madeleine,Dufour,mutter,w,,,Demoiselle,Caussade,,,sicher,,1690,1725,madeleine-dufour
+C1740-77.4,1740-05-15,taufe,Caussade,jean philippis,Jean,Philippis,pate,m,,avocat en parlement (Advokat am Parlament),Maître,Saint-Antonin,,,sicher,,1655,1733,
+C1740-77.5,1740-05-15,taufe,Caussade,jeanne domingon,Jeanne,Domingon,patin,w,,,Demoiselle,,,,sicher,,1655,1733,
+C1740-77.6,1740-05-15,taufe,Caussade,jean Andrieu,Jean,Andrieu,pate_vertreter,m,,,Sieur,,ja,,sicher,,1655,1728,
+C1740-77.7,1740-05-15,taufe,Caussade,Marie delpech,Marie,Delpech,patin_vertreterin,w,,,Demoiselle,,ja,,sicher,,1655,1728,marie-delpech-patin
+C1740-78.1,1740-05-15,begraebnis,Caussade,guillaumette bonhommé,Guillaumette,Bonhommé,verstorben,w,70,,,Caussade,,,sicher,,1661,1679,
+C1740-78.2,1740-05-15,begraebnis,Caussade,d'hugues Lours,Hugues,Lours,ehemann,m,,tailleur (Schneider),,Caussade,,nein,sicher,,1610,1722,
+C1740-78.3,1740-05-15,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-78.4,1740-05-15,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-79.1,1740-05-18,taufe,Caussade,jerôme vigourdan,Jérôme,Vigourdan,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-79.2,1740-05-18,taufe,Caussade,joseph vigourdan,Joseph,Vigourdan,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1665,1724,joseph-vigourdan
+C1740-79.3,1740-05-18,taufe,Caussade,jeanne Roüilhé,Jeanne,Rouilhé,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-rulie
+C1740-79.4,1740-05-18,taufe,Caussade,jerome Roüilhé,Jérôme,Rouilhé,pate,m,,chirurgien (Wundarzt),Sieur,L'Hospitalet,,,sicher,,1655,1733,
+C1740-79.5,1740-05-18,taufe,Caussade,Claude Bovar,Claude,Bovar,pate_vertreter,m,,,Sieur,,ja,,sicher,,1655,1728,claude-bovar
+C1740-79.6,1740-05-18,taufe,Caussade,marie vigourdan Bovar,Marie,Vigourdan,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,marie-vigourdan
+C1740-80.1,1740-05-19,taufe,Caussade,Elizabeth Raynal,Elisabeth,Raynal,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-80.2,1740-05-19,taufe,Caussade,pierre Raynal,Pierre,Raynal,vater,m,,,,Caussade,,,sicher,,1665,1724,pierre-raynal-maurer
+C1740-80.3,1740-05-19,taufe,Caussade,catherine peyrieres,Catherine,Peyrières,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-peyrieres
+C1740-80.4,1740-05-19,taufe,Caussade,pierre Cabos,Pierre,Cabos,pate,m,,cordonnier (Schuhmacher),,,ja,,sicher,,1655,1733,pierre-cabos-schuhmacher
+C1740-80.5,1740-05-19,taufe,Caussade,Elizabeth lonjou depeyrieres,Elisabeth,Lonjou,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-81.1,1740-05-22,taufe,Caussade,pierre Courcieres,Pierre,Courcières,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-81.2,1740-05-22,taufe,Caussade,d'Antoine Courcieres,Antoine,Courcières,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1665,1724,antoine-courcieres
+C1740-81.3,1740-05-22,taufe,Caussade,jeanne rousset,Jeanne,Rousset,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-rousset
+C1740-81.4,1740-05-22,taufe,Caussade,pierre Courcieres,Pierre,Courcières,pate,m,,,,,nein,,sicher,,1655,1733,pierre-courcieres-grossvater
+C1740-81.5,1740-05-22,taufe,Caussade,Marie duran,Marie,Duran,patin,w,,,,,nein,,sicher,,1655,1733,marie-duran
+C1740-82.1,1740-05-24,begraebnis,Caussade,toinette Massip,Antoinette,Massip,verstorben,w,90,,,Fenouillet (Caussade),,,sicher,,1639,1661,
+C1740-82.2,1740-05-24,begraebnis,Caussade,jean vigouroux,Jean,Vigouroux,ehemann,m,,brassier (Tagelöhner),,Fenouillet (Caussade),,,sicher,,1630,1722,jean-vigouroux-fenouillet
+C1740-82.3,1740-05-24,begraebnis,Caussade,jean vigouroux,Jean,Vigouroux,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-82.4,1740-05-24,begraebnis,Caussade,guillaume vigouroux,Guillaume,Vigouroux,zeuge,m,,,,,nein,,sicher,,1650,1726,guillaume-vigouroux
+C1740-83.1,1740-05-27,begraebnis,Caussade,Marie hommé,Marie,Hommé,verstorben,w,3.5,,,Benech (Caussade),,,sicher,,1735,1738,
+C1740-83.2,1740-05-27,begraebnis,Caussade,jean hommé,Jean,Hommé,vater,m,,laboureur (Bauer mit eigenem Gespann),,Benech (Caussade),,,sicher,,1665,1724,
+C1740-83.3,1740-05-27,begraebnis,Caussade,d'elizabeth prevot,Elisabeth,Prevot,mutter,w,,,,Benech (Caussade),,,sicher,,1690,1725,
+C1740-83.4,1740-05-27,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-83.5,1740-05-27,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-84.1,1740-05-29,taufe,Caussade,Jeanne tueth,Jeanne,Thuet,kind,w,,,,Caussade,,,sicher,,1740,1740,jeanne-thuet-1740
+C1740-84.2,1740-05-29,taufe,Caussade,Antoine tueth,Antoine,Thuet,vater,m,,marchand factureur (Tuchunternehmer),Sieur,Caussade,,,sicher,,1665,1724,antoine-thuet
+C1740-84.3,1740-05-29,taufe,Caussade,jeanne fournié,Jeanne,Fournier,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-fournier-thuet
+C1740-84.4,1740-05-29,taufe,Caussade,raymond hermene,Raymond,Hermène,pate,m,,peigneur de laine (Wollkämmer),,,nein,,sicher,,1655,1733,raymond-hermene
+C1740-84.5,1740-05-29,taufe,Caussade,jeanne Laforet,Jeanne,Laforêt,patin,w,,,,,nein,,sicher,,1655,1733,jeanne-laforet
+C1740-85.1,1740-06-01,heirat,Caussade,pierre Longuayrou,Pierre,Longairou,braeutigam,m,,,,Sartré (Caussade),,,sicher,,1670,1725,pierre-longairou-2
+C1740-85.2,1740-06-01,heirat,Caussade,Margueritte bris,Marguerite,Bris,braut,w,,,,Mirabel,,,unsicher,,1680,1727,
+C1740-85.3,1740-06-01,heirat,Caussade,Martial capdeville,Martial,Capdeville,ehemann,m,,travailleur (Arbeiter),,Mirabel,,nein,sicher,,1610,1722,
+C1740-85.4,1740-06-01,heirat,Caussade,jean boyé,Jean,Boyé,zeuge,m,,travailleur (Arbeiter),,,nein,,sicher,,1650,1726,
+C1740-85.5,1740-06-01,heirat,Caussade,jean Aurel,Jean,Aurel,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1650,1726,
+C1740-85.6,1740-06-01,heirat,Caussade,jean gouttiere,Jean,Gouttière,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-85.7,1740-06-01,heirat,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-85.8,1740-06-01,heirat,Caussade,grimal curé,,Grimal,erwaehnt,m,,curé (Pfarrer),Monsieur,Mirabel,,,sicher,,1650,1726,
+C1740-86.1,1740-06-01,taufe,Caussade,pierre bonet,Pierre,Bonet,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-86.2,1740-06-01,taufe,Caussade,jean bonet,Jean,Bonet,vater,m,,cordier (Seiler),,Caussade,,,sicher,,1665,1724,jean-bonnet-seiler
+C1740-86.3,1740-06-01,taufe,Caussade,guillaumette fontalba,Guillaumette,Fontalba,mutter,w,,,,Caussade,,,sicher,,1690,1725,guillaumette-fontalba
+C1740-86.4,1740-06-01,taufe,Caussade,pierre bonet,Pierre,Bonet,pate,m,,,,Caylus,nein,,sicher,,1655,1733,
+C1740-86.5,1740-06-01,taufe,Caussade,toinette massip,Antoinette,Massip,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-87.1,1740-06-01,taufe,Caussade,Denis Rebellet,Denis,Rebellet,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-87.2,1740-06-01,taufe,Caussade,jean Rebellet,Jean,Rebellet,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,jean-rebellet
+C1740-87.3,1740-06-01,taufe,Caussade,Marie Marcilhac,Marie,Marcilhac,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-marcilhac
+C1740-87.4,1740-06-01,taufe,Caussade,Denis gallot,Denis,Gallot,pate,m,,,Sieur,,ja,,sicher,,1655,1733,denis-gallot
+C1740-87.5,1740-06-01,taufe,Caussade,Margueritte Liausu,Marguerite,Liausu,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,marguerite-liausu
+C1740-88.1,1740-06-05,taufe,Caussade,Laurens Miquel,Laurens,Miquel,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-88.2,1740-06-05,taufe,Caussade,jean Miquel,Jean,Miquel,vater,m,,peigneur de laine (Wollkämmer),,Caussade,,,sicher,,1665,1724,jean-miquel
+C1740-88.3,1740-06-05,taufe,Caussade,Margueritte gibili,Marguerite,Gibili,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-gibilie
+C1740-88.4,1740-06-05,taufe,Caussade,Laurens grand,Laurens,Grand,pate,m,,travailleur (Arbeiter),,,nein,,sicher,,1655,1733,laurens-grand
+C1740-88.5,1740-06-05,taufe,Caussade,Marie Miquel de denayrou,Marie,Miquel,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-89.1,1740-06-05,begraebnis,Caussade,Antoine delpech,Antoine,Delpech,verstorben,m,58,hôte (Gastwirt),,Caussade,,,sicher,,1675,1689,
+C1740-89.2,1740-06-05,begraebnis,Caussade,d'hugues teulieres,Hugues,Teulières,zeuge,m,,garçon cordonnier (Schuhmachergeselle),,,nein,,sicher,,1650,1726,
+C1740-89.3,1740-06-05,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-90.1,1740-06-07,taufe,Caussade,Jean siriech,Jean,Sirech,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-90.2,1740-06-07,taufe,Caussade,pierre siriech,Pierre,Sirech,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,pierre-sirech
+C1740-90.3,1740-06-07,taufe,Caussade,genevieve fourés,Geneviève,Fourés,mutter,w,,,,Caussade,,,sicher,,1690,1725,genevieve-foures
+C1740-90.4,1740-06-07,taufe,Caussade,jean fourés,Jean,Fourés,pate,m,,maçon (Maurer),,,,,sicher,,1655,1733,
+C1740-90.5,1740-06-07,taufe,Caussade,jean siriech,Jean,Sirech,pate_vertreter,m,,garçon cordonnier (Schuhmachergeselle),,,nein,,sicher,,1655,1728,
+C1740-90.6,1740-06-07,taufe,Caussade,Marie Claris,Marie,Claris,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-91.1,1740-06-09,begraebnis,Caussade,Jean pujol,Jean,Pujol,verstorben,m,17,,,La Rengade (Caussade),,,sicher,,1720,1726,
+C1740-91.2,1740-06-09,begraebnis,Caussade,pierre pujol,Pierre,Pujol,vater,m,,,,La Rengade (Caussade),,nein,sicher,,1610,1724,
+C1740-91.3,1740-06-09,begraebnis,Caussade,claire st geniés,Claire,Saint-Geniès,mutter,w,,,,La Rengade (Caussade),,,sicher,,1690,1725,
+C1740-91.4,1740-06-09,begraebnis,Caussade,Jean pujol,Jean,Pujol,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-91.5,1740-06-09,begraebnis,Caussade,pierre Longanié,Pierre,Longanié,zeuge,m,,,,,nein,,unsicher,,1650,1726,
+C1740-92.1,1740-06-11,begraebnis,Caussade,Jeanne gavette,Jeanne,Gavette,verstorben,w,60,,,Caussade,,,sicher,,1672,1688,jeanne-gavette
+C1740-92.2,1740-06-11,begraebnis,Caussade,jean delpech,Jean,Delpech,ehemann,m,,tanneur (Gerber),,Caussade,,nein,sicher,,1610,1722,
+C1740-92.3,1740-06-11,begraebnis,Caussade,pierre rigou,Pierre,Rigou,zeuge,m,,,,,nein,,sicher,,1650,1726,pierre-rigou
+C1740-92.4,1740-06-11,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-93.1,1740-06-15,begraebnis,Caussade,Marthe de vielcastel,Marthe,de Vielcastel,verstorben,w,65,,,Caussade,,,sicher,,1667,1683,
+C1740-93.2,1740-06-15,begraebnis,Caussade,jean Aboulene,Jean,Aboulène,ehemann,m,,tailleur (Schneider),,Caussade,,,sicher,,1630,1722,
+C1740-93.3,1740-06-15,begraebnis,Caussade,jean Aboulene,Jean,Aboulène,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-93.4,1740-06-15,begraebnis,Caussade,pierre Aboulene,Pierre,Aboulène,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-94.1,1740-06-18,taufe,Caussade,Joseph granes,Joseph,Granes,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-94.2,1740-06-18,taufe,Caussade,bernard granes,Bernard,Granes,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,
+C1740-94.3,1740-06-18,taufe,Caussade,d'Elizabeth cambou,Elisabeth,Cambou,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-94.4,1740-06-18,taufe,Caussade,joseph cambou,Joseph,Cambou,pate,m,,,,,,,sicher,,1655,1733,
+C1740-94.5,1740-06-18,taufe,Caussade,joseph bories,Joseph,Bories,pate_vertreter,m,,peigneur de laine (Wollkämmer),,,ja,,sicher,,1655,1728,
+C1740-94.6,1740-06-18,taufe,Caussade,jeanne granes de roques,Jeanne,Granes,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-95.1,1740-06-27,taufe,Caussade,Jean periés,Jean,Périès,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-95.2,1740-06-27,taufe,Caussade,d'hugues periés,Hugues,Périès,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,hugues-perie
+C1740-95.3,1740-06-27,taufe,Caussade,Marie Marciel,Marie,Marciel,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-marciel
+C1740-95.4,1740-06-27,taufe,Caussade,jean delon,Jean,Delon,pate,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1655,1733,jean-delon-schuhmacher
+C1740-95.5,1740-06-27,taufe,Caussade,paule marciel,Paule,Marciel,patin,w,,,,,,,sicher,,1655,1733,
+C1740-95.6,1740-06-27,taufe,Caussade,jeanne delpech,Jeanne,Delpech,patin_vertreterin,w,,,,,nein,,sicher,,1655,1728,
+C1740-96.1,1740-06-27,begraebnis,Caussade,Jean pau,Jean,Pau,verstorben,m,70,métayer (Halbpächter),,La Tourrille (Caussade),,,sicher,,1661,1679,
+C1740-96.2,1740-06-27,begraebnis,Caussade,thomas pau,Thomas,Pau,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-96.3,1740-06-27,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-delteil
+C1740-97.1,1740-06-28,taufe,Caussade,françoise Richard,Françoise,Richard,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-97.2,1740-06-28,taufe,Caussade,d'Arnaud Richard,Arnaud,Richard,vater,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1665,1724,arnaud-richard
+C1740-97.3,1740-06-28,taufe,Caussade,marie delpech,Marie,Delpech,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-delpech
+C1740-97.4,1740-06-28,taufe,Caussade,guillaume delpech,Guillaume,Delpech,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-97.5,1740-06-28,taufe,Caussade,françoise delpech,Françoise,Delpech,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-98.1,1740-06-29,taufe,Caussade,jean pierre fonsagrive,Jean-Pierre,Fonsagrive,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-98.2,1740-06-29,taufe,Caussade,françois fonsagrive,François,Fonsagrive,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1665,1724,francois-fonsagrive
+C1740-98.3,1740-06-29,taufe,Caussade,Catherine fourniol,Catherine,Fourniols,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-fourniols
+C1740-98.4,1740-06-29,taufe,Caussade,jean fourniol,Jean,Fourniols,pate,m,,marchand (Kaufmann),Sieur,Castelnau,ja,,sicher,,1655,1733,jean-fourniols
+C1740-98.5,1740-06-29,taufe,Caussade,catherine fonsagrive,Catherine,Fonsagrive,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,
+C1740-99.1,1740-06-29,taufe,Caussade,Marie andrieu,Marie,Andrieu,kind,w,,,,Caussade,,,sicher,,1740,1740,marie-andrieu-kind
+C1740-99.2,1740-06-29,taufe,Caussade,jean andrieu,Jean,Andrieu,vater,m,,laboureur (Bauer mit eigenem Gespann),,Caussade,,,sicher,,1665,1724,jean-andrieu
+C1740-99.3,1740-06-29,taufe,Caussade,françoise daynés,Françoise,Dagnés,mutter,w,,,,Caussade,,,sicher,,1690,1725,francoise-daynes
+C1740-99.4,1740-06-29,taufe,Caussade,jaques dàynés,Jacques,Dagnés,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-99.5,1740-06-29,taufe,Caussade,marie Delbreil,Marie,Delbreil,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-100.1,1740-07-02,taufe,Caussade,pierre Boudet,Pierre,Boudet,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-100.2,1740-07-02,taufe,Caussade,pierre Boudet,Pierre,Boudet,vater,m,,marchand (Kaufmann),Sieur,Caussade,,,sicher,,1665,1724,pierre-boudet
+C1740-100.3,1740-07-02,taufe,Caussade,Anne duc,Anne,Duc,mutter,w,,,Demoiselle,Caussade,,,sicher,,1690,1725,anne-duc
+C1740-100.4,1740-07-02,taufe,Caussade,pierre bergines,Pierre,Bergines,pate,m,,laboureur (Bauer mit eigenem Gespann),,,nein,,sicher,,1655,1733,pierre-bergines
+C1740-100.5,1740-07-02,taufe,Caussade,Marie conté,Marie,Conté,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-101.1,1740-07-03,taufe,Caussade,Jean Mourgués,Jean,Mourgués,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-101.2,1740-07-03,taufe,Caussade,barthelemi Mourgués,Barthélemy,Mourgués,vater,m,,maçon (Maurer),,Caussade,,,sicher,,1665,1724,barthelemy-mourgues
+C1740-101.3,1740-07-03,taufe,Caussade,catherine grimal,Catherine,Grimal,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-grimal
+C1740-101.4,1740-07-03,taufe,Caussade,jean rival,Jean,Rival,pate,m,,chaudronnier (Kesselschmied),,,ja,,sicher,,1655,1733,jean-rival
+C1740-101.5,1740-07-03,taufe,Caussade,jeanne deilhes,Jeanne,Deilhes,patin,w,,,,,,,sicher,,1655,1733,
+C1740-101.6,1740-07-03,taufe,Caussade,catherine guian,Catherine,Guian,patin_vertreterin,w,,,,,nein,,unsicher,,1655,1728,
+C1740-102.1,1740-07-04,begraebnis,Caussade,Catherine delpech,Catherine,Delpech,verstorben,w,33,,,Caussade,,,sicher,,1703,1711,catherine-delpech
+C1740-102.2,1740-07-04,begraebnis,Caussade,pierre rigou,Pierre,Rigou,ehemann,m,,tisserand (Weber),,Caussade,,,sicher,,1630,1722,pierre-rigou
+C1740-102.3,1740-07-04,begraebnis,Caussade,pierre rigou,Pierre,Rigou,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-102.4,1740-07-04,begraebnis,Caussade,jean grimal,Jean,Grimal,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-103.1,1740-07-04,begraebnis,Caussade,françoise treillou,Françoise,Treillou,verstorben,w,0.164,,,Caussade,,,sicher,,1738,1741,francoise-treillou-kind
+C1740-103.2,1740-07-04,begraebnis,Caussade,jean treillou,Jean,Treillou,vater,m,,,,Caussade,,,sicher,,1665,1724,jean-treillou
+C1740-103.3,1740-07-04,begraebnis,Caussade,petronille balés,Pétronille,Valès,mutter,w,,,,Caussade,,,sicher,,1690,1725,petronille-vales
+C1740-103.4,1740-07-04,begraebnis,Caussade,jean treillou,Jean,Treillou,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-103.5,1740-07-04,begraebnis,Caussade,jean grimal,Jean,Grimal,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-104.1,1740-07-06,taufe,Caussade,Jean pierre Laurens,Jean-Pierre,Laurens,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-104.2,1740-07-06,taufe,Caussade,jean Laurens,Jean,Laurens,vater,m,,maréchal (Hufschmied),,Caussade,,,sicher,,1665,1724,jean-laurens
+C1740-104.3,1740-07-06,taufe,Caussade,jeanne massip,Jeanne,Massip,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-massip
+C1740-104.4,1740-07-06,taufe,Caussade,jean pierre rival,Jean-Pierre,Rival,pate,m,,cordonnier (Schuhmacher),,,ja,,sicher,,1655,1733,jean-pierre-rival-schuhmacher
+C1740-104.5,1740-07-06,taufe,Caussade,Magdeleine de Lhosté,Madeleine,de Lhosté,patin,w,,,,Montauban,nein,,sicher,,1655,1733,
+C1740-105.1,1740-07-06,taufe,Caussade,Marie Sicard,Marie,Sicard,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-105.2,1740-07-06,taufe,Caussade,d'André sicard,André,Sicard,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,andre-sicard
+C1740-105.3,1740-07-06,taufe,Caussade,d'heleine bassac,Hélène,Bassac,mutter,w,,,,Caussade,,,sicher,,1690,1725,helene-bassac
+C1740-105.4,1740-07-06,taufe,Caussade,Leonard prevot,Léonard,Prevot,pate,m,,garçon cordonnier (Schuhmachergeselle),,,nein,,sicher,,1655,1733,
+C1740-105.5,1740-07-06,taufe,Caussade,Marie Sicard de roumegous,Marie,Sicard,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-106.1,1740-07-10,taufe,Caussade,Raymonde Roques,Raymonde,Roques,kind,w,,,,Sol (Caussade),,,sicher,,1740,1740,
+C1740-106.2,1740-07-10,taufe,Caussade,pierre roques,Pierre,Roques,vater,m,,laboureur (Bauer mit eigenem Gespann),,Sol (Caussade),,,sicher,,1665,1724,pierre-roques
+C1740-106.3,1740-07-10,taufe,Caussade,jeanne Richard,Jeanne,Richard,mutter,w,,,,Sol (Caussade),,,sicher,,1690,1725,jeanne-richard
+C1740-106.4,1740-07-10,taufe,Caussade,Raymond vergnhes,Raymond,Vergnes,pate,m,,,,Sainte-Victoire,nein,,sicher,,1655,1733,
+C1740-106.5,1740-07-10,taufe,Caussade,Raymonde Roques,Raymonde,Roques,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-107.1,1740-07-10,begraebnis,Caussade,Jean grieumard,Jean,Grieumard,verstorben,m,82,menuisier (Tischler),,Caussade,,,sicher,,1648,1668,
+C1740-107.2,1740-07-10,begraebnis,Caussade,françois grimal,François,Grimal,zeuge,m,,tailleur (Schneider),,,nein,,sicher,,1650,1726,francois-grimal-schneider
+C1740-107.3,1740-07-10,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-108.1,1740-07-13,begraebnis,Caussade,Marie Andrieu,Marie,Andrieu,verstorben,w,0.041,,,Caussade,,,sicher,,1738,1741,marie-andrieu-kind
+C1740-108.2,1740-07-13,begraebnis,Caussade,jean Andrieu,Jean,Andrieu,vater,m,,laboureur (Bauer mit eigenem Gespann),,Caussade,,,sicher,,1665,1724,jean-andrieu
+C1740-108.3,1740-07-13,begraebnis,Caussade,françoise daynés,Françoise,Dagnés,mutter,w,,,,Caussade,,,sicher,,1690,1725,francoise-daynes
+C1740-108.4,1740-07-13,begraebnis,Caussade,jean Andrieu,Jean,Andrieu,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-108.5,1740-07-13,begraebnis,Caussade,jacques Andrieu,Jacques,Andrieu,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-109.1,1740-07-13,taufe,Caussade,Jean grimal,Jean,Grimal,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-109.2,1740-07-13,taufe,Caussade,Jean grimal,Jean,Grimal,vater,m,,tailleur (Schneider),,Caussade,,,sicher,,1665,1724,
+C1740-109.3,1740-07-13,taufe,Caussade,claire seinchet,Claire,Seinchet,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-109.4,1740-07-13,taufe,Caussade,jean seinchet,Jean,Seinchet,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-109.5,1740-07-13,taufe,Caussade,Catherine grimal,Catherine,Grimal,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-110.1,1740-07-21,taufe,Caussade,toinette Cray,Antoinette,Crays,kind,w,,,,La Rengade (Caussade),,,sicher,,1740,1740,
+C1740-110.2,1740-07-21,taufe,Caussade,pierre cray,Pierre,Crays,vater,m,,brassier (Tagelöhner),,La Rengade (Caussade),,,sicher,,1665,1724,pierre-crays
+C1740-110.3,1740-07-21,taufe,Caussade,jeanne vidal,Jeanne,Vidal,mutter,w,,,,La Rengade (Caussade),,,sicher,,1690,1725,jeanne-vidal
+C1740-110.4,1740-07-21,taufe,Caussade,guillaume Miquel,Guillaume,Miquel,pate,m,,,,,ja,,sicher,,1655,1733,
+C1740-110.5,1740-07-21,taufe,Caussade,toinette bedé,Antoinette,Bedé,patin,w,,,,Septfonds,nein,,sicher,,1655,1733,
+C1740-111.1,1740-07-23,taufe,Caussade,Jean Lacan,Jean,Lacan,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-111.2,1740-07-23,taufe,Caussade,guillaume Lacan,Guillaume,Lacan,vater,m,,forgeron (Schmied),,Caussade,,,sicher,,1665,1724,
+C1740-111.3,1740-07-23,taufe,Caussade,Margueritte cavalié,Marguerite,Cavalié,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-111.4,1740-07-23,taufe,Caussade,Jean combarieu,Jean,Combarieu,pate,m,,tanneur (Gerber),,,ja,,sicher,,1655,1733,jean-combarieu-kaufmann
+C1740-111.5,1740-07-23,taufe,Caussade,marguerite maurel,Marguerite,Maurel,patin,w,,,,,ja,,sicher,,1655,1733,
+C1740-112.1,1740-07-25,taufe,Caussade,Elizabeth Rey,Elisabeth,Rey,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-112.2,1740-07-25,taufe,Caussade,thomas Rey,Thomas,Rey,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,thomas-rey
+C1740-112.3,1740-07-25,taufe,Caussade,catherine aliés,Catherine,Aliès,mutter,w,,,,Caussade,,,sicher,,1690,1725,catherine-alies
+C1740-112.4,1740-07-25,taufe,Caussade,pierre delpech,Pierre,Delpech,pate,m,,marchand (Kaufmann),Sieur,,ja,,sicher,,1655,1733,pierre-delpech-caussade
+C1740-112.5,1740-07-25,taufe,Caussade,Elizabeth delpech,Elisabeth,Delpech,patin,w,,,,,,,sicher,,1655,1733,
+C1740-112.6,1740-07-25,taufe,Caussade,Antoine clemens,Antoine,Clémens,pate_vertreter,m,,,,,ja,,sicher,,1655,1728,
+C1740-112.7,1740-07-25,taufe,Caussade,anne delrieu,Anne,Delrieu,patin_vertreterin,w,,,,,nein,,sicher,,1655,1728,
+C1740-113.1,1740-07-28,taufe,Caussade,pierre solinhac,Pierre,Soulinhac,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-113.2,1740-07-28,taufe,Caussade,jean solinhac,Jean,Soulinhac,vater,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1665,1724,jean-soulinhac
+C1740-113.3,1740-07-28,taufe,Caussade,françoise bru,Françoise,de Brun,mutter,w,,,,Caussade,,,sicher,,1690,1725,francoise-de-brun
+C1740-113.4,1740-07-28,taufe,Caussade,pierre solinhac,Pierre,Soulinhac,pate,m,,tisserand (Weber),,,nein,,sicher,,1655,1733,pierre-soulinhac
+C1740-113.5,1740-07-28,taufe,Caussade,Anne cros,Anne,Cros,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-114.1,1740-07-28,taufe,Caussade,Rose Lacassaigne,Rose,Lacassaigne,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-114.2,1740-07-28,taufe,Caussade,jean Lacassaigne,Jean,Lacassaigne,vater,m,,peigneur de laine (Wollkämmer),,Caussade,,,sicher,,1665,1724,jean-lacassaigne
+C1740-114.3,1740-07-28,taufe,Caussade,margueritte chaquela,Marguerite,Chacala,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-chacala
+C1740-114.4,1740-07-28,taufe,Caussade,Louis Ambroise de Lausieres,Louis-Ambroise,de Lauzières,pate,m,,officier d'infanterie (Infanterieoffizier),Adel,Belfort,ja,,sicher,,1655,1733,
+C1740-114.5,1740-07-28,taufe,Caussade,Rose de dupré,Rose,de Dupré,patin,w,,,Demoiselle,,ja,,sicher,,1655,1733,rose-de-dupre
+C1740-115.1,1740-08-05,taufe,Caussade,geraud Malmari,Géraud,Malmary,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-115.2,1740-08-05,taufe,Caussade,Antoine Malmari,Antoine,Malmary,vater,m,,,,Caussade,,,sicher,,1665,1724,
+C1740-115.3,1740-08-05,taufe,Caussade,elizabeth Arade,Elisabeth,Arades,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-115.4,1740-08-05,taufe,Caussade,geraud Malmari,Géraud,Malmary,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-115.5,1740-08-05,taufe,Caussade,Anne Longueville,Anne,Longueville,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-116.1,1740-08-10,begraebnis,Caussade,pierre bouyssou,Pierre,Bouyssou,verstorben,m,50,cordonnier (Schuhmacher),,Caussade,,,sicher,,1684,1696,pierre-bouyssou
+C1740-116.2,1740-08-10,begraebnis,Caussade,raymond grimal,Raymond,Grimal,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-116.3,1740-08-10,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-117.1,1740-08-15,taufe,Caussade,Marie jeanne villeneuve,Marie-Jeanne,Villeneuve,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-117.2,1740-08-15,taufe,Caussade,pierre villeneuve,Pierre,Villeneuve,vater,m,,sarger (Sergeweber),,Caussade,,,sicher,,1665,1724,
+C1740-117.3,1740-08-15,taufe,Caussade,jeanne courtés,Jeanne,Courtés,mutter,w,,,,Caussade,,,sicher,,1690,1725,
+C1740-117.4,1740-08-15,taufe,Caussade,francois guilhau,François,Guilhau,pate,m,,,,,ja,,sicher,,1655,1733,francois-guilhau
+C1740-117.5,1740-08-15,taufe,Caussade,jeanne bayol,Jeanne,Bayol,patin,w,,,,,ja,,sicher,,1655,1733,jeanne-bayol
+C1740-118.1,1740-08-16,taufe,Caussade,Jacques Carnejat,Jacques,Carnejat,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-118.2,1740-08-16,taufe,Caussade,jean carnejat,Jean,Carnejat,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1665,1724,jean-carnejac
+C1740-118.3,1740-08-16,taufe,Caussade,Margueritte gardes,Marguerite,Gardes,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-gardes
+C1740-118.4,1740-08-16,taufe,Caussade,jacques Miquel,Jacques,Miquel,pate,m,,,,Lapenche,nein,,sicher,,1655,1733,
+C1740-118.5,1740-08-16,taufe,Caussade,jeanne bourrel de gardes,Jeanne,Bourrel,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-119.1,1740-08-17,taufe,Caussade,Jean Laserre,Jean,Lasserre,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-119.2,1740-08-17,taufe,Caussade,jean Laserre,Jean,Lasserre,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1665,1724,jean-laserre-junior
+C1740-119.3,1740-08-17,taufe,Caussade,marie bories,Marie,Bories,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-bories
+C1740-119.4,1740-08-17,taufe,Caussade,jean Laserre,Jean,Lasserre,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-119.5,1740-08-17,taufe,Caussade,catherine bec,Catherine,Bec,patin,w,,,,,ja,,sicher,,1655,1733,
+C1740-120.1,1740-08-24,begraebnis,Caussade,d'un garçon,,Paris,verstorben,m,0,,,Caussade,,,sicher,,1739,1741,
+C1740-120.2,1740-08-24,begraebnis,Caussade,Raymond paris,Raymond,Paris,vater,m,,boulanger (Bäcker),,Caussade,,,sicher,,1665,1724,raymond-paris
+C1740-120.3,1740-08-24,begraebnis,Caussade,Claire delpech,Claire,Delpech,mutter,w,,,,Caussade,,,sicher,,1690,1725,claire-delpech
+C1740-120.4,1740-08-24,begraebnis,Caussade,catherine sarrobert,Catherine,Sarrobert,hebamme,w,,sage-femme (Hebamme),,,,,sicher,,1650,1726,catherine-sarroubert
+C1740-120.5,1740-08-24,begraebnis,Caussade,jean Lassaignes,Jean,Lassaigne,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-120.6,1740-08-24,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-121.1,1740-08-29,taufe,Caussade,Margueritte Lacombe,Marguerite,Lacombe,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-121.2,1740-08-29,taufe,Caussade,guillaume Lacombe,Guillaume,Lacombe,vater,m,,brassier (Tagelöhner),,Caussade,,,sicher,,1665,1724,guillaume-lacombe-taglohner
+C1740-121.3,1740-08-29,taufe,Caussade,Jeanne pecontal,Jeanne,Picontal,mutter,w,,,,Caussade,,,sicher,,1690,1725,jeanne-pechcontal
+C1740-121.4,1740-08-29,taufe,Caussade,gabert rau,Gabert,Rau,pate,m,,garçon cordonnier (Schuhmachergeselle),,,nein,,sicher,,1655,1733,
+C1740-121.5,1740-08-29,taufe,Caussade,Margueritte cas,Marguerite,Cas,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-122.1,1740-08-30,taufe,Caussade,Jean Sol,Jean,Sol,kind,m,,,,Catalos (Caussade),,,sicher,,1740,1740,
+C1740-122.2,1740-08-30,taufe,Caussade,Bernard Sol,Bernard,Sol,vater,m,,laboureur (Bauer mit eigenem Gespann),,Catalos (Caussade),,,sicher,,1665,1724,bernard-sol
+C1740-122.3,1740-08-30,taufe,Caussade,Marie teulieres,Marie,Teulières,mutter,w,,,,Catalos (Caussade),,,sicher,,1690,1725,marie-teulieres-sol
+C1740-122.4,1740-08-30,taufe,Caussade,Jean teulieres,Jean,Teulières,pate,m,,,,,,,sicher,,1655,1733,
+C1740-122.5,1740-08-30,taufe,Caussade,jean pau,Jean,Pau,pate_vertreter,m,,,,,nein,,sicher,,1655,1728,
+C1740-122.6,1740-08-30,taufe,Caussade,Margueritte souillé,Marguerite,Souillé,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-123.1,1740-09-02,taufe,Caussade,Joseph Roumegous,Joseph,Roumégous,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-123.2,1740-09-02,taufe,Caussade,jacques Roumegous,Jacques,Roumégous,vater,m,,maître cordonnier (Schuhmachermeister),,Caussade,,,sicher,,1665,1724,jacques-roumegous
+C1740-123.3,1740-09-02,taufe,Caussade,marie sicard,Marie,Sicard,mutter,w,,,,Caussade,,,sicher,,1690,1725,marie-sicard
+C1740-123.4,1740-09-02,taufe,Caussade,joseph Laserre,Joseph,Lasserre,pate,m,,boulanger (Bäcker),,,ja,,sicher,,1655,1733,joseph-lasserre-baecker
+C1740-123.5,1740-09-02,taufe,Caussade,jeanne marie roumegous,Jeanne-Marie,Roumégous,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-124.1,1740-09-08,begraebnis,Caussade,d'une fille,,Fournié,verstorben,w,0,,,Caussade,,,sicher,,1739,1741,
+C1740-124.2,1740-09-08,begraebnis,Caussade,raymond fournié,Raymond,Fournié,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1665,1724,raymond-fournie
+C1740-124.3,1740-09-08,begraebnis,Caussade,Roze dubroy,Rose,Dubroy,mutter,w,,,,Caussade,,,sicher,,1690,1725,rose-dubroy
+C1740-124.4,1740-09-08,begraebnis,Caussade,catherine sarrobert,Catherine,Sarrobert,hebamme,w,,sage-femme (Hebamme),,,,,sicher,,1650,1726,catherine-sarroubert
+C1740-124.5,1740-09-08,begraebnis,Caussade,raymond fournié,Raymond,Fournié,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-124.6,1740-09-08,begraebnis,Caussade,jacques dubroy,Jacques,Dubroy,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-dubroy
+C1740-125.1,1740-09-11,taufe,Caussade,Marie Elizabeth barthe,Marie-Elisabeth,Barthe,kind,w,,,,Caussade,,,sicher,,1740,1740,
+C1740-125.2,1740-09-11,taufe,Caussade,jean barthe,Jean,Barthe,vater,m,,travailleur (Arbeiter),,Caussade,,,sicher,,1665,1724,jean-barthe
+C1740-125.3,1740-09-11,taufe,Caussade,margueritte bec,Marguerite,Bec,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-bee
+C1740-125.4,1740-09-11,taufe,Caussade,pierre barthe,Pierre,Barthe,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-125.5,1740-09-11,taufe,Caussade,marie barthe,Marie,Barthe,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-126.1,1740-09-11,begraebnis,Caussade,Jeanne vigourdan,Jeanne,Vigourdan,verstorben,w,65,,,Caussade,,,sicher,,1667,1683,
+C1740-126.2,1740-09-11,begraebnis,Caussade,jean Massip,Jean,Massip,ehemann,m,,hôte (Gastwirt),,Caussade,,nein,sicher,,1610,1722,
+C1740-126.3,1740-09-11,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-126.4,1740-09-11,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-delteil
+C1740-127.1,1740-09-14,begraebnis,Caussade,Roze dubroy,Rose,Dubroy,verstorben,w,42,,,Caussade,,,sicher,,1692,1704,rose-dubroy
+C1740-127.2,1740-09-14,begraebnis,Caussade,Raymond fournié,Raymond,Fournié,ehemann,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1630,1722,raymond-fournie
+C1740-127.3,1740-09-14,begraebnis,Caussade,Raymond fournié,Raymond,Fournié,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-127.4,1740-09-14,begraebnis,Caussade,jacques dubroy,Jacques,Dubroy,zeuge,m,,,,,nein,,sicher,,1650,1726,jacques-dubroy
+C1740-128.1,1740-09-18,taufe,Caussade,Antoine veyrés,Antoine,Veyrès,kind,m,,,,Caussade,,,sicher,,1740,1740,
+C1740-128.2,1740-09-18,taufe,Caussade,françois veyrés,François,Veyrès,vater,m,,tisserand (Weber),,Caussade,,,sicher,,1665,1724,francois-veyres
+C1740-128.3,1740-09-18,taufe,Caussade,Margueritte barthe,Marguerite,Barthes,mutter,w,,,,Caussade,,,sicher,,1690,1725,marguerite-barthes
+C1740-128.4,1740-09-18,taufe,Caussade,Antoine barthe,Antoine,Barthe,pate,m,,,,Saint-Julien,nein,,sicher,,1655,1733,
+C1740-128.5,1740-09-18,taufe,Caussade,margueritte veyrés,Marguerite,Veyrès,patin,w,,,,,,,sicher,,1655,1733,
+C1740-128.6,1740-09-18,taufe,Caussade,jeanne rau,Jeanne,Rau,patin_vertreterin,w,,,,,nein,,sicher,,1655,1728,
+C1740-129.1,1740-09-21,taufe,Caussade,Raymonde noyé,Raymonde,Noyé,kind,w,,,,Grieumard (Caussade),,,sicher,,1740,1740,
+C1740-129.2,1740-09-21,taufe,Caussade,françois noyé,François,Noyé,vater,m,,brassier (Tagelöhner),,Grieumard (Caussade),,,sicher,,1665,1724,francois-noye
+C1740-129.3,1740-09-21,taufe,Caussade,d'Anne Andrieu,Anne,Andrieu,mutter,w,,,,Grieumard (Caussade),,,sicher,,1690,1725,anne-andrieu
+C1740-129.4,1740-09-21,taufe,Caussade,jean grieumard,Jean,Grieumard,pate,m,,,,,nein,,sicher,,1655,1733,
+C1740-129.5,1740-09-21,taufe,Caussade,Raymonde canihac,Raymonde,Canihac,patin,w,,,,,nein,,sicher,,1655,1733,
+C1740-130.1,1740-09-22,heirat,Caussade,Michel Lugan,Michel,Lugan,braeutigam,m,,,,Lugan-Bas (Monteils),,,sicher,,1670,1725,
+C1740-130.2,1740-09-22,heirat,Caussade,jean Lugan,Jean,Lugan,vater_braeutigam,m,,travailleur (Arbeiter),,Lugan-Bas (Monteils),,,sicher,,1630,1708,
+C1740-130.3,1740-09-22,heirat,Caussade,jeanne cayla,Jeanne,Cayla,mutter_braeutigam,w,,,,Lugan-Bas (Monteils),,,sicher,,1630,1710,
+C1740-130.4,1740-09-22,heirat,Caussade,Raymonde canihac,Raymonde,Canihac,braut,w,,,,Grieumard (Caussade),,,sicher,,1680,1727,
+C1740-130.5,1740-09-22,heirat,Caussade,Antoine canihac,Antoine,Canihac,vater_braut,m,,travailleur (Arbeiter),,Grieumard (Caussade),,,sicher,,1630,1708,
+C1740-130.6,1740-09-22,heirat,Caussade,toinette Lapile,Antoinette,Lapeile,mutter_braut,w,,,,Grieumard (Caussade),,,sicher,,1630,1710,
+C1740-130.7,1740-09-22,heirat,Caussade,jean Lugan,Jean,Lugan,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-130.8,1740-09-22,heirat,Caussade,jean Lugan,Jean,Lugan,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-130.9,1740-09-22,heirat,Caussade,Antoine canihac,Antoine,Canihac,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-130.10,1740-09-22,heirat,Caussade,françois bourel,François,Bourrel,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-130.11,1740-09-22,heirat,Caussade,mr Martin,,Martin,erwaehnt,m,,curé (Pfarrer),Monsieur,Monteils,,,sicher,,1650,1726,
+C1740-131.1,1740-09-27,heirat,Caussade,jacques massieye,Jacques,Massieye,braeutigam,m,,marchand (Kaufmann),,Caussade,ja,,sicher,,1670,1725,jacques-massieye
+C1740-131.2,1740-09-27,heirat,Caussade,barthelimi massieye,Barthélemy,Massieye,vater_braeutigam,m,,,,Caussade,,nein,sicher,,1610,1708,barthelemy-massieye
+C1740-131.3,1740-09-27,heirat,Caussade,catherine bonnefoy,Catherine,Bonnefoy,mutter_braeutigam,w,,,,Caussade,,nein,sicher,,1610,1710,
+C1740-131.4,1740-09-27,heirat,Caussade,jeanne calmettes,Jeanne,Calmettes,braut,w,,,,Caussade,,,sicher,,1680,1727,jeanne-calmettes
+C1740-131.5,1740-09-27,heirat,Caussade,claude calmettes,Claude,Calmettes,vater_braut,m,,marchand clavetié (Nagelschmied und Händler),,Caussade,,,sicher,,1630,1708,claude-calmettes
+C1740-131.6,1740-09-27,heirat,Caussade,jeanne danduran,Jeanne,Danduran,mutter_braut,w,,,,Caussade,,,sicher,,1630,1710,jeanne-anduran
+C1740-131.7,1740-09-27,heirat,Caussade,claude calmettes,Claude,Calmettes,zeuge,m,,,,,nein,,sicher,,1650,1726,
+C1740-131.8,1740-09-27,heirat,Caussade,pierre calmettes,Pierre,Calmettes,zeuge,m,,,,,ja,,sicher,,1650,1726,pierre-calmettes-haendler
+C1740-131.9,1740-09-27,heirat,Caussade,jean grieumard,Jean,Grieumard,zeuge,m,,boulanger (Bäcker),,,ja,,sicher,,1650,1726,jean-grieumard-2
+C1740-131.10,1740-09-27,heirat,Caussade,Antoine fonssagrives,Antoine,Fonsagrive,zeuge,m,,,,,ja,,sicher,,1650,1726,antoine-fonsagrive
+C1740-132.1,1740-09-27,heirat,Caussade,jean vigouroux,Jean,Vigouroux,braeutigam,m,,,,Fenouillet (Caussade),,,sicher,,1670,1725,jean-vigouroux-fenouillet
+C1740-132.2,1740-09-27,heirat,Caussade,Louise gardes,Louise,Gardes,braut,w,,,,Caussade,,,sicher,,1680,1727,
+C1740-132.3,1740-09-27,heirat,Caussade,guillaume vigouroux,Guillaume,Vigouroux,zeuge,m,,,,,nein,,sicher,,1650,1726,guillaume-vigouroux
+C1740-132.4,1740-09-27,heirat,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1650,1726,jean-pierre-bosq-zeuge
+C1740-132.5,1740-09-27,heirat,Caussade,jean grieumard,Jean,Grieumard,zeuge,m,,boulanger (Bäcker),,,ja,,sicher,,1650,1726,jean-grieumard-2
+C1740-132.6,1740-09-27,heirat,Caussade,Antoine fonssagrive,Antoine,Fonsagrive,zeuge,m,,,,,ja,,sicher,,1650,1726,antoine-fonsagrive
+C1740-133.1,1740-09-28,heirat,Caussade,Antoine beranger,Antoine,Béranger,braeutigam,m,,épinglier (Nadler),,Caussade,ja,,sicher,,1670,1725,
+C1740-133.2,1740-09-28,heirat,Caussade,jean beranger,Jean,Béranger,vater_braeutigam,m,,,,Caussade,,nein,sicher,,1610,1708,
+C1740-133.3,1740-09-28,heirat,Caussade,jacquette terrade,Jacquette,Terrade,mutter_braeutigam,w,,,,Caussade,,nein,unsicher,,1610,1710,
+C1740-133.4,1740-09-28,heirat,Caussade,Marthe gerlié,Marthe,Gerlié,braut,w,,,,Caussade,ja,,sicher,,1680,1727,marthe-gerlie
+C1740-133.5,1740-09-28,heirat,Caussade,Arnaud gerlié,Arnaud,Gerlié,vater_braut,m,,marchand facturier (Tuchunternehmer),Sieur,Caussade,,,sicher,,1630,1708,arnaud-gerlie-2
+C1740-133.6,1740-09-28,heirat,Caussade,jeanne d'Archetes,Jeanne,Archetes,mutter_braut,w,,,,Caussade,,,sicher,,1630,1710,jeanne-archetes
+C1740-133.7,1740-09-28,heirat,Caussade,Arnaud gerlié,Arnaud,Gerlié,zeuge,m,,,,,ja,,sicher,,1650,1726,
+C1740-133.8,1740-09-28,heirat,Caussade,baptiste gerlié,Baptiste,Gerlié,zeuge,m,,,,,ja,,sicher,,1650,1726,baptiste-gerlie
+C1740-133.9,1740-09-28,heirat,Caussade,Antoine fonssagrives,Antoine,Fonsagrive,zeuge,m,,épinglier (Nadler),,,ja,,sicher,,1650,1726,antoine-fonsagrive
+C1740-133.10,1740-09-28,heirat,Caussade,françois fonssagrives,François,Fonsagrive,zeuge,m,,épinglier (Nadler),,,ja,,sicher,,1650,1726,francois-fonsagrive
+C1740-133.11,1740-09-28,heirat,Caussade,Gerlié curé,,Gerlié,unterzeichner,m,,curé (Pfarrer),Monsieur,,ja,,sicher,,1650,1726,gerlie-francois
+C1740-134.1,1740-10-03,begraebnis,Caussade,Catherine Delteil,Catherine,Delteil,verstorben,w,14,,,Caussade,,,sicher,,1724,1728,
+C1740-134.2,1740-10-03,begraebnis,Caussade,pierre Delteil,Pierre,Delteil,vater,m,,maréchal ferrant (Hufschmied),,Caussade,,,sicher,,1665,1724,
+C1740-134.3,1740-10-03,begraebnis,Caussade,marie Bonhommé,Marie,Bonhommé,mutter,w,,,,Caussade,,,sicher,,1690,1725,
 C1747-0.1,1747-10-18,amtspersonen,Caussade,Feyt Curé,,Feyt,priester,m,,curé (Pfarrer),,Caussade,ja,,sicher,,1659,1723,joseph-feyt
 C1747-0.2,1747-10-18,amtspersonen,Caussade,Lacroix curé de floyrac,,Lacroix,priester,m,,curé de Floyrac (Pfarrer von Floyrac),,Floyrac,ja,,sicher,,1659,1723,lacroix-vikar
 C1747-0.3,1747-10-18,amtspersonen,Caussade,Montaignes vic,,Montaignes,priester,m,,vicaire (Vikar),,Caussade,ja,,sicher,,1659,1723,

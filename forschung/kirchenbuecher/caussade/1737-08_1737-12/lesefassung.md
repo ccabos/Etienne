@@ -116,8 +116,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-2.1 | Marguerite bonhommé | Kind | Sartré (Caussade) |  |
-| C1737b-2.2 | jean bonhomé | Vater | brassier (Tagelöhner); Sartré (Caussade) |  |
-| C1737b-2.3 | jeanne vignes | Mutter | Sartré (Caussade) |  |
+| C1737b-2.2 | jean bonhomé | Vater | brassier (Tagelöhner); Sartré (Caussade) | Jean Bonhomme, Tagelöhner |
+| C1737b-2.3 | jeanne vignes | Mutter | Sartré (Caussade) | Jeanne Vignes, verh. Bonhomme |
 | C1737b-2.4 | Antoine vignes | Pate | Saint-Vincent; kann nicht unterschreiben |  |
 | C1737b-2.5 | marguerite perri | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -206,7 +206,7 @@ Lacroix vic‹aire›
 | C1737b-5.1 | Pierre Calmettes | Bräutigam | trafiquant (Händler); Faubourg (Caussade); unterschreibt | Pierre Calmettes, Händler |
 | C1737b-5.2 | claude calmetes | Vater des Bräutigams | Faubourg (Caussade) | Claude Calmettes |
 | C1737b-5.3 | jeanne d'anduran | Mutter des Bräutigams | Faubourg (Caussade) | Jeanne Anduran, verh. Calmettes |
-| C1737b-5.4 | jeanne prunieres | Braut | Les Ombrals (Nègrepelisse) |  |
+| C1737b-5.4 | jeanne prunieres | Braut | Les Ombrals (Nègrepelisse) | Jeanne Prunières, verh. Calmettes |
 | C1737b-5.5 | jean prunieres | Vater der Braut | Les Ombrals (Nègrepelisse) | Jean Prunières |
 | C1737b-5.6 | catherine Lafite | Mutter der Braut | Les Ombrals (Nègrepelisse) | Catherine Lafite, verh. Prunières |
 | C1737b-5.7 | claude calmetes | Zeuge/Zeugin | Faubourg (Caussade); kann nicht unterschreiben |  |
@@ -247,7 +247,7 @@ par‹oisse› despanel non signés pour ne sçavoir.   Lacroix vic‹aire›   
 | C1737b-6.1 | jean prunieres | Bräutigam | Les Ombrals (Nègrepelisse); unterschreibt |  |
 | C1737b-6.2 | jean prunieres | Vater des Bräutigams | Les Ombrals (Nègrepelisse) | Jean Prunières |
 | C1737b-6.3 | catherine Lafite | Mutter des Bräutigams | Les Ombrals (Nègrepelisse) | Catherine Lafite, verh. Prunières |
-| C1737b-6.4 | marguerite calmetes | Braut | Faubourg (Caussade) |  |
+| C1737b-6.4 | marguerite calmetes | Braut | Faubourg (Caussade) | Marguerite Calmettes |
 | C1737b-6.5 | claude calmetes | Vater der Braut | Faubourg (Caussade) | Claude Calmettes |
 | C1737b-6.6 | jeanne d'anduran | Mutter der Braut | Faubourg (Caussade) | Jeanne Anduran, verh. Calmettes |
 | C1737b-6.7 | claude calmetes | Zeuge/Zeugin | Faubourg (Caussade); kann nicht unterschreiben |  |
@@ -286,7 +286,7 @@ ffonsagrive   françois fabre   Feyt Curé
 | C1737b-7.1 | françois fonsagrive | Bräutigam | marchand (Kaufmann); Sieur; Caussade; unterschreibt | François Fonsagrive, Kaufmann |
 | C1737b-7.2 | antoine fonsagrive | Vater des Bräutigams | marchand (Kaufmann); Caussade; Der Beruf ist aus dem Stand des Sohnes erschlossen | Antoine Fonsagrive, Kaufmann für Nadeln und Kurzwaren |
 | C1737b-7.3 | catherine fourniols | Braut | Caussade | Catherine Fourniols, verh. Fonsagrive |
-| C1737b-7.4 | jean fourniols | Vater der Braut | Caussade |  |
+| C1737b-7.4 | jean fourniols | Vater der Braut | Caussade | Jean Fourniols, Kaufmann |
 | C1737b-7.5 | jean Molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
 | C1737b-7.6 | guillaume molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
 | C1737b-7.7 | françois fabre | unterschreibt mit | unterschreibt |  |
@@ -657,7 +657,7 @@ Lacroix vic‹aire›   Joseph Lasserre.
 | C1737b-20.1 | Marguerite cabos | Kind | Caussade | Marguerite Cabos, Tochter des Webers |
 | C1737b-20.2 | pierre cabos | Vater | tisserand (Weber); Caussade | Pierre Cabos, Weber |
 | C1737b-20.3 | jeanne segond | Mutter | Caussade | Jeanne Segond, verh. Cabos |
-| C1737b-20.4 | joseph Lasserre | Pate | boulanger (Bäcker); unterschreibt |  |
+| C1737b-20.4 | joseph Lasserre | Pate | boulanger (Bäcker); unterschreibt | Joseph Lasserre, Bäcker |
 | C1737b-20.5 | Marguerite cabos | Patin | kann nicht unterschreiben | Marguerite Cabos, verh. Veyrès |
 
 
@@ -977,7 +977,7 @@ Lacroix vic‹aire›
 | C1737b-32.1 | Elizabeth sol | Kind | Bouys (Caussade) |  |
 | C1737b-32.2 | jean sol | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) | Jean Sol, Bauer mit eigenem Gespann |
 | C1737b-32.3 | marguerite souillé | Mutter | Bouys (Caussade) | Marguerite Souillé, verh. Sol |
-| C1737b-32.4 | jean fournié | Pate | tisserand (Weber); Caussade; kann nicht unterschreiben |  |
+| C1737b-32.4 | jean fournié | Pate | tisserand (Weber); Caussade; kann nicht unterschreiben | Jean Fournié, Weber |
 | C1737b-32.5 | Elizabeth souillé | Patin | Cayrac; kann nicht unterschreiben |  |
 
 

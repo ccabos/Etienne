@@ -101,7 +101,7 @@ In früheren Hinweisen habe ich angenommen, Etiennes Taufe stehe im selben Ances
 
 Alle Nummern sind die aus der Adresszeile und aus dem Dateinamen beim Herunterladen. Der Betrachter von Ancestry zählt um eins höher: „Bild 398 von 500“ ist `00397`. Das heruntergeladene Bild `i1686357-00418.jpg` ist bytegleich mit dem Bild der Taufe Etiennes im Buch; der Film steht damit fest.
 
-Die Bilder 422 bis 499 reichen ungefähr bis 1740 oder Anfang 1741, falls der Film bei Caussade bleibt. [Schluss] Ob danach der Film i1686358 weiterführt, ist offen.
+Die Bilder 422 bis 499 reichen ungefähr bis 1740 oder Anfang 1741, falls der Film bei Caussade bleibt. [Schluss] **Nachtrag:** So ist es. Film i1686357 endet mit August 1740, das Heft geht im Film i1686358 ohne Lücke weiter ([Bericht 11](11_caussade-1740.md)).
 
 Im Film i1687280 braucht ein Jahr etwa sechs Bilder. Der **September 1761** mit der Verhaftung Rochettes müsste also ungefähr auf den Bildern 460 bis 470 stehen. [Schluss]
 

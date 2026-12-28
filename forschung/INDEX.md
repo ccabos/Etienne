@@ -23,7 +23,7 @@
 | [C1738](kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Caussade, 1. Januar bis 7. September 1738 | Kirchenbuch (katholisch) | 20 | 158 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
 | [C1738b](kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Caussade, 7. September bis 31. Dezember 1738 (Schluss des Jahres) | Kirchenbuch (katholisch) | 6 | 49 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
 | [C1739](kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Caussade, 1. Januar bis 27. Dezember 1739 (das ganze Jahr) | Kirchenbuch (katholisch) | 26 | 196 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
-| [C1740](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) | Caussade, 4. Januar bis 11. Februar 1740 (Anfang des Jahres) | Kirchenbuch (katholisch) | 3 | 20 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
+| [C1740](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) | Caussade, 4. Januar bis 3. Oktober 1740 | Kirchenbuch (katholisch) | 20 | 134 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Saint-Sernin de Montevols, Januar bis September 1755 | Kirchenbuch (katholisch) | 3 | 9 | vollständig gelesen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
@@ -879,26 +879,140 @@
 | 1739-12-25 | Caussade | Taufe | Bernard Audouy | [C1739-194](kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | 1739-12-27 | Caussade | Taufe | Jean Donnedieu | [C1739-195](kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | 1739-12-27 | Caussade | Taufe | Anne Deilhes | [C1739-196](kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| 1740-01-04 | Caussade | Begräbnis | Joseph Miquel (Kind) | [C1740-1](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-06 | Caussade | Taufe | Pierre Soulinhac | [C1740-2](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-06 | Caussade | Begräbnis | Anne Deilhes (Kind) | [C1740-3](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-07 | Caussade | Begräbnis | Marie Vaysset | [C1740-4](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-08 | Caussade | Heirat | Jean Veyrès und Marguerite Cabos | [C1740-5](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-10 | Caussade | Taufe | Marie Lavernhe | [C1740-6](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-10 | Caussade | Taufe | Jean Massip | [C1740-7](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-12 | Caussade | Taufe | Jeanne Pagès | [C1740-9](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-13 | Caussade | Begräbnis | Jean Maynard (Kind) | [C1740-8](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-20 | Caussade | Taufe | Jean-Pierre Delluc | [C1740-10](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-22 | Caussade | Begräbnis | Marie Barrau | [C1740-11](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-24 | Caussade | Taufe | Jeanne Prunes | [C1740-12](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-29 | Caussade | Begräbnis | Marguerite Salès | [C1740-13](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-29 | Caussade | Begräbnis | Guillaume Cagnac (Kind) | [C1740-14](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-01-31 | Caussade | Taufe | Madeleine Grieumard | [C1740-15](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-02-05 | Caussade | Begräbnis | Guillaume Marciel | [C1740-16](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-02-08 | Caussade | Begräbnis | Jacques Carbonel | [C1740-18](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-02-10 | Caussade | Taufe | Jeanne Benech | [C1740-17](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-02-10 | Caussade | Begräbnis | Antoinette Cabrié | [C1740-19](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
-| 1740-02-11 | Caussade | Taufe | Françoise Caubin | [C1740-20](kirchenbuecher/caussade/1740-01_1740-02/lesefassung.md) |
+| 1740-01-04 | Caussade | Begräbnis | Joseph Miquel (Kind) | [C1740-1](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-06 | Caussade | Taufe | Pierre Soulinhac | [C1740-2](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-06 | Caussade | Begräbnis | Anne Deilhes (Kind) | [C1740-3](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-07 | Caussade | Begräbnis | Marie Vaysset | [C1740-4](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-08 | Caussade | Heirat | Jean Veyrès und Marguerite Cabos | [C1740-5](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-10 | Caussade | Taufe | Marie Lavernhe | [C1740-6](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-10 | Caussade | Taufe | Jean Massip | [C1740-7](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-12 | Caussade | Taufe | Jeanne Pagès | [C1740-9](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-13 | Caussade | Begräbnis | Jean Maynard (Kind) | [C1740-8](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-20 | Caussade | Taufe | Jean-Pierre Delluc | [C1740-10](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-22 | Caussade | Begräbnis | Marie Barrau | [C1740-11](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-24 | Caussade | Taufe | Jeanne Prunes | [C1740-12](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-29 | Caussade | Begräbnis | Marguerite Salès | [C1740-13](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-29 | Caussade | Begräbnis | Guillaume Cagnac (Kind) | [C1740-14](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-01-31 | Caussade | Taufe | Madeleine Grieumard | [C1740-15](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-05 | Caussade | Begräbnis | Guillaume Marciel | [C1740-16](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-08 | Caussade | Begräbnis | Jacques Carbonel | [C1740-18](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-10 | Caussade | Taufe | Jeanne Benech | [C1740-17](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-10 | Caussade | Begräbnis | Antoinette Cabrié | [C1740-19](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-11 | Caussade | Taufe | Françoise Caubin | [C1740-20](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-11 | Caussade | Begräbnis | Claire Delpech | [C1740-21](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-14 | Caussade | Taufe | Jean Bonhommé | [C1740-22](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-18 | Caussade | Begräbnis | Jeanne Benech (Kind) | [C1740-23](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-20 | Caussade | Taufe | Marie-Jeanne Souillé | [C1740-24](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-27 | Caussade | Begräbnis | Marguerite Bouys | [C1740-25](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-28 | Caussade | Taufe | Jean Pichon | [C1740-26](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-28 | Caussade | Taufe | Jeanne Gibert | [C1740-27](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-28 | Caussade | Taufe | Anne Molès | [C1740-28](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-28 | Caussade | Taufe | Marguerite Cabos | [C1740-29](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-02-29 | Caussade | Taufe | Jean Lacombe | [C1740-30](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-01 | Caussade | Heirat | Henri Lacan und Françoise Pécoul | [C1740-31](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-01 | Caussade | Begräbnis | Marguerite Cardin | [C1740-32](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-03 | Caussade | Begräbnis | Catherine Eché | [C1740-33](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-07 | Caussade | Begräbnis | Jean Pradot | [C1740-34](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-13 | Caussade | Taufe | André Savi | [C1740-35](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-13 | Caussade | Taufe | Louis-François Vigourdan | [C1740-36](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-14 | Caussade | Begräbnis | Jean-Baptiste Paris (Kind) | [C1740-37](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-21 | Caussade | Taufe | Marthe Linon | [C1740-38](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-21 | Caussade | Taufe | Jeanne Bernadou | [C1740-39](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-21 | Caussade | Begräbnis | Maffré Daunac (Kind) | [C1740-40](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-22 | Caussade | Begräbnis | Hélène Payen | [C1740-41](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-22 | Caussade | Begräbnis | Jean Catusse | [C1740-42](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-24 | Caussade | Begräbnis | Jean Pau (Kind) | [C1740-43](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-25 | Caussade | Begräbnis | Guillaumette Sicard (Kind) | [C1740-44](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-25 | Caussade | Taufe | Pierre-Laurens Darquier | [C1740-45](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-26 | Caussade | Begräbnis | Françoise Bessède | [C1740-46](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-26 | Caussade | Taufe | Marguerite Grimal | [C1740-47](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-27 | Caussade | Begräbnis | Antoinette Courtés (Kind) | [C1740-48](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-27 | Caussade | Taufe | Géraud Bosq | [C1740-49](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-30 | Caussade | Begräbnis | Pierre Daunac (Kind) | [C1740-50](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-30 | Caussade | Begräbnis | Antoine Raynal (Kind) | [C1740-51](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-03-31 | Caussade | Begräbnis | Jean Queilles | [C1740-52](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-02 | Caussade | Taufe | Louise Prevot | [C1740-53](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-03 | Caussade | Taufe | Pierre Molès | [C1740-54](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-04 | Caussade | Begräbnis | Jacquette Catusse | [C1740-55](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-05 | Caussade | Begräbnis | Elisabeth Claris | [C1740-56](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-10 | Caussade | Taufe | Marie-Anne Aillet | [C1740-57](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-13 | Caussade | Taufe | Marguerite Andrieu | [C1740-58](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-13 | Caussade | Begräbnis | Jean Molinié (Kind) | [C1740-59](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-18 | Caussade | Begräbnis | Jean Vaysset | [C1740-60](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-19 | Caussade | Begräbnis | Pierre Gouzes | [C1740-61](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-20 | Caussade | Begräbnis | Clémence Burguières | [C1740-62](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-20 | Caussade | Taufe | Louis Montagné, uneheliches Kind | [C1740-63](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-24 | Caussade | Begräbnis | Jean Grimal | [C1740-64](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-24 | Caussade | Taufe | Elisabeth Dumas | [C1740-65](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-25 | Caussade | Begräbnis | Jean Pau | [C1740-66](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-25 | Caussade | Begräbnis | Louis Montagné (Kind) | [C1740-67](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-28 | Caussade | Begräbnis | Pierre Bedé (Kind) | [C1740-68](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-28 | Caussade | Heirat | Pierre Bouyssi und Marguerite Léris | [C1740-69](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-29 | Caussade | Begräbnis | Guillaume Richaud (Kind) | [C1740-70](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-04-29 | Caussade | Taufe | Bernard Lacombe | [C1740-71](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-03 | Caussade | Heirat | Jean Crays und Antoinette Vinel | [C1740-72](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-08 | Caussade | Taufe | Françoise Treillou | [C1740-73](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-12 | Caussade | Taufe | Claude Calmettes | [C1740-74](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-15 | Caussade | Taufe | Jean Ruans | [C1740-75](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-15 | Caussade | Begräbnis | Jean Prunes | [C1740-76](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-15 | Caussade | Taufe | Marie-Jeanne Delpech | [C1740-77](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-15 | Caussade | Begräbnis | Guillaumette Bonhommé | [C1740-78](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-18 | Caussade | Taufe | Jérôme Vigourdan | [C1740-79](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-19 | Caussade | Taufe | Elisabeth Raynal | [C1740-80](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-22 | Caussade | Taufe | Pierre Courcières | [C1740-81](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-24 | Caussade | Begräbnis | Antoinette Massip | [C1740-82](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-27 | Caussade | Begräbnis | Marie Hommé (Kind) | [C1740-83](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-05-29 | Caussade | Taufe | Jeanne Thuet | [C1740-84](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-01 | Caussade | Heirat | Pierre Longairou und Marguerite Bris | [C1740-85](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-01 | Caussade | Taufe | Pierre Bonet | [C1740-86](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-01 | Caussade | Taufe | Denis Rebellet | [C1740-87](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-05 | Caussade | Taufe | Laurens Miquel | [C1740-88](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-05 | Caussade | Begräbnis | Antoine Delpech | [C1740-89](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-07 | Caussade | Taufe | Jean Sirech | [C1740-90](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-09 | Caussade | Begräbnis | Jean Pujol | [C1740-91](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-11 | Caussade | Begräbnis | Jeanne Gavette | [C1740-92](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-15 | Caussade | Begräbnis | Marthe de Vielcastel | [C1740-93](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-18 | Caussade | Taufe | Joseph Granes, Sohn von Verlobten | [C1740-94](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-27 | Caussade | Taufe | Jean Périès | [C1740-95](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-27 | Caussade | Begräbnis | Jean Pau | [C1740-96](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-28 | Caussade | Taufe | Françoise Richard | [C1740-97](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-29 | Caussade | Taufe | Jean-Pierre Fonsagrive | [C1740-98](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-06-29 | Caussade | Taufe | Marie Andrieu | [C1740-99](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-02 | Caussade | Taufe | Pierre Boudet | [C1740-100](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-03 | Caussade | Taufe | Jean Mourgués | [C1740-101](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-04 | Caussade | Begräbnis | Catherine Delpech | [C1740-102](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-04 | Caussade | Begräbnis | Françoise Treillou (Kind) | [C1740-103](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-06 | Caussade | Taufe | Jean-Pierre Laurens | [C1740-104](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-06 | Caussade | Taufe | Marie Sicard | [C1740-105](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-10 | Caussade | Taufe | Raymonde Roques | [C1740-106](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-10 | Caussade | Begräbnis | Jean Grieumard | [C1740-107](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-13 | Caussade | Begräbnis | Marie Andrieu (Kind) | [C1740-108](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-13 | Caussade | Taufe | Jean Grimal | [C1740-109](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-21 | Caussade | Taufe | Antoinette Crays | [C1740-110](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-23 | Caussade | Taufe | Jean Lacan | [C1740-111](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-25 | Caussade | Taufe | Elisabeth Rey | [C1740-112](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-28 | Caussade | Taufe | Pierre Soulinhac | [C1740-113](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-07-28 | Caussade | Taufe | Rose Lacassaigne | [C1740-114](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-05 | Caussade | Taufe | Géraud Malmary | [C1740-115](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-10 | Caussade | Begräbnis | Pierre Bouyssou | [C1740-116](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-15 | Caussade | Taufe | Marie-Jeanne Villeneuve, Tochter von Verlobten | [C1740-117](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-16 | Caussade | Taufe | Jacques Carnejat | [C1740-118](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-17 | Caussade | Taufe | Jean Lasserre | [C1740-119](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-24 | Caussade | Begräbnis | Neugeborener Sohn Paris (Nottaufe) | [C1740-120](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-29 | Caussade | Taufe | Marguerite Lacombe | [C1740-121](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-08-30 | Caussade | Taufe | Jean Sol | [C1740-122](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-02 | Caussade | Taufe | Joseph Roumégous | [C1740-123](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-08 | Caussade | Begräbnis | Eine neugeborene Tochter Fournié (Nottaufe) | [C1740-124](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-11 | Caussade | Taufe | Marie-Elisabeth Barthe | [C1740-125](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-11 | Caussade | Begräbnis | Jeanne Vigourdan | [C1740-126](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-14 | Caussade | Begräbnis | Rose Dubroy | [C1740-127](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-18 | Caussade | Taufe | Antoine Veyrès | [C1740-128](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-21 | Caussade | Taufe | Raymonde Noyé | [C1740-129](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-22 | Caussade | Heirat | Michel Lugan und Raymonde Canihac | [C1740-130](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-27 | Caussade | Heirat | Jacques Massieye und Jeanne Calmettes | [C1740-131](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-27 | Caussade | Heirat | Jean Vigouroux und Louise Gardes | [C1740-132](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-09-28 | Caussade | Heirat | Antoine Béranger und Marthe Gerlié | [C1740-133](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
+| 1740-10-03 | Caussade | Begräbnis | Catherine Delteil | [C1740-134](kirchenbuecher/caussade/1740-01_1740-10/lesefassung.md) |
 | um 1743 | Caussade | Nachricht | Drei Advokaten ohne kirchliche Ehren begraben (S. 187) | [S1908-17](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1747-10-01 | Caussade | Taufe | Pierre Bourdoncle | [C1747-6](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-10-18 | Caussade | Taufe | Marie Linon | [C1747-1](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |

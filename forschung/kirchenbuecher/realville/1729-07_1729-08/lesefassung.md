@@ -21,7 +21,7 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: docs/images/hochzeit-laurens-1729.jpg*
+*Bild 1: seite-1.jpg, Herkunft: docs/images/hochzeit-laurens-1729.jpg; vermutlich Bild 32 desselben Films wie R1729b, denn es ist die Seite davor*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

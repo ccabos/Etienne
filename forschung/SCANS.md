@@ -1,0 +1,175 @@
+<!-- Automatisch erzeugt von werkzeuge/personendb.py – nicht von Hand ändern. -->
+
+# Welche Scans sind schon da?
+
+94 Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, 87 davon aus Ancestry-Filmen der Sammlung 62342.
+
+**So prüfst du ein Bild:** Ancestry nennt eine Datei beim Herunterladen zum Beispiel `i1686357-00419.jpg`. Vorn steht der Film, hinten das Bild. Beides steht auch in der Adresszeile. Der Betrachter selbst zählt um eins höher: „Bild 420 von 500“ ist `00419`.
+
+## Überblick
+
+| Film | Vorhandene Bilder | Anzahl | Ort | Einträge vom | Abschrift |
+|---|---|---|---|---|---|
+| i1686357 | 00397 bis 00406 | 10 | Saint-Sernin de Montevols (bei Caussade) | 30.9.1787 – 25.12.1789 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| i1686357 | 00407 bis 00417 | 11 | Caussade | 3.1.1737 – 27.6.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| i1686357 | 00418 bis 00421 | 4 | Caussade | 28.6.1737 – 18.8.1737 | [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| i1687216 | 00017 | 1 | Bioule | 2.11.1771 – 8.12.1771 | [B1771](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
+| i1687279 | 00180 bis 00188 | 9 | Le Colombier (bei Caussade) | 3.1.1730 – 27.2.1731 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| i1687280 | 00300 bis 00305 | 6 | Saint-Sernin de Montevols (bei Caussade) | 2.1.1731 – 16.9.1732 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
+| i1687280 | 00306 bis 00312 | 7 | Saint-Sernin de Montevols (bei Caussade) | 17.10.1732 – 16.9.1734 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| i1687280 | 00313 bis 00319 | 7 | Saint-Sernin de Montevols (bei Caussade) | 6.1.1735 – 31.12.1736 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
+| i1687280 | 00320 bis 00325 | 6 | Saint-Sernin de Montevols (bei Caussade) | 6.1.1737 – 25.2.1738 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| i1687280 | 00426 bis 00428 | 3 | Saint-Sernin de Montevols (bei Caussade) | 22.1.1755 – 11.9.1755 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| i1687281 | 00431 bis 00432 | 2 | unbekannte Pfarrei (Pfarrer Ganille) | 4.6.1730 – 7.12.1730 | [U1730](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
+| noch unbekannt | 00033 bis 00036 | 4 | Réalville | 11.9.1729 – 27.12.1729 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
+| noch unbekannt | 00037 bis 00047 | 11 | Réalville | 1.1.1730 – 31.12.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) |
+| noch unbekannt | 00048 bis 00053 | 6 | Réalville | 14.1.1731 – 1.7.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+
+## Noch gesucht
+
+| Film | Bilder | Was dort steht oder stehen könnte |
+|---|---|---|
+| i1686357 | 00422 bis 00499 | Caussade ab 18. August 1737: jüngere Geschwister von Etienne. **Am wichtigsten** |
+| i1687280 | 00326 bis 00425 | Saint-Sernin, Februar 1738 bis Ende 1754: Vorname des Sieur Cabos und Name seines Hofs |
+| i1687280 | 00280 bis 00299 | wahrscheinlich Saint-Sernin vor 1731: seit wann der Sieur Cabos dort einen Hof hatte |
+| i1687280 | 00460 bis 00470 | Saint-Sernin um September 1761 (Bildnummern geschätzt): die Verhaftung von Pastor Rochette |
+| i1687281 | 00430 | Kopf des Hefts von 1730: Name der noch unbekannten Pfarrei |
+
+Weitere Wünsche, auch ohne bekannten Film, stehen in der [Suchliste](berichte/03_suchliste.md).
+
+## Bild für Bild
+
+Die Links führen zu Ancestry und gehen nur mit Zugang.
+
+### Film i1686357
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| [00397](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00397) | Saint-Sernin de Montevols (bei Caussade) | 30.9.1787 – 4.11.1787 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0551.png` |
+| [00398](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00398) | Saint-Sernin de Montevols (bei Caussade) | 30.9.1787 – 30.11.1787 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0550.png` |
+| [00399](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00399) | Saint-Sernin de Montevols (bei Caussade) | 26.1.1788 – 16.2.1788 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0549.png` |
+| [00400](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00400) | Saint-Sernin de Montevols (bei Caussade) | 2.3.1788 – 8.8.1788 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0548.png` |
+| [00401](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00401) | Saint-Sernin de Montevols (bei Caussade) | 4.8.1788 – 19.10.1788 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0547.png` |
+| [00402](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00402) | Saint-Sernin de Montevols (bei Caussade) | 28.10.1788 – 15.12.1788 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0546.png` |
+| [00403](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00403) | Saint-Sernin de Montevols (bei Caussade) | 3.1.1789 – 27.5.1789 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0545.png` |
+| [00404](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00404) | Saint-Sernin de Montevols (bei Caussade) | 1.6.1789 – 17.9.1789 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0544.png` |
+| [00405](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00405) | Saint-Sernin de Montevols (bei Caussade) | 17.9.1789 – 31.10.1789 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0543.png` |
+| [00406](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00406) | Saint-Sernin de Montevols (bei Caussade) | 4.12.1789 – 25.12.1789 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | `IMG_0542.png` |
+| [00407](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00407) | Caussade | 3.1.1737 – 15.1.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0541.png` |
+| [00408](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00408) | Caussade | 15.1.1737 – 29.1.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0540.png` |
+| [00409](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00409) | Caussade | 29.1.1737 – 4.2.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0539.png` |
+| [00410](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00410) | Caussade | 9.2.1737 – 20.2.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0538.png` |
+| [00411](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00411) | Caussade | 26.2.1737 – 5.3.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0537.png` |
+| [00412](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00412) | Caussade | 5.3.1737 – 21.3.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0536.png` |
+| [00413](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00413) | Caussade | 22.3.1737 – 14.4.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0535.png` |
+| [00414](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00414) | Caussade | 20.4.1737 – 16.5.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0534.png` |
+| [00415](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00415) | Caussade | 19.5.1737 – 9.6.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0533.png` |
+| [00416](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00416) | Caussade | 9.6.1737 – 22.6.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0532.png` |
+| [00417](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00417) | Caussade | 22.6.1737 – 27.6.1737 | [C1737a](kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | `IMG_0531.png` |
+| [00418](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418) | Caussade | 28.6.1737 – 17.7.1737 | [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | `i1686357-00418.jpg` |
+| [00419](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00419) | Caussade | 17.7.1737 – 28.7.1737 | [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | `i1686357-00419.jpg` |
+| [00420](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00420) | Caussade | 28.7.1737 – 7.8.1737 | [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | `i1686357-00420.jpg` |
+| [00421](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00421) | Caussade | 8.8.1737 – 18.8.1737 | [C1737](kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | `i1686357-00421.jpg` |
+
+### Film i1687216
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| [00017](https://www.ancestry.de/imageviewer/collections/62342/images/i1687216-00017) | Bioule | 2.11.1771 – 8.12.1771 | [B1771](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) | `i1687216-00017.jpg` |
+
+### Film i1687279
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| [00180](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00180) | Le Colombier (bei Caussade) | 3.1.1730 – 18.2.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00180.jpg` |
+| [00181](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00181) | Le Colombier (bei Caussade) | 21.2.1730 – 3.5.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00181.jpg` |
+| [00182](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00182) | Le Colombier (bei Caussade) | 3.1.1730 – 18.2.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00182.jpg` |
+| [00183](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00183) | Le Colombier (bei Caussade) | 21.2.1730 – 21.4.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00183.jpg` |
+| [00184](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00184) | Le Colombier (bei Caussade) | 3.5.1730 – 15.10.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00184.jpg` |
+| [00185](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00185) | Le Colombier (bei Caussade) | 26.11.1730 – 24.12.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00185.jpg` |
+| [00186](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00186) | Le Colombier (bei Caussade) | 24.7.1730 – 26.11.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00186.jpg` |
+| [00187](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00187) | Le Colombier (bei Caussade) | 26.11.1730 – 24.12.1730 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00187.jpg` |
+| [00188](https://www.ancestry.de/imageviewer/collections/62342/images/i1687279-00188) | Le Colombier (bei Caussade) | 4.1.1731 – 27.2.1731 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) | `i1687279-00188.jpg` |
+
+### Film i1687280
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| [00300](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00300) | Saint-Sernin de Montevols (bei Caussade) | 2.1.1731 – 28.1.1731 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00300.jpg` |
+| [00301](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00301) | Saint-Sernin de Montevols (bei Caussade) | 11.2.1731 – 21.5.1731 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00301.jpg` |
+| [00302](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00302) | Saint-Sernin de Montevols (bei Caussade) | 11.5.1731 – 27.5.1731 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00302.jpg` |
+| [00303](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00303) | Saint-Sernin de Montevols (bei Caussade) | 8.7.1731 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00303.jpg` |
+| [00304](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00304) | Saint-Sernin de Montevols (bei Caussade) | 14.2.1732 – 8.4.1732 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00304.jpg` |
+| [00305](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00305) | Saint-Sernin de Montevols (bei Caussade) | 22.6.1732 – 16.9.1732 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) | `i1687280-00305.jpg` |
+| [00306](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00306) | Saint-Sernin de Montevols (bei Caussade) | 17.10.1732 – 15.12.1732 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00306.jpg` |
+| [00307](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00307) | Saint-Sernin de Montevols (bei Caussade) | 4.1.1733 – 17.2.1733 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00307.jpg` |
+| [00308](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00308) | Saint-Sernin de Montevols (bei Caussade) | 20.3.1733 – 20.9.1733 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00308.jpg` |
+| [00309](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00309) | Saint-Sernin de Montevols (bei Caussade) | 18.2.1733 – 20.12.1733 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00309.jpg` |
+| [00310](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00310) | Saint-Sernin de Montevols (bei Caussade) | 10.1.1734 – 25.5.1734 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00310.jpg` |
+| [00311](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00311) | Saint-Sernin de Montevols (bei Caussade) | 30.5.1734 – 14.8.1734 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00311.jpg` |
+| [00312](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00312) | Saint-Sernin de Montevols (bei Caussade) | 16.9.1734 | [MS1732](kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | `i1687280-00312.jpg` |
+| [00313](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00313) | Saint-Sernin de Montevols (bei Caussade) | 6.1.1735 – 19.3.1735 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00313.jpg` |
+| [00314](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00314) | Saint-Sernin de Montevols (bei Caussade) | 19.3.1735 – 23.3.1735 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00314.jpg` |
+| [00315](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00315) | Saint-Sernin de Montevols (bei Caussade) | 23.3.1735 – 5.6.1735 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00315.jpg` |
+| [00316](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00316) | Saint-Sernin de Montevols (bei Caussade) | 24.6.1735 – 18.12.1735 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00316.jpg` |
+| [00317](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00317) | Saint-Sernin de Montevols (bei Caussade) | 7.1.1736 – 11.6.1736 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00317.jpg` |
+| [00318](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00318) | Saint-Sernin de Montevols (bei Caussade) | 15.4.1736 – 23.12.1736 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00318.jpg` |
+| [00319](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00319) | Saint-Sernin de Montevols (bei Caussade) | 23.12.1736 – 31.12.1736 | [MS1735](kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | `i1687280-00319.jpg` |
+| [00320](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00320) | Saint-Sernin de Montevols (bei Caussade) | 6.1.1737 – 27.2.1737 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00320.jpg` |
+| [00321](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00321) | Saint-Sernin de Montevols (bei Caussade) | 12.5.1737 – 14.7.1737 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00321.jpg` |
+| [00322](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00322) | Saint-Sernin de Montevols (bei Caussade) | 17.7.1737 – 15.8.1737 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00322.jpg` |
+| [00323](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00323) | Saint-Sernin de Montevols (bei Caussade) | 11.9.1737 – 25.11.1737 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00323.jpg` |
+| [00324](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00324) | Saint-Sernin de Montevols (bei Caussade) | 4.1.1738 – 3.2.1738 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00324.jpg` |
+| [00325](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00325) | Saint-Sernin de Montevols (bei Caussade) | 3.2.1738 – 25.2.1738 | [MS1737](kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | `i1687280-00325.jpg` |
+| [00426](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00426) | Saint-Sernin de Montevols (bei Caussade) | 22.1.1755 – 29.1.1755 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | `i1687280-00426.jpg` |
+| [00427](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00427) | Saint-Sernin de Montevols (bei Caussade) | 26.2.1755 – 18.6.1755 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | `i1687280-00427.jpg` |
+| [00428](https://www.ancestry.de/imageviewer/collections/62342/images/i1687280-00428) | Saint-Sernin de Montevols (bei Caussade) | 18.6.1755 – 11.9.1755 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | `i1687280-00428.jpg` |
+
+### Film i1687281
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| [00431](https://www.ancestry.de/imageviewer/collections/62342/images/i1687281-00431) | unbekannte Pfarrei (Pfarrer Ganille) | 4.6.1730 – 17.9.1730 | [U1730](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) | `i1687281-00431.jpg` |
+| [00432](https://www.ancestry.de/imageviewer/collections/62342/images/i1687281-00432) | unbekannte Pfarrei (Pfarrer Ganille) | 24.9.1730 – 7.12.1730 | [U1730](kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) | `i1687281-00432.jpg` |
+
+### Film noch unbekannt
+
+| Bild | Ort | Einträge vom | Abschrift | Hochgeladen als |
+|---|---|---|---|---|
+| 00033 | Réalville | 11.9.1729 – 25.9.1729 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | `IMG_0509.png` |
+| 00034 | Réalville | 25.9.1729 – 27.10.1729 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | `IMG_0510.png` |
+| 00035 | Réalville | 1.11.1729 – 9.12.1729 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | `IMG_0511.png` |
+| 00036 | Réalville | 13.12.1729 – 27.12.1729 | [R1729b](kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) | `IMG_0512.png` |
+| 00037 | Réalville | 1.1.1730 – 9.2.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0514.png` |
+| 00038 | Réalville | 8.2.1730 – 26.2.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0515.png` |
+| 00039 | Réalville | 26.2.1730 – 1.4.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0516.png` |
+| 00040 | Réalville | 2.4.1730 – 2.5.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0517.png` |
+| 00041 | Réalville | 2.5.1730 – 13.5.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0518.png` |
+| 00042 | Réalville | 6.4.1730 – 2.7.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0519.png` |
+| 00043 | Réalville | 7.7.1730 – 13.8.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0520.png` |
+| 00044 | Réalville | 13.8.1730 – 1.10.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0521.png` |
+| 00045 | Réalville | 8.10.1730 – 29.11.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0522.png` |
+| 00046 | Réalville | 10.12.1730 – 15.12.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0523.png` |
+| 00047 | Réalville | 18.12.1730 – 31.12.1730 | [R1730](kirchenbuecher/realville/1730/lesefassung.md) | `IMG_0524.png` |
+| 00048 | Réalville | 14.1.1731 – 28.1.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0525.png` |
+| 00049 | Réalville | 27.1.1731 – 1.2.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0526.png` |
+| 00050 | Réalville | 5.2.1731 – 18.2.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0527.png` |
+| 00051 | Réalville | 18.2.1731 – 4.3.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0528.png` |
+| 00052 | Réalville | 12.3.1731 – 26.4.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0529.png` |
+| 00053 | Réalville | 26.4.1731 – 1.7.1731 | [R1731](kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) | `IMG_0530.png` |
+
+## Ohne Filmnummer
+
+Diese Seiten stammen aus dem Buch. Welcher Film es war, ist nicht vermerkt.
+
+| Ort | Einträge vom | Abschrift | Herkunft |
+|---|---|---|---|
+| Réalville | 14.7.1729 – 25.8.1729 | [R1729](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) | docs/images/hochzeit-laurens-1729.jpg; vermutlich Bild 32 desselben Films wie R1729b, denn es ist die Seite davor |
+| Caussade | 1.10.1747 – 1.11.1747 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | docs/images/1740-11-01-Geburt Pierre.jpg (Dateiname nennt irrtümlich 1740) |
+| Réalville | 29.9.1771 – 2.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-1.jpg |
+| Réalville | 2.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-2.jpg |
+| Réalville | 2.10.1771 – 7.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-3.jpg |
+| Caussade | 5.12.1797 – 20.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier.jpg; bytegleich mit docs/images/1796-11-04-Tod Jean.jpg |
+| Caussade | 20.12.1797 – 29.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier2.jpg |
+
+Dokumente aus Stettin, Rotterdam und Berlin stehen nicht hier, sondern im [Quellenverzeichnis des Buchs](../docs/quellen.de.md).

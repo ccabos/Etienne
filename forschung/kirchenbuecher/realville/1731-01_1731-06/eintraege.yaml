@@ -12,12 +12,12 @@ seite:
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 49; Bildschirmfoto IMG_0525, zugeschnitten", original: "IMG_0525.png"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 50; Bildschirmfoto IMG_0526, zugeschnitten", original: "IMG_0526.png"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 51; Bildschirmfoto IMG_0527, zugeschnitten", original: "IMG_0527.png"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 52; Bildschirmfoto IMG_0528, zugeschnitten", original: "IMG_0528.png"}
-    - {datei: seite-5.jpg, herkunft: "Ancestry, Bild 53; Bildschirmfoto IMG_0529, zugeschnitten", original: "IMG_0529.png"}
-    - {datei: seite-6.jpg, herkunft: "Ancestry, Bild 54; Bildschirmfoto IMG_0530, zugeschnitten", original: "IMG_0530.png"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 48 (im Betrachter 49); Bildschirmfoto IMG_0525, zugeschnitten", original: "IMG_0525.png"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 49 (im Betrachter 50); Bildschirmfoto IMG_0526, zugeschnitten", original: "IMG_0526.png"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 50 (im Betrachter 51); Bildschirmfoto IMG_0527, zugeschnitten", original: "IMG_0527.png"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 51 (im Betrachter 52); Bildschirmfoto IMG_0528, zugeschnitten", original: "IMG_0528.png"}
+    - {datei: seite-5.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 52 (im Betrachter 53); Bildschirmfoto IMG_0529, zugeschnitten", original: "IMG_0529.png"}
+    - {datei: seite-6.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 53 (im Betrachter 54); Bildschirmfoto IMG_0530, zugeschnitten", original: "IMG_0530.png"}
   bemerkungen:
     - "Seiten „une“ bis „six“, Blattzahlen 90 bis 92. Der letzte Eintrag bricht am Seitenende ab, das Register geht weiter."
     - "Auf den ersten beiden Seiten scheint die Rückseite stark durch; einzelne Tage und Vornamen sind dort unsicher."

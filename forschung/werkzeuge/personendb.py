@@ -267,6 +267,8 @@ class Datenbank:
         self.vermutet = roh.get("vermutet") or []
         datei = self.basis / "personen/familien.yaml"
         self.familien = (yaml.safe_load(datei.read_text("utf-8")) or {}).get("familien") or [] if datei.exists() else []
+        datei = self.basis / "kirchenbuecher/filme.yaml"
+        self.filme = yaml.safe_load(datei.read_text("utf-8")) if datei.exists() else {}
         self.person_von = {}
         for key, p in self.personen.items():
             for z in p["erwaehnungen"]:
@@ -501,6 +503,19 @@ class Datenbank:
 
     # -- Prüfung
 
+    def scans(self):
+        """Alle Bilder der Kirchenbücher mit Film, Bildnummer und dem Zeitraum der Einträge darauf."""
+        for s in self.seiten:
+            if "Sekundär" in s["seite"]["quellenart"]:
+                continue
+            bilder = s["seite"].get("bilder") or []
+            for i, b in enumerate(bilder, 1):
+                m = re.search(r"Film (i\d+|noch unbekannt), Bild (\d+)", b["herkunft"])
+                tage = [e["datum"] for e in s["eintraege"] if e["art"] != "amtspersonen"
+                        and (i in (e.get("bild") or []) or len(bilder) == 1)]
+                yield {"seite": s["seite"], "pfad": s["pfad"], "bild": b, "film": m[1] if m else None,
+                       "nr": int(m[2]) if m else None, "tage": (min(tage), max(tage)) if tage else None}
+
     def pruefen(self):
         fehler, hinweise = [f"{i}: ID doppelt vergeben" for i in self.doppelt], []
         ids = Counter(s["seite"].get("id") for s in self.seiten)
@@ -551,6 +566,17 @@ class Datenbank:
                     fehler.append(f"personen.yaml/{key}: {x['id']} und {y['id']} widersprechen sich (Zeit oder Ausschluss)")
         for f in self.familien:
             fehler += [f"familien.yaml/{f['name']}: Beleg {b} gibt es nicht" for b in f.get("belege", []) if b not in self.eintraege]
+        scans = defaultdict(list)
+        for x in self.scans():
+            wo = f"{x['seite']['id']}, {x['bild']['datei']}"
+            if x["film"]:
+                scans[x["film"], x["nr"]].append(wo)
+            elif "Ancestry" in x["bild"]["herkunft"]:
+                fehler.append(f"{wo}: Film und Bildnummer sind aus „herkunft“ nicht zu lesen")
+            m = re.fullmatch(r"(i\d+)-(\d+)\.jpg", x["bild"].get("original") or "")
+            if m and (m[1], int(m[2])) != (x["film"], x["nr"]):
+                fehler.append(f"{wo}: Originaldatei und „herkunft“ nennen verschiedene Bilder")
+        fehler += [f"{film}, Bild {nr} ist doppelt erfasst: {'; '.join(w)}" for (film, nr), w in scans.items() if len(w) > 1]
         fehler += [f"personen.yaml: {i} ist mehreren Personen zugeordnet" for i, n in gesehen.items() if n > 1]
         fehler += [f"nicht_identisch: Erwähnung {i} gibt es nicht" for k in self.ausschluss for i in k if i not in self.erw]
         fehler += [f"vermutet: Erwähnung {v[k]} gibt es nicht" for v in self.vermutet for k in ("von", "zu") if v[k] not in self.erw]
@@ -664,6 +690,87 @@ def index(db):
     schreibe(db.basis / "INDEX.md", "# Alle erfassten Seiten und Einträge\n\n## Seiten\n\n"
              + tabelle(["Kennung", "Titel", "Quellenart", "Bilder", "Einträge", "Stand"], seiten)
              + "\n## Einträge nach Datum\n\n" + tabelle(["Datum", "Ort", "Art", "Betrifft", "Quelle"], zeilen))
+
+
+def bereiche(nummern):
+    """[1, 2, 3, 7] -> [(1, 3), (7, 7)]"""
+    ergebnis = []
+    for n in sorted(set(nummern)):
+        if ergebnis and n == ergebnis[-1][1] + 1:
+            ergebnis[-1] = (ergebnis[-1][0], n)
+        else:
+            ergebnis.append((n, n))
+    return ergebnis
+
+
+def bereich_text(von, bis):
+    return f"{von:05d}" if von == bis else f"{von:05d} bis {bis:05d}"
+
+
+def zeitraum(tage):
+    if not tage:
+        return ""
+    return d(tage[0]) if tage[0] == tage[1] else f"{d(tage[0])} – {d(tage[1])}"
+
+
+def scanliste(db):
+    unbekannt = "noch unbekannt"
+    alle = list(db.scans())
+    filme = defaultdict(list)
+    for x in alle:
+        if x["film"]:
+            filme[x["film"]].append(x)
+    folge = sorted(filme, key=lambda f: (f == unbekannt, f))
+    seite = lambda x: f"[{x['seite']['id']}]({rel(x['pfad'], db.basis)}/lesefassung.md)"
+    ueberblick, detail, gesucht = [], [], []
+    for film in folge:
+        bilder = sorted(filme[film], key=lambda x: x["nr"])
+        for sid in dict.fromkeys(x["seite"]["id"] for x in bilder):
+            teil = [x for x in bilder if x["seite"]["id"] == sid]
+            tage = [t for x in teil for t in x["tage"] or ()]
+            ueberblick.append([film, ", ".join(bereich_text(*b) for b in bereiche(x["nr"] for x in teil)), len(teil),
+                               teil[0]["seite"]["ort"], zeitraum((min(tage), max(tage))), seite(teil[0])])
+        zeilen = []
+        for x in bilder:
+            nr = f"{x['nr']:05d}"
+            if film != unbekannt:
+                nr = f"[{nr}]({db.filme['adresse']}{film}-{nr})"
+            zeilen.append([nr, x["seite"]["ort"], zeitraum(x["tage"]), seite(x), f"`{x['bild'].get('original', '')}`"])
+        titel = f"Film {film}" if film != unbekannt else "Film noch unbekannt"
+        detail.append(f"### {titel}\n\n" + tabelle(["Bild", "Ort", "Einträge vom", "Abschrift", "Hochgeladen als"], zeilen))
+    for film, f in db.filme["filme"].items():
+        da = {x["nr"] for x in filme.get(film, [])}
+        for g in f.get("gesucht") or []:
+            fehlt = bereiche(set(range(g["von"], g["bis"] + 1)) - da)
+            if fehlt:
+                gesucht.append([film, ", ".join(bereich_text(*b) for b in fehlt), g["was"]])
+    ohne = [[x["seite"]["ort"], zeitraum(x["tage"]), seite(x), x["bild"]["herkunft"]] for x in alle if not x["film"]]
+    schreibe(db.basis / "SCANS.md", f"""# Welche Scans sind schon da?
+
+{len(alle)} Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, {len(alle) - len(ohne)} davon aus Ancestry-Filmen der Sammlung {db.filme['sammlung']}.
+
+**So prüfst du ein Bild:** Ancestry nennt eine Datei beim Herunterladen zum Beispiel `i1686357-00419.jpg`. Vorn steht der Film, hinten das Bild. Beides steht auch in der Adresszeile. Der Betrachter selbst zählt um eins höher: „Bild 420 von 500“ ist `00419`.
+
+## Überblick
+
+{tabelle(["Film", "Vorhandene Bilder", "Anzahl", "Ort", "Einträge vom", "Abschrift"], ueberblick)}
+## Noch gesucht
+
+{tabelle(["Film", "Bilder", "Was dort steht oder stehen könnte"], gesucht)}
+Weitere Wünsche, auch ohne bekannten Film, stehen in der [Suchliste](berichte/03_suchliste.md).
+
+## Bild für Bild
+
+Die Links führen zu Ancestry und gehen nur mit Zugang.
+
+""" + "\n".join(detail) + f"""
+## Ohne Filmnummer
+
+Diese Seiten stammen aus dem Buch. Welcher Film es war, ist nicht vermerkt.
+
+{tabelle(["Ort", "Einträge vom", "Abschrift", "Herkunft"], ohne)}
+Dokumente aus Stettin, Rotterdam und Berlin stehen nicht hier, sondern im [Quellenverzeichnis des Buchs](../docs/quellen.de.md).
+""")
 
 
 def register(db):
@@ -889,11 +996,12 @@ def main(argv=None):
         for seite in db.seiten:
             lesefassung(db, seite)
         index(db)
+        scanliste(db)
         register(db)
         kandidaten_bericht(db)
         familiennamen(db)
         exporte(db, *netzwerk(db))
-        print("Lesefassungen, INDEX.md, Register, Kandidaten, Familiennamen, Netzwerk und CSV neu erzeugt.")
+        print("Lesefassungen, INDEX.md, SCANS.md, Register, Kandidaten, Familiennamen, Netzwerk und CSV neu erzeugt.")
     return 0
 
 

@@ -25,6 +25,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |
+| [SCANS.md](SCANS.md) | Welche Filme und Bilder schon erfasst sind und welche noch fehlen |
 | [personen/familiennamen.md](personen/familiennamen.md) | Namen, die mehrfach vorkommen |
 | [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
 | `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
@@ -34,6 +35,8 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 **Dateinamen.** Die Bilder heißen in den Ordnern `seite-1.jpg`, `seite-2.jpg` und so weiter. Der ursprüngliche Name, zum Beispiel `i1686357-00419.jpg`, steht in `eintraege.yaml` im Feld `original` und unter jedem Bild in der Lesefassung.
 
 ## Neue Seiten beitragen
+
+Ob ein Bild schon da ist, zeigt [SCANS.md](SCANS.md). Die Liste entsteht bei jedem `bauen` neu, gesuchte Bilder stehen in `kirchenbuecher/filme.yaml`. Ein doppelt erfasstes Bild meldet das Programm als Fehler.
 
 Bilder im Chat hochladen oder in `eingang/` legen. Hilfreich dazu:
 

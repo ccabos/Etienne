@@ -23,27 +23,27 @@
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 49; Bildschirmfoto IMG_0525, zugeschnitten; Originaldatei `IMG_0525.png`*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 48 (im Betrachter 49); Bildschirmfoto IMG_0525, zugeschnitten; Originaldatei `IMG_0525.png`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 50; Bildschirmfoto IMG_0526, zugeschnitten; Originaldatei `IMG_0526.png`*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 49 (im Betrachter 50); Bildschirmfoto IMG_0526, zugeschnitten; Originaldatei `IMG_0526.png`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 51; Bildschirmfoto IMG_0527, zugeschnitten; Originaldatei `IMG_0527.png`*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 50 (im Betrachter 51); Bildschirmfoto IMG_0527, zugeschnitten; Originaldatei `IMG_0527.png`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 52; Bildschirmfoto IMG_0528, zugeschnitten; Originaldatei `IMG_0528.png`*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 51 (im Betrachter 52); Bildschirmfoto IMG_0528, zugeschnitten; Originaldatei `IMG_0528.png`*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Bild 53; Bildschirmfoto IMG_0529, zugeschnitten; Originaldatei `IMG_0529.png`*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 52 (im Betrachter 53); Bildschirmfoto IMG_0529, zugeschnitten; Originaldatei `IMG_0529.png`*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Bild 54; Bildschirmfoto IMG_0530, zugeschnitten; Originaldatei `IMG_0530.png`*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 53 (im Betrachter 54); Bildschirmfoto IMG_0530, zugeschnitten; Originaldatei `IMG_0530.png`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

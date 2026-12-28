@@ -12,10 +12,10 @@ seite:
   link: null
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
-    - {datei: seite-1.jpg, herkunft: "Ancestry, Bild 34; Bildschirmfoto IMG_0509, zugeschnitten", original: "IMG_0509.png"}
-    - {datei: seite-2.jpg, herkunft: "Ancestry, Bild 35; Bildschirmfoto IMG_0510, zugeschnitten", original: "IMG_0510.png"}
-    - {datei: seite-3.jpg, herkunft: "Ancestry, Bild 36; Bildschirmfoto IMG_0511, zugeschnitten", original: "IMG_0511.png"}
-    - {datei: seite-4.jpg, herkunft: "Ancestry, Bild 37; Bildschirmfoto IMG_0512, zugeschnitten", original: "IMG_0512.png"}
+    - {datei: seite-1.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 33 (im Betrachter 34); Bildschirmfoto IMG_0509, zugeschnitten", original: "IMG_0509.png"}
+    - {datei: seite-2.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 34 (im Betrachter 35); Bildschirmfoto IMG_0510, zugeschnitten", original: "IMG_0510.png"}
+    - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 35 (im Betrachter 36); Bildschirmfoto IMG_0511, zugeschnitten", original: "IMG_0511.png"}
+    - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film noch unbekannt, Bild 36 (im Betrachter 37); Bildschirmfoto IMG_0512, zugeschnitten", original: "IMG_0512.png"}
   bemerkungen:
     - "Gezählt „septieme“ bis „dixieme page“, dazu Blattzahlen 81 und 82. Am Ende: „fin de ce Registre“."
     - "Der Richter Alard zeichnet jede Seite unten ab."

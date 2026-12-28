@@ -2,7 +2,7 @@
 import unittest
 from itertools import combinations
 
-from personendb import Datenbank, aehnlichkeit, suche
+from personendb import Datenbank, aehnlichkeit, bereiche, suche
 
 
 class Namensvergleich(unittest.TestCase):
@@ -36,6 +36,15 @@ class Bestand(unittest.TestCase):
                 if not v or not self.db.stufe(v[0]):
                     verfehlt.append((key, a, b, v))
         self.assertEqual(verfehlt, [])
+
+    def test_doppelt_erfasster_scan_faellt_auf(self):
+        db = Datenbank()
+        a, b = [x for x in db.scans() if x["film"] == "i1686357"][:2]
+        b["bild"]["herkunft"] = a["bild"]["herkunft"]
+        self.assertTrue(any("doppelt erfasst" in f for f in db.pruefen()[0]))
+
+    def test_bildnummern_werden_zu_bereichen(self):
+        self.assertEqual(bereiche([7, 1, 3, 2, 3]), [(1, 3), (7, 7)])
 
     def test_familien_mit_falschem_beleg_fallen_auf(self):
         db = Datenbank()

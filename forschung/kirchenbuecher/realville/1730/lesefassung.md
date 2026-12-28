@@ -19,52 +19,52 @@
 - Blattzahlen 84 bis 89, am Ende „Fin“. Es ist der ganze Jahrgang.
 - Von der letzten Rückseite scheint ein Vermerk durch: Heft von zwölf Seiten für Taufen, Heiraten und Begräbnisse, abgezeichnet von Honoré Alard, königlichem Rat und Richter, im Januar 1730.
 - Ein graues Rechteck auf dem letzten Bild verdeckt leeres Papier; es stammt aus der App.
-- Die Bildnummern ab 39 sind gezählt, nicht abgelesen.
+- Die Bildnummern ab 38 (im Betrachter 39) sind gezählt, nicht abgelesen.
 - c und e sind in dieser Hand oft nicht zu trennen, daher steht „Mieulet“, möglich wäre „Miculet“.
 
 ![Seite 1](seite-1.jpg)
 
-*Bild 1: seite-1.jpg, Herkunft: Ancestry, Bild 38; Bildschirmfoto IMG_0514, zugeschnitten; Originaldatei `IMG_0514.png`*
+*Bild 1: seite-1.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 37 (im Betrachter 38); Bildschirmfoto IMG_0514, zugeschnitten; Originaldatei `IMG_0514.png`*
 
 ![Seite 2](seite-2.jpg)
 
-*Bild 2: seite-2.jpg, Herkunft: Ancestry, Bild 39; Bildschirmfoto IMG_0515, zugeschnitten; Originaldatei `IMG_0515.png`*
+*Bild 2: seite-2.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 38 (im Betrachter 39); Bildschirmfoto IMG_0515, zugeschnitten; Originaldatei `IMG_0515.png`*
 
 ![Seite 3](seite-3.jpg)
 
-*Bild 3: seite-3.jpg, Herkunft: Ancestry, Bild 40; Bildschirmfoto IMG_0516, zugeschnitten; Originaldatei `IMG_0516.png`*
+*Bild 3: seite-3.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 39 (im Betrachter 40); Bildschirmfoto IMG_0516, zugeschnitten; Originaldatei `IMG_0516.png`*
 
 ![Seite 4](seite-4.jpg)
 
-*Bild 4: seite-4.jpg, Herkunft: Ancestry, Bild 41; Bildschirmfoto IMG_0517, zugeschnitten; Originaldatei `IMG_0517.png`*
+*Bild 4: seite-4.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 40 (im Betrachter 41); Bildschirmfoto IMG_0517, zugeschnitten; Originaldatei `IMG_0517.png`*
 
 ![Seite 5](seite-5.jpg)
 
-*Bild 5: seite-5.jpg, Herkunft: Ancestry, Bild 42; Bildschirmfoto IMG_0518, zugeschnitten; Originaldatei `IMG_0518.png`*
+*Bild 5: seite-5.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 41 (im Betrachter 42); Bildschirmfoto IMG_0518, zugeschnitten; Originaldatei `IMG_0518.png`*
 
 ![Seite 6](seite-6.jpg)
 
-*Bild 6: seite-6.jpg, Herkunft: Ancestry, Bild 43; Bildschirmfoto IMG_0519, zugeschnitten; Originaldatei `IMG_0519.png`*
+*Bild 6: seite-6.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 42 (im Betrachter 43); Bildschirmfoto IMG_0519, zugeschnitten; Originaldatei `IMG_0519.png`*
 
 ![Seite 7](seite-7.jpg)
 
-*Bild 7: seite-7.jpg, Herkunft: Ancestry, Bild 44; Bildschirmfoto IMG_0520, zugeschnitten; Originaldatei `IMG_0520.png`*
+*Bild 7: seite-7.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 43 (im Betrachter 44); Bildschirmfoto IMG_0520, zugeschnitten; Originaldatei `IMG_0520.png`*
 
 ![Seite 8](seite-8.jpg)
 
-*Bild 8: seite-8.jpg, Herkunft: Ancestry, Bild 45; Bildschirmfoto IMG_0521, zugeschnitten; Originaldatei `IMG_0521.png`*
+*Bild 8: seite-8.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 44 (im Betrachter 45); Bildschirmfoto IMG_0521, zugeschnitten; Originaldatei `IMG_0521.png`*
 
 ![Seite 9](seite-9.jpg)
 
-*Bild 9: seite-9.jpg, Herkunft: Ancestry, Bild 46; Bildschirmfoto IMG_0522, zugeschnitten; Originaldatei `IMG_0522.png`*
+*Bild 9: seite-9.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 45 (im Betrachter 46); Bildschirmfoto IMG_0522, zugeschnitten; Originaldatei `IMG_0522.png`*
 
 ![Seite 10](seite-10.jpg)
 
-*Bild 10: seite-10.jpg, Herkunft: Ancestry, Bild 47; Bildschirmfoto IMG_0523, zugeschnitten; Originaldatei `IMG_0523.png`*
+*Bild 10: seite-10.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 46 (im Betrachter 47); Bildschirmfoto IMG_0523, zugeschnitten; Originaldatei `IMG_0523.png`*
 
 ![Seite 11](seite-11.jpg)
 
-*Bild 11: seite-11.jpg, Herkunft: Ancestry, Bild 48; Bildschirmfoto IMG_0524, zugeschnitten; Originaldatei `IMG_0524.png`*
+*Bild 11: seite-11.jpg, Herkunft: Ancestry, Sammlung 62342, Film noch unbekannt, Bild 47 (im Betrachter 48); Bildschirmfoto IMG_0524, zugeschnitten; Originaldatei `IMG_0524.png`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 

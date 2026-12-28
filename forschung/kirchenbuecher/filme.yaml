@@ -1,0 +1,16 @@
+# Ancestry-Filme, aus denen Seiten erfasst sind. Daraus und aus den eintraege.yaml entsteht SCANS.md.
+# „gesucht“: Bilder, die weiterhelfen. Was davon schon erfasst ist, verschwindet in SCANS.md von selbst.
+sammlung: 62342
+adresse: "https://www.ancestry.de/imageviewer/collections/62342/images/"
+filme:
+  i1686357:
+    gesucht:
+      - {von: 422, bis: 499, was: "Caussade ab 18. August 1737: jüngere Geschwister von Etienne. **Am wichtigsten**"}
+  i1687280:
+    gesucht:
+      - {von: 326, bis: 425, was: "Saint-Sernin, Februar 1738 bis Ende 1754: Vorname des Sieur Cabos und Name seines Hofs"}
+      - {von: 280, bis: 299, was: "wahrscheinlich Saint-Sernin vor 1731: seit wann der Sieur Cabos dort einen Hof hatte"}
+      - {von: 460, bis: 470, was: "Saint-Sernin um September 1761 (Bildnummern geschätzt): die Verhaftung von Pastor Rochette"}
+  i1687281:
+    gesucht:
+      - {von: 430, bis: 430, was: "Kopf des Hefts von 1730: Name der noch unbekannten Pfarrei"}

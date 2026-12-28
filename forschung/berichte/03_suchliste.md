@@ -2,12 +2,14 @@
 
 Geordnet nach Nutzen für die Frage, warum Etienne ging. Die Kirchenbücher liegen bei den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 
+Was schon erfasst ist, Film für Film und Bild für Bild, steht in der [Scanliste](../SCANS.md).
+
 ## A. Sofort nützlich
 
 | Nr. | Was | Welche Frage es klärt |
 |---|---|---|
 | 1 | **Register Caussade 1729–1739, Signatur AD 82, ac037-gg9**: alle Taufen Cabos von Mitte 1729 bis Ende 1736 | Wer war der ältere Bruder? Wann wurde Jean geboren? In Réalville wurde bis Juni 1731 kein Kind des Paares getauft, also ist Caussade der richtige Ort. Im Ancestry-Film mit Etiennes Taufe fehlen diese Jahre vermutlich ([Bericht 05, Abschnitt 7](05_caussade-1737.md)). Vielleicht stehen sie in einem anderen Film derselben Sammlung 62342. **Auf die Eltern achten:** In Caussade lebten auch ein Weber und ein Schuhmacher Pierre Cabos ([Bericht 08](08_caussade-juli-august-1737.md)). |
-| 1a | **Ancestry-Film i1686357, Caussade: Bilder `i1686357-00422` bis 00500**, ab 18. August 1737 bis etwa 1740 oder Anfang 1741 ([Bericht 07, Abschnitt 7](07_saint-sernin-1737-1755_le-colombier.md)) | Jüngere Geschwister, weitere Kinder von Jeanne und Marie Cabos, Tod der Geschwister. Ab 1734 stehen in den Taufen auch Kinder der **Thuet** (S1908-22). |
+| 1a | **Ancestry-Film i1686357, Caussade: Bilder `i1686357-00422` bis 00499**, ab 18. August 1737 bis etwa 1740 oder Anfang 1741 ([Bericht 07, Abschnitt 7](07_saint-sernin-1737-1755_le-colombier.md)) | Jüngere Geschwister, weitere Kinder von Jeanne und Marie Cabos, Tod der Geschwister. Ab 1734 stehen in den Taufen auch Kinder der **Thuet** (S1908-22). |
 | 1b | **Heirat oder Ehevertrag Teulières × Cabos und Bribes × Cabos, Caussade, vor 1737** | Nennt die Eltern von Jeanne und Marie, wahrscheinlich auch die von **Laurens Cabos**. Das wäre eine Generation mehr. |
 | 1c | **Ancestry-Film i1687280, Saint-Sernin de Montevols: Bild 326 und folgende (ab Februar 1738), dann Bild 299 und davor (bis 1730)** | Vorname des **Sieur Cabos** und Name seines Hofs; ob der Hof des Arztes Palmié wirklich Campieu heißt; ab wann die Thuet Land in Gouzes hatten. Der neue Pfarrer schreibt genauer als der alte. |
 | 1d | **Derselbe Film i1687280, ungefähr Bilder 460–470: September 1761** (geschätzt, etwa sechs Bilder je Jahr) | Die Verhaftung von Pastor Rochette, der von Gouzes kam. Hat Pfarrer Gerlié, der selbst Kugeln goss, etwas dazu vermerkt? |

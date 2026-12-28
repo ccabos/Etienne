@@ -46,7 +46,7 @@ The remainder of the text records:
 - An **impediment of consanguinity in the third degree** ("empêchement dirimant du troisième au troisième degré de consanguinité"), lifted by a **dispensation from the Bishop of Cahors** ("Monseigneur l'Evêque de Cahors")
 - A **marriage contract**, drawn up by notary Larrieu in Réalville
 - As witnesses, among others, Géraud Lacombe, cousin of the groom
-- Among the signatures a **"Cabos de Larrieu"**, presumably a relative of Anne's and wife of the notary Larrieu. The reverse case is already found in Réalville in 1730: Marianne Larrieu signed as the wife of a Cabos ("Larieu de cabos")
+- Among the signatures a **"Cabos de Larrieu"**, presumably a relative of Anne's and wife of the notary Larrieu. The reverse case is already found in Réalville in 1730: Marianne Larrieu signed as the wife of a Cabos ("Larieu de cabos"), and again in Caussade in 1739
 
 ---
 

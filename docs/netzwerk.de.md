@@ -16,7 +16,7 @@ Wer gehörte zum Umkreis der Familie Cabos? Kirchenbücher und Briefe nennen imm
 Vier Dinge fallen auf:
 
 1. **Die Familie hatte Verbindungen nach beiden Seiten.** Ein Pate lebte auf Grenada, ein Bruder starb in Cap-Français, Etienne ging nach Stettin.
-2. **Die Familie Thuet verbindet beide Seiten.** Ein Bruder handelte in der Karibik, der andere mit Berlin. Ein Thuet war Onkel von Jeans Frau.
+2. **Die Familie Thuet verbindet beide Seiten.** Ein Bruder handelte in der Karibik, der andere mit Berlin. Ein Thuet war Onkel von Jeans Frau, ein anderer 1739 der Mann einer Palmié.
 3. **Cabos und Palmié hatten schon 1734 Land in derselben kleinen Pfarrei.** Das war drei Jahre vor Etiennes Geburt. Auch der Advokat Teulières besaß dort einen Hof.
 4. **Am Ende schließt sich der Kreis.** 1793 war eine Palmié aus Berlin Patin von Etiennes jüngstem Sohn. Die Weinhändler Palmié stammten aus Caussade.
 
@@ -27,15 +27,15 @@ Vier Dinge fallen auf:
 | Familie | Verbindung zu den Cabos | Was wir sonst wissen |
 |---------|-------------------------|----------------------|
 | Lacombe | Vettern; Notar des Ehevertrags 1760; Pierre heiratet 1771 Anne Cabos | Notare in Caussade über mehrere Generationen; Pierres Eltern Antoine und Marthe Lafon verlieren 1738 eine drei Wochen alte Tochter |
-| Teulières | Jeanne Cabos ist 1737 die Frau des Advokaten Jean, ihr Sohn Pierre stirbt 1738; Vettern, Zeugen 1760; Antoine meldet 1797 den Tod von Jeans Witwe | 1717 ein Teulières als "Neubekehrter" aus dem Rat geworfen; der Advokat wird 1743 wohl ohne kirchliche Ehren begraben |
+| Teulières | Jeanne Cabos ist 1737 die Frau des Advokaten Jean, ihr Sohn Pierre stirbt 1738, 1739 wird ein Sohn Jean getauft; Vettern, Zeugen 1760; Antoine meldet 1797 den Tod von Jeans Witwe | 1717 ein Teulières als "Neubekehrter" aus dem Rat geworfen; der Advokat wird 1743 wohl ohne kirchliche Ehren begraben |
 | Fournier | Jeanne heiratet 1760 Jean Cabos | 1682 und 1717 aus dem Rat |
-| Thuet | Antoine ist Onkel von Jeans Frau; seine eigene Frau heißt 1737 ebenfalls Jeanne Fournier | Tuchunternehmer und Kaufleute, Briefe über Etienne; dieselbe Taufpatin wie bei den Teulières |
-| Palmié | Land in derselben Pfarrei wie die Cabos (1731-1736); Agnes ist 1793 Patin von Etiennes jüngstem Sohn | Ein Zweig blieb in Caussade, darunter der Arzt Thomas; ein anderer ging als Weinhändler nach Berlin |
+| Thuet | Antoine ist Onkel von Jeans Frau; seine eigene Frau heißt 1737 ebenfalls Jeanne Fournier | Tuchunternehmer und Kaufleute, Briefe über Etienne; dieselbe Taufpatin wie bei den Teulières; der Perückenmacher Jacques ist 1739 mit einer Palmié verheiratet |
+| Palmié | Land in derselben Pfarrei wie die Cabos (1731-1736); Agnes ist 1793 Patin von Etiennes jüngstem Sohn | Ein Zweig blieb in Caussade, darunter der Arzt Thomas; ein anderer ging als Weinhändler nach Berlin; mit den Thuet wohl zweimal verschwägert |
 | Delpech | Paten von Pierre 1747: Jeanne und zwei Männer namens Pierre | Ein Delpech verhaftet 1761 Pastor Rochette |
 | Saint-Geniès | Claire ist 1737 Patin von Etienne | 1761 ein Wundarzt im Rat |
 | Prunes | Etienne Prunes ist 1737 Pate von Etienne | Wundarzt; eine Tochter wird 1738 in der Pfarrkirche begraben; Etienne Cabos wird später Barbier und Zahnarzt |
 | Rey | Familie der Mutter Marie; "M." oder "A. Rey" unterschreibt 1771 | 1771 leben Rey in Berlin, Onkel eines Palmié; Verwandtschaft offen |
-| Larrieu | 1730 unterschreibt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos"), 1771 bei Annes Hochzeit eine "Cabos de Larrieu" | Notar in Réalville; wohl zweimal mit den Cabos verschwägert |
+| Larrieu | 1730 in Réalville und 1739 in Caussade unterschreibt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos"), 1771 bei Annes Hochzeit eine "Cabos de Larrieu" | Notar in Réalville; wohl zweimal mit den Cabos verschwägert |
 | Bribes | Marie Cabos ist 1737 die Frau des Färbers Hugues | Vielleicht eine weitere Schwester von Laurens |
 | Olieu | Halbpächter des Sieur Cabos in Saint-Sernin, 1734 | Bauernfamilie mit mindestens sechs Kindern |
 
@@ -49,10 +49,11 @@ Gleicher Name heißt nicht immer gleiche Familie. In der rechten Spalte ist die 
 
 **Nur aus einer Quelle** kennen wir den Tod des Bruders in Cap-Français und die Hinrichtung im Bildnis. Die Hinrichtung steht in den Briefen der Familien Thuet und Palmié. Für den Todesfall nennt die Stadtgeschichte von 1908 keinen Beleg (S. 258), wahrscheinlich stammt er aus denselben Briefen. Die Texte von 1907 und 1908 haben dieselben Briefe benutzt und zählen deshalb als ein Zeuge.
 
-**Vermutet** sind acht Verbindungen:
+**Vermutet** sind neun Verbindungen:
 
 - Der verurteilte ältere Bruder und der Tote von Cap-Français könnten derselbe Mann sein.
 - Antoine Thuet und Thomas Thuet waren wahrscheinlich verwandt.
+- Jacques Thuet gehörte wahrscheinlich zur Familie von Antoine und Thomas, seine Frau zu den Palmié, die nach Berlin gingen. Der Taufeintrag nennt nur die Namen, keine Verwandtschaft.
 - Antoine Thuets Frau Jeanne Fournier war wahrscheinlich die Tante von Jeans gleichnamiger Frau. Das würde erklären, warum Antoine 1760 ihr Onkel heißt.
 - Agnes Palmié gehörte wahrscheinlich zur Weinhändlerfamilie aus Caussade.
 - "Cabos de Larrieu" war wahrscheinlich eine Schwester oder Tante Etiennes.

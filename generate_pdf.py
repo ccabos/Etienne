@@ -531,8 +531,14 @@ class BookPDF(FPDF):
                     if not part.strip():
                         continue
                     try:
-                        self.set_font('LibSerif', '', 11)
-                        self.write_html(part)
+                        # Start a heading on the next page when no text would fit below it
+                        for chunk in re.split(r'(?=<h[2-4]\b)', part):
+                            if not chunk.strip():
+                                continue
+                            if chunk.startswith('<h') and self.h - self.b_margin - self.get_y() < 32:
+                                self.add_page()
+                            self.set_font('LibSerif', '', 11)
+                            self.write_html(chunk)
                     except Exception as error:
                         print(f"  Warning: plain text only in '{nav_title}': {error}")
                         plain = re.sub(r'<[^>]+>', ' ', part)

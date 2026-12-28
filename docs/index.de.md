@@ -42,7 +42,7 @@ Seit 1685 gab es in Caussade dem Gesetz nach nur noch Katholiken. Der Pfarrer sa
 
 - **Taufe und Ehe:** Gültig war nur, was der katholische Pfarrer eintrug. Ohne seinen Eintrag waren Erbe und Besitz in Gefahr. Deshalb ließen auch Protestanten ihre Kinder katholisch taufen. Etiennes Taufe verrät also nichts über den Glauben seiner Eltern.
 - **Politik:** 1717 warf der Vertreter des Königs dreizehn "Neubekehrte" aus dem Stadtrat, weil sie nicht wie Katholiken lebten. Nur vier Mitglieder blieben übrig.
-- **Tod:** Wer die Sakramente ablehnte, wurde in der Dämmerung ohne kirchliche Ehren begraben. So erging es 1743 dem Advokaten Jean Teulières, wahrscheinlich Etiennes Onkel.
+- **Tod:** Wer die Sakramente ablehnte, wurde in der Dämmerung ohne kirchliche Ehren begraben. So erging es 1743 dem Advokaten Jean Teulières, wahrscheinlich Etiennes Onkel. Andere gaben erst am Ende nach: Der Schneider Jacques Carbonel starb 1740, "nachdem er seiner Religion entsagt hatte".
 - **Gewalt:** Im September 1761 wurde vor der Stadt der Pastor François Rochette verhaftet. Protestanten versuchten ihn zu befreien, bei Réalville wurden fünf bis zehn von ihnen erschossen. Rochette wurde in Toulouse hingerichtet. Etienne war 24 Jahre alt.
 
 Erst danach ließ der Druck nach. Ab 1763 führten die Protestanten von Caussade eigene Register, 1787 erkannte der König ihre Geburten und Ehen wieder an. Da lebte Etienne längst im Ausland.
@@ -51,16 +51,18 @@ Erst danach ließ der Druck nach. Ab 1763 führten die Protestanten von Caussade
 
 Was tun mit Brautleuten, die nur zum Schein katholisch sind? Das fragte der neue Pfarrer von Caussade, Joseph Feyt, am 1. Februar 1728 die Theologen der Sorbonne in Paris. Vor der Hochzeit täten die Reformierten alles, was man verlange. *"Aber diese Fügsamkeit dauert kaum länger als bis zum Trausegen."*
 
-Im April kam die Antwort: Der Pfarrer solle solchen Paaren vier Auflagen machen. Fünfzehn Monate später heirateten Etiennes Eltern im nahen Réalville, und **ihr Eintrag erfüllt alle vier**. Am 28. Juli 1737, Etienne war 19 Tage alt, schworen auch in Feyts eigener Kirche drei Brautleute vor der versammelten Gemeinde. Bei ihnen ist nur die vierte Auflage vermerkt, aber mit fast denselben Worten:
+Im April kam die Antwort: Der Pfarrer solle solchen Paaren vier Auflagen machen. Fünfzehn Monate später heirateten Etiennes Eltern im nahen Réalville, und **ihr Eintrag erfüllt alle vier**. Auch in Feyts eigener Kirche wurde geschworen: am 28. Juli 1737, Etienne war 19 Tage alt, und noch einmal am 19. Juli 1739. Bei diesen fünf Hochzeiten ist nur die vierte Auflage vermerkt, aber mit fast denselben Worten:
 
-| Rat der Sorbonne, 1728 | Etiennes Eltern in Réalville, 1729 | Zwei Hochzeiten in Caussade, 1737 |
-|------------------------|------------------------------------|-----------------------------------|
+| Rat der Sorbonne, 1728 | Etiennes Eltern in Réalville, 1729 | Fünf Hochzeiten in Caussade, 1737 und 1739 |
+|------------------------|------------------------------------|--------------------------------------------|
 | **1. Unterweisen** | besuchten eifrig die "Unterweisungen" | nicht erwähnt |
 | **2. Zur Beichte führen** | waren zur Beichte und legten einen Beichtzettel des Jesuitenpaters Maisonneuve vor | nicht erwähnt |
 | **3. Zum Gottesdienst anhalten** | besuchten eifrig die "Gottesdienste" | nicht erwähnt |
 | **4. Schwören lassen**, katholisch zu leben und zu sterben: "prometant d'y vivre et mourir" | versprachen es vor der Kirche: "vivre et mourir dans la Religion C. A. et Romaine" | schworen es vor der Gemeinde: "vivre et mourir dans le sein de L'eglise catholique" |
 
-In Caussade war der Ton 1737 schärfer: Die Brautleute mussten sich auch den Strafen gegen Rückfällige unterwerfen, und der Prokurator des Königs ließ den Schwur ins Kirchenbuch schreiben.
+In Caussade war der Ton schärfer: Die Brautleute mussten sich auch den Strafen gegen Rückfällige unterwerfen, und der Prokurator des Königs ließ den Schwur ins Kirchenbuch schreiben.
+
+Bei einem dieser Paare kennen wir die Vorgeschichte. Der Weber Antoine Gouzes und Guillaumette Roujol ließen 1737 und 1738 zwei Töchter taufen, ohne kirchlich getraut zu sein; der Vikar nannte sie "Verlobte". Genau über solche Paare hatte Feyt in Paris geklagt. Als sie 1739 doch in der Kirche heirateten, mussten sie schwören.
 
 Der Schwur allein beweist wenig, denn in Paris verlangte man ihn auch von Katholiken. Auffällig ist, dass bei Etiennes Eltern alle vier Auflagen zusammenkommen. Von elf anderen Paaren, die in den beiden folgenden Jahren in Réalville heirateten, bekam nur eines dieselben. Die Kirche hielt also sehr wahrscheinlich mindestens einen der beiden für einen heimlichen Protestanten. Ob der Pfarrer von Réalville den Rat aus Paris kannte, ist nicht belegt.
 
@@ -72,25 +74,25 @@ Etiennes Vater, **Laurens Cabos**, war Kaufmann. Am 14. Juli 1729 heiratete er *
 
 Am Tag nach seiner Geburt, dem 10. Juli 1737, wurde der kleine Etienne getauft. Sein Pate war der Wundarzt Etienne Prunes, von dem er auch seinen Vornamen hat, seine Patin Claire Saint-Geniès.
 
-Dass Etienne groß wurde, war nicht selbstverständlich. Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im September 1738 mindestens 26 tot. Eines davon war Pierre, der Sohn der Jeanne Cabos und des Advokaten Jean Teulières, wahrscheinlich Etiennes Vetter.
+Dass Etienne groß wurde, war nicht selbstverständlich. Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im Februar 1740 mindestens 42 tot. Eines davon war Pierre, der Sohn der Jeanne Cabos und des Advokaten Jean Teulières, wahrscheinlich Etiennes Vetter.
 
 Etienne hatte mindestens zwei Brüder und eine Schwester: **Jean Cabos**, der am 3. Februar 1760 in Caussade **Jeanne Fournier** heiratete und vor Dezember 1797 starb, **Pierre Cabos**, der am 1. November 1747 getauft wurde - zehn Jahre nach Etienne -, sowie **Anne Cabos** (geboren um 1742), die am 2. Oktober 1771 in Saint-Jean de Réalville bei Caussade den **Pierre Lacombe** heiratete. Die Trauung Jeans wurde vom protestantischen Pastor Lafond "im Désert" (im Untergrund) vollzogen - ein Akt des religiösen Widerstands in einer Zeit, als der Protestantismus verboten war. Annes Heiratseintrag von 1771 verrät zudem ein wichtiges Detail: Der Vater Laurens wird dort als verstorben bezeichnet - **er starb also zwischen 1760 und 1771**. Das Wort *"feus"* steht in der Mehrzahl, vermutlich lebte also auch die Mutter nicht mehr. Ein Bruder, dessen Vorname nicht überliefert ist, starb nach der [Stadtgeschichte von Galabert und Boscus](caussade.md#zwei-bruder) (1908, S. 258) am 11. Dezember 1769 in der Karibik. Ob das Pierre war oder ein weiterer Bruder, ist offen.
 
 ### Wo die Familie stand
 
-Wie lebten die Cabos im Vergleich zu ihren Nachbarn? Einen Anhaltspunkt gibt das Kirchenbuch. Von Januar 1737 bis Anfang September 1738, also rund um Etiennes Geburt, nennt es in Caussade 217 Väter und Bräutigame:
+Wie lebten die Cabos im Vergleich zu ihren Nachbarn? Einen Anhaltspunkt gibt das Kirchenbuch. Von Januar 1737 bis Februar 1740, also rund um Etiennes Geburt und in seinen ersten Lebensjahren, nennt es in Caussade 305 Väter und Bräutigame:
 
 | Wer sie waren | Männer | Anteil |
 |---------------|--------|--------|
 | Adlige | 1 | unter 1 % |
-| Kaufleute, Bürger, Juristen, zwei Wundärzte, ein Lehrer (Anrede "Sieur" oder "Maître") | 26, darunter Laurens Cabos | 12 % |
+| Kaufleute, Bürger, Juristen, zwei Wundärzte, ein Lehrer (Anrede "Sieur" oder "Maître") | 38, darunter Laurens Cabos | 12 % |
 | Händler ohne diese Anrede | 5 | 2 % |
-| Handwerker, Müller, Wirte, ein Fuhrmann | 117 | 54 % |
-| Bauern und Pächter | 31 | 14 % |
-| Tagelöhner | 28 | 13 % |
-| ohne Angabe | 9 | 4 % |
+| Handwerker, Müller, Wirte, ein Fuhrmann | 156 | 51 % |
+| Bauern und Pächter | 43 | 14 % |
+| Tagelöhner | 48 | 16 % |
+| ohne Angabe | 14 | 5 % |
 
-Laurens gehörte also zu der kleinen Gruppe, die von Handel, Besitz oder einem gebildeten Beruf lebte. Nur etwa jeder achte Mann wurde wie er mit "Sieur" oder "Maître" angesprochen. Den Abstand zeigt auch die Unterschrift: Nur gut ein Viertel der Menschen, bei denen es für Caussade vermerkt ist, konnte den eigenen Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
+Laurens gehörte also zu der kleinen Gruppe, die von Handel, Besitz oder einem gebildeten Beruf lebte. Nur etwa jeder achte Mann wurde wie er mit "Sieur" oder "Maître" angesprochen. Den Abstand zeigt auch die Unterschrift: Nur etwa ein Viertel der Menschen, bei denen es für Caussade vermerkt ist, konnte den eigenen Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
 
 Herausragend war die Familie nicht. Die Cabos waren weder adlig noch unter den Stadträten, die 1717 genannt werden. Von einem großen Handelshaus wie dem der Palmié in Berlin ist bei ihnen nichts bekannt. Die Stadtgeschichte von 1908 nennt den Namen auf mehreren Hundert Seiten nur viermal.
 
@@ -101,7 +103,7 @@ Wahrscheinlich beruhte ihr Auskommen auch auf der Arbeit anderer. 1734 gehörte 
 Paten, Trauzeugen und angeheiratete Familien zeigen, auf wen sich die Cabos stützen konnten. In der Nähe waren das Kaufleute, Wundärzte, Notare und ein Advokat. In der Ferne reichten die Verbindungen in zwei Richtungen:
 
 - **In die Karibik:** Pierres Pate lebte 1747 auf der Insel Grenada. Etiennes Bruder starb 1769 im Hospital von Cap-Français im heutigen Haiti. Der Reichtum dieser Inseln beruhte auf Sklavenarbeit. Dass die Cabos am Sklavenhandel beteiligt waren, ist nicht belegt.
-- **Nach Norden:** Jeans Frau Jeanne Fournier war die Nichte des Tuchunternehmers Antoine Thuet. Wahrscheinlich aus derselben Familie stammte Thomas Thuet, der in Caussade Wein für seinen Onkel Palmié in Berlin einkaufte. Auch die Palmié kamen aus Caussade.
+- **Nach Norden:** Jeans Frau Jeanne Fournier war die Nichte des Tuchunternehmers Antoine Thuet. Wahrscheinlich aus derselben Familie stammte Thomas Thuet, der in Caussade Wein für seinen Onkel Palmié in Berlin einkaufte. Auch die Palmié kamen aus Caussade. Beide Familien heirateten untereinander: 1739 ließen der Perückenmacher Jacques Thuet und seine Frau, eine Demoiselle Palmié, dort eine Tochter taufen.
 
 Legt man Etiennes späteren Weg daneben, tauchen dieselben Orte wieder auf:
 

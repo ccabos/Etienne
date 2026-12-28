@@ -16,28 +16,28 @@ Some people grew rich on this. In 1781 five or six families were counted that tr
 
 ### How People Made a Living
 
-From January 1737 to early September 1738 the parish register names 217 fathers and bridegrooms in Caussade. More than half of them, 117 men, lived from a craft or trade:
+From January 1737 to February 1740 the parish register names 305 fathers and bridegrooms in Caussade. A little over half of them, 156 men, lived from a craft or trade:
 
 | Trade | Men | Most common occupations |
 |-------|-----|-------------------------|
-| Cloth and clothing | 38 | 15 weavers, 9 tailors, 7 wool combers, 3 hatters |
-| Wood and building | 29 | 8 masons, 8 carpenters, 5 joiners, 4 coopers |
-| Shoes and leather | 19 | 17 shoemakers, 2 tanners |
-| Food and inns | 17 | 5 millers, 5 bakers, 5 innkeepers |
-| Metal | 8 | 5 smiths, 2 locksmiths |
-| Others | 6 | 2 rope makers, a carter, a candle maker |
+| Cloth and clothing | 49 | 21 weavers, 9 tailors, 9 wool combers, 5 serge weavers |
+| Wood and building | 39 | 11 carpenters, 10 masons, 7 joiners, 5 coopers |
+| Shoes and leather | 24 | 22 shoemakers, 2 tanners |
+| Food and inns | 24 | 10 millers, 9 bakers, 3 innkeepers |
+| Metal | 11 | 6 smiths, 4 locksmiths |
+| Others | 9 | 2 rope makers, 2 upholsterers, a carter, a candle maker |
 
-There were also 31 farmers and tenants, 28 day labourers, and 31 men who lived from commerce, property or an educated profession. Laurens Cabos was one of them. One man was noble, and for nine nothing is stated. For women the register almost never gives an occupation, except for midwives and tenant farmers.
+There were also 43 farmers and tenants, 48 day labourers, and 43 men who lived from commerce, property or an educated profession. Laurens Cabos was one of them. One man was noble, and for 14 nothing is stated. For women the register almost never gives an occupation, except for midwives and tenant farmers.
 
 ## Life and Death in the Parish Register
 
-So far, 656 parish register entries from Caussade and the surrounding parishes have been read in full, a little over half of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 7 September 1738, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and the first year after it.
+So far, 921 parish register entries from Caussade and the surrounding parishes have been read in full, almost two thirds of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 11 February 1740, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and his first two and a half years.
 
-- **Baptised quickly:** In Caussade 118 of 167 children were baptised within two days, none later than after six. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
-- **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 26 were dead by September 1738, about one in four. In the summer of 1738, 33 children under seven died, compared with eleven the summer before. The merchant Jean Théron lost three children in three weeks. The register gives no reason.
-- **Buried by rank:** Of the 102 people who died between August 1737 and September 1738, only eleven were buried in a church. One of them was Pétronille, daughter of Etienne's godfather Prunes. She was about 19.
+- **Baptised quickly:** In Caussade 196 of 281 children were baptised within two days, none later than after seven. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
+- **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 42 were dead by February 1740, more than four in ten. In the summer of 1738, 33 children under seven died, compared with eleven the summer before. The merchant Jean Théron lost three children in three weeks. The register gives no reason.
+- **Buried by rank:** Of the 257 people who died in these three years, only 18 were buried in a church. One of them was Pétronille, daughter of Etienne's godfather Prunes. She was about 19.
 - **Named after the godparents:** Almost every child received the first name of its godfather or godmother. This is how Etienne got his name: his godfather was called Etienne Prunes.
-- **Writing as a dividing line:** Of 478 people in Caussade for whom it is recorded, only 123 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
+- **Writing as a dividing line:** Of some 700 people in Caussade for whom it is recorded, only about 170 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
 
 ---
 
@@ -56,6 +56,14 @@ The figures were obtained in different ways and are only roughly comparable. Par
 **The price of faith.** Only the Catholic priest could validly record a birth or a marriage. Without his entry, inheritance and property were at risk. This is why Protestants, too, had their children baptised as Catholics. Public offices were officially closed to them. In 1717 the royal intendant expelled thirteen "new converts" from the town council, among them a Teulières, a Fournier and a Palmié. We meet these three names again in the [network of the Cabos family](netzwerk.md).
 
 **Death made it visible.** Those who refused the last rites were buried at dusk without church honours, often on their own land beneath cypress trees. The Palmié, Thuet and Fournier families had such graves on their estates. This was not without exception: Antoine Thuet's three-year-old daughter Elisabeth was buried in the Catholic cemetery in 1738.
+
+**Some gave in only at the end.** In February 1740 the tailor Jacques Carbonel died at the age of about 67:
+
+![Burial of Jacques Carbonel, 1740](images/uebertritt-jacques-carbonel-1740.jpg)
+
+*"[...] aprés avoir renoncé a sa religion est mort dans la communion de l'église": after having renounced his religion, he died in the communion of the Church.*
+
+By law this "religion" had not existed for 55 years. The curate mentions it all the same, as if everyone knew. The words "in the communion of the Church" appear in only six of the 257 burial entries. All six of the dead were born before 1685, when people in Caussade could still be openly Protestant. The other five were probably known as Protestants too.
 
 **Slowly, things improved.** From 1763 the Protestants of Caussade kept their own registers without waiting for permission. In 1787 the Edict of Tolerance gave them valid civil status again. By then Etienne had been living abroad for years.
 
@@ -88,6 +96,10 @@ The vicar general also had to give special authorisation.
 
 **Oaths were sworn in Caussade too.** On Sunday, 28 July 1737, two couples married in the church where Etienne had just been baptised. He was 19 days old. Three of the four partners first had to profess their faith and swear to "live and die in the bosom of the Catholic Church". A "multitude of assembled parishioners" listened. They also submitted to the penalties against "relaps", converts who returned to Protestantism. The royal prosecutor had the oath written into the parish register, so that it could be used later if necessary. Laurens and Marie had promised almost the same in 1729, but without this threat.
 
+**Two years later it happened again.** On Sunday, 19 July 1739, three more couples married with the same oath. That makes five of the 58 weddings between January 1737 and February 1740. All five took place on a Sunday, when the parish was gathered. Otherwise people mostly married on a Tuesday.
+
+**Who had to swear.** For one of the couples we know what came before. The weaver Antoine Gouzes and Guillaumette Roujol had two daughters baptised, in June 1737 and in July 1738. The curate called the parents "betrothed", not married. So they were living together without a church wedding. This is exactly what the priest Feyt had held against the Reformed in 1728: a contract before the notary was enough for them. The case supports the view that such oaths were asked of people whom the Church regarded as Protestants. Whether Laurens and Marie, too, had lived together without a wedding is not known.
+
 **Was the state present in 1729 as well?** The first witness to sign for Laurens and Marie was Raymond Rochin, the deputy of the royal prosecutor in Réalville. He does not appear as a witness for any of the eleven other couples. So perhaps he came not only as an acquaintance of the family, but in his official role. This is not certain: he is also missing at the wedding of Marie de Cabos, although the same conditions applied to her.
 
 ### Three Weddings, Three Ways
@@ -102,7 +114,7 @@ The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienn
 
 ### Respected and Well Connected
 
-Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of the 217 fathers and bridegrooms named in the parish register from January 1737 to September 1738, only 26 were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
+Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of the 305 fathers and bridegrooms named in the parish register from January 1737 to February 1740, only 38 were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
 
 **The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens, which would make little Pierre Etienne's cousin. He lived for only sixteen and a half months:
 
@@ -114,15 +126,17 @@ In 1743 a lawyer named Jean Teulières was buried in Caussade without church hon
 
 ### Godparents Only for the Register?
 
-Respected families usually chose at least one godparent who was able to sign the baptism entry. At 22 baptisms between January 1737 and September 1738 the father bore a title or held a respected office. In only three of them neither godparent could write:
+Respected families usually chose at least one godparent who was able to sign the baptism entry. At 41 baptisms between January 1737 and February 1740 the father bore a title or held a respected office. In only five of them neither godparent could write (for one more nothing is recorded):
 
 | Parents | Baptism | Godparents |
 |---------|---------|------------|
 | Jean Teulières, lawyer, and **Jeanne Cabos** | 3 February 1737 | the day labourer Pierre Martin and **Jeanne Capsal** |
 | Antoine Thuet, cloth manufacturer, and Jeanne Fournier | 22 October 1737 | François Andrieu and **Jeanne Capsal** |
 | Pierre Calvet, townsman of means, and Anne Boudet | 27 April 1738 | the carter Jean Massip and Jeanne Sabatié |
+| Jean Rigal, "Sieur", and Marie Teulières | 12 August 1739 | the cooper Thomas Dubroy and Jeanne Mauruc |
+| Jacques Thuet, wigmaker, and a Demoiselle Palmié | 16 November 1739 | the wool comber Raymond Hermène and Jeanne Laforêt |
 
-In Caussade, Teulières, Thuet, Fournier and Boudet are names of Protestants and "new converts". Two of the three couples even chose the same godmother. Perhaps these godparents were only meant to satisfy the rules, so that the entry was valid. This cannot be proven.
+In Caussade, Teulières, Thuet, Fournier, Boudet and Palmié are names of Protestants and "new converts". Two of the couples even chose the same godmother. And the cooper Dubroy had himself had to swear in public in 1737. Perhaps these godparents were only meant to satisfy the rules, so that the entry was valid. This cannot be proven.
 
 Five months after Jeanne Cabos, Etienne's parents did it differently. The surgeon Prunes and Claire Saint-Geniès both signed. Outwardly, then, Laurens and Marie behaved like a respected Catholic family.
 
@@ -153,6 +167,14 @@ The name Palmié returns towards the end of Etienne's life. Almost 60 years late
 After 1685 people from Caussade fled to Prussia and Holland. Their relatives at home turned the separation into a business.
 
 **Wine to the north.** The apothecary Antoine Palmié from Caussade was living in Berlin in 1686. His nephew Jean-Michel founded a large wine house there and had 200 to 600 barrels shipped from the Cahors region every year. His brother did the buying, and later his nephew **Thomas Thuet** of Caussade. The barrels went via Bordeaux to Amsterdam, Hamburg or **Stettin**.
+
+**Two families intermarry.** The parish register, too, shows that the Thuet and the Palmié were related. In November 1739, when Etienne was two years old, the wigmaker Jacques Thuet and his wife had a daughter baptised:
+
+![Baptism of Jeanne Thuet, 1739](images/taufe-jeanne-thuet-1739.jpg)
+
+*"Jeanne thuet fille au sieur jacques thuet maitre perruquier et a demoiselle palmié": the curate left out the mother's first name.*
+
+According to the town history of 1908, a sister of the Berlin wine merchant Jean-Michel also married a Thuet, whose first name was Thomas. So there were presumably two marriages between the two families.
 
 **Shops in the Caribbean.** About ten families from Caussade had invested money in Saint-Domingue, today's Haiti. Thomas Thuet's brother Jean ran a shop in Cap-Français from 1764.
 
@@ -216,6 +238,8 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1734 | | A Sieur Cabos owns a farm in Saint-Sernin |
 | 1737 | Three people marrying swear in public to remain Catholic | Jeanne Cabos and Jean Teulières have a son baptised; Etienne is born |
 | 1738 | Strikingly many children die in the summer | Jeanne's son Pierre Teulières dies |
+| 1739 | Three more couples marry with a public oath; a Thuet and a Palmié have a daughter baptised | Jeanne Cabos and Jean Teulières have a son Jean baptised |
+| 1740 | A tailor renounces his religion on his deathbed | |
 | 1743 | Paris-Toulouse road opened | The lawyer Teulières is probably buried without church honours |
 | 1747 | | Pierre baptised, godfather on Grenada |
 | 1760 | | Jean has a Protestant wedding |
@@ -232,7 +256,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 
 ## Sources and Open Questions
 
-- **Parish registers:** Caussade 1737-1738 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
+- **Parish registers:** Caussade January 1737 to February 1740 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
 - **Firmin Galabert and Louis Boscus:** *La Ville de Caussade*, Montauban 1908, especially pp. 166, 181-187, 227-268 and 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **The priest Feyt's enquiry to the Sorbonne**, 1728, edited by [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (population, investments in Saint-Domingue)

@@ -4078,12 +4078,12 @@ eintraege:
       L'église de cette par<oisse> en presence de jean delteil et de jean pierre bosq qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlauzun (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Lacroix, Vikar.
+      Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlausur (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Lacroix, Vikar.
     anmerkungen:
-      - "Lacoste-Monlauzun ist wohl der Nachfolger des Schulmeisters Jacques Moysset, der am 30. November 1737 gestorben war (C1737b-52). Dass seine Frau in der Kirche begraben wird, zeigt sein Ansehen."
+      - "Lacoste-Monlausur ist wohl der Nachfolger des Schulmeisters Jacques Moysset, der am 30. November 1737 gestorben war (C1737b-52). Dass seine Frau in der Kirche begraben wird, zeigt sein Ansehen."
     personen:
       - {nr: 1, name: "Margueritte viguié", vn: Marguerite, nn: Viguier, rolle: verstorben, g: w, alter: 45, stand: Demoiselle, ort: "Caussade"}
-      - {nr: 2, name: "pierre joseph Lacoste Monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlauzun", rolle: ehemann, g: m, beruf: "maître d'école (Schulmeister)", stand: Sieur, ort: "Caussade"}
+      - {nr: 2, name: "pierre joseph Lacoste Monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlausur", rolle: ehemann, g: m, beruf: "maître d'école (Schulmeister)", stand: Sieur, ort: "Caussade"}
       - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m}
       - {nr: 4, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m}
   - nr: 178

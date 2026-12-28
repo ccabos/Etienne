@@ -3228,18 +3228,19 @@ eintraege:
       pierre joseph Roques fils de jean roques cordonier et de jeanne granes —
       mariés est né le quatorsieme octobre 1740 et a été baptisé le dixsept du meme —
       mois et an, parrain le sieur pierre joseph Lacoste monlausun, marraine
-      demoiselle claire st geniés soussignés.   Lacroix vic.   Lacostemonlauzun
+      demoiselle claire st geniés soussignés.   Lacroix vic.   Lacostemonlauzur
       claire saint genies
     uebersetzung: |-
-      Pierre-Joseph Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, ist am 14. Oktober 1740 geboren und am 17. Oktober getauft worden. Pate: der Sieur Pierre-Joseph Lacoste-Monlauzun. Patin: die Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+      Pierre-Joseph Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, ist am 14. Oktober 1740 geboren und am 17. Oktober getauft worden. Pate: der Sieur Pierre-Joseph Lacoste-Monlausur. Patin: die Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
     anmerkungen:
       - "Die Patin ist Claire Saint-Geniès, die 1737 Etienne Cabos über die Taufe hielt (C1737-6): Name, Titel und Unterschrift stimmen überein."
       - "Pate und Patin heiraten zwei Wochen später (am 3. November, Nr. 153). Der Vater ist Schuhmacher."
+      - "Der Vikar schreibt den Beinamen „monlausun“, der Mann selbst endet auf „-ur“. So steht er auch im Buch von 1908 („Lacoste-Monlausur“, S1908-33)."
     personen:
       - {nr: 1, name: "pierre joseph Roques", vn: Pierre-Joseph, nn: Roques, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "jean roques", vn: Jean, nn: Roques, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
       - {nr: 3, name: "jeanne granes", vn: Jeanne, nn: Granes, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlauzun", rolle: pate, g: m, stand: Sieur, unterschrift: ja}
+      - {nr: 4, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlausur", rolle: pate, g: m, stand: Sieur, unterschrift: ja}
       - {nr: 5, name: "claire st geniés", vn: Claire, nn: "Saint-Geniès", rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
   - nr: 141
     art: taufe
@@ -3522,7 +3523,7 @@ eintraege:
     art: heirat
     datum: 1740-11-03
     bild: [23]
-    titel: "Pierre-Joseph Lacoste-Monlauzun und Claire Saint-Geniès"
+    titel: "Pierre-Joseph Lacoste-Monlausur und Claire Saint-Geniès"
     original: |-
       Le troisième novembre mil sept cents quarante aprés La publication des
       bans de mariage duement faite ne s'étant decouvert aucun empechement
@@ -3532,18 +3533,18 @@ eintraege:
       et de demoiselle marie prevôt aussi mariés et de cette ville, presents le sieur
       Antoine st geniés pere, maitre Louis souliagou avocat et N<otai>re royal, le
       sieur Antoine delluc et le sieur jean st geniés soussignés. Lacroix vic.
-      Lacostemonlauzun   Souliagou   Saintgenies   Feyt curé
+      Lacostemonlauzur   Souliagou   Saintgenies   Feyt curé
       claire st genies   Delluc   J Saléles
       [am linken Rand, längs:] Delluc   St geniés   [eine Unterschrift unleserlich]
     uebersetzung: |-
-      Am 3. November 1740, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre-Joseph Lacoste-Monlauzun, in hiesiger Stadt, und der Demoiselle Claire Saint-Geniès, Tochter des Sieur Antoine Saint-Geniès (Kaufmann) und der Demoiselle Marie Prévôt, Eheleute in hiesiger Stadt, in Gegenwart des Sieur Antoine Saint-Geniès (Vater der Braut), des Louis Souliagou (königlicher Notar und Advokat), des Sieur Antoine Delluc und des Sieur Jean Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+      Am 3. November 1740, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre-Joseph Lacoste-Monlausur, in hiesiger Stadt, und der Demoiselle Claire Saint-Geniès, Tochter des Sieur Antoine Saint-Geniès (Kaufmann) und der Demoiselle Marie Prévôt, Eheleute in hiesiger Stadt, in Gegenwart des Sieur Antoine Saint-Geniès (Vater der Braut), des Louis Souliagou (königlicher Notar und Advokat), des Sieur Antoine Delluc und des Sieur Jean Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
     anmerkungen:
       - "Die Braut ist Etiennes Patin. Ihre Unterschrift hat dieselben Buchstabenformen wie 1737 unter Etiennes Taufe (C1737-6). Dieser Eintrag nennt zum ersten Mal ihre Eltern: den Kaufmann Antoine Saint-Geniès und Marie Prévôt."
-      - "Der Bräutigam ist der Schulmeister; seine erste Frau war am 19. November 1739 begraben worden (C1739-177). Zwei Wochen vor der Hochzeit standen beide Brautleute zusammen Pate."
+      - "Der Bräutigam ist der Schulmeister (der Vikar schreibt „monlausun“, er selbst „monlauzur“); seine erste Frau war am 19. November 1739 begraben worden (C1739-177). Zwei Wochen vor der Hochzeit standen beide Brautleute zusammen Pate."
       - "Unter den Zeugen ist der Advokat und königliche Notar Louis Souliagou, der auch die Glaubensschwüre vom Juli 1739 bezeugt hatte. Auch Pfarrer Feyt unterschreibt."
       - "Der Vikar nennt nur die Eltern der Braut."
     personen:
-      - {nr: 1, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlauzun", rolle: braeutigam, g: m, stand: Sieur, ort: "Caussade", unterschrift: ja}
+      - {nr: 1, name: "pierre joseph Lacoste monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlausur", rolle: braeutigam, g: m, stand: Sieur, ort: "Caussade", unterschrift: ja}
       - {nr: 2, name: "claire st geniés", vn: Claire, nn: "Saint-Geniès", rolle: braut, g: w, stand: Demoiselle, ort: "Caussade", unterschrift: ja}
       - {nr: 3, name: "Antoine st geniés", vn: Antoine, nn: "Saint-Geniès", rolle: vater_braut, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: "Caussade"}
       - {nr: 4, name: "marie prevôt", vn: Marie, nn: Prévôt, rolle: mutter_braut, g: w, stand: Demoiselle, ort: "Caussade"}

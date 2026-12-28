@@ -227,7 +227,7 @@ Cabos
 | C1737-6.2 | sieur Laurens cabos | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Laurens Cabos |
 | C1737-6.3 | demoiselle Marie Rey | Mutter | Demoiselle; Caussade | Marie Rey |
 | C1737-6.4 | sieur Etiene prunes | Pate | maître chirurgien (Meister-Wundarzt); Sieur; unterschreibt | Etienne Prunes, Wundarzt |
-| C1737-6.5 | claire st geniés / claire sainct genies | Patin | Demoiselle; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlauzun |
+| C1737-6.5 | claire st geniés / claire sainct genies | Patin | Demoiselle; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlausur |
 
 
 ## C1737-7 · Taufe · Guillaume Henry Bernadou

@@ -44,6 +44,7 @@ seite:
     - {datei: seite-197.png, herkunft: "Buchseite 197 (PDF-Seite 225), Gallica/BnF"}
     - {datei: seite-132.png, herkunft: "Buchseite 132 (PDF-Seite 160), Gallica/BnF"}
     - {datei: seite-206.png, herkunft: "Buchseite 206 (PDF-Seite 234), Gallica/BnF"}
+    - {datei: seite-287.png, herkunft: "Buchseite 287 (PDF-Seite 315), Gallica/BnF"}
   archiv: "La Ville de Caussade (Tarn-et-Garonne), ses vicomtes et ses barons, Montauban 1908. Quelle: gallica.bnf.fr / Bibliothèque nationale de France"
   signatur: "ark:/12148/bpt6k378588t"
   link: "https://gallica.bnf.fr/ark:/12148/bpt6k378588t"
@@ -73,15 +74,18 @@ eintraege:
   - nr: 2
     art: nachricht
     datum: 1685-02-11
-    bild: [13, 2]
+    bild: [13, 2, 10]
     titel: "Die Berliner Palmié kommen aus Caussade (S. 182–183, 265)"
     original: |-
       Antoine Palmié, apothicaire, était à Berlin en 1686 [ausgelassen]. Il avait été émancipé à Caussade, au domaine de Campieu, le 11 février 1685, devant Lacombe, notaire. [ausgelassen]
       Jean-Michel Palmié, neveu des précédents, épousa la fille d'Antoine, succéda à ce dernier dans ses fonctions d'apothicaire et dut vendre la boutique dont la clientèle avait beaucoup baissé. Laissant à Caussade un frère et deux sœurs, dont l'une épousa Thomas Thuet, il avait emmené avec lui une autre sœur, du nom de Marguerite, qui mourut à Berlin, en 1785, à l'âge de quatre-vingt-trois ans, sans alliance. Il avait fondé une puissante maison de commerce de vins ; il mourut à Berlin, au mois de février 1771.
+      [S. 265:] Jean-Michel Palmié qui, avec une de ses sœurs, avait quitté Caussade vers 1730, pour rejoindre à Berlin un de ses oncles réfugié de la première heure, faisait venir chaque année 200 ou 400 et même 600 barriques de vin de Cahors [ausgelassen] ; c'étaient son frère Jean Palmié, et plus tard son neveu Thomas Thuet, qui étaient chargés des achats.
     uebersetzung: |-
       Der Apotheker Antoine Palmié war 1686 in Berlin [ausgelassen]. Er war am 11. Februar 1685 in Caussade, auf dem Gut Campieu, vor dem Notar Lacombe aus der väterlichen Gewalt entlassen worden. [ausgelassen]
       Jean-Michel Palmié, ein Neffe der Vorigen, heiratete Antoines Tochter, folgte ihm als Apotheker nach und musste den Laden verkaufen, dessen Kundschaft stark geschrumpft war. In Caussade ließ er einen Bruder und zwei Schwestern zurück, von denen eine Thomas Thuet heiratete; eine weitere Schwester namens Marguerite hatte er mitgenommen, sie starb 1785 in Berlin mit 83 Jahren unverheiratet. Er hatte ein mächtiges Weinhandelshaus gegründet und starb im Februar 1771 in Berlin.
+      [S. 265:] Jean-Michel Palmié, der um 1730 mit einer seiner Schwestern Caussade verlassen hatte, um in Berlin zu einem Onkel zu ziehen, einem Flüchtling der ersten Stunde, ließ jedes Jahr 200 oder 400 und sogar 600 Fässer Wein aus Cahors kommen [ausgelassen]; mit den Einkäufen waren sein Bruder Jean Palmié und später sein Neffe Thomas Thuet betraut.
     anmerkungen:
+      - "1741 ist ein abwesender Jean-Michel Palmié in Caussade Pate beim Sohn des Arztes Thomas Palmié (C1741-178). Das ist sehr wahrscheinlich dieser Mann. Die Verbindung zwischen Berlin und Caussade war also auch familiär eng."
       - "Damit ist die Herkunft geklärt. Henry de France (1887) zählt sie zu den Flüchtlingen aus dem Raum Montauban; die Verfasser ergänzen seine Angaben aus den Familienpapieren."
       - "Weil Jean-Michel 1771 starb, muss der „J.-M. Palmié“ der Briefe von 1784–1786 (S1907) sein Sohn Antoine-Thomas sein. Er führte die Firma „Jean Michel et fils“ weiter und starb 1811."
       - "Antoine-Thomas besuchte Caussade selbst: nach S. 183 in den Jahren 1763–1764, nach S. 267 im Jahr 1762 für sechs Monate."
@@ -632,3 +636,32 @@ eintraege:
       - {nr: 3, name: "Lucrèce de Cahuzac de Saint-Michel, dame de Colombier", vn: Lucrèce, nn: "de Cahuzac", rolle: erwaehnt, g: w, stand: "Dame du Colombier (Grundherrin)", ort: "Le Colombier", bemerkung: "1613, Protestantin"}
     beziehungen:
       - {von: 2, art: Ehefrau, zu: 1}
+  - nr: 33
+    art: nachricht
+    datum: 1791-10-08
+    bild: [37, 27]
+    titel: "Lacoste-Monlausur, Abgeordneter in Paris (S. 287, 307)"
+    original: |-
+      [S. 287:] Jean Lacoste-Monlausur (1), qui, le 20 juin 1790, avait été élu administrateur du district, fut député à l'Assemblée législative. Rendu à Paris le 5 octobre 1791, il écrivait, le 8, à ses concitoyens une lettre intéressante [ausgelassen].
+      [Fußnote:] (1) Jean Lacoste-Monlausur, fils de Pierre-Joseph, négociant, et de Claire de Saint-Géniès, avait épousé à Caussade, le 1er août 1764, Marie Liaussu, fille du juge de Caussade, conseiller du roi et de Jeanne d'Izarn. Il habitait la maison appartenant aujourd'hui à M. François Souppa, section E, n° 207 ; sa famille était originaire de Lafouillade, près Villefranche-de-Rouergue (cf. son testament aux archives de M. Ed. Forestié).
+      [S. 307:] Marie-Charlotte Lacoste-Monlausur, en religion sœur Angélique, de la maison du Bon Pasteur de Figeac [ausgelassen]. Une autre sœur de Lacoste-Monlausur était religieuse aux Ursulines de Montpezat [ausgelassen].
+    uebersetzung: |-
+      [S. 287:] Jean Lacoste-Monlausur, der am 20. Juni 1790 in die Verwaltung des Distrikts gewählt worden war, wurde Abgeordneter der Gesetzgebenden Versammlung. Am 5. Oktober 1791 kam er in Paris an und schrieb am 8. seinen Mitbürgern einen bemerkenswerten Brief [ausgelassen].
+      [Fußnote:] Jean Lacoste-Monlausur, Sohn des Großkaufmanns Pierre-Joseph und der Claire de Saint-Géniès, hatte am 1. August 1764 in Caussade Marie Liaussu geheiratet, die Tochter des Richters von Caussade, königlichen Rats, und der Jeanne d'Izarn. Er wohnte in dem Haus, das heute Herrn François Souppa gehört, Abschnitt E, Nr. 207; seine Familie stammte aus Lafouillade bei Villefranche-de-Rouergue (vgl. sein Testament im Archiv von Herrn Ed. Forestié).
+      [S. 307:] Marie-Charlotte Lacoste-Monlausur, als Nonne Schwester Angélique, aus dem Haus vom Guten Hirten in Figeac [ausgelassen]. Eine andere Schwester von Lacoste-Monlausur war Nonne bei den Ursulinen in Montpezat [ausgelassen].
+    anmerkungen:
+      - "Seine Mutter Claire de Saint-Géniès ist Etiennes Patin: Sie heiratete im November 1740 Pierre-Joseph Lacoste-Monlausur (C1740-153), und dessen Familie kam aus La Fouillade (C1741-183). Alle vier Angaben passen: beide Eltern, der Beiname und die Herkunft."
+      - "Die Kirchenbücher nennen den Vater 1739 Schulmeister (C1739-177), das Buch von 1908 nennt ihn Großkaufmann. Beides kann nacheinander stimmen."
+      - "Etienne lebte 1791 noch in Rotterdam. Ob er von der Laufbahn dieses Sohnes seiner Patin wusste, ist nicht bekannt."
+      - "Lacoste-Monlausur war außerdem 1793 Vorsitzender der Volksgesellschaft von Caussade (S. 295) und im Jahr IX (1800/1801) Bürgermeister (S. 317, Fußnote)."
+    personen:
+      - {nr: 1, name: "Jean Lacoste-Monlausur", vn: Jean, nn: "Lacoste-Monlausur", rolle: erwaehnt, g: m, beruf: "député à l'Assemblée législative (Abgeordneter)", ort: Caussade, lebt: ja, geburt: [1741, 1745]}
+      - {nr: 2, name: "Pierre-Joseph [Lacoste-Monlausur]", vn: "Pierre-Joseph", nn: "Lacoste-Monlausur", rolle: erwaehnt, g: m, beruf: "négociant (Großkaufmann)", ort: Caussade}
+      - {nr: 3, name: "Claire de Saint-Géniès", vn: Claire, nn: "Saint-Geniès", rolle: erwaehnt, g: w, ort: Caussade}
+      - {nr: 4, name: "Marie Liaussu", vn: Marie, nn: Liausu, rolle: ehefrau, g: w, ort: Caussade, bemerkung: "Tochter des Richters von Caussade"}
+      - {nr: 5, name: "Marie-Charlotte Lacoste-Monlausur, sœur Angélique", vn: "Marie-Charlotte", nn: "Lacoste-Monlausur", rolle: erwaehnt, g: w, beruf: "religieuse (Nonne)", ort: Figeac}
+    beziehungen:
+      - {von: 1, art: Sohn, zu: 2}
+      - {von: 1, art: Sohn, zu: 3}
+      - {von: 4, art: Ehefrau, zu: 1}
+      - {von: 5, art: Schwester, zu: 1}

@@ -1,6 +1,6 @@
 <!-- Automatisch erzeugt von werkzeuge/personendb.py – nicht von Hand ändern. -->
 
-# Caussade, 1. Januar bis 26. September 1741
+# Caussade, 1. Januar bis 31. Dezember 1741 (ganzes Jahr)
 
 | Feld | Wert |
 |---|---|
@@ -17,11 +17,11 @@
 
 **Zur Seite**
 
-- Fünfundzwanzig Seiten ohne Lücke, das Heft beginnt mit dem Jahr. Die letzte Seite bricht mitten in der Taufe der Jeanne Lugan ab, die Fortsetzung steht auf Bild i1686358-00036.
+- Dreiunddreißig Seiten ohne Lücke, das Heft beginnt und endet mit dem Jahr. Damit ist das Jahr 1741 vollständig erfasst; der Rest der letzten Seite ist leer. Das Heft von 1742 beginnt auf Bild i1686358-00044.
 - Kopf von Seite 1: „paraffé pour servir de registre a leglise notre dame del fraissé de caussade pour l'an mil sept cens quarante un par nous juge royal de caussade et commissaire soussigné. Liausu commissaire“.
-- Die Seiten 1, 3, 5, 7, 9, 11, 13 und 15 tragen oben die Blattnummer („premiere fueille“ bis „huitieme fueille“) und unten „ne varietur Liausu commissaire“. Ab Seite 17 fehlt beides. Der Richter beglaubigte also acht Blätter im Voraus; was darüber hinausging, blieb ohne seinen Vermerk, wie schon 1739 und 1740.
+- Die Seiten 1, 3, 5, 7, 9, 11, 13 und 15 tragen oben die Blattnummer („premiere fueille“ bis „huitieme fueille“) und unten „ne varietur Liausu commissaire“. Danach fehlt beides, nur die letzte Seite (33) trägt noch einmal „neuvieme fueille“ und den Vermerk des Richters. Auch 1740 war es so.
 - Am Faschingsdienstag, dem 14. Februar, stehen sechs Trauungen in einem einzigen Eintrag. Hier hat jedes Paar eine eigene Nummer (Nr. 24 bis 29).
-- Drei Einträge sind von Pfarrer Feyt (Nr. 48, 112 und 154), alle anderen von Vikar Lacroix.
+- Vier Einträge sind von Pfarrer Feyt (Nr. 48, 112, 154 und 192), alle anderen von Vikar Lacroix.
 
 ![Seite 1](seite-1.jpg)
 
@@ -122,6 +122,38 @@
 ![Seite 25](seite-25.jpg)
 
 *Bild 25: seite-25.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 35; Originaldatei `i1686358-00035.jpg`*
+
+![Seite 26](seite-26.jpg)
+
+*Bild 26: seite-26.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 36; Originaldatei `i1686358-00036.jpg`*
+
+![Seite 27](seite-27.jpg)
+
+*Bild 27: seite-27.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 37; Originaldatei `i1686358-00037.jpg`*
+
+![Seite 28](seite-28.jpg)
+
+*Bild 28: seite-28.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 38; Originaldatei `i1686358-00038.jpg`*
+
+![Seite 29](seite-29.jpg)
+
+*Bild 29: seite-29.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 39; Originaldatei `i1686358-00039.jpg`*
+
+![Seite 30](seite-30.jpg)
+
+*Bild 30: seite-30.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 40; Originaldatei `i1686358-00040.jpg`*
+
+![Seite 31](seite-31.jpg)
+
+*Bild 31: seite-31.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 41; Originaldatei `i1686358-00041.jpg`*
+
+![Seite 32](seite-32.jpg)
+
+*Bild 32: seite-32.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 42; Originaldatei `i1686358-00042.jpg`*
+
+![Seite 33](seite-33.jpg)
+
+*Bild 33: seite-33.jpg, Herkunft: Ancestry, Sammlung 62342, Film i1686358, Bild 43; Originaldatei `i1686358-00043.jpg`*
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
@@ -274,7 +306,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-5.1 | pierre pau | Kind | Sol (Caussade) |  |
+| C1741-5.1 | pierre pau | Kind | Sol (Caussade) | Pierre Pau (Kind) |
 | C1741-5.2 | thomas pau | Vater | brassier (Tagelöhner); Sol (Caussade) | Thomas Pau, Tagelöhner |
 | C1741-5.3 | marie rocques | Mutter | Sol (Caussade) | Marie Roques, verh. Pau |
 | C1741-5.4 | pierre boussi | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
@@ -450,9 +482,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-11.1 | toinette marnieres | Kind | Souillé (Caussade) |  |
-| C1741-11.2 | guillaume marnieres | Vater | travailleur (Arbeiter); Souillé (Caussade) |  |
-| C1741-11.3 | d'Anne condi | Mutter | Souillé (Caussade) |  |
+| C1741-11.1 | toinette marnieres | Kind | Souillé (Caussade) | Antoinette Marnières (Kind) |
+| C1741-11.2 | guillaume marnieres | Vater | travailleur (Arbeiter); Souillé (Caussade) | Guillaume Marnières, Arbeiter |
+| C1741-11.3 | d'Anne condi | Mutter | Souillé (Caussade) | Anne Condi, verh. Marnières |
 | C1741-11.4 | michel Lugan | Pate | kann nicht unterschreiben |  |
 | C1741-11.5 | toinette marnieres | Patin | kann nicht unterschreiben |  |
 
@@ -515,7 +547,7 @@ Lacroix vic.
 | C1741-13.2 | pierre mourliou | Vater | marchand verrier (Glashändler); Caussade | Pierre Mourliou, Glashändler |
 | C1741-13.3 | jeanne grimal | Mutter | Caussade | Jeanne Grimal, verh. Mourliou |
 | C1741-13.4 | Antoine gibrac | Pate | marchand (Kaufmann); Tanavelle (Bistum Saint-Flour); kann nicht unterschreiben |  |
-| C1741-13.5 | Anne rival | Patin | kann nicht unterschreiben |  |
+| C1741-13.5 | Anne rival | Patin | kann nicht unterschreiben | Anne Rival |
 
 
 ## C1741-14 · Begräbnis · Jean Alard (Kind)
@@ -666,12 +698,12 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-18.1 | jean bedé | Bräutigam | meunier (Müller); Caussade |  |
+| C1741-18.1 | jean bedé | Bräutigam | meunier (Müller); Caussade | Jean Bedé, Müller |
 | C1741-18.2 | jean bedé | Vater des Bräutigams | meunier (Müller); Caussade |  |
 | C1741-18.3 | toinette — carrel | Mutter des Bräutigams | Caussade |  |
-| C1741-18.4 | françoise miquel | Braut | Montpezat |  |
+| C1741-18.4 | françoise miquel | Braut | Montpezat | Françoise Miquel, verh. Bedé |
 | C1741-18.5 | Antoine miquel | Vater der Braut | Montpezat |  |
-| C1741-18.6 | jeanne retournat | Mutter der Braut | Montpezat; Lesung unsicher |  |
+| C1741-18.6 | jeanne retournat | Mutter der Braut | Montpezat; Lesung unsicher | Jeanne Retournat, verh. Miquel |
 | C1741-18.7 | jean bedé | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1741-18.8 | jean bedé | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1741-18.9 | Antoine miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -837,7 +869,7 @@ Lacroix vic.
 | C1741-23.1 | guillaume fournié | Bräutigam | tisserand (Weber); Caussade | Guillaume Fournié, Weber |
 | C1741-23.2 | jean fournié | Vater des Bräutigams | tisserand (Weber); Caussade | Jean Fournié, Weber |
 | C1741-23.3 | marie miquel | Mutter des Bräutigams | Caussade | Marie Miquel, verh. Fournié |
-| C1741-23.4 | Anne canhac | Braut | Caussade |  |
+| C1741-23.4 | Anne canhac | Braut | Caussade | Anne Cagnac, verh. Fournié |
 | C1741-23.5 | jean canhac | Vater der Braut | travailleur (Arbeiter); Caussade |  |
 | C1741-23.6 | margueritte de bousquet | Mutter der Braut | Caussade |  |
 | C1741-23.7 | jean canhac | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -872,10 +904,10 @@ d'Anne d'archetes mariés au village de sartré de cette par‹oisse›.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-24.1 | Antoine fournié | Bräutigam | travailleur (Arbeiter); Lauconnie (Caussade) |  |
+| C1741-24.1 | Antoine fournié | Bräutigam | travailleur (Arbeiter); Lauconnie (Caussade) | Antoine Fournié, Arbeiter |
 | C1741-24.2 | guillaume fournié | Vater des Bräutigams | Lauconnie (Caussade) |  |
 | C1741-24.3 | marie coustut | Mutter des Bräutigams | Lauconnie (Caussade); Lesung unsicher |  |
-| C1741-24.4 | margueritte moles | Braut | Sartré (Caussade) |  |
+| C1741-24.4 | margueritte moles | Braut | Sartré (Caussade) | Marguerite Molès, verh. Fournié |
 | C1741-24.5 | jean moles | Vater der Braut | travailleur (Arbeiter); Sartré (Caussade) |  |
 | C1741-24.6 | Anne d'archetes | Mutter der Braut | Sartré (Caussade) |  |
 
@@ -935,10 +967,10 @@ mariés de La par‹oisse› de s‹ain›te catherine.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-26.1 | joseph moles | Bräutigam | Boyse (Caussade) |  |
+| C1741-26.1 | joseph moles | Bräutigam | Boyse (Caussade) | Joseph Molès, Bauer mit eigenem Gespann |
 | C1741-26.2 | guillaume moles | Vater des Bräutigams | travailleur (Arbeiter); Boyse (Caussade) |  |
 | C1741-26.3 | jeanne delpech | Mutter des Bräutigams | Boyse (Caussade) |  |
-| C1741-26.4 | jeanne noualhe | Braut | Sainte-Catherine |  |
+| C1741-26.4 | jeanne noualhe | Braut | Sainte-Catherine | Jeanne Noualhe, verh. Molès |
 | C1741-26.5 | jean noualhe | Vater der Braut | travailleur (Arbeiter); Sainte-Catherine |  |
 | C1741-26.6 | jeanne cros | Mutter der Braut | Sainte-Catherine |  |
 
@@ -967,10 +999,10 @@ de cette ville.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-27.1 | Antoine clemens | Bräutigam | boulanger (Bäcker); Caussade |  |
+| C1741-27.1 | Antoine clemens | Bräutigam | boulanger (Bäcker); Caussade | Antoine Clémens, Bäcker |
 | C1741-27.2 | raymond clemens | Vater des Bräutigams | travailleur (Arbeiter); La Biasse (Monteils) |  |
 | C1741-27.3 | marie jourda | Mutter des Bräutigams | La Biasse (Monteils) |  |
-| C1741-27.4 | margueritte richard | Braut | Caussade |  |
+| C1741-27.4 | margueritte richard | Braut | Caussade | Marguerite Richard, verh. Clémens |
 | C1741-27.5 | pierre richard | Vater der Braut | brassier (Tagelöhner); Caussade |  |
 | C1741-27.6 | marthe crabié | Mutter der Braut | Caussade |  |
 
@@ -1000,9 +1032,9 @@ et de jeanne sabatié mariés de cette ville.
 |---|---|---|---|---|
 | C1741-28.1 | jean hermene | Bräutigam | cordonnier (Schuhmacher); Caussade | Jean Hermène, Schuhmacher |
 | C1741-28.2 | barthelemi hermene | Vater des Bräutigams | travailleur (Arbeiter); Saint-Pierre |  |
-| C1741-28.3 | marie ouvrié | Mutter des Bräutigams | Saint-Pierre |  |
-| C1741-28.4 | catherine estarios | Braut | Caussade |  |
-| C1741-28.5 | jean estarios | Vater der Braut | sarger (Sergeweber); Caussade |  |
+| C1741-28.3 | marie ouvrié | Mutter des Bräutigams | Saint-Pierre | Marie Ouvrié, verh. Hermène |
+| C1741-28.4 | catherine estarios | Braut | Caussade | Catherine Estarios, verh. Hermène |
+| C1741-28.5 | jean estarios | Vater der Braut | sarger (Sergeweber); Caussade | Jean Estarios, Sergeweber |
 | C1741-28.6 | jeanne sabatié | Mutter der Braut | Caussade |  |
 
 
@@ -1033,10 +1065,10 @@ antoine sabatié non signés pour ne sçavoir.   Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-29.1 | jean ambayrac | Bräutigam | travailleur (Arbeiter); Ramounelle (Caussade) |  |
+| C1741-29.1 | jean ambayrac | Bräutigam | travailleur (Arbeiter); Ramounelle (Caussade) | Jean Ambayrac, Arbeiter |
 | C1741-29.2 | jean ambayrac | Vater des Bräutigams | travailleur (Arbeiter); Ramounelle (Caussade) | Jean Ambayrac, Arbeiter |
 | C1741-29.3 | françoise marnieres | Mutter des Bräutigams | Ramounelle (Caussade) | Françoise Marnières, verh. Ambayrac |
-| C1741-29.4 | Anne grieumard | Braut | Saint-Vincent |  |
+| C1741-29.4 | Anne grieumard | Braut | Saint-Vincent | Anne Grieumard, verh. Ambayrac |
 | C1741-29.5 | raymond grieumard | Vater der Braut | Saint-Vincent |  |
 | C1741-29.6 | jeanne sabatié | Mutter der Braut | Saint-Vincent |  |
 | C1741-29.7 | jean fournié | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -1610,9 +1642,9 @@ Courpét non signés pour ne sçavoir, de ce requis, par moy   Feyt Curée
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-48.1 | jeanne Courpét | Kind | La Rengade (Caussade) |  |
-| C1741-48.2 | Guillaume Courpét | Vater | La Rengade (Caussade) |  |
-| C1741-48.3 | marie Delpech | Mutter | La Rengade (Caussade) |  |
+| C1741-48.1 | jeanne Courpét | Kind | La Rengade (Caussade) | Jeanne Courpet (Kind) |
+| C1741-48.2 | Guillaume Courpét | Vater | La Rengade (Caussade) | Guillaume Courpet, Tagelöhner |
+| C1741-48.3 | marie Delpech | Mutter | La Rengade (Caussade) | Marie Delpech, verh. Courpet |
 | C1741-48.4 | Etienne courpét | Pate | kann nicht unterschreiben |  |
 | C1741-48.5 | jeanne Courpét | Patin | kann nicht unterschreiben |  |
 
@@ -1729,7 +1761,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-52.1 | pierre chaubin | Kind | Caussade |  |
+| C1741-52.1 | pierre chaubin | Kind | Caussade | Pierre Chaubin (Kind) |
 | C1741-52.2 | jean chaubin | Vater | menuisier (Tischler); Caussade | Jean Chaubin, Tischler |
 | C1741-52.3 | françoise cuquel | Mutter | Caussade; Lesung unsicher | Françoise Cuquel, verh. Chaubin |
 | C1741-52.4 | pierre colon | Pate | chapelier (Hutmacher); kann nicht unterschreiben |  |
@@ -2958,7 +2990,7 @@ pierre vigourdan   Lacombe   Delluc
 | C1741-90.6 | toinette de parra | Mutter der Braut | Demoiselle; Caussade |  |
 | C1741-90.7 | martin | Geistlicher | curé de Monteils (Pfarrer von Monteils); Monsieur; Monteils |  |
 | C1741-90.8 | Raymond Liausu | Zeuge/Zeugin | Maître; unterschreibt |  |
-| C1741-90.9 | jsaac delluc | Zeuge/Zeugin | Sieur; unterschreibt |  |
+| C1741-90.9 | jsaac delluc | Zeuge/Zeugin | Sieur; unterschreibt | Jean-Isaac Delluc, Kaufmann |
 | C1741-90.10 | jean Lacombe | Zeuge/Zeugin | maître apothicaire (Meister-Apotheker); Sieur; unterschreibt | Jean Lacombe, Apotheker |
 | C1741-90.11 | pierre vigourdan | Zeuge/Zeugin | boulanger (Bäcker); unterschreibt | Pierre Vigourdan, Bäcker |
 
@@ -3189,7 +3221,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1741-98.1 | Raymond Andrieu | Kind | Janicou (Caussade) |  |
+| C1741-98.1 | Raymond Andrieu | Kind | Janicou (Caussade) | Raymond Andrieu (Kind) |
 | C1741-98.2 | jean Andrieu | Vater | travailleur (Arbeiter); Janicou (Caussade) | Jean Andrieu, Bauer mit eigenem Gespann |
 | C1741-98.3 | françoise dayné | Mutter | Janicou (Caussade) | Françoise Daynés, verh. Andrieu |
 | C1741-98.4 | Raymond Andrieu | Pate | kann nicht unterschreiben |  |
@@ -4063,7 +4095,7 @@ Lacroix vic.
 |---|---|---|---|---|
 | C1741-126.1 | Jean pierre cabos | verstorben | Boyse (Caussade); 4.917 Jahre alt |  |
 | C1741-126.2 | d'étienne cabos | Vater | travailleur (Arbeiter); Boyse (Caussade) | Etienne Cabos, Landarbeiter in Boyse |
-| C1741-126.3 | toinette massip | Mutter | Boyse (Caussade) |  |
+| C1741-126.3 | toinette massip | Mutter | Boyse (Caussade) | Antoinette Massip, verh. Cabos |
 | C1741-126.4 | d'étienne cabos | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1741-126.5 | raymond delpehe | Zeuge/Zeugin | kann nicht unterschreiben | Raymond Delpech in Boyse |
 
@@ -4848,7 +4880,7 @@ Lacroix vic.
 
 ## C1741-154 · Taufe · Jeanne Lugan
 
-**Eintrag:** 26.9.1741 · **Geburt:** 23.9.1741 · **Randvermerk:** Bat · **Bild:** 25
+**Eintrag:** 26.9.1741 · **Geburt:** 23.9.1741 · **Randvermerk:** Bat · **Bild:** 25, 26
 
 **Original**
 
@@ -4856,20 +4888,1611 @@ Lacroix vic.
 jeanne Lugan fille de {Raymond} [über der Zeile:] guillaume Lugan, et de jeanne Raynal mariés de la —
 presente parroisse, est née le vingt troisiéme septembre mil sept cent quarante
 un, et a eté baptisée le 26.e dud‹it› mois et an. parrain Arnaud Lugan, et —
-[Der Eintrag geht auf der nächsten Seite weiter, die noch fehlt.]
+[nächste Seite:] marraine jeanne vialars, qui n'ont signé pour ne sçavoir
+Feyt Curé
 ```
 
 **Übersetzung**
 
-> Jeanne Lugan, Tochter des Guillaume Lugan und der Jeanne Raynal, Eheleute in hiesiger Pfarrei, ist am 23. September 1741 geboren und am 26. September getauft worden. Pate: Arnaud Lugan. Patin: [Fortsetzung auf der nächsten Seite, die noch fehlt.]
+> Jeanne Lugan, Tochter des Guillaume Lugan und der Jeanne Raynal, Eheleute in hiesiger Pfarrei, ist am 23. September 1741 geboren und am 26. September getauft worden. Pate: Arnaud Lugan. Patin: Jeanne Vialars. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
 
 **Anmerkungen**
 
-- Der letzte Eintrag auf den vorliegenden Bildern, von der Hand des Pfarrers Feyt. Patin und Unterschriften stehen auf dem nächsten Bild (i1686358-00036).
+- Von der Hand des Pfarrers Feyt.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-154.1 | jeanne Lugan | Kind | Caussade |  |
 | C1741-154.2 | guillaume Lugan | Vater | Caussade |  |
 | C1741-154.3 | jeanne Raynal | Mutter | Caussade |  |
-| C1741-154.4 | Arnaud Lugan | Pate |  |  |
+| C1741-154.4 | Arnaud Lugan | Pate | kann nicht unterschreiben |  |
+| C1741-154.5 | jeanne vialars | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-155 · Begräbnis · Raymond Andrieu (Kind)
+
+**Eintrag:** 26.9.1741 · **Tod:** 25.9.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+Raymond Andrieu fils de jean Andrieu travailleur et de francoise daynies —
+mariés restants au village de janicou de cette par‹oisse› agé de trois mois est decedé le —
+vingtcinquieme septembre mil sept cents quarante un et a été enterré le Lendemain
+dans Le cimetiere de cette par‹oisse› en presence de jean delrieu son pere et de raymond
+delrieu son grand pere non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Raymond Andrieu, Sohn des Jean Andrieu (Arbeiter) und der Françoise Daynies, Eheleute im Dorf Janicou in dieser Pfarrei, 3 Monate alt, ist am 25. September 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delrieu (sein Vater) und des Raymond Delrieu (sein Großvater). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 2. Juli 1741 (Nr. 98). Der Text gibt derselben Familie zwei Namen: Das Kind heißt Andrieu, Vater und Großvater unter den Zeugen heißen „delrieu“. Es sind dieselben Leute: Bei der Trauung 1737 ist Raymond Andrieu der Vater des Bräutigams Jean Andrieu (C1737a-82).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-155.1 | Raymond Andrieu | verstorben | Janicou (Caussade); 3 Monate alt | Raymond Andrieu (Kind) |
+| C1741-155.2 | jean Andrieu | Vater | travailleur (Arbeiter); Janicou (Caussade) | Jean Andrieu, Bauer mit eigenem Gespann |
+| C1741-155.3 | francoise daynies | Mutter | Janicou (Caussade) | Françoise Daynés, verh. Andrieu |
+| C1741-155.4 | jean delrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-155.5 | raymond delrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-156 · Begräbnis · Catherine Denayrou (Kind)
+
+**Eintrag:** 28.9.1741 · **Tod:** 28.9.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+Catherine denayrou fille de jacques denayrou sarger et de marie miquel —
+mariés de cette ville agée de vingt sept mois ou environ est decedée le vingt huit
+septembre mil sept cents quarante un et a été enterrée le meme jour dans Le —
+cimetiere de cette par‹oisse› en presence de jacques denayrou son pere et de pierre —
+denayrou son oncle non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Catherine Denayrou, Tochter des Jacques Denayrou (Sergeweber) und der Marie Miquel, Eheleute in hiesiger Stadt, etwa 27 Monate alt, ist am 28. September 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jacques Denayrou (ihr Vater) und des Pierre Denayrou (ihr Onkel). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 24. Juni 1739 (C1739-84).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-156.1 | Catherine denayrou | verstorben | Caussade; 2.25 Jahre alt | Catherine Denayrou (Kind) |
+| C1741-156.2 | jacques denayrou | Vater | sarger (Sergeweber); Caussade | Jacques Denayrou, Sergeweber |
+| C1741-156.3 | marie miquel | Mutter | Caussade | Marie Miquel, verh. Denayrou |
+| C1741-156.4 | jacques denayrou | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-156.5 | pierre denayrou | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-157 · Begräbnis · Guillaumette Colombière
+
+**Eintrag:** 30.9.1741 · **Tod:** 29.9.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+guillaumette Colombiere veuve d'Abraham bassac tailleur d'habits de —
+cette ville agée de prés de quatre vingts ans aprés avoir reçu tous les sacrements
+est decedée le vingt neuvieme septembre mil sept cents quarante un et a été enterrée
+Le Lendemain dans le cimetiere de cette par‹oisse› en presence de françois grimal —
+tailleur et de jean delteil non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Guillaumette Colombière, Witwe des Abraham Bassac (Schneider), in hiesiger Stadt, fast 80 Jahre alt, ist am 29. September 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des François Grimal (Schneider) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-157.1 | guillaumette Colombiere | verstorben | Caussade; 80 Jahre alt |  |
+| C1741-157.2 | d'Abraham bassac | Ehemann | tailleur d'habits (Schneider); Caussade |  |
+| C1741-157.3 | françois grimal | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben | François Grimal, Schneider |
+| C1741-157.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
+
+
+## C1741-158 · Begräbnis · Jean Roques (Kind)
+
+**Eintrag:** 30.9.1741 · **Tod:** 29.9.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+Jean roques fils d'autre jean roques cordonier et de jeanne granes mariés de
+cette ville agé de prés de deux ans et demi est decedé le vingt neuvieme septembre mil
+sept cents quarante un et a été enterré le Lendemain dans le cimetiere de cette par‹oisse›
+en presence de jean roques son pere et de jean roques son oncle qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jean Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, fast zweieinhalb Jahre alt, ist am 29. September 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Roques (sein Vater) und des Jean Roques (sein Onkel). Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 12. April 1739 (C1739-49).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-158.1 | Jean roques | verstorben | Caussade; 2.5 Jahre alt | Jean Roques (Kind) |
+| C1741-158.2 | Jean roques | Vater | cordonnier (Schuhmacher); Caussade | Jean Roques, Schuhmacher |
+| C1741-158.3 | jeanne granes | Mutter | Caussade | Jeanne Granes, verh. Roques |
+| C1741-158.4 | Jean roques | Zeuge/Zeugin |  |  |
+| C1741-158.5 | Jean roques | Zeuge/Zeugin |  |  |
+
+
+## C1741-159 · Taufe · Raymond Laveyrie
+
+**Eintrag:** 1.10.1741 · **Geburt:** 26.9.1741 · **Randvermerk:** Bat. · **Bild:** 26
+
+**Original**
+
+```text
+raymond Laveyrie fils de pierre Laveyrie tailleur et de catherine moulet
+mariés au village du grifolet de cette par‹oisse› est né le vingt sixieme septembre —
+mil sept cents quarante un et a été baptisé le premier jour d'octobre de la meme
+année, parrein raymond petit, marreine Louise catusse qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Raymond Laveyrie, Sohn des Pierre Laveyrie (Schneider) und der Catherine Moulet, Eheleute im Dorf Le Grifolet in dieser Pfarrei, ist am 26. September 1741 geboren und am 1. Oktober getauft worden. Pate: Raymond Petit. Patin: Louise Catusse. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Der Vater stirbt vier Monate später mit etwa 28 Jahren (C1742-9).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-159.1 | raymond Laveyrie | Kind | Grifolet (Caussade) |  |
+| C1741-159.2 | pierre Laveyrie | Vater | tailleur (Schneider); Grifolet (Caussade) |  |
+| C1741-159.3 | catherine moulet | Mutter | Grifolet (Caussade) |  |
+| C1741-159.4 | raymond petit | Pate |  |  |
+| C1741-159.5 | Louise catusse | Patin |  |  |
+
+
+## C1741-160 · Begräbnis · Marie-Anne Aillet (Kind)
+
+**Eintrag:** 3.10.1741 · **Tod:** 2.10.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+Marie Anne Aillet fille d'Antoine Aillet charpentier et de jeanne —
+ginouilhac mariés de cette ville agée de prés de dixhuit mois est decedée le second
+octobre mil sept cents quarante un et a été enterrée le Lendemain dan le cimetiere
+de cette par‹oisse› en presence d'Antoine Aillet son pere et d'Antoine ginouilhac son
+grand pere non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Marie-Anne Aillet, Tochter des Antoine Aillet (Zimmermann) und der Jeanne Ginouilhac, Eheleute in hiesiger Stadt, fast 18 Monate alt, ist am 2. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Aillet (ihr Vater) und des Antoine Ginouilhac (ihr Großvater). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 10. April 1740 (C1740-57). Dreieinhalb Monate später bekommen die Eltern einen Sohn (C1742-7).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-160.1 | Marie Anne Aillet | verstorben | Caussade; 18 Monate alt | Marie-Anne Aillet (Kind) |
+| C1741-160.2 | d'Antoine Aillet | Vater | charpentier (Zimmermann); Caussade | Antoine Ailet, Zimmermann |
+| C1741-160.3 | jeanne ginouilhac | Mutter | Caussade | Jeanne Ginouilhac, verh. Ailet |
+| C1741-160.4 | d'Antoine Aillet | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-160.5 | d'Antoine ginouilhac | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-161 · Begräbnis · Pierre Pau (Kind)
+
+**Eintrag:** 3.10.1741 · **Tod:** 2.10.1741 · **Randvermerk:** Sep. · **Bild:** 26
+
+**Original**
+
+```text
+pierre pau fils de thomas pau brassier et de marie rocques mariés au —
+village de sol de cette par‹oisse› agé de prés de dix mois est decedé le second octobre mil sept
+cents quarante un et a été enterré le Lendemain dans le cimetiere de cette par‹oisse› en
+presence de thomas pau son pere et d'Antoinne Aillet qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Pau, Sohn des Thomas Pau (Tagelöhner) und der Marie Rocques, Eheleute im Dorf Sol in dieser Pfarrei, fast zehn Monate alt, ist am 2. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Thomas Pau (sein Vater) und des Antoine Aillet. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 15. Januar 1741 (Nr. 5).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-161.1 | pierre pau | verstorben | Sol (Caussade); 10 Monate alt | Pierre Pau (Kind) |
+| C1741-161.2 | thomas pau | Vater | brassier (Tagelöhner); Sol (Caussade) | Thomas Pau, Tagelöhner |
+| C1741-161.3 | marie rocques | Mutter | Sol (Caussade) | Marie Roques, verh. Pau |
+| C1741-161.4 | thomas pau | Zeuge/Zeugin |  |  |
+| C1741-161.5 | d'Antoinne Aillet | Zeuge/Zeugin |  |  |
+
+
+## C1741-162 · Begräbnis · Hugues Bouys (Kind)
+
+**Eintrag:** 5.10.1741 · **Tod:** 5.10.1741 · **Randvermerk:** Sep. · **Bild:** 27
+
+**Original**
+
+```text
+hugues bouys fils d'autre hugues bouys tisseran et de margueritte rau —
+mariés de cette ville agé de prés de dix mois est decedé le cinquieme octobre mil
+sept cents quarante un et a été enterré le meme jour dans le cimetiere de cette par‹oisse›
+en presence d'hugues bouys son pere et de jean pierre bosq qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Hugues Bouys, Sohn des Hugues Bouys (Weber) und der Marguerite Rau, Eheleute in hiesiger Stadt, fast zehn Monate alt, ist am 5. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Hugues Bouys (sein Vater) und des Jean-Pierre Bosq. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 24. Dezember 1740 (C1740-178).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-162.1 | hugues bouys | verstorben | Caussade; 10 Monate alt | Hugues Bouys (Kind) |
+| C1741-162.2 | hugues bouys | Vater | tisserand (Weber); Caussade | Hugues Bouys, Weber |
+| C1741-162.3 | margueritte rau | Mutter | Caussade | Marguerite Rau, verh. Bouys |
+| C1741-162.4 | hugues bouys | Zeuge/Zeugin |  |  |
+| C1741-162.5 | jean pierre bosq | Zeuge/Zeugin |  | Jean-Pierre Bosq, Begräbniszeuge |
+
+
+## C1741-163 · Begräbnis · Antoine Boyé
+
+**Eintrag:** 6.10.1741 · **Tod:** 5.10.1741 · **Randvermerk:** Sep. · **Bild:** 27
+
+**Original**
+
+```text
+Antoine boyé travailleur restant a le meterie de m‹ada›me gerlié a pech bas de cette
+par‹oisse› agé de quatre vingt deux ans ou environ aprés avoir reçu tous le sacrements
+est decedé le cinquieme octobre mil sept cents quarante un et a été enterré le lendemain
+dans le cimetiere de cette par‹oisse› en presence de jean boyé son fils et d'Antoine carbonel qui
+n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Antoine Boyé (Arbeiter), wohnhaft auf dem Pachthof der Madame Gerlié in Pech Bas in dieser Pfarrei, etwa 82 Jahre alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Boyé (sein Sohn) und des Antoine Carbonel. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- „Meterie de Mme Gerlié“: der Pachthof einer Familie, aus der ein Jurist und ein Pfarrer kommen. Welche Frau Gerlié gemeint ist, bleibt offen.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-163.1 | Antoine boyé | verstorben | travailleur (Arbeiter); Pech Bas (Caussade); 82 Jahre alt |  |
+| C1741-163.2 | m<ada>me gerlié | erwähnt | Dame; Besitzerin des Pachthofs in Pech Bas |  |
+| C1741-163.3 | jean boyé | Zeuge/Zeugin |  |  |
+| C1741-163.4 | d'Antoine carbonel | Zeuge/Zeugin |  |  |
+
+
+## C1741-164 · Begräbnis · Etienne Fites (Kind)
+
+**Eintrag:** 6.10.1741 · **Tod:** 5.10.1741 · **Randvermerk:** Sep. · **Bild:** 27
+
+**Original**
+
+```text
+Etienne fites fils de guillaume fites brassier et de jeanne ponset mariés au
+village de julia de cette par‹oisse› agé de deux ans pres de trois mois est decedé le cinquieme
+octobre mil sept cents quarante un et a été enterré le Lendemain dans le cimetiere
+de cette par‹oisse› en presence de son pere et de jean boyé qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Etienne Fites, Sohn des Guillaume Fites (Tagelöhner) und der Jeanne Ponset, Eheleute im Dorf Julia in dieser Pfarrei, zwei Jahre und fast drei Monate alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Guillaume Fites (sein Vater) und des Jean Boyé. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 21. Juli 1739 (C1739-104).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-164.1 | Etienne fites | verstorben | Julia (Caussade); 2.25 Jahre alt | Etienne Fites (Kind) |
+| C1741-164.2 | guillaume fites | Vater | brassier (Tagelöhner); Julia (Caussade) | Guillaume Fites, Tagelöhner |
+| C1741-164.3 | jeanne ponset | Mutter | Julia (Caussade) | Jeanne Ponset, verh. Fites |
+| C1741-164.4 | son pere | Zeuge/Zeugin |  |  |
+| C1741-164.5 | jean boyé | Zeuge/Zeugin |  |  |
+
+
+## C1741-165 · Taufe · Françoise-Marie Barthe
+
+**Eintrag:** 8.10.1741 · **Geburt:** 8.10.1741 · **Randvermerk:** Bat. · **Bild:** 27
+
+**Original**
+
+```text
+françoise Marie barthe fille de jean barthe travailleur et de Margueritte
+béc mariés restants a roucou de cette par‹oisse› est née le huitieme octobre mil sept
+cents quarante un et a été baptisée le meme jour, parrain pierre barthe son
+oncle, marreine Marie barthe sa tante non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Françoise-Marie Barthe, Tochter des Jean Barthe (Arbeiter) und der Marguerite Bec, Eheleute in Roucou in dieser Pfarrei, ist am 8. Oktober 1741 geboren und am selben Tag getauft worden. Pate: Pierre Barthe (ihr Onkel). Patin: Marie Barthe (ihre Tante). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Roucou liegt gleich vor der Stadt. Dort trafen sich nach einem Brief von 1756 die Protestanten von Caussade am Gründonnerstag (S1908-23). Über die Familie Barthe sagt das nichts.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-165.1 | françoise Marie barthe | Kind | Roucou (Caussade) |  |
+| C1741-165.2 | jean barthe | Vater | travailleur (Arbeiter); Roucou (Caussade) | Jean Barthe, Bauer mit eigenem Gespann |
+| C1741-165.3 | Margueritte béc | Mutter | Roucou (Caussade) | Marguerite Bée, verh. Barthe |
+| C1741-165.4 | pierre barthe | Pate | kann nicht unterschreiben |  |
+| C1741-165.5 | Marie barthe | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-166 · Begräbnis · Jean Siriech
+
+**Eintrag:** 13.10.1741 · **Tod:** 12.10.1741 · **Randvermerk:** Sep. · **Bild:** 27
+
+**Original**
+
+```text
+Jean siriech maçon agé de soixante ans ou environ aprés avoir confessé est
+decedé le dousieme octobre mil sept cents quarante un et a été enterré le Lendemain
+dans Le cimetiere de cette par‹oisse› en presence de pierre siriech son fils cordonier et —
+d'hugues teulieres cordonier non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jean Siriech (Maurer), etwa 60 Jahre alt, ist am 12. Oktober 1741 nach der Beichte verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pierre Siriech (Schuhmacher) (sein Sohn) und des Hugues Teulières (Schuhmacher). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-166.1 | Jean siriech | verstorben | maçon (Maurer); Caussade; 60 Jahre alt |  |
+| C1741-166.2 | pierre siriech | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Pierre Sirech, Schuhmacher |
+| C1741-166.3 | d'hugues teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Hugues Teulières, Schuhmacher |
+
+
+## C1741-167 · Taufe · Pierre Massip
+
+**Eintrag:** 16.10.1741 · **Geburt:** 16.10.1741 · **Randvermerk:** Bat. · **Bild:** 27
+
+**Original**
+
+```text
+pierre Massip fils de jean Massip voyturier et de Marie Aymard —
+mariés de cette ville est né le seizieme octobre mil sept cents quarante un et a —
+été baptisé le meme jour, parrein pierre Massip voyturier son oncle, marreine
+toinette doumergonne sa grande mere, non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Massip, Sohn des Jean Massip (Fuhrmann) und der Marie Aymard, Eheleute in hiesiger Stadt, ist am 16. Oktober 1741 geboren und am selben Tag getauft worden. Pate: Pierre Massip (Fuhrmann) (sein Onkel). Patin: Antoinette Doumergue (seine Großmutter). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-167.1 | pierre Massip | Kind | Caussade |  |
+| C1741-167.2 | jean Massip | Vater | voiturier (Fuhrmann); Caussade | Jean Massip, Fuhrmann |
+| C1741-167.3 | Marie Aymard | Mutter | Caussade | Marie Aymard, verh. Massip |
+| C1741-167.4 | pierre Massip | Pate | voiturier (Fuhrmann); kann nicht unterschreiben |  |
+| C1741-167.5 | toinette doumergonne | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-168 · Begräbnis · Guillaume Ruans (Kind)
+
+**Eintrag:** 19.10.1741 · **Tod:** 18.10.1741 · **Randvermerk:** Sep. · **Bild:** 27
+
+**Original**
+
+```text
+guillaume ruans fils de jacques ruans Laboureur et de toinette vidal
+mariés au village de La rengade par‹oisse› de monteils agé de quatre ans ou environ
+est decedé le dixhuitieme octobre mil sept cents quarante un et a été enterré Le —
+Lendemain dans le cimetiere de cette par‹oisse› en presence de jacques ruans son —
+pere et de jean pierre bosc non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Guillaume Ruans, Sohn des Jacques Ruans (Bauer mit eigenem Gespann) und der Antoinette Vidal, Eheleute im Dorf La Rengade in der Pfarrei Monteils, etwa 4 Jahre alt, ist am 18. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jacques Ruans (sein Vater) und des Jean-Pierre Bosc. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Eine Woche später stirbt im selben Dorf Pierre Ruans mit etwa 55 Jahren (Nr. 174). Die Verwandtschaft ist nicht genannt.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-168.1 | guillaume ruans | verstorben | La Rengade (Monteils); 4 Jahre alt |  |
+| C1741-168.2 | jacques ruans | Vater | laboureur (Bauer mit eigenem Gespann); La Rengade (Monteils) |  |
+| C1741-168.3 | toinette vidal | Mutter | La Rengade (Monteils) |  |
+| C1741-168.4 | jacques ruans | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-168.5 | jean pierre bosc | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
+
+
+## C1741-169 · Taufe · Antoine Lacombe
+
+**Eintrag:** 19.10.1741 · **Geburt:** 18.10.1741 · **Randvermerk:** Bat. · **Bild:** 27, 28
+
+**Original**
+
+```text
+Antoine Lacombe fils du sieur jean Lacombe m‹aî›tre apoticaire et de —
+demoiselle Anne pradal mariés de cette ville est né dixhuitieme octobre mil —
+[nächste Seite, am Rand noch einmal:] Bat.
+sept cents quarante un et a été baptisé le Lendemain, parrein m‹aî›tre Antoine —
+Lacombe N‹otai›re Royal, marreine demoiselle Marie Pradal de mayné absente
+et a été presenté par demoiselle jeanne pradal soussignés que moy.
+[Unterschriften:] Lacroix vic. — jeanne pradal — Lacombe
+```
+
+**Übersetzung**
+
+> Antoine Lacombe, Sohn des Sieur Jean Lacombe (Meister-Apotheker) und der Demoiselle Anne Pradal, Eheleute in hiesiger Stadt, ist am 18. Oktober 1741 geboren und am folgenden Tag getauft worden. Pate: Antoine Lacombe (königlicher Notar). Patin: die Demoiselle Marie Pradal, vertreten durch die Demoiselle Jeanne Pradal. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Zwei ältere Kinder des Apothekers sind im Januar 1739 und im April 1740 getauft worden (C1739-9, C1740-71).
+- Der Pate Antoine Lacombe ist einer der Notare, die Ereignisse aus der Stadt zwischen ihre Urkunden schrieben. Galabert und Boscus haben diese „Mémoires“ 1908 noch benutzt.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-169.1 | Antoine Lacombe | Kind | Caussade |  |
+| C1741-169.2 | jean Lacombe | Vater | maître apothicaire (Meister-Apotheker); Sieur; Caussade | Jean Lacombe, Apotheker |
+| C1741-169.3 | Anne pradal | Mutter | Demoiselle; Caussade | Anne Pradal, verh. Lacombe |
+| C1741-169.4 | Antoine Lacombe | Pate | notaire royal (königlicher Notar); unterschreibt | Antoine Lacombe, königlicher Notar |
+| C1741-169.5 | Marie Pradal de mayné | Patin | Demoiselle |  |
+| C1741-169.6 | jeanne pradal | Vertreterin der Patin | Demoiselle; unterschreibt | Jeanne Pradal |
+
+
+## C1741-170 · Begräbnis · Pierre Chaubin (Kind)
+
+**Eintrag:** 19.10.1741 · **Tod:** 18.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+pierre chaubin fils de jean chaubin menuisier et de francoise cuquel mariés de
+cette ville agé de sept mois ou environ est decedé le dixhuitieme octobre mil sept —
+cents quarante un et a été enterré le Lendemain dans le cimetiere de cette par‹oisse› en presence
+de jean delteil et de jean pierre bosc non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Chaubin, Sohn des Jean Chaubin (Tischler) und der Françoise Cuquel, Eheleute in hiesiger Stadt, etwa 7 Monate alt, ist am 18. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosc. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 16. März 1741 (Nr. 52).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-170.1 | pierre chaubin | verstorben | Caussade; 7 Monate alt | Pierre Chaubin (Kind) |
+| C1741-170.2 | jean chaubin | Vater | menuisier (Tischler); Caussade | Jean Chaubin, Tischler |
+| C1741-170.3 | francoise cuquel | Mutter | Caussade | Françoise Cuquel, verh. Chaubin |
+| C1741-170.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
+| C1741-170.5 | jean pierre bosc | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
+
+
+## C1741-171 · Begräbnis · Antoinette Marnières (Kind)
+
+**Eintrag:** 21.10.1741 · **Tod:** 21.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+toinette Marnieres fille de guillaume Marnieres travailleur et d'Anne condi —
+mariés au village du souillé de cette par‹oisse› agée de prés de neuf mois est decedée le vingun
+octobre mil sept cents quarante un et a été enterrée le meme jour dans le cimetiere de
+cette par‹oisse› en presence de jean marnieres son frere et de jean pierre bosc qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Antoinette Marnières, Tochter des Guillaume Marnières (Arbeiter) und der Anne Condi, Eheleute im Dorf Souillé in dieser Pfarrei, fast neun Monate alt, ist am 21. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Marnières (ihr Bruder) und des Jean-Pierre Bosc. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 2. Februar 1741 (Nr. 11).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-171.1 | toinette Marnieres | verstorben | Souillé (Caussade); 9 Monate alt | Antoinette Marnières (Kind) |
+| C1741-171.2 | guillaume Marnieres | Vater | travailleur (Arbeiter); Souillé (Caussade) | Guillaume Marnières, Arbeiter |
+| C1741-171.3 | d'Anne condi | Mutter | Souillé (Caussade) | Anne Condi, verh. Marnières |
+| C1741-171.4 | jean marnieres | Zeuge/Zeugin |  |  |
+| C1741-171.5 | jean pierre bosc | Zeuge/Zeugin |  | Jean-Pierre Bosq, Begräbniszeuge |
+
+
+## C1741-172 · Begräbnis · Claire Cayrou
+
+**Eintrag:** 23.10.1741 · **Tod:** 22.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+Claire Cayrou êpouse d'Antoine grimal chapeiller de cette ville agée de soixante
+quinse ans aprés avoir reçu touts Les sacrements est decedée le vingtdeuxieme —
+octobre mil sept cents quarante un et a été enterrée Le Lendemain dans Le —
+cimetiere de cette par‹oisse› en presence d'Antoine grimal son mari et de raymond grimal
+son fils non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Claire Cayrou, Ehefrau des Antoine Grimal (Hutmacher), in hiesiger Stadt, 75 Jahre alt, ist am 22. Oktober 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Grimal (ihr Mann) und des Raymond Grimal (ihr Sohn). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-172.1 | Claire Cayrou | verstorben | Caussade; 75 Jahre alt |  |
+| C1741-172.2 | d'Antoine grimal | Ehemann | chapelier (Hutmacher); Caussade |  |
+| C1741-172.3 | d'Antoine grimal | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-172.4 | raymond grimal | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-173 · Begräbnis · Delphine Barthe
+
+**Eintrag:** 25.10.1741 · **Tod:** 24.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+delphine barthe veuve d'Antoine treillou travailleur du village de boyse de
+cette par‹oisse› agée de prés de soixante ans aprés avoir reçu touts les sacrements est —
+decedée le vingt quatrieme octobre mil sept cents quarante un et a été enterrée le
+Le[nde]main dans le cimetiere de cette par‹oisse› en presence de jean vidau son gendre et
+de jean boyé travailleur non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Delphine Barthe, Witwe des Antoine Treillou (Arbeiter), aus dem Dorf Boyse in dieser Pfarrei, fast 60 Jahre alt, ist am 24. Oktober 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Vidau (ihr Schwiegersohn) und des Jean Boyé (Arbeiter). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-173.1 | delphine barthe | verstorben | Boyse (Caussade); 60 Jahre alt |  |
+| C1741-173.2 | d'Antoine treillou | Ehemann | travailleur (Arbeiter); Boyse (Caussade) |  |
+| C1741-173.3 | jean vidau | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-173.4 | jean boyé | Zeuge/Zeugin | travailleur (Arbeiter); kann nicht unterschreiben |  |
+
+
+## C1741-174 · Begräbnis · Pierre Ruans
+
+**Eintrag:** 26.10.1741 · **Tod:** 25.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+pierre ruans brassier du village de La rengade par‹oisse› de monteils agé de —
+cinquante cinq ans ou environ aprés avoir reçu les sacrements est decedé Le vingt
+cinquieme octobre mil sept cents quarante un et a été enterré Le Lendemain dans
+le cimetiere de cette par‹oisse› en presence de pierre ruans son frere et de jean crantele —
+cordonier son beau frere non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Ruans (Tagelöhner), aus dem Dorf La Rengade in der Pfarrei Monteils, etwa 55 Jahre alt, ist am 25. Oktober 1741 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pierre Ruans (sein Bruder) und des Jean Crantelle (Schuhmacher) (sein Schwager). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Vergleiche Nr. 168: Eine Woche zuvor starb im selben Dorf der vierjährige Guillaume Ruans.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-174.1 | pierre ruans | verstorben | brassier (Tagelöhner); La Rengade (Monteils); 55 Jahre alt |  |
+| C1741-174.2 | pierre ruans | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-174.3 | jean crantele | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Jean Crantelle, Schuhmacher |
+
+
+## C1741-175 · Begräbnis · Jean Bosc (Kind)
+
+**Eintrag:** 26.10.1741 · **Tod:** 26.10.1741 · **Randvermerk:** Sep. · **Bild:** 28
+
+**Original**
+
+```text
+Jean bosc fils de matthieu bosc maçon et de Marie gridou mariés de cette —
+ville agé de six ans prés de trois mois est decedé le vingt sixieme octobre mil sept
+cents quarante un et a été enterré le meme jour dans le cimetiere de cette par‹oisse› presents
+matthieu bosc son pere et jean crantele cordonier qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jean Bosc, Sohn des Mathieu Bosc (Maurer) und der Marie Gridou, Eheleute in hiesiger Stadt, sechs Jahre und fast drei Monate alt, ist am 26. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Mathieu Bosc (sein Vater) und des Jean Crantelle (Schuhmacher). Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Bruder des Jean-Pierre Bosq, der im Februar 1738 getauft wurde (C1738-37).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-175.1 | Jean bosc | verstorben | Caussade; 6.25 Jahre alt |  |
+| C1741-175.2 | matthieu bosc | Vater | maçon (Maurer); Caussade |  |
+| C1741-175.3 | Marie gridou | Mutter | Caussade |  |
+| C1741-175.4 | matthieu bosc | Zeuge/Zeugin |  |  |
+| C1741-175.5 | jean crantele | Zeuge/Zeugin | cordonnier (Schuhmacher) | Jean Crantelle, Schuhmacher |
+
+
+## C1741-176 · Heirat · Guillaume Couronne und Jeanne Benech
+
+**Eintrag:** 27.10.1741 · **Randvermerk:** Mari. · **Bild:** 28, 29
+
+**Original**
+
+```text
+Le vingtseptiéme octobre mil sept cents quarante un aprés La publication des bans de
+mariage duement faite ne s'étant decouvert aucun empechement canonique ni —
+autre opposition La benediction nuptiale a été donnée dans cette eglise a guillaume
+couronne {fils} peigneur de Laine habitant de cette ville fils de feus jean couronne
+[nächste Seite, am Rand noch einmal:] Mari.
+travailleur et de catherine clavié mariés de La par‹oisse› de St fleurien, et a jeanne —
+benech fille de feu jean benech tailleur et de jeanne cambou mariés de cette ville,
+presents jean couronne frere, jean pierre bosc qui n'ont sçu signer, Le sieur —
+jacques darquié marchand soussigné et antoine besse aussi soussigné avec moy.
+[Unterschriften:] Lacroix vic. — A. Besse — Darquiéz
+```
+
+**Übersetzung**
+
+> Am 27. Oktober 1741, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Guillaume Couronne (Wollkämmer), Sohn des verstorbenen Jean Couronne (Arbeiter) und der verstorbenen Catherine Clavié, wohnhaft in hiesiger Stadt, und der Jeanne Benech, Tochter des verstorbenen Jean Benech (Schneider) und der Jeanne Cambou, wohnhaft in hiesiger Stadt, in Gegenwart des Jean Couronne (Bruder des Bräutigams), des Jean-Pierre Bosc, des Sieur Jacques Darquié (Kaufmann) und des Antoine Besse. Jacques Darquié und Antoine Besse haben mit mir unterschrieben, Jean Couronne und Jean-Pierre Bosc nicht, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-176.1 | guillaume couronne | Bräutigam | peigneur de laine (Wollkämmer); Caussade |  |
+| C1741-176.2 | jean couronne | Vater des Bräutigams | travailleur (Arbeiter); Saint-Fleurien |  |
+| C1741-176.3 | catherine clavié | Mutter des Bräutigams | Saint-Fleurien |  |
+| C1741-176.4 | jeanne benech | Braut | Caussade |  |
+| C1741-176.5 | jean benech | Vater der Braut | tailleur (Schneider); Caussade |  |
+| C1741-176.6 | jeanne cambou | Mutter der Braut | Caussade |  |
+| C1741-176.7 | jean couronne | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-176.8 | jean pierre bosc | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
+| C1741-176.9 | jacques darquié | Zeuge/Zeugin | marchand (Kaufmann); Sieur; unterschreibt | Jacques Darquier, Kaufmann |
+| C1741-176.10 | antoine besse | Zeuge/Zeugin | unterschreibt |  |
+
+
+## C1741-177 · Taufe · Jeanne Vayssière
+
+**Eintrag:** 29.10.1741 · **Geburt:** 29.10.1741 · **Randvermerk:** Bat. · **Bild:** 29
+
+**Original**
+
+```text
+Jeanne vayssiere fille de salvi vayssiere toneiller et de toinette Laserre mariés de
+cette ville est née Le vingt neuvieme octobre mil sept cents quarante un et a été baptisée
+le meme jour, parrein jean Laserre boulanger son grand pere, marreine jeanne
+vayrou de la par‹oisse› de marniac absente et a été presentée par jeanne rodés de laserre sa tante
+qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jeanne Vayssière, Tochter des Salvi Vayssière (Küfer) und der Antoinette Laserre, Eheleute in hiesiger Stadt, ist am 29. Oktober 1741 geboren und am selben Tag getauft worden. Pate: Jean Laserre (Bäcker) (ihr Großvater). Patin: Jeanne Vayrou aus Marniac, vertreten durch Jeanne Rodès (Tante des Kindes). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-177.1 | Jeanne vayssiere | Kind | Caussade |  |
+| C1741-177.2 | salvi vayssiere | Vater | tonnelier (Küfer); Caussade | Salvi Vayssière, Küfer |
+| C1741-177.3 | toinette Laserre | Mutter | Caussade | Antoinette Lasserre, verh. Vayssière |
+| C1741-177.4 | jean Laserre | Pate | boulanger (Bäcker); kann nicht unterschreiben |  |
+| C1741-177.5 | jeanne vayrou | Patin | Marniac |  |
+| C1741-177.6 | jeanne rodés de laserre | Vertreterin der Patin | kann nicht unterschreiben |  |
+
+
+## C1741-178 · Taufe · Michel-Barthélemy Palmié
+
+**Eintrag:** 1.11.1741 · **Geburt:** 29.10.1741 · **Randvermerk:** Bat. · **Bild:** 29
+
+**Original**
+
+```text
+Michel barthelemi palmié fils de m‹aî›tre thomas palmié docteur en medecine
+de La faculté de monpelier et de dame jeanne de carbon mariés de La p‹résen›te ville est
+né le vingt neuvieme octobre mil sept cents quarante un et a été baptisé le premier
+jour de novembre de La meme année, parrain jean Michel palmié absent et a été —
+presenté par michel nauville, marreine demoiselle elizabet palmié qui n'ont sçu
+signer.
+[Unterschriften:] Lacroix vic. — Palmié pere
+```
+
+**Übersetzung**
+
+> Michel-Barthélemy Palmié, Sohn des Thomas Palmié (Doktor der Medizin) und der Dame Jeanne de Carbon, Eheleute in hiesiger Stadt, ist am 29. Oktober 1741 geboren und am 1. November getauft worden. Pate: Jean-Michel Palmié, vertreten durch Michel Nauville. Patin: die Demoiselle Elisabeth Palmié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Der abwesende Pate ist sehr wahrscheinlich der Weinhändler Jean-Michel Palmié in Berlin: Name und Familie stimmen, er war um 1730 aus Caussade nach Berlin gegangen (S1908-2), und in Caussade ist bisher kein anderer Jean-Michel Palmié belegt. Der Vikar schreibt nur „absent“ und nennt keinen Ort.
+- Etienne Cabos war damals vier Jahre alt. 1793 ist Agnes Palmié in Berlin Patin seines Sohnes.
+- Der Vater ist der Arzt Thomas Palmié, der 1733 das Gut Campieu gekauft hatte (S1908-21). Hier steht zum ersten Mal, wo er studiert hat: in Montpellier. Auch der Name seiner Frau war bisher unbekannt.
+- Der Vertreter Michel Nauville und die Patin können nicht schreiben. Bei einer „demoiselle“ aus einer Arztfamilie fällt das auf.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-178.1 | Michel barthelemi palmié | Kind | Caussade | Michel-Barthélemy Palmié |
+| C1741-178.2 | thomas palmié | Vater | docteur en médecine (Doktor der Medizin); Caussade; „de La faculté de monpelier“; unterschreibt „Palmié pere“ | Thomas Palmié, Arzt in Caussade |
+| C1741-178.3 | jeanne de carbon | Mutter | Dame; Caussade | Jeanne de Carbon, verh. Palmié |
+| C1741-178.4 | jean Michel palmié | Pate |  | Jean-Michel Palmié, Weinhändler in Berlin |
+| C1741-178.5 | michel nauville | Vertreter des Paten | kann nicht unterschreiben |  |
+| C1741-178.6 | elizabet palmié | Patin | Demoiselle; kann nicht unterschreiben | Elisabeth Palmié |
+
+
+## C1741-179 · Begräbnis · Kind Richard (am Tag der Geburt gestorben)
+
+**Eintrag:** 1.11.1741 · **Tod:** 31.10.1741 · **Randvermerk:** Bat. Sep. · **Bild:** 29
+
+**Original**
+
+```text
+Margueritte delpech êpouse d'André richard brassier du village de raniés de
+cette par‹oisse› acoucha d'un garçon Le dernier jour d'octobre mil sept cents quarante un qui
+fut ondoyé a la maison par elizabeth cayrou sage femme, il deceda le meme jour et fut
+enterré Le Lendemain dans le cimetiere de cette par‹oisse› en presence d'André richard son
+pere et de jean dumas Laboureur non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Marguerite Delpech, Ehefrau des André Richard (Tagelöhner) aus dem Dorf Ranié in dieser Pfarrei, hat am letzten Oktobertag 1741 einen Jungen geboren, der im Haus von der Hebamme Elisabeth Cayrou die Nottaufe erhielt. Er ist am selben Tag verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart seines Vaters André Richard und des Jean Dumas (Bauer mit eigenem Gespann). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Die Eltern gehören zu den drei Paaren, die am 19. Juli 1739 nach öffentlichem Glaubensbekenntnis getraut wurden (C1739-102). Das Neugeborene tauft die Hebamme zu Hause, und es wird auf dem Friedhof der Pfarrei begraben.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-179.1 | un garçon | verstorben | Ranié (Caussade); ohne Vornamen; 0 Tage alt |  |
+| C1741-179.2 | d'André richard | Vater | brassier (Tagelöhner); Ranié (Caussade) | André Richard, Tagelöhner |
+| C1741-179.3 | Margueritte delpech | Mutter | Ranié (Caussade) | Marguerite Delpech, verh. Richard |
+| C1741-179.4 | elizabeth cayrou | Hebamme | sage-femme (Hebamme) | Elisabeth Cayrou, Hebamme |
+| C1741-179.5 | d'André richard | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-179.6 | jean dumas | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
+
+
+## C1741-180 · Begräbnis · Pierre Gibert
+
+**Eintrag:** 1.11.1741 · **Tod:** 1.11.1741 · **Randvermerk:** Sep. · **Bild:** 29
+
+**Original**
+
+```text
+Pierre gibert Laboureur du village de janicou de cette par‹oisse› agé de trente cinq —
+ans ou environ est decedé subitement Le premier novembre mil sept cents quarante
+un et a été enterré Le meme jour dans le cimetieretiere [sic] de cette par‹oisse› en presence de
+raymond delpech et d'etienne cabos non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Gibert (Bauer mit eigenem Gespann), aus dem Dorf Janicou in dieser Pfarrei, etwa 35 Jahre alt, ist am 1. November 1741 plötzlich verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Raymond Delpech und des Etienne Cabos. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-180.1 | Pierre gibert | verstorben | laboureur (Bauer mit eigenem Gespann); Janicou (Caussade); 35 Jahre alt |  |
+| C1741-180.2 | raymond delpech | Zeuge/Zeugin | kann nicht unterschreiben | Raymond Delpech in Boyse |
+| C1741-180.3 | d'etienne cabos | Zeuge/Zeugin | kann nicht unterschreiben | Etienne Cabos, Landarbeiter in Boyse |
+
+
+## C1741-181 · Begräbnis · Jeanne Cantarel
+
+**Eintrag:** 2.11.1741 · **Tod:** 1.11.1741 · **Randvermerk:** Sep. · **Bild:** 29
+
+**Original**
+
+```text
+Jeanne cantarel veuve de jean caminel brassier de La par‹oisse› de St jean, agée de
+soixante quinse ans ou environ aprés avoir reçu touts les sacrement est decedée
+au village du grifolet de cette par‹oisse›, le premier novembre mil sept cents quarante un
+et a été enterrée Le Lendemain dans le cimetiere de cette par‹oisse› en presence de
+pouselgues son gendre et de jean delteil non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jeanne Cantarel, Witwe des Jean Caminel (Tagelöhner), aus der Pfarrei Saint-Jean, gestorben im Dorf Le Grifolet in dieser Pfarrei, etwa 75 Jahre alt, ist am 1. November 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pouzelgues (ihr Schwiegersohn) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-181.1 | Jeanne cantarel | verstorben | Grifolet (Caussade); 75 Jahre alt |  |
+| C1741-181.2 | jean caminel | Ehemann | brassier (Tagelöhner); Saint-Jean |  |
+| C1741-181.3 | pouselgues | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-181.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
+
+
+## C1741-182 · Begräbnis · Pierre Paris (Kind)
+
+**Eintrag:** 2.11.1741 · **Tod:** 2.11.1741 · **Randvermerk:** Sep. · **Bild:** 29
+
+**Original**
+
+```text
+pierre paris fils de raymond paris boulanger et de claire delpech mariés de
+cette ville agé de vingt huit mois ou environ est decedé le second novembre mil sept
+cents quarante un et a été enterré Le meme jour dans L'église des peres recolets de
+cette ville en presence de raymond paris son pere et de pierre delpech son oncle —
+soussignés.
+[Unterschriften:] Lacroix vic. — PDelpech
+```
+
+**Übersetzung**
+
+> Pierre Paris, Sohn des Raymond Paris (Bäcker) und der Claire Delpech, Eheleute in hiesiger Stadt, etwa 28 Monate alt, ist am 2. November 1741 verstorben und am selben Tag in der Kirche der Rekollekten dieser Stadt begraben worden, in Gegenwart des Raymond Paris (sein Vater) und des Pierre Delpech (sein Onkel). Pierre Delpech hat mit mir unterschrieben. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 23. Juli 1739 als Jean-Pierre (C1739-108). Ein älterer Bruder Pierre wurde 1737 getauft (C1737b-58).
+- Begraben in der Kirche der Rekollekten, eines Zweigs der Franziskaner.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-182.1 | pierre paris | verstorben | Caussade; 2.333 Jahre alt | Jean-Pierre Paris (Kind) |
+| C1741-182.2 | raymond paris | Vater | boulanger (Bäcker); Caussade | Raymond Paris, Bäcker |
+| C1741-182.3 | claire delpech | Mutter | Caussade | Claire Delpech, verh. Paris |
+| C1741-182.4 | raymond paris | Zeuge/Zeugin |  |  |
+| C1741-182.5 | pierre delpech | Zeuge/Zeugin | unterschreibt | Pierre Delpech in Caussade |
+
+
+## C1741-183 · Taufe · Pierre-Joseph Lacoste
+
+**Eintrag:** 5.11.1741 · **Geburt:** 2.11.1741 · **Randvermerk:** Bat. · **Bild:** 30
+
+**Original**
+
+```text
+[Am oberen Rand der Seite ein Kreuz: X]
+pierre joseph Lacoste fils du sieur pierre Lacoste de monlausun et de —
+demoiselle claire St geniés mariés de cette ville est né second novembre mil sept —
+cents quarante un et a été baptisé le cinquieme du meme mois et an, parrain
+noble pierre joseph Lacoste de monlausun son grand pere de la par‹oisse› de la fouillade
+en rouergue soussigné, marreine demoiselle marie prevot de st geniés sa grande
+mere qui n'a sçu signer.
+[Unterschriften:] Lacroix vic. — Lacoste Demontlauseur — Lacostemonlauzeur pere
+```
+
+**Übersetzung**
+
+> Pierre-Joseph Lacoste, Sohn des Sieur Pierre Lacoste-Monlausur und der Demoiselle Claire Saint-Geniès, Eheleute in hiesiger Stadt, ist am 2. November 1741 geboren und am 5. November getauft worden. Pate: der adlige Herr Pierre-Joseph Lacoste de Monlausur aus La Fouillade (Rouergue) (sein Großvater). Patin: die Demoiselle Marie Prévôt (seine Großmutter). Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Die Mutter ist Etiennes Patin Claire Saint-Geniès (C1737-6). Es ist ihr erstes Kind, ein Jahr nach der Hochzeit (C1740-153).
+- Neu ist die Herkunft des Vaters. Der Großvater heißt „noble Pierre-Joseph Lacoste de Monlausur“ und kommt aus La Fouillade im Rouergue. Der Schulmeister kam also aus einer Familie, die als adlig galt.
+- Zu dieser Angabe passt eine Fußnote bei Galabert und Boscus: Jean Lacoste-Monlausur, 1791 Abgeordneter in Paris, war der Sohn von Pierre-Joseph Lacoste und Claire de Saint-Géniès, und seine Familie stammte aus Lafouillade (S1908-33). Der Täufling hier ist wohl ein älterer Bruder des Abgeordneten.
+- Der Vikar schreibt „monlausun“. Vater und Großvater selbst enden auf „-eur“: „Lacostemonlauzeur pere“ und „Lacoste Demontlauseur“. Der richtige Name ist also Monlausur, wie im Buch von 1908.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-183.1 | pierre joseph Lacoste | Kind | Caussade | Pierre-Joseph Lacoste, Sohn der Patin |
+| C1741-183.2 | pierre Lacoste de monlausun | Vater | Sieur; Caussade | Pierre-Joseph Lacoste-Monlausur, Schulmeister |
+| C1741-183.3 | claire St geniés | Mutter | Demoiselle; Caussade | Claire Saint-Geniès, verh. Lacoste-Monlausur |
+| C1741-183.4 | pierre joseph Lacoste de monlausun | Pate | Adel; La Fouillade (Rouergue); unterschreibt | Noble Pierre-Joseph Lacoste de Monlausur |
+| C1741-183.5 | marie prevot de st geniés | Patin | Demoiselle; kann nicht unterschreiben | Marie Prévôt, verh. Saint-Geniès |
+
+
+## C1741-184 · Heirat · Jean Rendon und Catherine Cayla
+
+**Eintrag:** 9.11.1741 · **Randvermerk:** Mari. · **Bild:** 30
+
+**Original**
+
+```text
+Le neuviême novembre mil sept cents quarante un aprés la publication des bans
+de mariage duement faite ne s'étant decouvert aucun empechement canonique ni
+autre opposition La benediction nuptiale a été donnée dans cette eglise a jean —
+rendon cordonier fils de feus pierre rendon facturier et de marthe maurel —
+mariés, et a catherine cayla fille de pierre cayla tailleur et de Margueritte fort
+aussi mariés et touts de la p‹résen›te ville, present pierre cayla pere, jean claris —
+cordonier, jean fabré et jean pierre bosc non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Am 9. November 1741, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Jean Rendon (Schuhmacher), Sohn des verstorbenen Pierre Rendon (Tuchmacher) und der verstorbenen Marthe Maurel, wohnhaft in hiesiger Stadt, und der Catherine Cayla, Tochter des Pierre Cayla (Schneider) und der Marguerite Fort, Eheleute in hiesiger Stadt, in Gegenwart des Pierre Cayla (Vater der Braut), des Jean Claris (Schuhmacher), des Jean Fabre und des Jean-Pierre Bosc. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Drei Monate später heiratet Marie Cayla, Tochter des Schneiders Jean Cayla und der Marguerite Fort (C1742-10). Beruf und Mutter sind gleich, nur der Vorname des Vaters weicht ab. Vermutlich sind die Bräute Schwestern, und der Vikar hat sich einmal verschrieben.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-184.1 | jean rendon | Bräutigam | cordonnier (Schuhmacher); Caussade |  |
+| C1741-184.2 | pierre rendon | Vater des Bräutigams | facturier (Tuchunternehmer); Caussade |  |
+| C1741-184.3 | marthe maurel | Mutter des Bräutigams | Caussade |  |
+| C1741-184.4 | catherine cayla | Braut | Caussade |  |
+| C1741-184.5 | pierre cayla | Vater der Braut | tailleur (Schneider); Caussade |  |
+| C1741-184.6 | Margueritte fort | Mutter der Braut | Caussade |  |
+| C1741-184.7 | pierre cayla | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-184.8 | jean claris | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1741-184.9 | jean fabré | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-184.10 | jean pierre bosc | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
+
+
+## C1741-185 · Begräbnis · Arnaud Grimal
+
+**Eintrag:** 11.11.1741 · **Tod:** 10.11.1741 · **Randvermerk:** Sep. · **Bild:** 30
+
+**Original**
+
+```text
+Arnaud grimal brassier du village de sol de cette par‹oisse› agé de soixante dix ans ou —
+environ aprés avoir reçu touts les sacrements est decedé le dixieme novembre mil sept
+cents quarante un et a été enterré Le Lendemain dans le cimetiere de cette par‹oisse› presents
+jean grimal son neveu et pierre bouyssi laboureur non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Arnaud Grimal (Tagelöhner), aus dem Dorf Sol in dieser Pfarrei, etwa 70 Jahre alt, ist am 10. November 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Grimal (sein Neffe) und des Pierre Bouyssi (Bauer mit eigenem Gespann). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-185.1 | Arnaud grimal | verstorben | brassier (Tagelöhner); Sol (Caussade); 70 Jahre alt |  |
+| C1741-185.2 | jean grimal | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-185.3 | pierre bouyssi | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
+
+
+## C1741-186 · Taufe · Pierre Bosc
+
+**Eintrag:** 12.11.1741 · **Geburt:** 9.11.1741 · **Randvermerk:** Bat. · **Bild:** 30
+
+**Original**
+
+```text
+pierre bosc fils de jean bosc brassier et de jeanne cassaignes mariés de cette
+ville est né le neuvieme novembre mil sept cents quarante un et a été baptisé Le
+dousieme du meme mois et an, parrein pierre St geniés brassier de la rengade
+marreine jeanne plantade non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Bosc, Sohn des Jean Bosc (Tagelöhner) und der Jeanne Cassaignes, Eheleute in hiesiger Stadt, ist am 9. November 1741 geboren und am 12. November getauft worden. Pate: Pierre Saint-Geniès (Tagelöhner) aus La Rengade. Patin: Jeanne Plantade. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-186.1 | pierre bosc | Kind | Caussade |  |
+| C1741-186.2 | jean bosc | Vater | brassier (Tagelöhner); Caussade |  |
+| C1741-186.3 | jeanne cassaignes | Mutter | Caussade |  |
+| C1741-186.4 | pierre St geniés | Pate | brassier (Tagelöhner); La Rengade; kann nicht unterschreiben |  |
+| C1741-186.5 | jeanne plantade | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-187 · Taufe · Guillaume Moles
+
+**Eintrag:** 12.11.1741 · **Geburt:** 7.11.1741 · **Randvermerk:** Bat. · **Bild:** 30
+
+**Original**
+
+```text
+guillaume Moles fils de joseph Moles Laboureur et de jeanne nouailhe —
+mariés au village de boyse de cette par‹oisse› est né le septieme novembre mil sept cents
+quarante un et a été baptisé le dousieme du meme mois et an, parrein —
+guillaume berbié tisseran, marreine jeanne béc de berbié {qui n'a sçu} signer.
+[Unterschriften:] Lacroix vic. — Bérbié
+```
+
+**Übersetzung**
+
+> Guillaume Moles, Sohn des Joseph Moles (Bauer mit eigenem Gespann) und der Jeanne Nouailhe, Eheleute im Dorf Boyse in dieser Pfarrei, ist am 7. November 1741 geboren und am 12. November getauft worden. Pate: Guillaume Berbié (Weber). Patin: Jeanne Bec. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Die Eltern sind eines der Paare vom Faschingsdienstag 1741 (Nr. 26).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-187.1 | guillaume Moles | Kind | Boyse (Caussade) |  |
+| C1741-187.2 | joseph Moles | Vater | laboureur (Bauer mit eigenem Gespann); Boyse (Caussade) | Joseph Molès, Bauer mit eigenem Gespann |
+| C1741-187.3 | jeanne nouailhe | Mutter | Boyse (Caussade) | Jeanne Noualhe, verh. Molès |
+| C1741-187.4 | guillaume berbié | Pate | tisserand (Weber); unterschreibt |  |
+| C1741-187.5 | jeanne béc de berbié | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-188 · Taufe · Jean-Pierre Tierdebart
+
+**Eintrag:** 21.11.1741 · **Geburt:** 18.11.1741 · **Randvermerk:** Bat. · **Bild:** 30
+
+**Original**
+
+```text
+Jean pierre tierdebart fils de pierre tierdebart maseiller et de jeanne
+Lapise mariés de cette ville est né le dixhuitieme novembre mil sept cents
+quarante un et a été baptisé le vingtunieme du meme mois et an, parrein —
+jean cros cordonier soussigné, marreine magdeleine Lapise qui n'a sçu signer.
+[Unterschriften:] Lacroix vic. — Jean Cros
+```
+
+**Übersetzung**
+
+> Jean-Pierre Tierdebart, Sohn des Pierre Tierdebart (Fleischer) und der Jeanne Lapise, Eheleute in hiesiger Stadt, ist am 18. November 1741 geboren und am 21. November getauft worden. Pate: Jean Cros (Schuhmacher). Patin: Madeleine Lapise. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-188.1 | Jean pierre tierdebart | Kind | Caussade |  |
+| C1741-188.2 | pierre tierdebart | Vater | maseillier (Fleischer); Caussade | Pierre Tierdebart, Fleischer |
+| C1741-188.3 | jeanne Lapise | Mutter | Caussade | Jeanne Lapise, verh. Tierdebart |
+| C1741-188.4 | jean cros | Pate | cordonnier (Schuhmacher); unterschreibt | Jean Cros, Schuhmacher |
+| C1741-188.5 | magdeleine Lapise | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-189 · Taufe · Catherine Desquines (getauft und am selben Tag gestorben)
+
+**Eintrag:** 21.11.1741 · **Geburt:** 20.11.1741 · **Randvermerk:** Bat. Sep. · **Bild:** 30, 31
+
+**Original**
+
+```text
+catherine desquines fille de jean desquines brassier et de Marie fau mariés
+au village de sartré de cette par‹oisse› est née le vingtieme novembre mil sept cents quarante
+[nächste Seite, am Rand:] Bat. Sep.
+un Les ceremonies du bapteme lui ont été faites le vingtunieme, ayant été ondoyée a
+La maison par Elizabeth cairou sage femme, parrein pierre desquines absent et a été
+presentée par Le sieur jean isaac delluc marchand soussigné, marreine catherine fau
+qui n'a sçu signer. catherine ci dessus ecrite deceda le meme jour et le Lendemain elle fut
+ensevelie dans le cimetiere de cette par‹oisse› en presence de son pere et de son parrin qui n'ont sçu
+signer.
+[Unterschriften:] Lacroix vic. — Delluc
+```
+
+**Übersetzung**
+
+> Catherine Desquines, Tochter des Jean Desquines (Tagelöhner) und der Marie Fau, Eheleute im Dorf Sartré in dieser Pfarrei, ist am 20. November 1741 geboren. Die Zeremonien der Taufe wurden am 21. November nachgeholt, denn sie hatte im Haus von der Hebamme Elisabeth Cayrou die Nottaufe erhalten. Pate: Pierre Desquines, abwesend, vertreten durch den Sieur Jean-Isaac Delluc (Kaufmann), der unterschrieben hat. Patin: Catherine Fau, die nicht unterschreiben kann. Die oben genannte Catherine ist am selben Tag verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart ihres Vaters und ihres Paten, die nicht unterschreiben können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Zwei Geschwister waren im August 1741 innerhalb von drei Tagen gestorben (Nr. 118 und 120).
+- Pate ist ein Pierre Desquines. Ihn vertritt der Kaufmann Jean-Isaac Delluc, obwohl der Vater Tagelöhner ist.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-189.1 | catherine desquines | Kind | Sartré (Caussade) |  |
+| C1741-189.2 | jean desquines | Vater | brassier (Tagelöhner); Sartré (Caussade) | Jean Desquines, Tagelöhner |
+| C1741-189.3 | Marie fau | Mutter | Sartré (Caussade) | Marie Fau, verh. Desquines |
+| C1741-189.4 | Elizabeth cairou | Hebamme | sage-femme (Hebamme) | Elisabeth Cayrou, Hebamme |
+| C1741-189.5 | pierre desquines | Pate | kann nicht unterschreiben |  |
+| C1741-189.6 | jean isaac delluc | Vertreter des Paten | marchand (Kaufmann); Sieur; unterschreibt | Jean-Isaac Delluc, Kaufmann |
+| C1741-189.7 | catherine fau | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-190 · Begräbnis · Jeanne Bourrel
+
+**Eintrag:** 25.11.1741 · **Tod:** 24.11.1741 · **Randvermerk:** Sep. · **Bild:** 31
+
+**Original**
+
+```text
+jeanne bourrel agée de quatre vingt ans ou environ aprés avoir reçu touts Les —
+sacrements est decedée au village du souillé de cette, le vingtquatrieme novembre
+mil sept cents quarante un, elle fut ensevelie le Lendemain dans le cimetiere de cette
+par‹oisse› en presence de jean delteil et de guillaume fites non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jeanne Bourrel, im Dorf Souillé in dieser Pfarrei, etwa 80 Jahre alt, ist am 24. November 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Guillaume Fites. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-190.1 | jeanne bourrel | verstorben | Souillé (Caussade); 80 Jahre alt |  |
+| C1741-190.2 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
+| C1741-190.3 | guillaume fites | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-191 · Begräbnis · Jean Pichon (Kind)
+
+**Eintrag:** 27.11.1741 · **Tod:** 27.11.1741 · **Randvermerk:** Sep. · **Bild:** 31
+
+**Original**
+
+```text
+Jean pichon fils de pierre pichon tailleur d'habits et de petronille delluc mariés
+de cette ville agé de prés de deux ans est decedé le vingt septieme novembre mil sept
+cents quarante un et a été enterré le meme jour dans l'église des peres recolets en —
+presence de pierre pichon son pere et de jean delteil qui n'ont sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jean Pichon, Sohn des Pierre Pichon (Schneider) und der Pétronille Delluc, Eheleute in hiesiger Stadt, fast zwei Jahre alt, ist am 27. November 1741 verstorben und am selben Tag in der Kirche der Rekollekten begraben worden, in Gegenwart des Pierre Pichon (sein Vater) und des Jean Delteil. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 28. Februar 1740 (C1740-26). Dort heißt die Mutter Perrette, eine Kurzform von Pétronille.
+- Begraben in der Kirche der Rekollekten.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-191.1 | Jean pichon | verstorben | Caussade; 2 Jahre alt | Jean Pichon (Kind) |
+| C1741-191.2 | pierre pichon | Vater | tailleur d'habits (Schneider); Caussade | Pierre Pichon, Schneider |
+| C1741-191.3 | petronille delluc | Mutter | Caussade | Pierrette Delluc, verh. Pichon |
+| C1741-191.4 | pierre pichon | Zeuge/Zeugin |  |  |
+| C1741-191.5 | jean delteil | Zeuge/Zeugin |  | Jean Delteil |
+
+
+## C1741-192 · Heirat · Raymond Grieumard und Jeanne Périé
+
+**Eintrag:** 30.11.1741 · **Randvermerk:** Mari. · **Bild:** 31
+
+**Original**
+
+```text
+Le trentiéme novembre mil sept cents quarante un, aprés les —
+proclamations des bans duement faite, et n'aïant été decouvert aucune sorte
+d'empechement, j'ay donné la benediction nuptiale a Raymond Grieumard et
+jeanne Periéz, présents pierre Longayrou, pierre Periéz, pierre Cabos, et
+jean pierre Bosc, touts de la presente parroisse, et les deux premiers non
+signés pour ne sçavoir.
+[Unterschriften:] Feyt Curé — cabos — bosc
+```
+
+**Übersetzung**
+
+> Am 30. November 1741, nach der Verkündigung des Aufgebots und ohne dass irgendein Hindernis bekannt geworden wäre, habe ich den Ehesegen erteilt dem Raymond Grieumard und der Jeanne Périé, in Gegenwart des Pierre Longayrou, des Pierre Périé, des Pierre Cabos und des Jean-Pierre Bosc, alle aus hiesiger Pfarrei. Die beiden Ersten haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
+
+**Anmerkungen**
+
+- Einer der wenigen Einträge des Pfarrers Feyt. Anders als sein Vikar nennt er weder Eltern noch Berufe.
+- Der Zeuge Pierre Cabos kann schreiben. Damit ist es wahrscheinlich der Schuhmacher; der Weber Pierre Cabos konnte es nicht.
+- Auch der Zeuge Jean-Pierre Bosc unterschreibt, „bosc“. Der ständige Begräbniszeuge Jean-Pierre Bosq kann nach den Worten des Vikars nicht schreiben. Entweder sind es zwei Männer, oder einer der Einträge ist ungenau.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-192.1 | Raymond Grieumard | Bräutigam | Caussade |  |
+| C1741-192.2 | jeanne Periéz | Braut | Caussade |  |
+| C1741-192.3 | pierre Longayrou | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-192.4 | pierre Periéz | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-192.5 | pierre Cabos | Zeuge/Zeugin | unterschreibt | Pierre Cabos, Schuhmacher |
+| C1741-192.6 | jean pierre Bosc | Zeuge/Zeugin | unterschreibt |  |
+
+
+## C1741-193 · Heirat · Pierre Brandouy und Marguerite Frayssé
+
+**Eintrag:** 2.12.1741 · **Randvermerk:** Mari. · **Bild:** 31
+
+**Original**
+
+```text
+Le second jour de dexembre mil sept cents quarante un aprés la publication des
+bans de mariage duement faite ne s'étant decouvert aucun empechement canonique
+ni autre opposition La benediction nuptiale a été donnée dans cette eglise au —
+sieur pierre brandouy bourgeois fils du sieur raymond brandouy marchant
+et de demoiselle marie Martin mariés, et a demoiselle Margueritte frayssé fille
+du sieur Etienne frayssé bourgeois et de demoiselle jeanne bernadou mariés —
+touts de La p‹résen›te ville, presents m‹aî›tre Antoine Lacombe N‹otai›re Roal [sic], jean grieumard
+menuisier, jean grieumard boulanger, et francois delpech soussignés avec moy.
+[Unterschriften:] Lacroix vic. — grieumard — Lacombe — J. Grieumard — F. Delpech
+```
+
+**Übersetzung**
+
+> Am 2. Dezember 1741, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre Brandouy (Bürger), Sohn des Sieur Raymond Brandouy (Kaufmann) und der Demoiselle Marie Martin, Eheleute in hiesiger Stadt, und der Demoiselle Marguerite Frayssé, Tochter des Sieur Etienne Frayssé (Bürger) und der Demoiselle Jeanne Bernadou, Eheleute in hiesiger Stadt, in Gegenwart des Antoine Lacombe (königlicher Notar), des Jean Grieumard (Tischler), des Jean Grieumard (Bäcker) und des François Delpech. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-193.1 | pierre brandouy | Bräutigam | bourgeois (Bürger); Sieur; Caussade | Pierre Brandouy, Bürger |
+| C1741-193.2 | raymond brandouy | Vater des Bräutigams | marchand (Kaufmann); Sieur; Caussade |  |
+| C1741-193.3 | marie Martin | Mutter des Bräutigams | Demoiselle; Caussade |  |
+| C1741-193.4 | Margueritte frayssé | Braut | Demoiselle; Caussade | Marguerite Frayssé, verh. Brandouy |
+| C1741-193.5 | Etienne frayssé | Vater der Braut | bourgeois (Bürger); Sieur; Caussade |  |
+| C1741-193.6 | jeanne bernadou | Mutter der Braut | Demoiselle; Caussade |  |
+| C1741-193.7 | Antoine Lacombe | Zeuge/Zeugin | notaire royal (königlicher Notar); unterschreibt | Antoine Lacombe, königlicher Notar |
+| C1741-193.8 | jean grieumard | Zeuge/Zeugin | menuisier (Tischler); unterschreibt | Jean Grieumard, Tischler, Trauzeuge |
+| C1741-193.9 | jean grieumard | Zeuge/Zeugin | boulanger (Bäcker); unterschreibt | Jean Grieumard, Bäcker |
+| C1741-193.10 | francois delpech | Zeuge/Zeugin | unterschreibt | François Delpech, Rechtskundiger |
+
+
+## C1741-194 · Heirat · Pierre Dejean und Marthe Grieumard
+
+**Eintrag:** 2.12.1741 · **Randvermerk:** Mari. · **Bild:** 31, 32
+
+**Original**
+
+```text
+Le second jour de dexembre mil sept cents quarante un aprés la publication des
+bans de mariage duement faite ne s'étant decouvert aucun empechement canonique
+ni autre opposition La benediction nuptiale a été donnée dans cette eglise a pierre
+dejean tailleur de pierre habitant de cette par‹oisse› fils de feus pierre dejean et d'Anne
+Sol mariés dans la par‹oisse› de cayriech, et a Marthe grieumard fille de feu jean —
+[nächste Seite, am Rand noch einmal:] Mari.
+grieumard menuisier et de jeanne delpech mariés de cette ville, presents
+jean grieumard menuisier, jean grieumard boulanger soussignés, jean
+dejean, et jean danjou non signés pour ne sçavoir.
+[Unterschriften:] Lacroix vic. — grieumard — J. Grieumard
+```
+
+**Übersetzung**
+
+> Am 2. Dezember 1741, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Pierre Dejean (Steinmetz), Sohn des verstorbenen Pierre Dejean und der verstorbenen Anne Sol, wohnhaft in hiesiger Pfarrei, und der Marthe Grieumard, Tochter des verstorbenen Jean Grieumard (Tischler) und der Jeanne Delpech, wohnhaft in hiesiger Stadt, in Gegenwart des Jean Grieumard (Tischler), des Jean Grieumard (Bäcker), des Jean Dejean und des Jean Danjou. Jean Grieumard und Jean Grieumard haben mit mir unterschrieben, Jean Dejean und Jean Danjou nicht, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Der Vater der Braut ist wohl der Tischler Jean Grieumard, der im September 1737 mit 40 Jahren starb (C1737b-8).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-194.1 | pierre dejean | Bräutigam | tailleur de pierre (Steinmetz); Caussade |  |
+| C1741-194.2 | pierre dejean | Vater des Bräutigams | Cayriech |  |
+| C1741-194.3 | d'Anne Sol | Mutter des Bräutigams | Cayriech |  |
+| C1741-194.4 | Marthe grieumard | Braut | Caussade |  |
+| C1741-194.5 | jean grieumard | Vater der Braut | menuisier (Tischler); Caussade | Jean Grieumard, Tischler |
+| C1741-194.6 | jeanne delpech | Mutter der Braut | Caussade | Jeanne Delpech, verh. Grieumard |
+| C1741-194.7 | jean grieumard | Zeuge/Zeugin | menuisier (Tischler); unterschreibt | Jean Grieumard, Tischler, Trauzeuge |
+| C1741-194.8 | jean grieumard | Zeuge/Zeugin | boulanger (Bäcker); unterschreibt | Jean Grieumard, Bäcker |
+| C1741-194.9 | jean dejean | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-194.10 | jean danjou | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-195 · Taufe · Anne-Marthe Gouzes
+
+**Eintrag:** 3.12.1741 · **Geburt:** 1.12.1741 · **Randvermerk:** Bat. · **Bild:** 32
+
+**Original**
+
+```text
+Anne Marthe gouses fille d'Antoine gouses tisserant et de guillaumette —
+roujol mariés de cette ville est née le premier jour de dexembre mil sept cents quarante
+un et a été baptisée le troisieme du meme mois et an, parrein pierre bourgés absent
+et a été presentée par pierre Auteserre, marreine Anne rival non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Anne-Marthe Gouzes, Tochter des Antoine Gouzes (Weber) und der Guillaumette Roujol, Eheleute in hiesiger Stadt, ist am 1. Dezember 1741 geboren und am 3. Dezember getauft worden. Pate: Pierre Bourgès, vertreten durch Pierre Auteserre. Patin: Anne Rival. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Mindestens das vierte Kind des Paares, das erst am 19. Juli 1739 nach öffentlichem Glaubensbekenntnis getraut wurde (C1739-101).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-195.1 | Anne Marthe gouses | Kind | Caussade |  |
+| C1741-195.2 | d'Antoine gouses | Vater | tisserand (Weber); Caussade | Antoine Gouzes, Weber |
+| C1741-195.3 | guillaumette roujol | Mutter | Caussade | Guillaumette Roujol, verh. Gouzes |
+| C1741-195.4 | pierre bourgés | Pate |  | Pierre Bourgès |
+| C1741-195.5 | pierre Auteserre | Vertreter des Paten | kann nicht unterschreiben |  |
+| C1741-195.6 | Anne rival | Patin | kann nicht unterschreiben | Anne Rival |
+
+
+## C1741-196 · Taufe · François Dumas
+
+**Eintrag:** 5.12.1741 · **Geburt:** 2.12.1741 · **Randvermerk:** Bat. · **Bild:** 32
+
+**Original**
+
+```text
+François dumas fils du sieur jean dumas negotiant et a demoiselle renée
+pomiés mariés de cette ville est né le second dexembre mil sept cents quarante un
+et a été baptisé le cinquieme du meme mois et an, parrein Le sieur françois —
+Saleles marchant, marreine demoiselle susanne pomiés de molinié absente et
+a été presentée par demoiselle susanne molinié sa fille soussignés avec moy.
+[Unterschriften:] Lacroix vic. — susanne. molinié. — Saléles
+```
+
+**Übersetzung**
+
+> François Dumas, Sohn des Sieur Jean Dumas (Großkaufmann) und der Demoiselle Renée Pomiés, Eheleute in hiesiger Stadt, ist am 2. Dezember 1741 geboren und am 5. Dezember getauft worden. Pate: der Sieur François Salèles (Kaufmann). Patin: die Demoiselle Suzanne Pomiés, vertreten durch die Demoiselle Suzanne Molinié (Tochter der Patin). Sie haben mit mir unterschrieben. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-196.1 | François dumas | Kind | Caussade |  |
+| C1741-196.2 | jean dumas | Vater | négociant (Großhändler); Sieur; Caussade | Jean Dumas, Kaufmann |
+| C1741-196.3 | renée pomiés | Mutter | Demoiselle; Caussade | Renée Pomiés, verh. Dumas |
+| C1741-196.4 | françois Saleles | Pate | marchand (Kaufmann); Sieur; unterschreibt | François Saleles, Gerber und Händler |
+| C1741-196.5 | susanne pomiés de molinié | Patin | Demoiselle |  |
+| C1741-196.6 | susanne molinié | Vertreterin der Patin | Demoiselle; unterschreibt | Suzanne Molinié |
+
+
+## C1741-197 · Taufe · Jean-Pierre Cabos (nach vier Tagen gestorben)
+
+**Eintrag:** 8.12.1741 · **Geburt:** 8.12.1741 · **Randvermerk:** Bat. Sep. · **Bild:** 32
+
+**Original**
+
+```text
+Jean pierre cabos fils d'etienne cabos travailleur et de toinette massip mariés
+au village de boyse de cette par‹oisse› est né le huitieme dexembre mil sept cents quarante un et
+a été baptisé le meme jour, parrein jean massip, marreine marie cabos sa sœur qui —
+n'a sçu signer
+jean pierre ci dessus ecrit est decedé le dousieme du meme mois et
+enterré en presence de son pere et de jean son frere.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jean-Pierre Cabos, Sohn des Etienne Cabos (Arbeiter) und der Antoinette Massip, Eheleute im Dorf Boyse in dieser Pfarrei, ist am 8. Dezember 1741 geboren und am selben Tag getauft worden. Pate: Jean Massip. Patin: Marie Cabos, seine Schwester, die nicht unterschreiben kann. Der oben genannte Jean-Pierre ist am 12. desselben Monats verstorben und in Gegenwart seines Vaters und seines Bruders Jean begraben worden. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Der Vater ist der Landarbeiter Etienne Cabos aus Boyse, ein Namensvetter von Etienne aus Berlin. Im August 1741 war ihm ein Sohn gestorben, der ebenfalls Jean-Pierre hieß (Nr. 126). Das neue Kind bekam denselben Namen und lebte vier Tage.
+- Neu sind zwei ältere Geschwister: Marie, die Patin, und Jean.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-197.1 | Jean pierre cabos | Kind | Boyse (Caussade) | Jean-Pierre Cabos, Sohn des Landarbeiters |
+| C1741-197.2 | etienne cabos | Vater | travailleur (Arbeiter); Boyse (Caussade) | Etienne Cabos, Landarbeiter in Boyse |
+| C1741-197.3 | toinette massip | Mutter | Boyse (Caussade) | Antoinette Massip, verh. Cabos |
+| C1741-197.4 | jean massip | Pate |  |  |
+| C1741-197.5 | marie cabos | Patin | kann nicht unterschreiben | Marie Cabos aus Boyse |
+| C1741-197.6 | jean son frere | erwähnt | Boyse (Caussade); Bruder des Kindes, beim Begräbnis dabei | Jean Cabos aus Boyse |
+
+
+## C1741-198 · Taufe · Jacques Sol
+
+**Eintrag:** 14.12.1741 · **Geburt:** 13.12.1741 · **Randvermerk:** Bat. · **Bild:** 32
+
+**Original**
+
+```text
+Jacques Sol fils du sieur jean sol hôte et de margueritte pagés mariés de cette
+ville est né le tresieme dexembre mil sept cents quarante un et a été baptisé le lendemain
+parrein jacques Lonjou marechal, marreine Anne rival qui n'a sçu signer.
+[Unterschriften:] Lacroix vic. — jacques Lounjou
+```
+
+**Übersetzung**
+
+> Jacques Sol, Sohn des Sieur Jean Sol (Gastwirt) und der Marguerite Pagès, Eheleute in hiesiger Stadt, ist am 13. Dezember 1741 geboren und am folgenden Tag getauft worden. Pate: Jacques Lonjou (Hufschmied). Patin: Anne Rival. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-198.1 | Jacques Sol | Kind | Caussade |  |
+| C1741-198.2 | jean sol | Vater | hôte (Gastwirt); Sieur; Caussade | Jean Sol, Gastwirt |
+| C1741-198.3 | margueritte pagés | Mutter | Caussade | Marguerite Pagès, verh. Sol |
+| C1741-198.4 | jacques Lonjou | Pate | maréchal (Hufschmied); unterschreibt |  |
+| C1741-198.5 | Anne rival | Patin | kann nicht unterschreiben | Anne Rival |
+
+
+## C1741-199 · Begräbnis · Guillaume Deilhes (Kind)
+
+**Eintrag:** 16.12.1741 · **Tod:** 16.12.1741 · **Randvermerk:** Sep. · **Bild:** 32
+
+**Original**
+
+```text
+guillaume deilhes fils d'autre guillaume deilhes serrurier et de feu marie
+valette mariés de cette ville agé de prés de cinq ans est decedé le seisieme dexembre
+mil sept cents quarante un et a été enterré le meme jour dans Le cimetiere de cette
+par‹oisse› en presence de guillaume deilhes son pere [über der Zeile:] soussigné et de jean deilhes son grand pere qui n'a
+sçu signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Guillaume Deilhes, Sohn des Guillaume Deilhes (Schlosser) und der verstorbenen Marie Valette, wohnhaft in hiesiger Stadt, fast fünf Jahre alt, ist am 16. Dezember 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Guillaume Deilhes (sein Vater) und des Jean Deilhes (sein Großvater). Jean Deilhes hat nicht unterschrieben, weil er es nicht kann. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Vielleicht das Kind, das im Oktober 1737 als Guillaume Delher getauft wurde (C1737b-27); dann wäre es vier, nicht fünf Jahre alt gewesen.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-199.1 | guillaume deilhes | verstorben | Caussade; 5 Jahre alt |  |
+| C1741-199.2 | guillaume deilhes | Vater | serrurier (Schlosser); Caussade | Guillaume Deilhes, Schlosser |
+| C1741-199.3 | marie valette | Mutter | Caussade | Marie Valette, verh. Deilhes |
+| C1741-199.4 | guillaume deilhes | Zeuge/Zeugin |  |  |
+| C1741-199.5 | jean deilhes | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-200 · Taufe · Françoise Cavalié
+
+**Eintrag:** 25.12.1741 · **Geburt:** 23.12.1741 · **Randvermerk:** Bat. · **Bild:** 32
+
+**Original**
+
+```text
+françoise cavalié fille de jean cavalié serrurier et de marie Largentie —
+mariés de cette ville est née Le vingtroisieme dexembre mil sept cents quarante un
+et a été baptie [sic] Le vingtcinquieme du meme mois et an, parrein Le sieur êtienne
+Largentie son oncle absent et a été presentée par Le sieur jean delpech soussigné
+marreine françoise viguié qui n'a signé pour ne sçavoir.
+[Unterschriften:] Lacroix vic. — Delpech
+```
+
+**Übersetzung**
+
+> Françoise Cavalié, Tochter des Jean Cavalié (Schlosser) und der Marie Largentié, Eheleute in hiesiger Stadt, ist am 23. Dezember 1741 geboren und am 25. Dezember getauft worden. Pate: der Sieur Etienne Largentié (ihr Onkel), vertreten durch den Sieur Jean Delpech. Patin: Françoise Viguié. Der Vertreter des Paten hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-200.1 | françoise cavalié | Kind | Caussade |  |
+| C1741-200.2 | jean cavalié | Vater | serrurier (Schlosser); Caussade | Jean Cavalié, Schlosser |
+| C1741-200.3 | marie Largentie | Mutter | Caussade | Marie Largentié, verh. Cavalié |
+| C1741-200.4 | êtienne Largentie | Pate | Sieur |  |
+| C1741-200.5 | jean delpech | Vertreter des Paten | Sieur; unterschreibt |  |
+| C1741-200.6 | françoise viguié | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-201 · Taufe · Jeanne Lugan
+
+**Eintrag:** 27.12.1741 · **Geburt:** 26.12.1741 · **Randvermerk:** Bat. · **Bild:** 32, 33
+
+**Original**
+
+```text
+Jeanne Lugan fille de Michel Lugan Laboureur et de raymonde cagnhac mariés
+au village de grieumard de cette par‹oisse› est née Le vingtsixieme dexembre mil sept
+[nächste Seite, am Kopf:] neuvieme fueille [am Rand noch einmal:] Bat.
+cents quarante un et a été baptisée Le Lendemain, parrain Antoinne —
+cagnach son grand pere, marreine jeanne cayla de lugan sa grande mere qui n'ont sçu
+signer.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Jeanne Lugan, Tochter des Michel Lugan (Bauer mit eigenem Gespann) und der Raymonde Cagnac, Eheleute im Dorf Grieumard in dieser Pfarrei, ist am 26. Dezember 1741 geboren und am folgenden Tag getauft worden. Pate: Antoine Cagnac (ihr Großvater). Patin: Jeanne Cayla (ihre Großmutter). Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Die Eltern hatten im September 1740 geheiratet (C1740-130).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-201.1 | Jeanne Lugan | Kind | Grieumard (Caussade) |  |
+| C1741-201.2 | Michel Lugan | Vater | laboureur (Bauer mit eigenem Gespann); Grieumard (Caussade) |  |
+| C1741-201.3 | raymonde cagnhac | Mutter | Grieumard (Caussade) |  |
+| C1741-201.4 | Antoinne — cagnach | Pate |  |  |
+| C1741-201.5 | jeanne cayla de lugan | Patin |  |  |
+
+
+## C1741-202 · Taufe · Marguerite Pau
+
+**Eintrag:** 27.12.1741 · **Geburt:** 27.12.1741 · **Randvermerk:** Bat. · **Bild:** 33
+
+**Original**
+
+```text
+Margueritte pau fille d'Antoine pau travailleur et de Margueritte desquines —
+mariés habitants de cette par‹oisse› est née Le vingtseptieme dexembre mil sept cents quarante
+un et a été baptisée Le meme jour, parrein pierre desquines, marreine Margueritte
+couronne non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Marguerite Pau, Tochter des Antoine Pau (Arbeiter) und der Marguerite Desquines, Eheleute in hiesiger Pfarrei, ist am 27. Dezember 1741 geboren und am selben Tag getauft worden. Pate: Pierre Desquines. Patin: Marguerite Couronne. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-202.1 | Margueritte pau | Kind | Caussade |  |
+| C1741-202.2 | d'Antoine pau | Vater | travailleur (Arbeiter); Caussade | Antoine Pau, Tagelöhner |
+| C1741-202.3 | Margueritte desquines | Mutter | Caussade | Marguerite Desquines, verh. Pau |
+| C1741-202.4 | pierre desquines | Pate | kann nicht unterschreiben |  |
+| C1741-202.5 | Margueritte couronne | Patin | kann nicht unterschreiben |  |
+
+
+## C1741-203 · Taufe · Marie Lacan
+
+**Eintrag:** 28.12.1741 · **Geburt:** 26.12.1741 · **Randvermerk:** Bat. · **Bild:** 33
+
+**Original**
+
+```text
+Marie Lacan fille de Louis Lacan forgeron et de françoise rousset mariés de
+cette ville est née Le vingtsixieme dexembre mil sept cents quarante un et a été —
+baptisée Le vingthuitieme du meme mois et an, parrein geraud Linon tailleur
+d'habits qui n'a sçu signer, marreine Marie rousset soussignée avec moy —
+[Unterschriften:] Lacroix vic. — marie. rousset mairaime [sic]
+```
+
+**Übersetzung**
+
+> Marie Lacan, Tochter des Louis Lacan (Schmied) und der Françoise Rousset, Eheleute in hiesiger Stadt, ist am 26. Dezember 1741 geboren und am 28. Dezember getauft worden. Pate: Géraud Linon (Schneider). Patin: Marie Rousset. Die Patin hat mit mir unterschrieben, der Pate nicht, weil er es nicht kann. Lacroix, Vikar.
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-203.1 | Marie Lacan | Kind | Caussade |  |
+| C1741-203.2 | Louis Lacan | Vater | forgeron (Schmied); Caussade | Louis Lacan, Schmied |
+| C1741-203.3 | françoise rousset | Mutter | Caussade | Françoise Rousset, verh. Lacan |
+| C1741-203.4 | geraud Linon | Pate | tailleur d'habits (Schneider); kann nicht unterschreiben | Géraud Linon, Schneider |
+| C1741-203.5 | Marie rousset | Patin | unterschreibt |  |
+
+
+## C1741-204 · Begräbnis · Pierre Berginiès (Kind)
+
+**Eintrag:** 29.12.1741 · **Tod:** 28.12.1741 · **Randvermerk:** Sep. · **Bild:** 33
+
+**Original**
+
+```text
+pierre berginies fils d'autre pierre berginies travailleur et de toinette
+verliach mariés au village du bouys de cette par‹oisse› agé de deux ans ou environ
+est decedé Le vingthuitieme dexembre mil sept cents quarante un et a été enterré
+Le Lendemain dans Le cimetiere de cette par‹oisse› en presence de pierre berginies son
+pere et de jean berginies son oncle non signés pour ne sçavoir.
+Lacroix vic.
+```
+
+**Übersetzung**
+
+> Pierre Berginiès, Sohn des Pierre Berginiès (Arbeiter) und der Antoinette Verliach, Eheleute im Dorf Bouys in dieser Pfarrei, etwa 2 Jahre alt, ist am 28. Dezember 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Pierre Berginiès (sein Vater) und des Jean Berginiès (sein Onkel). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Getauft am 20. Oktober 1739 (C1739-162).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-204.1 | pierre berginies | verstorben | Bouys (Caussade); 2 Jahre alt | Pierre Bergines (Kind) |
+| C1741-204.2 | pierre berginies | Vater | travailleur (Arbeiter); Bouys (Caussade) | Pierre Bergines, Bauer mit eigenem Gespann |
+| C1741-204.3 | toinette — verliach | Mutter | Bouys (Caussade) | Antoinette Verliach, verh. Bergines |
+| C1741-204.4 | pierre berginies | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1741-204.5 | jean berginies | Zeuge/Zeugin | kann nicht unterschreiben |  |
+
+
+## C1741-205 · Taufe · Pierre Ambayrat
+
+**Eintrag:** 31.12.1741 · **Geburt:** 28.12.1741 · **Randvermerk:** Bat. · **Bild:** 33
+
+**Original**
+
+```text
+pierre Ambayrat fils de jean Ambayrat brassier et d'Anne grieumard
+mariés au lieu de ramonelle de cette par‹oisse› est né Le vingthuitieme dexembre mil
+sept cents quarante un et a été baptisé Le dernier jour du meme mois et an —
+parrain pierre grieumard son oncle de La par‹oisse› de St vincent d'antejat absent
+et a été presenté par raymond grieumard brassier son oncle, marreine —
+margueritte Ambayrat sa tante non signés pour ne sçavoir.
+Lacroix vic.
+[Unten auf der sonst leeren Seite:] ne varietur Liausu commissaire
+```
+
+**Übersetzung**
+
+> Pierre Ambayrat, Sohn des Jean Ambayrat (Tagelöhner) und der Anne Grieumard, Eheleute in Ramonelle in dieser Pfarrei, ist am 28. Dezember 1741 geboren und am 31. Dezember getauft worden. Pate: Pierre Grieumard aus Saint-Vincent-d'Antéjac (sein Onkel), vertreten durch Raymond Grieumard (Tagelöhner) (sein Onkel). Patin: Marguerite Ambayrat (seine Tante). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+
+**Anmerkungen**
+
+- Die Eltern sind eines der Paare vom Faschingsdienstag 1741 (Nr. 29).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| C1741-205.1 | pierre Ambayrat | Kind | Ramonelle (Caussade) |  |
+| C1741-205.2 | jean Ambayrat | Vater | brassier (Tagelöhner); Ramonelle (Caussade) | Jean Ambayrac, Arbeiter |
+| C1741-205.3 | d'Anne grieumard | Mutter | Ramonelle (Caussade) | Anne Grieumard, verh. Ambayrac |
+| C1741-205.4 | pierre grieumard | Pate | Saint-Vincent-d'Antéjac |  |
+| C1741-205.5 | raymond grieumard | Vertreter des Paten | brassier (Tagelöhner); kann nicht unterschreiben |  |
+| C1741-205.6 | margueritte Ambayrat | Patin | kann nicht unterschreiben |  |

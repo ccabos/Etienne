@@ -440,7 +440,7 @@ n'a sçu signer   Lacroix vic.   Pierre cavallié
 | C1738b-14.2 | pierre Longayrou | Vater | laboureur (Bauer mit eigenem Gespann); Sartré (Caussade) | Pierre Longairou, Bauer mit eigenem Gespann |
 | C1738b-14.3 | jacquette catusse | Mutter | Sartré (Caussade) | Jacquette Catusse, verh. Longairou |
 | C1738b-14.4 | pierre cavalié | Pate | unterschreibt |  |
-| C1738b-14.5 | Anne rival | Patin | kann nicht unterschreiben |  |
+| C1738b-14.5 | Anne rival | Patin | kann nicht unterschreiben | Anne Rival |
 
 
 ## C1738b-15 · Begräbnis · Jeanne Pau
@@ -951,7 +951,7 @@ Lacroix vic.   Andrieu
 | C1738b-30.2 | claude vialard | Vater | Caussade | Claude Vialard, Schuhmacher |
 | C1738b-30.3 | raymonde | Mutter | Caussade | Raymonde Bés, verh. Vialard |
 | C1738b-30.4 | jean Andrieu | Pate | Sieur; unterschreibt |  |
-| C1738b-30.5 | Anne rival | Patin | kann nicht unterschreiben |  |
+| C1738b-30.5 | Anne rival | Patin | kann nicht unterschreiben | Anne Rival |
 
 
 ## C1738b-31 · Taufe · Guillaume Palot

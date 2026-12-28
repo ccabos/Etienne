@@ -139,9 +139,9 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
 | **Thuet** | Antoine, Onkel von Jeans Frau, war selbst mit einer Fournier verheiratet | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für das, was über Etienne gedruckt wurde (S. 263); in Caussade seit 1455 genannt (S. 387) |
-| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos |
+| **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos; bei seinem Sohn ist 1741 sehr wahrscheinlich der Berliner Weinhändler Pate ([Bericht 13](13_caussade-1741-1742.md)) |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
-| **Saint-Geniès** | Patin Etiennes 1737, Tochter des Kaufmanns Antoine; sie heiratet im November 1740 den Schulmeister ([Bericht 12](12_caussade-1740-1741.md)) | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
+| **Saint-Geniès** | Patin Etiennes 1737, Tochter des Kaufmanns Antoine; sie heiratet im November 1740 den Schulmeister ([Bericht 12](12_caussade-1740-1741.md)); ihr Sohn Jean Lacoste-Monlausur sitzt 1791 als Abgeordneter in Paris ([Bericht 13](13_caussade-1741-1742.md)) | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
 | **Prunes** | Etiennes Pate, Wundarzt; er stirbt am 28. April 1741 mit etwa 47 Jahren und wird wie seine Tochter in der Pfarrkirche begraben | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld. Bei seinem Paten kann er nicht gelernt haben: Er war beim Tod des Paten noch keine vier Jahre alt |
 
 ### Die Handelsstraße der Leute aus Caussade
@@ -159,7 +159,7 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
-**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (Januar 1737 bis September 1741, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (Januar 1737 bis März 1742, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
 
 | Name | Fund | Einordnung |
 |---|---|---|
@@ -169,6 +169,7 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 | Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1731 „Mr palmié bourgéois“ ([MS1731-4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md)) und 1733 „sieur palmié“ ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) als Besitzer eines Pachthofs in Saint-Sernin, mit denselben Halbpächtern | die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1736 „sieur palmié medecin“ als Besitzer eines Pachthofs dort ([MS1735-25](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md)) | der Arzt Thomas, der 1733 das Gut Campieu von seinem Bruder in La Rochelle kaufte; der Hof ist wahrscheinlich Campieu |
+| **Palmié in Berlin** | 1. November 1741 Taufe des Michel-Barthélemy, Sohn des Arztes Thomas Palmié; Pate ist Jean-Michel Palmié, „absent“ ([C1741-178](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md)) | sehr wahrscheinlich der Weinhändler, der um 1730 nach Berlin ging; erste Spur dieser Verbindung in einem Kirchenbuch ([Bericht 13, Abschnitt 1](13_caussade-1741-1742.md)) |
 | Palmié | 1788 Pierre Palmié und Marie Serres in Malmary, Taufe und Tod der Tochter Jeanne Marie ([MS1787-15 und 18](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md)) | der Vater kann nicht schreiben; Verwandtschaft mit den Kaufleuten nicht belegt |
 
 Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevertrags (S1760-1, nur als Abschrift bekannt).
@@ -182,6 +183,7 @@ Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevert
 | 1628 | | Jacques, Chronist der Religionskriege, besitzt einen Turm (S. 66) |
 | um 1669 | Thomas spricht mit anderen für die Hugenotten (S. 160) | |
 | 1706 | Michel lässt in Caussade einen Sohn taufen; der Pate Jean Darquier lebt im Exil (S. 181–182) | |
+| um 1730 | Jean-Michel geht mit einer Schwester zum Onkel nach Berlin (S. 265) | |
 | 1733 | Etienne, Kaufmann in La Rochelle, verkauft Campieu an den Bruder Thomas, Arzt (S. 239) | |
 | ab 1734 | | Kinder katholisch getauft, Tote ohne Priester auf eigenem Land begraben (S. 240) |
 | 1756 | Jean bekommt Post aus Cap-Français (S. 236) | |

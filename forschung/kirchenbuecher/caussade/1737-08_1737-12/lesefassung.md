@@ -1206,7 +1206,7 @@ Lacroix vic‹aire›
 | C1737b-40.3 | jeanne Molinié | Mutter | Demoiselle; Caussade | Jeanne Molinié, verh. Saleles |
 | C1737b-40.4 | Louis saleles | Pate | étudiant (Student); Sieur |  |
 | C1737b-40.5 | jean saleles | Vertreter des Paten | marchand tanneur (Gerber und Händler); Sieur; unterschreibt |  |
-| C1737b-40.6 | susanne Molinié | Patin | Demoiselle; unterschreibt |  |
+| C1737b-40.6 | susanne Molinié | Patin | Demoiselle; unterschreibt | Suzanne Molinié |
 
 
 ## C1737b-41 · Begräbnis · Marie de Longueval de Nicourbi

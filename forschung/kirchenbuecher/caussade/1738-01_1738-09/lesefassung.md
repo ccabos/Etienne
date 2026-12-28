@@ -621,7 +621,7 @@ Lacroix vic   jean soulingou
 | C1738-17.2 | jean Rigal | Vater | Sieur; Caussade | Jean Rigal |
 | C1738-17.3 | marie teulieres | Mutter | Demoiselle; Caussade | Marie Teulières, verh. Rigal |
 | C1738-17.4 | jean Etiene souillagou | Pate | Sieur; unterschreibt | Jean-Etienne Souliagou |
-| C1738-17.5 | guillaumette souliagou | Patin | Demoiselle; unterschreibt |  |
+| C1738-17.5 | guillaumette souliagou | Patin | Demoiselle; unterschreibt | Guillaumette Souliagou |
 
 
 ## C1738-18 · Taufe · Jean Veyrès
@@ -985,7 +985,7 @@ signer.   Feyt Curé
 | C1738-29.3 | antoine Barthe | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1738-29.4 | jean dumas | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1738-29.5 | Loüis Lacam | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
-| C1738-29.6 | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1738-29.6 | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Hugues Teulières, Schuhmacher |
 
 
 ## C1738-30 · Heirat · Jean Barthe und Marguerite Bée
@@ -1015,7 +1015,7 @@ signer.   Feyt Curé
 | C1738-30.3 | antoine Barthe | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1738-30.4 | jean Dumas | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1738-30.5 | Loüis Lacam | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben |  |
-| C1738-30.6 | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1738-30.6 | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Hugues Teulières, Schuhmacher |
 | C1738-30.7 | m.re gerlié curé | erwähnt | curé (Pfarrer); Saint-Sernin de Montevols |  |
 
 
@@ -1189,7 +1189,7 @@ ne varietur   Liausu commissaire
 | C1738-36.2 | jean Moles | Vater | laboureur (Bauer mit eigenem Gespann); Sartré (Caussade) | Jean Molès, Bauer mit eigenem Gespann |
 | C1738-36.3 | Marie guibert | Mutter | Sartré (Caussade); Lesung unsicher | Marie Guibert, verh. Molès |
 | C1738-36.4 | jean hermin | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
-| C1738-36.5 | Anne rival | Patin | Caussade; kann nicht unterschreiben |  |
+| C1738-36.5 | Anne rival | Patin | Caussade; kann nicht unterschreiben | Anne Rival |
 
 
 ## C1738-37 · Taufe · Jean-Pierre Bosq

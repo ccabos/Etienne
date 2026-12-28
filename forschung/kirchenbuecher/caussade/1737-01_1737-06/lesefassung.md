@@ -706,7 +706,7 @@ Lacroix vic‹aire›   Lacoste pere
 | C1737a-22.1 | hugues Daniel Lacoste | Kind | Caussade |  |
 | C1737a-22.2 | thomas Lacoste maitre cordonier | Vater | maître cordonnier (Schuhmachermeister); Caussade; unterschreibt |  |
 | C1737a-22.3 | jeanne pagés | Mutter | Caussade |  |
-| C1737a-22.4 | hugues teulieres cordonier | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1737a-22.4 | hugues teulieres cordonier | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben | Hugues Teulières, Schuhmacher |
 | C1737a-22.5 | jeanne miquel | Patin | kann nicht unterschreiben |  |
 
 
@@ -902,8 +902,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-29.1 | pierre verliach | verstorben | Julia (Caussade); 18 Monate alt |  |
-| C1737a-29.2 | jacques verliach brassier | Vater | brassier (Tagelöhner); Julia (Caussade); kann nicht unterschreiben |  |
-| C1737a-29.3 | marguerite noyé | Mutter | Julia (Caussade) |  |
+| C1737a-29.2 | jacques verliach brassier | Vater | brassier (Tagelöhner); Julia (Caussade); kann nicht unterschreiben | Jacques Verliac, Tagelöhner |
+| C1737a-29.3 | marguerite noyé | Mutter | Julia (Caussade) | Marguerite Noyé, verh. Verliac |
 | C1737a-29.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 
 

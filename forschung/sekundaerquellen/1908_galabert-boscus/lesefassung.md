@@ -166,6 +166,10 @@
 
 *Bild 36: seite-206.png, Herkunft: Buchseite 206 (PDF-Seite 234), Gallica/BnF*
 
+![Seite 37](seite-287.png)
+
+*Bild 37: seite-287.png, Herkunft: Buchseite 287 (PDF-Seite 315), Gallica/BnF*
+
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*
 
 
@@ -196,22 +200,27 @@ Cette conversion d'un personnage avantageusement connu amena bientôt après cel
 
 ## S1908-2 · Nachricht · Die Berliner Palmié kommen aus Caussade (S. 182–183, 265)
 
-**Eintrag:** 11.2.1685 · **Bild:** 13, 2
+**Eintrag:** 11.2.1685 · **Bild:** 13, 2, 10
 
 **Original**
 
 > Antoine Palmié, apothicaire, était à Berlin en 1686 [ausgelassen]. Il avait été émancipé à Caussade, au domaine de Campieu, le 11 février 1685, devant Lacombe, notaire. [ausgelassen]
 >
 > Jean-Michel Palmié, neveu des précédents, épousa la fille d'Antoine, succéda à ce dernier dans ses fonctions d'apothicaire et dut vendre la boutique dont la clientèle avait beaucoup baissé. Laissant à Caussade un frère et deux sœurs, dont l'une épousa Thomas Thuet, il avait emmené avec lui une autre sœur, du nom de Marguerite, qui mourut à Berlin, en 1785, à l'âge de quatre-vingt-trois ans, sans alliance. Il avait fondé une puissante maison de commerce de vins ; il mourut à Berlin, au mois de février 1771.
+>
+> [S. 265:] Jean-Michel Palmié qui, avec une de ses sœurs, avait quitté Caussade vers 1730, pour rejoindre à Berlin un de ses oncles réfugié de la première heure, faisait venir chaque année 200 ou 400 et même 600 barriques de vin de Cahors [ausgelassen] ; c'étaient son frère Jean Palmié, et plus tard son neveu Thomas Thuet, qui étaient chargés des achats.
 
 **Übersetzung**
 
 > Der Apotheker Antoine Palmié war 1686 in Berlin [ausgelassen]. Er war am 11. Februar 1685 in Caussade, auf dem Gut Campieu, vor dem Notar Lacombe aus der väterlichen Gewalt entlassen worden. [ausgelassen]
 >
 > Jean-Michel Palmié, ein Neffe der Vorigen, heiratete Antoines Tochter, folgte ihm als Apotheker nach und musste den Laden verkaufen, dessen Kundschaft stark geschrumpft war. In Caussade ließ er einen Bruder und zwei Schwestern zurück, von denen eine Thomas Thuet heiratete; eine weitere Schwester namens Marguerite hatte er mitgenommen, sie starb 1785 in Berlin mit 83 Jahren unverheiratet. Er hatte ein mächtiges Weinhandelshaus gegründet und starb im Februar 1771 in Berlin.
+>
+> [S. 265:] Jean-Michel Palmié, der um 1730 mit einer seiner Schwestern Caussade verlassen hatte, um in Berlin zu einem Onkel zu ziehen, einem Flüchtling der ersten Stunde, ließ jedes Jahr 200 oder 400 und sogar 600 Fässer Wein aus Cahors kommen [ausgelassen]; mit den Einkäufen waren sein Bruder Jean Palmié und später sein Neffe Thomas Thuet betraut.
 
 **Anmerkungen**
 
+- 1741 ist ein abwesender Jean-Michel Palmié in Caussade Pate beim Sohn des Arztes Thomas Palmié (C1741-178). Das ist sehr wahrscheinlich dieser Mann. Die Verbindung zwischen Berlin und Caussade war also auch familiär eng.
 - Damit ist die Herkunft geklärt. Henry de France (1887) zählt sie zu den Flüchtlingen aus dem Raum Montauban; die Verfasser ergänzen seine Angaben aus den Familienpapieren.
 - Weil Jean-Michel 1771 starb, muss der „J.-M. Palmié“ der Briefe von 1784–1786 (S1907) sein Sohn Antoine-Thomas sein. Er führte die Firma „Jean Michel et fils“ weiter und starb 1811.
 - Antoine-Thomas besuchte Caussade selbst: nach S. 183 in den Jahren 1763–1764, nach S. 267 im Jahr 1762 für sechs Monate.
@@ -220,7 +229,7 @@ Cette conversion d'un personnage avantageusement connu amena bientôt après cel
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | S1908-2.1 | Antoine Palmié | erwähnt | apothicaire (Apotheker); Berlin | Antoine Palmié, Apotheker in Berlin |
-| S1908-2.2 | Jean-Michel Palmié | erwähnt | négociant en vin (Weinhändler); Berlin; ging um 1730 nach Berlin, † Februar 1771 |  |
+| S1908-2.2 | Jean-Michel Palmié | erwähnt | négociant en vin (Weinhändler); Berlin; ging um 1730 nach Berlin, † Februar 1771 | Jean-Michel Palmié, Weinhändler in Berlin |
 | S1908-2.3 | Thomas Thuet | erwähnt | Caussade; der Ältere, verheiratet mit einer Palmié |  |
 
 
@@ -976,3 +985,39 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 | S1908-32.1 | M. de Lolmic, seigneur de Lapenche | erwähnt | Seigneur de Lapenche (Grundherr); Le Colombier | Henry de Lolmie, Herr von Le Colombier |
 | S1908-32.2 | dame Françoise du Rouget, du Colombier | Ehefrau | Dame; Le Colombier | Françoise de Rouzet, verh. de Lolmie |
 | S1908-32.3 | Lucrèce de Cahuzac de Saint-Michel, dame de Colombier | erwähnt | Dame du Colombier (Grundherrin); Le Colombier; 1613, Protestantin |  |
+
+
+## S1908-33 · Nachricht · Lacoste-Monlausur, Abgeordneter in Paris (S. 287, 307)
+
+**Eintrag:** 8.10.1791 · **Bild:** 37, 27
+
+**Original**
+
+> [S. 287:] Jean Lacoste-Monlausur (1), qui, le 20 juin 1790, avait été élu administrateur du district, fut député à l'Assemblée législative. Rendu à Paris le 5 octobre 1791, il écrivait, le 8, à ses concitoyens une lettre intéressante [ausgelassen].
+>
+> [Fußnote:] (1) Jean Lacoste-Monlausur, fils de Pierre-Joseph, négociant, et de Claire de Saint-Géniès, avait épousé à Caussade, le 1er août 1764, Marie Liaussu, fille du juge de Caussade, conseiller du roi et de Jeanne d'Izarn. Il habitait la maison appartenant aujourd'hui à M. François Souppa, section E, n° 207 ; sa famille était originaire de Lafouillade, près Villefranche-de-Rouergue (cf. son testament aux archives de M. Ed. Forestié).
+>
+> [S. 307:] Marie-Charlotte Lacoste-Monlausur, en religion sœur Angélique, de la maison du Bon Pasteur de Figeac [ausgelassen]. Une autre sœur de Lacoste-Monlausur était religieuse aux Ursulines de Montpezat [ausgelassen].
+
+**Übersetzung**
+
+> [S. 287:] Jean Lacoste-Monlausur, der am 20. Juni 1790 in die Verwaltung des Distrikts gewählt worden war, wurde Abgeordneter der Gesetzgebenden Versammlung. Am 5. Oktober 1791 kam er in Paris an und schrieb am 8. seinen Mitbürgern einen bemerkenswerten Brief [ausgelassen].
+>
+> [Fußnote:] Jean Lacoste-Monlausur, Sohn des Großkaufmanns Pierre-Joseph und der Claire de Saint-Géniès, hatte am 1. August 1764 in Caussade Marie Liaussu geheiratet, die Tochter des Richters von Caussade, königlichen Rats, und der Jeanne d'Izarn. Er wohnte in dem Haus, das heute Herrn François Souppa gehört, Abschnitt E, Nr. 207; seine Familie stammte aus Lafouillade bei Villefranche-de-Rouergue (vgl. sein Testament im Archiv von Herrn Ed. Forestié).
+>
+> [S. 307:] Marie-Charlotte Lacoste-Monlausur, als Nonne Schwester Angélique, aus dem Haus vom Guten Hirten in Figeac [ausgelassen]. Eine andere Schwester von Lacoste-Monlausur war Nonne bei den Ursulinen in Montpezat [ausgelassen].
+
+**Anmerkungen**
+
+- Seine Mutter Claire de Saint-Géniès ist Etiennes Patin: Sie heiratete im November 1740 Pierre-Joseph Lacoste-Monlausur (C1740-153), und dessen Familie kam aus La Fouillade (C1741-183). Alle vier Angaben passen: beide Eltern, der Beiname und die Herkunft.
+- Die Kirchenbücher nennen den Vater 1739 Schulmeister (C1739-177), das Buch von 1908 nennt ihn Großkaufmann. Beides kann nacheinander stimmen.
+- Etienne lebte 1791 noch in Rotterdam. Ob er von der Laufbahn dieses Sohnes seiner Patin wusste, ist nicht bekannt.
+- Lacoste-Monlausur war außerdem 1793 Vorsitzender der Volksgesellschaft von Caussade (S. 295) und im Jahr IX (1800/1801) Bürgermeister (S. 317, Fußnote).
+
+| Erwähnung | wie geschrieben | Rolle | Angaben | Person |
+|---|---|---|---|---|
+| S1908-33.1 | Jean Lacoste-Monlausur | erwähnt | député à l'Assemblée législative (Abgeordneter); Caussade | Jean Lacoste-Monlausur, Abgeordneter |
+| S1908-33.2 | Pierre-Joseph [Lacoste-Monlausur] | erwähnt | négociant (Großkaufmann); Caussade | Pierre-Joseph Lacoste-Monlausur, Schulmeister |
+| S1908-33.3 | Claire de Saint-Géniès | erwähnt | Caussade | Claire Saint-Geniès, verh. Lacoste-Monlausur |
+| S1908-33.4 | Marie Liaussu | Ehefrau | Caussade; Tochter des Richters von Caussade | Marie Liausu, verh. Lacoste-Monlausur |
+| S1908-33.5 | Marie-Charlotte Lacoste-Monlausur, sœur Angélique | erwähnt | religieuse (Nonne); Figeac |  |

@@ -116,7 +116,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-04-14 | [C1739-50.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine Lacombe | Zeuge/Zeugin | notaire (Notar) | sicher | Name und Amt als Notar |
 | 1739-05-30 | [C1739-75.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine Lacombe | Vater | notaire (Notar) | sicher | Name, Beruf und Ehefrau |
 | 1739-06-11 | [C1739-82.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine Lacombe | Zeuge/Zeugin | notaire royal (königlicher Notar) | sicher | Name und Amt als Notar |
-| 1741-05-04 | [C1741-74.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine Lacombe | Vater | notaire (Notar) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-04 | [C1741-74.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine Lacombe | Vater | notaire (Notar) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-19 | [C1741-169.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine Lacombe | Pate | notaire royal (königlicher Notar) | sicher | Name, Amt und Unterschrift |
+| 1741-12-02 | [C1741-193.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine Lacombe | Zeuge/Zeugin | notaire royal (königlicher Notar) | sicher | Name, Amt und Unterschrift |
 | 1760-02-03 | [S1760-1.5](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Maître Lacombe | Notar | notaire (Notar) | wahrscheinlich | gleiches Amt, gleicher Ort, elf Jahre Abstand |
 | 1771-10-02 | [R1771-4.3](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | M.e antoine Lacombe | Vater des Bräutigams | notaire royal (königlicher Notar) | sicher |  |
 
@@ -141,7 +143,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-05-30 | [C1739-75.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Lacombe | Pate | maître apothicaire (Meister-Apotheker) | sicher | Name und Beruf |
 | 1740-04-29 | [C1740-71.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Lacombe | Vater | maître apothicaire (Meister-Apotheker) | sicher | Name, Beruf und Ehefrau |
 | 1740-10-19 | [C1740-142.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Lacombe | Vertreter des Paten | apothicaire (Apotheker) | sicher | Name, Beruf und Unterschrift |
-| 1741-06-13 | [C1741-90.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Lacombe | Zeuge/Zeugin | maître apothicaire (Meister-Apotheker) | sicher | Name, Beruf und Unterschrift |
+| 1741-06-13 | [C1741-90.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Lacombe | Zeuge/Zeugin | maître apothicaire (Meister-Apotheker) | sicher | Name, Beruf und Unterschrift |
+| 1741-10-19 | [C1741-169.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Lacombe | Vater | maître apothicaire (Meister-Apotheker) | sicher | Name, Beruf und Ehefrau |
 
 **Marthe Lafon, verh. Lacombe** (`marthe-lafon`) – 1738 und 1771 in Caussade, Frau des Notars
 
@@ -150,7 +153,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-10 | [C1738-47.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Marthe Lafon | Mutter |  | sicher |  |
 | 1738-04-02 | [C1738-57.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Marthe Lafon | Mutter |  | sicher | Name und Ehemann |
 | 1739-05-30 | [C1739-75.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marthe Lafon | Mutter |  | sicher | Name und Ehemann |
-| 1741-05-04 | [C1741-74.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marthe Lafon | Mutter |  | sicher | Name und Ehemann |
+| 1741-05-04 | [C1741-74.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marthe Lafon | Mutter |  | sicher | Name und Ehemann |
 | 1771-10-02 | [R1771-4.4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Dem.lle marthe Lafon | Mutter des Bräutigams |  | sicher | Name und Ehemann, der Notar Antoine Lacombe |
 
 *Mutter von Pierre Lacombe, der 1771 Etiennes Schwester Anne heiratet.*
@@ -214,15 +217,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1733-02-17 | [S1908-21.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Etienne Palmié | erwähnt | négociant (Großkaufmann) | sicher |  |
 | 1764-01-01 | [S1908-24.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Etienne Palmié | erwähnt |  | wahrscheinlich | gleicher Name, gleiche Stadt; 1764 „schöner Greis“ |
 
-**Thomas Palmié, Arzt in Caussade** (`thomas-palmie-arzt`) – kauft 1733 das Gut Campieu von seinem Bruder Etienne
+**Thomas Palmié, Arzt in Caussade** (`thomas-palmie-arzt`) – kauft 1733 das Gut Campieu von seinem Bruder Etienne; 1741 in Caussade, verheiratet mit Jeanne de Carbon
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1733-02-17 | [S1908-21.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Thomas Palmié | erwähnt | médecin (Arzt) | sicher |  |
 | 1733-09-20 | [MS1732-13.6](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) | sieur palmié | erwähnt |  | wahrscheinlich | „sieur Palmié“ mit Pachthof in derselben Pfarrei, sieben Monate nach dem Kauf von Campieu; der Vorname fehlt |
 | 1736-09-23 | [MS1735-25.6](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) | sieur palmié medecin | erwähnt | médecin (Arzt) | sicher | „sieur palmié medecin“: Name, Beruf und Grundbesitz; ein zweiter Arzt dieses Namens ist nicht bekannt |
+| 1741-11-01 | [C1741-178.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | thomas palmié | Vater | docteur en médecine (Doktor der Medizin) | sicher | Name und Beruf „docteur en medecine“ |
 
-*Sein Pachthof in Saint-Sernin de Montevols ist wahrscheinlich das Gut Campieu, auf dem die Familie ihr Grab hatte.*
+*Sein Pachthof in Saint-Sernin de Montevols ist wahrscheinlich das Gut Campieu, auf dem die Familie ihr Grab hatte. Doktor der medizinischen Fakultät von Montpellier. 1741 lässt er einen Sohn taufen; der abwesende Pate ist sehr wahrscheinlich der Weinhändler Palmié in Berlin.*
 
 **Jacques Thuet, Einnehmer der Forstverwaltung** (`jacques-thuet-forst`) – Vetter des jüngeren Thomas, 1767 Mitbesitzer eines Schiffs
 
@@ -280,7 +284,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-11-16 | [C1739-176.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Raymond hermene | Pate | peigneur de laine (Wollkämmer) | sicher |  |
 | 1740-05-29 | [C1740-84.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond hermene | Pate | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und dieselbe Patin |
-| 1741-08-01 | [C1741-107.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond hermene | Zeuge/Zeugin | peigneur de laine (Wollkämmer) | sicher | Name und Beruf, schreibunkundig |
+| 1741-08-01 | [C1741-107.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond hermene | Zeuge/Zeugin | peigneur de laine (Wollkämmer) | sicher | Name und Beruf, schreibunkundig |
 
 *Zusammen mit Jeanne Laforêt Pate in beiden Familien Thuet: am 16. November 1739 beim Kind des Jacques, am 29. Mai 1740 beim Kind des Antoine. Kann nicht schreiben. Am 1. August 1741 ist er Trauzeuge der Jeanne Capsal, der Patin in den Häusern Teulières und Thuet.*
 
@@ -307,7 +311,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-07-02 | [C1740-100.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie conté | Patin |  | sicher |  |
-| 1741-03-08 | [C1741-47.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie conte | Patin |  | wahrscheinlich | Name; beide Male Patin im Umkreis der Boudet, schreibunkundig |
+| 1741-03-08 | [C1741-47.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie conte | Patin |  | wahrscheinlich | Name; beide Male Patin im Umkreis der Boudet, schreibunkundig |
 
 *Patin beim Kaufmann Pierre Boudet und bei Pierre Calvet und Anne Boudet. Kann nicht schreiben, kommt sonst nirgends vor.*
 
@@ -315,9 +319,42 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-10 | [C1741-115.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine palmié | Patin |  | sicher |  |
+| 1741-08-10 | [C1741-115.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine palmié | Patin |  | sicher |  |
 
 *Patin beim Kind eines Wollkämmers, ohne Titel und schreibunkundig. Ob sie zu den Ärzten Palmié gehörte, ist offen.*
+
+**Jean-Michel Palmié, Weinhändler in Berlin** (`jean-michel-palmie`) – aus Caussade, seit etwa 1730 in Berlin, dort † Februar 1771
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1685-02-11 | [S1908-2.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jean-Michel Palmié | erwähnt | négociant en vin (Weinhändler) | sicher |  |
+| 1741-11-01 | [C1741-178.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Michel palmié | Pate |  | wahrscheinlich | Name und Familie; als „absent“ bezeichnet, in Caussade ist kein anderer Jean-Michel Palmié bekannt; der Ort fehlt |
+
+*Seine Firma „Jean Michel et fils“ führte der Sohn Antoine-Thomas weiter.*
+
+**Jeanne de Carbon, verh. Palmié** (`jeanne-de-carbon`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-11-01 | [C1741-178.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne de carbon | Mutter |  | sicher |  |
+
+*Frau des Arztes Thomas Palmié.*
+
+**Michel-Barthélemy Palmié** (`michel-barthelemy-palmie`) – * 29. Oktober 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-11-01 | [C1741-178.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Michel barthelemi palmié | Kind |  | sicher |  |
+
+*Sohn des Arztes Thomas Palmié. Sein abwesender Pate ist sehr wahrscheinlich der Weinhändler in Berlin.*
+
+**Elisabeth Palmié** (`elisabeth-palmie`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-11-01 | [C1741-178.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | elizabet palmié | Patin |  | sicher |  |
+
+*Patin beim Sohn des Arztes, Demoiselle, kann nicht schreiben. Die Verwandtschaft ist nicht genannt.*
 
 ### Larrieu
 
@@ -346,7 +383,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-07-07 | [C1737-4.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | geraud Linon | Vater |  | sicher |  |
 | 1738-06-22 | [C1738-106.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | geraud Linon | Vater | tailleur d'habits (Schneider) | sicher | Name, Beruf und Ehefrau |
 | 1739-09-21 | [C1739-147.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | geraud Linon | Vater | tailleur (Schneider) | sicher | Name und Ehefrau |
-| 1741-02-21 | [C1741-37.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | geraud Linon | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-21 | [C1741-37.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | geraud Linon | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-12-28 | [C1741-203.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | geraud Linon | Pate | tailleur d'habits (Schneider) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1747-10-18 | [C1747-1.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | geraud Linon | Vater | tailleur d'habits (Schneider) | sicher | seltener Name und dieselbe Ehefrau |
 
 **Jeanne Linon (Kind)** (`jeanne-linon-kind`) – getauft am 7. Juli 1737, † 22. Juni 1738
@@ -365,7 +403,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-07-07 | [C1737-4.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | antoinette queilles | Mutter |  | sicher |  |
 | 1738-06-22 | [C1738-106.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette queilles | Mutter |  | sicher | Name und Ehemann |
 | 1739-09-21 | [C1739-147.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | toinette queilles | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-21 | [C1741-37.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette queilles | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-21 | [C1741-37.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette queilles | Mutter |  | sicher | Name und Ehemann |
 | 1747-10-18 | [C1747-1.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | antoinette queilles | Mutter |  | sicher | seltener Name und derselbe Ehemann |
 
 ### Ortspersonal
@@ -502,45 +540,54 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-11-17 | [C1740-165.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-12-09 | [C1740-173.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-12-15 | [C1740-175.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-02 | [C1741-10.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-06 | [C1741-14.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-10 | [C1741-19.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-20 | [C1741-35.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-03-19 | [C1741-53.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-04-17 | [C1741-61.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-04-19 | [C1741-63.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-04-29 | [C1741-69.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-02 | [C1741-72.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-05 | [C1741-75.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-17 | [C1741-78.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-18 | [C1741-79.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-25 | [C1741-83.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-25 | [C1741-85.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-06-01 | [C1741-88.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-07-21 | [C1741-103.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-05 | [C1741-110.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-12 | [C1741-117.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-12 | [C1741-118.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-15 | [C1741-119.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-20 | [C1741-124.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-23 | [C1741-125.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-24 | [C1741-127.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-27 | [C1741-130.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-31 | [C1741-131.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-01 | [C1741-132.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-03 | [C1741-133.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-04 | [C1741-135.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-07 | [C1741-138.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-08 | [C1741-139.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-09 | [C1741-140.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-10 | [C1741-141.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-10 | [C1741-142.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-14 | [C1741-146.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-17 | [C1741-147.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-19 | [C1741-148.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-22 | [C1741-150.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-23 | [C1741-151.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-24 | [C1741-153.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-02 | [C1741-10.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-06 | [C1741-14.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-10 | [C1741-19.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-20 | [C1741-35.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-03-19 | [C1741-53.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-04-17 | [C1741-61.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-04-19 | [C1741-63.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-04-29 | [C1741-69.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-02 | [C1741-72.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-05 | [C1741-75.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-17 | [C1741-78.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-18 | [C1741-79.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-25 | [C1741-83.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-25 | [C1741-85.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-06-01 | [C1741-88.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-07-21 | [C1741-103.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-05 | [C1741-110.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-12 | [C1741-117.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-12 | [C1741-118.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-15 | [C1741-119.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-20 | [C1741-124.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-23 | [C1741-125.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-24 | [C1741-127.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-27 | [C1741-130.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-31 | [C1741-131.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-01 | [C1741-132.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-03 | [C1741-133.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-04 | [C1741-135.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-07 | [C1741-138.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-08 | [C1741-139.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-09 | [C1741-140.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-10 | [C1741-141.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-10 | [C1741-142.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-14 | [C1741-146.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-17 | [C1741-147.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-19 | [C1741-148.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-22 | [C1741-150.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-23 | [C1741-151.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-24 | [C1741-153.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-30 | [C1741-157.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-19 | [C1741-170.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-11-02 | [C1741-181.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-11-25 | [C1741-190.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-11-27 | [C1741-191.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1742-01-08 | [C1742-3.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1742-01-08 | [C1742-4.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1742-01-13 | [C1742-5.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1742-02-15 | [C1742-19.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1747-10-29 | [C1747-4.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | gleiche Rolle (Begräbniszeuge), beide Male schreibunkundig |
 | 1747-10-29 | [C1747-5.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | jean delteil | Zeuge/Zeugin |  | wahrscheinlich | wie C1747-4.5 |
 
@@ -576,7 +623,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-08-24 | [C1740-120.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine sarrobert | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 | 1740-09-08 | [C1740-124.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine sarrobert | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 | 1740-12-19 | [C1740-177.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine sarrobert | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
-| 1741-06-14 | [C1741-91.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine sarrobert | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1741-06-14 | [C1741-91.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine sarrobert | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 
 **Louis Lacau, Schmied** (`louis-lacau`) – 1737 in Caussade
 
@@ -659,7 +706,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-05-27 | [C1740-83.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jacques delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-06-11 | [C1740-92.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jacques delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-06-27 | [C1740-96.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jacques delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-08 | [C1741-16.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jacques delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-08 | [C1741-16.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jacques delteil | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 
 **Jean-Pierre Bosq, Begräbniszeuge** (`jean-pierre-bosq-zeuge`) – 1737 bis 1740 in Caussade
 
@@ -778,24 +825,30 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-11-15 | [C1740-162.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-11-16 | [C1740-163.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1740-11-17 | [C1740-164.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-04 | [C1741-12.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-07 | [C1741-15.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-08 | [C1741-16.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-02-20 | [C1741-35.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-04-19 | [C1741-63.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-04-29 | [C1741-69.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-05 | [C1741-75.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bose | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-05-18 | [C1741-79.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bose | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-07-21 | [C1741-103.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-07-30 | [C1741-105.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-05 | [C1741-110.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-12 | [C1741-116.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-12 | [C1741-117.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-08-15 | [C1741-120.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-08 | [C1741-139.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-10 | [C1741-142.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-14 | [C1741-146.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
-| 1741-09-23 | [C1741-151.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-04 | [C1741-12.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-07 | [C1741-15.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-08 | [C1741-16.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-02-20 | [C1741-35.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-04-19 | [C1741-63.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-04-29 | [C1741-69.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-05 | [C1741-75.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bose | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-05-18 | [C1741-79.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bose | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-07-21 | [C1741-103.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-07-30 | [C1741-105.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-05 | [C1741-110.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-12 | [C1741-116.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-12 | [C1741-117.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-08-15 | [C1741-120.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-08 | [C1741-139.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-10 | [C1741-142.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-14 | [C1741-146.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-09-23 | [C1741-151.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-05 | [C1741-162.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosq | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-19 | [C1741-168.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosc | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-19 | [C1741-170.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosc | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-21 | [C1741-171.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosc | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-10-27 | [C1741-176.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosc | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
+| 1741-11-09 | [C1741-184.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre bosc | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 
 **Antoine Miramon, Begräbniszeuge** (`antoine-miramon`) – 1738 und 1739 in Caussade
 
@@ -815,7 +868,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-12-11 | [C1739-188.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Antoine miramon | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 | 1739-12-12 | [C1739-189.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Antoine miramon | Zeuge/Zeugin |  | wahrscheinlich | Name; ständiger Begräbniszeuge, schreibunkundig |
 
-**Elisabeth Cayrou, Hebamme** (`elisabeth-cayrou`) – 1739–1741 in Caussade
+**Elisabeth Cayrou, Hebamme** (`elisabeth-cayrou`) – 1739–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -823,20 +876,25 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-04 | [C1739-76.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 | 1739-12-15 | [C1739-191.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 | 1740-11-02 | [C1740-152.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
-| 1741-09-14 | [C1741-146.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
-| 1741-09-23 | [C1741-151.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1741-09-14 | [C1741-146.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1741-09-23 | [C1741-151.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1741-11-01 | [C1741-179.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1741-11-21 | [C1741-189.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth cairou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
+| 1742-01-08 | [C1742-4.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | sicher | Name und Beruf |
 
-**Pierre-Joseph Lacoste-Monlauzun, Schulmeister** (`pierre-joseph-lacoste-monlauzun`) – 1739–1740 in Caussade, zweimal verheiratet
+**Pierre-Joseph Lacoste-Monlausur, Schulmeister** (`pierre-joseph-lacoste-monlausur`) – 1739–1741 in Caussade, zweimal verheiratet
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-11-19 | [C1739-177.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre joseph Lacoste Monlausun | Ehemann | maître d'école (Schulmeister) | sicher |  |
 | 1740-10-17 | [C1740-140.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre joseph Lacoste monlausun | Pate |  | sicher | Name und Unterschrift; heiratet zwei Wochen später die Patin |
 | 1740-11-03 | [C1740-153.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre joseph Lacoste monlausun | Bräutigam |  | sicher | Name und Unterschrift; seit November 1739 Witwer |
+| 1741-11-05 | [C1741-183.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Lacoste de monlausun | Vater |  | sicher | Name und Ehefrau |
+| 1791-10-08 | [S1908-33.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Pierre-Joseph [Lacoste-Monlausur] | erwähnt | négociant (Großkaufmann) | sicher | Name, Ehefrau und Herkunft der Familie |
 
-*Wohl Nachfolger des Jacques Moysset, der am 30. November 1737 starb. Etienne war 1739 zwei Jahre alt; ob Lacoste später noch unterrichtete, ist offen. Heiratet am 3. November 1740 Claire Saint-Geniès, die Patin von Etienne Cabos.*
+*Wohl Nachfolger des Jacques Moysset, der am 30. November 1737 starb. Etienne war 1739 zwei Jahre alt; ob Lacoste später noch unterrichtete, ist offen. Heiratet am 3. November 1740 Claire Saint-Geniès, die Patin von Etienne Cabos. Sein Vater, „noble Pierre-Joseph Lacoste de Monlausur“, lebte 1741 in La Fouillade im Rouergue. Galabert und Boscus nennen ihn Großkaufmann.*
 
-**Marguerite Viguier, verh. Lacoste-Monlauzun** (`marguerite-viguier-lacoste`) – * um 1694, † 18. November 1739 in Caussade
+**Marguerite Viguier, verh. Lacoste-Monlausur** (`marguerite-viguier-lacoste`) – * um 1694, † 18. November 1739 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -863,7 +921,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-08 | [C1738b-0.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
 | 1739-01-03 | [C1739-0.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
 | 1740-01-04 | [C1740-0.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
-| 1741-01-01 | [C1741-0.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
+| 1741-01-01 | [C1741-0.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Lacroix vic | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
+| 1742-01-04 | [C1742-0.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Lacroix vicaire | Geistlicher | vicaire (Vikar) | sicher | Name, Amt und Unterschrift |
 | 1747-10-18 | [C1747-0.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Lacroix curé de floyrac | Geistlicher | curé de Floyrac (Pfarrer von Floyrac) | wahrscheinlich | gleiche Handschrift; als Pfarrer von Floyrac wieder in Caussade tätig |
 
 **Jean-Joseph Feyt, Pfarrer von Caussade** (`joseph-feyt`) – Pfarrer spätestens ab Februar 1728, noch im August 1751; Nachfolger Jean Bonnassié (vor 1759), dann Pierre Lavastrou (1761)
@@ -884,7 +943,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-03 | [C1739-0.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | Name, Amt und Unterschrift |
 | 1740-01-04 | [C1740-0.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | Name, Amt und Unterschrift |
 | 1740-11-03 | [C1740-153.10](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Feyt curé | Geistlicher | curé (Pfarrer) | sicher | Name, Amt und Unterschrift |
-| 1741-01-01 | [C1741-0.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | Name, Amt und Unterschrift |
+| 1741-01-01 | [C1741-0.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | Name, Amt und Unterschrift |
 | 1747-10-18 | [C1747-0.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Feyt Curé | Geistlicher | curé (Pfarrer) | sicher | gleiches Amt, gleiche Unterschrift |
 
 *Fragte 1728 die Sorbonne, ob er Protestanten trauen dürfe, die sich nur zum Schein bekehren.*
@@ -952,7 +1011,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-09 | [C1737a-26.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer) | wahrscheinlich | dieselbe Handschrift und Unterschrift wie sechs Wochen vorher in Saint-Sernin (MS1735-27) |
 | 1739-07-19 | [C1739-103.12](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | m<onsieu>r gerlié curé | erwähnt | curé (Pfarrer) | sicher | Name, Amt und Zeit |
 | 1740-09-28 | [C1740-133.11](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Gerlié curé | unterschreibt mit | curé (Pfarrer) | wahrscheinlich | „Gerlié curé“; der alte Pfarrer von Saint-Sernin heißt seit 1736 „ancien curé“ |
-| 1741-04-18 | [C1741-62.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois gerlié | Zeuge/Zeugin | docteur en théologie, curé de Saint-Sernin (Doktor der Theologie, Pfarrer von Saint-Sernin) | sicher | Name und Amt |
+| 1741-04-18 | [C1741-62.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois gerlié | Zeuge/Zeugin | docteur en théologie, curé de Saint-Sernin (Doktor der Theologie, Pfarrer von Saint-Sernin) | sicher | Name und Amt |
 | 1755-01-01 | [MS1755-0.1](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Gerlié Curé | Geistlicher | curé (Pfarrer) | wahrscheinlich | Name und Amt; dieselbe Unterschrift, 18 Jahre Abstand |
 | 1761-09-14 | [S1908-28.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | François Gerlié | Geistlicher | curé (Pfarrer) | sicher |  |
 | 1787-09-30 | [MS1787-0.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Gerlié curé | Geistlicher | curé (Pfarrer) | möglich | Name und Amt; er wäre dann seit über fünfzig Jahren im Amt, der Pfarrer lässt sich 1787 vertreten |
@@ -980,7 +1039,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-04-17 | [C1739-51.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre delpech | Pate |  | möglich | Name und Ort, acht Jahre Abstand; unterschreibt „PDelpech“ |
 | 1740-07-25 | [C1740-112.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre delpech | Pate | marchand (Kaufmann) | möglich | Name und Unterschrift; der Name ist häufig |
-| 1741-06-21 | [C1741-95.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre delpech | Pate | marchand (Kaufmann) | möglich | Name und Unterschrift; der Name ist häufig |
+| 1741-06-21 | [C1741-95.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre delpech | Pate | marchand (Kaufmann) | möglich | Name und Unterschrift; der Name ist häufig |
+| 1741-11-02 | [C1741-182.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre delpech | Zeuge/Zeugin |  | möglich | Name und Unterschrift; der Name ist häufig |
 | 1747-11-01 | [C1747-7.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | l'autre S.r pierre delpech | Vertreter des Paten |  | sicher |  |
 
 *Vertritt 1747 den gleichnamigen Paten. Verwandtschaft anzunehmen, aber nicht belegt.*
@@ -1194,7 +1254,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-02-23 | [MS1737-25.9](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) | sieur teullieres avocat de caussade | erwähnt | avocat (Advokat) | sicher | Name, Beruf und Ort; Besitzer eines Pachthofs wie 1731 und 1733 |
 | 1738-06-20 | [C1738-103.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | maitre jean teuliere avocat | Vater | avocat (Advokat) | sicher | Name, Beruf, Ehefrau und Sohn Pierre |
 | 1739-06-08 | [C1739-78.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean Teulieres | Vater | avocat (Advokat) | sicher | Name, Beruf und Ehefrau |
-| 1741-07-18 | [C1741-102.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean teulieres | Vater | avocat (Advokat) | sicher | Name, Beruf und Ehefrau |
+| 1741-07-18 | [C1741-102.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean teulieres | Vater | avocat (Advokat) | sicher | Name, Beruf und Ehefrau |
 | 1743-01-01 | [S1908-17.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jean Teuillères | verstorben | avocat (Advokat) | wahrscheinlich | Name, Beruf und Ort; sechs Jahre Abstand |
 
 *Verheiratet mit Jeanne Cabos. Der Großkaufmann Jean Teulières, 1760 leiblicher Vetter des Jean Cabos (S1760-1.11), könnte sein Sohn sein. Wer so begraben wurde wie er 1743, hatte die Sakramente bis zuletzt abgelehnt oder nicht bekommen. Im Juli 1741 wird die Tochter Jeanne getauft.*
@@ -1206,7 +1266,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-03 | [C1737a-21.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | demoiselle jeanne cabos | Mutter |  | sicher |  |
 | 1738-06-20 | [C1738-103.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne cabos | Mutter |  | sicher | Name, Ehemann und Sohn Pierre |
 | 1739-06-08 | [C1739-78.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jeanne cabos | Mutter |  | sicher | Name und Ehemann |
-| 1741-07-18 | [C1741-102.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cabos | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-18 | [C1741-102.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cabos | Mutter |  | sicher | Name und Ehemann |
 
 *Wahrscheinlich Schwester des Laurens Cabos: Das würde erklären, warum Jean Teulières 1760 „cousin germain“ des Jean Cabos heißt. Kein Eintrag sagt es ausdrücklich.*
 
@@ -1238,7 +1298,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-05-19 | [C1740-80.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre Cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
 | 1740-10-18 | [C1740-141.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
 | 1740-12-25 | [C1740-179.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift; Bruder der Mutter |
-| 1741-02-18 | [C1741-34.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
+| 1741-02-18 | [C1741-34.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
+| 1741-11-30 | [C1741-192.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Cabos | Zeuge/Zeugin |  | wahrscheinlich | Name; er unterschreibt, der Weber gleichen Namens kann es nicht |
 
 *Zeuge, als 1737 zwei Brautpaare öffentlich katholische Treue schwören. Unterschreibt selbst. Der Weber Pierre Cabos ist sein Bruder (C1740-5). Verwandtschaft mit Laurens Cabos nicht belegt.*
 
@@ -1348,7 +1409,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-07-18 | [C1741-102.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jeanne teulieres | Kind |  | sicher |  |
+| 1741-07-18 | [C1741-102.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jeanne teulieres | Kind |  | sicher |  |
 
 *Drittes bekanntes Kind des Advokaten Jean Teulières und der Jeanne Cabos.*
 
@@ -1356,18 +1417,44 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-23 | [C1741-126.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'étienne cabos | Vater | travailleur (Arbeiter) | sicher |  |
-| 1741-09-06 | [C1741-136.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'etienne cabos | Zeuge/Zeugin |  | sicher | Name und Dorf |
+| 1741-08-23 | [C1741-126.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'étienne cabos | Vater | travailleur (Arbeiter) | sicher |  |
+| 1741-09-06 | [C1741-136.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'etienne cabos | Zeuge/Zeugin |  | sicher | Name und Dorf |
+| 1741-11-01 | [C1741-180.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'etienne cabos | Zeuge/Zeugin |  | wahrscheinlich | Name; zusammen mit Raymond Delpech Zeuge wie im August und September 1741 |
+| 1741-12-08 | [C1741-197.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | etienne cabos | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
 
-*Namensvetter, nicht Etienne aus Berlin. Neffe der Anne Cabos.*
+*Namensvetter, nicht Etienne aus Berlin. Neffe der Anne Cabos. Kinder: Marie, Jean und zwei Söhne namens Jean-Pierre, die beide 1741 starben.*
 
 **Anne Cabos aus Boyse** (`anne-cabos-boyse`) – * um 1656, † 5. September 1741 in Boyse
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-09-06 | [C1741-136.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Anne cabos | verstorben |  | sicher |  |
+| 1741-09-06 | [C1741-136.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne cabos | verstorben |  | sicher |  |
 
 *Tante des Landarbeiters Etienne Cabos in Boyse.*
+
+**Jean-Pierre Cabos, Sohn des Landarbeiters** (`jean-pierre-cabos-1741`) – * 8. Dezember 1741, † 12. Dezember 1741 in Boyse
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-08 | [C1741-197.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre cabos | Kind |  | sicher |  |
+
+*Trägt den Namen des Bruders, der im August 1741 gestorben war.*
+
+**Marie Cabos aus Boyse** (`marie-cabos-boyse`) – 1741 in Boyse
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-08 | [C1741-197.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie cabos | Patin |  | sicher |  |
+
+*Tochter des Landarbeiters Etienne Cabos, Patin ihres Bruders.*
+
+**Jean Cabos aus Boyse** (`jean-cabos-boyse`) – 1741 in Boyse
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-08 | [C1741-197.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean son frere | erwähnt |  | sicher |  |
+
+*Sohn des Landarbeiters Etienne Cabos. Nicht Etiennes Bruder Jean.*
 
 ### Oberschicht von Caussade
 
@@ -1376,11 +1463,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-06-25 | [C1737a-81.9](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Etiene st geniés chirurgien | Zeuge/Zeugin | chirurgien (Wundarzt) | sicher |  |
+| 1742-02-15 | [C1742-16.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Etienne St geniés | Vertreter des Paten | chirurgien (Wundarzt) | sicher | Name, Beruf und Unterschrift „Saientgenies“ wie 1737 |
 | 1761-09-14 | [S1908-5.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Etienne Saint-Géniès | Beamter | chirurgien, consul (Wundarzt und Konsul) | wahrscheinlich | Name, Beruf und Ort; 24 Jahre Abstand, auch Vater und Sohn möglich |
 
 *Trägt den Namen von Etiennes Patin Claire Saint-Geniès und übt den Beruf von Etiennes Pate aus.*
 
-**Raymond Liausu, Richter von Caussade** (`raymond-liausu`) – 1730 bis 1741 königlicher Richter, vielleicht noch 1755
+**Raymond Liausu, Richter von Caussade** (`raymond-liausu`) – 1730 bis 1742 königlicher Richter, vielleicht noch 1755
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -1395,9 +1483,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-08 | [C1738b-0.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade) | sicher | Name und Amt |
 | 1739-01-03 | [C1739-0.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | raymond Liausu | Beamter | conseiller du roy, juge civil, criminel et de police (königlicher Richter von Caussade) | sicher | voller Name und Amt |
 | 1740-01-04 | [C1740-0.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade) | sicher | Name und Amt |
-| 1741-01-01 | [C1741-0.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade) | sicher | Amt und Unterschrift; bei der Hochzeit seiner Tochter mit Vornamen genannt |
-| 1741-04-18 | [C1741-62.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond Liausu | Zeuge/Zeugin | conseiller du roy et son juge (Rat des Königs und sein Richter) | sicher | Name, Amt und Unterschrift |
-| 1741-06-13 | [C1741-90.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Raymond Liausu | Vater der Braut | conseiller du roy, juge de la ville et baronnie de Caussade (Rat des Königs, Richter der Stadt und Baronie Caussade) | sicher | Name und Amt |
+| 1741-01-01 | [C1741-0.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade) | sicher | Amt und Unterschrift; bei der Hochzeit seiner Tochter mit Vornamen genannt |
+| 1741-04-18 | [C1741-62.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond Liausu | Zeuge/Zeugin | conseiller du roy et son juge (Rat des Königs und sein Richter) | sicher | Name, Amt und Unterschrift |
+| 1741-06-13 | [C1741-90.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Raymond Liausu | Vater der Braut | conseiller du roy, juge de la ville et baronnie de Caussade (Rat des Königs, Richter der Stadt und Baronie Caussade) | sicher | Name und Amt |
+| 1742-01-04 | [C1742-0.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade) | sicher | Amt und Unterschrift |
 | 1755-01-01 | [MS1755-0.2](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Liausu commissaire | Beamter | juge royal et commissaire (königlicher Richter von Caussade und Kommissar) | möglich | Name und Amt, 18 Jahre Abstand; kann auch ein Sohn sein |
 
 *Gibt am 13. Juni 1741 seine Tochter Marguerite dem Pierre de Méric de Bellefon.*
@@ -1409,7 +1498,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-07-10 | [C1737-6.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | sieur Etiene prunes | Pate | maître chirurgien (Meister-Wundarzt) | sicher |  |
 | 1737-08-17 | [C1737-24.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | sieur Etiene prunes maitre chirurgien | Vertreter des Paten | maître chirurgien (Meister-Wundarzt) | sicher | Name, Beruf und Unterschrift |
 | 1738-02-10 | [C1738-26.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Etiene prunes | Vater | maître chirurgien (Meister-Wundarzt) | sicher | Name und Beruf „maître chirurgien“ |
-| 1741-04-29 | [C1741-69.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Êtienne prunes | verstorben | maître chirurgien (Meister-Wundarzt) | sicher | Name und Beruf „maître chirurgien“; begraben in der Kirche wie seine Tochter |
+| 1741-04-29 | [C1741-69.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Êtienne prunes | verstorben | maître chirurgien (Meister-Wundarzt) | sicher | Name und Beruf „maître chirurgien“; begraben in der Kirche wie seine Tochter |
 
 *Pate von Etienne Cabos. Fünf Wochen später vertritt er einen Kaufmann aus Cahors als Paten. Stirbt, als Etienne dreidreiviertel Jahre alt ist, und wird in der Pfarrkirche begraben, wo schon seine Tochter liegt.*
 
@@ -1424,8 +1513,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-19 | [C1739-101.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean françois pecholier | Beamter | procureur du Roy (Prokurator des Königs) | sicher | Name, Amt und Unterschrift |
 | 1739-07-19 | [C1739-102.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean françois pecholier | Beamter | procureur du Roy (Prokurator des Königs) | sicher | Name, Amt und Unterschrift |
 | 1739-07-19 | [C1739-103.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean françois pecholier | Beamter | procureur du Roy (Prokurator des Königs) | sicher | Name, Amt und Unterschrift |
-| 1741-01-08 | [C1741-4.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean françois pecholier | Pate | procureur du Roy (Prokurator des Königs) | sicher | Name, Amt und Unterschrift |
-| 1741-02-10 | [C1741-19.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean françois pecholier | Pate |  | sicher | Name und Unterschrift |
+| 1741-01-08 | [C1741-4.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean françois pecholier | Pate | procureur du Roy (Prokurator des Königs) | sicher | Name, Amt und Unterschrift |
+| 1741-02-10 | [C1741-19.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean françois pecholier | Pate |  | sicher | Name und Unterschrift |
 
 **Anne-Françoise Abert, verh. Prunes** (`anne-francoise-abert`) – 1738 in Caussade, Frau des Wundarztes
 
@@ -1477,7 +1566,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-06 | [C1737a-4.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | demoiselle Marguerite Liausu | Patin |  | sicher |  |
 | 1737-11-13 | [C1737b-43.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | Marguerite Liausu | Patin |  | wahrscheinlich | Name; beide Male Patin mit Unterschrift |
 | 1740-06-01 | [C1740-87.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Margueritte Liausu | Patin |  | sicher | Name und Unterschrift |
-| 1741-06-13 | [C1741-90.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte Liausu | Braut |  | sicher | Name, Titel und Unterschrift „marguerite deliausu“ |
+| 1741-06-13 | [C1741-90.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte Liausu | Braut |  | sicher | Name, Titel und Unterschrift „marguerite deliausu“ |
 
 **Jean-Etienne Souliagou** (`jean-etienne-souliagou`) – 1737 und 1738 Pate in Caussade, kann schreiben
 
@@ -1495,21 +1584,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-19 | [C1739-103.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Louis souliagou | Zeuge/Zeugin | notaire royal et avocat (königlicher Notar und Advokat) | sicher | Name, Amt und Tag |
 | 1740-11-03 | [C1740-153.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Louis souliagou | Zeuge/Zeugin | notaire royal et avocat (königlicher Notar und Advokat) | sicher | Name, Beruf und Unterschrift |
 
-**Claire Saint-Geniès, verh. Lacoste-Monlauzun** (`claire-saint-genies`) – 1737–1740 in Caussade, heiratet am 3. November 1740 den Schulmeister
+**Claire Saint-Geniès, verh. Lacoste-Monlausur** (`claire-saint-genies`) – 1737–1741 in Caussade, heiratet am 3. November 1740 den Schulmeister, 1741 Mutter
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-07-10 | [C1737-6.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | claire st geniés / claire sainct genies | Patin |  | sicher |  |
 | 1740-10-17 | [C1740-140.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | claire st geniés | Patin |  | sicher | Name, Titel und dieselbe Unterschrift wie 1737 |
 | 1740-11-03 | [C1740-153.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | claire st geniés | Braut |  | sicher | Name, Titel und dieselbe Unterschrift wie 1737 |
+| 1741-11-05 | [C1741-183.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | claire St geniés | Mutter |  | sicher | Name und Ehemann |
+| 1791-10-08 | [S1908-33.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Claire de Saint-Géniès | erwähnt |  | sicher | Name, Ehemann und dessen Herkunft |
 
-*Patin von Etienne Cabos. Tochter des Kaufmanns Antoine Saint-Geniès und der Marie Prévôt. Unterschreibt 1737 und 1740 mit denselben Buchstabenformen.*
+*Patin von Etienne Cabos. Tochter des Kaufmanns Antoine Saint-Geniès und der Marie Prévôt. Unterschreibt 1737 und 1740 mit denselben Buchstabenformen. Bekommt am 2. November 1741 ihren ersten Sohn Pierre-Joseph. Ein späterer Sohn, Jean Lacoste-Monlausur, wurde 1791 Abgeordneter in Paris (S1908-33).*
 
 **Pierre de Méric de Bellefon** (`pierre-de-meric-de-bellefon`) – heiratet am 13. Juni 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-06-13 | [C1741-90.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre de meric de bellefon | Bräutigam |  | sicher |  |
+| 1741-06-13 | [C1741-90.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre de meric de bellefon | Bräutigam |  | sicher |  |
 
 *Schwiegersohn des königlichen Richters.*
 
@@ -1517,15 +1608,72 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-18 | [C1741-62.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Êtienne Luc vidal | Bräutigam | docteur en médecine (Doktor der Medizin) | sicher |  |
+| 1741-04-18 | [C1741-62.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Êtienne Luc vidal | Bräutigam | docteur en médecine (Doktor der Medizin) | sicher |  |
 
 **Jeanne Gerlié, verh. Vidal** (`jeanne-gerlie-vidal`) – heiratet am 18. April 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-18 | [C1741-62.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne gerlié | Braut |  | sicher |  |
+| 1741-04-18 | [C1741-62.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne gerlié | Braut |  | sicher |  |
 
 *Tochter des Juristen Jean-Baptiste Gerlié und der Marie Rigal.*
+
+**Pierre-Joseph Lacoste, Sohn der Patin** (`pierre-joseph-lacoste-kind`) – * 2. November 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-11-05 | [C1741-183.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre joseph Lacoste | Kind |  | sicher |  |
+
+*Erstes Kind der Claire Saint-Geniès, der Patin von Etienne Cabos.*
+
+**Noble Pierre-Joseph Lacoste de Monlausur** (`noble-pierre-joseph-lacoste`) – 1741 in La Fouillade (Rouergue)
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-11-05 | [C1741-183.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre joseph Lacoste de monlausun | Pate |  | sicher |  |
+
+*Vater des Schulmeisters, Schwiegervater von Etiennes Patin. Der Vikar nennt ihn adlig.*
+
+**Jean Lacoste-Monlausur, Abgeordneter** (`jean-lacoste-monlausur`) – heiratet am 1. August 1764 in Caussade; 1791 Abgeordneter der Gesetzgebenden Versammlung in Paris
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1791-10-08 | [S1908-33.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Jean Lacoste-Monlausur | erwähnt | député à l'Assemblée législative (Abgeordneter) | sicher |  |
+
+*Sohn der Claire Saint-Geniès, der Patin von Etienne Cabos.*
+
+**Marie Liausu, verh. Lacoste-Monlausur** (`marie-liausu-lacoste`) – heiratet am 1. August 1764 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1791-10-08 | [S1908-33.4](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Marie Liaussu | Ehefrau |  | sicher |  |
+
+*Tochter eines Richters von Caussade und Schwiegertochter von Etiennes Patin.*
+
+**Jeanne Pradal** (`jeanne-pradal`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-10-19 | [C1741-169.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne pradal | Vertreterin der Patin |  | sicher |  |
+
+*Vertritt die Patin beim Kind des Apothekers Lacombe; unterschreibt.*
+
+**Guillaumette Souliagou** (`guillaumette-souliagou`) – 1738–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1738-02-02 | [C1738-17.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaumette souliagou | Patin |  | sicher |  |
+| 1742-02-25 | [C1742-21.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | guillaumette souliagou | Patin |  | sicher | Name, Titel und Unterschrift |
+
+*Demoiselle, unterschreibt „guilliomette souliagou“.*
+
+**Joseph Seignouri (?), Sieur de Saint-Martin, Advokat** (`joseph-seignouri`) – 1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1742-02-25 | [C1742-21.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | joseph seignouri [?] sieur de St martin | Pate | avocat (Advokat) | sicher |  |
+
+*Der Familienname ist unsicher gelesen; er unterschreibt „St martin“.*
 
 ### Kaufleute in Caussade
 
@@ -1552,7 +1700,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-19 | [C1739-102.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Molinié | Zeuge/Zeugin | négociant (Großhändler) | wahrscheinlich | Name und Stand als Kaufmann |
 | 1739-07-19 | [C1739-103.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Molinié | Zeuge/Zeugin | négociant (Großhändler) | wahrscheinlich | Name und Stand als Kaufmann |
 | 1740-11-04 | [C1740-154.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Molinié | Pate |  | wahrscheinlich | Name und Titel |
-| 1741-08-10 | [C1741-115.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Molinié | Pate |  | wahrscheinlich | Name und Unterschrift |
+| 1741-08-10 | [C1741-115.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Molinié | Pate |  | wahrscheinlich | Name und Unterschrift |
 
 **Jean Dumas, Kaufmann** (`jean-dumas-kaufmann`) – 1737 und 1738 in Caussade, verheiratet mit Renée Pomiés
 
@@ -1562,6 +1710,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-05-30 | [C1737a-65.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jean dumas marchand | Pate | marchand (Kaufmann) | wahrscheinlich | Name und Beruf |
 | 1738-10-12 | [C1738b-12.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jean dumas | Vater | bourgeois et marchand (Bürger und Kaufmann) | sicher | Name, Beruf und Ehefrau |
 | 1740-04-24 | [C1740-65.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean dumas | Vater | négociant (Großhändler) | sicher | Name und Ehefrau |
+| 1741-12-05 | [C1741-196.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean dumas | Vater | négociant (Großhändler) | sicher | Name, Beruf und Ehefrau |
 
 *1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade (S1908-4). Verwandtschaft nicht belegt.*
 
@@ -1574,8 +1723,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-14 | [C1739-83.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jacques Massieye | Ehemann | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 | 1739-11-01 | [C1739-171.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jacques Massieyie | Pate | marchand (Kaufmann) | möglich | Name und Beruf; die Unterschrift „Massieyie“ sieht anders aus als 1737 und 1740 |
 | 1740-09-27 | [C1740-131.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jacques massieye | Bräutigam | marchand (Kaufmann) | wahrscheinlich | Name, Beruf, Vater Barthélemy und dieselbe Unterschrift wie 1737; die Mutter heißt hier aber Bonnefoy statt Arduin |
-| 1741-05-03 | [C1741-73.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jacques massieye | Pate | marchand (Kaufmann) | sicher | Name, Beruf und Unterschrift |
-| 1741-09-14 | [C1741-146.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jacques massieye | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-03 | [C1741-73.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jacques massieye | Pate | marchand (Kaufmann) | sicher | Name, Beruf und Unterschrift |
+| 1741-09-14 | [C1741-146.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jacques massieye | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Ouvrié** (`marguerite-ouvrie`) – heiratet am 25. Juni 1737 in Caussade, † 1739
 
@@ -1699,13 +1848,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-04-15 | [C1738-63.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Pierre theron | Kind |  | sicher |  |
 | 1738-07-19 | [C1738-131.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Pierre theron | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Jacques Darquier, Kaufmann** (`jacques-darquier`) – 1737–1740 in Caussade, verheiratet mit Anne Barthoumieu
+**Jacques Darquier, Kaufmann** (`jacques-darquier`) – 1737–1741 in Caussade, verheiratet mit Anne Barthoumieu
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-06-09 | [C1737a-69.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | sieur jacques darquier marchant | Vater | marchand (Kaufmann) | sicher |  |
 | 1738-08-07 | [C1738-142.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jacques darquier | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 | 1740-03-25 | [C1740-45.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jacques darquier | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-27 | [C1741-176.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jacques darquié | Zeuge/Zeugin | marchand (Kaufmann) | sicher | Name, Beruf und Unterschrift |
 
 **Anne Barthoumieu, verh. Darquier** (`anne-barthoumieu`) – 1737–1740 in Caussade
 
@@ -1723,7 +1873,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-04-27 | [C1738-72.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre calvet | Vater | bourgeois (Bürger) | sicher | Name, Beruf und Ehefrau |
 | 1739-10-20 | [C1739-164.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre calvet | Vater | bourgeois (Bürger) | sicher | Name, Beruf und Ehefrau |
 | 1739-12-11 | [C1739-188.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre calvet | Vater | bourgeois (Bürger) | sicher | Name, Beruf und Ehefrau |
-| 1741-03-08 | [C1741-47.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre calvet | Vater | bourgeois (Bürger) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-08 | [C1741-47.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre calvet | Vater | bourgeois (Bürger) | sicher | Name, Beruf und Ehefrau |
 
 **Anne Boudet, verh. Calvet** (`anne-boudet`) – 1737–1741 in Caussade
 
@@ -1733,7 +1883,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-04-27 | [C1738-72.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Anne boudet | Mutter |  | sicher | Name und Ehemann |
 | 1739-10-20 | [C1739-164.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Anne boudet | Mutter |  | sicher | Name und Ehemann |
 | 1739-12-11 | [C1739-188.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Anne boudet | Mutter |  | sicher | Name und Ehemann |
-| 1741-03-08 | [C1741-47.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Anne boudet | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-08 | [C1741-47.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne boudet | Mutter |  | sicher | Name und Ehemann |
 
 **Arnaud Gerlié, Kaufmann** (`arnaud-gerlie-2`) – 1737–1740 in Caussade, verheiratet mit Jeanne Archetes
 
@@ -1776,7 +1926,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-09-27 | [C1740-131.10](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Antoine fonssagrives | Zeuge/Zeugin |  | sicher | Name und Unterschrift |
 | 1740-09-27 | [C1740-132.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Antoine fonssagrive | Zeuge/Zeugin |  | sicher | Name und Unterschrift |
 | 1740-09-28 | [C1740-133.9](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Antoine fonssagrives | Zeuge/Zeugin | épinglier (Nadler) | sicher | Name und Unterschrift |
-| 1741-07-30 | [C1741-106.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine fonssagrive | Pate | marchand (Kaufmann) | wahrscheinlich | Name und Beruf |
+| 1741-07-30 | [C1741-106.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine fonssagrive | Pate | marchand (Kaufmann) | wahrscheinlich | Name und Beruf |
 
 *Unterschreibt „A fonssagrive“. Pate und Trauzeuge auch bei einfachen Leuten: einem Fleischer, einem Bäcker und einem Tagelöhner.*
 
@@ -1786,7 +1936,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-05-12 | [C1739-63.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marthe gerlié | Patin |  | wahrscheinlich | Name; beide unterschreiben |
 | 1740-09-28 | [C1740-133.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marthe gerlié | Braut |  | sicher |  |
-| 1741-07-30 | [C1741-106.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marthe gerlié | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-30 | [C1741-106.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marthe gerlié | Mutter |  | sicher | Name und Ehemann |
 
 *Tochter des Tuchunternehmers Arnaud Gerlié. Unterschreibt selbst.*
 
@@ -1812,7 +1962,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-01-19 | [C1739-9.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | petronille de besombes | Vertreterin der Patin |  | sicher |  |
 | 1740-04-29 | [C1740-71.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | petronille besombes | Patin |  | sicher | Name, Unterschrift und dieselbe Familie |
-| 1741-05-04 | [C1741-74.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | petronille de besombes de Lacombe | Patin |  | sicher | Name und Unterschrift |
+| 1741-05-04 | [C1741-74.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | petronille de besombes de Lacombe | Patin |  | sicher | Name und Unterschrift |
 
 *Zweimal Patin beim Apotheker Jean Lacombe. Unterschreibt selbst.*
 
@@ -1859,11 +2009,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 *Vater von Etiennes Patin Claire.*
 
-**Marie Prévôt, verh. Saint-Geniès** (`marie-prevot-saint-genies`) – 1740 in Caussade
+**Marie Prévôt, verh. Saint-Geniès** (`marie-prevot-saint-genies`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-11-03 | [C1740-153.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie prevôt | Mutter der Braut |  | sicher |  |
+| 1741-11-05 | [C1741-183.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie prevot de st geniés | Patin |  | sicher | Name; „marie prevot de st geniés“, Großmutter des Kindes |
 
 *Mutter von Etiennes Patin Claire.*
 
@@ -1879,7 +2030,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-07-14 | [C1741-100.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine st geniés | Pate | marchand (Kaufmann) | sicher |  |
+| 1741-07-14 | [C1741-100.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine st geniés | Pate | marchand (Kaufmann) | sicher |  |
 
 *Hat eine andere Frau als Claires Vater Antoine, vielleicht ein Bruder Claires.*
 
@@ -1887,7 +2038,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-07-14 | [C1741-100.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte murat de st geniés | Patin |  | sicher |  |
+| 1741-07-14 | [C1741-100.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte murat de st geniés | Patin |  | sicher |  |
 
 *Unterschreibt „Margot de Murat“.*
 
@@ -1899,7 +2050,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-04 | [C1737b-7.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | guillaume molinier | Zeuge/Zeugin |  | wahrscheinlich | Name und Unterschrift |
 | 1738-08-07 | [C1738-142.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaume Molinié | Pate |  | wahrscheinlich | Name und Unterschrift |
 | 1740-11-04 | [C1740-154.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | guillaume Molinié | Vertreter des Paten |  | sicher | Name und Unterschrift |
-| 1741-01-17 | [C1741-6.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume molinié | Vertreter des Paten |  | sicher | Name und Unterschrift |
+| 1741-01-17 | [C1741-6.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume molinié | Vertreter des Paten |  | sicher | Name und Unterschrift |
 
 *Vertritt mehrmals abwesende Paten, darunter seine Brüder Jean und Joseph. Unterschreibt.*
 
@@ -1908,7 +2059,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-06-11 | [C1737a-72.8](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | joseph Molinié | Zeuge/Zeugin | marchand (Kaufmann) | sicher |  |
-| 1741-01-17 | [C1741-6.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | joseph molinié | Pate |  | wahrscheinlich | Name und Stand |
+| 1741-01-17 | [C1741-6.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | joseph molinié | Pate |  | wahrscheinlich | Name und Stand |
 
 **Marie Salèles** (`marie-saleles`) – 1737–1740 in Caussade
 
@@ -1917,12 +2068,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-17 | [C1737a-30.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | demoiselle marie saleles | Patin |  | sicher |  |
 | 1740-11-04 | [C1740-154.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie salelles | Patin |  | wahrscheinlich | Name und Unterschrift |
 
-**Catherine Fonsagrive** (`catherine-fonsagrive`) – 1740–1741 in Caussade
+**Catherine Fonsagrive** (`catherine-fonsagrive`) – 1740–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-06-29 | [C1740-98.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine fonsagrive | Patin |  | sicher |  |
-| 1741-05-03 | [C1741-73.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine fonssagrive | Patin |  | sicher | Name und Unterschrift |
+| 1741-05-03 | [C1741-73.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine fonssagrive | Patin |  | sicher | Name und Unterschrift |
+| 1742-01-06 | [C1742-2.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | catherine fonssagrive | Patin |  | sicher | Name und Unterschrift |
 
 **François Delpech, Rechtskundiger** (`francois-delpech-praticien`) – 1738–1741 in Caussade
 
@@ -1930,8 +2082,37 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-01-23 | [C1738-11.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françois delpech | Pate |  | wahrscheinlich | Name und Unterschrift |
 | 1738-06-15 | [C1738-97.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françois delpech | Pate | praticien (Rechtskundiger) | sicher |  |
-| 1741-04-19 | [C1741-63.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois — delpech | Zeuge/Zeugin | praticien (Rechtskundiger) | sicher | Name, Beruf und Unterschrift |
-| 1741-06-18 | [C1741-93.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois delpech | Pate | praticien (Rechtskundiger) | sicher | Name, Beruf und Unterschrift |
+| 1741-04-19 | [C1741-63.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois — delpech | Zeuge/Zeugin | praticien (Rechtskundiger) | sicher | Name, Beruf und Unterschrift |
+| 1741-06-18 | [C1741-93.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois delpech | Pate | praticien (Rechtskundiger) | sicher | Name, Beruf und Unterschrift |
+| 1741-12-02 | [C1741-193.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | francois delpech | Zeuge/Zeugin |  | wahrscheinlich | Name und Unterschrift |
+
+**Suzanne Molinié** (`suzanne-molinie`) – 1737–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1737-11-06 | [C1737b-40.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | susanne Molinié | Patin |  | sicher |  |
+| 1741-12-05 | [C1741-196.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | susanne molinié | Vertreterin der Patin |  | sicher | Name und Unterschrift; Tochter der Suzanne Pomiés |
+
+**Jean-Isaac Delluc, Kaufmann** (`jean-isaac-delluc`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-06-13 | [C1741-90.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jsaac delluc | Zeuge/Zeugin |  | wahrscheinlich | Name und Unterschrift; dort nur „Isaac“ |
+| 1741-11-21 | [C1741-189.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean isaac delluc | Vertreter des Paten | marchand (Kaufmann) | sicher |  |
+
+*Vertritt den Paten beim Kind eines Tagelöhners.*
+
+**Pierre Brandouy, Bürger** (`pierre-brandouy`) – heiratet am 2. Dezember 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-02 | [C1741-193.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre brandouy | Bräutigam | bourgeois (Bürger) | sicher |  |
+
+**Marguerite Frayssé, verh. Brandouy** (`marguerite-fraysse`) – heiratet am 2. Dezember 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-02 | [C1741-193.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte frayssé | Braut |  | sicher |  |
 
 ### Familien in Caussade
 
@@ -1983,7 +2164,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-05-14 | [C1737a-59.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jean rival chaudronier | Bräutigam | chaudronnier (Kesselschmied) | sicher |  |
 | 1738-06-04 | [C1738-90.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Rival | Vater | chaudronnier (Kesselschmied) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-03 | [C1740-101.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean rival | Pate | chaudronnier (Kesselschmied) | sicher | Name, Beruf und Unterschrift |
-| 1741-02-12 | [C1741-20.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean rival | Vater | chaudronnier (Kesselschmied) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-12 | [C1741-20.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean rival | Vater | chaudronnier (Kesselschmied) | sicher | Name, Beruf und Ehefrau |
 
 **Jean Aurel, Vater der Zwillinge** (`jean-aurel`) – lebte 1737 in Caussade
 
@@ -1993,6 +2174,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-04-29 | [C1737a-57.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | autre jean aurel tailleur | Vater | tailleur (Schneider) | sicher | Taufe des Zwillings am selben Tag |
 | 1739-01-04 | [C1739-4.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Aurel | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 | 1740-11-05 | [C1740-155.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Jean Aurel | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1742-02-15 | [C1742-16.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean Aurel | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Sol, verh. Aurel** (`francoise-sol`) – lebte 1737 in Caussade
 
@@ -2002,6 +2184,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-04-29 | [C1737a-57.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | françoise sol | Mutter |  | sicher | Taufe des Zwillings am selben Tag |
 | 1739-01-04 | [C1739-4.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françoise sol | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-05 | [C1740-155.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise sol | Mutter |  | sicher | Name und Ehemann |
+| 1742-02-15 | [C1742-16.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | françoise sol | Mutter |  | sicher | Name und Ehemann |
 
 **Guillaume Massip, Sergeweber** (`guillaume-massip`) – lebte 1737 in Caussade
 
@@ -2019,7 +2202,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-03-05 | [C1737a-37.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Raymond marciel | Zeuge/Zeugin |  | wahrscheinlich | Name; Trauzeuge am selben Tag |
 | 1737-03-05 | [C1737a-38.9](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Raymond marciel | Zeuge/Zeugin |  | wahrscheinlich | Name; Trauzeuge am selben Tag |
 | 1738-07-10 | [C1738-122.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Raymond Marciel | Vater | brassier (Tagelöhner) | wahrscheinlich | Name und Dorf |
-| 1741-05-02 | [C1741-72.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond marciel | Vater | brassier (Tagelöhner) | wahrscheinlich | Name und Dorf |
+| 1741-05-02 | [C1741-72.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond marciel | Vater | brassier (Tagelöhner) | wahrscheinlich | Name und Dorf |
 
 **Jean Ségur, Schulmeister von Caussade** (`jean-segur`) – * um 1655, † 22. März 1735 auf seinem Pachthof Canteloup
 
@@ -2037,10 +2220,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-09 | [C1738-45.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean pierre grieumard | Vater | menuisier (Tischler) | wahrscheinlich | Name und Beruf |
 | 1739-08-10 | [C1739-127.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean pierre Grieumard | Pate | menuisier (Tischler) | wahrscheinlich | Name, Beruf und Unterschrift |
 | 1739-12-27 | [C1739-196.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean pierre grieumard | Pate | menuisier (Tischler) | wahrscheinlich | Name, Beruf und Unterschrift |
-| 1741-01-22 | [C1741-9.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre grieumard | Vater | menuisier (Tischler) | wahrscheinlich | Name und Beruf |
-| 1741-08-09 | [C1741-113.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean pierre grieumard | Pate | menuisier (Tischler) | sicher | Name, Beruf und Unterschrift |
+| 1741-01-22 | [C1741-9.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre grieumard | Vater | menuisier (Tischler) | wahrscheinlich | Name und Beruf |
+| 1741-08-09 | [C1741-113.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre grieumard | Pate | menuisier (Tischler) | sicher | Name, Beruf und Unterschrift |
 
-**Jean Lavernhe, Hutmacher** (`jean-lavernhe-hutmacher`) – 1737–1740 in Caussade, verheiratet mit Suzanne Estariès
+**Jean Lavernhe, Hutmacher** (`jean-lavernhe-hutmacher`) – 1737–1742 in Caussade, verheiratet mit Suzanne Estariès
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2050,6 +2233,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-08 | [C1739-78.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Lavergnhe | Pate | chapelier (Hutmacher) | wahrscheinlich | Name und Beruf |
 | 1739-09-24 | [C1739-151.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Lavergnhe | Vater | chapelier (Hutmacher) | wahrscheinlich | Name und Beruf |
 | 1740-01-10 | [C1740-6.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Lavergnhe | Vater | chapelier (Hutmacher) | wahrscheinlich | Name und Beruf |
+| 1742-01-14 | [C1742-6.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean Lavergnhe | Vertreter des Paten | chapelier (Hutmacher) | sicher | Name, Beruf und Unterschrift |
 
 **Jean Fontalba, Schuhmacher** (`jean-fontalba`) – lebte 1737 in Caussade
 
@@ -2192,6 +2376,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-01-13 | [C1737a-6.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jean crantele cordonier | Vater | cordonnier (Schuhmacher) | sicher |  |
 | 1738-03-15 | [C1738-49.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean crantele | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-26 | [C1741-174.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean crantele | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf |
+| 1741-10-26 | [C1741-175.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean crantele | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf |
 
 **Jeanne Ruans, verh. Crantelle** (`jeanne-ruans`) – 1737 und 1738 in Caussade
 
@@ -2252,26 +2438,28 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-03 | [C1737a-21.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jeanne capsal | Patin |  | sicher |  |
 | 1737-10-22 | [C1737b-29.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jeanne capsal | Patin |  | wahrscheinlich | seltener Name, gleiche Rolle, beide Male schreibunkundig |
 | 1739-06-08 | [C1739-78.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne capsal | Patin |  | sicher | Name; wieder Patin bei Jean Teulières und Jeanne Cabos, schreibunkundig |
-| 1741-07-18 | [C1741-102.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne capsal | Patin |  | sicher | Name; Patin auch bei den beiden älteren Kindern, schreibunkundig |
-| 1741-08-01 | [C1741-107.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne capsal | Braut |  | wahrscheinlich | seltener Name; lebt seit mehreren Jahren in Caussade, heiratet zwei Wochen nach der letzten Patenschaft |
+| 1741-07-18 | [C1741-102.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne capsal | Patin |  | sicher | Name; Patin auch bei den beiden älteren Kindern, schreibunkundig |
+| 1741-08-01 | [C1741-107.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne capsal | Braut |  | wahrscheinlich | seltener Name; lebt seit mehreren Jahren in Caussade, heiratet zwei Wochen nach der letzten Patenschaft |
 
 *Waise aus Cayriech. Heiratet am 1. August 1741 Gabert Ro, den Sohn eines Tagelöhners. Vermutlich Magd im Haus Teulières; belegt ist es nicht.*
 
-**Jean Massip, Fuhrmann** (`jean-massip`) – 1737–1738 in Caussade, verheiratet mit Marie Aymard
+**Jean Massip, Fuhrmann** (`jean-massip`) – 1737–1741 in Caussade, verheiratet mit Marie Aymard
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-06-28 | [C1737-1.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | Jean massis / jean massip | Vater | voiturier (Fuhrmann) | sicher |  |
 | 1738-01-06 | [C1738-6.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean massip | Vater | voiturier (Fuhrmann) | sicher | Name, Beruf und Ehefrau |
 | 1740-01-10 | [C1740-7.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Massip | Vater | voiturier (Fuhrmann) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-16 | [C1741-167.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Massip | Vater | voiturier (Fuhrmann) | sicher | Name, Beruf und Ehefrau |
 
-**Marie Aymard, verh. Massip** (`marie-aymard`) – 1737–1738 in Caussade
+**Marie Aymard, verh. Massip** (`marie-aymard`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-06-28 | [C1737-1.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | marie Aymard | Mutter |  | sicher |  |
 | 1738-01-06 | [C1738-6.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie daymar | Mutter |  | sicher | Name und Ehemann |
 | 1740-01-10 | [C1740-7.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie daymar | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-16 | [C1741-167.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie Aymard | Mutter |  | sicher | Name und Ehemann |
 
 **Hugues Périé, Schuhmachergeselle** (`hugues-perie`) – 1737–1740 in Caussade, verheiratet mit Marie Marciel
 
@@ -2326,10 +2514,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-25 | [C1739-15.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | barthelemi Mourgués | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
 | 1739-08-02 | [C1739-117.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | barthelemi Mourgués | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-03 | [C1740-101.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | barthelemi Mourgués | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
-| 1741-05-25 | [C1741-83.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-84.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-86.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-87.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | barthelemi mourgés | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-83.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-84.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-86.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | barthelemi mourgués | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-87.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | barthelemi mourgés | Zeuge/Zeugin | maçon (Maurer) | sicher | Name und Beruf, schreibunkundig |
 
 **Catherine Grimal, verh. Mourgués** (`catherine-grimal`) – 1737–1740 in Caussade
 
@@ -2380,7 +2568,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-08-18 | [C1737-26.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | jean Cavallier serrurier | Vater | serrurier (Schlosser) | sicher |  |
 | 1738-05-25 | [C1738-81.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean cavalié | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
 | 1739-03-08 | [C1739-28.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean cavalié | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
-| 1741-04-26 | [C1741-67.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean cavalié | Pate | serrurier (Schlosser) | sicher | Name, Beruf und Unterschrift |
+| 1741-04-26 | [C1741-67.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean cavalié | Pate | serrurier (Schlosser) | sicher | Name, Beruf und Unterschrift |
+| 1741-12-25 | [C1741-200.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean cavalié | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Largentié, verh. Cavalié** (`marie-largentie`) – 1737–1741 in Caussade
 
@@ -2389,7 +2578,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-08-18 | [C1737-26.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | marie Largentié | Mutter |  | sicher |  |
 | 1738-05-25 | [C1738-81.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie Largentie | Mutter |  | sicher | Name und Ehemann |
 | 1739-03-08 | [C1739-28.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie Largentié | Mutter |  | sicher | Name und Ehemann |
-| 1741-04-26 | [C1741-67.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie Largentié | Patin |  | sicher | Name; Frau des Schlossers Jean Cavalié |
+| 1741-04-26 | [C1741-67.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie Largentié | Patin |  | sicher | Name; Frau des Schlossers Jean Cavalié |
+| 1741-12-25 | [C1741-200.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie Largentie | Mutter |  | sicher | Name und Ehemann |
 
 **Etienne Cavalié (Kind)** (`etienne-cavalie-kind`) – getauft am 18. August 1737, † 24. Mai 1738
 
@@ -2423,7 +2613,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-09 | [C1737a-5.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | joseph david tisseran | Vater | tisserand (Weber) | sicher |  |
 | 1738-01-23 | [C1738-12.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | joseph david | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 | 1738-12-02 | [C1738b-40.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | joseph david | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-26 | [C1741-40.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | joseph david | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-26 | [C1741-40.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | joseph david | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Donnedieu, verh. David** (`marguerite-donnedieu`) – 1737–1741 in Caussade
 
@@ -2432,7 +2622,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-09 | [C1737a-5.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Marguerite donnedieu | Mutter |  | sicher |  |
 | 1738-01-23 | [C1738-12.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | margueritte donnedieu | Mutter |  | sicher | Name und Ehemann |
 | 1738-12-02 | [C1738b-40.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | margueritte donnedieu | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-26 | [C1741-40.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte donnedieu | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-26 | [C1741-40.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte donnedieu | Mutter |  | sicher | Name und Ehemann |
 
 **Jacques David (Kind)** (`jacques-david-kind`) – getauft am 9. Januar 1737, † 23. Januar 1738
 
@@ -2441,7 +2631,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-09 | [C1737a-5.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Jacques david | Kind |  | sicher |  |
 | 1738-01-23 | [C1738-12.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jacques david | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Pierre Bergines, Bauer mit eigenem Gespann** (`pierre-bergines`) – 1737–1740 in Caussade, verheiratet mit Antoinette Tissac
+**Pierre Bergines, Bauer mit eigenem Gespann** (`pierre-bergines`) – 1737–1741 in Caussade, verheiratet mit Antoinette Tissac
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2449,6 +2639,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-07-10 | [C1738-124.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre bergines | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1739-10-20 | [C1739-162.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre bergines | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Dorf |
 | 1740-07-02 | [C1740-100.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre bergines | Pate | laboureur (Bauer mit eigenem Gespann) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-12-29 | [C1741-204.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre berginies | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
 
 **Antoinette Tissac, verh. Bergines** (`antoinette-tissac`) – 1737–1738 in Caussade
 
@@ -2519,7 +2710,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-07 | [C1738-157.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre caubin | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 | 1739-04-18 | [C1739-52.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre caubin | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 | 1740-02-11 | [C1740-20.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre caubin | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-18 | [C1741-123.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre caubin | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-18 | [C1741-123.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre caubin | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Rouméguié, verh. Caubain** (`marie-roumeguie`) – 1737–1741 in Caussade
 
@@ -2529,7 +2720,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-07 | [C1738-157.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie roumeguié | Mutter |  | sicher | Name und Ehemann |
 | 1739-04-18 | [C1739-52.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie — roumeguieres | Mutter |  | sicher | Name und Ehemann |
 | 1740-02-11 | [C1740-20.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie roumeguié | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-18 | [C1741-123.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie roumiguié | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-18 | [C1741-123.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie roumiguié | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Perry, Tagelöhner** (`pierre-perry`) – 1737–1738 in Caussade, verheiratet mit Jeanne Courdesse
 
@@ -2552,7 +2743,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-03-05 | [C1737a-36.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | françois Linon charron | Bräutigam | charron (Wagner) | sicher |  |
 | 1737-12-09 | [C1737b-56.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | françois Linon | Vater | charron (Wagner) | sicher | Name, Beruf und Ehefrau |
 | 1740-03-21 | [C1740-38.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois Linon | Vater | charron (Wagner) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-15 | [C1741-30.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois Linon | Vater | charron (Wagner) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-15 | [C1741-30.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois Linon | Vater | charron (Wagner) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Clamans, verh. Linon** (`jeanne-clamans`) – 1737–1741 in Caussade
 
@@ -2561,7 +2752,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-03-05 | [C1737a-36.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jeanne clamans | Braut |  | sicher |  |
 | 1737-12-09 | [C1737b-56.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jeanne clemans | Mutter |  | sicher | Name und Ehemann |
 | 1740-03-21 | [C1740-38.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne clemens | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-15 | [C1741-30.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne clemens | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-15 | [C1741-30.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne clemens | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Veyrès, Schneider** (`jean-veyres`) – 1737–1741 in Caussade, verheiratet mit Catherine Fournié
 
@@ -2570,7 +2761,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-03-17 | [C1737a-44.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | autre jean veyrés [...] de tailleur | Vater | tailleur (Schneider) | sicher |  |
 | 1738-02-17 | [C1738-32.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean veyrés | Vater | tailleur d'habits (Schneider) | sicher | Name und Ehefrau |
 | 1739-08-10 | [C1739-126.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Veyréz | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-03 | [C1741-134.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean veyrés | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-03 | [C1741-134.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean veyrés | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Fournié, verh. Veyrès** (`catherine-fournie`) – 1737–1741 in Caussade
 
@@ -2579,7 +2770,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-03-17 | [C1737a-44.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | catherine fournié | Mutter |  | sicher |  |
 | 1738-02-17 | [C1738-32.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | catherine fournié | Mutter |  | sicher | Name und Ehemann |
 | 1739-08-10 | [C1739-126.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Catherine fournié | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-03 | [C1741-134.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine fournié | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-03 | [C1741-134.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine fournié | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Veyrès (Kind)** (`jean-veyres-kind`) – getauft am 17. März 1737, † 17. Februar 1738
 
@@ -2594,7 +2785,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-05-14 | [C1737a-59.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jeanne Miquel | Braut |  | sicher |  |
 | 1738-06-04 | [C1738-90.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne miquel | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-12 | [C1741-20.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne miquel | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-12 | [C1741-20.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne miquel | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Bedenes, Küfer** (`jean-bedenes`) – 1737–1741 in Caussade, verheiratet mit Elisabeth Massip
 
@@ -2605,7 +2796,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-28 | [C1739-90.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean bedenes | Pate | tonnelier (Küfer) | wahrscheinlich | Name und Beruf |
 | 1739-12-15 | [C1739-191.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean bedene | Vater | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
 | 1740-01-12 | [C1740-9.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean bedenes | Pate |  | wahrscheinlich | Name; unterschreibt „bedene“ |
-| 1741-03-25 | [C1741-55.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean bedene | Vater | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-25 | [C1741-55.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean bedene | Vater | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
 
 **Elisabeth Massip, verh. Bedenes** (`elisabeth-massip`) – 1737–1741 in Caussade
 
@@ -2614,9 +2805,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-01 | [C1737a-66.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Elizabeth Massip | Mutter |  | sicher |  |
 | 1738-07-30 | [C1738-136.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | d'Elizabeth massip | Mutter |  | sicher | Name und Ehemann |
 | 1739-12-15 | [C1739-191.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Elizabeth Massip | Mutter |  | sicher | Name und Ehemann |
-| 1741-03-25 | [C1741-55.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'elizabeth massip | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-25 | [C1741-55.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'elizabeth massip | Mutter |  | sicher | Name und Ehemann |
 
-**Antoine Gouzes, Weber** (`antoine-gouzes`) – 1737–1740 in Caussade; heiratet am 19. Juli 1739 Guillaumette Roujol nach öffentlichem Glaubensschwur
+**Antoine Gouzes, Weber** (`antoine-gouzes`) – 1737–1741 in Caussade; heiratet am 19. Juli 1739 Guillaumette Roujol nach öffentlichem Glaubensschwur
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2624,10 +2815,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-07-03 | [C1738-115.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Antoine gouses | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 | 1739-07-19 | [C1739-101.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine gouses | Bräutigam | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 | 1740-10-13 | [C1740-138.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'antoine gouzes | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-12-03 | [C1741-195.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine gouses | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 *Hatte mit ihr vor der Trauung zwei Kinder, bei deren Taufe die Eltern als „fiancés“ (Verlobte) eingetragen sind. Sein Vater Pierre schwor wohl im April 1740 auf dem Sterbebett ab (C1740-61).*
 
-**Guillaumette Roujol, verh. Gouzes** (`guillaumette-roujol`) – 1737–1740 in Caussade; heiratet am 19. Juli 1739 nach öffentlichem Glaubensschwur
+**Guillaumette Roujol, verh. Gouzes** (`guillaumette-roujol`) – 1737–1741 in Caussade; heiratet am 19. Juli 1739 nach öffentlichem Glaubensschwur
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2635,6 +2827,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-07-03 | [C1738-115.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaumete roujol | Mutter |  | sicher | Name und Ehemann |
 | 1739-07-19 | [C1739-101.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | guillaumette roujol | Braut |  | sicher | Name und Ehemann |
 | 1740-10-13 | [C1740-138.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Guillaumette Roujol | Mutter |  | sicher | Name und Ehemann |
+| 1741-12-03 | [C1741-195.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaumette roujol | Mutter |  | sicher | Name und Ehemann |
 
 **Guillaume Cassaignes, Zimmermann** (`guillaume-cassaignes`) – 1737–1738 in Caussade, verheiratet mit Anne Cros
 
@@ -2679,7 +2872,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-04-01 | [C1738-56.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Andrieu | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name und Ehefrau |
 | 1740-06-29 | [C1740-99.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean andrieu | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-13 | [C1740-108.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Andrieu | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-07-02 | [C1741-98.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Andrieu | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
+| 1741-07-02 | [C1741-98.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Andrieu | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
+| 1741-09-26 | [C1741-155.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Andrieu | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Daynés, verh. Andrieu** (`francoise-daynes`) – 1737–1741 in Caussade
 
@@ -2689,7 +2883,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-04-01 | [C1738-56.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françoise dagnés | Mutter |  | sicher | Name und Ehemann |
 | 1740-06-29 | [C1740-99.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise daynés | Mutter |  | sicher | Name und Ehemann |
 | 1740-07-13 | [C1740-108.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise daynés | Mutter |  | sicher | Name und Ehemann |
-| 1741-07-02 | [C1741-98.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise dayné | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-02 | [C1741-98.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise dayné | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-26 | [C1741-155.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | francoise daynies | Mutter |  | sicher | Name und Ehemann |
 
 **Claude Calmettes** (`claude-calmettes`) – 1737–1740 in Caussade, verheiratet mit Jeanne Anduran
 
@@ -2729,7 +2924,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-11 | [C1737b-10.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean fontalba | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
 | 1738-07-10 | [C1738-121.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Jean fontalba | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1740-10-16 | [C1740-139.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean fontalba | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-24 | [C1741-128.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean fontalba | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-24 | [C1741-128.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean fontalba | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Massip, verh. Fontalba** (`antoinette-massip`) – 1737–1741 in Caussade
 
@@ -2738,7 +2933,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-11 | [C1737b-10.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | toinete Massip | Braut |  | sicher |  |
 | 1738-07-10 | [C1738-121.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinete massip | Mutter |  | sicher | Name und Ehemann |
 | 1740-10-16 | [C1740-139.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | toinette massip | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-24 | [C1741-128.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette massip | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-24 | [C1741-128.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette massip | Mutter |  | sicher | Name und Ehemann |
 
 **François Cassan, Bauer mit eigenem Gespann** (`francois-cassan`) – 1737–1738 in Caussade, verheiratet mit Françoise Roques
 
@@ -2761,7 +2956,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-15 | [C1737b-14.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | guillaume berbié | Vater | tailleur (Schneider) | sicher |  |
 | 1738-05-31 | [C1738-86.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaume berbié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 | 1738-06-14 | [C1738-95.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaume berbié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-12 | [C1741-21.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume berbié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-12 | [C1741-21.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume berbié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Laserre, verh. Berbié** (`antoinette-laserre`) – 1737–1741 in Caussade
 
@@ -2770,7 +2965,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-15 | [C1737b-14.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | toinete Laserre | Mutter |  | sicher |  |
 | 1738-05-31 | [C1738-86.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinete Lasserre | Mutter |  | sicher | Name und Ehemann |
 | 1738-06-14 | [C1738-95.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette Lasserre | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-12 | [C1741-21.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette Laserre | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-12 | [C1741-21.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette Laserre | Mutter |  | sicher | Name und Ehemann |
 
 **Catherine Berbié (Kind)** (`catherine-berbie-kind`) – getauft am 15. September 1737, † 30. Mai 1738
 
@@ -2779,7 +2974,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-09-15 | [C1737b-14.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | catherine berbié | Kind |  | sicher |  |
 | 1738-05-31 | [C1738-86.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Catherine berbié | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Guillaume Vigouroux, Arbeiter** (`guillaume-vigouroux`) – 1737–1740 in Caussade, verheiratet mit Françoise Cassan
+**Guillaume Vigouroux, Arbeiter** (`guillaume-vigouroux`) – 1737–1742 in Caussade, verheiratet mit Françoise Cassan
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2788,14 +2983,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-12-17 | [C1739-192.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | guillaume vigouroux | Vater | brassier (Tagelöhner) | sicher | Name und Ehefrau |
 | 1740-05-24 | [C1740-82.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | guillaume vigouroux | Zeuge/Zeugin |  | wahrscheinlich | Name und Dorf; Sohn des Jean |
 | 1740-09-27 | [C1740-132.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | guillaume vigouroux | Zeuge/Zeugin |  | wahrscheinlich | Name und Dorf |
+| 1742-01-08 | [C1742-4.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | guillaume vigouroux | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
-**Françoise Cassan, verh. Vigouroux** (`francoise-cassan`) – 1737 in Caussade
+**Françoise Cassan, verh. Vigouroux** (`francoise-cassan`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-09-14 | [C1737b-15.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | françoise cassan | Mutter |  | sicher |  |
 | 1737-11-06 | [C1737b-39.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | françoise cassan | Mutter |  | sicher | Name und Ehemann |
 | 1739-12-17 | [C1739-192.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françoise cassan | Mutter |  | sicher | Name und Ehemann |
+| 1742-01-08 | [C1742-4.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | françoise cassan | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Brandois, Müller** (`jean-brandois`) – 1737–1738 in Caussade, verheiratet mit Françoise Ratié
 
@@ -2876,7 +3073,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-08-28 | [C1738-149.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette teulieres | Mutter |  | sicher | Name und Ehemann |
 | 1740-10-23 | [C1740-144.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | toinette teulieres | Mutter |  | sicher | Name und Ehemann |
 
-**Raymond Paris, Bäcker** (`raymond-paris`) – 1737–1740 in Caussade, verheiratet mit Claire Delpech
+**Raymond Paris, Bäcker** (`raymond-paris`) – 1737–1741 in Caussade, verheiratet mit Claire Delpech
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2885,8 +3082,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-19 | [C1739-10.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Raymond paris | Pate |  | wahrscheinlich | Name; unterschreibt, Pate in einer Bäckerfamilie |
 | 1739-07-23 | [C1739-108.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Raymond paris | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 | 1740-08-24 | [C1740-120.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Raymond paris | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-11-02 | [C1741-182.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond paris | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 
-**Claire Delpech, verh. Paris** (`claire-delpech`) – 1737–1740 in Caussade
+**Claire Delpech, verh. Paris** (`claire-delpech`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -2894,6 +3092,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-08-13 | [C1738-147.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | claire delpech | Mutter |  | sicher | Name und Ehemann |
 | 1739-07-23 | [C1739-108.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | clere delpech | Mutter |  | sicher | Name und Ehemann |
 | 1740-08-24 | [C1740-120.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Claire delpech | Mutter |  | sicher | Name und Ehemann |
+| 1741-11-02 | [C1741-182.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | claire delpech | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Paris (Kind)** (`pierre-paris-kind`) – getauft am 19. Dezember 1737, † 12. August 1738
 
@@ -2922,7 +3121,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-12-22 | [C1737b-60.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean Cros | Vater | cordonnier (Schuhmacher) | sicher |  |
 | 1738-01-26 | [C1738-13.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean cros | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-06 | [C1741-112.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean cros | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
+| 1741-08-06 | [C1741-112.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean cros | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
+| 1741-11-21 | [C1741-188.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean cros | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
 
 **Elisabeth Bergon, verh. Cros** (`elisabeth-bergon`) – 1737–1738 in Caussade
 
@@ -3022,7 +3222,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-02 | [C1738-40.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françois guilhau | Vater | boulanger (Bäcker) | sicher |  |
 | 1738-03-31 | [C1738-55.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françois guilhau | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 | 1740-08-15 | [C1740-117.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | francois guilhau | Pate |  | wahrscheinlich | Name und Unterschrift |
-| 1741-06-21 | [C1741-95.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois guilhau | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-06-21 | [C1741-95.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois guilhau | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Fort, verh. Guilhau** (`catherine-fort`) – 1738–1741 in Caussade
 
@@ -3030,7 +3230,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-03-02 | [C1738-40.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | catherine fort | Mutter |  | sicher |  |
 | 1738-03-31 | [C1738-55.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | catherine fort | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-21 | [C1741-95.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine fort | Mutter |  | sicher | Name und Ehemann |
+| 1741-06-21 | [C1741-95.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine fort | Mutter |  | sicher | Name und Ehemann |
 
 **Guillaume Grieumard, Tagelöhner** (`guillaume-grieumard`) – 1738–1741 in Caussade, verheiratet mit Catherine Andrieu
 
@@ -3038,7 +3238,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-03-08 | [C1738-43.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaume grieumard | Vater | brassier (Tagelöhner) | sicher |  |
 | 1738-03-09 | [C1738-44.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | guillaume grieumard | Ehemann | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-22 | [C1741-150.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume grieumard | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-22 | [C1741-150.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume grieumard | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Andrieu, verh. Grieumard** (`catherine-andrieu`) – 1738–1741 in Caussade
 
@@ -3046,7 +3246,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-03-08 | [C1738-43.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | catherine andrieu | Mutter |  | sicher |  |
 | 1738-03-09 | [C1738-44.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | catherine Andrieu | verstorben |  | sicher | Name und Ehemann |
-| 1741-09-22 | [C1741-150.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine Andrieu | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-22 | [C1741-150.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine Andrieu | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Eché, Zimmermann** (`pierre-eche`) – 1738 in Caussade, verheiratet mit Jeanne Claris
 
@@ -3092,8 +3292,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-05 | [C1738-154.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1739-07-12 | [C1739-96.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1739-07-27 | [C1739-112.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-09 | [C1741-17.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-08 | [C1741-139.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-09 | [C1741-17.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-08 | [C1741-139.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Elisabeth Salus, verh. Vidalet** (`elisabeth-salus`) – 1738–1741 in Caussade
 
@@ -3104,8 +3304,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-09-05 | [C1738-154.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Elizabeth satus | Mutter |  | sicher | Name und Ehemann |
 | 1739-07-12 | [C1739-96.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Elizabeth savi | Mutter |  | wahrscheinlich | Name, Ehemann und Dorf; der Nachname heißt 1739 „Savi“ |
 | 1739-07-27 | [C1739-112.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | elizabeth savi | Mutter |  | wahrscheinlich | Name, Ehemann und Dorf; der Nachname heißt 1739 „Savi“ |
-| 1741-02-09 | [C1741-17.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth satus | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-08 | [C1741-139.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth satus | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-09 | [C1741-17.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth satus | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-08 | [C1741-139.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth satus | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Arnal, Tagelöhner** (`pierre-arnal`) – 1738–1741 in Caussade, verheiratet mit Marie Donadieu
 
@@ -3114,7 +3314,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-19 | [C1738-52.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre Arnal | Vater | brassier (Tagelöhner) | sicher |  |
 | 1739-05-20 | [C1739-65.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre Arnal | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 | 1740-03-30 | [C1740-51.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre raynal | Vater | brassier (Tagelöhner) | wahrscheinlich | Name, Beruf und Ehefrau; die Schreibung eines Nachnamens weicht ab |
-| 1741-02-26 | [C1741-41.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Arnal | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-26 | [C1741-41.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Arnal | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Donadieu, verh. Arnal** (`marie-donadieu`) – 1738–1741 in Caussade
 
@@ -3123,7 +3323,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-19 | [C1738-52.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie donnedieu | Mutter |  | sicher |  |
 | 1739-05-20 | [C1739-65.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie donnedieu | Mutter |  | sicher | Name und Ehemann |
 | 1740-03-30 | [C1740-51.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie donnedieu | Mutter |  | wahrscheinlich | Name und Ehemann; die Schreibung eines Nachnamens weicht ab |
-| 1741-02-26 | [C1741-41.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie donnedieu | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-26 | [C1741-41.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie donnedieu | Mutter |  | sicher | Name und Ehemann |
 
 **Jeanne-Marie Arnal (Kind)** (`jeanne-marie-arnal-kind`) – getauft am 19. März 1738, † 1739
 
@@ -3132,7 +3332,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-03-19 | [C1738-52.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Jeanne Marie Arnal | Kind |  | sicher |  |
 | 1739-05-20 | [C1739-65.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie jeanne Arnal | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Jean Barthe, Bauer mit eigenem Gespann** (`jean-barthe`) – 1738–1740 in Caussade, verheiratet mit Marguerite Bée
+**Jean Barthe, Bauer mit eigenem Gespann** (`jean-barthe`) – 1738–1741 in Caussade, verheiratet mit Marguerite Bée
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -3140,8 +3340,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-11-30 | [C1738b-38.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jean barthe | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name und Ehefrau |
 | 1739-12-14 | [C1739-190.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean barthe | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1740-09-11 | [C1740-125.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean barthe | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
+| 1741-10-08 | [C1741-165.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean barthe | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
 
-**Marguerite Bée, verh. Barthe** (`marguerite-bee`) – 1738–1740 in Caussade
+**Marguerite Bée, verh. Barthe** (`marguerite-bee`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -3149,6 +3350,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-11-30 | [C1738b-38.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | margueritte bec | Mutter |  | sicher | Name und Ehemann |
 | 1739-12-14 | [C1739-190.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte bec | Mutter |  | sicher | Name und Ehemann |
 | 1740-09-11 | [C1740-125.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | margueritte bec | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-08 | [C1741-165.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte béc | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Bedé, Müller** (`jean-bede`) – 1737–1741 in Caussade, verheiratet mit Françoise Cas
 
@@ -3157,7 +3359,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-15 | [C1737a-8.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jean bedé munier | Bräutigam | meunier (Müller) | sicher |  |
 | 1739-07-05 | [C1739-94.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
 | 1740-04-28 | [C1740-68.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
-| 1741-03-05 | [C1741-45.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-05 | [C1741-45.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Cas, verh. Bedé** (`francoise-cas`) – 1737–1741 in Caussade
 
@@ -3166,7 +3368,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-15 | [C1737a-8.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | françoise cas | Braut |  | sicher |  |
 | 1739-07-05 | [C1739-94.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françoise cas | Mutter |  | sicher | Name und Ehemann |
 | 1740-04-28 | [C1740-68.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise cas | Mutter |  | sicher | Name und Ehemann |
-| 1741-03-05 | [C1741-45.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise cas | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-05 | [C1741-45.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise cas | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Bernadou, Müller** (`pierre-bernadou`) – 1737–1740 in Caussade, verheiratet mit Marie Audouy
 
@@ -3399,7 +3601,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-11-03 | [C1737b-36.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean delrieu | Vater | tisserand (Weber) | sicher |  |
 | 1739-07-19 | [C1739-100.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean delrieu | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-06 | [C1741-111.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean delrieu | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-06 | [C1741-111.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean delrieu | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Prevot, verh. Delrieu** (`marie-prevot`) – 1737–1741 in Caussade
 
@@ -3407,7 +3609,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-11-03 | [C1737b-36.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | marie prevot | Mutter |  | sicher |  |
 | 1739-07-19 | [C1739-100.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie prevot | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-06 | [C1741-111.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie prevôt | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-06 | [C1741-111.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie prevôt | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Denayrou, Sergeweber** (`pierre-denayrou`) – 1738–1739 in Caussade, verheiratet mit Madeleine Delpech
 
@@ -3446,15 +3648,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-04-01 | [C1739-39.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine delbreil | Mutter |  | sicher | Name und Ehemann |
 | 1740-12-08 | [C1740-172.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine — delbrueil | Mutter |  | sicher | Name und Ehemann |
 
-**Renée Pomiés, verh. Dumas** (`renee-pomies`) – 1737–1740 in Caussade
+**Renée Pomiés, verh. Dumas** (`renee-pomies`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-02-04 | [C1737a-24.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Demoiselle renée pomiés | Mutter |  | sicher |  |
 | 1738-10-12 | [C1738b-12.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | renée pomiés | Mutter |  | sicher | Name und Ehemann |
 | 1740-04-24 | [C1740-65.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | renée pomiés | Mutter |  | sicher | Name und Ehemann |
+| 1741-12-05 | [C1741-196.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | renée pomiés | Mutter |  | sicher | Name und Ehemann |
 
-**François Fonsagrive, Kaufmann** (`francois-fonsagrive`) – 1737–1741 in Caussade, verheiratet mit Catherine Fourniols
+**François Fonsagrive, Kaufmann** (`francois-fonsagrive`) – 1737–1742 in Caussade, verheiratet mit Catherine Fourniols
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -3462,7 +3665,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-09 | [C1739-6.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françois fonsagrive | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 | 1740-06-29 | [C1740-98.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois fonsagrive | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 | 1740-09-28 | [C1740-133.10](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois fonssagrives | Zeuge/Zeugin | épinglier (Nadler) | sicher | Name und Unterschrift |
-| 1741-07-30 | [C1741-106.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois fonssagrive | Vertreter des Paten |  | sicher | Name und Unterschrift; Sohn des Antoine |
+| 1741-07-30 | [C1741-106.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois fonssagrive | Vertreter des Paten |  | sicher | Name und Unterschrift; Sohn des Antoine |
+| 1742-01-06 | [C1742-2.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | françois fonssagrive | Pate | marchand (Kaufmann) | sicher | Name, Beruf und Unterschrift |
 
 **Catherine Fourniols, verh. Fonsagrive** (`catherine-fourniols`) – 1737–1740 in Caussade
 
@@ -3483,8 +3687,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-09-14 | [C1740-127.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Raymond fournié | Ehemann | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1740-12-08 | [C1740-172.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond fournié | Pate | cordonnier (Schuhmacher) | sicher | Name und Beruf; Pate beim Bruder seiner Frau |
 | 1740-12-15 | [C1740-175.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond fournié | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-84.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond fournié | Bräutigam | cordonnier (Schuhmacher) | sicher | Name und Beruf; seit September 1740 Witwer |
-| 1741-06-27 | [C1741-96.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond fournié | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-84.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond fournié | Bräutigam | cordonnier (Schuhmacher) | sicher | Name und Beruf; seit September 1740 Witwer |
+| 1741-06-27 | [C1741-96.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond fournié | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
 
 **Rose Dubroy, verh. Fournié** (`rose-dubroy`) – † 13. September 1740 in Caussade
 
@@ -3501,7 +3705,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-07-25 | [C1738-134.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Arnaud gali | Vater | chapelier (Hutmacher) | sicher |  |
 | 1739-03-30 | [C1739-37.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'arnaud gali | Vater | chapelier (Hutmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-06 | [C1741-112.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'arnaud Galy | Vater | chapelier (Hutmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-06 | [C1741-112.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'arnaud Galy | Vater | chapelier (Hutmacher) | sicher | Name, Beruf und Ehefrau |
 
 **Hélène Cros, verh. Gali** (`helene-cros`) – 1738–1741 in Caussade
 
@@ -3509,7 +3713,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-07-25 | [C1738-134.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | helene cros | Mutter |  | sicher |  |
 | 1739-03-30 | [C1739-37.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | helaine cros | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-06 | [C1741-112.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | heleine cros | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-06 | [C1741-112.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | heleine cros | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Goutières, Tagelöhner** (`jean-goutieres`) – 1739 in Caussade, verheiratet mit Marguerite Dougat
 
@@ -3561,7 +3765,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-10-13 | [C1740-138.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Grieumard | Pate | boulanger (Bäcker) | sicher | Name, Beruf und Unterschrift |
 | 1740-10-30 | [C1740-149.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean grieumard | Pate | boulanger (Bäcker) | sicher | Name, Beruf und Unterschrift |
 | 1740-11-27 | [C1740-167.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean grieumard | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-12 | [C1741-117.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean grieumard | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-12 | [C1741-117.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-12-02 | [C1741-193.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Zeuge/Zeugin | boulanger (Bäcker) | sicher | Name, Beruf und Unterschrift |
+| 1741-12-02 | [C1741-194.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Zeuge/Zeugin | boulanger (Bäcker) | sicher | Name, Beruf und Unterschrift |
 
 **Marie Massip, verh. Grieumard** (`marie-massip`) – 1737–1741 in Caussade
 
@@ -3572,7 +3778,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-13 | [C1739-97.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie massip | Mutter |  | sicher | Name und Ehemann |
 | 1739-07-30 | [C1739-115.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie Massip | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-27 | [C1740-167.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie massip | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-12 | [C1741-117.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie Massip | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-12 | [C1741-117.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie Massip | Mutter |  | sicher | Name und Ehemann |
 
 **Catherine Grieumard (Kind)** (`catherine-grieumard-kind`) – getauft am 19. Mai 1737, † 1739
 
@@ -3602,7 +3808,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-22 | [C1737a-77.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | Raymonde guibert | verstorben |  | sicher |  |
 | 1739-06-25 | [C1739-87.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | raymonde — guibert | Mutter des Bräutigams |  | sicher | Name, Ehemann und Dorf; 1739 als verstorben genannt |
 
-**Louis Lacan, Schmied** (`louis-lacan`) – 1738–1740 in Caussade, verheiratet mit Françoise Rousset
+**Louis Lacan, Schmied** (`louis-lacan`) – 1738–1741 in Caussade, verheiratet mit Françoise Rousset
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
@@ -3613,31 +3819,35 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-29 | [C1739-16.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Loüis Lacan | Vater | forgeron (Schmied) | sicher | Name, Beruf und Ehefrau |
 | 1740-03-01 | [C1740-31.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Loüis Lacan | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1740-03-31 | [C1740-52.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Louis Lacan | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-12-28 | [C1741-203.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Louis Lacan | Vater | forgeron (Schmied) | sicher | Name, Beruf und Ehefrau |
 
-**Françoise Rousset, verh. Lacan** (`francoise-rousset`) – 1738–1739 in Caussade
+**Françoise Rousset, verh. Lacan** (`francoise-rousset`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-01-28 | [C1738-14.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françoise Rousset | Braut |  | sicher |  |
 | 1739-01-29 | [C1739-16.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françoise rousset | Mutter |  | sicher | Name und Ehemann |
+| 1741-12-28 | [C1741-203.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise rousset | Mutter |  | sicher | Name und Ehemann |
 
-**Jean Lacassaigne, Wollkämmer** (`jean-lacassaigne`) – 1738–1741 in Caussade, verheiratet mit Marguerite Chacala
+**Jean Lacassaigne, Wollkämmer** (`jean-lacassaigne`) – 1738–1742 in Caussade, verheiratet mit Marguerite Chacala
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-08-05 | [C1738-140.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher |  |
 | 1739-08-09 | [C1739-124.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-28 | [C1740-114.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-07 | [C1741-138.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-07 | [C1741-138.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
+| 1742-01-06 | [C1742-2.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean Lacassaigne | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
 
-**Marguerite Chacala, verh. Lacassaigne** (`marguerite-chacala`) – 1738–1741 in Caussade
+**Marguerite Chacala, verh. Lacassaigne** (`marguerite-chacala`) – 1738–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-08-05 | [C1738-140.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marguerite chacala | Mutter |  | sicher |  |
 | 1739-08-09 | [C1739-124.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte chaquala | Mutter |  | sicher | Name und Ehemann |
 | 1740-07-28 | [C1740-114.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | margueritte chaquela | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-07 | [C1741-138.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte chaquéla | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-07 | [C1741-138.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte chaquéla | Mutter |  | sicher | Name und Ehemann |
+| 1742-01-06 | [C1742-2.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | margueritte chaquela | Mutter |  | sicher | Name und Ehemann |
 
 **Joseph Lacassaigne (Kind)** (`joseph-lacassaigne-kind`) – getauft am 5. August 1738, † 1739
 
@@ -3771,7 +3981,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-06-22 | [C1738-108.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Raymond moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
 | 1738-10-02 | [C1738b-8.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | raymond moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 | 1740-04-03 | [C1740-54.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-23 | [C1741-125.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-23 | [C1741-125.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Sol, verh. Molès** (`antoinette-sol`) – 1738–1741 in Caussade
 
@@ -3780,7 +3990,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-06-22 | [C1738-108.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette sol | Mutter |  | sicher |  |
 | 1738-10-02 | [C1738b-8.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | toinette sol | Mutter |  | sicher | Name und Ehemann |
 | 1740-04-03 | [C1740-54.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | toinette sol | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-23 | [C1741-125.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette sol | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-23 | [C1741-125.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette sol | Mutter |  | sicher | Name und Ehemann |
 
 **Marie Molès (Kind)** (`marie-moles-kind`) – getauft am 22. Juni 1738, † 1738
 
@@ -3796,7 +4006,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-28 | [C1737a-33.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | pierre molinié hote | Vater | hôte (Gastwirt) | sicher |  |
 | 1739-02-10 | [C1739-18.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre Molinié | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 | 1740-04-13 | [C1740-59.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre Molinié | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-04 | [C1741-12.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Molinié | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-04 | [C1741-12.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Molinié | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Fraysse, verh. Molinié** (`jeanne-fraysse-2`) – 1737–1741 in Caussade
 
@@ -3805,7 +4015,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-28 | [C1737a-33.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jeanne fraysse | Mutter |  | sicher |  |
 | 1739-02-10 | [C1739-18.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne de frayssé | Mutter |  | sicher | Name und Ehemann |
 | 1740-04-13 | [C1740-59.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne frayssé | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-04 | [C1741-12.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne Frayssé | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-04 | [C1741-12.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne Frayssé | Mutter |  | sicher | Name und Ehemann |
 
 **François Molinié (Kind)** (`francois-molinie-kind`) – getauft am 28. Februar 1737, † 1739
 
@@ -3814,21 +4024,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-02-28 | [C1737a-33.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | françois Molinié | Kind |  | sicher |  |
 | 1739-02-10 | [C1739-18.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françois Molinié | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Jean Moulet, Großhändler** (`jean-moulet`) – 1738–1741 in Caussade, verheiratet mit Marie Cournut
+**Jean Moulet, Großhändler** (`jean-moulet`) – 1738–1742 in Caussade, verheiratet mit Marie Cournut
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-06-03 | [C1738-88.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean moulet | Bräutigam |  | sicher |  |
 | 1739-07-25 | [C1739-109.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Moulet | Vater | négociant (Großhändler) | sicher | Name und Ehefrau |
-| 1741-07-16 | [C1741-101.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Moulet | Vater | hôte (Gastwirt) | sicher | Name und Ehefrau |
+| 1741-07-16 | [C1741-101.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Moulet | Vater | hôte (Gastwirt) | sicher | Name und Ehefrau |
+| 1742-02-15 | [C1742-19.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean Moulet | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Kind |
 
-**Marie Cournut, verh. Moulet** (`marie-cournut`) – 1738–1741 in Caussade
+**Marie Cournut, verh. Moulet** (`marie-cournut`) – 1738–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-06-03 | [C1738-88.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie cournut | Braut |  | sicher |  |
 | 1739-07-25 | [C1739-109.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie cournut | Mutter |  | sicher | Name und Ehemann |
-| 1741-07-16 | [C1741-101.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie cournut | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-16 | [C1741-101.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie cournut | Mutter |  | sicher | Name und Ehemann |
+| 1742-02-15 | [C1742-19.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | marie courrent | Mutter |  | sicher | Ehemann und Kind; hier „courrent“ geschrieben |
 
 **Marie Mourgués (Kind)** (`marie-mourgues-kind`) – getauft am 25. Januar 1739, † 1739
 
@@ -3844,7 +4056,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-11 | [C1737a-72.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | pierre pagés presseur d'huile | Bräutigam | presseur d'huile (Ölpresser) | sicher |  |
 | 1738-11-24 | [C1738b-35.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | pierre pagés | Vater | presseur d'huile (Ölpresser) | sicher | Name, Beruf und Ehefrau |
 | 1740-01-12 | [C1740-9.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre pagés | Vater | presseur d'huile (Ölpresser) | sicher | Name, Beruf und Ehefrau |
-| 1741-04-23 | [C1741-66.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre pagés | Vater | presseur d'huile (Ölpresser) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-23 | [C1741-66.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre pagés | Vater | presseur d'huile (Ölpresser) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Bec, verh. Pagès** (`francoise-bec`) – 1737–1741 in Caussade
 
@@ -3853,7 +4065,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-11 | [C1737a-72.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | françoise bec | Braut |  | sicher |  |
 | 1738-11-24 | [C1738b-35.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | françoise bec | Mutter |  | sicher | Name und Ehemann |
 | 1740-01-12 | [C1740-9.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois bec | Mutter |  | sicher | Name und Ehemann |
-| 1741-04-23 | [C1741-66.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise bec | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-23 | [C1741-66.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise bec | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Palot, Weber** (`jean-palot`) – 1738–1740 in Caussade, verheiratet mit Elisabeth Claris
 
@@ -3884,7 +4096,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-09-08 | [C1738b-1.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jean pelleguarric | Vater | charpentier (Zimmermann) | sicher |  |
 | 1739-03-02 | [C1739-24.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean pelleguarric | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
-| 1741-05-01 | [C1741-71.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pellegarrie | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-01 | [C1741-71.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pellegarrie | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Longagne, verh. Pellegarric** (`marie-longagne`) – 1738–1741 in Caussade
 
@@ -3892,7 +4104,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-09-08 | [C1738b-1.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | marie Longagne | Mutter |  | sicher |  |
 | 1739-03-02 | [C1739-24.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie Longagne | Mutter |  | sicher | Name und Ehemann |
-| 1741-05-01 | [C1741-71.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie longagne | Mutter |  | sicher | Name und Ehemann |
+| 1741-05-01 | [C1741-71.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie longagne | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Pellegarric (Kind)** (`jean-pellegarric-kind`) – getauft am 8. September 1738, † 1739
 
@@ -3915,7 +4127,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-30 | [C1737-2.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | Antoine perry | Vater | faiseur de sabots (Holzschuhmacher) | sicher |  |
 | 1739-07-29 | [C1739-113.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine perry | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1739-07-29 | [C1739-114.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Antoine perry | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-06-29 | [C1741-97.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine perry | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-06-29 | [C1741-97.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine perry | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Blau, verh. Perry** (`catherine-blau`) – 1737–1741 in Caussade
 
@@ -3924,7 +4136,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-06-30 | [C1737-2.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) | catherine blau | Mutter |  | sicher |  |
 | 1739-07-29 | [C1739-113.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine blau | Mutter |  | sicher | Name und Ehemann |
 | 1739-07-29 | [C1739-114.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine blau | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-29 | [C1741-97.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine blau | Mutter |  | sicher | Name und Ehemann |
+| 1741-06-29 | [C1741-97.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine blau | Mutter |  | sicher | Name und Ehemann |
 
 **Bernard Pomiés, Kaufmann** (`bernard-pomies`) – 1737–1738 in Caussade, verheiratet mit Marie Solm
 
@@ -4004,7 +4216,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-11-11 | [C1738b-24.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | pierre rafi | Bräutigam | boulanger (Bäcker) | sicher |  |
 | 1739-06-28 | [C1739-90.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre rafi | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
-| 1741-03-02 | [C1741-43.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre rafi | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-02 | [C1741-43.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre rafi | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Roques, verh. Rafi** (`catherine-roques`) – 1738–1741 in Caussade
 
@@ -4012,7 +4224,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-11-11 | [C1738b-24.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | catherine roques | Braut |  | sicher |  |
 | 1739-06-28 | [C1739-90.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine roques | Mutter |  | sicher | Name und Ehemann |
-| 1741-03-02 | [C1741-43.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine roques | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-02 | [C1741-43.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine roques | Mutter |  | sicher | Name und Ehemann |
 
 **Marie Reynal (Kind)** (`marie-reynal-kind`) – getauft am 1. Juni 1738, † 1739
 
@@ -4028,21 +4240,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-08-12 | [C1739-130.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne Rigal | Kind |  | sicher |  |
 | 1739-08-18 | [C1739-134.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne Rigal | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Jean Roques, Schuhmacher** (`jean-roques`) – 1738–1740 in Caussade, verheiratet mit Jeanne Granes
+**Jean Roques, Schuhmacher** (`jean-roques`) – 1738–1741 in Caussade, verheiratet mit Jeanne Granes
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-07-08 | [C1738-119.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean roques | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
 | 1739-04-12 | [C1739-49.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean roques | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1740-10-17 | [C1740-140.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean roques | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-30 | [C1741-158.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean roques | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 
-**Jeanne Granes, verh. Roques** (`jeanne-granes`) – 1738–1740 in Caussade
+**Jeanne Granes, verh. Roques** (`jeanne-granes`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-07-08 | [C1738-119.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne granes | Braut |  | sicher |  |
 | 1739-04-12 | [C1739-49.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne granes | Mutter |  | sicher | Name und Ehemann |
 | 1740-10-17 | [C1740-140.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne granes | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-30 | [C1741-158.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne granes | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Roques, Tagelöhner** (`jean-roques-2`) – 1738–1739 Tagelöhner in Montalzat, verheiratet mit Marguerite Magués (1738/39 auch „de Cubaynes“)
 
@@ -4060,21 +4274,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-11-11 | [C1738b-24.6](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | margueritte decubaynes | Mutter der Braut |  | wahrscheinlich | Name und Ehemann in Montalzat; heißt hier wohl „de Cubaynes“ |
 | 1739-01-22 | [C1739-13.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | margueritte de cubaynes | Mutter des Bräutigams |  | wahrscheinlich | Name und Ehemann in Montalzat; heißt hier „de Cubaynes“ |
 
-**Jean Roujol, Gastwirt** (`jean-roujol`) – 1737–1739 in Caussade, verheiratet mit Marthe Cros
+**Jean Roujol, Gastwirt** (`jean-roujol`) – 1737–1742 in Caussade, verheiratet mit Marthe Cros
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-03 | [C1737b-53.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean Roujol | Vater | hôte (Gastwirt) | sicher |  |
 | 1739-08-14 | [C1739-132.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Roujol | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 | 1739-11-01 | [C1739-171.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Roujol | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
+| 1742-02-15 | [C1742-17.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean roujol | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 
-**Marthe Cros, verh. Roujol** (`marthe-cros`) – 1737–1739 in Caussade
+**Marthe Cros, verh. Roujol** (`marthe-cros`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-03 | [C1737b-53.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | Marthe cros | Mutter |  | sicher |  |
 | 1739-08-14 | [C1739-132.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marthe cros | Mutter |  | sicher | Name und Ehemann |
 | 1739-11-01 | [C1739-171.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marthe cros | Mutter |  | sicher | Name und Ehemann |
+| 1742-02-15 | [C1742-17.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Marthe cros | Mutter |  | sicher | Name und Ehemann |
 
 **Catherine Roujol (Kind)** (`catherine-roujol-kind`) – getauft am 3. Dezember 1737, † 1739
 
@@ -4105,7 +4321,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-01-24 | [C1737a-14.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | demoiselle Renée Molinié | Mutter |  | sicher |  |
 | 1739-01-03 | [C1739-1.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | renée Molinié | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-04 | [C1740-154.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | renée Molinié | Mutter |  | sicher | Name und Ehemann |
-| 1741-01-17 | [C1741-6.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | renée molinié | Patin |  | sicher | Name und Unterschrift; Frau des Jean Salèles |
+| 1741-01-17 | [C1741-6.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | renée molinié | Patin |  | sicher | Name und Unterschrift; Frau des Jean Salèles |
 
 **Pierre Sirech, Schuhmacher** (`pierre-sirech`) – 1738–1741 in Caussade, verheiratet mit Geneviève Fourés
 
@@ -4114,7 +4330,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-02-18 | [C1738-33.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre sirech | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
 | 1738-12-23 | [C1738b-48.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | pierre Siriech | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1740-06-07 | [C1740-90.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre siriech | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-06-19 | [C1741-94.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre sirech | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-06-19 | [C1741-94.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre sirech | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-13 | [C1741-166.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre siriech | Zeuge/Zeugin | cordonnier (Schuhmacher) | sicher | Name und Beruf, schreibunkundig |
 
 **Geneviève Fourés, verh. Sirech** (`genevieve-foures`) – 1738–1741 in Caussade
 
@@ -4123,7 +4340,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-02-18 | [C1738-33.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jenevieve fourés | Braut |  | sicher |  |
 | 1738-12-23 | [C1738b-48.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Geneviève fourés | Mutter |  | sicher | Name und Ehemann |
 | 1740-06-07 | [C1740-90.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | genevieve fourés | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-19 | [C1741-94.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | genevieve fourés | Mutter |  | sicher | Name und Ehemann |
+| 1741-06-19 | [C1741-94.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | genevieve fourés | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Sol, Bauer mit eigenem Gespann** (`jean-sol`) – 1737–1741 in Caussade, verheiratet mit Marguerite Souillé
 
@@ -4131,7 +4348,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-10-27 | [C1737b-32.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean sol | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
 | 1739-05-17 | [C1739-64.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean sol | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-10 | [C1741-114.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean sol | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-10 | [C1741-114.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean sol | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Souillé, verh. Sol** (`marguerite-souille`) – 1737–1741 in Caussade
 
@@ -4139,21 +4356,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-10-27 | [C1737b-32.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | marguerite souillé | Mutter |  | sicher |  |
 | 1739-05-17 | [C1739-64.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte souillé | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-10 | [C1741-114.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte souillé | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-10 | [C1741-114.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte souillé | Mutter |  | sicher | Name und Ehemann |
 
-**Jean Sol, Gastwirt** (`jean-sol-2`) – 1737–1739 in Caussade, verheiratet mit Marguerite Pagès
+**Jean Sol, Gastwirt** (`jean-sol-2`) – 1737–1741 in Caussade, verheiratet mit Marguerite Pagès
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-07 | [C1737b-55.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean sol | Vater | hôte (Gastwirt) | sicher |  |
 | 1739-07-21 | [C1739-106.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean sol | Vater |  | sicher | Name und Ehefrau |
+| 1741-12-14 | [C1741-198.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean sol | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 
-**Marguerite Pagès, verh. Sol** (`marguerite-pages`) – 1737–1739 in Caussade
+**Marguerite Pagès, verh. Sol** (`marguerite-pages`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-07 | [C1737b-55.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | Marguerite pagés | Mutter |  | sicher |  |
 | 1739-07-21 | [C1739-106.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte pagés | Mutter |  | sicher | Name und Ehemann |
+| 1741-12-14 | [C1741-198.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte pagés | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Soulinhac, Weber** (`pierre-soulinhac`) – 1738–1741 in Caussade, verheiratet mit Elisabeth Armus
 
@@ -4164,7 +4383,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-12-12 | [C1738b-44.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | pierre souliniac | Vater |  | sicher | Name und Ehefrau |
 | 1740-01-06 | [C1740-2.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre soulinhac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-28 | [C1740-113.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre solinhac | Pate | tisserand (Weber) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-09-24 | [C1741-152.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre soulinhac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-24 | [C1741-152.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre soulinhac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Elisabeth Armus, verh. Soulinhac** (`elisabeth-armus`) – 1738–1741 in Caussade
 
@@ -4174,7 +4393,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-12-08 | [C1738b-43.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Elizabeth darmus | Mutter |  | sicher | Name und Ehemann |
 | 1738-12-12 | [C1738b-44.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | d'Elizabeth darmus | Mutter |  | sicher | Name und Ehemann |
 | 1740-01-06 | [C1740-2.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Elizabeth — darmus | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-24 | [C1741-152.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth — darmus | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-24 | [C1741-152.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth — darmus | Mutter |  | sicher | Name und Ehemann |
 
 **Jean-Pierre Soulinhac (Kind)** (`jean-pierre-soulinhac-kind`) – getauft am 8. Dezember 1738, † 1738
 
@@ -4215,7 +4434,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-08-24 | [C1739-138.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean treillou | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 | 1740-05-08 | [C1740-73.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean treillou | Vater |  | sicher | Name und Ehefrau |
 | 1740-07-04 | [C1740-103.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean treillou | Vater |  | sicher | Name und Ehefrau |
-| 1741-06-14 | [C1741-91.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean treillou | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-06-14 | [C1741-91.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean treillou | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Pétronille Valès, verh. Treillou** (`petronille-vales`) – 1738–1741 in Caussade
 
@@ -4226,7 +4445,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-08-24 | [C1739-138.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | petronille valés | Mutter |  | sicher | Name und Ehemann |
 | 1740-05-08 | [C1740-73.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | petronille balés | Mutter |  | sicher | Name und Ehemann |
 | 1740-07-04 | [C1740-103.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | petronille balés | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-14 | [C1741-91.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | petronille balés | Mutter |  | sicher | Name und Ehemann |
+| 1741-06-14 | [C1741-91.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | petronille balés | Mutter |  | sicher | Name und Ehemann |
 
 **Claude Vialard, Schuhmacher** (`claude-vialard`) – 1738 in Caussade, verheiratet mit Raymonde Bés
 
@@ -4318,8 +4537,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-03-01 | [C1740-32.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
 | 1740-04-13 | [C1740-59.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
 | 1740-07-10 | [C1740-107.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
-| 1741-02-15 | [C1741-30.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
-| 1741-08-18 | [C1741-123.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
+| 1741-02-15 | [C1741-30.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
+| 1741-08-18 | [C1741-123.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
+| 1741-09-30 | [C1741-157.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois grimal | Zeuge/Zeugin | tailleur (Schneider) | wahrscheinlich | Name und Beruf |
 
 **Pierre Lavernhe, Hutmacher** (`pierre-lavernhe-hutmacher`) – 1738 in Caussade
 
@@ -4355,13 +4575,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-09 | [C1739-79.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | françois Andrieu | Bräutigam | brassier (Tagelöhner) | sicher |  |
 | 1740-04-13 | [C1740-58.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françois Andrieu | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
-**Pierre Granes, Gerber** (`pierre-granes`) – 1737–1739 in Caussade
+**Pierre Granes, Gerber** (`pierre-granes`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-28 | [C1737b-62.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | pierre granes | Zeuge/Zeugin | tanneur (Gerber) | sicher |  |
 | 1739-01-14 | [C1739-8.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre granes | Zeuge/Zeugin | tanneur (Gerber) | sicher | Name und Beruf, wieder Begräbniszeuge neben Jean Granes |
 | 1739-07-15 | [C1739-99.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre granes | Vater | tanneur (Gerber) | wahrscheinlich | Name und Beruf |
+| 1742-02-15 | [C1742-18.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | pierre granes | Vater | tanneur (Gerber) | sicher | Name, Beruf und Ehefrau |
 
 **Jean Granes, Schuhmacher** (`jean-granes`) – 1737–1739 in Caussade
 
@@ -4437,8 +4658,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-12-27 | [C1739-196.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | guillaume deilhes | Vater | serrurier (Schlosser) | sicher |  |
 | 1740-01-06 | [C1740-3.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | guillaume deilhes | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
-| 1741-01-20 | [C1741-8.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume deilhes | Ehemann | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-12 | [C1741-116.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume deilhes | Bräutigam | serrurier (Schlosser) | sicher | Name und Beruf; seit Januar 1741 Witwer |
+| 1741-01-20 | [C1741-8.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume deilhes | Ehemann | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-12 | [C1741-116.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume deilhes | Bräutigam | serrurier (Schlosser) | sicher | Name und Beruf; seit Januar 1741 Witwer |
+| 1741-12-16 | [C1741-199.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume deilhes | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Valette, verh. Deilhes** (`marie-valette`) – † 19. Januar 1741 in Caussade
 
@@ -4446,7 +4668,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-12-27 | [C1739-196.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie valette | Mutter |  | sicher |  |
 | 1740-01-06 | [C1740-3.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie valette | Mutter |  | sicher | Name und Ehemann |
-| 1741-01-20 | [C1741-8.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie valette | verstorben |  | sicher | Name und Ehemann |
+| 1741-01-20 | [C1741-8.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie valette | verstorben |  | sicher | Name und Ehemann |
+| 1741-12-16 | [C1741-199.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie valette | Mutter |  | sicher | Name und Ehemann |
 
 **Anne Deilhes (Kind)** (`anne-deilhes-kind`) – getauft am 27. Dezember 1739, † 1740
 
@@ -4605,7 +4828,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-10-28 | [C1738b-19.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jean poujard | Bräutigam | serrurier (Schlosser) | sicher |  |
 | 1739-09-24 | [C1739-150.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean poujard | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
-| 1741-07-23 | [C1741-104.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean poujard | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
+| 1741-07-23 | [C1741-104.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean poujard | Vater | serrurier (Schlosser) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Miquel, verh. Poujard** (`jeanne-miquel-2`) – 1738–1741 in Caussade
 
@@ -4613,7 +4836,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-10-28 | [C1738b-19.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jeanne Miquel | Braut |  | sicher |  |
 | 1739-09-24 | [C1739-150.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne Miquel | Mutter |  | sicher | Name und Ehemann |
-| 1741-07-23 | [C1741-104.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne Miquel | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-23 | [C1741-104.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne Miquel | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Pradines, Schneider** (`jean-pradines`) – 1738–1739 in Caussade, verheiratet mit Elisabeth Gourgés
 
@@ -4639,7 +4862,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-11-11 | [C1738b-25.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | maffre prevot | Bräutigam | peigneur de laine (Wollkämmer) | sicher |  |
 | 1739-09-23 | [C1739-148.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Maffré prevot | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
 | 1740-05-03 | [C1740-72.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Maffré prevot | Zeuge/Zeugin | peigneur de laine (Wollkämmer) | wahrscheinlich | seltener Vorname und Beruf |
-| 1741-08-10 | [C1741-115.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Maffré prevôt | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-10 | [C1741-115.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Maffré prevôt | Vater | peigneur de laine (Wollkämmer) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Gardes, verh. Prévôt** (`marie-gardes-2`) – 1738–1741 in Caussade
 
@@ -4647,7 +4870,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-11-11 | [C1738b-25.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | marie gardes | Braut |  | sicher |  |
 | 1739-09-23 | [C1739-148.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie garde | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-10 | [C1741-115.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie gardes | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-10 | [C1741-115.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie gardes | Mutter |  | sicher | Name und Ehemann |
 
 **Raymond Prunes, Bauer mit eigenem Gespann** (`raymond-prunes`) – 1737–1740 in Caussade, verheiratet mit Guillaumette Souillé
 
@@ -4671,7 +4894,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-11-24 | [C1739-179.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre roconiere | Vater | forgeron (Schmied) | sicher |  |
 | 1739-11-28 | [C1739-181.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre roconiere | Vater | forgeron (Schmied) | sicher | Name, Beruf und Ehefrau |
 | 1740-11-07 | [C1740-157.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre roconieres | Pate | forgeron (Schmied) | sicher | Name, Beruf und Unterschrift |
-| 1741-06-15 | [C1741-92.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre roconieres | Vater | forgeron (Schmied) | sicher | Name, Beruf und Ehefrau |
+| 1741-06-15 | [C1741-92.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre roconieres | Vater | forgeron (Schmied) | sicher | Name, Beruf und Ehefrau |
 
 **Elisabeth Lacan, verh. Roconière** (`elisabeth-lacan`) – 1739–1741 in Caussade
 
@@ -4679,7 +4902,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-11-24 | [C1739-179.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Elizabeth Lacan | Mutter |  | sicher |  |
 | 1739-11-28 | [C1739-181.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Elizabeth Lacan | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-15 | [C1741-92.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Elizabeth Lacan | Mutter |  | sicher | Name und Ehemann |
+| 1741-06-15 | [C1741-92.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Elizabeth Lacan | Mutter |  | sicher | Name und Ehemann |
 
 **Marguerite Roconière (Kind)** (`marguerite-roconiere-kind`) – getauft am 24. November 1739, † 1739
 
@@ -4704,21 +4927,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-11-03 | [C1739-172.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | toinette Molinié | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-30 | [C1740-169.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | toinette Molinié | Mutter |  | sicher | Name und Ehemann |
 
-**Pierre Tierdebart, Fleischer** (`pierre-tierdebart`) – 1738–1740 in Caussade, verheiratet mit Jeanne Lapise
+**Pierre Tierdebart, Fleischer** (`pierre-tierdebart`) – 1738–1741 in Caussade, verheiratet mit Jeanne Lapise
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-05-26 | [C1738-83.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre tierdebart | Vater | masselier (Fleischer) | sicher |  |
 | 1739-12-08 | [C1739-187.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre tierdebar | Vater | masselier (Fleischer) | sicher | Name, Beruf und Ehefrau |
 | 1740-10-30 | [C1740-149.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre tierdebars marseilles | Vater |  | sicher | Name und Ehefrau |
+| 1741-11-21 | [C1741-188.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre tierdebart | Vater | maseillier (Fleischer) | sicher | Name und Ehefrau |
 
-**Jeanne Lapise, verh. Tierdebart** (`jeanne-lapise`) – 1738–1740 in Caussade
+**Jeanne Lapise, verh. Tierdebart** (`jeanne-lapise`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-05-26 | [C1738-83.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne Lapise | Mutter |  | sicher |  |
 | 1739-12-08 | [C1739-187.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne Lapise | Mutter |  | sicher | Name und Ehemann |
 | 1740-10-30 | [C1740-149.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne Lapise | Mutter |  | sicher | Name und Ehemann |
+| 1741-11-21 | [C1741-188.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne Lapise | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Treillou (Kind)** (`jean-treillou-kind`) – getauft am 23. Januar 1739, † 1739
 
@@ -4727,19 +4952,21 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-01-23 | [C1739-12.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean treillou | Kind |  | sicher |  |
 | 1739-08-24 | [C1739-138.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean treillou | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Salvi Vayssière, Küfer** (`salvi-vayssiere`) – 1738–1739 in Caussade, verheiratet mit Antoinette Lasserre
+**Salvi Vayssière, Küfer** (`salvi-vayssiere`) – 1738–1741 in Caussade, verheiratet mit Antoinette Lasserre
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-01-29 | [C1738-15.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Salvi vayssiere | Bräutigam | tonnelier (Küfer) | sicher |  |
 | 1739-08-26 | [C1739-139.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | salvi vayssiere | Vater | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-29 | [C1741-177.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | salvi vayssiere | Vater | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
 
-**Antoinette Lasserre, verh. Vayssière** (`antoinette-lasserre`) – 1738–1739 in Caussade
+**Antoinette Lasserre, verh. Vayssière** (`antoinette-lasserre`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-01-29 | [C1738-15.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette Lasserre | Braut |  | sicher |  |
 | 1739-08-26 | [C1739-139.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | toinette Laserre | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-29 | [C1741-177.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette Laserre | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Vigourdan, Fuhrmann** (`pierre-vigourdan`) – vor Mai 1739 verstorben, war verheiratet mit Marguerite Moysset
 
@@ -4761,7 +4988,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-01-29 | [C1738-15.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Lasserre | Vater der Braut | boulanger (Bäcker) | sicher |  |
 | 1739-10-22 | [C1739-165.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean Laserre | Vater des Bräutigams | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-07 | [C1741-15.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Laserre | Vater des Bräutigams | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-07 | [C1741-15.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Laserre | Vater des Bräutigams | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Berbié, verh. Lasserre** (`marguerite-berbie`) – 1738–1741 in Caussade
 
@@ -4771,7 +4998,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-10-19 | [C1738b-16.6](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | margueritte berbié | Vertreterin der Patin |  | wahrscheinlich | Name |
 | 1739-08-26 | [C1739-139.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte berbié de Laserre | Patin |  | wahrscheinlich | Name |
 | 1739-10-22 | [C1739-165.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | margueritte berbié | Mutter des Bräutigams |  | sicher | Name und Ehemann |
-| 1741-02-07 | [C1741-15.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte berbié | Mutter des Bräutigams |  | sicher | Name und Ehemann |
+| 1741-02-07 | [C1741-15.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte berbié | Mutter des Bräutigams |  | sicher | Name und Ehemann |
 
 **Jean Lacoste, Küfer** (`jean-lacoste-2`) – 1737–1739 in Caussade, verheiratet mit Marguerite Meynard
 
@@ -4841,7 +5068,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-01-07 | [C1740-4.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre sabatié | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1740-01-10 | [C1740-6.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre sabatié | Vertreter des Paten | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1740-12-09 | [C1740-173.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre sabatié | Zeuge/Zeugin |  | möglich | Name, schreibunkundig |
-| 1741-08-15 | [C1741-119.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre sabatié | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-08-15 | [C1741-119.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre sabatié | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 
 **Marie Marcilhac, verh. Rebellet** (`marie-marcilhac`) – heiratet am 14. April 1739 in Caussade
 
@@ -4850,7 +5077,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-04-14 | [C1739-50.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | marie marcilhac | Braut |  | sicher |  |
 | 1739-11-22 | [C1739-178.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie Marcilhac — de rebellet | Patin |  | sicher | Name und Ehename |
 | 1740-06-01 | [C1740-87.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie Marcilhac | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-10 | [C1741-141.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie mareilhac | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-10 | [C1741-141.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie mareilhac | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Laserre der Jüngere, Bäcker** (`jean-laserre-junior`) – heiratet am 22. Oktober 1739 in Caussade
 
@@ -4866,10 +5093,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-15 | [C1739-99.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre miquel | Pate | sarger (Sergeweber) | wahrscheinlich | Name und Beruf; Pate neben seiner späteren Frau |
 | 1739-09-01 | [C1739-141.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre miquel | Bräutigam | sarger (Sergeweber) | sicher |  |
 | 1740-03-25 | [C1740-45.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre miquel | Vertreter des Paten | sarger (Sergeweber) | sicher | Name, Beruf und Ehefrau |
-| 1741-05-17 | [C1741-78.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-84.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-86.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-87.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-17 | [C1741-78.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-84.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-86.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-87.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Miquel | Zeuge/Zeugin | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1742-02-15 | [C1742-18.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | pierre miquel | Pate | sarger (Sergeweber) | wahrscheinlich | Name und Beruf, schreibunkundig |
 
 **Catherine Conté, verh. Miquel** (`catherine-conte`) – heiratet am 1. September 1739 in Caussade
 
@@ -4881,19 +5109,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-09-24 | [C1739-150.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine conté | Vertreterin der Patin |  | wahrscheinlich | Name; schreibunkundig |
 | 1740-03-25 | [C1740-45.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine conté | Patin |  | sicher | Name und Ehemann |
 
-**Antoine Ailet, Zimmermann** (`antoine-ailet`) – 1737–1740 in Caussade, verheiratet mit Jeanne Ginouilhac
+**Antoine Ailet, Zimmermann** (`antoine-ailet`) – 1737–1742 in Caussade, verheiratet mit Jeanne Ginouilhac
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-01-07 | [C1737a-3.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | autre antoine Ailet charpantier | Vater | charpentier (Zimmermann) | sicher |  |
 | 1740-04-10 | [C1740-57.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'Antoine Aillet | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-03 | [C1741-160.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine Aillet | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
+| 1742-01-17 | [C1742-7.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'Antoine Aillet | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
 
-**Jeanne Ginouilhac, verh. Ailet** (`jeanne-ginouilhac`) – 1737–1740 in Caussade
+**Jeanne Ginouilhac, verh. Ailet** (`jeanne-ginouilhac`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-01-07 | [C1737a-3.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jeanne ginouilhac | Mutter |  | sicher |  |
 | 1740-04-10 | [C1740-57.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne ginouilhac | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-03 | [C1741-160.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne ginouilhac | Mutter |  | sicher | Name und Ehemann |
+| 1742-01-17 | [C1742-7.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jeanne ginouilhac | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Bedé (Kind)** (`pierre-bede-kind`) – getauft am 5. Juli 1739, † 1740
 
@@ -5020,7 +5252,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-02-24 | [C1738-36.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
 | 1740-02-28 | [C1740-28.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-15 | [C1741-121.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-15 | [C1741-121.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Guibert, verh. Molès** (`marie-guibert`) – 1738–1741 in Caussade
 
@@ -5028,21 +5260,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-02-24 | [C1738-36.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Marie guibert | Mutter |  | sicher |  |
 | 1740-02-28 | [C1740-28.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie gibert | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-15 | [C1741-121.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie guibert | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-15 | [C1741-121.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie guibert | Mutter |  | sicher | Name und Ehemann |
 
-**Pierre Pichon, Schneider** (`pierre-pichon`) – 1738–1740 in Caussade, verheiratet mit Pierrette Delluc
+**Pierre Pichon, Schneider** (`pierre-pichon`) – 1738–1741 in Caussade, verheiratet mit Pierrette Delluc
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-05-27 | [C1738-84.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre pichon | Vater | tailleur d'habits (Schneider) | sicher |  |
 | 1740-02-28 | [C1740-26.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre pichon | Vater | tailleur d'habits (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-11-27 | [C1741-191.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre pichon | Vater | tailleur d'habits (Schneider) | sicher | Name, Beruf und Ehefrau |
 
-**Pierrette Delluc, verh. Pichon** (`pierrette-delluc`) – 1738–1740 in Caussade
+**Pierrette Delluc, verh. Pichon** (`pierrette-delluc`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-05-27 | [C1738-84.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | perrete delluc | Mutter |  | sicher |  |
 | 1740-02-28 | [C1740-26.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | perrete delluc | Mutter |  | sicher | Name und Ehemann |
+| 1741-11-27 | [C1741-191.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | petronille delluc | Mutter |  | sicher | Name und Ehemann |
 
 **Raymond Grimal, Hutmacher** (`raymond-grimal`) – 1738–1740 in Caussade, verheiratet mit Françoise Periés
 
@@ -5079,23 +5313,25 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-05-08 | [C1740-73.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise treillou | Kind |  | sicher |  |
 | 1740-07-04 | [C1740-103.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise treillou | verstorben |  | sicher | Name, Eltern und Alter |
 
-**André Sicard, Schuhmachermeister** (`andre-sicard`) – 1738–1741 in Caussade, verheiratet mit Hélène Bassac
+**André Sicard, Schuhmachermeister** (`andre-sicard`) – 1738–1742 in Caussade, verheiratet mit Hélène Bassac
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-10-19 | [C1738b-16.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | André sicard | Vater | maître cordonnier (Schuhmachermeister) | sicher |  |
 | 1740-03-25 | [C1740-44.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'André sicard | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 | 1740-07-06 | [C1740-105.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'André sicard | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-06-19 | [C1741-94.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | André sicard | Pate | cordonnier (Schuhmacher) | sicher | Name; Pate beim Schuhmacher Sirech, unterschreibt |
+| 1741-06-19 | [C1741-94.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | André sicard | Pate | cordonnier (Schuhmacher) | sicher | Name; Pate beim Schuhmacher Sirech, unterschreibt |
+| 1742-01-08 | [C1742-3.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'André sicard | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Ehefrau |
 
-**Hélène Bassac, verh. Sicard** (`helene-bassac`) – 1738–1741 in Caussade
+**Hélène Bassac, verh. Sicard** (`helene-bassac`) – 1738–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-10-19 | [C1738b-16.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | helene bassac | Mutter |  | sicher |  |
 | 1740-03-25 | [C1740-44.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'heleine bassac | Mutter |  | sicher | Name und Ehemann |
 | 1740-07-06 | [C1740-105.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'heleine bassac | Mutter |  | sicher | Name und Ehemann |
-| 1741-06-19 | [C1741-94.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | heleine bassac de sicard | Patin |  | sicher | Name; Frau des André Sicard |
+| 1741-06-19 | [C1741-94.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | heleine bassac de sicard | Patin |  | sicher | Name; Frau des André Sicard |
+| 1742-01-08 | [C1742-3.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'heleine bassac | Mutter |  | sicher | Name und Ehemann |
 
 **Antoine Courcières, Maurer** (`antoine-courcieres`) – 1738–1740 in Caussade, verheiratet mit Jeanne Rousset
 
@@ -5111,13 +5347,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-11-11 | [C1738b-23.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jeanne rousset | Braut |  | sicher |  |
 | 1740-05-22 | [C1740-81.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne rousset | Mutter |  | sicher | Name und Ehemann |
 
-**Anne Pradal, verh. Lacombe** (`anne-pradal`) – 1739–1740 in Caussade
+**Anne Pradal, verh. Lacombe** (`anne-pradal`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-01-19 | [C1739-9.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | anne pradal | Mutter |  | sicher |  |
 | 1740-04-29 | [C1740-71.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | anne pradal | Mutter |  | sicher | Name und Ehemann |
 | 1740-10-19 | [C1740-142.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Anne pradal | Vertreterin der Patin |  | sicher | Name und Unterschrift |
+| 1741-10-19 | [C1741-169.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne pradal | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Paris, Bäcker** (`jean-paris`) – 1739–1740 in Caussade, verheiratet mit Jeanne Cuquel
 
@@ -5139,7 +5376,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1739-04-14 | [C1739-50.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean rebellet | Bräutigam | tisserand (Weber) | sicher |  |
 | 1740-06-01 | [C1740-87.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Rebellet | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-10 | [C1741-141.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean rebellet | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-10 | [C1741-141.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean rebellet | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Pierre Boudet, Kaufmann** (`pierre-boudet`) – 1739–1740 in Caussade, verheiratet mit Anne Duc
 
@@ -5218,21 +5455,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-06-30 | [C1739-92.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne bedé | Mutter |  | sicher |  |
 | 1740-05-15 | [C1740-75.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne bedé | Mutter |  | sicher | Name und Ehemann |
 
-**Raymond Daunac, Weber** (`raymond-daunac`) – 1739–1740 in Caussade, verheiratet mit Catherine Lacombe
+**Raymond Daunac, Weber** (`raymond-daunac`) – 1739–1742 in Caussade, verheiratet mit Catherine Lacombe
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-09-21 | [C1739-146.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Raymond daunac | Vater | tisserand (Weber) | sicher |  |
 | 1740-03-21 | [C1740-40.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond daunac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 | 1740-03-30 | [C1740-50.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | raymond daunac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1742-02-25 | [C1742-21.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | raymond daunac | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
-**Catherine Lacombe, verh. Daunac** (`catherine-lacombe`) – 1739–1740 in Caussade
+**Catherine Lacombe, verh. Daunac** (`catherine-lacombe`) – 1739–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-09-21 | [C1739-146.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine Lacombe | Mutter |  | sicher |  |
 | 1740-03-21 | [C1740-40.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine Lacombe | Mutter |  | sicher | Name und Ehemann |
 | 1740-03-30 | [C1740-50.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | catherine Lacombe | Mutter |  | sicher | Name und Ehemann |
+| 1742-02-25 | [C1742-21.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | catherine Lacombe | Mutter |  | sicher | Name und Ehemann |
 
 **Marie Bories, verh. Laserre** (`marie-bories`) – 1739–1740 in Caussade
 
@@ -5355,7 +5594,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-04-26 | [C1739-55.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne calnettes | Patin |  | wahrscheinlich | Name, schreibunkundig |
 | 1739-11-01 | [C1739-171.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne calmette | Patin |  | wahrscheinlich | Name; Pate daneben ist ein Jacques Massieye, Kaufmann wie ihr späterer Mann |
 | 1740-09-27 | [C1740-131.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne calmettes | Braut |  | sicher |  |
-| 1741-09-14 | [C1741-146.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jeanne calmette | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-14 | [C1741-146.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jeanne calmette | Mutter |  | sicher | Name und Ehemann |
 
 *War schon im November 1739 neben einem Kaufmann Jacques Massieye Patin (C1739-171); ob das ihr späterer Mann war, ist wegen der anderen Unterschrift offen.*
 
@@ -5452,7 +5691,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-07-27 | [C1739-111.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean pierre rival | Pate |  | wahrscheinlich | Name und Unterschrift |
 | 1740-03-21 | [C1740-39.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean pierre rival | Pate | cordonnier (Schuhmacher) | sicher |  |
 | 1740-07-06 | [C1740-104.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean pierre rival | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
-| 1741-06-14 | [C1741-91.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre rival | Pate | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf; soll hier nicht schreiben können |
+| 1741-06-14 | [C1741-91.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre rival | Pate | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf; soll hier nicht schreiben können |
 
 **Jeanne Bayol** (`jeanne-bayol`) – 1740 in Caussade
 
@@ -5478,35 +5717,35 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-02-10 | [C1737a-28.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | pierre Longairou laboureur | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-03-05 | [C1741-44.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Longuayrou | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-05 | [C1741-44.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Longuayrou | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Périé, verh. Longairou** (`marie-perie`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-02-10 | [C1737a-28.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | marie periés | Mutter |  | sicher |  |
-| 1741-03-05 | [C1741-44.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie periés | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-05 | [C1741-44.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie periés | Mutter |  | sicher | Name und Ehemann |
 
 **Françoise Caubin (Kind)** (`francoise-caubin-kind`) – getauft am 11. Februar 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-02-11 | [C1740-20.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | françoise caubin | Kind |  | sicher |  |
-| 1741-08-18 | [C1741-123.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise caubin | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-18 | [C1741-123.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise caubin | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Raymond Linon (Kind)** (`raymond-linon-kind`) – getauft am 9. Dezember 1737, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-12-09 | [C1737b-56.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | Raymond Linon | Kind |  | sicher |  |
-| 1741-02-15 | [C1741-30.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Raymond Linon | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-02-15 | [C1741-30.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Raymond Linon | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Bernard Veyrès (Kind)** (`bernard-veyres-kind`) – getauft am 10. August 1739, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-08-10 | [C1739-126.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Bernard veyréz | Kind |  | sicher |  |
-| 1741-09-03 | [C1741-134.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Bernard veyrés | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-03 | [C1741-134.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Bernard veyrés | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Pierre Fournié, Gerichtsschreiber** (`pierre-fournie`) – 1737–1740 in Caussade, verheiratet mit Marie Aliès
 
@@ -5527,7 +5766,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-05-14 | [C1737a-59.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | pierre rival hôte | Vater des Bräutigams | hôte (Gastwirt) | sicher |  |
-| 1741-08-05 | [C1741-110.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre rival | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-05 | [C1741-110.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre rival | Vater | hôte (Gastwirt) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Archetes, verh. Rival** (`marguerite-archetes`) – 1737–1741 in Caussade
 
@@ -5537,29 +5776,29 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-03-26 | [C1740-47.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Margueritte d'Archetes | Patin |  | möglich | Name, schreibunkundig; auch die Frau des André Roujol hieß so |
 | 1740-10-13 | [C1740-138.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | margueritte d'archetes | Patin |  | sicher | Name; als Frau des Pierre Rival bezeichnet |
 | 1740-10-30 | [C1740-149.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Margueritte d'archetes de rival | Patin |  | sicher | Name; als verheiratete Rival bezeichnet |
-| 1741-02-12 | [C1741-20.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte archetes | Patin |  | möglich | Name, schreibunkundig; auch die Frau des André Roujol hieß so |
-| 1741-08-05 | [C1741-110.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte d'archetes | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-12 | [C1741-20.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte archetes | Patin |  | möglich | Name, schreibunkundig; auch die Frau des André Roujol hieß so |
+| 1741-08-05 | [C1741-110.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte d'archetes | Mutter |  | sicher | Name und Ehemann |
 
 **Jean-Joseph Grieumard (Kind)** (`jean-joseph-grieumard-kind`) – getauft am 27. November 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-11-27 | [C1740-167.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Jean joseph grieumard | Kind |  | sicher |  |
-| 1741-08-12 | [C1741-117.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean joseph grieumard | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-12 | [C1741-117.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean joseph grieumard | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Marguerite Salvi, verh. Delteil** (`marguerite-salvi`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-05-25 | [C1737a-63.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | marguerite salvi | Mutter |  | sicher |  |
-| 1741-02-10 | [C1741-19.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte salvi benech | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-10 | [C1741-19.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte salvi benech | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Fontalba (Kind)** (`pierre-fontalba-kind`) – getauft am 16. Oktober 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-10-16 | [C1740-139.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre fontalba | Kind |  | sicher |  |
-| 1741-08-24 | [C1741-128.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre fontalba | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-24 | [C1741-128.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre fontalba | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Massip, Bauer mit eigenem Gespann** (`jean-massip-2`) – 1737–1741 in Caussade, verheiratet mit Jeanne Lonjoun
 
@@ -5567,7 +5806,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-09-11 | [C1737b-11.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean Massip | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
 | 1740-10-23 | [C1740-143.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean massip | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-27 | [C1741-130.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean massip | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-27 | [C1741-130.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean massip | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Lonjoun, verh. Massip** (`jeanne-lonjoun`) – 1737–1741 in Caussade
 
@@ -5575,28 +5814,28 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-09-11 | [C1737b-11.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jeanne Lonjoun | Mutter |  | sicher |  |
 | 1740-10-23 | [C1740-143.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne Lonjou | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-27 | [C1741-130.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne Lonjou | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-27 | [C1741-130.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne Lonjou | Mutter |  | sicher | Name und Ehemann |
 
 **Elisabeth Massip (Kind)** (`elisabeth-massip-kind`) – getauft am 23. Oktober 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-10-23 | [C1740-143.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Elizabeth massip | Kind |  | sicher |  |
-| 1741-08-27 | [C1741-130.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth massip | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-27 | [C1741-130.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth massip | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Dainés, Weber** (`jean-daines`) – 1737–1741 in Caussade, verheiratet mit Antoinette Rucapel
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-10-20 | [C1737b-28.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jean dainés | Vater | tisserand (Weber) | sicher |  |
-| 1741-08-24 | [C1741-129.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean daynés | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-24 | [C1741-129.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean daynés | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Rucapel, verh. Dainés** (`antoinette-rucapel`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-10-20 | [C1737b-28.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | d'antoinette Rucapel | Mutter |  | sicher |  |
-| 1741-08-24 | [C1741-129.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette rucapel | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-24 | [C1741-129.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette rucapel | Mutter |  | sicher | Name und Ehemann |
 
 **Raymond Cavalié, Schmied** (`raymond-cavalie`) – 1737–1740 in Caussade, verheiratet mit Thérèse Veyrès
 
@@ -5617,14 +5856,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-11-06 | [C1737b-40.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | françois saleles | Vater | marchand tanneur (Gerber und Händler) | sicher |  |
-| 1741-01-17 | [C1741-6.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois salelles | Vater | marchand (Kaufmann) | sicher | Name und Ehefrau |
+| 1741-01-17 | [C1741-6.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois salelles | Vater | marchand (Kaufmann) | sicher | Name und Ehefrau |
+| 1741-12-05 | [C1741-196.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois Saleles | Pate | marchand (Kaufmann) | sicher | Name, Beruf und Unterschrift |
 
 **Jeanne Molinié, verh. Saleles** (`jeanne-molinie`) – 1737–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-11-06 | [C1737b-40.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | jeanne Molinié | Mutter |  | sicher |  |
-| 1741-01-17 | [C1741-6.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne molinié | Mutter |  | sicher | Name und Ehemann |
+| 1741-01-17 | [C1741-6.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne molinié | Mutter |  | sicher | Name und Ehemann |
 
 **Raymond Terrieux, Tagelöhner** (`raymond-terrieux`) – 1737–1740 in Caussade, verheiratet mit Anne Lombral
 
@@ -5645,14 +5885,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-01-05 | [C1738-3.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Antoine Anglars | Vater | boulanger (Bäcker) | sicher |  |
-| 1741-02-21 | [C1741-36.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine Anglars | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-21 | [C1741-36.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine Anglars | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Cournut, verh. Anglars** (`marguerite-cournut`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-01-05 | [C1738-3.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Margueritte cournut | Mutter |  | sicher |  |
-| 1741-02-21 | [C1741-36.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte cournut | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-21 | [C1741-36.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte cournut | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Souillé, Maurer** (`pierre-souille`) – 1738–1740 in Caussade, verheiratet mit Françoise Bessede
 
@@ -5683,7 +5923,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-01-23 | [C1738-11.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Nauville | Vater | faiseur de sabots (Holzschuhmacher) | sicher |  |
 | 1739-10-18 | [C1739-161.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean nauville | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-13 | [C1741-145.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean neuville | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-13 | [C1741-145.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean neuville | Vater | faiseur de sabots (Holzschuhmacher) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Loubières, verh. Neuville** (`jeanne-loubieres`) – 1738–1741 in Caussade
 
@@ -5691,7 +5931,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-01-23 | [C1738-11.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne Loubieres | Mutter |  | sicher |  |
 | 1739-10-18 | [C1739-161.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne loubieres | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-13 | [C1741-145.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne loubieres | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-13 | [C1741-145.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne loubieres | Mutter |  | sicher | Name und Ehemann |
 
 **Marie-Anne Neuville (Kind)** (`marie-anne-neuville-kind`) – getauft am 23. Januar 1738, † 1739
 
@@ -5705,154 +5945,158 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-02 | [C1738-16.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean chaubain | Vater | menuisier (Tischler) | sicher |  |
-| 1741-03-16 | [C1741-52.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean chaubin | Vater | menuisier (Tischler) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-16 | [C1741-52.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean chaubin | Vater | menuisier (Tischler) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-19 | [C1741-170.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean chaubin | Vater | menuisier (Tischler) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Cuquel, verh. Chaubin** (`francoise-cuquel`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-02 | [C1738-16.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françoise cuquel | Mutter |  | sicher |  |
-| 1741-03-16 | [C1741-52.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise cuquel | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-16 | [C1741-52.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise cuquel | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-19 | [C1741-170.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | francoise cuquel | Mutter |  | sicher | Name und Ehemann |
 
 **Antoine Lonjoun, Hufschmied** (`antoine-lonjoun`) – 1738–1741 in Caussade, verheiratet mit Marguerite Bonet
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-06 | [C1738-20.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Antoine Lonjou | Bräutigam | maréchal (Hufschmied) | sicher |  |
-| 1741-09-23 | [C1741-151.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine Lonjou | Vater | maréchal (Hufschmied) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-23 | [C1741-151.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine Lonjou | Vater | maréchal (Hufschmied) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Bonet, verh. Lonjoun** (`marguerite-bonet`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-06 | [C1738-20.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Margueritte bonet | Braut |  | sicher |  |
-| 1741-09-23 | [C1741-151.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Margueritte bonet | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-23 | [C1741-151.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte bonet | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Mourliou, Glashändler** (`pierre-mourliou`) – 1738–1741 in Caussade, verheiratet mit Jeanne Grimal
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-27 | [C1738-38.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre Mourliou | Vater | marchand verrier (Glashändler) | sicher |  |
-| 1741-02-05 | [C1741-13.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre mourliou | Vater | marchand verrier (Glashändler) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-05 | [C1741-13.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre mourliou | Vater | marchand verrier (Glashändler) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Grimal, verh. Mourliou** (`jeanne-grimal`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-02-27 | [C1738-38.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jeanne grimal | Mutter |  | sicher |  |
-| 1741-02-05 | [C1741-13.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne grimal | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-05 | [C1741-13.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne grimal | Mutter |  | sicher | Name und Ehemann |
 
 **Antoine Bessede, Maurer** (`antoine-bessede`) – 1738–1741 in Caussade, verheiratet mit Marie Grimal
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-03 | [C1738-42.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | d'Antoine bessede | Vater | maçon (Maurer) | sicher |  |
-| 1741-02-15 | [C1741-31.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine bessede | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
-| 1741-02-26 | [C1741-42.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine bessede | Ehemann | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
-| 1741-05-25 | [C1741-86.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine bessede | Bräutigam | maçon (Maurer) | sicher | Name und Beruf; seit Februar 1741 Witwer |
+| 1741-02-15 | [C1741-31.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine bessede | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-26 | [C1741-42.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine bessede | Ehemann | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-25 | [C1741-86.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine bessede | Bräutigam | maçon (Maurer) | sicher | Name und Beruf; seit Februar 1741 Witwer |
 
 **Marie Grimal, verh. Bessede** (`marie-grimal`) – † 25. Februar 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-03 | [C1738-42.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie grimal | Mutter |  | sicher |  |
-| 1741-02-15 | [C1741-31.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie grimal | Mutter |  | sicher | Name und Ehemann |
-| 1741-02-26 | [C1741-42.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie grimal | verstorben |  | sicher | Name und Ehemann |
+| 1741-02-15 | [C1741-31.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie grimal | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-26 | [C1741-42.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie grimal | verstorben |  | sicher | Name und Ehemann |
 
 **Jean Grieumard (Kind)** (`jean-grieumard-kind`) – getauft am 8. März 1738, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-08 | [C1738-43.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean grieumard | Kind |  | sicher |  |
-| 1741-09-22 | [C1741-150.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean grieumard | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-22 | [C1741-150.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean grieumard | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Suzanne Miquel, verh. Grieumard** (`suzanne-miquel`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-09 | [C1738-45.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | susanne miquel | Mutter |  | sicher |  |
-| 1741-01-22 | [C1741-9.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | susanne miquel | Mutter |  | sicher | Name und Ehemann |
+| 1741-01-22 | [C1741-9.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | susanne miquel | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Crabié, Zimmermann** (`pierre-crabie`) – 1738–1741 in Caussade, verheiratet mit Marie Matet
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-09 | [C1738-46.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre crabié | Vater | charpentier (Zimmermann) | sicher |  |
-| 1741-08-24 | [C1741-127.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre crabié | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-07 | [C1741-137.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre crabié | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-24 | [C1741-127.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre crabié | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-07 | [C1741-137.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre crabié | Vater | charpentier (Zimmermann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Matet, verh. Crabié** (`marie-matet`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-09 | [C1738-46.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie mateth | Mutter |  | sicher |  |
-| 1741-08-24 | [C1741-127.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie matet | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-07 | [C1741-137.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie matet | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-24 | [C1741-127.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie matet | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-07 | [C1741-137.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie matet | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Crabié (Kind)** (`jean-crabie-kind`) – getauft am 9. März 1738, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-03-09 | [C1738-46.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean crabié | Kind |  | sicher |  |
-| 1741-09-07 | [C1741-137.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean crabié | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-07 | [C1741-137.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean crabié | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Desquines, Tagelöhner** (`jean-desquines`) – 1738–1741 in Caussade, verheiratet mit Marie Fau
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-04-08 | [C1738-58.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean desquines | Vater | brassier (Tagelöhner) | sicher |  |
-| 1741-08-12 | [C1741-118.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean desquines | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
-| 1741-08-15 | [C1741-120.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean desquines | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-12 | [C1741-118.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean desquines | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-15 | [C1741-120.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean desquines | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-11-21 | [C1741-189.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean desquines | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Fau, verh. Desquines** (`marie-fau`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-04-08 | [C1738-58.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | marie fau | Mutter |  | sicher |  |
-| 1741-08-12 | [C1741-118.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie fau | Mutter |  | sicher | Name und Ehemann |
-| 1741-08-15 | [C1741-120.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie fau | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-12 | [C1741-118.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie fau | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-15 | [C1741-120.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie fau | Mutter |  | sicher | Name und Ehemann |
+| 1741-11-21 | [C1741-189.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie fau | Mutter |  | sicher | Name und Ehemann |
 
 **Marie Desquines (Kind)** (`marie-desquines-kind`) – getauft am 8. April 1738, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-04-08 | [C1738-58.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Marie desquines | Kind |  | sicher |  |
-| 1741-08-15 | [C1741-120.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie desquines | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-15 | [C1741-120.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie desquines | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Pierre Prevot, Bauer mit eigenem Gespann** (`pierre-prevot`) – 1738–1741 in Caussade, verheiratet mit Françoise Masuc
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-04-13 | [C1738-61.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | pierre prevot | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-02-24 | [C1741-39.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre prevôt | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-24 | [C1741-39.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre prevôt | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Françoise Masuc, verh. Prevot** (`francoise-masuc`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-04-13 | [C1738-61.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françoise masuc | Mutter |  | sicher |  |
-| 1741-02-24 | [C1741-39.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise masuc | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-24 | [C1741-39.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise masuc | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Soulinhac (Kind)** (`pierre-soulinhac-kind`) – getauft am 6. Januar 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-01-06 | [C1740-2.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre soulinhac | Kind |  | sicher |  |
-| 1741-09-24 | [C1741-152.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre soulinhac | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-24 | [C1741-152.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre soulinhac | verstorben |  | sicher | Name, Eltern und Alter |
 
 **François Delpech, Bauer mit eigenem Gespann** (`francois-delpech`) – 1738–1741 in Caussade, verheiratet mit Antoinette Veyrès
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-06-15 | [C1738-96.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françois delpech | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-05-23 | [C1741-81.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois delpech | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-23 | [C1741-81.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois delpech | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Veyrès, verh. Delpech** (`antoinette-veyres`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-06-15 | [C1738-96.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinette veyrés | Mutter |  | sicher |  |
-| 1741-05-23 | [C1741-81.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette veyrés | Mutter |  | sicher | Name und Ehemann |
+| 1741-05-23 | [C1741-81.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette veyrés | Mutter |  | sicher | Name und Ehemann |
 
 **Elisabeth Cavalié (Kind)** (`elisabeth-cavalie-kind`) – getauft am 7. November 1740, † 1740
 
@@ -5866,56 +6110,58 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-04-03 | [C1740-54.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre Moles | Kind |  | sicher |  |
-| 1741-08-23 | [C1741-125.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Moles | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-23 | [C1741-125.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Moles | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Teulières, Kerzenmacher** (`jean-teulieres`) – 1738–1741 in Caussade, verheiratet mit Françoise Limonnés
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-07-01 | [C1738-113.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean Teulieres | Vater | faiseur de chandelles (Kerzenmacher) | sicher |  |
-| 1741-04-26 | [C1741-67.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean isaac teulieres | Vater | chandelier (Kerzenmacher) | sicher | Name und Ehefrau |
+| 1741-04-26 | [C1741-67.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean isaac teulieres | Vater | chandelier (Kerzenmacher) | sicher | Name und Ehefrau |
 
 **Françoise Limonnés, verh. Teulières** (`francoise-limonnes`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-07-01 | [C1738-113.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | françoise Limonnés | Mutter |  | sicher |  |
-| 1741-04-26 | [C1741-67.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise Limon | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-26 | [C1741-67.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise Limon | Mutter |  | sicher | Name und Ehemann |
 
 **Antoinette Vialard, verh. Marciel** (`antoinette-vialard`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-07-10 | [C1738-122.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | toinete vialard | Mutter |  | sicher |  |
-| 1741-05-02 | [C1741-72.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette vialard | Mutter |  | sicher | Name und Ehemann |
+| 1741-05-02 | [C1741-72.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette vialard | Mutter |  | sicher | Name und Ehemann |
 
 **Rose Lacassaigne (Kind)** (`rose-lacassaigne-kind`) – getauft am 28. Juli 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-07-28 | [C1740-114.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Rose Lacassaigne | Kind |  | sicher |  |
-| 1741-09-07 | [C1741-138.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Rose Lacassaigne | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-07 | [C1741-138.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Rose Lacassaigne | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Marie-Jeanne Vidalet (Kind)** (`marie-jeanne-vidalet-kind`) – getauft am 9. Februar 1741, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-09 | [C1741-17.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie jeanne vidalet | Kind |  | sicher |  |
-| 1741-09-08 | [C1741-139.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie jeanne vidalet | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-02-09 | [C1741-17.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie jeanne vidalet | Kind |  | sicher |  |
+| 1741-09-08 | [C1741-139.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie jeanne vidalet | verstorben |  | sicher | Name, Eltern und Alter |
 
-**Hugues Bouys, Weber** (`hugues-bouys`) – 1738–1740 in Caussade, verheiratet mit Marguerite Rau
+**Hugues Bouys, Weber** (`hugues-bouys`) – 1738–1741 in Caussade, verheiratet mit Marguerite Rau
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-09-03 | [C1738-152.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | d'hugues bouys | Vater | tisserand (Weber) | sicher |  |
 | 1740-12-24 | [C1740-178.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | hugues bouys | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-05 | [C1741-162.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | hugues bouys | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
-**Marguerite Rau, verh. Bouys** (`marguerite-rau`) – 1738–1740 in Caussade
+**Marguerite Rau, verh. Bouys** (`marguerite-rau`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-09-03 | [C1738-152.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | margueritte rau | Mutter |  | sicher |  |
 | 1740-12-24 | [C1740-178.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Margueritte rau | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-05 | [C1741-162.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte rau | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Bosq, Zimmermann** (`jean-bosq`) – 1738–1740 in Caussade, verheiratet mit Jeanne Cassaignes
 
@@ -5945,63 +6191,63 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-09-14 | [C1738b-3.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | jean dumas | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-03-21 | [C1741-54.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean dumas | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-21 | [C1741-54.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean dumas | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Jacot, verh. Dumas** (`marie-jacot`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-09-14 | [C1738b-3.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | marie yacot | Mutter |  | sicher |  |
-| 1741-03-21 | [C1741-54.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie jaquot | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-21 | [C1741-54.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie jaquot | Mutter |  | sicher | Name und Ehemann |
 
 **Guillaume Prunes, Müller** (`guillaume-prunes`) – 1738–1741 in Caussade, verheiratet mit Marie Bernadou
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-11-30 | [C1738b-37.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | guillaume prunes | Vater | meunier (Müller) | sicher |  |
-| 1741-04-16 | [C1741-60.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume prunes | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-16 | [C1741-60.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume prunes | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Bernadou, verh. Prunes** (`marie-bernadou`) – 1738–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1738-11-30 | [C1738b-37.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | marie bernadou | Mutter |  | sicher |  |
-| 1741-04-16 | [C1741-60.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie bernadou | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-16 | [C1741-60.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie bernadou | Mutter |  | sicher | Name und Ehemann |
 
 **Arnaud Lacoste, Bauer mit eigenem Gespann** (`arnaud-lacoste`) – 1739–1741 in Caussade, verheiratet mit Suzanne Laporte
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-01-20 | [C1739-11.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Arnaud Lacoste | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-03-11 | [C1741-49.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Arnaud Lacoste | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
+| 1741-03-11 | [C1741-49.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Arnaud Lacoste | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
 
 **Suzanne Laporte, verh. Lacoste** (`suzanne-laporte`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-01-20 | [C1739-11.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | susanne Laporte | Mutter |  | sicher |  |
-| 1741-03-11 | [C1741-49.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | susanne — Laporte | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-11 | [C1741-49.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | susanne — Laporte | Mutter |  | sicher | Name und Ehemann |
 
 **Denis Rebellet (Kind)** (`denis-rebellet-kind`) – getauft am 1. Juni 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-06-01 | [C1740-87.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Denis Rebellet | Kind |  | sicher |  |
-| 1741-09-10 | [C1741-141.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | denis rebellet | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-09-10 | [C1741-141.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | denis rebellet | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Antoine Lafargue, Hutmacher** (`antoine-lafargue`) – 1739–1741 in Caussade, verheiratet mit Marthe Boyé
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-06-10 | [C1739-80.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine Lafargue | Bräutigam | chapelier (Hutmacher) | sicher |  |
-| 1741-03-31 | [C1741-56.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine Lafargue | Vater | chapelier (Hutmacher) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-31 | [C1741-56.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine Lafargue | Vater | chapelier (Hutmacher) | sicher | Name, Beruf und Ehefrau |
 
 **Marthe Boyé, verh. Lafargue** (`marthe-boye`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-06-10 | [C1739-80.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marthe boyé | Braut |  | sicher |  |
-| 1741-03-31 | [C1741-56.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marthe boyé | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-31 | [C1741-56.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marthe boyé | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Guibert, Bauer mit eigenem Gespann** (`pierre-guibert`) – 1739–1740 in Caussade, verheiratet mit Jeanne Gleye
 
@@ -6022,290 +6268,293 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-11-15 | [C1739-175.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine Miquel | Vater | brassier (Tagelöhner) | sicher |  |
-| 1741-09-13 | [C1741-144.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'antoine miquel | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-13 | [C1741-144.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'antoine miquel | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Catherine Tousseri, verh. Miquel** (`catherine-tousseri`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-11-15 | [C1739-175.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine tousseri | Mutter |  | sicher |  |
-| 1741-09-13 | [C1741-144.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | catherine tousseri | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-13 | [C1741-144.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine tousseri | Mutter |  | sicher | Name und Ehemann |
 
 **Antoine Bedé, Müller** (`antoine-bede-2`) – 1739–1741 in Caussade, verheiratet mit Anne Mercadié
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-11-30 | [C1739-183.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | d'Antoine bedé | Vater | meunier (Müller) | sicher |  |
-| 1741-08-18 | [C1741-122.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-18 | [C1741-122.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
 
 **Anne Mercadié, verh. Bedé** (`anne-mercadie`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-11-30 | [C1739-183.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Anne Mercadié | Mutter |  | sicher |  |
-| 1741-08-18 | [C1741-122.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Anne Mercadié | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-18 | [C1741-122.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Anne Mercadié | Mutter |  | sicher | Name und Ehemann |
 
 **Thomas Pau, Tagelöhner** (`thomas-pau`) – 1740–1741 in Caussade, verheiratet mit Marie Roques
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-03-24 | [C1740-43.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | thomas pau | Vater | brassier (Tagelöhner) | sicher |  |
-| 1741-01-15 | [C1741-5.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | thomas pau | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-01-15 | [C1741-5.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | thomas pau | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-10-03 | [C1741-161.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | thomas pau | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Roques, verh. Pau** (`marie-roques`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-03-24 | [C1740-43.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | marie roques | Mutter |  | sicher |  |
-| 1741-01-15 | [C1741-5.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie rocques | Mutter |  | sicher | Name und Ehemann |
+| 1741-01-15 | [C1741-5.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie rocques | Mutter |  | sicher | Name und Ehemann |
+| 1741-10-03 | [C1741-161.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie rocques | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Bouyssi, Bauer mit eigenem Gespann** (`pierre-bouyssi`) – 1740–1741 in Caussade, verheiratet mit Marguerite Léris
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-04-28 | [C1740-69.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre bouyssi | Bräutigam | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-04-30 | [C1741-70.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre boyssi | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-30 | [C1741-70.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre boyssi | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Marguerite Léris, verh. Bouyssi** (`marguerite-leris`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-04-28 | [C1740-69.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Margueritte Leris | Braut |  | sicher |  |
-| 1741-04-30 | [C1741-70.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | margueritte Leris | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-30 | [C1741-70.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte Leris | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Crays, Weber** (`jean-crays`) – 1740–1741 in Caussade, verheiratet mit Antoinette Vinel
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-05-03 | [C1740-72.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean cray | Bräutigam | tisserand (Weber) | sicher |  |
-| 1741-03-15 | [C1741-51.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean cray | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-03-15 | [C1741-51.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean cray | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Antoinette Vinel, verh. Crays** (`antoinette-vinel`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-05-03 | [C1740-72.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | toinette vinel | Braut |  | sicher |  |
-| 1741-03-15 | [C1741-51.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | toinette vinel | Mutter |  | sicher | Name und Ehemann |
+| 1741-03-15 | [C1741-51.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette vinel | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Hommé, Bauer mit eigenem Gespann** (`jean-homme`) – 1740–1741 in Caussade, verheiratet mit Elisabeth Prevot
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-05-27 | [C1740-83.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean hommé | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-05-22 | [C1741-80.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean homme | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-05-22 | [C1741-80.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean homme | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Elisabeth Prevot, verh. Hommé** (`elisabeth-prevot`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-05-27 | [C1740-83.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'elizabeth prevot | Mutter |  | sicher |  |
-| 1741-05-22 | [C1741-80.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Elizabeth prevôt | Mutter |  | sicher | Name und Ehemann |
+| 1741-05-22 | [C1741-80.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Elizabeth prevôt | Mutter |  | sicher | Name und Ehemann |
 
 **Antoine Béranger, Nadler** (`antoine-beranger`) – 1740–1741 in Caussade, verheiratet mit Marthe Gerlié
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-09-28 | [C1740-133.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Antoine beranger | Bräutigam | épinglier (Nadler) | sicher |  |
-| 1741-07-30 | [C1741-106.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Antoine beranger | Vater | épinglier (Nadler) | sicher | Name, Beruf und Ehefrau |
+| 1741-07-30 | [C1741-106.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine beranger | Vater | épinglier (Nadler) | sicher | Name, Beruf und Ehefrau |
 
 **Jean Bée, Weber** (`jean-bee`) – 1740–1741 in Caussade, verheiratet mit Anne Rucapel
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-10-11 | [C1740-136.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Bée | Vater | tisserand (Weber) | sicher |  |
-| 1741-07-21 | [C1741-103.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean bée | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
-| 1741-07-30 | [C1741-105.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean bée | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-07-21 | [C1741-103.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean bée | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-07-30 | [C1741-105.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean bée | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Anne Rucapel, verh. Bée** (`anne-rucapel`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-10-11 | [C1740-136.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'anne Rucapel | Mutter |  | sicher |  |
-| 1741-07-21 | [C1741-103.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'anne rucapel | Mutter |  | sicher | Name und Ehemann |
-| 1741-07-30 | [C1741-105.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | d'Anne rucapel | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-21 | [C1741-103.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'anne rucapel | Mutter |  | sicher | Name und Ehemann |
+| 1741-07-30 | [C1741-105.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Anne rucapel | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Bée (Kind)** (`pierre-bee-kind`) – getauft am 11. Oktober 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-10-11 | [C1740-136.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre, et antoine frères jumaux | Kind |  | sicher |  |
-| 1741-07-21 | [C1741-103.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre bée | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-07-21 | [C1741-103.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bée | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Alard, Maurer** (`jean-alard`) – 1740–1741 in Caussade, verheiratet mit Marianne Belaygue
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-12 | [C1740-174.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Jean Alard | Vater | maçon (Maurer) | sicher |  |
-| 1741-02-06 | [C1741-14.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean Alard | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-06 | [C1741-14.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean Alard | Vater | maçon (Maurer) | sicher | Name, Beruf und Ehefrau |
 
 **Marianne Belaygue, verh. Alard** (`marianne-belaygue`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-12 | [C1740-174.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marianne belaigue | Mutter |  | sicher |  |
-| 1741-02-06 | [C1741-14.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marianne belaygue | Mutter |  | sicher | Name und Ehemann |
+| 1741-02-06 | [C1741-14.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marianne belaygue | Mutter |  | sicher | Name und Ehemann |
 
 **Jean Alard (Kind)** (`jean-alard-kind`) – getauft am 12. Dezember 1740, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-12 | [C1740-174.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Jean Alard | Kind |  | sicher |  |
-| 1741-02-06 | [C1741-14.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean Alard | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-02-06 | [C1741-14.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean Alard | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Pierre Delbreil, Küfer** (`pierre-delbreil`) – 1740–1741 in Caussade, verheiratet mit Thérèse Prévôt
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-27 | [C1740-180.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre delreuil | Ehemann | tonnelier (Küfer) | sicher |  |
-| 1741-02-14 | [C1741-22.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre delbreil | Vater des Bräutigams | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-14 | [C1741-22.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre delbreil | Vater des Bräutigams | tonnelier (Küfer) | sicher | Name, Beruf und Ehefrau |
 
 **Thérèse Prévôt, verh. Delbreil** (`therese-prevot`) – † 26. Dezember 1740 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-27 | [C1740-180.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | therese prevot | verstorben |  | sicher |  |
-| 1741-02-14 | [C1741-22.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | therese prevot | Mutter des Bräutigams |  | sicher | Name und Ehemann |
+| 1741-02-14 | [C1741-22.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | therese prevot | Mutter des Bräutigams |  | sicher | Name und Ehemann |
 
 **Jean Fournié, Weber** (`jean-fournie`) – 1741 in Caussade, verheiratet mit Marie Miquel
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-14 | [C1741-23.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean fournié | Vater des Bräutigams | tisserand (Weber) | sicher |  |
-| 1741-07-04 | [C1741-99.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean fournié | Vater der Braut | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-14 | [C1741-23.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean fournié | Vater des Bräutigams | tisserand (Weber) | sicher |  |
+| 1741-07-04 | [C1741-99.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean fournié | Vater der Braut | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Miquel, verh. Fournié** (`marie-miquel`) – 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-14 | [C1741-23.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie miquel | Mutter des Bräutigams |  | sicher |  |
-| 1741-07-04 | [C1741-99.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie Miquel | Mutter der Braut |  | sicher | Name und Ehemann |
+| 1741-02-14 | [C1741-23.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie miquel | Mutter des Bräutigams |  | sicher |  |
+| 1741-07-04 | [C1741-99.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie Miquel | Mutter der Braut |  | sicher | Name und Ehemann |
 
 **Jean Ambayrac, Arbeiter** (`jean-ambayrac`) – 1741 in Caussade, verheiratet mit Françoise Marnières
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-14 | [C1741-29.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean ambayrac | Vater des Bräutigams | travailleur (Arbeiter) | sicher |  |
-| 1741-05-16 | [C1741-77.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Ambayrac | Ehemann |  | sicher | Name und Ehefrau |
+| 1741-02-14 | [C1741-29.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean ambayrac | Vater des Bräutigams | travailleur (Arbeiter) | sicher |  |
+| 1741-05-16 | [C1741-77.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Ambayrac | Ehemann |  | sicher | Name und Ehefrau |
 
 **Françoise Marnières, verh. Ambayrac** (`francoise-marnieres`) – † 15. Mai 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-14 | [C1741-29.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise marnieres | Mutter des Bräutigams |  | sicher |  |
-| 1741-05-16 | [C1741-77.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françoise marnieres | verstorben |  | sicher | Name und Ehemann |
+| 1741-02-14 | [C1741-29.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise marnieres | Mutter des Bräutigams |  | sicher |  |
+| 1741-05-16 | [C1741-77.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise marnieres | verstorben |  | sicher | Name und Ehemann |
 
 **Jean Vidau, Tagelöhner** (`jean-vidau`) – 1741 in Caussade, verheiratet mit Marie Seysset
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-22 | [C1741-38.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean vidau | Vater | brassier (Tagelöhner) | sicher |  |
-| 1741-09-24 | [C1741-153.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean vidau | Ehemann | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+| 1741-02-22 | [C1741-38.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean vidau | Vater | brassier (Tagelöhner) | sicher |  |
+| 1741-09-24 | [C1741-153.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean vidau | Ehemann | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Seysset, verh. Vidau** (`marie-seysset`) – † 24. September 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-02-22 | [C1741-38.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie seysset cabusse | Mutter |  | sicher |  |
-| 1741-09-24 | [C1741-153.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie seysset | verstorben |  | sicher | Name und Ehemann |
+| 1741-02-22 | [C1741-38.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie seysset cabusse | Mutter |  | sicher |  |
+| 1741-09-24 | [C1741-153.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie seysset | verstorben |  | sicher | Name und Ehemann |
 
 **Gabriel Palot, Tagelöhner** (`gabriel-palot`) – 1741 in Caussade, verheiratet mit Jeanne Bedé
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-03-19 | [C1741-53.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | gabriel palot | Ehemann | brassier (Tagelöhner) | sicher |  |
-| 1741-05-25 | [C1741-83.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | gabriel palot | Vater des Bräutigams |  | sicher | Name und Ehefrau |
+| 1741-03-19 | [C1741-53.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | gabriel palot | Ehemann | brassier (Tagelöhner) | sicher |  |
+| 1741-05-25 | [C1741-83.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | gabriel palot | Vater des Bräutigams |  | sicher | Name und Ehefrau |
 
 **Jeanne Bedé, verh. Palot** (`jeanne-bede-3`) – † 18. März 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-03-19 | [C1741-53.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jeanne bedé | verstorben |  | sicher |  |
-| 1741-05-25 | [C1741-83.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne bedé | Mutter des Bräutigams |  | sicher | Name und Ehemann |
+| 1741-03-19 | [C1741-53.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jeanne bedé | verstorben |  | sicher |  |
+| 1741-05-25 | [C1741-83.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne bedé | Mutter des Bräutigams |  | sicher | Name und Ehemann |
 
 **Pierre Magnié, Arbeiter** (`pierre-magnie`) – 1741 in Caussade, verheiratet mit Jeanne Cantarel
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-15 | [C1741-59.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre Magnié | Vater | travailleur (Arbeiter) | sicher |  |
-| 1741-04-29 | [C1741-68.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre magnié | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-15 | [C1741-59.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Magnié | Vater | travailleur (Arbeiter) | sicher |  |
+| 1741-04-29 | [C1741-68.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre magnié | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Cantarel, verh. Magnié** (`jeanne-cantarel`) – 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-15 | [C1741-59.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cantarel | Mutter |  | sicher |  |
-| 1741-04-29 | [C1741-68.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cantarel | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-15 | [C1741-59.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cantarel | Mutter |  | sicher |  |
+| 1741-04-29 | [C1741-68.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cantarel | Mutter |  | sicher | Name und Ehemann |
 
 **Jean-Pierre Magnié (Kind)** (`jean-pierre-magnie-kind`) – getauft am 15. April 1741, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-15 | [C1741-59.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean pierre Magnié | Kind |  | sicher |  |
-| 1741-04-29 | [C1741-68.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean pierre magnié | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-04-15 | [C1741-59.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre Magnié | Kind |  | sicher |  |
+| 1741-04-29 | [C1741-68.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre magnié | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Jean Loche, Steinmetz** (`jean-loche`) – 1741 in Caussade, verheiratet mit Marie Baudon
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-17 | [C1741-61.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Loche | Ehemann | tailleur de pierre (Steinmetz) | sicher |  |
-| 1741-07-04 | [C1741-99.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean Loche | Vater des Bräutigams | tailleur de pierre (Steinmetz) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-17 | [C1741-61.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Loche | Ehemann | tailleur de pierre (Steinmetz) | sicher |  |
+| 1741-07-04 | [C1741-99.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Loche | Vater des Bräutigams | tailleur de pierre (Steinmetz) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Baudon, verh. Loche** (`marie-baudon`) – † 16. April 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-17 | [C1741-61.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Marie baudon | verstorben |  | sicher |  |
-| 1741-07-04 | [C1741-99.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie baudon | Mutter des Bräutigams |  | sicher | Name und Ehemann |
+| 1741-04-17 | [C1741-61.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie baudon | verstorben |  | sicher |  |
+| 1741-07-04 | [C1741-99.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie baudon | Mutter des Bräutigams |  | sicher | Name und Ehemann |
 
 **François Sicard, Kaufmann** (`francois-sicard`) – 1741 in Caussade, verheiratet mit Marie Barthoumieu
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-19 | [C1741-63.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois sicard | Bräutigam | marchand (Kaufmann) | sicher |  |
-| 1741-04-20 | [C1741-65.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | françois sicard | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
+| 1741-04-19 | [C1741-63.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois sicard | Bräutigam | marchand (Kaufmann) | sicher |  |
+| 1741-04-20 | [C1741-65.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françois sicard | Vater | marchand (Kaufmann) | sicher | Name, Beruf und Ehefrau |
 
 **Marie Barthoumieu, verh. Sicard** (`marie-barthoumieu`) – 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-04-19 | [C1741-63.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie barthoumieu | Braut |  | sicher |  |
-| 1741-04-20 | [C1741-65.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie barthoumieu | Mutter |  | sicher | Name und Ehemann |
+| 1741-04-19 | [C1741-63.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie barthoumieu | Braut |  | sicher |  |
+| 1741-04-20 | [C1741-65.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie barthoumieu | Mutter |  | sicher | Name und Ehemann |
 
 **Pierre Vidalet, Bauer mit eigenem Gespann** (`pierre-vidalet`) – 1741 in Caussade, verheiratet mit Jeanne Marnières
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-09 | [C1741-113.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
-| 1741-08-31 | [C1741-131.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
+| 1741-08-09 | [C1741-113.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher |  |
+| 1741-08-31 | [C1741-131.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre vidalet | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Marnières, verh. Vidalet** (`jeanne-marnieres-2`) – 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-09 | [C1741-113.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne marnieres | Mutter |  | sicher |  |
-| 1741-08-31 | [C1741-131.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne marnieres | Mutter |  | sicher | Name und Ehemann |
+| 1741-08-09 | [C1741-113.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne marnieres | Mutter |  | sicher |  |
+| 1741-08-31 | [C1741-131.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne marnieres | Mutter |  | sicher | Name und Ehemann |
 
 **Jean-Pierre Vidalet (Kind)** (`jean-pierre-vidalet-kind-2`) – getauft am 9. August 1741, † 1741
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-09 | [C1741-113.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean pierre vidalet | Kind |  | sicher |  |
-| 1741-08-31 | [C1741-131.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Jean pierre vidalet | verstorben |  | sicher | Name, Eltern und Alter |
+| 1741-08-09 | [C1741-113.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre vidalet | Kind |  | sicher |  |
+| 1741-08-31 | [C1741-131.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pierre vidalet | verstorben |  | sicher | Name, Eltern und Alter |
 
 **Marie Rey, verh. Palot** (`marie-rey-palot`) – heiratet am 25. Mai 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-05-25 | [C1741-83.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | marie rey | Braut |  | sicher |  |
+| 1741-05-25 | [C1741-83.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie rey | Braut |  | sicher |  |
 
 *Tochter eines Webers Jean Rey. Heißt nur zufällig wie Etiennes Mutter.*
 
-**Jean Hermène, Schuhmacher** (`jean-hermene-schuhmacher`) – 1737–1741 in Caussade
+**Jean Hermène, Schuhmacher** (`jean-hermene-schuhmacher`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-03-22 | [C1737a-46.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jean hermein garçon cordonier | Pate | garçon cordonnier (Schuhmachergeselle) | wahrscheinlich | Name und Beruf; 1737 noch Schuhmachergeselle |
-| 1741-02-14 | [C1741-28.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean hermene | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
+| 1741-02-14 | [C1741-28.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean hermene | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
+| 1742-01-14 | [C1742-6.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean hermene | Vater | cordonnier (Schuhmacher) | sicher | Name, Beruf und Mutter |
 
 *Schon 1737, noch als Geselle, Pate beim Sohn der Demoiselle Segui.*
 
@@ -6315,7 +6564,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1737-12-21 | [C1737b-59.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | Elizabeth courtés | Patin |  | wahrscheinlich | Name, schreibunkundig |
 | 1739-08-09 | [C1739-125.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Elizabeth courtés | Patin |  | wahrscheinlich | Name; das Kind trägt den Familiennamen ihrer Mutter, schreibunkundig |
-| 1741-05-25 | [C1741-84.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Elizabeth courtés | Braut |  | sicher |  |
+| 1741-05-25 | [C1741-84.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Elizabeth courtés | Braut |  | sicher |  |
 
 *Zweite Frau des Schuhmachers Raymond Fournié. Wegen einer Patenschaft brauchte das Paar die Erlaubnis des Bischofs.*
 
@@ -6324,14 +6573,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-05-03 | [C1740-72.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre courtés | Zeuge/Zeugin | tisserand (Weber) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-05-25 | [C1741-84.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre courtés | Vater der Braut | tisserand (Weber) | sicher |  |
-| 1741-05-25 | [C1741-83.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre courtés | Zeuge/Zeugin | tisserand (Weber) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-05-25 | [C1741-84.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre courtés | Vater der Braut | tisserand (Weber) | sicher |  |
+| 1741-05-25 | [C1741-83.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre courtés | Zeuge/Zeugin | tisserand (Weber) | wahrscheinlich | Name und Beruf, schreibunkundig |
 
 **Paul Fournié, Schuhmacher** (`paul-fournie-schuhmacher`) – * um 1661, † 14. August 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-15 | [C1741-119.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | paul fournié | verstorben | cordonnier (Schuhmacher) | sicher |  |
+| 1741-08-15 | [C1741-119.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | paul fournié | verstorben | cordonnier (Schuhmacher) | sicher |  |
 
 *Starb „in der Gemeinschaft der Kirche“.*
 
@@ -6348,14 +6597,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-11-30 | [C1740-170.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre vigourdan | Pate |  | wahrscheinlich | Name und Unterschrift |
-| 1741-06-13 | [C1741-90.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre vigourdan | Zeuge/Zeugin | boulanger (Bäcker) | sicher |  |
+| 1741-06-13 | [C1741-90.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre vigourdan | Zeuge/Zeugin | boulanger (Bäcker) | sicher |  |
 
 **Michel Lavergne, Hutmacher** (`michel-lavergne`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-12-27 | [C1740-180.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | michel Lavergne | Zeuge/Zeugin | chapelier (Hutmacher) | sicher | Name und Beruf; Schwager der Thérèse Prévôt |
-| 1741-02-16 | [C1741-33.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | michel Lavergnhe | Ehemann | chapelier (Hutmacher) | sicher |  |
+| 1741-02-16 | [C1741-33.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | michel Lavergnhe | Ehemann | chapelier (Hutmacher) | sicher |  |
 
 **Henri Lacan, Schmied** (`henri-lacan`) – 1738–1741 in Caussade
 
@@ -6364,23 +6613,24 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1738-01-28 | [C1738-14.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | henry Lacan | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name, Beruf und Unterschrift |
 | 1739-01-29 | [C1739-16.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | henry Lacan | Pate | forgeron (Schmied) | wahrscheinlich | Name, Beruf und Unterschrift |
 | 1739-11-24 | [C1739-179.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | henry Lacan | Pate | forgeron (Schmied) | sicher |  |
-| 1741-06-15 | [C1741-92.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | henry Lacan | Pate | forgeron (Schmied) | sicher | Name und Beruf; Großvater des Kindes |
+| 1741-06-15 | [C1741-92.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | henry Lacan | Pate | forgeron (Schmied) | sicher | Name und Beruf; Großvater des Kindes |
 
 **Jean Boyé, Hutmacher** (`jean-boye-hutmacher`) – 1739–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1739-06-10 | [C1739-80.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean boyé | Vater der Braut | chapelier (Hutmacher) | sicher |  |
-| 1741-03-31 | [C1741-56.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean boyé | Pate | chapelier (Hutmacher) | sicher | Name und Beruf; Pate beim Kind der Tochter |
+| 1741-03-31 | [C1741-56.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean boyé | Pate | chapelier (Hutmacher) | sicher | Name und Beruf; Pate beim Kind der Tochter |
 
-**Guillaume Fournié, Weber** (`guillaume-fournie-weber`) – 1737–1741 in Caussade
+**Guillaume Fournié, Weber** (`guillaume-fournie-weber`) – 1737–1742 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1737-11-05 | [C1737b-38.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | guillaume fournié | Zeuge/Zeugin | tisserand (Weber) | wahrscheinlich | Name, Beruf und Unterschrift |
 | 1740-04-02 | [C1740-53.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | guillaume fournié | Pate | tisserand (Weber) | wahrscheinlich | Name, Beruf und Unterschrift |
-| 1741-02-14 | [C1741-23.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume fournié | Bräutigam | tisserand (Weber) | sicher |  |
-| 1741-07-04 | [C1741-99.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | guillaume fournié | Zeuge/Zeugin |  | sicher | Name und Unterschrift; Bruder der Braut |
+| 1741-02-14 | [C1741-23.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume fournié | Bräutigam | tisserand (Weber) | sicher |  |
+| 1741-07-04 | [C1741-99.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume fournié | Zeuge/Zeugin |  | sicher | Name und Unterschrift; Bruder der Braut |
+| 1742-02-13 | [C1742-15.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | guillaume fournié | Vater | tisserand (Weber) | sicher | Name, Beruf und Ehefrau |
 
 *Kann schreiben.*
 
@@ -6388,10 +6638,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-05-25 | [C1741-87.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | bernard cassan | Vater der Braut | brassier (Tagelöhner) | sicher |  |
-| 1741-05-25 | [C1741-84.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
-| 1741-05-25 | [C1741-85.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
-| 1741-05-25 | [C1741-86.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
+| 1741-05-25 | [C1741-87.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | bernard cassan | Vater der Braut | brassier (Tagelöhner) | sicher |  |
+| 1741-05-25 | [C1741-84.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
+| 1741-05-25 | [C1741-85.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
+| 1741-05-25 | [C1741-86.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | bernard cassan | Zeuge/Zeugin | brassier (Tagelöhner) | sicher | Name und Beruf; derselbe Tag |
 
 *Am 25. Mai 1741 Zeuge bei vier Trauungen, die letzte ist die seiner Tochter.*
 
@@ -6399,10 +6649,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-05-25 | [C1741-83.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher |  |
-| 1741-05-25 | [C1741-85.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
-| 1741-05-25 | [C1741-86.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
-| 1741-05-25 | [C1741-87.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
+| 1741-05-25 | [C1741-83.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher |  |
+| 1741-05-25 | [C1741-85.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
+| 1741-05-25 | [C1741-86.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
+| 1741-05-25 | [C1741-87.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bourgés | Zeuge/Zeugin |  | sicher | Name; derselbe Tag |
+| 1741-12-03 | [C1741-195.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre bourgés | Pate |  | wahrscheinlich | Name |
 
 *Zeuge bei vier der fünf Trauungen vom 25. Mai 1741.*
 
@@ -6413,8 +6664,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1737-11-24 | [C1737b-48.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1738-05-29 | [C1738-85.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | d'Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
 | 1739-01-25 | [C1739-15.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine sabatié | Pate | forgeron (Schmied) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-02-14 | [C1741-23.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied) | sicher |  |
-| 1741-02-14 | [C1741-29.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | antoine sabatié | Zeuge/Zeugin |  | wahrscheinlich | Name; derselbe Tag |
+| 1741-02-14 | [C1741-23.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine sabatié | Zeuge/Zeugin | forgeron (Schmied) | sicher |  |
+| 1741-02-14 | [C1741-29.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | antoine sabatié | Zeuge/Zeugin |  | wahrscheinlich | Name; derselbe Tag |
 
 **Joseph Cournut, Händler** (`joseph-cournut`) – 1738–1741 in Caussade
 
@@ -6422,14 +6673,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-01-05 | [C1738-3.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | joseph cournut | Pate | voiturier (Fuhrmann) | möglich | Name und Unterschrift |
 | 1738-06-03 | [C1738-88.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | joseph cournut | Vater der Braut | trafiquant (Händler) | sicher |  |
-| 1741-07-16 | [C1741-101.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | joseph cournut | Pate |  | sicher | Name und Unterschrift; Großvater des Kindes |
+| 1741-07-16 | [C1741-101.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | joseph cournut | Pate |  | sicher | Name und Unterschrift; Großvater des Kindes |
 
 **Jean Deilhes, Schlosser** (`jean-deilhes-schlosser`) – 1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-01-20 | [C1741-8.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean deilhes | Zeuge/Zeugin |  | sicher | Name; Schwiegervater der Verstorbenen |
-| 1741-08-12 | [C1741-116.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean delhes | Vater des Bräutigams | serrurier (Schlosser) | sicher |  |
+| 1741-01-20 | [C1741-8.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean deilhes | Zeuge/Zeugin |  | sicher | Name; Schwiegervater der Verstorbenen |
+| 1741-08-12 | [C1741-116.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean delhes | Vater des Bräutigams | serrurier (Schlosser) | sicher |  |
 
 **Jean-Pierre Benech, Schuhmacher** (`jean-pierre-benech-schuhmacher`) – 1738–1741 in Caussade
 
@@ -6437,16 +6688,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1738-02-16 | [C1738-29.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | jean pierre Benech | Bräutigam | cordonnier (Schuhmacher) | sicher |  |
 | 1739-10-14 | [C1739-155.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean pierre benech | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
-| 1741-06-27 | [C1741-96.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jean pierre benech | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-06-27 | [C1741-96.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean pierre benech | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
 
 **Jeanne Cayla** (`jeanne-cayla-patin`) – 1740–1741 in Caussade
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
 | 1740-11-01 | [C1740-150.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne cayla | Patin |  | möglich | Name, schreibunkundig |
-| 1741-02-09 | [C1741-17.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cayla | Patin |  | möglich | Name, schreibunkundig |
-| 1741-02-15 | [C1741-31.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cayla | Patin |  | sicher |  |
-| 1741-05-22 | [C1741-80.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne cayla | Patin |  | möglich | Name, schreibunkundig |
+| 1741-02-09 | [C1741-17.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cayla | Patin |  | möglich | Name, schreibunkundig |
+| 1741-02-15 | [C1741-31.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cayla | Patin |  | sicher |  |
+| 1741-05-22 | [C1741-80.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne cayla | Patin |  | möglich | Name, schreibunkundig |
 
 **Jeanne Mauruc** (`jeanne-mauruc`) – 1737–1741 in Caussade
 
@@ -6458,7 +6709,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1739-08-23 | [C1739-136.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne Mauruc | Patin |  | wahrscheinlich | seltener Name, schreibunkundig |
 | 1739-10-15 | [C1739-157.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne maurue | Vertreterin der Patin |  | wahrscheinlich | seltener Name, schreibunkundig |
 | 1740-11-30 | [C1740-170.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne maurue | Patin |  | wahrscheinlich | seltener Name, schreibunkundig |
-| 1741-06-14 | [C1741-91.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne mauruc | Patin |  | sicher |  |
+| 1741-06-14 | [C1741-91.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne mauruc | Patin |  | sicher |  |
 
 *Mehrmals Patin, kann nicht schreiben.*
 
@@ -6466,9 +6717,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 
 | Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
 |---|---|---|---|---|---|---|
-| 1741-08-23 | [C1741-126.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond delpehe | Zeuge/Zeugin |  | sicher | Name; dasselbe Dorf |
-| 1741-09-06 | [C1741-136.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond delpech | Zeuge/Zeugin |  | sicher |  |
-| 1741-09-07 | [C1741-137.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | raymond delpech | Zeuge/Zeugin |  | sicher | Name; dasselbe Dorf |
+| 1741-08-23 | [C1741-126.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond delpehe | Zeuge/Zeugin |  | sicher | Name; dasselbe Dorf |
+| 1741-09-06 | [C1741-136.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond delpech | Zeuge/Zeugin |  | sicher |  |
+| 1741-09-07 | [C1741-137.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond delpech | Zeuge/Zeugin |  | sicher | Name; dasselbe Dorf |
+| 1741-11-01 | [C1741-180.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | raymond delpech | Zeuge/Zeugin |  | wahrscheinlich | Name; zusammen mit Etienne Cabos Zeuge |
 
 **Jean Malessaigne** (`jean-malessaigne`) – 1740 in Caussade
 
@@ -6476,6 +6728,381 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 |---|---|---|---|---|---|---|
 | 1740-11-02 | [C1740-151.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Malessaigne | Pate |  | sicher |  |
 | 1740-11-02 | [C1740-152.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jean Malessaigne | Pate |  | sicher | Name und Unterschrift; derselbe Tag |
+
+**Marie-Anne Aillet (Kind)** (`marie-anne-aillet-kind`) – getauft am 10. April 1740, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1740-04-10 | [C1740-57.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Marie Anne Aillet | Kind |  | sicher |  |
+| 1741-10-03 | [C1741-160.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Marie Anne Aillet | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jacques Verliac, Tagelöhner** (`jacques-verliac`) – 1737–1742 in Caussade, verheiratet mit Marguerite Noyé
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1737-02-11 | [C1737a-29.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | jacques verliach brassier | Vater | brassier (Tagelöhner) | sicher |  |
+| 1739-11-29 | [C1739-182.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jacques verlihac | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
+| 1742-02-24 | [C1742-20.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jacques verliac | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
+
+**Marguerite Noyé, verh. Verliac** (`marguerite-noye`) – 1737–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1737-02-11 | [C1737a-29.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | marguerite noyé | Mutter |  | sicher |  |
+| 1739-11-29 | [C1739-182.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte noyé | Mutter |  | sicher | Name und Ehemann |
+| 1742-02-24 | [C1742-20.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Margueritte noyé | Mutter |  | sicher | Name und Ehemann |
+
+**Raymond Andrieu (Kind)** (`raymond-andrieu-kind`) – getauft am 2. Juli 1741, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-07-02 | [C1741-98.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Raymond Andrieu | Kind |  | sicher |  |
+| 1741-09-26 | [C1741-155.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Raymond Andrieu | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jean-Pierre Paris (Kind)** (`jean-pierre-paris-kind`) – getauft am 23. Juli 1739, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-23 | [C1739-108.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jean pierre paris | Kind |  | sicher |  |
+| 1741-11-02 | [C1741-182.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre paris | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Pierre Chaubin (Kind)** (`pierre-chaubin-kind`) – getauft am 16. März 1741, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-03-16 | [C1741-52.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre chaubin | Kind |  | sicher |  |
+| 1741-10-19 | [C1741-170.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre chaubin | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jean Pichon (Kind)** (`jean-pichon-kind`) – getauft am 28. Februar 1740, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1740-02-28 | [C1740-26.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | Jean pichon | Kind |  | sicher |  |
+| 1741-11-27 | [C1741-191.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean pichon | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jean Roques (Kind)** (`jean-roques-kind`) – getauft am 12. April 1739, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-04-12 | [C1739-49.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean roques | Kind |  | sicher |  |
+| 1741-09-30 | [C1741-158.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Jean roques | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Hugues Bouys (Kind)** (`hugues-bouys-kind`) – getauft am 24. Dezember 1740, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1740-12-24 | [C1740-178.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | hugues bouys | Kind |  | sicher |  |
+| 1741-10-05 | [C1741-162.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | hugues bouys | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jean Grieumard, Tischler** (`jean-grieumard-3`) – gestorben vor Dezember 1741, war verheiratet mit Jeanne Delpech
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-06-05 | [C1739-77.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Jean grieumard | Vater | menuisier (Tischler) | sicher |  |
+| 1741-12-02 | [C1741-194.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Vater der Braut | menuisier (Tischler) | sicher | Name, Beruf und Ehefrau |
+
+**Jeanne Delpech, verh. Grieumard** (`jeanne-delpech`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-06-05 | [C1739-77.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne delpech | Mutter |  | sicher |  |
+| 1741-12-02 | [C1741-194.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne delpech | Mutter der Braut |  | sicher | Name und Ehemann |
+
+**Jacques Denayrou, Sergeweber** (`jacques-denayrou`) – 1739–1741 in Caussade, verheiratet mit Marie Miquel
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-06-24 | [C1739-84.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jacques denayrou | Vater | sarger (Sergeweber) | sicher |  |
+| 1741-09-28 | [C1741-156.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jacques denayrou | Vater | sarger (Sergeweber) | sicher | Name, Beruf und Ehefrau |
+
+**Marie Miquel, verh. Denayrou** (`marie-miquel-2`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-06-24 | [C1739-84.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Marie miquel | Mutter |  | sicher |  |
+| 1741-09-28 | [C1741-156.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie miquel | Mutter |  | sicher | Name und Ehemann |
+
+**Catherine Denayrou (Kind)** (`catherine-denayrou-kind-2`) – getauft am 24. Juni 1739, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-06-24 | [C1739-84.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Catherine denayrou | Kind |  | sicher |  |
+| 1741-09-28 | [C1741-156.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Catherine denayrou | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Catherine Miquel, verh. Granes** (`catherine-miquel`) – 1739–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-15 | [C1739-99.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | catherine Miquel | Mutter |  | sicher |  |
+| 1742-02-15 | [C1742-18.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | catherine miquel | Mutter |  | sicher | Name und Ehemann |
+
+**André Richard, Tagelöhner** (`andre-richard`) – 1739–1741 in Caussade, verheiratet mit Marguerite Delpech
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-19 | [C1739-102.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | André richard | Bräutigam | brassier (Tagelöhner) | sicher |  |
+| 1741-11-01 | [C1741-179.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'André richard | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+
+**Marguerite Delpech, verh. Richard** (`marguerite-delpech`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-19 | [C1739-102.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | margueritte delpech | Braut |  | sicher |  |
+| 1741-11-01 | [C1741-179.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte delpech | Mutter |  | sicher | Name und Ehemann |
+
+**Guillaume Fites, Tagelöhner** (`guillaume-fites`) – 1739–1741 in Caussade, verheiratet mit Jeanne Ponset
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-21 | [C1739-104.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | guillaume fites | Vater | brassier (Tagelöhner) | sicher |  |
+| 1741-10-06 | [C1741-164.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume fites | Vater | brassier (Tagelöhner) | sicher | Name, Beruf und Ehefrau |
+
+**Jeanne Ponset, verh. Fites** (`jeanne-ponset`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-21 | [C1739-104.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | jeanne ponset | Mutter |  | sicher |  |
+| 1741-10-06 | [C1741-164.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne ponset | Mutter |  | sicher | Name und Ehemann |
+
+**Etienne Fites (Kind)** (`etienne-fites-kind`) – getauft am 21. Juli 1739, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-21 | [C1739-104.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Etiene fites | Kind |  | sicher |  |
+| 1741-10-06 | [C1741-164.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Etienne fites | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Antoine Pau, Tagelöhner** (`antoine-pau`) – 1739–1741 in Caussade, verheiratet mit Marguerite Desquines
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-21 | [C1739-105.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Antoine pau | Vater | brassier (Tagelöhner) | sicher |  |
+| 1741-12-27 | [C1741-202.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Antoine pau | Vater | travailleur (Arbeiter) | sicher | Name und Ehefrau |
+
+**Marguerite Desquines, verh. Pau** (`marguerite-desquines`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-07-21 | [C1739-105.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | Margueritte desquines | Mutter |  | sicher |  |
+| 1741-12-27 | [C1741-202.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Margueritte desquines | Mutter |  | sicher | Name und Ehemann |
+
+**Antoinette Verliach, verh. Bergines** (`antoinette-verliach`) – 1739–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-10-20 | [C1739-162.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | toinette verliach | Mutter |  | sicher |  |
+| 1741-12-29 | [C1741-204.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette — verliach | Mutter |  | sicher | Name und Ehemann |
+
+**Pierre Bergines (Kind)** (`pierre-bergines-kind`) – getauft am 20. Oktober 1739, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1739-10-20 | [C1739-162.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) | pierre bergines | Kind |  | sicher |  |
+| 1741-12-29 | [C1741-204.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre berginies | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Pierre Pau (Kind)** (`pierre-pau-kind`) – getauft am 15. Januar 1741, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-01-15 | [C1741-5.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre pau | Kind |  | sicher |  |
+| 1741-10-03 | [C1741-161.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre pau | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Guillaume Marnières, Arbeiter** (`guillaume-marnieres`) – 1741 in Caussade, verheiratet mit Anne Condi
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-02 | [C1741-11.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume marnieres | Vater | travailleur (Arbeiter) | sicher |  |
+| 1741-10-21 | [C1741-171.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | guillaume Marnieres | Vater | travailleur (Arbeiter) | sicher | Name, Beruf und Ehefrau |
+
+**Anne Condi, verh. Marnières** (`anne-condi`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-02 | [C1741-11.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Anne condi | Mutter |  | sicher |  |
+| 1741-10-21 | [C1741-171.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Anne condi | Mutter |  | sicher | Name und Ehemann |
+
+**Antoinette Marnières (Kind)** (`antoinette-marnieres-kind`) – getauft am 2. Februar 1741, † 1741
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-02 | [C1741-11.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette marnieres | Kind |  | sicher |  |
+| 1741-10-21 | [C1741-171.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette Marnieres | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Jean Bedé, Müller** (`jean-bede-2`) – 1741–1742 in Caussade, verheiratet mit Françoise Miquel
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-09 | [C1741-18.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean bedé | Bräutigam | meunier (Müller) | sicher |  |
+| 1742-03-04 | [C1742-24.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Jean bedé | Vater | meunier (Müller) | sicher | Name, Beruf und Ehefrau |
+
+**Françoise Miquel, verh. Bedé** (`francoise-miquel`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-09 | [C1741-18.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | françoise miquel | Braut |  | sicher |  |
+| 1742-03-04 | [C1742-24.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | françoise miquel | Mutter |  | sicher | Name und Ehemann |
+
+**Anne Cagnac, verh. Fournié** (`anne-cagnac`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-23.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne canhac | Braut |  | sicher |  |
+| 1742-02-13 | [C1742-15.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'Anne canhac | Mutter |  | sicher | Name und Ehemann |
+
+**Joseph Molès, Bauer mit eigenem Gespann** (`joseph-moles`) – 1741 in Caussade, verheiratet mit Jeanne Noualhe
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-26.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | joseph moles | Bräutigam |  | sicher |  |
+| 1741-11-12 | [C1741-187.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | joseph Moles | Vater | laboureur (Bauer mit eigenem Gespann) | sicher | Name und Ehefrau |
+
+**Jeanne Noualhe, verh. Molès** (`jeanne-noualhe`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-26.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne noualhe | Braut |  | sicher |  |
+| 1741-11-12 | [C1741-187.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne nouailhe | Mutter |  | sicher | Name und Ehemann |
+
+**Antoine Clémens, Bäcker** (`antoine-clemens`) – 1741–1742 in Caussade, verheiratet mit Marguerite Richard
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-27.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine clemens | Bräutigam | boulanger (Bäcker) | sicher |  |
+| 1742-02-01 | [C1742-11.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Antoine clemans | Vater | boulanger (Bäcker) | sicher | Name, Beruf und Ehefrau |
+
+**Marguerite Richard, verh. Clémens** (`marguerite-richard`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-27.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte richard | Braut |  | sicher |  |
+| 1742-02-01 | [C1742-11.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | margueritte richard | Mutter |  | sicher | Name und Ehemann |
+
+**Jean Ambayrac, Arbeiter** (`jean-ambayrac-2`) – 1741 in Caussade, verheiratet mit Anne Grieumard
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-29.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean ambayrac | Bräutigam | travailleur (Arbeiter) | sicher |  |
+| 1741-12-31 | [C1741-205.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean Ambayrat | Vater | brassier (Tagelöhner) | sicher | Name und Ehefrau |
+
+**Anne Grieumard, verh. Ambayrac** (`anne-grieumard`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-29.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne grieumard | Braut |  | sicher |  |
+| 1741-12-31 | [C1741-205.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'Anne grieumard | Mutter |  | sicher | Name und Ehemann |
+
+**Guillaume Courpet, Tagelöhner** (`guillaume-courpet`) – 1741–1742 in Caussade, verheiratet mit Marie Delpech
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-03-08 | [C1741-48.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Guillaume Courpét | Vater |  | sicher |  |
+| 1742-02-05 | [C1742-13.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | guillaume courpetis | Vater | brassier (Tagelöhner) | sicher | Name und Ehefrau |
+
+**Marie Delpech, verh. Courpet** (`marie-delpech-2`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-03-08 | [C1741-48.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie Delpech | Mutter |  | sicher |  |
+| 1742-02-05 | [C1742-13.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | marie delpech | Mutter |  | sicher | Name und Ehemann |
+
+**Jeanne Courpet (Kind)** (`jeanne-courpet-kind`) – getauft am 8. März 1741, † 1742
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-03-08 | [C1741-48.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne Courpét | Kind |  | sicher |  |
+| 1742-02-05 | [C1742-13.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Jeanne courpetis | verstorben |  | sicher | Name, Eltern und Alter |
+
+**Antoinette Massip, verh. Cabos** (`antoinette-massip-2`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-08-23 | [C1741-126.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette massip | Mutter |  | sicher |  |
+| 1741-12-08 | [C1741-197.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | toinette massip | Mutter |  | sicher | Name und Ehemann |
+
+**Jean Grieumard, Tischler, Trauzeuge** (`jean-grieumard-tischler-zeuge`) – 1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-12-02 | [C1741-193.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Zeuge/Zeugin | menuisier (Tischler) | sicher |  |
+| 1741-12-02 | [C1741-194.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean grieumard | Zeuge/Zeugin | menuisier (Tischler) | sicher | Name, Beruf und Unterschrift; derselbe Tag |
+
+*Unterschreibt „grieumard“.*
+
+**Catherine Estarios, verh. Hermène** (`catherine-estarios`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-28.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | catherine estarios | Braut |  | sicher |  |
+| 1742-01-14 | [C1742-6.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'Anne [?] Estarios | Mutter |  | wahrscheinlich | Ehemann, Vater und Schwiegermutter stimmen; der Vorname weicht ab |
+
+*Bei der Taufe ihrer Tochter heißt sie „Anne“ (unsichere Lesung).*
+
+**Jean Estarios, Sergeweber** (`jean-estarios-sergeweber`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-28.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jean estarios | Vater der Braut | sarger (Sergeweber) | sicher |  |
+| 1742-01-14 | [C1742-6.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jean Estarios | Pate |  | sicher | Name; Großvater des Kindes |
+
+**Marie Ouvrié, verh. Hermène** (`marie-ouvrie-hermene`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-28.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | marie ouvrié | Mutter des Bräutigams |  | sicher |  |
+| 1742-01-14 | [C1742-6.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | marie ouvrié d'hermene | Patin |  | sicher | Name; Großmutter des Kindes |
+
+**Jean Crantelle, Soldat** (`jean-crantelle-soldat`) – * um 1692, † 12. Januar 1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1742-01-13 | [C1742-5.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Jean Crantele | verstorben | soldat (Soldat) | sicher |  |
+
+*Korporal im Regiment Normandie, gebürtig aus Caussade. Ein Vetter gleichen Namens ist beim Begräbnis.*
+
+**Hugues Teulières, Schuhmacher** (`hugues-teulieres-schuhmacher`) – 1737–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1737-02-04 | [C1737a-22.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) | hugues teulieres cordonier | Pate | cordonnier (Schuhmacher) | sicher |  |
+| 1738-02-16 | [C1738-29.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1738-02-16 | [C1738-30.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | hugues Teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1740-06-05 | [C1740-89.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'hugues teulieres | Zeuge/Zeugin | garçon cordonnier (Schuhmachergeselle) | wahrscheinlich | Name und Beruf, schreibunkundig |
+| 1741-10-13 | [C1741-166.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | d'hugues teulieres | Zeuge/Zeugin | cordonnier (Schuhmacher) | wahrscheinlich | Name und Beruf, schreibunkundig |
+
+*Kann nicht schreiben. Eine Verwandtschaft mit dem Advokaten Teulières ist nicht genannt.*
+
+**Anne Rival** (`anne-rival`) – 1738–1741 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1738-02-24 | [C1738-36.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) | Anne rival | Patin |  | sicher |  |
+| 1738-10-16 | [C1738b-14.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Anne rival | Patin |  | wahrscheinlich | Name, schreibunkundig |
+| 1738-11-20 | [C1738b-30.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) | Anne rival | Patin |  | wahrscheinlich | Name, schreibunkundig |
+| 1741-02-05 | [C1741-13.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne rival | Patin |  | wahrscheinlich | Name, schreibunkundig |
+| 1741-12-03 | [C1741-195.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne rival | Patin |  | wahrscheinlich | Name, schreibunkundig |
+| 1741-12-14 | [C1741-198.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Anne rival | Patin |  | wahrscheinlich | Name, schreibunkundig |
+
+*Sechsmal Patin, kann nicht schreiben.*
+
+**Jeanne Retournat, verh. Miquel** (`jeanne-retournat`) – 1741–1742
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-09 | [C1741-18.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne retournat | Mutter der Braut |  | sicher |  |
+| 1742-03-04 | [C1742-24.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | jeanne retournat | Patin |  | sicher | Name; Großmutter des Kindes |
+
+**Antoine Fournié, Arbeiter** (`antoine-fournie-lauconnie`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-24.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine fournié | Bräutigam | travailleur (Arbeiter) | sicher |  |
+| 1742-03-04 | [C1742-25.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | d'Antoine fournié | Vater | travailleur (Arbeiter) | wahrscheinlich | Name, Beruf und Vorname der Frau; ein Jahr nach der Hochzeit |
+
+**Marguerite Molès, verh. Fournié** (`marguerite-moles-fournie`) – 1741–1742 in Caussade
+
+| Datum | Erwähnung | wie geschrieben | Rolle | Beruf | Zuordnung | Grund |
+|---|---|---|---|---|---|---|
+| 1741-02-14 | [C1741-24.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | margueritte moles | Braut |  | sicher |  |
+| 1742-03-04 | [C1742-25.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | Margueritte | Mutter |  | wahrscheinlich | Vorname und Ehemann; der Familienname fehlt auf der Seite |
 
 ### Saint-Sernin de Montevols
 
@@ -7292,7 +7919,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-11-07 | [C1740-157.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'Antoine cavalié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 | 1740-11-07 | [C1740-158.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'Antoine cavalié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 | 1740-11-10 | [C1740-160.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | d'Antoine cavalié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
-| 1741-09-10 | [C1741-142.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | Antoine cavalié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
+| 1741-09-10 | [C1741-142.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Antoine cavalié | Vater | tailleur (Schneider) | sicher | Name, Beruf und Ehefrau |
 
 **Jeanne Delpech, verh. Cavalié** (`jeanne-delpech-cavalie`) – 1737–1741 in Caussade
 
@@ -7303,7 +7930,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-11-07 | [C1740-157.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne delpech | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-07 | [C1740-158.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne delpech | Mutter |  | sicher | Name und Ehemann |
 | 1740-11-10 | [C1740-160.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | jeanne delpech | Mutter |  | sicher | Name und Ehemann |
-| 1741-09-10 | [C1741-142.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) | jeanne delpech | Mutter |  | sicher | Name und Ehemann |
+| 1741-09-10 | [C1741-142.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | jeanne delpech | Mutter |  | sicher | Name und Ehemann |
 
 ## Übrige Erwähnungen
 
@@ -7314,20 +7941,24 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Aboulène, Pierre | pierre Aboulene | 1740-06-15 | Zeuge/Zeugin |  |  | [C1740-93.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Aboulenq, Arnaud | Arnaud aboulenq | 1737-09-14 | Pate | cordonnier (Schuhmacher) |  | [C1737b-13.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Abrie, Antoinette | toinete Abrie | 1738-02-06 | Mutter |  | Caussade | [C1738-22.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Aché, Marthe | Marthe Aché | 1741-01-08 | Mutter |  | Caussade | [C1741-4.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Aché, Marthe | Marthe Aché | 1741-01-08 | Mutter |  | Caussade | [C1741-4.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Adamard, Claude | claude Adamard | 1737-10-25 | Kind |  | Caussade | [C1737b-30.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Adamard, Pierre | pierre Adamard | 1737-10-25 | Vater |  | Caussade | [C1737b-30.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Aguié, Marie | marie Aguié | 1741-01-08 | Patin |  |  | [C1741-3.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Aguié, Marie | marie Aguié | 1741-01-08 | Patin |  |  | [C1741-3.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ailet, Antoine | Antoine Ailet | 1737-01-07 | Kind |  | Caussade | [C1737a-3.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Ailet, Antoine | antoine ailhet Charpentier | 1755-06-18 | Zeuge/Zeugin | charpentier (Zimmermann) | Caussade | [MS1755-7.7](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Ailet, Guillaume | guillaume ailhet dit Rauzas | 1755-06-18 | Bräutigam | valet meunier (Müllerknecht) | Caussade | [MS1755-7.1](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Ailet, Jean | feu jean ailhet | 1755-06-18 | Vater des Bräutigams |  |  | [MS1755-7.3](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Aillet, Anne | Anne Aillet | 1740-04-10 | Vertreterin der Patin |  |  | [C1740-57.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Aillet, Antoine | d'Antoine Aillet | 1741-10-03 | Zeuge/Zeugin |  |  | [C1741-160.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Aillet, Antoine | d'Antoinne Aillet | 1741-10-03 | Zeuge/Zeugin |  |  | [C1741-161.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Aillet, Guillaume | guillaume Aillet | 1740-04-10 | Pate |  |  | [C1740-57.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Aillet, Marie-Anne | Marie Anne Aillet | 1740-04-10 | Kind |  | Caussade | [C1740-57.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Aillet, Jean | Jean Aillet | 1742-01-17 | Kind |  | Caussade | [C1742-7.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Alard, Antoine | Antoine Alard | 1738-06-03 | Vater | tanneur (Gerber) | Caussade | [C1738-89.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Alard, Bernard | bernard Alard | 1742-01-04 | Ehemann | maçon (Maurer) | Caussade | [C1742-1.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Alard, Jean | jean Alard | 1738-06-12 | Vater | maçon (Maurer) | Caussade | [C1738-93.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Alard, Jean | Jean Alard | 1741-02-06 | Zeuge/Zeugin |  |  | [C1741-14.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Alard, Jean | Jean Alard | 1741-02-06 | Zeuge/Zeugin |  |  | [C1741-14.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Alard, Jean | jean Alard | 1742-01-04 | Zeuge/Zeugin | maçon (Maurer) |  | [C1742-1.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Alard, Jean-Arnaud | jean Arnaud Alard | 1738-06-03 | Kind |  | Caussade | [C1738-89.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Alard, Marie | marie alard | 1737-01-03 | Vertreterin der Patin |  |  | [C1737a-1.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Alard, Marie | Marie Alard | 1738-06-12 | verstorben |  | Caussade | [C1738-93.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -7350,12 +7981,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Alguié, Jean | jean alguié | 1797-12-29 | verstorben | laboureur (Bauer) | Poujoula (Caussade) | [C1797-6.1](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Aliès, ? | sieur aliés bourgeois de Caussade | 1734-04-04 | Pate |  | Caussade | [MS1732-19.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Almayrac, Jean | jean almayrac | 1740-10-09 | Zeuge/Zeugin |  |  | [C1740-135.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Alric, Antoinette | toinette Alric | 1741-06-01 | Mutter |  | Caussade | [C1741-88.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Alric, Antoinette | toinette Alric | 1741-06-01 | Mutter |  | Caussade | [C1741-88.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Alvie, Antoinette | toinette Alvie | 1740-12-19 | Mutter |  | Caussade | [C1740-177.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Ambayrac, Jean | jean ambayrac | 1741-02-14 | Bräutigam | travailleur (Arbeiter) | Ramounelle (Caussade) | [C1741-29.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Ambayrac, Jean | jean Ambayrac | 1741-05-16 | Zeuge/Zeugin |  |  | [C1741-77.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ambayrac, Jean | jean Ambayrac | 1741-05-16 | Zeuge/Zeugin |  |  | [C1741-77.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ambayrac, Jeanne | Jeanne d'ambayrac | 1740-10-09 | verstorben |  | Caussade | [C1740-135.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Ambayrac, Raymonde | Raymonde Ambayrac | 1731-04-03 | verstorben |  | Réalville | [R1731-25.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| Ambayrat, Marguerite | margueritte Ambayrat | 1741-12-31 | Patin |  |  | [C1741-205.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ambayrat, Pierre | pierre Ambayrat | 1741-12-31 | Kind |  | Ramonelle (Caussade) | [C1741-205.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Amiel, Anne | anne amiel arbus | 1789-05-25 | Patin |  |  | [MS1787-30.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Amiel, Jean | iean amiel | 1730-01-03 | Zeuge/Zeugin |  |  | [LC1730-1.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Amiel, Jean | iean amiel | 1730-02-21 | Bräutigam |  | Roches (Le Colombier) | [LC1730-5.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -7396,8 +8028,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Andrieu, Jean | jean Andrieu | 1739-12-05 | Pate | tisserand (Weber) | Réalville | [C1739-184.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Andrieu, Jean | jean Andrieu | 1740-05-15 | Vertreter des Paten |  |  | [C1740-77.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Andrieu, Jean | jean Andrieu | 1740-07-13 | Zeuge/Zeugin |  |  | [C1740-108.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Andrieu, Jean | Jean Andrieu | 1741-01-17 | Kind |  | Caussade | [C1741-7.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Andrieu, Jean | Jean Andrieu | 1741-01-17 | Vater | brassier (Tagelöhner) | Caussade | [C1741-7.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Andrieu, Jean | Jean Andrieu | 1741-01-17 | Kind |  | Caussade | [C1741-7.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Andrieu, Jean | Jean Andrieu | 1741-01-17 | Vater | brassier (Tagelöhner) | Caussade | [C1741-7.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Andrieu, Jeanne | Jeanne dandrieu | 1731-02-05 | Braut |  | Réalville | [R1731-11.6](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Andrieu, Jeanne | Jeanne d'andrieu | 1731-04-08 | Kind |  | Réalville | [R1731-27.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Andrieu, Jeanne | jeanne andrieu | 1737-03-05 | Mutter der Braut |  | Grezel (Réalville) | [C1737a-38.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -7410,8 +8042,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Andrieu, Raymond | Raymond andrieu | 1737-06-22 | Zeuge/Zeugin |  |  | [C1737a-77.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Andrieu, Raymond | Raymond andrieu laboureur | 1737-06-25 | Vater des Bräutigams | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1737a-82.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Andrieu, Raymond | Raymon Andrieu | 1737-06-25 | Zeuge/Zeugin |  |  | [C1737a-82.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Andrieu, Raymond | Raymond Andrieu | 1741-07-02 | Kind |  | Janicou (Caussade) | [C1741-98.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Andrieu, Raymond | Raymond Andrieu | 1741-07-02 | Pate |  |  | [C1741-98.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Andrieu, Raymond | Raymond Andrieu | 1741-07-02 | Pate |  |  | [C1741-98.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Anduran, Matthieu | matthieu anduran | 1737-09-03 | Zeuge/Zeugin | charron (Wagner) | Espanel | [C1737b-5.10](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Anduran, Matthieu | matthieu anduran | 1737-09-03 | Zeuge/Zeugin | charron (Wagner) | Espanel | [C1737b-6.10](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Ange, Etienne | Etiene Ange | 1738-04-10 | verstorben | meunier (Müller) | Caussade | [C1738-59.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -7421,7 +8052,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Ange, Jean | jean Angé | 1739-08-06 | verstorben |  | Caussade | [C1739-120.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ange, Pierre | pierre Ange | 1738-04-10 | Zeuge/Zeugin |  |  | [C1738-59.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Anglars, Antoine | Antoine Anglars | 1738-06-03 | Zeuge/Zeugin |  |  | [C1738-88.10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Anglars, Hélène | heleine Anglars | 1741-02-21 | Kind |  | Caussade | [C1741-36.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Anglars, Hélène | heleine Anglars | 1741-02-21 | Kind |  | Caussade | [C1741-36.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Anglars, Jeanne | jeanne Anglars | 1738-01-05 | Kind |  | Cos | [C1738-3.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Anglars, Jeanne | jeanne Anglars | 1738-01-05 | Patin |  | Cos | [C1738-3.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Anglas, Pierre | Pierre anglas travailleur | 1730-06-01 | Bräutigam | travailleur (Arbeiter) | Réalville | [R1730-29.1](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -7433,8 +8064,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Arbus, Catherine | catherine arbus | 1789-05-25 | Kind |  | Gouzes (Saint-Sernin) | [MS1787-30.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Arbus, Louis | Louis arbus bordier | 1789-05-25 | Vater | bordier (Pächter eines kleinen Hofs) | Gouzes (Saint-Sernin) | [MS1787-30.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Arbus, Louis | Louis arbus | 1789-05-25 | Pate |  |  | [MS1787-30.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Archetes, Anne | Anne d'archetes | 1741-02-14 | Mutter der Braut |  | Sartré (Caussade) | [C1741-24.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Archetes, Anne-Jeanne | Anne jeanne d'Archetes de gerlié | 1741-07-30 | Patin |  |  | [C1741-106.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Archetes, Anne | Anne d'archetes | 1741-02-14 | Mutter der Braut |  | Sartré (Caussade) | [C1741-24.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Archetes, Anne-Jeanne | Anne jeanne d'Archetes de gerlié | 1741-07-30 | Patin |  |  | [C1741-106.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Archetes, Elisabeth | fue Elizabet — Archetes | 1739-10-26 | Mutter |  | Laval (Castanède) | [C1739-167.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Archetes, Marguerite | margueritte Archetes | 1739-07-19 | Mutter der Braut |  | Caussade | [C1739-101.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Arduin, Catherine | catherine arduin | 1737-06-25 | Mutter des Bräutigams |  | La Roche (Dauphiné) | [C1737a-81.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -7442,7 +8073,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Armus, Cécile | cecile darmus de perry | 1740-01-06 | Patin |  | Septfonds | [C1740-2.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Armus, Jean | jean armus | 1738-04-15 | Vater der Braut |  | Saint-Fleurien | [C1738-62.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Arnal, Aubin | Aubin Arnal | 1739-10-29 | Pate |  |  | [C1739-169.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Arnal, François | françois Arnal | 1741-02-26 | Kind |  | Raniés (Caussade) | [C1741-41.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Arnal, François | françois Arnal | 1741-02-26 | Kind |  | Raniés (Caussade) | [C1741-41.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Arnal, Pétronille | petronille Arnal | 1739-10-29 | Mutter |  | Caussade | [C1739-169.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Artus, Pierre | pierre artus | 1731-05-21 | Pate |  |  | [MS1731-7.4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Attié, Jean | jean attié | 1737-01-10 | Zeuge/Zeugin |  |  | [MS1737-3.12](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
@@ -7451,8 +8082,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Audoui, Pierre | pierre Audoui | 1738-01-01 | Pate | meunier (Müller) |  | [C1738-1.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Audouy, Antoine | Antoine Audouy | 1738-08-12 | verstorben |  | Caussade | [C1738-146.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Audouy, Antoine | Antoine Audouy | 1738-08-12 | Zeuge/Zeugin |  |  | [C1738-146.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Audouy, Antoine | d'Antoine Audouy | 1741-09-03 | Vater | meunier (Müller) | Caussade | [C1741-133.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Audouy, Antoinette | toinette Audouy | 1741-09-03 | verstorben |  | Caussade | [C1741-133.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Audouy, Antoine | d'Antoine Audouy | 1741-09-03 | Vater | meunier (Müller) | Caussade | [C1741-133.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Audouy, Antoinette | toinette Audouy | 1741-09-03 | verstorben |  | Caussade | [C1741-133.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Audouy, Bernard | Bernard Audouy | 1739-12-25 | Kind |  | Caussade | [C1739-194.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Audouy, Bernard | Bernard Audouy | 1739-12-25 | Pate | meunier (Müller) |  | [C1739-194.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Audouy, Bernard | le munier de negrepelisse | 1771-11-07 | erwähnt | meunier (Müller) | Nègrepelisse | [B1771-3.7](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -7464,6 +8095,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Augé, Jeanne | Jeanne d'augé | 1731-01-29 | Mutter |  | Mariu (Réalville) | [R1731-8.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Auguié, Jean | jean auguié | 1771-12-08 | Vater | métayer (Halbpächter) | Les Fustiés | [B1771-12.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Auguié, Thomase | thomase auguié | 1771-12-08 | verstorben |  |  | [B1771-12.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
+| Aurel, Catherine | catherine Aurel | 1742-02-15 | Patin |  |  | [C1742-16.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Aurel, Etienne | Etienne Aurel | 1742-02-15 | Kind |  | Caussade | [C1742-16.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Aurel, Etienne | Etienne Aurel | 1742-02-15 | Pate | tailleur (Schneider) |  | [C1742-16.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Aurel, Jean | jean aurel | 1737-04-29 | Kind |  | Caussade | [C1737a-56.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Aurel, Jean | jean aurel tailleur | 1737-04-29 | Pate | tailleur (Schneider) |  | [C1737a-56.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Aurel, Jean | jean Aurel tailleur d'habits | 1737-06-18 | Zeuge/Zeugin | tailleur d'habits (Schneider) |  | [C1737a-76.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -7484,11 +8118,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Auteserre, Anne | Anne Auteserre | 1739-05-01 | Kind |  | Caussade | [C1739-56.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Auteserre, Antoine | Antoine Auteserre | 1738-04-26 | verstorben |  | Caussade | [C1738-71.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Auteserre, François | françois Auteserre | 1738-04-26 | Zeuge/Zeugin |  |  | [C1738-71.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Auteserre, Guillaume | guillaume Auteserre | 1741-05-25 | Vater des Bräutigams | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Auteserre, Guillaume | guillaume Auteserre | 1741-05-25 | Vater des Bräutigams | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Auteserre, Jean-Louis | jean Loüis Auteserre | 1739-05-01 | Pate | prêtre, docteur en théologie (Priester, Doktor der Theologie) |  | [C1739-56.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Auteserre, Marie | marie Auteserre | 1737-05-30 | Patin |  |  | [C1737a-65.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Auteserre, Marie Anne | Marie Anne Auteserre | 1737-05-30 | Kind |  | Caussade | [C1737a-65.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Auteserre, Pierre | pierre Auteserre | 1741-05-25 | Bräutigam | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Auteserre, Pierre | pierre Auteserre | 1741-05-25 | Bräutigam | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Auteserre, Pierre | pierre Auteserre | 1741-12-03 | Vertreter des Paten |  |  | [C1741-195.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Autine, Jeanne | Jeanne autine | 1732-02-24 | Patin |  |  | [MS1731-14.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Auzet, Antoine | Anthoine auzet dit Jojouse | 1729-08-25 | verstorben |  | Réalville | [R1729-4.1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | Aybrède, Jeanne | Jeanne ayberde | 1731-01-27 | Patin |  |  | [R1731-7.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -7512,12 +8147,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Baleye, Pierre | pierre baleye | 1735-12-18 | Pate |  |  | [MS1735-15.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Balive, Jean | jean balive [?] | 1737-02-26 | Zeuge/Zeugin |  |  | [C1737a-32.9](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Barbe, Jeanne | Jeanne barbe | 1733-02-15 | Patin |  |  | [MS1732-6.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
-| Bardou, Bernard | bernard bardou | 1741-08-04 | Ehemann | brassier (Tagelöhner) | Caussade | [C1741-109.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bardou, Bernard | bernard bardou | 1741-08-04 | Zeuge/Zeugin |  |  | [C1741-109.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bardou, Bernard | bernard bardou | 1741-08-04 | Ehemann | brassier (Tagelöhner) | Caussade | [C1741-109.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bardou, Bernard | bernard bardou | 1741-08-04 | Zeuge/Zeugin |  |  | [C1741-109.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bardou, Hugues | hugues bardou | 1740-12-24 | Pate |  |  | [C1740-178.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bardou, Hugues | d'hugues bardou | 1741-08-04 | Zeuge/Zeugin |  |  | [C1741-109.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bardou, Hugues | d'hugues bardou | 1741-08-04 | Zeuge/Zeugin |  |  | [C1741-109.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bardou, Jean | jean bardou | 1740-02-05 | Zeuge/Zeugin |  |  | [C1740-16.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Baron, Catherine | catherine baron | 1741-03-11 | Patin |  |  | [C1741-49.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Baron, Catherine | catherine baron | 1741-03-11 | Patin |  |  | [C1741-49.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Baron, Marguerite | marguerite baron | 1737-07-28 | Patin |  | Monteils | [C1737-13.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Barrau, Pierre | pierre barrau | 1737-11-21 | Pate |  | Saint-Martin | [C1737b-45.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Barreau, Antoinette | antoinette barreau | 1789-07-30 | Patin |  |  | [MS1787-33.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -7534,35 +8169,41 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Barthe, Antoine | antoine Barthe | 1738-02-16 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1738-29.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Barthe, Antoine | antoine Barthe | 1738-02-16 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1738-30.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Barthe, Antoine | Antoine barthe | 1740-09-18 | Pate |  | Saint-Julien | [C1740-128.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Barthe, Delphine | delphine barthe | 1741-10-25 | verstorben |  | Boyse (Caussade) | [C1741-173.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Barthe, Françoise-Marie | françoise Marie barthe | 1741-10-08 | Kind |  | Roucou (Caussade) | [C1741-165.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthe, Géraud | geraud barthe | 1737-07-28 | Vater der Braut |  | Saint-Julien | [C1737-12.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Barthe, Jean | Jean barthe pere à l'Epouse | 1733-02-17 | Vater der Braut |  |  | [MS1732-7.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Barthe, Jean | jean barthe Laboureur | 1737-07-28 | Vater der Braut | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1737-11.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Barthe, Jean | jean Barthe | 1739-09-17 | Pate |  |  | [C1739-144.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Barthe, Jean | jean barte | 1739-12-14 | Zeuge/Zeugin |  |  | [C1739-190.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Barthe, Jean | jean barthe | 1741-02-22 | Pate | tisserand (Weber) | Saint-Jean | [C1741-38.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Barthe, Jean | jean barthe | 1741-02-22 | Pate | tisserand (Weber) | Saint-Jean | [C1741-38.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthe, Jeanne | ieanne de barte | 1730-10-15 | Patin |  |  | [LC1730-15.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Barthe, Marie | marie barthe | 1737-07-28 | Braut |  | Saint-Julien | [C1737-12.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Barthe, Marie | marie barthe | 1740-09-11 | Patin |  |  | [C1740-125.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Barthe, Marie | Marie barthe | 1741-10-08 | Patin |  |  | [C1741-165.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthe, Marie-Elisabeth | Marie Elizabeth barthe | 1740-09-11 | Kind |  | Caussade | [C1740-125.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Barthe, Pierre | pierre barthe | 1739-12-14 | Zeuge/Zeugin |  |  | [C1739-190.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Barthe, Pierre | pierre barthe | 1740-09-11 | Pate |  |  | [C1740-125.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Barthe, Pierre | pierre barthe | 1741-10-08 | Pate |  |  | [C1741-165.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthes, Jeanne | jeanne barthes | 1738-07-10 | Patin |  |  | [C1738-121.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Barthes, Marguerite | margueritte Barthes | 1739-08-10 | Patin |  |  | [C1739-126.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Barthoumieu, Catherine | catherine barthoumieu | 1741-04-20 | Patin |  |  | [C1741-65.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Barthoumieu, Jean | jean barthoumieu | 1741-04-19 | Vater der Braut |  | Caussade | [C1741-63.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Barthoumieu, Catherine | catherine barthoumieu | 1741-04-20 | Patin |  |  | [C1741-65.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Barthoumieu, Jean | jean barthoumieu | 1741-04-19 | Vater der Braut |  | Caussade | [C1741-63.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthoumieu, Marie | marie barthoumieu | 1738-08-07 | Patin |  |  | [C1738-142.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Bassac, Abraham | d'Abraham bassac | 1741-09-30 | Ehemann | tailleur d'habits (Schneider) | Caussade | [C1741-157.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bassac, Marguerite | margueritte bassac | 1738-10-19 | Patin |  |  | [C1738b-16.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Bassac, Marguerite | Margueritte bassac | 1742-01-08 | Patin |  |  | [C1742-3.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Basse, François | fransois [basse] | 1731-01-30 | Vater |  | Le Colombier | [LC1730-25.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Basse, Jeanne | ieanne basse | 1731-01-30 | Kind |  | Le Colombier | [LC1730-25.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bassegui, Jeanne | jeanne bassegui | 1738-09-26 | verstorben |  | Caussade | [C1738b-6.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Baudou, François | fransois baudou | 1730-12-22 | Zeuge/Zeugin |  |  | [LC1730-20.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Baudus, ? | Mr baudus V.g. | 1732-02-26 | erwähnt | vicaire général (Generalvikar von Cahors) |  | [MS1731-15.6](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
-| Baudus, ? | baudus | 1741-05-25 | Geistlicher | grand vicaire (Generalvikar) |  | [C1741-84.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Baudus, ? | baudus | 1741-05-25 | Geistlicher | grand vicaire (Generalvikar) |  | [C1741-84.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bayol, Géraud | geraud bayol | 1739-08-09 | Kind |  | Caussade | [C1739-125.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bayol, Jean | jean bayol | 1739-08-09 | Vater | marchand (Kaufmann) | Caussade | [C1739-125.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bayol, Jeanne | jeanne bayol | 1738-03-03 | Patin |  |  | [C1738-42.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bayol, Jeanne | jeanne bayol | 1738-09-03 | Patin |  |  | [C1738-152.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Bayol, Jeanne | jeanne bayol | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-84.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bayol, Jeanne | jeanne bayol | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-84.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bayol, Jeanne | jeanne bayol de courtés | 1747-10-22 | Patin |  |  | [C1747-3.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bayronnat, Arnaud | Arnaud bayronnat brassier | 1731-01-25 | Bräutigam | brassier (Tagelöhner) | Dougayrac (Réalville) | [R1731-3.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Bayronnat, Catherine | catherine de bayronat | 1731-01-27 | Mutter |  | Falgas (Réalville) | [R1731-7.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -7572,8 +8213,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Baysse, Antoine | d'Antoine baysse | 1740-03-03 | Zeuge/Zeugin |  |  | [C1740-33.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Baysse, Jean | jean baysse | 1739-05-10 | Pate | brassier (Tagelöhner) |  | [C1739-60.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Baysse, Jean | jean baysse | 1740-03-03 | Ehemann | brassier (Tagelöhner) | Bouys (Caussade) | [C1740-33.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Baysse, Pierre | pierre baysse | 1741-09-10 | Ehemann | brassier (Tagelöhner) | La Rengade (Caussade) | [C1741-143.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Baysse, Pierre | pierre baysse | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-143.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Baysse, Pierre | pierre baysse | 1741-09-10 | Ehemann | brassier (Tagelöhner) | La Rengade (Caussade) | [C1741-143.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Baysse, Pierre | pierre baysse | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-143.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Beaudon, Marie | marie beaudon | 1738-01-06 | Patin |  |  | [C1738-6.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Beaudon, Marie | Marie baudon | 1739-01-25 | Patin |  |  | [C1739-15.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Beaulaguet, Marie | marie beaulaguet | 1740-04-10 | Patin |  |  | [C1740-57.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -7589,6 +8230,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bec, Jean | jean bec | 1737-07-17 | verstorben |  | Saint-Sernin | [MS1737-9.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Bec, Jeanne | jeanne bec de berbié | 1740-04-20 | Patin |  |  | [C1740-63.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bec, Jeanne | jeanne bec | 1740-12-19 | Patin |  |  | [C1740-177.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bec, Jeanne | jeanne béc de berbié | 1741-11-12 | Patin |  |  | [C1741-187.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bec, Joseph | joseph [bec] tailleur | 1737-06-11 | Vater der Braut | tailleur (Schneider) | Caussade | [C1737a-72.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Bec, Marguerite | Margueritte béc | 1736-04-15 | Patin |  |  | [MS1735-20.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Bec, Marguerite | Marguerite Bec | 1736-04-15 | Patin |  |  | [MS1735-23.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -7596,10 +8238,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bec, Pierre | pierre bec | 1734-01-10 | Pate |  |  | [MS1732-17.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Bec, Raymond | raymond béc | 1735-05-28 | Ehemann |  | Saint-Sernin | [MS1735-10.2](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Bec, Raymond | raymond bec | 1737-07-17 | Vater |  | Saint-Sernin | [MS1737-9.2](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Beçais, Antoine | d'Antoine beçais | 1741-01-01 | Vater | brassier (Tagelöhner) | Bouys (Caussade) | [C1741-1.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Beçais, Jean-Pierre | Jean pierre beçais | 1741-01-01 | Kind |  | Bouys (Caussade) | [C1741-1.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Beçais, Antoine | d'Antoine beçais | 1741-01-01 | Vater | brassier (Tagelöhner) | Bouys (Caussade) | [C1741-1.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Beçais, Jean-Pierre | Jean pierre beçais | 1741-01-01 | Kind |  | Bouys (Caussade) | [C1741-1.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bécays, Antoine | antoine becais | 1730-12-10 | Pate |  |  | [R1730-52.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | de Beccave, ? | De Beccave | 1771-10-02 | erwähnt | vicaire général (Generalvikar) | Cahors | [R1771-4.17](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
+| Beccays, Géraud | geraud beccays | 1742-02-24 | Pate | travailleur (Arbeiter) |  | [C1742-20.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bedé, Anne | anne bedé | 1789-10-13 | Kind |  | Font-Neuve (Saint-Sernin) | [MS1787-38.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bedé, Antoine | antoine bede | 1730-01-19 | Kind |  | Perri (Le Colombier) | [LC1730-2.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bedé, Antoine | autre antoine [bede] | 1730-01-19 | Vater |  | Perri (Le Colombier) | [LC1730-2.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -7613,7 +8256,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bedé, Antoinette | toinette bedé | 1740-07-21 | Patin |  | Septfonds | [C1740-110.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bedé, Barthélemy | barthelimi bedé | 1739-11-30 | Vertreter des Paten |  |  | [C1739-183.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bedé, François | fransois bede | 1730-07-24 | Zeuge/Zeugin |  |  | [LC1730-11.7](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Bedé, Géraud | geraud bedé | 1741-08-18 | Kind |  | Mühle Treillou (Caussade) | [C1741-122.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bedé, Géraud | geraud bedé | 1741-08-18 | Kind |  | Mühle Treillou (Caussade) | [C1741-122.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bedé, Jean | iean bede | 1730-01-19 | Zeuge/Zeugin |  |  | [LC1730-2.7](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bedé, Jean | iean bede | 1730-03-24 | verstorben |  | Le Colombier | [LC1730-6.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bedé, Jean | iean bede barbe | 1730-04-21 | Vater |  |  | [LC1730-9.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -7625,25 +8268,27 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bedé, Jean | jean bedé | 1737-03-05 | Zeuge/Zeugin |  |  | [C1737a-39.10](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Bedé, Jean | jean bedé | 1740-04-28 | Zeuge/Zeugin |  |  | [C1740-68.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bedé, Jean | jean bedé | 1740-05-15 | Pate | meunier (Müller) |  | [C1740-75.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bedé, Jean | jean bedé | 1741-02-09 | Bräutigam | meunier (Müller) | Caussade | [C1741-18.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | jean bedé | 1741-02-09 | Vater des Bräutigams | meunier (Müller) | Caussade | [C1741-18.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | jean bedé | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | jean bedé | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | Jean bedé | 1741-03-05 | Kind |  | Caussade | [C1741-45.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | Jean bedé | 1741-03-05 | Pate |  |  | [C1741-45.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bedé, Jean | jean bedé | 1741-03-19 | Zeuge/Zeugin |  |  | [C1741-53.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bedé, Jean | jean bedé | 1741-02-09 | Vater des Bräutigams | meunier (Müller) | Caussade | [C1741-18.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | jean bedé | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | jean bedé | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | Jean bedé | 1741-03-05 | Kind |  | Caussade | [C1741-45.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | Jean bedé | 1741-03-05 | Pate |  |  | [C1741-45.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | jean bedé | 1741-03-19 | Zeuge/Zeugin |  |  | [C1741-53.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jean | Jean bedé | 1742-03-04 | Kind |  | Caussade | [C1742-24.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Bedé, Jean | Jean bedé | 1742-03-04 | Pate |  |  | [C1742-24.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bedé, Jean | jean Bédé | 1787-10-21 | Kind |  | Saint-Sernin | [MS1787-4.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bedé, Jeanne | ieanne de maffre bede | 1731-01-04 | verstorben |  | Le Pouget (Monteils) | [LC1730-22.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Bedé, Jeanne | jeanne bedé | 1741-08-18 | Vertreterin der Patin |  |  | [C1741-122.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bedé, Jeanne | jeanne bedé | 1741-08-18 | Vertreterin der Patin |  |  | [C1741-122.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bedé, Jeanne | jeanne bedé | 1742-03-04 | Vertreterin der Patin |  |  | [C1742-24.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bedé, Marie | marie bedé | 1730-12-10 | Kind |  | Nadal (Réalville) | [R1730-52.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bedé, Marie | marie de bedé | 1730-12-10 | Patin |  |  | [R1730-52.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bedé, Marie | Marie bédé | 1735-03-26 | verstorben |  | Saint-Sernin | [MS1735-7.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Bedé, Marie | marie bedé | 1737-08-11 | Mutter |  | Réalville | [MS1737-12.3](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Bedé, Pierre | pierre bedé | 1739-11-30 | Kind |  | Mühle Treillou (Caussade) | [C1739-183.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bedé, Pierre | pierre bedé | 1739-11-30 | Pate |  |  | [C1739-183.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Bédène, Antoine | Antoine bedene | 1741-03-25 | Pate | tonnelier (Küfer) |  | [C1741-55.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bédène, Jeanne | Jeanne bedene | 1741-03-25 | Kind |  | Caussade | [C1741-55.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bédène, Jeanne | Jeanne bedene | 1741-03-25 | Vertreterin der Patin |  |  | [C1741-55.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bédène, Antoine | Antoine bedene | 1741-03-25 | Pate | tonnelier (Küfer) |  | [C1741-55.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bédène, Jeanne | Jeanne bedene | 1741-03-25 | Kind |  | Caussade | [C1741-55.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bédène, Jeanne | Jeanne bedene | 1741-03-25 | Vertreterin der Patin |  |  | [C1741-55.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bedenes, ? | d'un garçon | 1739-12-15 | verstorben |  | Caussade | [C1739-191.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bedenes, Antoine | Antoine bedenes | 1739-07-26 | Pate | tonnelier (Küfer) |  | [C1739-110.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bedenes, Antoine | antoine Bedenne | 1739-08-20 | Vater |  | Caussade | [C1739-135.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -7651,10 +8296,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bedenes, Jean | jean bedenes | 1737-06-01 | Kind |  | Caussade | [C1737a-66.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Bedenes, Pierre | Pierre Bedenne | 1739-08-20 | Kind |  | Caussade | [C1739-135.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bée, Antoine | pierre, et antoine frères jumaux | 1740-10-11 | Kind |  | Caussade | [C1740-136.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bée, Antoine | Antoine bée | 1741-07-30 | verstorben |  | Caussade | [C1741-105.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bée, Antoine | Antoine bée | 1741-07-30 | verstorben |  | Caussade | [C1741-105.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bee, Catherine | catherine de Bee | 1737-10-20 | Patin |  |  | [C1737b-27.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Bée, Jeanne | jeanne de Bée | 1740-10-11 | Patin |  |  | [C1740-136.8](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Belaygue, Antoine | d'Antoine belaygue | 1742-01-04 | Zeuge/Zeugin |  |  | [C1742-1.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Belaygue, Jean | jean belaigue | 1740-12-12 | Pate |  |  | [C1740-174.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Belaygue, Jeanne | Jeanne belaygue | 1742-01-04 | verstorben |  | Caussade | [C1742-1.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Belaygue, Marie-Anne | Marieanne belaygue | 1738-06-12 | Mutter |  | Caussade | [C1738-93.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Belcastel, François | noble françois de Belcastel sr d'escayrac | 1737-02-20 | Vater |  |  | [C1737a-31.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Belcastel, Jean | Noble jean de Belcastel | 1737-02-20 | Kind |  |  | [C1737a-31.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -7665,25 +8312,28 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Benech, Jean | autre [Jean benech] | 1731-01-28 | Vater |  | Réalville | [R1731-5.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Benech, Jean | jean benech vidalet | 1737-06-23 | Kind |  | Massal (Caussade) | [C1737a-79.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Benech, Jean | jean benech vidalet | 1737-06-27 | Kind |  | Benech (Caussade) | [C1737a-83.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Benech, Jean | jean benech | 1741-10-27 | Vater der Braut | tailleur (Schneider) | Caussade | [C1741-176.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Benech, Jeanne | Jeanne benech | 1731-01-28 | Kind |  | Réalville | [R1731-5.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Benech, Jeanne | jeanne benech | 1737-01-22 | Patin |  |  | [C1737a-11.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Benech, Jeanne | jeanne benech | 1741-10-27 | Braut |  | Caussade | [C1741-176.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Benech, Jeanne | jeanne benech | 1787-11-30 | Patin |  | Saint-Martin de Lastours | [MS1787-7.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Benech, Marie | marie benech | 1729-12-09 | Kind |  | Réalville | [R1729b-15.1](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Benech, Marie | marie benech | 1788-09-15 | Patin |  | Saint-Sernin | [MS1787-22.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Benech, Samuel | samuel benech | 1729-12-09 | Vater |  | Réalville | [R1729b-15.2](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Bennac, Antoine | antoine Bennac | 1788-12-15 | Pate |  |  | [MS1787-27.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bennac, Jeanne | jeanne Bennac | 1788-12-15 | Mutter |  | Bousinat (Saint-Sernin) | [MS1787-27.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Béranger, Anne-Jeanne | Anne jeanne beranger | 1741-07-30 | Kind |  | Caussade | [C1741-106.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Béranger, Anne-Jeanne | Anne jeanne beranger | 1741-07-30 | Kind |  | Caussade | [C1741-106.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Béranger, Jean | jean beranger | 1740-09-28 | Vater des Bräutigams |  | Caussade | [C1740-133.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Berbié, Antoine | Antoine berbié | 1738-03-19 | Vertreter des Paten |  |  | [C1738-52.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Berbié, Catherine | catherine berbié | 1741-02-12 | Kind |  | Caussade | [C1741-21.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Berbié, Catherine | catherine berbié | 1741-02-12 | Kind |  | Caussade | [C1741-21.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Berbié, Françoise | françoise berbié | 1737-01-13 | Patin |  |  | [C1737a-6.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Berbié, Françoise | françoise berbié | 1737-07-12 | Vertreterin der Patin |  |  | [C1737-7.7](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Berbié, Guillaume | guillaume berbié | 1738-01-05 | Pate | tisserand (Weber) |  | [C1738-5.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Berbié, Guillaume | feu guillaume berbié | 1738-02-18 | Vater der Braut |  | Saint-Sernin | [MS1737-23.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Berbié, Guillaume | guillaume berbié | 1738-05-31 | Zeuge/Zeugin |  |  | [C1738-86.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Berbié, Guillaume | guillaume berbié | 1738-06-14 | Zeuge/Zeugin |  |  | [C1738-95.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Berbié, Guillaume | guillaume berbié | 1741-08-15 | Pate | tisserand (Weber) |  | [C1741-121.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Berbié, Guillaume | guillaume berbié | 1741-08-15 | Pate | tisserand (Weber) |  | [C1741-121.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Berbié, Guillaume | guillaume berbié | 1741-11-12 | Pate | tisserand (Weber) |  | [C1741-187.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Berbié, Jean | Jean [Verbié] dit boussut | 1731-01-28 | Vater |  | Saint-Sernin | [MS1731-3.2](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Berbié, Jean | jean verbier | 1737-07-14 | Zeuge/Zeugin |  |  | [MS1737-8.7](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Berbié, Jean | jean verbier | 1737-09-11 | Pate |  | Saint-Sernin | [MS1737-14.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
@@ -7691,6 +8341,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Berbié, Jean | jean berbié | 1738-02-18 | Zeuge/Zeugin |  | Saint-Sernin | [MS1737-23.8](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Berbié, Jean | jean berbié | 1738-06-14 | verstorben |  | Caussade | [C1738-95.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Berbié, Jean | jean berbié | 1739-08-29 | Zeuge/Zeugin | tailleur (Schneider) |  | [C1739-140.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Berbié, Jean | jean berbié | 1742-02-25 | Zeuge/Zeugin |  |  | [C1742-22.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Berbié, Jeanne | Jeanne de berbié | 1730-10-22 | Kind |  | Réalville | [R1730-46.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Berbié, Joseph | joseph berbié | 1739-10-20 | Zeuge/Zeugin |  |  | [C1739-163.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Berbié, Joseph | joseph berbié | 1739-10-20 | Zeuge/Zeugin |  |  | [C1739-164.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -7698,8 +8349,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Berbié, Marie | Marie Verbie | 1731-01-28 | Patin |  |  | [MS1731-3.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Berbié, Marie | Marie berbié | 1734-04-16 | Patin |  |  | [MS1732-20.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Berbié, Marie | marie berbié | 1738-02-18 | Braut |  | Saint-Sernin | [MS1737-23.2](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Berbié, Marie | marie berbié | 1741-09-13 | Patin |  |  | [C1741-145.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Berbié, Marie | marie berbié | 1741-09-19 | Mutter |  | Boyse (Caussade) | [C1741-148.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Berbié, Marie | marie berbié | 1741-09-13 | Patin |  |  | [C1741-145.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Berbié, Marie | marie berbié | 1741-09-19 | Mutter |  | Boyse (Caussade) | [C1741-148.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Berbié, Pierre | pierre verbié | 1755-03-09 | Ehemann |  | Saint-Sernin | [MS1755-4.6](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Berbié, Raymond | Raymond [berbié] | 1730-10-22 | Vater |  | Réalville | [R1730-46.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bergines, Antoinette | thoinette bergines | 1732-10-17 | Mutter |  | Réalville | [MS1732-1.6](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
@@ -7709,9 +8360,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bergines, Pierre | pierre bergines brassier | 1737-02-02 | Pate | brassier (Tagelöhner) |  | [C1737a-18.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Bergines, Pierre | pierre bergines | 1738-07-10 | Zeuge/Zeugin |  |  | [C1738-124.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bergines, Pierre | pierre bergines | 1738-11-30 | Pate | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738b-37.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Bergines, Pierre | pierre bergines | 1739-10-20 | Kind |  | Bouys (Caussade) | [C1739-162.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Berginiès, Jean | jean berginies | 1741-12-29 | Zeuge/Zeugin |  |  | [C1741-204.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Berginiès, Pierre | pierre berginies | 1741-12-29 | Zeuge/Zeugin |  |  | [C1741-204.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bergon, Elisabeth | Elizabeth bergon | 1740-03-13 | Patin |  |  | [C1740-35.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Berlhac, Pierre | pierre berlhac | 1735-08-03 | Pate |  |  | [MS1735-16.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
+| Bernadou, Anne | d'Anne bernadou | 1742-02-01 | Mutter der Braut |  | Caussade | [C1742-12.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bernadou, Antoinette | toinette bernadou | 1739-05-23 | Mutter |  | Caussade | [C1739-69.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bernadou, Jean | iean Bernadou | 1730-06-04 | Zeuge/Zeugin |  |  | [U1730-1.6](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Bernadou, Jean | iean Bernadou | 1730-07-05 | Zeuge/Zeugin |  |  | [U1730-2.3](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
@@ -7725,26 +8378,29 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bernadou, Jeanne | jeanne bernadou | 1738-04-27 | Vertreterin der Patin |  |  | [C1738-73.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bernadou, Jeanne | jeanne Bernadou | 1739-08-20 | Mutter |  | Caussade | [C1739-135.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bernadou, Jeanne | Jeanne bernadou | 1740-03-21 | Kind |  | Caussade | [C1740-39.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bernadou, Jeanne | jeanne bernadou | 1741-12-02 | Mutter der Braut |  | Caussade | [C1741-193.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bernadou, Marguerite | margueritte bernadou | 1739-06-10 | Mutter |  | Caussade | [C1739-81.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bernadou, Pierre | pierre bernadou | 1739-03-31 | Zeuge/Zeugin |  |  | [C1739-38.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Berniele, Antoinette | toinette berniele | 1741-02-14 | Mutter der Braut |  | Saint-Vincent | [C1741-25.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Berniele, Antoinette | toinette berniele | 1741-02-14 | Mutter der Braut |  | Saint-Vincent | [C1741-25.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bés, Jeanne | jeanne bés | 1738-11-11 | Mutter des Bräutigams |  | Caussade | [C1738b-23.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Besio, Anne | anne besio | 1732-09-08 | Kind |  | Saint-Sernin | [MS1731-20.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Besio, Antoinette | antoinette besio | 1734-01-10 | Patin |  |  | [MS1732-17.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Besio, Jean | jean besio | 1737-07-14 | Kind |  | Gouzes (Saint-Sernin) | [MS1737-8.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Besio, Pierre | Pierre besio | 1734-01-10 | Kind |  | Gouzes (Saint-Sernin) | [MS1732-17.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| Besombes, Antoine | Antoine besombes | 1742-01-31 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1742-10.9](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Besombes, Catherine | catherine besombes | 1730-05-13 | Patin |  |  | [R1730-27.7](../kirchenbuecher/realville/1730/lesefassung.md) |
 | de Besombes, Marie-Anne | Marie Anne de besombes | 1739-10-14 | verstorben |  | Caussade | [C1739-155.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bessé, ? | dlle bessé | 1771-12-08 | erwähnt |  |  | [B1771-12.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Besse, Antoine | Antoine besse | 1739-09-21 | Vertreter des Paten | étudiant (Student) |  | [C1739-147.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Besse, Antoine | antoine besse | 1741-10-27 | Zeuge/Zeugin |  |  | [C1741-176.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Besse, Françoise | françoise besse | 1738-11-09 | verstorben |  | Caussade | [C1738b-22.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Besse, Jean | jean besse | 1738-01-28 | Zeuge/Zeugin | marchand facturier (Tuchhersteller und Händler) |  | [C1738-14.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Besse, Jean-Pierre | jean pierre besse | 1741-02-21 | Pate |  |  | [C1741-37.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Besse, Martiale | martiale besse | 1741-02-21 | Patin |  |  | [C1741-37.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bessède, Antoine | d'Antoine bessede | 1741-02-26 | Zeuge/Zeugin |  |  | [C1741-42.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Bessède, Antoine | Antoine bessede | 1741-05-25 | Vater des Bräutigams |  | Caussade | [C1741-86.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Besse, Jean-Pierre | jean pierre besse | 1741-02-21 | Pate |  |  | [C1741-37.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Besse, Martiale | martiale besse | 1741-02-21 | Patin |  |  | [C1741-37.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bessède, Antoine | d'Antoine bessede | 1741-02-26 | Zeuge/Zeugin |  |  | [C1741-42.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bessède, Antoine | Antoine bessede | 1741-05-25 | Vater des Bräutigams |  | Caussade | [C1741-86.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bessède, Françoise | françoise bessede | 1740-03-26 | verstorben |  | Caussade | [C1740-46.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bessède, Jean-Barthélemy | Jean barthelemi bessede | 1741-02-15 | Kind |  | Caussade | [C1741-31.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bessède, Jean-Barthélemy | Jean barthelemi bessede | 1741-02-15 | Kind |  | Caussade | [C1741-31.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bessede, Pierre | pierre bessede | 1738-03-03 | Kind |  | Caussade | [C1738-42.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Beulaigue, Marie | fëue Marie beulaigue | 1755-06-18 | Mutter des Bräutigams |  |  | [MS1755-7.4](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Bezi, Marguerite | margueritte bezi | 1739-08-12 | Mutter des Bräutigams |  | Saint-Julien | [C1739-129.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -7805,7 +8461,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bories, Joseph | joseph bories | 1738-02-06 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1738-22.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bories, Joseph | joseph bories | 1740-06-18 | Vertreter des Paten | peigneur de laine (Wollkämmer) |  | [C1740-94.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bories, Joseph | joseph bories | 1740-12-19 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1740-177.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Boriès, Joseph | joseph bories | 1741-06-01 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1741-88.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Boriès, Joseph | joseph bories | 1741-06-01 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1741-88.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bories, Louise | Louise de Bories | 1730-09-17 | Kind |  |  | [U1730-6.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Bories, Louise | Louise de Bories sa tante | 1730-09-17 | Patin |  |  | [U1730-6.5](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Bories, Marguerite | Margui[...] borios | 1732-06-22 | Mutter |  | Saint-Sernin | [MS1731-17.3](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
@@ -7814,7 +8470,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bories, Pierre | pierre Bories | 1740-10-11 | Pate | peigneur de laine (Wollkämmer) |  | [C1740-136.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bories, Pierre | pierre bories | 1740-12-19 | Kind |  | Caussade | [C1740-177.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bories, Pierre | pierre bories | 1740-12-19 | Pate |  |  | [C1740-177.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Boriès, Pierre | pierre bories | 1741-06-01 | verstorben |  | Caussade | [C1741-88.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Boriès, Pierre | pierre bories | 1741-06-01 | verstorben |  | Caussade | [C1741-88.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Borios, Isabeau | izabau de borios | 1730-04-27 | Mutter |  | Réalville | [R1730-22.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Borios, Marguerite | marguerite borios | 1730-04-27 | Patin |  |  | [R1730-22.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Born, Antoinette | antoinette Born | 1739-08-20 | Patin |  |  | [C1739-135.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -7828,7 +8484,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Borrel, Pierre | pierre borrel | 1789-09-26 | verstorben |  | Gouzes (Saint-Sernin) | [MS1787-37.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Borrel, Pierre | pierre borrel | 1789-09-26 | Zeuge/Zeugin |  |  | [MS1787-37.6](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bosc, ? | Bosc vic. reg. / Bosc curé | 1787-09-30 | Geistlicher | curé (Pfarrer) | Saint-Sernin | [MS1787-0.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| Bosc, Henri | henri bosc | 1742-02-06 | Zeuge/Zeugin |  |  | [C1742-14.11](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Bosc, Henry | henry bosc | 1742-02-01 | Zeuge/Zeugin |  |  | [C1742-12.11](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bosc, Jean | iean bosc | 1730-11-26 | Zeuge/Zeugin |  |  | [LC1730-16.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| Bosc, Jean | Jean bosc | 1741-10-26 | verstorben |  | Caussade | [C1741-175.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bosc, Jean | jean bosc | 1741-11-12 | Vater | brassier (Tagelöhner) | Caussade | [C1741-186.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bosc, Jean-Pierre | jean pierre Bosc | 1741-11-30 | Zeuge/Zeugin |  |  | [C1741-192.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bosc, Mathieu | matthieu bosc | 1741-10-26 | Vater | maçon (Maurer) | Caussade | [C1741-175.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bosc, Mathieu | matthieu bosc | 1741-10-26 | Zeuge/Zeugin |  |  | [C1741-175.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bosc, Pierre | pierre bosc | 1741-11-12 | Kind |  | Caussade | [C1741-186.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bosc, Pierre | pierre bosc | 1755-06-08 | Ehemann |  | Saint-Sernin | [MS1755-5.6](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Boscus, Françoise Claire | francoise claire boscus | 1771-11-20 | Mutter |  |  | [B1771-8.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Bosq, Antoine | Antoine bosq | 1737-12-21 | Kind |  | Caussade | [C1737b-59.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -7855,7 +8519,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bosq, Pierre | pierre bosq | 1738-03-01 | Zeuge/Zeugin |  |  | [C1738-41.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bosq, Pierre | pierre bosq | 1738-06-29 | Zeuge/Zeugin |  |  | [C1738-114.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bosq, Pierre | pierre bosq | 1740-11-24 | Zeuge/Zeugin |  |  | [C1740-166.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bosq, Raymonde | raymonde bosq | 1741-06-18 | Mutter |  | Caussade | [C1741-93.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bosq, Raymonde | raymonde bosq | 1741-06-18 | Mutter |  | Caussade | [C1741-93.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bosque, Catherine | catherine bosque | 1737-05-19 | Patin |  |  | [C1737a-62.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Boublé, Marthe | marte boublé | 1737-02-26 | Mutter der Braut |  |  | [C1737a-32.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Boudet, ? | Boudet | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.1](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
@@ -7868,7 +8532,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Boudou, Marie | marie boudou | 1789-06-01 | Mutter |  |  | [MS1787-32.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bouissou, Françoise | françoise boeuissou | 1735-04-29 | verstorben |  | Saint-Sernin | [MS1735-9.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Bourdet, Pierre | pierre bourdet | 1739-08-29 | verstorben | brassier (Tagelöhner) | Paillas | [C1739-140.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Bourdoncle, Antoinette | toinette bourdoncle | 1741-02-15 | Mutter |  | Bruniquel | [C1741-32.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bourdoncle, Antoinette | toinette bourdoncle | 1741-02-15 | Mutter |  | Bruniquel | [C1741-32.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bourdoncle, Bertrand | bertrand [bourdoncle] | 1747-10-01 | Vater | travailleur (Tagelöhner) | Grifolet (Caussade) | [C1747-6.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bourdoncle, Pierre | pierre bourdoncle | 1747-10-01 | Kind |  | Grifolet (Caussade) | [C1747-6.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Bourel, Jean | jean bourel | 1738-06-16 | Vater | tapissier (Tapezierer) | Caussade | [C1738-99.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -7884,29 +8548,33 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bourrel, François | françois Bourrel | 1737-10-07 | verstorben | laboureur (Bauer mit eigenem Gespann) | Soullié (Caussade) | [C1737b-23.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Bourrel, François | françois bourrel | 1740-02-11 | Pate |  |  | [C1740-20.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bourrel, François | françois bourel | 1740-09-22 | Zeuge/Zeugin |  |  | [C1740-130.10](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bourrel, François | françois bourrel | 1742-02-06 | Vater der Braut |  | Caussade | [C1742-14.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bourrel, Françoise | françoise bourel | 1739-05-10 | Patin |  |  | [C1739-60.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bourrel, Jean | jean bourrel | 1730-01-11 | Vertreter des Paten |  |  | [R1730-4.8](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bourrel, Jean | jean Bourrel | 1739-08-10 | Vater | tapissier (Tapezierer) | Caussade | [C1739-127.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bourrel, Jeanne | jeanne bourrel de gardes | 1740-08-16 | Patin |  |  | [C1740-118.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bourrel, Jeanne | jeanne bourrel | 1741-11-25 | verstorben |  | Souillé (Caussade) | [C1741-190.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Bourrel, Jeanne | jeanne bourrel | 1742-02-06 | Braut |  | Caussade | [C1742-14.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bourrel, Suzanne | Suzanne Bourrel | 1739-08-10 | Kind |  | Caussade | [C1739-127.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bourrel, Thomas | thomas [bourrel] | 1730-02-19 | Vater |  | Réalville | [R1730-12.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bourrés, François | françois bourrés | 1788-02-05 | Zeuge/Zeugin |  | Saint-Sernin | [MS1787-9.9](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bousenac, Antoinette | toinete bousenac | 1738-01-14 | Mutter der Braut |  | Flaugnac | [C1738-9.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bousquet, Anne | anne bousquet | 1731-04-01 | Mutter |  | Binché (Réalville) | [R1731-24.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| Bousquet, Anne | Anne bousquet | 1742-02-13 | Patin |  |  | [C1742-15.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Bousquet, Antoine | anthoine [Bousquet] | 1730-08-13 | Vater |  |  | [R1730-38.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bousquet, Guillaume | guilhaume bousquet | 1730-05-12 | Zeuge/Zeugin |  |  | [R1730-28.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bousquet, Hugues | Hugues Bousquet | 1730-08-13 | Kind |  | Réalville | [R1730-38.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Bousquet, Magdelaine | magdelaine bousquet | 1737-03-05 | Mutter der Braut |  | Janicou (Caussade) | [C1737a-39.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Bousquet, Marguerite | margueritte de bousquet | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-23.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Bousquet, Marguerite | margueritte de bousquet | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-23.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bousquet, Marie | Marie bousquet | 1738-06-24 | verstorben |  | Caussade | [C1738-110.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Bousquet, Pierre | pierre bousquet | 1739-07-13 | Kind |  | Caussade | [C1739-98.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Boussi, Pierre | pierre boussi | 1741-01-15 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1741-5.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Boussi, Pierre | pierre boussi | 1741-01-15 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1741-5.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Boute, Antoinette | antoinette boute | 1789-09-17 | Mutter des Bräutigams |  | Mirabel | [MS1787-34.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Bouyé, Hélène | elene de bouie | 1730-01-19 | Mutter |  | Perri (Le Colombier) | [LC1730-2.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bouyé, Jean | iean bouie | 1730-01-19 | Pate |  |  | [LC1730-2.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Bouyres, Salvie | salvie de bouyres | 1729-09-11 | Mutter |  | Bregaire (Réalville) | [R1729b-1.3](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Bouys, François | François bouys | 1738-09-03 | Kind |  | Caussade | [C1738-152.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Bouys, Hugues | hugues bouys | 1740-12-24 | Kind |  | Caussade | [C1740-178.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bouys, Hugues | hugues bouys | 1741-10-05 | Zeuge/Zeugin |  |  | [C1741-162.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bouys, Jean | jean bouys | 1738-11-24 | Zeuge/Zeugin |  |  | [C1738b-36.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Bouys, Marguerite | Margueritte bouys | 1740-02-27 | verstorben |  | Caussade | [C1740-25.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bouys, Marie | Marie bouys | 1738-06-23 | verstorben |  | Caussade | [C1738-109.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -7914,6 +8582,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bouys, Pierre-Maffré | pierre Maffré bouys | 1739-05-12 | Kind |  | Caussade | [C1739-63.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bouys, Rose | rose bouys | 1740-12-24 | Patin |  |  | [C1740-178.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bouyssi, Jean | jean bouyssi | 1740-04-28 | Vater des Bräutigams |  | Foury (Mazerac) | [C1740-69.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bouyssi, Pierre | pierre bouyssi | 1741-11-11 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1741-185.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Bouyssières, Jean | jean bouyssieres dit peyrot | 1771-11-14 | verstorben | travailleur (Tagelöhner) | Les Julios | [B1771-6.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Bouyssou, ? | garçon | 1739-02-24 | verstorben |  | Caussade | [C1739-22.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Bouyssou, Jean | jean bouyssou | 1771-11-14 | Zeuge/Zeugin | valet (Knecht) des Pfarrers |  | [B1771-6.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -7923,27 +8592,37 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Bovar, Elisabeth | Elizabeth bovar | 1738-10-26 | Patin |  |  | [C1738b-18.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Bovar, Jean-Pierre | jean pierre bovar | 1738-10-26 | Pate |  |  | [C1738b-18.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Bovar, Marie-Magdelaine | Marie Magdelaine bovar | 1738-10-26 | Kind |  | Caussade | [C1738b-18.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Boyé, Antoine | Antoine boyé | 1741-10-06 | verstorben | travailleur (Arbeiter) | Pech Bas (Caussade) | [C1741-163.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Boyé, Antoinette | toinete de boyé | 1730-07-09 | Patin |  |  | [R1730-35.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Boyé, Antoinette | toinete boyé | 1731-02-25 | Mutter |  | Mariu (Réalville) | [R1731-19.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Boyé, Catherine | catherine boyé | 1738-11-17 | Patin |  | Vailhourgues | [C1738b-28.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Boyé, Guillaume | guillaume boyé | 1771-11-17 | Vater | travailleur (Tagelöhner) | Les Crosés | [B1771-7.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Boyé, Jean | jean boyé | 1739-06-10 | Zeuge/Zeugin |  |  | [C1739-80.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Boyé, Jean | jean boyé | 1740-06-01 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1740-85.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Boyé, Jean | jean boyé | 1741-01-17 | Pate |  |  | [C1741-7.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1741-01-17 | Pate |  |  | [C1741-7.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1741-10-06 | Zeuge/Zeugin |  |  | [C1741-163.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1741-10-06 | Zeuge/Zeugin |  |  | [C1741-164.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1741-10-25 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1741-173.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1742-01-30 | Vater der Braut |  | Pech Bas (Caussade) | [C1742-8.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Boyé, Jean | jean boyé | 1742-01-30 | Zeuge/Zeugin |  |  | [C1742-8.9](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Boyé, Jeanne | Jeanne Boyé | 1730-07-09 | Mutter |  | Réalville | [R1730-35.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Boyé, Jeanne | jeanne boyé | 1739-10-18 | Vertreterin der Patin |  |  | [C1739-158.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Boyé, Jeanne | jeanne boyé | 1742-01-30 | Mutter der Braut |  | Pech Bas (Caussade) | [C1742-8.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Boyé, Marguerite | margueritte boyé | 1742-01-30 | Braut |  | Pech Bas (Caussade) | [C1742-8.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Boyé, Marie | marie boyé | 1771-11-17 | Kind |  |  | [B1771-7.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Boyé, Marthe | Marthe boyé | 1738-02-06 | Patin |  |  | [C1738-21.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Boyé, Marthe | Marthe boyé | 1738-07-25 | Patin |  |  | [C1738-134.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Boyer, Jeanne | jeanne boyé | 1737-04-14 | Patin |  |  | [C1737a-51.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Boyssi, ? | boyssi | 1741-04-30 | verstorben |  | Sol (Caussade) | [C1741-70.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Boyssi, Pierre | pierre boyssi | 1741-04-30 | Zeuge/Zeugin |  |  | [C1741-70.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Boyssi, ? | boyssi | 1741-04-30 | verstorben |  | Sol (Caussade) | [C1741-70.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| de Boyssi, ? | de boyssi | 1742-01-30 | Geistlicher | curé (Pfarrer) | Gandoulès | [C1742-8.7](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Boyssi, Pierre | pierre boyssi | 1741-04-30 | Zeuge/Zeugin |  |  | [C1741-70.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Brandois, Jean | jean brandois | 1738-06-10 | Zeuge/Zeugin |  |  | [C1738-92.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Brandois, Pierre | piere brandois | 1737-09-22 | Pate |  | Caussade | [C1737b-16.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Brandoui, Antoine | Antoine brandouois munier | 1737-06-08 | verstorben | meunier (Müller) | Caussade | [C1737a-67.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Brandoui, Jean | jean brandouois | 1737-06-08 | Zeuge/Zeugin |  |  | [C1737a-67.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Brandoui, Marie | demoiselle marie brandoui | 1737-04-29 | Vertreterin der Patin |  |  | [C1737a-57.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Brandoui, Raymond | raymond brandouy bourgeois | 1734-08-14 | Zeuge/Zeugin |  |  | [MS1732-25.7](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| Brandouy, Raymond | raymond brandouy | 1741-12-02 | Vater des Bräutigams | marchand (Kaufmann) | Caussade | [C1741-193.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Breilhac, Jacques | Jacques breilliac | 1734-04-04 | Vertreter des Paten |  |  | [MS1732-19.6](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Brenguier, ? | s.r brenguier | 1771-11-02 | erwähnt |  |  | [B1771-1.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Bresangis, Marie | marie bresangis | 1771-11-20 | Patin |  |  | [B1771-8.5](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -7975,20 +8654,20 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | de La Burgade, Charles | charles de La burgade | 1738-11-19 | Pate |  |  | [C1738b-29.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Burgères, Anne | demoiselle anne burgeres | 1787-11-04 | unterschreibt mit |  |  | [MS1787-6.9](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Burgères, Antoine | antoine burgeres | 1730-02-26 | Pate |  |  | [R1730-14.4](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Burgères, Antoinette | toinette burgeres | 1741-09-04 | Mutter |  | Souillé (Caussade) | [C1741-135.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Burgères, Etienne | Êtienne burgeres | 1741-01-08 | Pate |  |  | [C1741-3.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Burgères, Antoinette | toinette burgeres | 1741-09-04 | Mutter |  | Souillé (Caussade) | [C1741-135.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Burgères, Etienne | Êtienne burgeres | 1741-01-08 | Pate |  |  | [C1741-3.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Burgères, Guillaumette | guilhaumete de burgeres | 1731-02-25 | Patin |  |  | [R1731-19.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
-| Burgères, Guillaumette | guillaumette burgeres | 1741-01-08 | Mutter |  | Caussade | [C1741-3.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Burgères, Guillaumette | guillaumette burgeres | 1741-01-08 | Mutter |  | Caussade | [C1741-3.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Burgères, Jean | Jean burgeres | 1729-12-04 | Pate |  |  | [R1729b-14.4](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Burgères, Pierre | pierre burgeres | 1730-02-14 | Bräutigam | laboureur (Bauer mit eigenem Gespann) | Les Baraquets (Le Colombier) | [LC1730-3.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Burguières, Clémence | clemence burguieres | 1740-04-20 | verstorben |  | Saint-Antonin | [C1740-62.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cabaillou, Guillaumette | guilhalme cabailou | 1730-05-13 | Mutter |  | Dougayrac (Réalville) | [R1730-27.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Cabaillou, Jean | Jean cabailou | 1730-05-13 | Pate |  |  | [R1730-27.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Cabos, Catherine | Catherine de cabos | 1730-12-13 | Kind |  | Réalville | [R1730-54.1](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Cabos, Etienne | d'étienne cabos | 1741-08-23 | Zeuge/Zeugin |  |  | [C1741-126.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cabos, Etienne | d'étienne cabos | 1741-08-23 | Zeuge/Zeugin |  |  | [C1741-126.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cabos, Françoise | francoise cabos | 1730-04-16 | Mutter |  | Gamarre (Réalville) | [R1730-20.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Cabos, Isaac | Isaac Cabos | 1658-12-08 | erwähnt | avocat? (Advokat, Wort beschädigt) | Raum Caussade | [S1908-1.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
-| Cabos, Jean-Pierre | Jean pierre cabos | 1741-08-23 | verstorben |  | Boyse (Caussade) | [C1741-126.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cabos, Jean-Pierre | Jean pierre cabos | 1741-08-23 | verstorben |  | Boyse (Caussade) | [C1741-126.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cabos, Marie | marie de cabos | 1730-06-01 | Braut |  | Réalville | [R1730-29.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Cabos, Pierre | pierre cabos | 1737-08-14 | Zeuge/Zeugin |  |  | [C1737-22.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Cabos, Pierre | pierre cabos | 1739-05-25 | Zeuge/Zeugin |  |  | [C1739-70.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -7996,24 +8675,25 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cabrié, Jean | jean Cabrié | 1740-02-10 | Vater |  | Huguenot (Caussade) | [C1740-19.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cadène, Louis | Louis cadene | 1740-03-01 | Zeuge/Zeugin |  |  | [C1740-31.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cadieyrac, Françoise | françoise cadieyrac | 1789-05-25 | Mutter |  | Gouzes (Saint-Sernin) | [MS1787-30.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Cagnac, Anne | Anne canhac | 1741-02-14 | Braut |  | Caussade | [C1741-23.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Cagnac, Antoine | Antoine cagnhac Laboureur | 1737-08-08 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1737-20.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Cagnac, Antoine | Antoine cagnach | 1739-07-09 | verstorben |  | Grieumard (Caussade) | [C1739-95.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cagnac, Antoine | Antoine cagnhac | 1740-10-29 | Zeuge/Zeugin |  |  | [C1740-148.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Cagnac, Antoine | Antoinne — cagnach | 1741-12-27 | Pate |  |  | [C1741-201.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cagnac, Bernard | bernard Cagnac | 1733-12-20 | Kind |  | Gouzes (Saint-Sernin) | [MS1732-15.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Cagnac, Guillaume | guillaume caignac dit Manjarel | 1737-08-15 | Kind |  | Saint-Sernin | [MS1737-13.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Cagnac, Jean | jean caignach | 1739-09-23 | Pate |  |  | [C1739-148.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Cagnac, Jean | jean canhac | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Caussade | [C1741-23.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cagnac, Jean | jean canhac | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cagnac, Jean | jean canhac | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Caussade | [C1741-23.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cagnac, Jean | jean canhac | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cagnac, Jeanne | Jeanne Canhac | 1731-05-27 | verstorben |  | Saint-Sernin | [MS1731-11.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Cagnac, Pierre | pierre cagnach masson | 1737-02-10 | Pate | maçon (Maurer) |  | [C1737a-27.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Cagnac, Raymonde | raymonde cagnhac | 1741-12-27 | Mutter |  | Grieumard (Caussade) | [C1741-201.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | de Cahuzac, Lucrèce | Lucrèce de Cahuzac de Saint-Michel, dame de Colombier | 1717-03-22 | erwähnt |  | Le Colombier | [S1908-32.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Calmettes, Claude | claude calmetes | 1737-09-03 | Zeuge/Zeugin |  | Faubourg (Caussade) | [C1737b-5.7](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Calmettes, Claude | claude calmetes | 1737-09-03 | Zeuge/Zeugin |  | Faubourg (Caussade) | [C1737b-6.7](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Calmettes, Claude | Claude calmette | 1737-12-22 | Vertreter des Paten |  |  | [C1737b-61.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Calmettes, Claude | claude calmettes | 1740-05-12 | Kind |  | Caussade | [C1740-74.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Calmettes, Claude | claude calmettes | 1740-09-27 | Zeuge/Zeugin |  |  | [C1740-131.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Calmettes, Marguerite | Margueritte calmettes | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-22.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Calmettes, Marguerite | Margueritte calmettes | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-22.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Calvet, ? | d'une fille | 1739-12-11 | verstorben |  | Caussade | [C1739-188.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Calvet, Anne | anne calvet | 1789-10-13 | Patin |  |  | [MS1787-38.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Calvet, Antoine | d'antoine Calvet | 1740-10-12 | erwähnt |  |  | [C1740-137.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -8026,18 +8706,20 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Calvet, Jeanne | jeanne calvet | 1737-01-07 | Patin |  |  | [C1737a-3.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Calvet, Jeanne | Jeanne Calvet | 1738-03-15 | verstorben |  | Caussade | [C1738-50.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Calvet, Marguerite | Margueritte calvet | 1739-02-26 | Kind |  | Caussade | [C1739-23.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Calvet, Marie-Anne | Marie Anne Calvet | 1741-03-08 | Kind |  | Caussade | [C1741-47.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Calvet, Marie-Anne | Marie Anne Calvet | 1741-03-08 | Kind |  | Caussade | [C1741-47.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Calvet, Marthe | Marthe calvet | 1739-07-03 | Patin |  |  | [C1739-93.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cam, Marie | Marie de Cam | 1733-08-03 | Patin |  | Castelnau | [MS1732-10.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Cambou, Anne | anne cambou | 1737-06-07 | verstorben |  | Grezel (Réalville) | [MS1737-6.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Cambou, Elisabeth | d'Elizabeth cambou | 1740-06-18 | Mutter |  | Caussade | [C1740-94.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cambou, Françoise | françoise cambou | 1741-08-04 | verstorben |  | Caussade | [C1741-109.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cambou, Françoise | françoise cambou | 1741-08-04 | verstorben |  | Caussade | [C1741-109.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cambou, Jacques | jacques cambou | 1739-03-03 | Vater |  | Saint-Martin (Réalville) | [C1739-25.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Cambou, Jeanne | jeanne cambou | 1741-10-27 | Mutter der Braut |  | Caussade | [C1741-176.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cambou, Joseph | joseph cambou | 1740-06-18 | Pate |  |  | [C1740-94.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cambou, Pierre | Pierre cambou | 1739-03-03 | Kind |  |  | [C1739-25.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cambou, Suzanne | susanne cambou | 1730-02-26 | Kind |  | Grézel (Réalville) | [R1730-14.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Camboulives, Antoine | Antoine camboulives | 1738-08-02 | Zeuge/Zeugin |  | Cayriech | [C1738-139.9](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cambousas, Jeanne | jeanne Cambousas | 1737-03-29 | verstorben |  | Caussade | [C1737a-47.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Caminel, Jean | jean caminel | 1741-11-02 | Ehemann | brassier (Tagelöhner) | Saint-Jean | [C1741-181.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cammas, Géraud | geraud cammas | 1737-11-28 | Zeuge/Zeugin |  |  | [C1737b-51.9](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Campion, Marie | Marie campion | 1737-10-25 | Mutter |  | Caussade | [C1737b-30.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Campion, Marie | marie campion | 1739-04-24 | Patin |  |  | [C1739-53.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8046,18 +8728,20 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Canihac, Raymonde | Raymonde canihac | 1740-09-21 | Patin |  |  | [C1740-129.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Canihac, Raymonde | Raymonde canihac | 1740-09-22 | Braut |  | Grieumard (Caussade) | [C1740-130.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cantarel, Anne | anne cantarel | 1788-04-27 | Mutter |  | Saint-Sernin | [MS1787-12.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Cantarel, Elisabeth | Elizabeth cantarel | 1741-04-15 | Patin |  |  | [C1741-59.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cantarel, Elisabeth | Elizabeth cantarel | 1741-04-15 | Patin |  |  | [C1741-59.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cantarel, Jeanne | jeanne cantarel | 1738-02-11 | Patin |  | Caussade | [C1738-28.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Cantarel, Jeanne | Jeanne cantarel | 1741-11-02 | verstorben |  | Grifolet (Caussade) | [C1741-181.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Canteclar, Marie | marie canteclar | 1738-04-15 | Mutter des Bräutigams |  | Caussade | [C1738-62.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Caors, ? | Mr Caors vicaire | 1755-01-29 | erwähnt | vicaire (Vikar) | Septfonds | [MS1755-2.11](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Caors, Jean Antoine | jean antoine Caors | 1747-10-18 | Pate |  |  | [C1747-1.4](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Capdeville, Martial | Martial capdeville | 1740-06-01 | Ehemann | travailleur (Arbeiter) | Mirabel | [C1740-85.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Capelle, Bernard | bernard capele | 1741-02-08 | Ehemann | charpentier (Zimmermann) | Caussade | [C1741-16.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Capelle, Bernard | bernard capele | 1741-02-08 | Ehemann | charpentier (Zimmermann) | Caussade | [C1741-16.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Capelle, Marguerite | Marguerite Capelle | 1755-03-09 | Mutter |  | Saint-Sernin | [MS1755-4.3](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Capin, ? | m<onsieu>r capin curé | 1737-01-22 | erwähnt | curé (Pfarrer) | Lapenche | [C1737a-12.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Capsal, Jean | jean capsal | 1741-08-01 | Vater der Braut |  | Cayriech | [C1741-107.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Capsal, Jean | jean capsal | 1741-08-01 | Vater der Braut |  | Cayriech | [C1741-107.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Capy, Anne | anne capy | 1731-02-01 | Braut |  | Réalville | [R1731-10.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Capy, Antoinette | anthoinete de capy | 1731-04-26 | Braut |  | Réalville | [R1731-29.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| Carbonel, Antoine | d'Antoine carbonel | 1741-10-06 | Zeuge/Zeugin |  |  | [C1741-163.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Carbonel, Pierre | pierre carbonel | 1739-08-23 | Pate |  |  | [C1739-137.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Carbonnel, Antoine | antoine Carbonnél pere à l'épous | 1732-09-16 | Vater des Bräutigams |  | Saint-Sernin | [MS1731-21.3](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Carbonnel, Antoine | antoine Carbounel | 1733-07-12 | Kind |  | Saint-Sernin | [MS1732-9.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
@@ -8077,12 +8761,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Carnejat, Jacques | Jacques Carnejat | 1740-08-16 | Kind |  | Caussade | [C1740-118.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Carrat, Marie | Marie carrat | 1739-08-23 | Patin |  |  | [C1739-137.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Carrat, Marie | marie carrat | 1739-10-20 | Patin |  |  | [C1739-162.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Carrel, Antoinette | toinette — carrel | 1741-02-09 | Mutter des Bräutigams |  | Caussade | [C1741-18.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Carrel, Antoinette | toinette — carrel | 1741-02-09 | Mutter des Bräutigams |  | Caussade | [C1741-18.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Carrel, Jean | jean Carrel | 1771-10-07 | Pate |  |  | [R1771-6.4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Carrié, Antoinette | toinette carrié | 1738-12-02 | Patin |  |  | [C1738b-40.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Cartel, Marguerite | Marguerite cartel | 1738-01-04 | verstorben |  | Saint-Sernin | [MS1737-19.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Cas, Marguerite | Margueritte cas | 1740-08-29 | Patin |  |  | [C1740-121.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cas, Marguerite | margueritte cas | 1741-03-05 | Patin |  |  | [C1741-45.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cas, Marguerite | margueritte cas | 1741-03-05 | Patin |  |  | [C1741-45.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cas, Pierre | pierre cas | 1738-03-23 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1738-54.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Casaux, Jean | jean casaux | 1739-05-10 | Vater | brassier (Tagelöhner) | Julia (Caussade) | [C1739-60.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Casaux, Jeanne | Jeanne casaux | 1739-05-10 | Kind |  | Julia (Caussade) | [C1739-60.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8090,11 +8774,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cassaignes, Etienne | Etiene cassaignes charpantier | 1737-01-06 | Vater | charpentier (Zimmermann) | Caussade | [C1737a-4.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cassaignes, Guillaume | guillaume cassaignes | 1738-02-10 | Zeuge/Zeugin | charpentier (Zimmermann) |  | [C1738-26.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cassaignes, Guillaume | guillaume cassaignes | 1738-07-07 | Zeuge/Zeugin |  |  | [C1738-117.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Cassaignes, Jean | jean cassaignes | 1742-01-17 | Pate |  |  | [C1742-7.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Cassaignes, Jeanne | jeanne cassaignes | 1741-11-12 | Mutter |  | Caussade | [C1741-186.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cassaignes, Joseph | joseph cassaignes | 1737-06-23 | verstorben |  | Caussade | [C1737a-78.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cassaignes, Marguerite | Marguerite cassaignes | 1737-01-06 | Kind |  | Caussade | [C1737a-4.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cassaignes, Marguerite | Margueritte cassaignes | 1738-07-07 | verstorben |  | Caussade | [C1738-117.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cassan, Bernard | bernard cassan | 1738-04-25 | Vertreter des Paten | marchand (Kaufmann) |  | [C1738-67.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Cassan, Bernard | bernard cassan | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-87.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cassan, Bernard | bernard cassan | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-87.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cassan, Catherine | Catherine Cassan | 1735-12-18 | Patin |  |  | [MS1735-15.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Cassan, Catherine | catherine cassan | 1737-12-03 | Patin |  |  | [C1737b-53.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Cassan, Catherine | catherine cassan | 1738-04-25 | Patin |  | Caussade | [C1738-67.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8104,8 +8790,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cassan, Françoise | françoise cassan | 1737-01-04 | Patin |  |  | [C1737a-2.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cassan, Françoise | françoise cassan | 1738-01-12 | Patin |  |  | [C1738-7.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cassan, Françoise | françoise cassan | 1740-05-08 | Patin |  |  | [C1740-73.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cassan, Françoise | françoise cassan | 1741-02-26 | Patin |  |  | [C1741-40.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cassan, Françoise | françoise cassan | 1741-05-25 | Braut |  | Caussade | [C1741-87.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cassan, Françoise | françoise cassan | 1741-02-26 | Patin |  |  | [C1741-40.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cassan, Françoise | françoise cassan | 1741-05-25 | Braut |  | Caussade | [C1741-87.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Castagné, Jean | jean castagné | 1736-12-23 | Vater |  | Saint-Sernin | [MS1735-26.2](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Castagné, Jean | jean [castagné] | 1736-12-31 | Vater |  | Saint-Sernin | [MS1735-27.2](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Castel, Jacquette | iaquette de Castel | 1730-06-04 | Patin |  | Reuele [?] | [U1730-1.5](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
@@ -8119,6 +8805,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Catusse, Antoinette | antoinette catusse | 1737-05-16 | Mutter |  | Caussade | [C1737a-60.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Catusse, Antoinette | antoinette catusse | 1737-05-16 | Patin |  |  | [C1737a-60.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Catusse, Jean | Jean catusse | 1740-03-22 | verstorben | brassier (Tagelöhner) | Sartré (Caussade) | [C1740-42.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Catusse, Jeanne | jeanne catusse | 1742-02-01 | Mutter des Bräutigams |  | Septfonds | [C1742-12.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Catusse, Louise | Louise catusse | 1741-10-01 | Patin |  |  | [C1741-159.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Catusse, Marguerite | marguerite catusse | 1737-11-21 | Patin |  | Moulet (Caussade) | [C1737b-45.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Catusse, Marie | marie de catusse | 1730-09-30 | verstorben |  | Mauris (Le Colombier) | [LC1730-14.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Catusse, Marie | marie catusse | 1738-10-02 | Mutter des Bräutigams |  | Cayriech | [C1738b-7.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -8147,14 +8835,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cavalié, Antoine | Antoine cavalié | 1738-03-02 | Pate | serrurier (Schlosser) |  | [C1738-40.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cavalié, Antoine | Antoine cavalié | 1739-04-26 | Pate | serrurier (Schlosser) |  | [C1739-55.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cavalié, Antoine | d'Antoine cavalié | 1740-11-10 | Zeuge/Zeugin |  |  | [C1740-160.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cavalié, Antoine | Antoine cavalié | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cavalié, Antoine | Antoine cavalié | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cavalié, Antoine | antoine cavalié | 1789-09-20 | verstorben |  | Saint-Sernin | [MS1787-36.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Cavalié, Antoine | antoine cavalié | 1789-09-20 | Zeuge/Zeugin |  |  | [MS1787-36.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Cavalié, Antoinette | toinette cavalié | 1739-03-08 | Kind |  | Caussade | [C1739-28.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Cavalié, Bertrand | bertrand cavalié | 1741-06-06 | Vater der Braut | marchand (Kaufmann) | Caussade | [C1741-89.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cavalié, Bertrand | bertrand cavalié | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cavalié, Bertrand | bertrand cavalié | 1741-06-06 | Vater der Braut | marchand (Kaufmann) | Caussade | [C1741-89.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cavalié, Bertrand | bertrand cavalié | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cavalié, Françoise | fransoise de caualie | 1730-11-28 | Patin |  |  | [LC1730-17.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Cavalié, Françoise | françoise cavalié | 1737-11-01 | Patin |  | Caussade | [C1737b-35.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Cavalié, Françoise | françoise cavalié | 1741-12-25 | Kind |  | Caussade | [C1741-200.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cavalié, Jean | jean Cavalié | 1737-09-24 | Vertreter des Paten | serrurier (Schlosser) | Caussade | [C1737b-18.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Cavalié, Jean | jean cavalié | 1737-10-27 | Pate |  |  | [C1737b-31.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Cavalié, Jean | jean cavalié | 1738-01-14 | Bräutigam |  | Lavaurette | [C1738-9.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8162,7 +8851,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cavalié, Jean | Jean Cavalié | 1738-11-13 | Pate |  |  | [C1738b-27.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Cavalié, Jean | Jean cavalié | 1740-12-18 | Kind |  | Caussade | [C1740-176.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cavalié, Jean | Jean cavalié | 1740-12-18 | Vertreter des Paten | forgeron (Schmied) |  | [C1740-176.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cavalié, Jean-Antoine | jean Antoine cavalié | 1741-09-10 | verstorben |  | Caussade | [C1741-142.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cavalié, Jean | jean cavalié | 1742-02-15 | Pate | forgeron (Schmied) |  | [C1742-17.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Cavalié, Jean-Antoine | jean Antoine cavalié | 1741-09-10 | verstorben |  | Caussade | [C1741-142.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cavalié, Jeanne | jeanne Cavalié | 1737-07-28 | Mutter der Braut |  | Saint-Julien | [C1737-12.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Cavalié, Jeanne | jeanne cavalié | 1737-10-27 | Kind |  | Caussade | [C1737b-31.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Cavalié, Jeanne | jeanne cavalié | 1737-10-27 | Patin |  | Caussade | [C1737b-31.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8174,7 +8864,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cavalié, Marguerite | Margueritte cavalié | 1740-07-23 | Mutter |  | Caussade | [C1740-111.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cavalié, Marie | marie cavaillé / marie de cavalie | 1737-08-18 | Patin |  | Caussade | [C1737-26.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Cavalié, Marie | Marie cavalié | 1739-10-18 | Patin |  |  | [C1739-159.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Cavalié, Marie | Marie cavalié | 1741-06-06 | Braut |  | Caussade | [C1741-89.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cavalié, Marie | Marie cavalié | 1741-06-06 | Braut |  | Caussade | [C1741-89.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cavalié, Pétronille | petronille cavalié de pradines | 1740-12-18 | Patin |  |  | [C1740-176.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cavalié, Pierre | pierre cavalié | 1738-01-14 | Zeuge/Zeugin |  | Lavaurette | [C1738-9.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cavalié, Pierre | pierre cavalié | 1738-10-16 | Pate |  |  | [C1738b-14.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -8182,20 +8872,28 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cayla, Antoine | anthoine Cayla | 1729-08-14 | Pate |  |  | [R1729-2.4](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | Cayla, Catherine | Catherine de cayla | 1729-08-14 | Kind |  | Ratié (Réalville) | [R1729-2.1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | Cayla, Catherine | catherine cayla | 1738-06-22 | Patin |  |  | [C1738-107.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Cayla, Catherine | catherine cayla | 1741-11-09 | Braut |  | Caussade | [C1741-184.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cayla, Jean | jean cayla | 1742-01-31 | Vater der Braut | tailleur (Schneider) | Caussade | [C1742-10.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Cayla, Jean | jean cayla | 1742-01-31 | Zeuge/Zeugin |  |  | [C1742-10.11](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Cayla, Jeanne | jeanne cayla | 1740-09-22 | Mutter des Bräutigams |  | Lugan-Bas (Monteils) | [C1740-130.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Cayla, Jeanne | jeanne cayla de lugan | 1741-12-27 | Patin |  |  | [C1741-201.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayla, Marie | Marie cayla | 1738-02-23 | Kind |  | Pachthof des Notars Teulières (Saint-Sernin) | [MS1737-25.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
+| Cayla, Marie | marie cayla | 1742-01-31 | Braut |  | Caussade | [C1742-10.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Cayla, Marie-Anne | Marie Anne quayla | 1739-08-23 | Kind |  | Caussade | [C1739-137.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cayla, Pierre | pierre quayla | 1739-08-23 | Vater |  | Caussade | [C1739-137.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Cayrou, Anne | Anne cayrou | 1741-08-12 | Braut |  | Caussade | [C1741-116.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cayla, Pierre | pierre cayla | 1741-11-09 | Vater der Braut | tailleur (Schneider) | Caussade | [C1741-184.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cayla, Pierre | pierre cayla | 1741-11-09 | Zeuge/Zeugin |  |  | [C1741-184.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cayrou, Anne | Anne cayrou | 1741-08-12 | Braut |  | Caussade | [C1741-116.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayrou, Antoine | Antoine cayrou brassier | 1737-06-09 | Vater | brassier (Tagelöhner) | Caussade | [C1737a-70.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Cayrou, Claire | Claire Cayrou | 1741-10-23 | verstorben |  | Caussade | [C1741-172.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayrou, Elisabeth | Elizabeth cayrou | 1737-07-07 | Hebamme | sage-femme (Hebamme) | Caussade | [C1737-5.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Cayrou, Elisabeth | Elizabeth cayrou | 1741-08-12 | Mutter des Bräutigams |  | Caussade | [C1741-116.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cayrou, Elisabeth | Elizabeth cayrou | 1741-08-12 | Mutter des Bräutigams |  | Caussade | [C1741-116.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayrou, Gabert | gabert cayrou | 1737-01-04 | Pate |  |  | [C1737a-2.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Cayrou, Gabert | gabert cayrou | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cayrou, Gabert | gabert cayrou | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayrou, Jean | jean cayrou tamisier | 1737-03-05 | Bräutigam | tamisier (Siebmacher) | Caussade | [C1737a-37.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cayrou, Jean | jean cayrou | 1737-06-09 | Kind |  | Caussade | [C1737a-70.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Cayrou, Jean | jean cayrou | 1741-08-12 | Vater der Braut | tamisier (Siebmacher) | Caussade | [C1741-116.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cayrou, Jean | jean cayrou | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cayrou, Jean | jean cayrou | 1741-08-12 | Vater der Braut | tamisier (Siebmacher) | Caussade | [C1741-116.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cayrou, Jean | jean cayrou | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cayrou, Marguerite | Margueritte cayrou | 1739-02-26 | Patin |  |  | [C1739-23.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cayrou, Pierre | pierre Cayrou | 1732-10-18 | Pate |  |  | [MS1732-2.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Caysac, Antoine | Antoine caysac | 1737-11-01 | Pate | travailleur (Arbeiter) | Montdoumerc | [C1737b-35.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8203,46 +8901,50 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Caysac, Gabriel | gabriel caysac | 1737-11-01 | Vater | cordonnier (Schuhmacher) | Caussade | [C1737b-35.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Cayssac, Gabriel | gabriel cayssac | 1739-09-21 | Pate | cordonnier (Schuhmacher) |  | [C1739-146.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cebrié, Jean | iean cebrié | 1730-11-07 | Zeuge/Zeugin |  |  | [U1730-7.7](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Cesse, Guillaume | guillaume cesse | 1741-04-03 | Vater | travailleur (Arbeiter) | Caussade | [C1741-57.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cesse, Guillaumette | guillaumette cesse | 1741-04-03 | Kind |  | Caussade | [C1741-57.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cesse, Jean | jean cesse | 1741-04-03 | Pate |  |  | [C1741-57.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cesse, Guillaume | guillaume cesse | 1741-04-03 | Vater | travailleur (Arbeiter) | Caussade | [C1741-57.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cesse, Guillaumette | guillaumette cesse | 1741-04-03 | Kind |  | Caussade | [C1741-57.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cesse, Jean | jean cesse | 1741-04-03 | Pate |  |  | [C1741-57.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Chalone, Marie | marie de chalone epouse darnaud delmas | 1730-01-19 | Patin |  |  | [LC1730-2.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Chambert, Pierre | Pierre chambért dit barlan | 1735-06-24 | verstorben |  | Saint-Sernin | [MS1735-12.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Chanabé, Anne | anne Chanabé | 1735-01-06 | Mutter |  | Saint-Sernin | [MS1735-1.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
-| Chanteloup, Claude | claude chanteloup | 1741-02-15 | Pate |  |  | [C1741-32.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Chanteloup, Claude | claude chanteloup | 1741-02-15 | Pate |  |  | [C1741-32.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Charrel, Pierre | s.r pierre charrel | 1730-05-02 | Vertreter des Paten |  |  | [R1730-24.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Chastain, Pierre | pierre chastain | 1738-08-01 | Zeuge/Zeugin |  |  | [C1738-138.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Chaubard, Antoine | antoine chaubard aubergiste | 1787-10-20 | Vater | aubergiste (Gastwirt) | Caussade | [MS1787-3.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Chaubard, Jean | jean chaubard | 1787-10-20 | verstorben |  | Caussade | [MS1787-3.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Chaubin, Antoine | Antoine chaubin | 1738-02-02 | Kind |  | Caussade | [C1738-16.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Chaubin, Pierre | pierre chaubin | 1741-03-16 | Kind |  | Caussade | [C1741-52.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Chervi, Thérèse | therese chervi | 1739-06-10 | Mutter der Braut |  | Caussade | [C1739-80.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Clamans, Jean | feu jean clamans brassier | 1737-03-05 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1737a-36.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Clamens, Marie | Marie Claméns | 1731-02-11 | Patin |  | Caussade | [MS1731-4.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Claret, Catherine | catherine claret | 1747-10-22 | Mutter |  | Caussade | [C1747-3.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Claris, Jean | jean claris | 1738-10-14 | Ehemann | cordier (Seiler) | Caussade | [C1738b-13.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Claris, Jean | jean claris | 1741-11-09 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1741-184.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Claris, Marie | marie claris | 1738-02-18 | Mutter des Bräutigams |  | Caussade | [C1738-33.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Claris, Marie | Marie claris | 1738-04-27 | Patin |  |  | [C1738-73.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Claris, Marie | Marie Claris | 1740-06-07 | Patin |  |  | [C1740-90.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Claris, Pierre | pierre claris | 1738-02-09 | Vater |  | Caussade | [C1738-23.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Claris, Raymond | Raymond claris | 1738-02-09 | Kind |  | Caussade | [C1738-23.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Clausel, Delphine | delphine clausel | 1741-04-19 | Mutter der Braut |  | Caussade | [C1741-63.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Clausel, Delphine | delphine clausel | 1741-04-19 | Mutter der Braut |  | Caussade | [C1741-63.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Claux, Marie | marie claux | 1730-02-12 | Mutter |  | Réalville | [R1730-9.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Clauzel, Anne | anne de clauzel vefve | 1730-12-31 | verstorben |  | Réalville | [R1730-57.1](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Clavières, Marguerite | margueritte clavieres de perry | 1741-06-29 | Patin |  |  | [C1741-97.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Clavié, Catherine | catherine clavié | 1741-10-27 | Mutter des Bräutigams |  | Saint-Fleurien | [C1741-176.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clavières, Marguerite | margueritte clavieres de perry | 1741-06-29 | Patin |  |  | [C1741-97.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Anne | Anne clemans | 1742-02-01 | Kind |  | Caussade | [C1742-11.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Clémens, Antoine | Antoine clemens | 1740-07-25 | Vertreter des Paten |  |  | [C1740-112.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Clémens, Antoine | Antoine clemens | 1741-02-14 | Bräutigam | boulanger (Bäcker) | Caussade | [C1741-27.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Clemens, Marie | marie de clemens | 1729-09-18 | Patin |  |  | [R1729b-5.5](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
-| Clémens, Marie | Marie clemens | 1741-09-01 | verstorben |  | La Biasse (Monteils) | [C1741-132.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Clémens, Raymond | raymond clemens | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | La Biasse (Monteils) | [C1741-27.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Clémens, Raymond | raymond clemens | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Clémens, Raymond | raymond clemens | 1741-09-01 | Vater | laboureur (Bauer mit eigenem Gespann) | La Biasse (Monteils) | [C1741-132.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Clémens, Raymond | raymond clemens | 1741-09-01 | Zeuge/Zeugin |  |  | [C1741-132.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Clémens, Marie | Marie clemens | 1741-09-01 | verstorben |  | La Biasse (Monteils) | [C1741-132.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Raymond | raymond clemens | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | La Biasse (Monteils) | [C1741-27.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Raymond | raymond clemens | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Raymond | raymond clemens | 1741-09-01 | Vater | laboureur (Bauer mit eigenem Gespann) | La Biasse (Monteils) | [C1741-132.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Raymond | raymond clemens | 1741-09-01 | Zeuge/Zeugin |  |  | [C1741-132.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Clémens, Raymond | raymond — clemans | 1742-02-01 | Pate |  |  | [C1742-11.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Clément, Henri-Jacques | henry jacques clement | 1739-03-15 | Kind |  | Caussade | [C1739-31.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Clement, Jean | S.r jean Clement | 1737-07-07 | Pate | maître d'hôtel (Haushofmeister) | Versailles / Colombié | [C1737-4.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Clément, Jean | jean clement | 1739-03-15 | Vater | traiteur (Speisewirt) | Caussade | [C1739-31.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Coignet, Jean | Jean coignét | 1735-03-19 | Zeuge/Zeugin |  |  | [MS1735-5.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
-| Colon, Pierre | pierre colon | 1741-03-16 | Pate | chapelier (Hutmacher) |  | [C1741-52.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Colom, ? | sieur colom | 1742-01-13 | erwähnt |  |  | [C1742-5.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Colombière, Guillaumette | guillaumette Colombiere | 1741-09-30 | verstorben |  | Caussade | [C1741-157.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Colon, Pierre | pierre colon | 1741-03-16 | Pate | chapelier (Hutmacher) |  | [C1741-52.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Combarieu, Marie | marie combarieu | 1737-08-04 | verstorben |  | Caussade | [C1737-18.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Combarieu, Mathurin | Mathurin combarieu | 1739-10-18 | Kind |  | Caussade | [C1739-159.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Combarieu, Mathurin | Mathurin combarieu | 1739-10-18 | Pate |  |  | [C1739-159.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8259,10 +8961,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Combettes, Pierre | pierre combettes | 1787-10-20 | Zeuge/Zeugin |  | Saint-Sernin | [MS1787-3.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Combettes, Pierre | pierre combettes | 1788-05-13 | Vater |  | Saint-Sernin | [MS1787-14.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Combettes, Pierre Vital | pierre vital combettes | 1789-10-31 | Vater |  | Marinis (Saint-Sernin) | [MS1787-39.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Condi, Anne | d'Anne condi | 1741-02-02 | Mutter |  | Souillé (Caussade) | [C1741-11.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Condi, Antoinette | toinette condi | 1738-04-26 | verstorben |  | Caussade | [C1738-70.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Condi, Marie | marie de condi | 1737-09-11 | Mutter |  | Saint-Sernin | [MS1737-14.3](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Condi, Marie | Marie condy | 1739-09-17 | Kind |  | Caussade | [C1739-144.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Condi, Marie | marie condi | 1742-02-15 | Patin |  |  | [C1742-17.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Condi, Pierre | pierre condi | 1738-04-26 | Vater | brassier (Tagelöhner) | Caussade | [C1738-70.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Condi, Pierre | pierre condi | 1738-04-26 | Zeuge/Zeugin |  |  | [C1738-70.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Condi, Pierre | pierre Condy | 1739-09-17 | Vater |  | Caussade | [C1739-144.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8270,21 +8972,21 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Constans, Jean | Jean constans | 1731-04-26 | Zeuge/Zeugin |  |  | [R1731-29.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Constans, Jean | Jean constans cordonier | 1731-05-20 | Pate | cordonnier (Schuhmacher) |  | [R1731-33.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Constans, Pierre | pierre constans | 1730-02-21 | Zeuge/Zeugin |  |  | [R1730-13.4](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Conte, Antoine | Antoine conte | 1741-09-04 | verstorben |  | Souillé (Caussade) | [C1741-135.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Conte, Antoine | Antoine conte | 1741-09-04 | Vater | travailleur (Arbeiter) | Souillé (Caussade) | [C1741-135.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Conte, Antoine | Antoine conte | 1741-09-04 | Zeuge/Zeugin |  |  | [C1741-135.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Conte, Antoinette | toinette conte | 1741-05-01 | Patin |  |  | [C1741-71.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Conte, Antoine | Antoine conte | 1741-09-04 | verstorben |  | Souillé (Caussade) | [C1741-135.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Conte, Antoine | Antoine conte | 1741-09-04 | Vater | travailleur (Arbeiter) | Souillé (Caussade) | [C1741-135.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Conte, Antoine | Antoine conte | 1741-09-04 | Zeuge/Zeugin |  |  | [C1741-135.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Conte, Antoinette | toinette conte | 1741-05-01 | Patin |  |  | [C1741-71.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Conté, Jean | jean conté | 1739-09-01 | Vater der Braut | tailleur (Schneider) | Caussade | [C1739-141.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Conte, Jean Baptiste | jean Baptiste Conte | 1797-12-23 | verstorben | jardinier (Gärtner) | Hugau / Colombier (Caussade) | [C1797-5.1](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
-| Conte, Jeanne | jeanne conte | 1741-05-25 | Mutter des Bräutigams |  | Pervillac (Lauzerte) | [C1741-87.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Conte, Jeanne | jeanne conte | 1741-05-25 | Mutter des Bräutigams |  | Pervillac (Lauzerte) | [C1741-87.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Conté, Jeanne | jeanne conté | 1789-12-10 | Mutter |  | Saint-Sernin | [MS1787-41.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Conté, Pierre | pierre conté | 1737-03-05 | Vater der Braut |  | Grezel (Réalville) | [C1737a-38.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Costes, Jean | iean Costes | 1730-09-24 | Bräutigam |  |  | [U1730-8.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Costes, Jean | jean costes | 1741-06-06 | Bräutigam | cordonnier (Schuhmacher) | Montpezat | [C1741-89.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Costes, Jean | jean costes | 1741-06-06 | Vater des Bräutigams | sarger (Sergeweber) | Montpezat | [C1741-89.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Costes, Jean | jean costes | 1741-06-06 | Zeuge/Zeugin | menuisier (Tischler) |  | [C1741-89.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Costes, Jean | jean costes | 1741-06-06 | Bräutigam | cordonnier (Schuhmacher) | Montpezat | [C1741-89.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Costes, Jean | jean costes | 1741-06-06 | Vater des Bräutigams | sarger (Sergeweber) | Montpezat | [C1741-89.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Costes, Jean | jean costes | 1741-06-06 | Zeuge/Zeugin | menuisier (Tischler) |  | [C1741-89.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Coudene, Marguerite | marguerite Coudene | 1797-12-05 | Mutter |  | La Bénéchie (Caussade) | [C1797-1.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
-| Couderc, Antoinette | toinette couderc | 1741-03-06 | verstorben |  | La Rengade (Caussade) | [C1741-46.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Couderc, Antoinette | toinette couderc | 1741-03-06 | verstorben |  | La Rengade (Caussade) | [C1741-46.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Couderc, Guillaume | guillaume couderc | 1738-09-04 | Vater | brassier (Tagelöhner) | Souillé (Caussade) | [C1738-153.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Couderc, Jean | jean couderc | 1787-10-21 | Pate |  | Blaujou (Labenèche) | [MS1787-4.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Couderc, Jeanne | Jeanne de couderc | 1731-04-08 | Patin |  |  | [R1731-27.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -8313,27 +9015,31 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Courdesse, Jeanne | jeanne courdesse | 1739-07-29 | Patin |  |  | [C1739-114.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Courdesse, Marguerite | marguerite courdeche | 1788-08-05 | verstorben |  | Saint-Sernin | [MS1787-16.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Cournil, Marguerite | margueritte cournil | 1738-08-05 | Patin |  |  | [C1738-140.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Cournut, Jean-Isaac | jean jzaac cournut | 1741-02-21 | Pate | marchand (Kaufmann) |  | [C1741-36.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cournut, Jean-Isaac | jean jzaac cournut | 1741-02-21 | Pate | marchand (Kaufmann) |  | [C1741-36.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cournut, Joseph | joseph cournut | 1738-06-03 | Zeuge/Zeugin |  |  | [C1738-88.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Couronne, Anne | Anne couronne | 1740-11-27 | Patin |  |  | [C1740-168.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Couronne, Antoine | Antoine couronne | 1741-07-14 | Kind |  | Caussade | [C1741-100.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Couronne, Antoine | Antoine couronne | 1741-07-14 | Kind |  | Caussade | [C1741-100.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Couronne, Guillaume | guillaume Couronne | 1737-10-20 | Pate |  | Belfort | [C1737b-27.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Couronne, Guillaume | guillaume couronne | 1739-08-12 | Zeuge/Zeugin | peigneur de laine (Wollkämmer) |  | [C1739-129.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Couronne, Jacques | jacques couronne | 1741-07-14 | Vater | bourgeois (Bürger) | Caussade | [C1741-100.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Couronne, Guillaume | guillaume couronne | 1741-10-27 | Bräutigam | peigneur de laine (Wollkämmer) | Caussade | [C1741-176.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Couronne, Jacques | jacques couronne | 1741-07-14 | Vater | bourgeois (Bürger) | Caussade | [C1741-100.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Couronne, Jean | jean couronne | 1741-10-27 | Vater des Bräutigams | travailleur (Arbeiter) | Saint-Fleurien | [C1741-176.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Couronne, Jean | jean couronne | 1741-10-27 | Zeuge/Zeugin |  |  | [C1741-176.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Couronne, Marguerite | Margueritte couronne | 1741-12-27 | Patin |  |  | [C1741-202.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Couronne, Pierre | pierre couronne | 1739-04-10 | verstorben | brassier (Tagelöhner) | Les Granges (Caussade) | [C1739-46.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Couronne, Pierre | pierre couronne | 1739-04-10 | Zeuge/Zeugin |  |  | [C1739-46.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Courpet, Etienne | Etienne courpét | 1741-03-08 | Pate |  |  | [C1741-48.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Courpet, Guillaume | Guillaume Courpét | 1741-03-08 | Vater |  | La Rengade (Caussade) | [C1741-48.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Courpet, Jeanne | jeanne Courpét | 1741-03-08 | Kind |  | La Rengade (Caussade) | [C1741-48.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Courpet, Jeanne | jeanne Courpét | 1741-03-08 | Patin |  |  | [C1741-48.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Courpet, Etienne | Etienne courpét | 1741-03-08 | Pate |  |  | [C1741-48.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Courpet, Jeanne | jeanne Courpét | 1741-03-08 | Patin |  |  | [C1741-48.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Courpetis, Etienne | étine courputis | 1738-01-14 | Zeuge/Zeugin |  | Caussade | [C1738-9.10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Courpetis, Etienne | d'êtienne courpetis | 1742-02-05 | Zeuge/Zeugin |  |  | [C1742-13.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Courpetis, Guillaume | guillaume courpetis | 1742-02-05 | Zeuge/Zeugin |  |  | [C1742-13.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Courpetis, Jean | jean courpetis | 1739-07-27 | Zeuge/Zeugin |  |  | [C1739-112.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Courtés, Antoine | d'Antoine courtés | 1737-10-11 | Ehemann | brassier (Tagelöhner) | Grifolet (Caussade) | [C1737b-24.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Courtés, Antoine | d'Antoine courtés | 1740-03-27 | Zeuge/Zeugin |  |  | [C1740-48.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Courtés, Arnaud | arnaud courtes | 1730-07-24 | Pate |  |  | [LC1730-11.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Courtés, François | françois courtés | 1737-10-11 | Zeuge/Zeugin |  |  | [C1737b-24.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Courtés, François | françois courtés | 1740-03-27 | Zeuge/Zeugin |  |  | [C1740-48.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Courtés, François | françois courtés | 1741-04-29 | Zeuge/Zeugin |  |  | [C1741-68.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Courtés, François | françois courtés | 1741-04-29 | Zeuge/Zeugin |  |  | [C1741-68.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Courtés, Guillaume | guillaume [courtes] | 1730-07-24 | Vater |  | Le Colombier | [LC1730-11.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Courtés, Jean | jean courtés tisseran | 1737-01-22 | Pate | tisserand (Weber) |  | [C1737a-11.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Courtés, Jean | jean courtés | 1737-04-11 | Zeuge/Zeugin |  |  | [C1737a-53.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -8341,25 +9047,28 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Courtés, Jean | jean courtés | 1747-10-22 | Vater | tisserand (Weber) | Caussade | [C1747-3.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Courtés, Jeanne | jeanne courtés | 1740-08-15 | Mutter |  | Caussade | [C1740-117.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Courtés, Jeanne | jeanne courtés | 1747-10-22 | Kind |  | Caussade | [C1747-3.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
-| Courtés, Pierre | pierre courtés | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-84.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Courtés, Pierre | pierre courtés | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-84.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Courtés, Pierre | pierre courtés | 1742-01-30 | Zeuge/Zeugin |  |  | [C1742-9.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Courtés, Raymonde | raimonde courtes | 1730-07-24 | Kind |  | Le Colombier | [LC1730-11.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Courtisan, Guillaumette | guillaumette courtisan | 1741-09-10 | verstorben |  | La Rengade (Caussade) | [C1741-143.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Courtisan, Guillaumette | guillaumette courtisan | 1741-09-10 | verstorben |  | La Rengade (Caussade) | [C1741-143.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Coustou, Pierre | pierre coustou dit perry | 1735-11-06 | Pate |  |  | [MS1735-14.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
-| Coustut, Marie | marie coustut | 1741-02-14 | Mutter des Bräutigams |  | Lauconnie (Caussade) | [C1741-24.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Coustut, Marie | marie coustut | 1741-02-14 | Mutter des Bräutigams |  | Lauconnie (Caussade) | [C1741-24.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Coutarel, Anne | Anne coutarel | 1737-08-27 | verstorben |  | Caussade | [C1737b-3.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Coxas, ? | M.e Coxas | 1771-10-02 | erwähnt | vicaire (Vikar) | Caussade | [R1771-4.16](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Crabié, Jean | Jean [Crabié] | 1732-10-18 | Vater |  | Saint-Sernin | [MS1732-2.2](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Crabié, Jean | jean crabié | 1738-03-09 | Pate |  | Réalville | [C1738-46.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Crabié, Marguerite | Margueritte crabié | 1741-08-24 | verstorben |  | Boyse (Caussade) | [C1741-127.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Crabié, Marguerite | Margueritte crabié | 1741-08-24 | verstorben |  | Boyse (Caussade) | [C1741-127.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Crabié, Marie | Marie Crabié | 1732-10-18 | Kind |  | Saint-Sernin | [MS1732-2.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Crabié, Marie | marie crabié | 1738-03-09 | Patin |  | Caussade | [C1738-46.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Crabié, Marthe | marthe crabié | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-27.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Crabié, Pierre | pierre crabié | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-127.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Crabié, Pierre | pierre crabié | 1741-09-07 | Zeuge/Zeugin |  |  | [C1741-137.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Crabié, Marthe | marthe crabié | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-27.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Crabié, Pierre | pierre crabié | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-127.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Crabié, Pierre | pierre crabié | 1741-09-07 | Zeuge/Zeugin |  |  | [C1741-137.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Crabillac, Guillaumette | guillaumette de crabillac | 1730-02-09 | Braut |  | Réalville | [R1730-7.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Crabillac, Marie | Marie de crabilac | 1730-06-06 | verstorben |  | Réalville | [R1730-30.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Crantele, Jean | jean crantele | 1738-03-15 | Zeuge/Zeugin |  |  | [C1738-49.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Cray, Pétronille | petronille cray | 1741-03-15 | Kind |  | Caussade | [C1741-51.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Crantelle, Jean | Jean Crantele | 1742-01-13 | Zeuge/Zeugin |  |  | [C1742-5.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Crantelle, Jeanne | jeanne crantele | 1742-02-06 | Mutter des Bräutigams |  | Saint-Martin | [C1742-14.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Cray, Pétronille | petronille cray | 1741-03-15 | Kind |  | Caussade | [C1741-51.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Crays, Antoinette | toinette Cray | 1740-07-21 | Kind |  | La Rengade (Caussade) | [C1740-110.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Crays, Guillaume | guillaume crays | 1739-10-27 | Vater des Bräutigams |  | La Grave (Monteils) | [C1739-168.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Crays, Pierre | pierre crays | 1739-10-27 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1739-168.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8371,7 +9080,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cros, Anne | Anne cros | 1738-05-04 | Patin |  |  | [C1738-78.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cros, Anne | Anne cros de caissagne | 1739-12-27 | Patin |  |  | [C1739-196.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cros, Anne | Anne cros | 1740-07-28 | Patin |  |  | [C1740-113.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cros, Anne | Anne cros de cassaigne | 1741-02-15 | Patin |  |  | [C1741-32.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cros, Anne | Anne cros de cassaigne | 1741-02-15 | Patin |  |  | [C1741-32.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cros, Antoine | Antoine cros | 1740-11-07 | Pate |  |  | [C1740-158.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Cros, Antoinette | toinete cros | 1738-02-09 | Mutter |  | Caussade | [C1738-23.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Cros, Elisabeth | Elizabeth cros | 1739-05-26 | verstorben |  | Caussade | [C1739-72.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8379,8 +9088,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Cros, Jean | jean cros cordonier | 1737-06-09 | Pate | cordonnier (Schuhmacher) |  | [C1737a-71.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cros, Jean | jean cros cordonier | 1737-06-23 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1737a-78.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Cros, Jean | jean cros | 1740-02-18 | Zeuge/Zeugin |  |  | [C1740-23.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Cros, Jeanne | jeanne cros | 1741-02-14 | Mutter der Braut |  | Sainte-Catherine | [C1741-26.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Cros, Jeanne | jeanne cros | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-85.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Cros, Jeanne | jeanne cros | 1741-02-14 | Mutter der Braut |  | Sainte-Catherine | [C1741-26.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Cros, Jeanne | jeanne cros | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-85.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Cros, Marie | Marie cros | 1738-09-14 | verstorben |  | Caussade | [C1738b-2.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Cros, Marthe | fuë Marthe cros | 1739-10-22 | Mutter der Braut |  | Caussade | [C1739-165.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Cros, Pierre | Pierre cros | 1737-12-22 | Pate | cordonnier (Schuhmacher) |  | [C1737b-60.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8402,13 +9111,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Dainés, Jean | jean dainés | 1737-10-20 | Kind |  | Caussade | [C1737b-28.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Daix, Françoise | françoise daix | 1737-02-02 | Patin |  |  | [C1737a-18.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Dalcoffe, Madeleine | magdelaine dalcoffe | 1738-03-09 | Patin |  |  | [C1738-45.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Dalcoffe, Madeleine | Magdeleine d'alcoffe | 1741-02-02 | verstorben |  | Caussade | [C1741-10.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Dalcoffe, Madeleine | Magdeleine d'alcoffe | 1741-02-02 | verstorben |  | Caussade | [C1741-10.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dalcosse, Madeleine | magdelaine dalcosse | 1740-01-31 | Patin |  |  | [C1740-15.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Dalmus, Antoinette | toinete dalmus | 1737-11-05 | Braut |  | Faubourg (Caussade) | [C1737b-38.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Dalmus, Antoinette | toinete d'Almus | 1738-02-06 | Mutter des Bräutigams |  | Caussade | [C1738-20.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Dambayrac, Jeanne | jeanne dambayrac | 1739-07-26 | Mutter |  | Caussade | [C1739-110.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Dambrés, Etienne | Estienne d'ambrés | 1738-07-06 | Pate |  | Montpezat | [C1738-116.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Dambrés, Guillaumette | guillaumette d'ambrés | 1738-07-06 | Mutter |  | Caussade | [C1738-116.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Danjou, Jean | jean danjou | 1741-12-02 | Zeuge/Zeugin |  |  | [C1741-194.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dararade, Raymonde | Raymonde dararade | 1738-12-01 | verstorben |  | Bouys (Caussade) | [C1738b-39.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Darquier, Isabeau | Isabeau Darquier | 1706-08-30 | erwähnt |  | Caussade | [S1908-20.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Darquier, Jean | Jean Darquier | 1706-08-30 | erwähnt | chirurgien (Wundarzt) | außerhalb Frankreichs | [S1908-20.4](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -8420,40 +9130,47 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Dasan, Jeanne | ieanne de dasan | 1731-01-29 | verstorben |  | Lavaurette | [LC1730-24.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Daunac, Françoise | françoise daunac | 1739-09-21 | Kind |  | Caussade | [C1739-146.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Daunac, Jean | jean daunac | 1739-02-20 | Ehemann |  | Caussade | [C1739-20.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Daunac, Joseph | Joseph daunac | 1742-02-25 | Kind |  | Caussade | [C1742-21.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Daunac, Maffré | Maffré daunac | 1740-03-21 | verstorben |  | Caussade | [C1740-40.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Daunac, Pierre | pierre daunac | 1740-03-30 | verstorben |  | Caussade | [C1740-50.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Daunac, Raymond | raymond daunac | 1740-03-21 | Zeuge/Zeugin |  |  | [C1740-40.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Daunac, Raymond | raymond daunac | 1740-03-30 | Zeuge/Zeugin |  |  | [C1740-50.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Daurat, Jérôme | jerôme daurat | 1741-04-18 | Zeuge/Zeugin | bourgeois (Bürger) | Montauban | [C1741-62.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Daurat, Jérôme | jerôme daurat | 1741-04-18 | Zeuge/Zeugin | bourgeois (Bürger) | Montauban | [C1741-62.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dautry, Marguerite | marguerite dautry | 1731-01-25 | Patin |  |  | [R1731-4.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | David, Antoinette | toinette david | 1738-12-02 | Kind |  | Caussade | [C1738b-40.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| David, Etienne | Êtienne david | 1741-01-08 | Kind |  | Caussade | [C1741-3.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| David, Etienne | Êtienne david | 1741-01-08 | Kind |  | Caussade | [C1741-3.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | David, Isabeau | izabau de david | 1730-05-08 | Mutter |  | Réalville | [R1730-26.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | David, Jean | jean david brassier | 1737-03-11 | verstorben | brassier (Tagelöhner) | Caussade | [C1737a-42.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| David, Jean | Jean david | 1741-02-26 | Kind |  | Caussade | [C1741-40.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| David, Jean | Jean david | 1741-02-26 | Kind |  | Caussade | [C1741-40.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | David, Jeanne | Jeanne de David | 1732-10-18 | Mutter |  | Saint-Sernin | [MS1732-2.3](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | David, Joseph | joseph david | 1738-01-23 | Zeuge/Zeugin |  |  | [C1738-12.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | David, Marie | marie de david | 1730-05-08 | Patin |  |  | [R1730-26.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | David, Marie | Marie de david | 1732-10-18 | Patin |  |  | [MS1732-2.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | David, Pierre | pierre david | 1737-03-11 | Zeuge/Zeugin |  |  | [C1737a-42.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | David, Pierre | pierre david | 1739-08-10 | Zeuge/Zeugin |  |  | [C1739-128.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| David, Pierre | pierre david | 1741-01-08 | Vater | travailleur (Arbeiter) | Caussade | [C1741-3.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| David, Pierre | pierre david | 1741-01-08 | Vater | travailleur (Arbeiter) | Caussade | [C1741-3.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | David, Raymond | raymon david | 1739-05-20 | Zeuge/Zeugin |  |  | [C1739-65.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Dayné, Pétronille | petronille dayné | 1741-07-02 | Patin |  |  | [C1741-98.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Daynés, Antoinette | toinette daynés | 1741-08-24 | Kind |  | Caussade | [C1741-129.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Daynés, Arnaud | Arnaud daynés | 1741-08-24 | Pate |  |  | [C1741-129.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Dayné, Pétronille | petronille dayné | 1741-07-02 | Patin |  |  | [C1741-98.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Daynés, Antoinette | toinette daynés | 1741-08-24 | Kind |  | Caussade | [C1741-129.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Daynés, Arnaud | Arnaud daynés | 1741-08-24 | Pate |  |  | [C1741-129.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Daynés, Jean | jean daynés | 1737-08-03 | Ehemann |  |  | [C1737-17.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Debernard, Antoine | antoine debernard | 1730-07-05 | Bräutigam |  |  | [U1730-2.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Debosque, Catherine | catherine debosque | 1738-02-02 | Patin |  |  | [C1738-16.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Deilhes, Guillaume | guillaume deilhes | 1741-01-20 | Zeuge/Zeugin |  |  | [C1741-8.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Deilhes, Jean | jean deilhes | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Deilhes, Guillaume | guillaume deilhes | 1741-01-20 | Zeuge/Zeugin |  |  | [C1741-8.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Deilhes, Guillaume | guillaume deilhes | 1741-12-16 | verstorben |  | Caussade | [C1741-199.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Deilhes, Guillaume | guillaume deilhes | 1741-12-16 | Zeuge/Zeugin |  |  | [C1741-199.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Deilhes, Jean | jean deilhes | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-116.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Deilhes, Jean | jean deilhes | 1741-12-16 | Zeuge/Zeugin |  |  | [C1741-199.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Deilhes, Jeanne | jeanne deilhes | 1740-07-03 | Patin |  |  | [C1740-101.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Deille, Marguerite | marguerite deille | 1737-10-27 | Patin |  |  | [C1737b-33.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Deilles, Guillaume | guillaume deilles | 1738-11-22 | Vertreter des Paten | serrurier (Schlosser) |  | [C1738b-31.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Deilles, Jeanne | jeanne deilles | 1738-03-02 | Patin |  |  | [C1738-40.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Dejean, Jean | jean dejean | 1738-10-02 | Zeuge/Zeugin |  |  | [C1738b-7.9](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Dejean, Jean | jean dejean | 1741-12-02 | Zeuge/Zeugin |  |  | [C1741-194.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dejean, Marie | marie dejean | 1737-03-05 | Mutter des Bräutigams |  | Auty | [C1737a-39.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Dejean, Pierre | piere deian | 1730-09-30 | Ehemann |  | Mauris (Le Colombier) | [LC1730-14.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| Dejean, Pierre | pierre dejean | 1741-12-02 | Bräutigam | tailleur de pierre (Steinmetz) | Caussade | [C1741-194.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Dejean, Pierre | pierre dejean | 1741-12-02 | Vater des Bräutigams |  | Cayriech | [C1741-194.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delabelle, ? | sa fame delabelle | 1730-08-17 | Ehefrau |  |  | [U1730-5.2](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Delanis, Gabrielle | gabriele Delanis | 1740-10-11 | Patin |  |  | [C1740-136.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delart, André | Andrieu delart | 1738-01-14 | Vater der Braut | brassier (Tagelöhner) | Flaugnac | [C1738-9.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8468,7 +9185,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delbreil, Pétronille | petronille delbrueil | 1740-12-08 | Patin |  |  | [C1740-172.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delbreil, Pierre | pierre delbreuil | 1737-03-16 | Pate |  |  | [C1737a-43.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delbreil, Pierre | pierre delbreil | 1740-12-27 | Zeuge/Zeugin |  |  | [C1740-180.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Delbreil, Pierre | pierre delbreil | 1741-02-14 | Bräutigam | tonnelier (Küfer) | Caussade | [C1741-22.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delbreil, Pierre | pierre delbreil | 1741-02-14 | Bräutigam | tonnelier (Küfer) | Caussade | [C1741-22.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delbrel, Marie | marie delbrel | 1771-10-07 | Mutter |  | Réalville | [R1771-5.3](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Delbrel, Suzanne | suzanne delbrel | 1730-07-20 | Mutter |  | Réalville | [R1730-36.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Delbrueil, Suzanne | susanne delbrueil | 1737-10-27 | Mutter |  | Caussade | [C1737b-33.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8480,14 +9197,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delluc, Antoine | Antoine delluc | 1739-04-05 | Pate | marchand (Kaufmann) |  | [C1739-42.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delluc, Antoine | Antoine delluc | 1740-01-20 | Pate |  |  | [C1740-10.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delluc, Claire | claire delluc | 1740-01-20 | Patin |  |  | [C1740-10.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Delluc, Isaac | jsaac delluc | 1741-06-13 | Zeuge/Zeugin |  |  | [C1741-90.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Delluc, Jean | jean delluc | 1740-03-01 | Ehemann | maître chirurgien (Meister-Wundarzt) | Caussade | [C1740-32.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delluc, Jean-Pierre | jean pierre delluc | 1740-01-20 | Kind |  | Caussade | [C1740-10.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delluc, Marie | marie dellue | 1739-07-13 | Patin |  |  | [C1739-98.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delluc, Suzanne | demoiselle susanne delluc | 1737-08-05 | Patin |  |  | [C1737-16.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Delluc, Suzanne | suzanne delluc | 1738-10-12 | Patin |  |  | [C1738b-12.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Delmas, Anne | Ane delmas | 1738-06-03 | Patin |  |  | [C1738-89.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Delmas, Anne | d'Anne delmas | 1741-02-07 | Mutter der Braut |  | Caussade | [C1741-15.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delmas, Anne | d'Anne delmas | 1741-02-07 | Mutter der Braut |  | Caussade | [C1741-15.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delmas, Arnaud | arnaud delmas | 1730-01-19 | Ehemann |  |  | [LC1730-2.8](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delmas, Arnaud | Arnaud delmas | 1737-09-14 | Kind |  | Caussade | [C1737b-13.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Delmas, Elisabeth | Elizabeth delmas | 1738-06-03 | Mutter |  | Caussade | [C1738-89.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8514,7 +9230,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delpech, Antoine-Michel | Antoine Michel delpech | 1739-07-26 | Kind |  | Caussade | [C1739-110.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Antoinette | toinette delpech | 1730-02-12 | Patin |  |  | [R1730-11.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Delpech, Antoinette | Toinete de Delpech vefve | 1731-02-05 | verstorben |  | Réalville | [R1731-12.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
-| Delpech, Antoinette | Toinette delpech | 1741-01-08 | Patin |  |  | [C1741-4.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Antoinette | Toinette delpech | 1741-01-08 | Patin |  |  | [C1741-4.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Elisabeth | Elizabeth delpech | 1737-06-18 | verstorben |  | Caussade | [C1737a-76.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delpech, Elisabeth | Elizabeth delpech | 1740-07-25 | Patin |  |  | [C1740-112.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delpech, Elisabeth | Elizabeth delpech | 1740-11-07 | Patin |  |  | [C1740-157.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -8536,38 +9252,38 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delpech, Jean | jean delpech | 1739-03-15 | Vertreter des Paten |  |  | [C1739-30.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Jean | jean delpech | 1739-11-25 | Vater der Braut | laboureur (Bauer mit eigenem Gespann) | Boyse (Caussade) | [C1739-180.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Jean | jean delpech | 1740-06-11 | Ehemann | tanneur (Gerber) | Caussade | [C1740-92.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Delpech, Jean | jean delpech | 1741-05-18 | Vater | hôte (Gastwirt) | Caussade | [C1741-79.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Jean | jean delpech | 1741-05-18 | Vater | hôte (Gastwirt) | Caussade | [C1741-79.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpech, Jean | jean delpech | 1741-12-25 | Vertreter des Paten |  |  | [C1741-200.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Jeanne | ianetoun de delpeh | 1730-04-21 | Mutter |  | Le Colombier | [LC1730-8.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpech, Jeanne | ieanne de delpex | 1730-07-24 | Mutter |  | Le Colombier | [LC1730-11.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpech, Jeanne | Jeanne Delpéch | 1732-10-17 | Kind |  | Réalville | [MS1732-1.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Delpech, Jeanne | jeanne delpech | 1737-11-28 | Mutter der Braut |  | Caussade | [C1737b-51.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Delpech, Jeanne | jeanne delpech | 1738-08-28 | Patin |  |  | [C1738-149.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Delpech, Jeanne | Jeanne delpech | 1739-03-06 | verstorben |  | Caussade | [C1739-27.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Delpech, Jeanne | jeanne delpech | 1739-06-05 | Mutter |  | Caussade | [C1739-77.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Jeanne | jeanne delpech | 1740-04-03 | Patin |  |  | [C1740-54.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delpech, Jeanne | jeanne delpech | 1740-06-27 | Vertreterin der Patin |  |  | [C1740-95.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delpech, Jeanne | jeanne delpech | 1740-10-23 | Patin |  |  | [C1740-144.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Delpech, Jeanne | jeanne delpech | 1741-02-14 | Mutter des Bräutigams |  | Boyse (Caussade) | [C1741-26.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delpech, Jeanne | Jeanne innocente delpech | 1741-05-18 | verstorben |  | Caussade | [C1741-79.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delpech, Jeanne | jeanne delpech | 1741-06-18 | Patin |  |  | [C1741-93.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Jeanne | jeanne delpech | 1741-02-14 | Mutter des Bräutigams |  | Boyse (Caussade) | [C1741-26.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpech, Jeanne | Jeanne innocente delpech | 1741-05-18 | verstorben |  | Caussade | [C1741-79.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpech, Jeanne | jeanne delpech | 1741-06-18 | Patin |  |  | [C1741-93.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Jeanne | demoiselle jeanne Delpech | 1747-11-01 | Patin |  |  | [C1747-7.6](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Delpech, Joseph | joseph delpech | 1739-06-11 | Zeuge/Zeugin | avocat (Advokat) |  | [C1739-82.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Delpech, Joseph | Joseph delpech | 1741-06-27 | verstorben | marchand (Kaufmann) | Caussade | [C1741-96.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Joseph | Joseph delpech | 1741-06-27 | verstorben | marchand (Kaufmann) | Caussade | [C1741-96.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Laurent | Laurens delpech charpentier | 1737-06-08 | verstorben | charpentier (Zimmermann) | Caussade | [C1737a-68.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delpech, Maffre | maffré delpech | 1738-02-11 | Zeuge/Zeugin |  |  | [C1738-27.9](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Delpech, Maffre | Maffre delpech | 1739-05-12 | Pate |  |  | [C1739-63.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Delpech, Maffré | maffré delpech | 1742-02-01 | Zeuge/Zeugin | marchand (Kaufmann) |  | [C1742-12.8](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Delpech, Marguerite | marguerite de delpex | 1730-12-22 | verstorben |  | Le Colombier | [LC1730-20.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpech, Marguerite | marguerite delpech vefve | 1731-02-05 | Braut |  | Réalville | [R1731-11.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Delpech, Marguerite | Marguerite delpech | 1737-11-24 | verstorben |  | Caussade | [C1737b-48.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Delpech, Marguerite | margueritte delpech | 1739-07-19 | Braut |  | Pech de Lale (Caussade) | [C1739-102.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Delpech, Marguerite | margueritte delpech | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-85.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Marguerite | margueritte delpech | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-85.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpech, Marguerite | Margueritte delpech | 1742-02-27 | Mutter |  | La Rengade (Caussade) | [C1742-23.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Delpech, Marianne | marianne delpech | 1737-02-28 | Vertreterin der Patin |  |  | [C1737a-33.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delpech, Marie | marie de delpeh | 1730-04-21 | Patin |  |  | [LC1730-8.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpech, Marie | marie delpech son epouse | 1737-01-08 | Patin |  |  | [MS1737-2.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Delpech, Marie | marie delpech | 1739-07-12 | Patin |  |  | [C1739-96.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Marie | marie delpech | 1739-11-25 | Braut |  | Boyse (Caussade) | [C1739-180.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Delpech, Marie | marie Delpech | 1741-03-08 | Mutter |  | La Rengade (Caussade) | [C1741-48.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delpech, Marie | marie delpech | 1741-04-16 | Patin |  |  | [C1741-60.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Marie | marie delpech | 1741-04-16 | Patin |  |  | [C1741-60.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Marie | marie delpech | 1788-09-15 | Kind |  | Bourrut (Saint-Sernin) | [MS1787-22.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Delpech, Marie-Anne | marieanne delpech | 1737-09-14 | Patin |  |  | [C1737b-13.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Delpech, Marie-Anne | Marie Anne delpech | 1738-01-23 | Patin |  |  | [C1738-11.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8579,15 +9295,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delpech, Michel | Michel delpech | 1739-07-26 | Vater | tisserand (Weber) | Caussade | [C1739-110.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Pierre | pierre delpech | 1737-12-19 | Pate |  |  | [C1737b-58.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Delpech, Pierre | pierre delpech | 1739-06-11 | Vater der Braut |  | Monteils | [C1739-82.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Delpech, Pierre | pierre delpech | 1741-05-23 | Kind |  | Pech de Lale (Caussade) | [C1741-81.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpech, Pierre | pierre delpech | 1741-05-23 | Kind |  | Pech de Lale (Caussade) | [C1741-81.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpech, Pierre | pierre delpech travailleur | 1789-12-25 | Vater | travailleur (Arbeiter) | Saint-Antonin | [MS1787-43.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Delpech, Raymond | raymond delpech | 1739-11-25 | Zeuge/Zeugin |  |  | [C1739-180.9](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delpech, Raymond | Raymond Delpech Saint-Maurice | 1761-09-14 | Beamter | ancien officier (ehemaliger Offizier) | Caussade | [S1908-5.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Delpech, Raymond | Raymond Delpech | 1761-09-14 | Beamter | consul (Konsul) | Caussade | [S1908-5.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Delpech, Raymonde | raimonde delpex | 1730-07-24 | Patin |  |  | [LC1730-11.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Delpon, Antoinette | toinette delpon | 1741-09-19 | verstorben |  | Boyse (Caussade) | [C1741-148.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delpon, Géraud | geraud delpon | 1741-09-19 | Vater | brassier (Tagelöhner) | Boyse (Caussade) | [C1741-148.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delpon, Géraud | geraud delpon | 1741-09-19 | Zeuge/Zeugin |  |  | [C1741-148.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delpon, Antoinette | toinette delpon | 1741-09-19 | verstorben |  | Boyse (Caussade) | [C1741-148.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpon, Géraud | geraud delpon | 1741-09-19 | Vater | brassier (Tagelöhner) | Boyse (Caussade) | [C1741-148.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delpon, Géraud | geraud delpon | 1741-09-19 | Zeuge/Zeugin |  |  | [C1741-148.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delpon, Guillaume | guillaume delpon | 1730-03-25 | Pate |  |  | [LC1730-7.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpon, Guillaume | guillaume delpon | 1730-11-28 | Zeuge/Zeugin |  |  | [LC1730-17.6](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Delpon, Jeanne | ianete de delpon | 1730-03-25 | Mutter |  | Le Colombier | [LC1730-7.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -8595,18 +9311,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delrieu, Anne | Anne delrieu | 1737-11-03 | Patin |  | Caussade | [C1737b-36.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Delrieu, Anne | Anne delrieu | 1740-02-29 | Patin |  |  | [C1740-30.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Delrieu, Anne | anne delrieu | 1740-07-25 | Vertreterin der Patin |  |  | [C1740-112.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Delrieu, Antoine | Antoine delrieu | 1742-01-30 | Zeuge/Zeugin |  |  | [C1742-8.8](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Delrieu, Antoinette | toinette delrieu | 1739-07-19 | Kind |  | Caussade | [C1739-100.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Delrieu, Etienne | êtienne delrieu | 1742-01-30 | Bräutigam |  | Gandoulès | [C1742-8.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Delrieu, Jean | jean delrieu | 1738-02-18 | Zeuge/Zeugin | tanneur (Gerber) |  | [C1738-33.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Delrieu, Jean | jean delrieu | 1739-07-19 | Pate | tanneur (Gerber) |  | [C1739-100.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delrieu, Jean | jean delrieu | 1739-10-23 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1739-166.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delrieu, Jean | jean delrieu | 1740-03-25 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1740-44.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Delrieu, Jean | Jean delrieu | 1741-08-06 | Kind |  | Caussade | [C1741-111.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Delrieu, Jean | Jean delrieu | 1741-08-06 | Pate |  |  | [C1741-111.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delrieu, Jean | Jean delrieu | 1741-08-06 | Kind |  | Caussade | [C1741-111.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delrieu, Jean | Jean delrieu | 1741-08-06 | Pate |  |  | [C1741-111.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Delrieu, Jean | jean delrieu | 1741-09-26 | Zeuge/Zeugin |  |  | [C1741-155.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delrieu, Jeanne | Jeanne delrieu | 1731-05-21 | Mutter | métayère (Halbpächterin) | Saint-Sernin | [MS1731-7.3](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Delrieu, Jeanne | jeanne delrieu | 1737-01-22 | Braut |  | Caussade | [C1737a-12.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delrieu, Louise | Loüise delrieu | 1738-03-23 | verstorben |  | Caussade | [C1738-54.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Delrieu, Marie | marie delriu la fille | 1737-07-14 | Patin |  | Massal (Caussade) | [MS1737-8.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Delrieu, Pierre | pierre delrieu | 1737-01-22 | Zeuge/Zeugin |  |  | [C1737a-12.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Delrieu, Pierre | pierre delrieu | 1742-01-30 | Vater des Bräutigams | brassier (Tagelöhner) | Gandoulès | [C1742-8.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Delrieu, Raymond | raymond delrieu | 1741-09-26 | Zeuge/Zeugin |  |  | [C1741-155.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delriu, Etienne | Estienne Delriu | 1731-02-08 | verstorben |  | Réalville | [R1731-13.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Delteil, Catherine | catherine delteil | 1737-05-25 | Kind |  | Caussade | [C1737a-63.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delteil, Catherine | Catherine Delteil | 1740-10-03 | verstorben |  | Caussade | [C1740-134.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -8614,22 +9335,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Delteil, Jacques | jacques delteil | 1737-05-25 | Pate |  |  | [C1737a-63.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Delteil, Jean | jean delteil | 1738-08-10 | Pate |  |  | [C1738-144.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Delteil, Jeanne | jeanne delteil | 1738-07-03 | Patin |  |  | [C1738-115.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Delteil, Jeanne | Jeanne delteil | 1741-02-10 | Kind |  | Caussade | [C1741-19.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Delteil, Jeanne | Jeanne delteil | 1741-02-10 | Kind |  | Caussade | [C1741-19.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Delteil, Madeleine | Magdelaine delteil | 1739-07-19 | Mutter der Braut |  | Pech de Lale (Caussade) | [C1739-102.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Delteil, Marguerite | marguerite de delteil | 1730-11-07 | Mutter |  |  | [U1730-7.2](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Delteil, Marie | marie delteil | 1731-01-14 | Mutter |  | Réalville | [R1731-2.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Delteil, Pierre | pierre Delteil | 1740-10-03 | Vater | maréchal ferrant (Hufschmied) | Caussade | [C1740-134.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Deltor, Marie | marie deltor | 1737-03-04 | Patin |  |  | [C1737a-35.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Denayrou, Catherine | Catherine denayrou | 1739-06-24 | Kind |  | Caussade | [C1739-84.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Denayrou, Elisabeth | d'élizabeth denayrou | 1741-09-01 | Mutter |  | La Biasse (Monteils) | [C1741-132.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Denayrou, Elisabeth | d'élizabeth denayrou | 1741-09-01 | Mutter |  | La Biasse (Monteils) | [C1741-132.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Denayrou, Jacques | jacques denayrou | 1739-05-23 | Zeuge/Zeugin |  |  | [C1739-68.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Denayrou, Jacques | jacques denayrou | 1739-06-24 | Vater | sarger (Sergeweber) | Caussade | [C1739-84.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Denayrou, Jacques | jacques denayrou | 1739-08-06 | Zeuge/Zeugin |  |  | [C1739-121.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Denayrou, Jacques | jacques denayrou | 1739-10-14 | Zeuge/Zeugin |  |  | [C1739-156.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Denayrou, Jacques | jacques denayrou | 1741-09-28 | Zeuge/Zeugin |  |  | [C1741-156.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Denayrou, Jeanne | jeanne denayrou | 1739-08-06 | verstorben |  | Caussade | [C1739-121.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Denayrou, Pierre | pierre denayrou | 1738-10-10 | Zeuge/Zeugin |  |  | [C1738b-9.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Denayrou, Pierre | pierre denayrou | 1739-08-06 | Zeuge/Zeugin |  |  | [C1739-121.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Denayrou, Pierre | pierre denayrou | 1741-09-28 | Zeuge/Zeugin |  |  | [C1741-156.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Depalis, Marguerite | margueritte de palis | 1738-07-08 | Mutter des Bräutigams |  | Caussade | [C1738-120.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Depeyre, Anne | Anne depeyré | 1742-02-01 | Patin |  |  | [C1742-11.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Desars, Antoinette | toinette desars | 1740-12-30 | verstorben |  | Notre-Dame-des-Misères | [C1740-182.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Desclauds, ? | mr desclauds curé | 1737-09-03 | erwähnt | curé (Pfarrer) | Nègrepelisse | [C1737b-5.11](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Desclauds, ? | mr desclaus curé | 1737-09-03 | erwähnt | curé (Pfarrer) | Nègrepelisse | [C1737b-6.11](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8640,17 +9362,19 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Descousis, Jeanne | demoiselle jeanne de descousis | 1737-01-24 | Patin |  |  | [C1737a-14.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Descousis, Jeanne | jeanne descousis de sables | 1740-02-28 | Patin |  |  | [C1740-26.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Descousis, Michel | feu michel descouzis brassier | 1788-02-05 | Vater des Bräutigams | brassier (Tagelöhner) |  | [MS1787-9.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Desplas, Guillaumette | guillaumette desplas | 1741-04-03 | Patin |  |  | [C1741-57.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Desplas, Guillaumette | guillaumette desplas | 1741-04-03 | Patin |  |  | [C1741-57.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Desprats, Guillaume | guillaume desprat | 1738-11-24 | verstorben | brassier (Tagelöhner) | Caussade | [C1738b-36.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Desquines, Catherine | catherine desquines | 1741-11-21 | Kind |  | Sartré (Caussade) | [C1741-189.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Desquines, Guillaume | guillaume desquines | 1738-04-08 | Pate | brassier (Tagelöhner) |  | [C1738-58.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Desquines, Jean | jean desquines | 1740-12-07 | Zeuge/Zeugin |  |  | [C1740-171.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Desquines, Jean | Jean desquines | 1741-08-12 | verstorben |  | Sartré (Caussade) | [C1741-118.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Desquines, Jean | Jean desquines | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-118.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Desquines, Jean | jean desquines | 1741-08-15 | Zeuge/Zeugin |  |  | [C1741-120.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Desquines, Marguerite | Margueritte desquines | 1739-07-21 | Mutter |  | Caussade | [C1739-105.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Desquines, Jean | Jean desquines | 1741-08-12 | verstorben |  | Sartré (Caussade) | [C1741-118.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Desquines, Jean | Jean desquines | 1741-08-12 | Zeuge/Zeugin |  |  | [C1741-118.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Desquines, Jean | jean desquines | 1741-08-15 | Zeuge/Zeugin |  |  | [C1741-120.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Desquines, Pierre | pierre desquines | 1741-11-21 | Pate |  |  | [C1741-189.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Desquines, Pierre | pierre desquines | 1741-12-27 | Pate |  |  | [C1741-202.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Devernet, ? | Devernet ptre doyen | 1771-11-03 | Geistlicher | doyen (Dekan) | Bioule | [B1771-0.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Deylax, Jacques | noble jacques deylax de lanause | 1737-05-16 | Ehemann |  | Caussade | [C1737a-61.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Deymié, Pierre | pierre deymié | 1741-05-23 | Pate |  |  | [C1741-81.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Deymié, Pierre | pierre deymié | 1741-05-23 | Pate |  |  | [C1741-81.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dolet, Arnaud | arnaud doulet | 1737-09-15 | Kind |  | Saint-Sernin | [MS1737-15.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Dolet, Catherine | Catherine dolét | 1735-06-05 | Kind |  | Saint-Sernin | [MS1735-11.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Dolet, Jean | Jean dolét | 1732-02-14 | Kind |  | Saint-Sernin | [MS1731-13.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
@@ -8665,18 +9389,19 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Donadieu, Jean | jean donnedieu | 1738-02-11 | Zeuge/Zeugin | charpentier (Zimmermann) |  | [C1738-27.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Donadieu, Jean | jean donnedieu | 1738-02-27 | Vertreter des Paten | charpentier (Zimmermann) |  | [C1738-38.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Donnedieu, ? | un garçon [donnedieu] | 1737-08-12 | verstorben |  | Caussade | [C1737-21.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Donnedieu, Antoinette | toinette donnedieu | 1741-08-24 | Patin |  |  | [C1741-129.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Donnedieu, Antoinette | toinette donnedieu | 1741-08-24 | Patin |  |  | [C1741-129.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Donnedieu, Jean | jean donnedieu son grand pere | 1737-08-12 | Zeuge/Zeugin |  |  | [C1737-21.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Donnedieu, Jean | jean donnedieu | 1739-04-07 | Zeuge/Zeugin | charpentier (Zimmermann) |  | [C1739-44.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Donnedieu, Jean | jean donnedieu | 1739-12-27 | Kind |  | Caussade | [C1739-195.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Donnedieu, Jean | jean donnedieu | 1739-12-27 | Pate | charpentier (Zimmermann) |  | [C1739-195.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Donnedieu, Jean | jean donnedieu | 1741-02-26 | Pate | charpentier (Zimmermann) |  | [C1741-40.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Donnedieu, Jean | jean donnedieu | 1741-08-03 | Pate | charpentier (Zimmermann) |  | [C1741-108.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Donnedieu, Jean | jean donnedieu | 1741-02-26 | Pate | charpentier (Zimmermann) |  | [C1741-40.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Donnedieu, Jean | jean donnedieu | 1741-08-03 | Pate | charpentier (Zimmermann) |  | [C1741-108.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Doulet, Catherine | Catherine doulet | 1771-10-07 | Mutter |  | Borgaire? (Réalville) | [R1771-6.3](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Doulet, Jean | jean doulet tailleur | 1737-04-20 | verstorben | tailleur (Schneider) | Caussade | [C1737a-55.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Doulet, Marie | marie doulet | 1771-10-07 | Patin |  |  | [R1771-6.5](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Douliac, Jean | jean douliach | 1737-06-13 | Zeuge/Zeugin |  |  | [C1737a-75.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Doumerc, Jean | jean doumerc | 1737-10-01 | Zeuge/Zeugin |  |  | [C1737b-21.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Doumergue, Antoinette | toinette doumergonne | 1741-10-16 | Patin |  |  | [C1741-167.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dourade, ? | Dourade | 1797-12-05 | Beamter | président (Präsident, wohl der Gemeindeverwaltung) |  | [C1797-0.4](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Dubaldé, Jeanne | jeanne dubaldé | 1739-03-15 | Mutter |  | Caussade | [C1739-31.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Dubreil, Suzanne | susanne dubreil | 1734-08-14 | Mutter |  |  | [MS1732-25.3](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
@@ -8693,6 +9418,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Dumas, Barthélemy | bartelemi dumas | 1730-12-24 | Pate |  |  | [LC1730-21.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Dumas, Elisabeth | Elizabeth dumas | 1740-04-24 | Kind |  | Caussade | [C1740-65.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Dumas, Elisabeth | Elizabeth dumas de guillou | 1740-04-24 | Patin |  |  | [C1740-65.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Dumas, François | François dumas | 1741-12-05 | Kind |  | Caussade | [C1741-196.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dumas, Guillaumette | guillaumette dumas | 1738-09-14 | Kind |  | Raniés (Caussade) | [C1738b-3.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Dumas, Guillaumette | guillaumette dumas | 1738-09-14 | Patin |  |  | [C1738b-3.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Dumas, Jean | jean dumas | 1738-02-16 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1738-29.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8701,12 +9427,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Dumas, Jean | jean dumas | 1739-01-04 | Zeuge/Zeugin |  |  | [C1739-5.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Dumas, Jean | jean dumas | 1740-05-15 | Zeuge/Zeugin |  |  | [C1740-76.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Dumas, Jean | jean dumas | 1740-11-12 | Zeuge/Zeugin |  |  | [C1740-161.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Dumas, Jean | jean dumas | 1741-05-16 | Zeuge/Zeugin |  | Raniés (Caussade) | [C1741-77.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Dumas, Jean | jean dumas | 1741-05-16 | Zeuge/Zeugin |  | Raniés (Caussade) | [C1741-77.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Dumas, Jean | jean dumas | 1741-11-01 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) |  | [C1741-179.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dumas, Jean | Jean Dumas | 1753-04-10 | erwähnt | pasteur (Pastor) | Rotterdam | [S1908-4.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Dumas, Marguerite | marguerite dumas | 1730-12-24 | Kind |  | Le Colombier | [LC1730-21.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Dumas, Marie-Anne | marie Anne dumas | 1741-03-16 | Patin |  |  | [C1741-52.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Dumas, Marie-Anne | marie Anne dumas | 1741-03-16 | Patin |  |  | [C1741-52.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dumas, Pierre | pierre dumas | 1740-11-12 | verstorben | laboureur (Bauer mit eigenem Gespann) | Raniés (Caussade) | [C1740-161.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Dumas, Pierre | pierre dumas | 1741-03-21 | Kind |  | Raniés (Caussade) | [C1741-54.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Dumas, Pierre | pierre dumas | 1741-03-21 | Kind |  | Raniés (Caussade) | [C1741-54.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Dumas, Raymond | ramond dumas | 1730-02-18 | Zeuge/Zeugin |  |  | [LC1730-4.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Dumas, Suzanne | Suzanne dumas | 1738-10-12 | Kind |  | Caussade | [C1738b-12.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Duperié, Jean | m.e jean duperié procureur du Roy de molieres | 1730-12-15 | Pate | procureur du Roy (Prokurator des Königs) | Molières | [R1730-55.4](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -8736,7 +9463,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Dutille, Pierre | pierre dutille | 1738-10-11 | Ehemann |  | Caussade | [C1738b-11.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Duverg, ? | Mr duverg | 1740-01-08 | erwähnt | curé (Pfarrer) | Castanède | [C1740-5.11](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Ebrard, Jeanne | jeanne Ebrard | 1740-02-28 | Patin |  | Monteils | [C1740-27.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Ebrard, Pierre | pierre Ebrard | 1741-05-22 | Pate | charpentier (Zimmermann) |  | [C1741-80.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ebrard, Pierre | pierre Ebrard | 1741-05-22 | Pate | charpentier (Zimmermann) |  | [C1741-80.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ebrard, Suzanne | susanne Ebrart | 1737-05-30 | Patin |  |  | [C1737a-64.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Eché, Catherine | Catherine Eché | 1740-03-03 | verstorben |  | Bouys (Caussade) | [C1740-33.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Eché, Elisabeth | Elizabeth Eché | 1739-08-12 | Braut |  | Caussade | [C1739-129.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8765,11 +9492,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Estaries, Antoine | Antoine estaries | 1737-12-21 | Pate | forgeron (Schmied) |  | [C1737b-59.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Estaries, Jean | jean Estaries | 1737-09-08 | Pate | marchand (Kaufmann) |  | [C1737b-9.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Estariès, Jean | jean Estaries | 1740-01-10 | Pate | forgeron (Schmied) | Nègrepelisse | [C1740-6.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Estarios, Catherine | catherine estarios | 1741-02-14 | Braut |  | Caussade | [C1741-28.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Estarios, Jean | jean estarios | 1741-02-14 | Vater der Braut | sarger (Sergeweber) | Caussade | [C1741-28.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Estarios, Jean | jean Estarios | 1741-04-20 | Pate | forgeron (Schmied) |  | [C1741-64.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Estarios, Suzanne | susanne — Estarios | 1741-04-20 | Mutter |  | Caussade | [C1741-64.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Estarios, Jean | jean Estarios | 1741-04-20 | Pate | forgeron (Schmied) |  | [C1741-64.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Estarios, Suzanne | susanne — Estarios | 1741-04-20 | Mutter |  | Caussade | [C1741-64.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fabre, François | françois fabre | 1737-09-04 | unterschreibt mit |  |  | [C1737b-7.7](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Fabre, Jean | jean fabré | 1741-11-09 | Zeuge/Zeugin |  |  | [C1741-184.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fabre, Jeanne | jeanne fabre | 1738-06-15 | Patin |  |  | [C1738-97.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Fabré, Pierre | pierre fabré | 1740-12-09 | Ehemann | hôte (Gastwirt) | Caussade | [C1740-173.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Fachélange, Pierre | pierre faché lange | 1771-11-10 | Vater | laboureur (Bauer) | La Bouffière | [B1771-4.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -8777,6 +9503,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Falby, Marguerite | marguerite de falby | 1737-01-10 | Mutter des Bräutigams |  | Gouzes (Saint-Sernin) | [MS1737-3.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Falguières, Jeanne | jeanne falguieres | 1730-01-01 | Patin |  |  | [R1730-1.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Fasseize, ? | Fasseize | 1738-06-03 | unterschreibt mit |  |  | [C1738-88.12](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Fau, Catherine | catherine fau | 1741-11-21 | Patin |  |  | [C1741-189.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fau, Jean | iean [fau] | 1730-08-10 | Vater |  | Le Colombier | [LC1730-12.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Fau, Marguerite | marguerite de iean fau | 1730-08-10 | Kind |  | Le Colombier | [LC1730-12.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Fauré, Géraud | geraud fauré | 1771-11-17 | Pate | laboureur (Bauer) | Britdou | [B1771-7.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -8789,16 +9516,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Feuillières, Antoinette | antoinette feullieres | 1771-11-10 | Mutter |  | La Bouffière | [B1771-4.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | de Feyt, Jeanne | jeanne de feyt | 1739-01-09 | Vertreterin der Patin |  |  | [C1739-6.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Feyt, Jean-Pierre | jean pierre feyt | 1739-12-22 | Vater | marchand (Kaufmann) | Castelnau-de-Montratier | [C1739-193.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Fites, Etienne | Etiene fites | 1739-07-21 | Kind |  | Julia (Caussade) | [C1739-104.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Fites, Guillaume | guillaume fites | 1739-07-21 | Vater | brassier (Tagelöhner) | Julia (Caussade) | [C1739-104.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Florentié, Emeric | Emeric florentié | 1741-08-20 | verstorben |  | Réalville | [C1741-124.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Florentié, Jacques | jacques florentié | 1741-08-20 | Vater | charpentier (Zimmermann) | Réalville | [C1741-124.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Florentié, Jacques | jacques florentié | 1741-08-20 | Zeuge/Zeugin |  |  | [C1741-124.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fites, Guillaume | son pere | 1741-10-06 | Zeuge/Zeugin |  |  | [C1741-164.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fites, Guillaume | guillaume fites | 1741-11-25 | Zeuge/Zeugin |  |  | [C1741-190.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Florentié, Emeric | Emeric florentié | 1741-08-20 | verstorben |  | Réalville | [C1741-124.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Florentié, Jacques | jacques florentié | 1741-08-20 | Vater | charpentier (Zimmermann) | Réalville | [C1741-124.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Florentié, Jacques | jacques florentié | 1741-08-20 | Zeuge/Zeugin |  |  | [C1741-124.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Flourens, Jean | Jean [flourens] | 1733-08-03 | Vater |  | Grezel (Réalville) | [MS1732-10.2](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Flourens, Marie | Marie flourens | 1733-08-03 | Kind |  | Grezel (Réalville) | [MS1732-10.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Fonlongue, Antoinette | toinete fonlongue | 1737-02-10 | Kind |  | Caussade | [C1737a-27.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Fonlongue, Louis | Louis fonlongue | 1739-10-06 | Pate |  |  | [C1739-153.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Fonlongue, Louis | Loüis fonlongue | 1741-04-20 | Vertreter des Paten | cordonnier (Schuhmacher) |  | [C1741-65.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fonlongue, Louis | Loüis fonlongue | 1741-04-20 | Vertreter des Paten | cordonnier (Schuhmacher) |  | [C1741-65.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fonlongue, Marie-Anne | Marie Anne fonlongue | 1739-10-06 | Kind |  | Caussade | [C1739-153.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fonlongue, Marie-Anne | Marie Anne fonlongue | 1739-10-06 | Patin |  |  | [C1739-153.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fonsagrive, Antoine | antoine fonsagrive | 1739-01-09 | Kind |  | Caussade | [C1739-6.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8809,41 +9536,47 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Fontalba, Jean | Jean fontalba | 1738-07-10 | Kind |  | Caussade | [C1738-121.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Fontalba, Jean | Jean fontalba | 1738-07-10 | Pate | cordonnier (Schuhmacher) |  | [C1738-121.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Fontalba, Jean | jean fontalba | 1740-01-10 | Pate | cordonnier (Schuhmacher) |  | [C1740-7.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Fontalba, Jean | jean fontalba | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-128.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fontalba, Jean | jean fontalba | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-128.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fontet, Anne | Anne fontet | 1739-05-03 | verstorben |  | Caussade | [C1739-57.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fontet, Jean | jean fontet | 1739-05-03 | Vater | brassier (Tagelöhner) | Caussade | [C1739-57.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fontet, Jean | jean fontet | 1739-05-03 | Zeuge/Zeugin |  |  | [C1739-57.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fontet, Jean | jean fontet | 1739-05-03 | Zeuge/Zeugin |  |  | [C1739-58.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fort, Jeanne | ieanne de fort | 1730-07-23 | Mutter |  |  | [U1730-3.3](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Fort, Jeanne | Jeanne fort | 1731-03-04 | verstorben |  | Réalville | [R1731-22.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| Fort, Marguerite | Margueritte fort | 1741-11-09 | Mutter der Braut |  | Caussade | [C1741-184.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fort, Marguerite | margueritte fort | 1742-01-31 | Mutter der Braut |  | Caussade | [C1742-10.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Fouissac, Jean | Jean fouissac | 1729-12-04 | Kind |  | Réalville | [R1729b-14.1](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Fouissac, Marie | Marie de fouissac | 1731-07-01 | Kind |  | Falgas (Réalville) | [R1731-35.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
+| de Foulon, Louis | messire Louis de foulon | 1742-02-25 | erwähnt | mousquetaire (Musketier) |  | [C1742-22.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Fourés, Anne | Anne fourés | 1740-02-28 | Patin |  |  | [C1740-28.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Fourès, Gisbert | Gisbert foures | 1730-08-17 | verstorben |  |  | [U1730-5.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Fourés, Jean | jean fourés | 1737-10-15 | Zeuge/Zeugin |  | Caussade | [C1737b-25.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Fourés, Jean | jean fourés | 1740-06-07 | Pate | maçon (Maurer) |  | [C1740-90.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Fourès, Marie | Marie de foures | 1730-09-24 | Braut |  |  | [U1730-8.2](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
+| Fournel, Jacques | jacques fournel | 1742-01-31 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1742-10.10](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Fournié, ? | Fournié | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.3](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
 | Fournié, ? | d'une fille | 1740-09-08 | verstorben |  | Caussade | [C1740-124.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Fournié, Abraham | abraam fournié | 1741-05-25 | Vater des Bräutigams | brassier (Tagelöhner) | Caussade | [C1741-84.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fournié, Abraham | abraam fournié | 1741-05-25 | Vater des Bräutigams | brassier (Tagelöhner) | Caussade | [C1741-84.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fournié, Antoine | Antoine fournier | 1737-04-06 | Kind |  | Caussade | [C1737a-49.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Fournié, Antoine | d'Antoine fournié | 1737-11-03 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1737b-37.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Fournié, Antoine | Antoine fournié | 1741-02-14 | Bräutigam | travailleur (Arbeiter) | Lauconnie (Caussade) | [C1741-24.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Fournié, Antoinette | toinete fournié | 1737-03-17 | Patin |  | Caussade | [C1737a-44.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Fournié, Antoinette | toinette fournié | 1739-04-11 | verstorben |  | Caussade | [C1739-48.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Fournié, Antoinette | toinette fournié | 1741-07-04 | Braut |  | Caussade | [C1741-99.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Guillaume | guillaume fournié | 1741-02-14 | Vater des Bräutigams |  | Lauconnie (Caussade) | [C1741-24.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Guillaume | guillaume fournié | 1741-04-07 | verstorben | brassier (Tagelöhner) | La Rengade (Caussade) | [C1741-58.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Guillaume | guillaume fournié | 1741-04-07 | Zeuge/Zeugin |  |  | [C1741-58.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fournié, Antoinette | toinette fournié | 1741-07-04 | Braut |  | Caussade | [C1741-99.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Guillaume | guillaume fournié | 1741-02-14 | Vater des Bräutigams |  | Lauconnie (Caussade) | [C1741-24.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Guillaume | guillaume fournié | 1741-04-07 | verstorben | brassier (Tagelöhner) | La Rengade (Caussade) | [C1741-58.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Guillaume | guillaume fournié | 1741-04-07 | Zeuge/Zeugin |  |  | [C1741-58.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fournié, Jean | jean fournié | 1738-10-17 | Zeuge/Zeugin |  |  | [C1738b-15.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Fournié, Jean | jean fournié | 1738-11-09 | Zeuge/Zeugin |  |  | [C1738b-22.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-02-02 | Zeuge/Zeugin | tisserand (Weber) |  | [C1741-10.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-04-07 | Zeuge/Zeugin |  |  | [C1741-58.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Fournié, Jean | jean fournié | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-02-02 | Zeuge/Zeugin | tisserand (Weber) |  | [C1741-10.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-04-07 | Zeuge/Zeugin |  |  | [C1741-58.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | jean fournié | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Fournié, Jean | Jean fournié | 1742-02-13 | Kind |  | Caussade | [C1742-15.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Fournié, Jean | Jean fournié | 1742-02-13 | Pate |  |  | [C1742-15.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Fournié, Jeanne | jeanne fournié | 1739-11-25 | Mutter des Bräutigams |  | Bourrou (Saint-Martin de Sesquières) | [C1739-180.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Fournié, Marie-Anne | Marie Anne fournié | 1742-03-04 | Kind |  | Caussade | [C1742-25.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Fournié, Pierre | pierre fournié | 1737-11-28 | Zeuge/Zeugin | tisserand (Weber) |  | [C1737b-51.8](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Fournié, Pierre | pierre fournié | 1739-04-06 | verstorben |  | Caussade | [C1739-43.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fournié, Pierre | pierre fournié | 1740-10-18 | Kind |  | Caussade | [C1740-141.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -8866,6 +9599,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Frayssé, Catherine | catherine frayssé | 1738-04-15 | Vertreterin der Patin |  |  | [C1738-63.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | de Frayssé, Daniel | noble daniel de frayssé | 1739-10-01 | Pate | commandant d'un bataillon de milice du Quercy, chevalier de Saint-Louis (Kommandant eines Milizbataillons des Quercy, Ritter des Ordens vom heiligen Ludwig) |  | [C1739-152.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Fraysse, Etienne | estienne fraysse | 1730-08-14 | verstorben |  |  | [U1730-4.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
+| Frayssé, Etienne | Etienne frayssé | 1741-12-02 | Vater der Braut | bourgeois (Bürger) | Caussade | [C1741-193.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Fregevise, Jeanne | Jeanne Fregevise | 1760-02-03 | Mutter der Braut |  | Caussade | [S1760-1.4](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | Fresals, Etienne | d'etienne fresals | 1740-12-30 | Zeuge/Zeugin | peigneur de laine (Wollkämmer) |  | [C1740-182.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Frezal, Elisabeth | Elizabeth frezal | 1737-10-07 | Mutter |  | Caussade | [C1737b-22.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -8891,21 +9625,21 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Gali, Arnaud | d'arnaud gali | 1739-03-30 | Zeuge/Zeugin |  |  | [C1739-37.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Gali, Marthe | Marthe gali | 1738-07-25 | Kind |  | Caussade | [C1738-134.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Gali, Suzanne | susanne gali | 1739-03-30 | verstorben |  | Caussade | [C1739-37.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Galy, Antoinette | Antoinette Galy | 1741-08-06 | Kind |  | Caussade | [C1741-112.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Galy, Antoinette | Antoinette Galy | 1741-08-06 | Kind |  | Caussade | [C1741-112.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ganille, ? | Ganille Curé | 1730-06-04 | Geistlicher | curé (Pfarrer) |  | [U1730-0.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Garde, Elisabeth | Elizabet garde | 1741-01-17 | Patin |  |  | [C1741-7.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Garde, Elisabeth | Elizabet garde | 1741-01-17 | Patin |  |  | [C1741-7.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gardes, Anne | anne de gardes | 1730-11-26 | Kind |  | Martel (Réalville) | [R1730-51.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Gardes, Antoine | anthoine [de gardes] | 1730-11-26 | Vater |  | Martel (Réalville) | [R1730-51.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Gardes, Antoine | Antoine gardes | 1737-04-23 | Kind |  | Soullié (Caussade) | [C1737a-54.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Gardes, Antoine | Antoine gardes | 1738-09-05 | verstorben | tisserand (Weber) | Caussade | [C1738-155.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Gardes, Antoine | d'Antoine gardes | 1741-05-24 | Zeuge/Zeugin |  |  | [C1741-82.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gardes, Antoine | d'Antoine gardes | 1741-05-24 | Zeuge/Zeugin |  |  | [C1741-82.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gardes, Antoine | antoine gardes | 1787-09-30 | erwähnt |  | Saint-Martin de Sesquières | [MS1787-1.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Gardes, Catherine | catherine guardes | 1735-06-05 | Patin |  |  | [MS1735-11.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Gardes, Elisabeth | Elizabeth gardes | 1738-12-23 | Patin |  |  | [C1738b-48.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Gardes, Elisabeth | d'Elizabeth gardes | 1739-06-09 | Mutter des Bräutigams |  | Caussade | [C1739-79.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Gardes, Guillaumette | guilhalme gardes | 1732-02-14 | Patin |  |  | [MS1731-13.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Gardes, Jean | jean gardes laboureur | 1737-04-23 | Vater | laboureur (Bauer mit eigenem Gespann) | Soullié (Caussade) | [C1737a-54.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Gardes, Jean | Jean gardes | 1741-05-24 | verstorben | charpentier (Zimmermann) | Caussade | [C1741-82.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gardes, Jean | Jean gardes | 1741-05-24 | verstorben | charpentier (Zimmermann) | Caussade | [C1741-82.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gardes, Jeanne | Jeanne de gardes | 1730-11-26 | Patin |  |  | [R1730-51.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Gardes, Jeanne | Jeanne gardes | 1733-09-04 | Patin |  |  | [MS1732-12.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Gardes, Louise | Louise gardes | 1739-06-11 | Mutter des Bräutigams |  | Caussade | [C1739-82.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -8914,7 +9648,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Gardes, Pierre | pierre gardes | 1738-11-11 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1738b-25.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Gardes, Pierre | pierre gardes | 1738-11-30 | Pate | tailleur (Schneider) |  | [C1738b-38.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Gardes, Pierre | pierre guardes | 1740-04-28 | Zeuge/Zeugin |  |  | [C1740-69.10](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Gardes, Pierre | pierre gardes | 1741-07-18 | Pate | tisserand (Weber) |  | [C1741-102.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gardes, Pierre | pierre gardes | 1741-07-18 | Pate | tisserand (Weber) |  | [C1741-102.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gardes, Raymond | raymond gardes | 1738-09-15 | Ehemann | brassier (Tagelöhner) | Caussade | [C1738b-4.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Gari, Anne | d'Anne gari | 1739-05-03 | Mutter |  | Caussade | [C1739-57.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Garrigues, Catherine Livie | demoiselle catherine livie garrigues | 1730-11-07 | Mutter |  |  | [R1730-48.3](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -8942,12 +9676,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Gérard, Jacques | jacques gerard | 1740-11-15 | Ehemann | valet de ville (Stadtdiener) | Caussade | [C1740-162.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Gerlié, ? | un garçon | 1737-12-30 | verstorben |  | Caussade | [C1737b-63.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Gerlié, ? | m.re gerlié curé | 1738-02-16 | erwähnt | curé (Pfarrer) | Saint-Sernin de Montevols | [C1738-30.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Gerlié, ? | m<ada>me gerlié | 1741-10-06 | erwähnt |  |  | [C1741-163.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gerlié, Anne | anne Gerlié | 1737-10-19 | Patin |  |  | [C1737b-26.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Gerlié, Arnaud | Arnaud gerlié | 1740-09-28 | Zeuge/Zeugin |  |  | [C1740-133.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Gerlié, Arnaud | A Gerlié | 1741-06-06 | unterschreibt mit |  |  | [C1741-89.12](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gerlié, Arnaud | A Gerlié | 1741-06-06 | unterschreibt mit |  |  | [C1741-89.12](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gerlié, Jean-Baptiste | jean baptiste gerlié | 1740-10-26 | Vertreter des Paten |  |  | [C1740-147.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Gerlié, Jean-Baptiste | jean baptiste gerlié | 1741-04-18 | Vater der Braut | licencié en droit (Lizentiat der Rechte) | Caussade | [C1741-62.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Gerlié, Jean-Baptiste | J. baptiste gerlié | 1741-04-18 | Geistlicher | docteur en théologie, vicaire de Réalville (Doktor der Theologie, Vikar von Réalville) | Réalville | [C1741-62.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gerlié, Jean-Baptiste | jean baptiste gerlié | 1741-04-18 | Vater der Braut | licencié en droit (Lizentiat der Rechte) | Caussade | [C1741-62.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Gerlié, Jean-Baptiste | J. baptiste gerlié | 1741-04-18 | Geistlicher | docteur en théologie, vicaire de Réalville (Doktor der Theologie, Vikar von Réalville) | Réalville | [C1741-62.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gerlié, Jeanne | jeanne gerlié | 1739-07-27 | Patin |  |  | [C1739-111.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Gerlié, Jeanne | jeanne gerlié | 1739-09-21 | Vertreterin der Patin |  |  | [C1739-147.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Gerlié, Marguerite | marguerite gerlié | 1738-09-03 | Vertreterin der Patin |  |  | [C1738-152.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -8961,8 +9696,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Gibert, Jean | jean gibert travailleur | 1737-05-30 | Pate | travailleur (Arbeiter) | Mirabel | [C1737a-64.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Gibert, Jeanne | Jeanne gibert | 1740-02-28 | Kind |  | Caussade | [C1740-27.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Gibert, Marguerite | margueritte gibert | 1739-11-29 | Vertreterin der Patin |  |  | [C1739-182.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Gibert, Pierre | Pierre gibert | 1741-11-01 | verstorben | laboureur (Bauer mit eigenem Gespann) | Janicou (Caussade) | [C1741-180.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gibily, Marie | marie de gibily | 1730-07-20 | Patin |  |  | [R1730-36.5](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Gibrac, Antoine | Antoine gibrac | 1741-02-05 | Pate | marchand (Kaufmann) | Tanavelle (Bistum Saint-Flour) | [C1741-13.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gibrac, Antoine | Antoine gibrac | 1741-02-05 | Pate | marchand (Kaufmann) | Tanavelle (Bistum Saint-Flour) | [C1741-13.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gignoux, ? | gignoux | 1771-10-02 | erwähnt | secrétaire (Sekretär) | Cahors | [R1771-4.18](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Gilet, Louis | Louis Gilet | 1776-01-01 | erwähnt | négociant (Großkaufmann) | Stettin | [S1908-12.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Gilis, Jean | Jean gilis parrain à l'Epous | 1735-02-08 | Zeuge/Zeugin |  |  | [MS1735-3.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -8971,8 +9707,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Gineste, Bernard | bernard gineste | 1731-04-15 | Pate |  |  | [R1731-28.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Gineste, Marthe | marthe de gineste | 1731-04-15 | Mutter |  | Réalville | [R1731-28.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Ginouilhac, Antoine | Antoine ginouilhac | 1737-01-07 | Pate |  |  | [C1737a-3.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Ginouilhac, Antoine | d'Antoine ginouilhac | 1741-10-03 | Zeuge/Zeugin |  |  | [C1741-160.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ginouilhac, Jean | jean gynouliac | 1737-01-08 | Pate |  |  | [MS1737-2.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Ginouilhac, Jean | jean ginouilhac | 1741-04-16 | Pate | travailleur (Arbeiter) |  | [C1741-60.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ginouilhac, Jean | jean ginouilhac | 1741-04-16 | Pate | travailleur (Arbeiter) |  | [C1741-60.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ginvilhac, Antoine | d'Antoine ginvilhac | 1738-03-15 | Ehemann | brassier (Tagelöhner) | Caussade | [C1738-50.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Ginvilhac, Antoine | d'Antoine ginvilhac | 1738-03-15 | Zeuge/Zeugin |  |  | [C1738-50.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Girbau, Jean | jean girbau | 1730-04-02 | Pate |  | Sites (Saint-Nazaire) | [R1730-19.4](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -9001,8 +9738,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Goutières, Jean | jean goutieres | 1738-04-17 | Pate |  | Caussade | [C1738-64.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Goutières, Jean | jean goutiere | 1739-04-11 | Zeuge/Zeugin |  |  | [C1739-47.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Gouttière, Jean | jean gouttiere | 1740-06-01 | Zeuge/Zeugin |  |  | [C1740-85.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Gouttière, Jean | jean gouttiere | 1741-05-25 | Bräutigam | brassier (Tagelöhner) | Caussade | [C1741-85.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Gouttière, Jean | jean goüttieres | 1741-05-25 | Vater des Bräutigams |  | Caussade | [C1741-85.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gouttière, Jean | jean gouttiere | 1741-05-25 | Bräutigam | brassier (Tagelöhner) | Caussade | [C1741-85.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Gouttière, Jean | jean goüttieres | 1741-05-25 | Vater des Bräutigams |  | Caussade | [C1741-85.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Gouzes, Anne-Marthe | Anne Marthe gouses | 1741-12-03 | Kind |  | Caussade | [C1741-195.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Gouzes, Françoise | françoise gouses | 1737-06-09 | Kind |  | Caussade | [C1737a-71.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Gouzes, Jean | Jean gouses | 1731-01-23 | Zeuge/Zeugin |  |  | [MS1731-2.4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Gouzes, Jeanne | Jeanné gouses | 1735-02-08 | Braut |  | Saint-Sernin | [MS1735-3.2](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -9019,6 +9757,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Granes, Joseph | Joseph granes | 1740-06-18 | Kind |  | Caussade | [C1740-94.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Granes, Maffre | maffré granes | 1738-07-08 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1738-119.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Granes, Pierre | pierre granes | 1738-10-28 | Zeuge/Zeugin |  |  | [C1738b-19.8](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Granes, Pierre | pierre granes | 1742-02-15 | Kind |  | Caussade | [C1742-18.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Granes, Théophile | teophile granes | 1739-01-14 | verstorben | cordonnier (Schuhmacher) | Caussade | [C1739-8.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Granseau, ? | mr granseau curé | 1737-02-26 | erwähnt | curé (Pfarrer) | Saint-Jean de Lavade | [C1737a-32.11](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Gray, Jean | jean gray | 1738-10-17 | Zeuge/Zeugin |  |  | [C1738b-15.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -9028,7 +9767,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grelou, Pierre | pierre [grelou] | 1730-09-03 | Vater |  | Réalville | [R1730-41.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | de Grenier, ? | de grenier dit murat | 1771-11-10 | erwähnt |  |  | [B1771-4.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Gridon, Marie | Marie gridon | 1738-02-27 | Mutter |  | Caussade | [C1738-37.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Grieumard, Anne | Anne grieumard | 1741-02-14 | Braut |  | Saint-Vincent | [C1741-29.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Gridou, Marie | Marie gridou | 1741-10-26 | Mutter |  | Caussade | [C1741-175.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grieumard, Antoine | Antoine grieumard | 1737-11-05 | Zeuge/Zeugin | menuisier (Tischler) |  | [C1737b-38.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Grieumard, Antoine | Antoine grieumard | 1738-02-02 | Pate | menuisier (Tischler) |  | [C1738-16.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grieumard, Antoine | Antoine grieumard | 1739-07-13 | Pate | menuisier (Tischler) |  | [C1739-97.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9040,7 +9779,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grieumard, Guillaume | guillaume grieumard | 1738-03-09 | Zeuge/Zeugin |  |  | [C1738-44.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grieumard, Guillaume | guillaume grieumard | 1738-09-04 | Zeuge/Zeugin |  |  | [C1738-153.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grieumard, Guillaume | guillaume grieumard | 1739-01-01 | Zeuge/Zeugin |  |  | [C1738b-49.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Grieumard, Guillaume | guillaume grieumard | 1741-09-22 | Zeuge/Zeugin |  |  | [C1741-150.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grieumard, Guillaume | guillaume grieumard | 1741-09-22 | Zeuge/Zeugin |  |  | [C1741-150.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grieumard, Jean | Jean grieumard menuisier | 1737-01-03 | Pate | menuisier (Tischler) |  | [C1737a-1.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Grieumard, Jean | jean grieumard menuisier | 1737-03-05 | Pate | menuisier (Tischler) |  | [C1737a-40.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Grieumard, Jean | jean grieumard boulanger | 1737-06-01 | Pate | boulanger (Bäcker) |  | [C1737a-66.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -9050,16 +9789,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grieumard, Jean | jean grieumard | 1738-03-09 | Zeuge/Zeugin |  |  | [C1738-44.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1739-01-04 | Pate | menuisier (Tischler) |  | [C1739-4.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Grieumard, Jean | Jean grieumard | 1739-06-05 | verstorben |  | Caussade | [C1739-77.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Grieumard, Jean | Jean grieumard | 1739-06-05 | Vater | menuisier (Tischler) | Caussade | [C1739-77.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1739-07-19 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1739-102.11](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1739-10-27 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1739-168.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1740-01-31 | Pate | menuisier (Tischler) |  | [C1740-15.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grieumard, Jean | Jean grieumard | 1740-07-10 | verstorben | menuisier (Tischler) | Caussade | [C1740-107.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1740-09-21 | Pate |  |  | [C1740-129.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grieumard, Jean | jean grieumard | 1740-11-27 | Vertreter des Paten |  |  | [C1740-167.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Grieumard, Jean | jean grieumard | 1741-01-03 | Zeuge/Zeugin |  |  | [C1741-2.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Grieumard, Jean | jean grieumard | 1741-01-22 | Pate | menuisier (Tischler) |  | [C1741-9.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Grieumard, Jean | jean grieumard | 1741-02-02 | Ehemann | menuisier (Tischler) | Caussade | [C1741-10.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grieumard, Jean | jean grieumard | 1741-01-03 | Zeuge/Zeugin |  |  | [C1741-2.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grieumard, Jean | jean grieumard | 1741-01-22 | Pate | menuisier (Tischler) |  | [C1741-9.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grieumard, Jean | jean grieumard | 1741-02-02 | Ehemann | menuisier (Tischler) | Caussade | [C1741-10.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grieumard, Jean-Baptiste | jean baptiste grieumard | 1738-03-09 | Kind |  | Caussade | [C1738-45.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grieumard, Jeanne | jeanne grieumard de delteil | 1737-03-05 | Patin |  |  | [C1737a-40.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Grieumard, Jeanne | jeanne grieumard | 1739-08-23 | Kind |  | Caussade | [C1739-136.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9069,15 +9807,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grieumard, Madeleine | Magdelaine grieumard | 1740-01-31 | Kind |  | Caussade | [C1740-15.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grieumard, Madeleine | madeleine grieumard | 1771-11-21 | Mutter |  | La Bouffière | [B1771-9.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Grieumard, Marthe | marthe grieumard | 1740-10-23 | Vertreterin der Patin |  |  | [C1740-144.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Grieumard, Pétronille | petronille grieumard | 1741-01-22 | Kind |  | Caussade | [C1741-9.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grieumard, Marthe | Marthe grieumard | 1741-12-02 | Braut |  | Caussade | [C1741-194.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grieumard, Pétronille | petronille grieumard | 1741-01-22 | Kind |  | Caussade | [C1741-9.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grieumard, Pierre | pierre grieumard | 1737-03-11 | Zeuge/Zeugin |  |  | [C1737a-42.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Grieumard, Pierre | pierre grieumard | 1741-12-31 | Pate |  | Saint-Vincent-d'Antéjac | [C1741-205.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grieumard, Raymond | raymond grieumard | 1740-11-27 | Pate | travailleur (Arbeiter) |  | [C1740-168.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Grieumard, Raymond | raymond grieumard | 1741-02-14 | Vater der Braut |  | Saint-Vincent | [C1741-29.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grieumard, Raymond | raymond grieumard | 1741-02-14 | Vater der Braut |  | Saint-Vincent | [C1741-29.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grieumard, Raymond | Raymond Grieumard | 1741-11-30 | Bräutigam |  | Caussade | [C1741-192.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grieumard, Raymond | raymond grieumard | 1741-12-31 | Vertreter des Paten | brassier (Tagelöhner) |  | [C1741-205.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grimal, ? | grimal curé | 1740-06-01 | erwähnt | curé (Pfarrer) | Mirabel | [C1740-85.8](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Grimal, ? | grimal | 1742-02-01 | Geistlicher | curé (Pfarrer) | Septfonds | [C1742-12.7](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Grimal, Anne | anne grimal | 1737-01-10 | Braut |  | Truc de la Derruane (Caussade) | [MS1737-3.2](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Grimal, Antoine | Anthoine grimal | 1730-04-23 | Kind |  | Réalville | [R1730-21.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Grimal, Antoine | anthoine grimal | 1730-04-23 | Pate |  |  | [R1730-21.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Grimal, Antoine | d'Antoine grimal | 1738-04-11 | Zeuge/Zeugin | chapelier (Hutmacher) |  | [C1738-60.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Grimal, Antoine | d'Antoine grimal | 1741-10-23 | Ehemann | chapelier (Hutmacher) | Caussade | [C1741-172.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grimal, Antoine | d'Antoine grimal | 1741-10-23 | Zeuge/Zeugin |  |  | [C1741-172.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grimal, Arnaud | Arnaud grimal | 1741-11-11 | verstorben | brassier (Tagelöhner) | Sol (Caussade) | [C1741-185.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grimal, Catherine | catherine grimal | 1738-02-27 | Patin |  | Caussade | [C1738-38.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grimal, Catherine | Catherine grimal | 1738-06-18 | verstorben |  | Caussade | [C1738-102.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grimal, Catherine | Catherine grimal | 1740-07-13 | Patin |  |  | [C1740-109.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9101,8 +9847,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grimal, Jean | jean grimal | 1740-07-04 | Zeuge/Zeugin |  |  | [C1740-103.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grimal, Jean | Jean grimal | 1740-07-13 | Kind |  | Caussade | [C1740-109.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Grimal, Jean | Jean grimal | 1740-07-13 | Vater | tailleur (Schneider) | Caussade | [C1740-109.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Grimal, Jean | Jean grimal | 1741-09-17 | verstorben | travailleur (Arbeiter) | Le Truc (Caussade) | [C1741-147.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Grimal, Jean | Jean grimal | 1741-09-17 | Zeuge/Zeugin |  |  | [C1741-147.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grimal, Jean | Jean grimal | 1741-09-17 | verstorben | travailleur (Arbeiter) | Le Truc (Caussade) | [C1741-147.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grimal, Jean | Jean grimal | 1741-09-17 | Zeuge/Zeugin |  |  | [C1741-147.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grimal, Jean | jean grimal | 1741-11-11 | Zeuge/Zeugin |  |  | [C1741-185.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Grimal, Jeanne | Jeanne grimal | 1731-01-28 | Patin |  |  | [R1731-5.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Grimal, Jeanne | jeanne grimal de martin | 1747-10-22 | Patin |  |  | [C1747-2.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Grimal, Marguerite | Margueritte grimal | 1740-03-26 | Kind |  | Caussade | [C1740-47.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9115,7 +9862,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Grimal, Pierre | Pierre grimal | 1731-01-28 | Pate |  |  | [R1731-5.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Grimal, Raymond | raigmon grimal | 1738-06-18 | Zeuge/Zeugin |  |  | [C1738-102.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Grimal, Raymond | raymond grimal | 1740-08-10 | Zeuge/Zeugin |  |  | [C1740-116.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Grimal, Raymond | raymond grimal | 1741-02-26 | Zeuge/Zeugin |  |  | [C1741-42.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Grimal, Raymond | raymond grimal | 1741-02-26 | Zeuge/Zeugin |  |  | [C1741-42.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Grimal, Raymond | raymond grimal | 1741-10-23 | Zeuge/Zeugin |  |  | [C1741-172.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Griumard, Antoine | antoine griumard dit Magréscaux | 1735-04-20 | verstorben |  | Saint-Sernin | [MS1735-8.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Griumard, Antoine | susd griumard | 1735-04-29 | Ehemann |  | Saint-Sernin | [MS1735-9.2](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Griumard, Marguerite | Marguerite Magrescaux | 1755-09-11 | Braut |  | Bourrut (Saint-Sernin) | [MS1755-9.2](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
@@ -9138,12 +9886,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Guibert, Pierre | pierre gibert | 1739-06-25 | Zeuge/Zeugin |  |  | [C1739-87.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Guibert, Raymonde | raymonde gibert | 1739-03-22 | Mutter |  | Janicou (Caussade) | [C1739-34.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Guilhau, François | françois quilhau boulanger | 1738-09-03 | Pate | boulanger (Bäcker) |  | [C1738-152.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Guilhau, François | françois guilhau | 1741-02-07 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1741-15.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Guilhau, François | françois guilhau | 1741-02-07 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1741-15.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guilhau, Jeanne | jeanne guilhau | 1738-03-02 | Kind |  | Caussade | [C1738-40.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Guilhau, Joseph | Joseph guilhau | 1738-03-31 | verstorben |  | Caussade | [C1738-55.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Guilhau, Marie | marie guilhau | 1741-06-21 | Patin |  |  | [C1741-95.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Guilhau, Pierre | pierre guilhau | 1741-06-21 | Kind |  | Caussade | [C1741-95.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Guilhau, Marie | marie guilhau | 1741-06-21 | Patin |  |  | [C1741-95.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Guilhau, Pierre | pierre guilhau | 1741-06-21 | Kind |  | Caussade | [C1741-95.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillou, Marguerite | marguerite de guillou | 1730-08-10 | Patin |  | Puylaroque | [LC1730-12.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| Guiot, ? | demoiselle guiot | 1742-02-25 | Mutter |  | Paris | [C1742-22.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Guy, Abel | Abel guy | 1739-06-10 | Vater | bourgeois (Bürger) | Caussade | [C1739-81.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Guy, Jean | jean [guy] | 1730-02-05 | Vater |  | Réalville | [R1730-6.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Guy, Jeanne | demoiselle Jeanne Guy | 1730-05-02 | Mutter |  |  | [R1730-24.3](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -9155,33 +9904,34 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Hermein, Jeanne | jeanne hermin | 1737-06-23 | Patin |  |  | [C1737a-79.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Hermein, Jeanne | jeanne hermin | 1737-06-27 | Patin |  |  | [C1737a-83.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Hermein, Marie | Marie hermin | 1737-05-30 | Vertreterin der Patin |  |  | [C1737a-65.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Hermène, Barthélemy | barthelemi hermene | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | Saint-Pierre | [C1741-28.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Hermène, Barthélemy | barthelemi hermene | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | Saint-Pierre | [C1741-28.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Hermène, François | francois [hermene] | 1730-06-04 | Vater |  |  | [U1730-1.2](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Hermène, Jeanne | jeanne hermene | 1741-08-09 | Patin |  |  | [C1741-113.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Hermène, Marie | marie hermene | 1741-08-18 | Patin |  |  | [C1741-122.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Hermène, Jeanne | jeanne hermene | 1741-08-09 | Patin |  |  | [C1741-113.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Hermène, Marie | marie hermene | 1741-08-18 | Patin |  |  | [C1741-122.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Hermène, Marie | Marie hermene | 1742-01-14 | Kind |  | Caussade | [C1742-6.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Hermène, Pierre | pierre hermene | 1730-06-04 | Kind |  |  | [U1730-1.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Hermin, Jean | jean hermin | 1738-02-24 | Pate | cordonnier (Schuhmacher) |  | [C1738-36.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Hommé, Elisabeth | Elizabeth hommé | 1738-12-21 | Mutter |  | Benech (Caussade) | [C1738b-45.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Hommé, Etienne | Etienne hommé | 1738-12-21 | verstorben |  | Benech (Caussade) | [C1738b-45.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Hommé, Jean | jean hommé | 1738-12-21 | Vater | laboureur (Bauer mit eigenem Gespann) | Benech (Caussade) | [C1738b-45.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Homme, Jeanne | Jeanne hommé | 1741-05-22 | Kind |  | Benech (Caussade) | [C1741-80.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Homme, Jeanne | Jeanne hommé | 1741-05-22 | Kind |  | Benech (Caussade) | [C1741-80.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Hommé, Marie | Marie hommé | 1740-05-27 | verstorben |  | Benech (Caussade) | [C1740-83.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Hugon, ? | hugon | 1741-05-25 | Geistlicher | vicaire de Pervillac (Vikar von Pervillac) | Pervillac (Lauzerte) | [C1741-87.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Hugon, ? | hugon | 1741-05-25 | Geistlicher | vicaire de Pervillac (Vikar von Pervillac) | Pervillac (Lauzerte) | [C1741-87.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Iché, Marie | fue marie iché | 1788-02-05 | Mutter des Bräutigams |  |  | [MS1787-9.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Jacot, ? | mr jacot | 1739-10-20 | erwähnt |  |  | [C1739-162.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Jacot, Pierre | pierre yacot | 1738-09-14 | Pate |  | Lapenche | [C1738b-3.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Jammé, Jean | Jean Jammé | 1730-08-13 | Pate |  |  | [R1730-39.4](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Jaquot, Françoise | françoise jaquot | 1741-03-21 | Patin |  |  | [C1741-54.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Jaquot, Françoise | françoise jaquot | 1741-03-21 | Patin |  |  | [C1741-54.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jardis, Antoine | d'Antoine jardis | 1737-10-07 | Zeuge/Zeugin |  |  | [C1737b-23.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Jérémie, Marie | marie jeremie | 1738-08-26 | Hebamme |  |  | [C1738-148.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Jordy, Guillaume | guillaume jordy | 1771-11-14 | Zeuge/Zeugin | tisserand (Weber) | Revel | [B1771-6.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Jougla, Pierre | pierre jougla | 1739-10-15 | Kind |  | Caussade | [C1739-157.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Jougla, Pierre | pierre jougla | 1739-10-15 | Vater | maçon (Maurer) | Caussade | [C1739-157.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Jougla, Pierre | pierre jougla | 1741-03-08 | Pate | maçon (Maurer) |  | [C1741-47.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Jougla, Pierre | pierre jougla | 1741-03-08 | Pate | maçon (Maurer) |  | [C1741-47.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jourda, Jean | Jean Jourda | 1731-04-26 | Zeuge/Zeugin |  |  | [R1731-29.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
-| Jourda, Marie | marie jourda | 1741-02-14 | Mutter des Bräutigams |  | La Biasse (Monteils) | [C1741-27.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Jourda, Marie | marie jourda | 1741-02-14 | Mutter des Bräutigams |  | La Biasse (Monteils) | [C1741-27.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jourde, Jeanne | Jeanne Jourde | 1731-05-11 | verstorben |  | Gamarre (Réalville) | [MS1731-8.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
-| Julia, Anne | d'Anne julia | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-86.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Julia, Anne | d'Anne julia | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-86.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Labelle, Marie | Marie labelle | 1734-07-14 | Patin |  |  | [MS1732-24.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Labombe, Jeanne | jeanne Labombe | 1739-08-09 | Mutter |  | Caussade | [C1739-125.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | de Laborie, Françoise | françoise de Laborie | 1738-11-19 | Mutter |  | Caussade | [C1738b-29.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -9193,14 +9943,18 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lacan, Henri | henry Lacan | 1739-01-29 | Kind |  | Caussade | [C1739-16.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lacan, Henri | henry Lacan | 1740-03-01 | Bräutigam | forgeron (Schmied) | Caussade | [C1740-31.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lacan, Jean | Jean Lacan | 1740-07-23 | Kind |  | Caussade | [C1740-111.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Lacan, Jean | jean Lacan | 1742-01-30 | Zeuge/Zeugin |  |  | [C1742-9.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Lacan, Louis | Loüis Lacan | 1737-09-25 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1737b-19.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lacan, Louis | Loüis Lacam | 1738-02-16 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1738-29.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lacan, Louis | Loüis Lacam | 1738-02-16 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1738-30.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lacan, Louis | Louis Lacan | 1739-11-24 | Vertreter des Paten | forgeron (Schmied) |  | [C1739-179.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Lacan, Marie | Marie Lacan | 1741-12-28 | Kind |  | Caussade | [C1741-203.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lacassaigne, Catherine | Catherine Lacassaigne | 1742-01-06 | Kind |  | Caussade | [C1742-2.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Lacassaigne, Jean | jean Lacassaigne | 1739-08-09 | Zeuge/Zeugin |  |  | [C1739-124.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lacassaigne, Jean | jean Lacassaigne | 1741-09-07 | Zeuge/Zeugin |  |  | [C1741-138.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacassaigne, Jean | jean Lacassaigne | 1741-09-07 | Zeuge/Zeugin |  |  | [C1741-138.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacombe, ? | Mr. Lacombe de La mole | 1771-12-01 | erwähnt |  |  | [B1771-11.5](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Lacombe, Antoine | Antoine Lacombe | 1739-06-30 | verstorben |  | Caussade | [C1739-91.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Lacombe, Antoine | Antoine Lacombe | 1741-10-19 | Kind |  | Caussade | [C1741-169.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacombe, Bernard | Bénard Lacombe | 1740-04-29 | Kind |  | Caussade | [C1740-71.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lacombe, Catherine | catherine Lacombe | 1737-11-24 | Patin |  |  | [C1737b-50.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lacombe, Géraud | geraud Lacombe | 1740-03-26 | Pate | hôte (Gastwirt) |  | [C1740-47.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9223,7 +9977,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lacombe, Jean | jean Lacombe | 1740-03-30 | Zeuge/Zeugin |  |  | [C1740-50.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lacombe, Jeanne | jeanne Lacombe | 1737-04-11 | Mutter |  | Caussade | [C1737a-53.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Lacombe, Jeanne | jeanne Lacombe | 1739-06-10 | Mutter des Bräutigams |  | Molières | [C1739-80.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lacombe, Jean-Pierre | Jean pierre Lacombe | 1741-05-04 | Kind |  | Caussade | [C1741-74.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacombe, Jean-Pierre | Jean pierre Lacombe | 1741-05-04 | Kind |  | Caussade | [C1741-74.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacombe, Jean Pierre | jean pierre Lacombe | 1771-10-02 | Geistlicher | prêtre obituaire (Obituarpriester) | Caussade | [R1771-4.7](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Lacombe, Marguerite | Margueritte Lacombe | 1740-08-29 | Kind |  | Caussade | [C1740-121.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lacombe, Marie | marie Lacombe | 1737-11-01 | Mutter |  | Caussade | [C1737b-35.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -9231,14 +9985,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lacombe, Marie | Marie Lacombe | 1739-05-30 | Kind |  | Caussade | [C1739-75.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lacombe, Pierre | pierre Lacombe | 1739-01-19 | Kind |  | Caussade | [C1739-9.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lacombe, Pierre | pierre Lacombe | 1739-01-19 | Pate | ci-devant ambulant (früherer Reisebeamter) |  | [C1739-9.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lacombe, Pierre | pierre Lacombe | 1741-05-04 | Pate | bourgeois (Bürger) |  | [C1741-74.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacombe, Pierre | pierre Lacombe | 1741-05-04 | Pate | bourgeois (Bürger) |  | [C1741-74.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacoste, Anne | anne lacoste | 1771-11-03 | Mutter |  | Les Alègres | [B1771-2.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Lacoste, Antoine | Antoine Lacoste | 1739-02-26 | Pate |  |  | [C1739-23.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lacoste, Antoine | antoine Lacoste | 1789-12-04 | verstorben |  | Marinis (Saint-Sernin) | [MS1787-40.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lacoste, Arnaud | Arnaud Lacoste Laboureur | 1737-07-28 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1737-13.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Lacoste, Arnaud | arnaud Lacoste | 1789-12-04 | Vater |  | Réalville | [MS1787-40.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Lacoste, Catherine | Catherine Lacoste | 1741-03-11 | Kind |  | Lapeyre (Caussade) | [C1741-49.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lacoste, François | françois Lacoste | 1741-03-12 | Pate |  |  | [C1741-50.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacoste, Catherine | Catherine Lacoste | 1741-03-11 | Kind |  | Lapeyre (Caussade) | [C1741-49.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lacoste, François | françois Lacoste | 1741-03-12 | Pate |  |  | [C1741-50.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacoste, Guillaume | guillaume lacoste | 1771-11-02 | Zeuge/Zeugin | métayer (Halbpächter) | Britdou | [B1771-1.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Lacoste, Hugues Daniel | hugues Daniel Lacoste | 1737-02-04 | Kind |  | Caussade | [C1737a-22.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Lacoste, Jean | jean Lacoste | 1739-05-03 | Zeuge/Zeugin |  |  | [C1739-57.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9248,17 +10002,18 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lacoste, Jean | jean lacoste | 1788-02-16 | Pate |  | Saint-Sernin | [MS1787-10.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lacoste, Jean | jean Lacoste | 1789-01-03 | Pate |  |  | [MS1787-28.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lacoste, Jean | jean lacoste | 1789-12-04 | Zeuge/Zeugin |  |  | [MS1787-40.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Lacoste, Jeanne | Jeanne Lacoste | 1741-03-12 | Kind |  | La Rengade (Caussade) | [C1741-50.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lacoste, Madeleine | magdeleine Lacoste | 1741-05-25 | Mutter der Braut |  | Labenche | [C1741-86.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacoste, Jeanne | Jeanne Lacoste | 1741-03-12 | Kind |  | La Rengade (Caussade) | [C1741-50.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lacoste, Madeleine | magdeleine Lacoste | 1741-05-25 | Mutter der Braut |  | Labenche | [C1741-86.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacoste, Marie | marie Lacoste | 1771-10-07 | verstorben |  | Réalville | [R1771-5.1](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Lacoste, Marie | marie lacoste | 1788-02-16 | Mutter |  | Marinis (Saint-Sernin) | [MS1787-10.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lacoste, Pierre | pierre Lacoste | 1739-01-20 | Kind |  | Caussade | [C1739-11.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lacoste, Pierre | pierre Lacoste | 1739-01-20 | Pate |  |  | [C1739-11.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lacoste, Pierre | pierre Lacoste | 1741-03-11 | Pate |  |  | [C1741-49.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lacoste, Pierre | pierre Lacoste | 1741-03-12 | Vater | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1741-50.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lacoste, Pierre | pierre Lacoste | 1741-03-11 | Pate |  |  | [C1741-49.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lacoste, Pierre | pierre Lacoste | 1741-03-12 | Vater | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1741-50.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lacoste, Pierre | feu pierre lacoste brassier | 1788-02-05 | Vater der Braut | brassier (Tagelöhner) |  | [MS1787-9.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lacoste, Thomas | thomas Lacoste maitre cordonier | 1737-02-04 | Vater | maître cordonnier (Schuhmachermeister) | Caussade | [C1737a-22.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Lacoste, Thomas | Thomas Lacoste | 1743-01-01 | verstorben | avocat (Advokat) | Caussade | [S1908-17.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| Lacoste-Monlausur, Marie-Charlotte | Marie-Charlotte Lacoste-Monlausur, sœur Angélique | 1791-10-08 | erwähnt | religieuse (Nonne) | Figeac | [S1908-33.5](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Ladauge, ? | Mr de ladauge | 1735-08-03 | erwähnt |  |  | [MS1735-16.6](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Laëns, Marie | marie laens | 1729-09-28 | Patin |  |  | [R1729b-7.6](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Laëns, Marie | marie de laëns | 1729-11-01 | Patin |  |  | [R1729b-11.5](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
@@ -9271,8 +10026,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lafargue, Jeanne | jeanne lafargue | 1789-12-23 | Mutter |  |  | [MS1787-42.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lafargue, Jeanne Catherine | jeanne catherine lafargue | 1787-10-01 | Patin |  | Saint-Sernin | [MS1787-2.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lafargue, Louis | sieur Louis Lafargue | 1787-11-04 | Vertreter des Paten |  |  | [MS1787-6.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Lafargue, Marie | marie Lafargue | 1741-05-03 | Mutter |  | Caussade | [C1741-73.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lafargue, Marthe | Marthe Lafargue | 1741-03-31 | Kind |  | Caussade | [C1741-56.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lafargue, Marie | marie Lafargue | 1741-05-03 | Mutter |  | Caussade | [C1741-73.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lafargue, Marthe | Marthe Lafargue | 1741-03-31 | Kind |  | Caussade | [C1741-56.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lafargue, Pierre Louis | pierre louis Lafargue | 1787-11-04 | Kind |  | Gaben (Saint-Sernin) | [MS1787-6.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lafargue, Raymond | Raymond Lafargue | 1740-02-10 | Pate |  |  | [C1740-17.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Laffite, Jeanne | jeanne laffite | 1788-05-19 | Patin |  |  | [MS1787-15.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -9319,8 +10074,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lafite, Pierre | autre pierre lafite | 1738-02-18 | Zeuge/Zeugin |  | Saint-Sernin | [MS1737-23.10](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Lafite, Pierre | pierre lafitte laboureur | 1755-09-11 | Bräutigam | laboureur (Bauer mit eigenem Gespann) | Bourrut (Saint-Sernin) | [MS1755-9.1](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Lafite, Pierre | feu autre [pierre lafitte] | 1755-09-11 | Vater des Bräutigams |  | Bourrut (Saint-Sernin) | [MS1755-9.3](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
-| Lafitte, Jean | jean Lafitte | 1741-02-18 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1741-34.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lafitte, Pierre | pierre Lafitte | 1741-02-18 | Kind |  | Caussade | [C1741-34.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lafitte, Jean | jean Lafitte | 1741-02-18 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1741-34.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lafitte, Pierre | pierre Lafitte | 1741-02-18 | Kind |  | Caussade | [C1741-34.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lafon, Anne | anne de lafon | 1730-10-08 | Kind |  | Réalville | [R1730-45.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Lafon, Anne | anne de lafon | 1730-10-08 | Patin |  |  | [R1730-45.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Lafon, Antoine | antoine [lafon] | 1730-10-08 | Vater |  | Réalville | [R1730-45.2](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -9328,6 +10083,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lafon, Jean | jean Lafon | 1740-02-28 | Pate |  | Réalville | [C1740-26.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lafon, Jeannette | Jeannete lafon | 1731-02-24 | Patin |  |  | [R1731-18.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Lafon, Marguerite | marguerite Lafon | 1737-02-28 | Patin |  |  | [C1737a-33.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Lafon, Perrette | perrette Lafon | 1742-01-30 | Mutter des Bräutigams |  | Gandoulès | [C1742-8.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Lafon, Pierre | pierre lafon | 1730-02-12 | Pate |  |  | [R1730-10.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Lafon, Pierre | Pierre Lafon laboureur | 1731-02-01 | Bräutigam | laboureur (Bauer mit eigenem Gespann) | Belsoleil (Réalville) | [R1731-10.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Lafon, Pierre | pierre lafon | 1738-01-23 | Zeuge/Zeugin |  |  | [MS1737-20.6](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
@@ -9339,7 +10095,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lagane, Pierre | pierre Lagane | 1739-11-25 | Vater des Bräutigams |  | Bourrou (Saint-Martin de Sesquières) | [C1739-180.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lagane, Pierre | pierre Lagane | 1739-11-25 | Zeuge/Zeugin |  |  | [C1739-180.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lagane, Pierre | pierre Lagane | 1739-11-25 | Zeuge/Zeugin |  |  | [C1739-180.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lagante, ? | Lagante | 1741-05-25 | Geistlicher | vicaire de Montauban (Vikar in Montauban) | Montauban | [C1741-86.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lagante, ? | Lagante | 1741-05-25 | Geistlicher | vicaire de Montauban (Vikar in Montauban) | Montauban | [C1741-86.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lagarde, ? | Lagarde | 1730-11-07 | unterschreibt mit |  |  | [R1730-48.6](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Lagarde, Antoine | antoine lagarde dit gammarré | 1731-05-18 | verstorben |  | Gamarre (Réalville) | [MS1731-9.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Lagarde, Catherine | Catherine lagarde | 1730-11-07 | Kind |  |  | [R1730-48.1](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -9352,11 +10108,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lagarde, Marie | marie lagarde | 1729-12-09 | Patin |  | Réalville | [R1729b-15.5](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Lagarde, Pierre | pierre lagarde | 1737-09-15 | verstorben |  |  | [MS1737-16.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Lagarde, Raymond | ramond lagarde | 1730-02-14 | Zeuge/Zeugin |  |  | [LC1730-3.6](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| Lagardelle, Bertrand | bertrand Lagardele | 1742-01-08 | Pate | maçon (Maurer) |  | [C1742-3.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Lagentié, Suzanne | susanne lagentié | 1755-06-08 | Mutter |  | Cartel (Saint-Sernin) | [MS1755-5.3](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Laguarde, Elisabeth | Elizabeth Laguarde | 1737-11-23 | Mutter |  | Caussade | [C1737b-46.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lalauze, Marthe | marthe lalauze | 1737-09-26 | Patin |  | Sapiac (Montauban) | [MS1737-17.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Lalegre, Jean | jean lalegre | 1738-01-23 | Zeuge/Zeugin |  |  | [MS1737-20.7](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Lamboulas, Françoise | françoise Lamboulas | 1741-02-14 | Mutter des Bräutigams |  | Boyse (Caussade) | [C1741-25.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lamboulas, Françoise | françoise Lamboulas | 1741-02-14 | Mutter des Bräutigams |  | Boyse (Caussade) | [C1741-25.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lamole, Géraud | geraud Lamole | 1742-01-31 | Bräutigam | charpentier (Zimmermann) | Saux | [C1742-10.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Lamole, Géraud | geraud Lamole | 1742-01-31 | Vater des Bräutigams |  | Saux | [C1742-10.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Lamole, Jean | jean Lamole | 1742-01-31 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1742-10.8](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | de Lamolinairie, Marie | marie d'elamolinairie | 1739-01-19 | Patin |  |  | [C1739-9.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lamolinerie, Pierre | pierre Lamolinerie | 1738-05-04 | Pate | travailleur (Arbeiter) | Réalville | [C1738-76.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lamouroux, Guillaume | Guillaume Lamouroux | 1738-09-07 | verstorben | peigneur de laine (Wollkämmer) | Caussade | [C1738-158.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9364,9 +10124,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Landon, Barthélemy | barthelemi Landon | 1738-03-20 | Zeuge/Zeugin |  |  | [C1738-53.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Landon, Barthélemy | barthelemi Landon | 1739-05-28 | Zeuge/Zeugin |  |  | [C1739-74.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Landon, Pierre | pierre Landon | 1738-03-20 | verstorben |  | Sol (Caussade) | [C1738-53.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Lanoy, ? | Lanoy | 1741-08-12 | unterschreibt mit |  |  | [C1741-116.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lapara, Barthélemy | barthelemi Lapara | 1741-02-14 | Vater der Braut | brassier (Tagelöhner) | Saint-Vincent | [C1741-25.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lapara, Catherine | catherine Lapara | 1741-02-14 | Braut |  | Monteils | [C1741-25.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lanoy, ? | Lanoy | 1741-08-12 | unterschreibt mit |  |  | [C1741-116.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lapara, Barthélemy | barthelemi Lapara | 1741-02-14 | Vater der Braut | brassier (Tagelöhner) | Saint-Vincent | [C1741-25.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lapara, Catherine | catherine Lapara | 1741-02-14 | Braut |  | Monteils | [C1741-25.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Laparra, Charlotte | charlotte Laparra | 1771-11-03 | verstorben |  |  | [B1771-2.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Laparra, Pierre | pierre Laparra | 1771-11-03 | Vater | métayer (Halbpächter) | Les Alègres | [B1771-2.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Lapeile, Antoinette | toinette Lapile | 1739-02-11 | Patin |  |  | [C1739-19.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9374,11 +10134,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lapeile, Jean | jean Lapeile | 1737-10-29 | Zeuge/Zeugin |  |  | [C1737b-34.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lapeile, Jean | jean Lapile | 1738-12-10 | Zeuge/Zeugin |  |  | [C1738b-47.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Lapeile, Jean | jean Lapile | 1739-03-02 | Zeuge/Zeugin |  |  | [C1739-24.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Lapeile, Jean | jean lapile | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-143.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lapeile, Pierre | pierre Lapeile | 1741-02-09 | Pate | travailleur (Arbeiter) |  | [C1741-17.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lapeile, Jean | jean lapile | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-143.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lapeile, Pierre | pierre Lapeile | 1741-02-09 | Pate | travailleur (Arbeiter) |  | [C1741-17.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | de Lapenche, ? | mr de La penché curé | 1737-07-17 | erwähnt | curé de Montdoumerc (Pfarrer) | Montdoumerc | [C1737-8.10](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Lapeyre, Françoise | françoise lapeyre | 1736-12-23 | Patin |  |  | [MS1735-26.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
-| Laporte, Antoine | Antoine Laporte | 1741-03-15 | Pate | brassier (Tagelöhner) |  | [C1741-51.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lapise, Madeleine | magdeleine Lapise | 1741-11-21 | Patin |  |  | [C1741-188.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Laporte, Antoine | Antoine Laporte | 1741-03-15 | Pate | brassier (Tagelöhner) |  | [C1741-51.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Laporte, François | francois laporte | 1730-06-04 | Zeuge/Zeugin |  |  | [U1730-1.7](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Laporte, Jean | iean laporte | 1730-02-18 | Zeuge/Zeugin |  |  | [LC1730-4.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Laporte, Maffre | maffre laporte | 1730-07-05 | Zeuge/Zeugin |  |  | [U1730-2.4](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
@@ -9387,6 +10148,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Laporte, Maffre | maffre laporte | 1730-12-07 | Zeuge/Zeugin |  |  | [U1730-9.3](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Laporte, Suzanne | susanne Laporte | 1789-12-04 | Mutter |  | Réalville | [MS1787-40.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Largentié, Etienne | sr Etienne Largentié etudiant | 1737-08-18 | Pate | étudiant (Student) | Caylus | [C1737-26.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| Largentié, Etienne | êtienne Largentie | 1741-12-25 | Pate |  |  | [C1741-200.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Laroque, Jeanne | jeanne Laroque | 1739-11-25 | Mutter der Braut |  | Boyse (Caussade) | [C1739-180.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Larrieu, Antoine | s.r antoine larrieu | 1729-09-25 | Zeuge/Zeugin |  |  | [R1729b-6.6](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Larroque, Marguerite | margueritte larroque | 1730-12-10 | Patin |  |  | [R1730-53.5](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -9394,8 +10156,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Laserre, Jean | jean Laserre boulanger | 1737-01-15 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1737a-8.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Laserre, Jean | jean Laserre | 1737-11-08 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1737b-41.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Laserre, Jean | jean Laserre | 1739-10-22 | Zeuge/Zeugin |  |  | [C1739-165.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Laserre, Jean | jean Laserre | 1741-02-07 | Zeuge/Zeugin |  |  | [C1741-15.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Laserre, Joseph | joseph Laserre | 1741-02-07 | Bräutigam | boulanger (Bäcker) | Caussade | [C1741-15.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Laserre, Jean | jean Laserre | 1741-02-07 | Zeuge/Zeugin |  |  | [C1741-15.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Laserre, Jean | jean Laserre | 1741-10-29 | Pate | boulanger (Bäcker) |  | [C1741-177.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Laserre, Jean | jean Laserre | 1742-02-15 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1742-19.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Laserre, Joseph | joseph Laserre | 1741-02-07 | Bräutigam | boulanger (Bäcker) | Caussade | [C1741-15.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lassaigne, Jean | jean Lassaignes | 1740-08-24 | Zeuge/Zeugin |  |  | [C1740-120.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lasserre, Jean | jean Lasserre | 1738-01-29 | Zeuge/Zeugin | boulanger (Bäcker) |  | [C1738-15.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lasserre, Jean | Jean Laserre | 1740-08-17 | Kind |  | Caussade | [C1740-119.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9419,19 +10183,22 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lavassagne, Marie | marie Lavassagne | 1737-11-18 | Vertreterin der Patin |  | Caussade | [C1737b-44.7](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Laveran, Jean | Jean laveran | 1733-02-07 | Pate |  |  | [MS1732-5.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Laveran, Jeanne | Jeanne laveran | 1733-02-07 | Mutter |  | Saint-Sernin | [MS1732-5.3](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
-| Lavergne, Catherine | catherine Lavergnhe | 1741-04-20 | Patin |  |  | [C1741-64.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Jean | Jean Lavergnhe | 1741-04-20 | Kind |  | Caussade | [C1741-64.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Jean | jean Lavergnhe | 1741-04-20 | Vater | chapelier (Hutmacher) | Caussade | [C1741-64.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Madeleine | Magdelaine Lavergnhe | 1741-01-01 | Mutter |  | Bouys (Caussade) | [C1741-1.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Michel | michel Lavergnhe | 1741-02-16 | Zeuge/Zeugin |  |  | [C1741-33.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Pierre | pierre Lavergne | 1741-01-01 | Pate |  |  | [C1741-1.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lavergne, Pierre | pierre Lavergnhe | 1741-02-16 | Zeuge/Zeugin |  |  | [C1741-33.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lavergne, Catherine | catherine Lavergnhe | 1741-04-20 | Patin |  |  | [C1741-64.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Jean | Jean Lavergnhe | 1741-04-20 | Kind |  | Caussade | [C1741-64.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Jean | jean Lavergnhe | 1741-04-20 | Vater | chapelier (Hutmacher) | Caussade | [C1741-64.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Madeleine | Magdelaine Lavergnhe | 1741-01-01 | Mutter |  | Bouys (Caussade) | [C1741-1.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Michel | michel Lavergnhe | 1741-02-16 | Zeuge/Zeugin |  |  | [C1741-33.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Pierre | pierre Lavergne | 1741-01-01 | Pate |  |  | [C1741-1.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lavergne, Pierre | pierre Lavergnhe | 1741-02-16 | Zeuge/Zeugin |  |  | [C1741-33.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lavernhe, ? | lavernhe | 1735-03-19 | Zeuge/Zeugin |  |  | [MS1735-5.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Lavernhe, Jean | jean Lavernhe | 1737-09-24 | Pate | serrurier (Schlosser) | Caylus | [C1737b-18.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lavernhe, Marie | Marie Lavergnhe | 1740-01-10 | Kind |  | Caussade | [C1740-6.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lavernhe, Pierre | pierre Lavergnhe | 1739-09-24 | Zeuge/Zeugin |  |  | [C1739-151.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Laveyrie, Marguerite | Marguerite Laveyrie | 1737-11-21 | Kind |  | Grifolet (Caussade) | [C1737b-45.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Laveyrie, Pierre | pierre Laveyrie | 1737-11-21 | Vater | tailleur (Schneider) | Grifolet (Caussade) | [C1737b-45.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Laveyrie, Pierre | pierre Laveyrie | 1741-10-01 | Vater | tailleur (Schneider) | Grifolet (Caussade) | [C1741-159.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Laveyrie, Pierre | pierre Laveyrie | 1742-01-30 | verstorben | tailleur (Schneider) | Grifolet (Caussade) | [C1742-9.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Laveyrie, Raymond | raymond Laveyrie | 1741-10-01 | Kind |  | Grifolet (Caussade) | [C1741-159.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lemoyne, A. | A. Lemoyne | 1728-04-11 | unterschreibt mit | docteur en Sorbonne (Doktor der Theologie) | Paris | [S1728-2.1](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | Lengou, Jean | jean [lengou] | 1730-02-26 | Vater |  | Martel (Réalville) | [R1730-15.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Lengou, Jean | Jean Lengou | 1731-04-01 | Kind |  | Binché (Réalville) | [R1731-24.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -9443,7 +10210,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Leris, Jean | jean Leris | 1739-09-12 | Ehemann |  | Caussade | [C1739-143.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Leris, Jean | jean Leris | 1739-09-12 | Zeuge/Zeugin |  |  | [C1739-143.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Léris, Jean | jean Leris | 1740-04-28 | Vater der Braut |  | Sol (Caussade) | [C1740-69.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Leris, Marie | marie Leris | 1741-08-01 | Mutter der Braut |  | Cayriech | [C1741-107.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Leris, Marie | marie Leris | 1741-08-01 | Mutter der Braut |  | Cayriech | [C1741-107.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lescot, Catherine | Catherine Lescot | 1797-12-12 | Mutter |  | Caussade | [C1797-3.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Lhôpital, ? | mr l'hopital cadet | 1789-05-25 | erwähnt |  |  | [MS1787-30.6](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Lhospital, ? | Lhospital de Gouzes | 1794-06-01 | erwähnt |  | Gouzes (Saint-Sernin) | [S1908-29.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -9456,14 +10223,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Liausu, Marie | demoiselle Marie Liausu | 1737-02-04 | Patin |  |  | [C1737a-23.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Liausu, Marie | Marie Liausu | 1740-03-27 | Patin |  |  | [C1740-49.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Liausu, Marthe | Marthe Liausu | 1739-07-19 | Mutter des Bräutigams |  | Caussade | [C1739-101.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Liausu, Raymond | Raymond Liausu | 1741-06-13 | Zeuge/Zeugin |  |  | [C1741-90.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Liausu, Raymond | Raymond Liausu | 1741-06-13 | Zeuge/Zeugin |  |  | [C1741-90.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lieutard, Jeanne | jeanne Lieutard | 1740-01-24 | Patin |  |  | [C1740-12.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Lieutet, Marguerite | margueritte lieutet | 1741-03-31 | Vertreterin der Patin |  |  | [C1741-56.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lieutet, Marguerite | margueritte lieutet | 1741-03-31 | Vertreterin der Patin |  |  | [C1741-56.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Linon, Antoine | antoine Linon | 1737-03-05 | Zeuge/Zeugin |  | Sceaux | [C1737a-36.8](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Linon, Antoine | antoine Linon | 1737-03-05 | Zeuge/Zeugin |  | Sceaux | [C1737a-37.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Linon, François | françois Linon | 1741-02-15 | Zeuge/Zeugin |  |  | [C1741-30.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Linon, François | françois Linon | 1741-02-15 | Zeuge/Zeugin |  |  | [C1741-30.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Linon, Géraud | geraud Linon | 1738-06-22 | Zeuge/Zeugin |  |  | [C1738-106.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Linon, Guillaume | guillaume Linon | 1741-03-06 | Zeuge/Zeugin |  |  | [C1741-46.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Linon, Guillaume | guillaume Linon | 1741-03-06 | Zeuge/Zeugin |  |  | [C1741-46.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Linon, Jean | jean Linon | 1737-03-05 | Zeuge/Zeugin |  | Sceaux | [C1737a-36.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Linon, Jean | jean Linon | 1737-03-05 | Zeuge/Zeugin |  | Sceaux | [C1737a-37.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Linon, Jean | jean Linon | 1740-03-21 | Pate | laboureur (Bauer mit eigenem Gespann) | Saux | [C1740-38.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9472,13 +10239,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Linon, Marie | demoiselle marie linon | 1787-11-04 | Mutter |  | Gaben (Saint-Sernin) | [MS1787-6.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Linon, Marie-Jeanne | Marie jeanne Linon | 1739-09-21 | Kind |  | Caussade | [C1739-147.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Linon, Marthe | Marthe Linon | 1740-03-21 | Kind |  | Caussade | [C1740-38.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Linon, Martiale | Martiale Linon | 1741-02-21 | Kind |  | Caussade | [C1741-37.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Linon, Martiale | Martiale Linon | 1741-02-21 | Kind |  | Caussade | [C1741-37.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Linon, Pierre | monsieur maitre pierre linon prêtre curé de Livrac | 1787-11-04 | Pate | prêtre, curé de Livrac (Pfarrer von Livrac) | Livrac | [MS1787-6.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Linon, Raymond | Raymond Linon travailleur | 1737-03-05 | Vater des Bräutigams | travailleur (Arbeiter) | Sceaux | [C1737a-36.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Linon, Raymond | Raymond Lilon | 1737-12-09 | Pate |  |  | [C1737b-56.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Loche, Guillaume | guillaume Loche | 1741-07-04 | Bräutigam | tailleur de pierre (Steinmetz) | Caussade | [C1741-99.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Loche, Jean | jean Loche | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Loche, Jean | jean Loche | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Loche, Guillaume | guillaume Loche | 1741-07-04 | Bräutigam | tailleur de pierre (Steinmetz) | Caussade | [C1741-99.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Loche, Jean | jean Loche | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Loche, Jean | jean Loche | 1741-07-04 | Zeuge/Zeugin |  |  | [C1741-99.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | de Lolmie, Henri | henry de Lolmie | 1739-03-15 | Pate | brigadier des armées du roy (Brigadier der königlichen Armee) |  | [C1739-31.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | de Lolmie, Jeanne | Noble demoiselle jeanne de lolmie du colombié | 1734-08-14 | Patin |  | Colombié (Caussade) | [MS1732-25.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | de Lolmie, Marie-Anne | Marie Anne de L'olmie | 1739-03-15 | Patin |  |  | [C1739-31.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9495,23 +10262,25 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Longagne, Bertrand | Bertrand longagne | 1737-05-12 | Kind |  | Bourrut (Saint-Sernin) | [MS1737-5.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Longagne, Jean | jean Longagne | 1738-09-08 | Pate |  |  | [C1738b-1.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Longagne, Pierre | pierre Longagne | 1740-03-03 | Zeuge/Zeugin |  |  | [C1740-33.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Longagne, Pierre | pierre Longagne | 1741-05-01 | Pate |  |  | [C1741-71.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Longagne, Pierre | pierre Longagne | 1741-05-01 | Pate |  |  | [C1741-71.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Longairou, Anne | Anne Longayrou | 1738-10-16 | Kind |  | Sartré (Caussade) | [C1738b-14.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Longairou, Guillaume | Guillaume Longairou | 1737-02-10 | Kind |  | Sol (Caussade) | [C1737a-28.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Longairou, Guillaumette | guillaumette Longayrou | 1738-10-29 | Patin |  |  | [C1738b-20.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Longairou, Jean | jean Longairou | 1737-04-14 | Kind |  | Caussade | [C1737a-51.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Longairou, Jean | Jean Longuairou | 1740-11-06 | Kind |  | Sol (Caussade) | [C1740-156.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Longairou, Jean | jean Longuayrou | 1741-03-05 | Pate |  |  | [C1741-44.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Longairou, Louise | Louise Longuairou | 1741-01-01 | Patin |  |  | [C1741-1.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Longairou, Marie | Marie Longuayrou | 1741-03-05 | Kind |  | Sol (Caussade) | [C1741-44.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Longairou, Jean | jean Longuayrou | 1741-03-05 | Pate |  |  | [C1741-44.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Longairou, Louise | Louise Longuairou | 1741-01-01 | Patin |  |  | [C1741-1.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Longairou, Marie | Marie Longuayrou | 1741-03-05 | Kind |  | Sol (Caussade) | [C1741-44.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Longairou, Pétronille | petronille Longuairou | 1740-11-06 | Patin |  |  | [C1740-156.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Longairou, Pierre | pierre Longairou | 1739-05-25 | Zeuge/Zeugin |  |  | [C1739-71.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Longairou, Pierre | pierre Longuayrou | 1740-04-04 | Zeuge/Zeugin |  |  | [C1740-55.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Longairou, Pierre | pierre Longuayrou | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Longairou, Pierre | pierre Longuayrou | 1741-06-06 | Zeuge/Zeugin |  |  | [C1741-89.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Longairou, Ponset | ponset Longuairou | 1740-11-06 | Vater | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1740-156.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Longairou, Ponsian | ponsian Longayrou | 1738-12-20 | Zeuge/Zeugin |  |  | [C1738b-46.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Longanié, Pierre | pierre Longanié | 1740-06-09 | Zeuge/Zeugin |  |  | [C1740-91.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Longayrou, Pierre | pierre longayrou | 1731-05-21 | Zeuge/Zeugin |  |  | [MS1731-10.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
+| Longayrou, Pierre | pierre Longayrou | 1741-11-30 | Zeuge/Zeugin |  |  | [C1741-192.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Longayrou, Pierre | pierre Longuairou | 1742-01-30 | Zeuge/Zeugin | travailleur (Arbeiter) |  | [C1742-8.11](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Longou, Jacques | iaques longou | 1733-08-16 | Pate |  |  | [MS1732-11.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | de Longueval de Nicourbi, Marie | marie de Longueval de nicourbi | 1737-11-08 | verstorben |  | Caussade | [C1737b-41.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Longueville, Anne | d'Anne Longueville | 1738-07-08 | Mutter der Braut |  | Caussade | [C1738-120.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9519,11 +10288,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Longueville, Joseph | Joseph longueville | 1733-01-04 | Kind |  | Gouzes (Saint-Sernin) | [MS1732-4.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Loniou, Jeanne | ieanne de loniou | 1730-07-05 | Braut |  |  | [U1730-2.2](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Lonjon, Catherine | catherine Lonjon | 1737-09-11 | Patin |  | Saint-Martin | [C1737b-11.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Lonjou, ? | Lonjou | 1741-09-23 | verstorben |  | Caussade | [C1741-151.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lonjou, ? | Lonjou | 1741-09-23 | verstorben |  | Caussade | [C1741-151.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lonjou, Elisabeth | Elizabeth lonjou depeyrieres | 1740-05-19 | Patin |  |  | [C1740-80.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lonjou, Elisabeth | Elizabeth Lonjou | 1740-10-23 | Patin |  |  | [C1740-143.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Lonjou, Elisabeth | Elizabeth Lonjou | 1741-09-09 | verstorben |  | Caussade | [C1741-140.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Lonjou, Jean | jean Lonjon | 1741-02-24 | Vertreter des Paten |  | Saint-Martin | [C1741-39.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lonjou, Elisabeth | Elizabeth Lonjou | 1741-09-09 | verstorben |  | Caussade | [C1741-140.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lonjou, Jacques | jacques Lonjou | 1741-12-14 | Pate | maréchal (Hufschmied) |  | [C1741-198.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lonjou, Jean | jean Lonjon | 1741-02-24 | Vertreter des Paten |  | Saint-Martin | [C1741-39.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lonjou, Jean Hugues | jean hugues Lonjou | 1797-12-29 | zeigt den Tod an | laboureur (Bauer) | Poujole (Caussade) | [C1797-6.2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Lonjoun, Antoine | d'antoine Lonjoun | 1737-11-05 | Zeuge/Zeugin | maréchal (Hufschmied) |  | [C1737b-38.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Lonjoun, Etienne | d'étiene Lonjoun | 1737-11-05 | Ehemann |  | Faubourg (Caussade) | [C1737b-38.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -9549,30 +10319,32 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Lourmayrou, Pierre | pierre Lourmayrou | 1739-04-14 | Zeuge/Zeugin |  |  | [C1739-50.10](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Lours, Hugues | d'hugues Lours | 1740-05-15 | Ehemann | tailleur (Schneider) | Caussade | [C1740-78.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lugan, Antoine | Antoine Lugan Laboureur | 1737-07-28 | Bräutigam | laboureur (Bauer mit eigenem Gespann) | Saint-Vincent | [C1737-11.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Lugan, Arnaud | Arnaud Lugan | 1741-09-26 | Pate |  |  | [C1741-154.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lugan, Arnaud | Arnaud Lugan | 1741-09-26 | Pate |  |  | [C1741-154.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lugan, Catherine | Catherine lugan | 1734-01-22 | verstorben |  | Grezel (Réalville) | [MS1732-18.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Lugan, Catherine | catherine Lugan | 1738-01-01 | Patin |  |  | [C1738-1.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lugan, Gabrielle | gabrielle Lugan | 1738-05-25 | verstorben |  | Caussade | [C1738-80.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Lugan, Guillaume | guillaume Lugan | 1741-09-26 | Vater |  | Caussade | [C1741-154.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lugan, Guillaume | guillaume Lugan | 1741-09-26 | Vater |  | Caussade | [C1741-154.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lugan, Jean | jean Lugan Laboureur | 1737-07-28 | Vater des Bräutigams | laboureur (Bauer mit eigenem Gespann) | Saint-Vincent | [C1737-11.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Lugan, Jean | jean Lugan | 1740-09-22 | Vater des Bräutigams | travailleur (Arbeiter) | Lugan-Bas (Monteils) | [C1740-130.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lugan, Jean | jean Lugan | 1740-09-22 | Zeuge/Zeugin |  |  | [C1740-130.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Lugan, Jean | jean Lugan | 1740-09-22 | Zeuge/Zeugin |  |  | [C1740-130.8](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Lugan, Jeanne | jeanne Lugan | 1741-09-26 | Kind |  | Caussade | [C1741-154.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lugan, Jeanne | jeanne Lugan | 1741-09-26 | Kind |  | Caussade | [C1741-154.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lugan, Jeanne | Jeanne Lugan | 1741-12-27 | Kind |  | Grieumard (Caussade) | [C1741-201.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Lugan, Marguerite | Margueritte Lugan | 1738-01-14 | verstorben |  | Caussade | [C1738-10.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Lugan, Michel | Michel Lugan | 1740-09-22 | Bräutigam |  | Lugan-Bas (Monteils) | [C1740-130.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Lugan, Michel | michel Lugan | 1741-02-02 | Pate |  |  | [C1741-11.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Lugan, Michel | michel Lugan | 1741-02-02 | Pate |  |  | [C1741-11.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Lugan, Michel | Michel Lugan | 1741-12-27 | Vater | laboureur (Bauer mit eigenem Gespann) | Grieumard (Caussade) | [C1741-201.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | de la Luzerne, ? | l'abbé de la Luzerne | 1729-07-14 | erwähnt | official et vicaire général (Offizial und Generalvikar) |  | [R1729-1.9](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
 | de la Luzerne, ? | Monsieur l'abbé de laluserne premiér Vicaire général | 1731-01-23 | erwähnt | vicaire général (Generalvikar von Cahors) |  | [MS1731-2.6](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Lytar, Antoinette | toinete de lytar | 1730-11-26 | verstorben |  | Le Pouget (Monteils) | [LC1730-16.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Lytar, Etienne | etiene lytar | 1730-11-26 | Vater |  |  | [LC1730-16.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Lytar, Pierre | pierre lytar | 1730-11-26 | Zeuge/Zeugin |  |  | [LC1730-16.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Maffré, Jean | jean maffré | 1738-11-09 | Ehemann | cordonnier (Schuhmacher) | Caussade | [C1738b-22.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Magnié, Pierre | pierre Magnié | 1741-04-15 | Pate |  |  | [C1741-59.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Magnié, Pierre | pierre magnié | 1741-04-29 | Zeuge/Zeugin |  |  | [C1741-68.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Magnié, Pierre | pierre Magnié | 1741-04-15 | Pate |  |  | [C1741-59.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Magnié, Pierre | pierre magnié | 1741-04-29 | Zeuge/Zeugin |  |  | [C1741-68.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Magués, Marguerite | margueritte magués | 1739-06-28 | Patin |  |  | [C1739-90.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Maisonneuve, ? | R. P. Maisonneuve | 1729-07-14 | erwähnt | jésuite (Jesuit) |  | [R1729-1.8](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
-| Maleville, ? | maleville | 1741-09-17 | erwähnt |  |  | [C1741-147.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Maleville, ? | maleville | 1741-09-17 | erwähnt |  |  | [C1741-147.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Malmari, Etienne | Etienene malmari | 1738-07-08 | Zeuge/Zeugin |  |  | [C1738-120.9](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Malmari, Géraud | geraud malmari | 1738-07-08 | Vater der Braut |  | Caussade | [C1738-120.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Malmari, Géraud | geraud malmari | 1738-07-08 | Zeuge/Zeugin |  |  | [C1738-120.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9581,10 +10353,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Malmary, Géraud | geraud Malmari | 1740-08-05 | Kind |  | Caussade | [C1740-115.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Malmary, Géraud | geraud Malmari | 1740-08-05 | Pate |  |  | [C1740-115.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Malvide, Françoise | françoise de maluide | 1733-01-04 | Mutter |  | Gouzes (Saint-Sernin) | [MS1732-4.3](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| Malvider, Antoinette | toinette malvider | 1742-01-31 | Mutter des Bräutigams |  | Saux | [C1742-10.3](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Maniau, Antoine | Antoine maniau | 1738-02-11 | Vater des Bräutigams |  | Montpezat | [C1738-27.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Maniau, Guillaume | guillaume miniau | 1739-04-07 | Zeuge/Zeugin |  |  | [C1739-44.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Marcbelle, Géraud | geraud marcbelle | 1737-01-22 | Zeuge/Zeugin |  |  | [C1737a-12.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Marciel, ? | marciel | 1741-05-02 | verstorben |  | Janicou-Bas (Caussade) | [C1741-72.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Marciel, ? | marciel | 1741-05-02 | verstorben |  | Janicou-Bas (Caussade) | [C1741-72.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marciel, ? | le nommé marciel | 1771-11-07 | erwähnt |  | Bioule, Vorstadt | [B1771-3.6](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Marciel, Anne | Anne Marciel | 1740-11-27 | Kind |  | Les Granges (Caussade) | [C1740-168.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Marciel, Antoine | Antoine Marciel brassier | 1737-02-01 | verstorben | brassier (Tagelöhner) | Janicou (Caussade) | [C1737a-19.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -9599,7 +10372,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Marciel, Marguerite | marguerite marsiel | 1730-11-28 | Mutter |  | Le Colombier | [LC1730-17.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Marciel, Paule | paule marciel | 1740-06-27 | Patin |  |  | [C1740-95.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Marciel, Philippe | philippe marciel | 1737-03-05 | Braut |  | Janicou (Caussade) | [C1737a-39.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Marciel, Raymond | raymond marciel | 1741-05-02 | Zeuge/Zeugin |  |  | [C1741-72.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Marciel, Raymond | raymond marciel | 1741-05-02 | Zeuge/Zeugin |  |  | [C1741-72.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marcilhac, Jacques | jacques marcilhac | 1747-10-22 | Vater | serger (Sergeweber) | Caussade | [C1747-2.2](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Marcilhac, Jean | jean marcilhac | 1739-04-14 | Vater der Braut |  | Auty | [C1739-50.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Marcilhac, Jean | jean Marcilhac | 1747-10-22 | Kind |  | Caussade | [C1747-2.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
@@ -9610,7 +10383,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Marcou, Jean | jean marcou | 1771-09-30 | Vater | tisserand (Weber) | Réalville | [R1771-3.2](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Marcou, Pierre | Pierre Marcou | 1731-01-02 | verstorben |  | Bourrut (Saint-Sernin) | [MS1731-1.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Marcou, Raymond | Raimond marcou | 1771-09-30 | verstorben |  | Réalville | [R1771-3.1](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
-| Mareul, Jean | jean mareul | 1741-08-31 | Zeuge/Zeugin |  |  | [C1741-131.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mareul, Jean | jean mareul | 1741-08-31 | Zeuge/Zeugin |  |  | [C1741-131.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marmiesse, François | françois [marmiesse] | 1730-02-12 | Vater |  | Contens (Réalville) | [R1730-10.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Marmiesse, Marguerite | margueritte marmiesse | 1730-02-12 | Kind |  | Contens (Réalville) | [R1730-10.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Marnières, André | André marnieres | 1738-06-29 | Pate |  |  | [C1738-112.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9621,15 +10394,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Marnières, Anne | d'Anne Marnieres | 1740-03-13 | Mutter |  | Caussade | [C1740-35.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Marnières, Anne-Marguerite | Anne Margueritte Marnieres | 1738-06-29 | Kind |  | Caussade | [C1738-112.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Marnières, Antoinette | toinete marnieres | 1730-08-13 | Mutter |  |  | [R1730-38.3](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Marnières, Antoinette | toinette marnieres | 1741-02-02 | Kind |  | Souillé (Caussade) | [C1741-11.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Marnières, Antoinette | toinette marnieres | 1741-02-02 | Patin |  |  | [C1741-11.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Marnières, Antoinette | toinette marnieres | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-84.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Marnières, Guillaume | guillaume marnieres | 1741-02-02 | Vater | travailleur (Arbeiter) | Souillé (Caussade) | [C1741-11.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Marnières, Antoinette | toinette marnieres | 1741-02-02 | Patin |  |  | [C1741-11.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Marnières, Antoinette | toinette marnieres | 1741-05-25 | Mutter des Bräutigams |  | Caussade | [C1741-84.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marnières, Jean | jean marnieres | 1737-09-19 | Zeuge/Zeugin |  |  | [C1737b-17.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Marnières, Jean | jean marnieres | 1738-08-11 | Zeuge/Zeugin | tisserand (Weber) |  | [C1738-145.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Marnières, Jean | jean marnieres | 1738-09-05 | Zeuge/Zeugin | tisserand (Weber) |  | [C1738-155.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Marnières, Jean | jean marnieres | 1741-10-21 | Zeuge/Zeugin |  |  | [C1741-171.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marnières, Jeanne | jeanne marnieres | 1737-07-20 | Mutter |  | Métairie des Obits (Caussade) | [C1737-10.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Marnières, Jeanne | jeanne marnieres | 1741-03-12 | Patin |  |  | [C1741-50.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Marnières, Jeanne | jeanne marnieres | 1741-03-12 | Patin |  |  | [C1741-50.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marrieu, Louis | louis marieu | 1730-11-26 | Ehemann |  | Le Pouget (Monteils) | [LC1730-16.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Martin, ? | monsieur martin pretre | 1730-09-17 | Geistlicher | prêtre (Priester) |  | [LC1730-13.4](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Martin, ? | mr martin curé | 1737-05-14 | erwähnt | curé (Pfarrer) | Monteils | [C1737a-59.12](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -9637,7 +10409,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Martin, ? | mr Martin curé | 1738-07-08 | erwähnt | curé (Pfarrer) | Montalzat | [C1738-119.11](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Martin, ? | mr martin | 1739-10-27 | erwähnt | curé (Pfarrer) | Monteils | [C1739-168.11](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Martin, ? | mr Martin | 1740-09-22 | erwähnt | curé (Pfarrer) | Monteils | [C1740-130.11](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Martin, ? | martin | 1741-06-13 | Geistlicher | curé de Monteils (Pfarrer von Monteils) | Monteils | [C1741-90.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Martin, ? | martin | 1741-06-13 | Geistlicher | curé de Monteils (Pfarrer von Monteils) | Monteils | [C1741-90.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Martin, Antoine | d'Antoine martin | 1739-06-09 | Vater der Braut | meunier (Müller) | Caussade | [C1739-79.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Martin, Georges | george Martin brassier | 1737-02-02 | Vater | brassier (Tagelöhner) | Bouys (Caussade) | [C1737a-18.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Martin, Géraud | geraud martin | 1739-06-09 | Zeuge/Zeugin | meunier (Müller) |  | [C1739-79.10](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -9655,22 +10427,22 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Martin, Marguerite | margueritte martin | 1739-04-12 | Patin |  |  | [C1739-49.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Martin, Marie | demoiselle marie Martin de brandoui | 1737-02-02 | Patin |  |  | [C1737a-20.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Martin, Marie | marie Martin | 1738-05-27 | Patin |  |  | [C1738-84.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Martin, Marie | marie martin | 1741-05-08 | Patin |  |  | [C1741-76.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Martin, Marie | marie martin | 1741-05-08 | Patin |  |  | [C1741-76.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Martin, Marie | marie Martin | 1741-12-02 | Mutter des Bräutigams |  | Caussade | [C1741-193.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Martin, Pierre | pierre Martin | 1737-02-02 | Kind |  | Bouys (Caussade) | [C1737a-18.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Martin, Pierre | pierre martin brassier | 1737-02-03 | Pate | brassier (Tagelöhner) |  | [C1737a-21.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Martin, Pierre | feu pierre martin | 1737-03-05 | Vater des Bräutigams |  | Auty | [C1737a-39.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Martin, Raymonde | raymonde martin | 1741-08-03 | Mutter |  | Caussade | [C1741-108.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Martin, Raymonde | raymonde martin | 1741-08-03 | Mutter |  | Caussade | [C1741-108.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Marty, Bernard | bernard marty | 1730-09-05 | Pate |  |  | [R1730-42.6](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Marty, Joseph | joseph marty | 1771-11-03 | Zeuge/Zeugin |  | Les Alègres | [B1771-2.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Marty, Marguerite | margueritte marty | 1730-09-05 | Patin |  |  | [R1730-42.8](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Massieye, ? | massieye | 1741-09-14 | verstorben |  | Caussade | [C1741-146.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Massieye, ? | massieye | 1741-09-14 | verstorben |  | Caussade | [C1741-146.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Massieye, Joseph | sieur joseph massieye marchand | 1737-06-25 | Zeuge/Zeugin | marchand (Kaufmann) | Puylaroque | [C1737a-81.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Massip, Antoine | antoine massip | 1736-09-23 | Kind |  | Saint-Sernin | [MS1735-25.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Massip, Antoinette | toinette Massip | 1740-05-24 | verstorben |  | Fenouillet (Caussade) | [C1740-82.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Massip, Antoinette | toinette massip | 1740-06-01 | Patin |  |  | [C1740-86.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Massip, Antoinette | toinette massip | 1741-08-23 | Mutter |  | Boyse (Caussade) | [C1741-126.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Massip, Arnaud | Arnaud massip | 1737-09-11 | Vater der Braut |  | Caussade | [C1737b-10.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Massip, Brigitte | brizitte massip | 1741-06-06 | Mutter des Bräutigams |  | Montpezat | [C1741-89.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Massip, Brigitte | brizitte massip | 1741-06-06 | Mutter des Bräutigams |  | Montpezat | [C1741-89.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Massip, Catherine | catherine Massip | 1737-09-11 | Kind |  | Les Granges (Caussade) | [C1737b-11.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Massip, Etienne | Etiene massip | 1738-07-08 | Zeuge/Zeugin |  |  | [C1738-120.10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Massip, Etienne | Etienne Massip | 1740-03-01 | Zeuge/Zeugin |  |  | [C1740-31.7](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -9691,13 +10463,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Massip, Jean | jean Massip | 1740-01-10 | Kind |  | Caussade | [C1740-7.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Massip, Jean | jean Massip | 1740-09-11 | Ehemann | hôte (Gastwirt) | Caussade | [C1740-126.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Massip, Jean | jean massip | 1740-10-23 | Pate |  |  | [C1740-143.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Massip, Jean | jean massip | 1741-08-27 | Zeuge/Zeugin |  |  | [C1741-130.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Massip, Jean | jean massip | 1741-08-27 | Zeuge/Zeugin |  |  | [C1741-130.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Massip, Jean | jean massip | 1741-12-08 | Pate |  |  | [C1741-197.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Massip, Jeanne | ieanne de pierre massip | 1731-01-30 | Mutter |  | Le Colombier | [LC1730-25.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Massip, Jeanne | jeanne massip | 1737-04-29 | Patin |  |  | [C1737a-56.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Massip, Jeanne | jeanne massip | 1737-12-07 | Patin |  |  | [C1737b-55.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Massip, Jeanne | jeanne massip | 1738-05-04 | Patin |  | Castaude | [C1738-76.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Massip, Jeanne | jeanne Massip | 1738-06-18 | verstorben |  | Caussade | [C1738-101.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Massip, Jeanne | jeanne massip — de laurens | 1741-03-25 | Patin |  |  | [C1741-55.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Massip, Jeanne | jeanne massip — de laurens | 1741-03-25 | Patin |  |  | [C1741-55.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Massip, Jeanne | jeanne massip | 1788-10-31 | Mutter |  | Conté (Saint-Sernin) | [MS1787-25.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Massip, Marie | marie massip | 1737-03-05 | Mutter des Bräutigams |  | Sceaux | [C1737a-36.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Massip, Marie | Marie massip | 1738-01-06 | Kind |  | Caussade | [C1738-6.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9712,23 +10485,26 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Massip, Pierre | pierre Massip | 1739-03-23 | verstorben | hôte (Gastwirt) | Caussade | [C1739-35.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Massip, Pierre | pierre massip | 1739-05-12 | Zeuge/Zeugin | voiturier (Fuhrmann) |  | [C1739-62.10](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Massip, Pierre | pierre massip | 1740-10-16 | Pate | tisserand (Weber) |  | [C1740-139.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Massip, Pierre | pierre massip | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-128.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Massip, Pierre | pierre massip | 1741-08-24 | Zeuge/Zeugin |  |  | [C1741-128.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Massip, Pierre | pierre Massip | 1741-10-16 | Kind |  | Caussade | [C1741-167.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Massip, Pierre | pierre Massip | 1741-10-16 | Pate | voiturier (Fuhrmann) |  | [C1741-167.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Massip, Pierre | pierre Massip laboureur | 1755-06-08 | Vater | laboureur (Bauer mit eigenem Gespann) | Cartel (Saint-Sernin) | [MS1755-5.2](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Massipou, Jean | Jean Massipou oncle à l'Epouse | 1734-09-16 | Zeuge/Zeugin |  |  | [MS1732-26.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Masuc, Antoinette | toinete masuc | 1738-04-13 | Patin |  | Saint-Martin | [C1738-61.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Masuc, François | françois masuc | 1741-02-26 | Pate | meunier (Müller) |  | [C1741-41.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Masuc, François | françois masuc | 1741-02-26 | Pate | meunier (Müller) |  | [C1741-41.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Masuc, Jean | jean Masuc | 1739-10-29 | Vater | meunier (Müller) | Caussade | [C1739-169.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Masuc, Jeanne | jeanne masuc | 1739-01-03 | Patin |  |  | [C1739-2.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Masuc, Jeanne | jeanne masuc | 1741-02-26 | Patin |  |  | [C1741-41.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Masuc, Jeanne | jeanne masuc | 1741-02-26 | Patin |  |  | [C1741-41.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Masuc, Marie-Jeanne | Marie jeanne Masuc | 1739-10-29 | Kind |  | Caussade | [C1739-169.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Masuc, Raymond | raymond masuc | 1741-02-24 | Pate |  | Monteils | [C1741-39.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Masuc, Raymond | raymond masuc | 1741-02-24 | Pate |  | Monteils | [C1741-39.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Matares, Antoinette | toineton matares | 1731-01-25 | Mutter |  | Réalville | [R1731-4.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Matares, Géraud | geraud matares | 1731-01-25 | Pate |  | Mirabel | [R1731-4.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Mathely, Antoine | thoine Mathely dit Vergines | 1732-10-17 | Pate |  |  | [MS1732-1.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Maurel, Antoine | antoine maurel | 1729-09-11 | Pate |  |  | [R1729b-1.4](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Maurel, Hugues | hugues maurel | 1737-11-24 | Ehemann | tailleur (Schneider) | Caussade | [C1737b-48.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Maurel, Marguerite | marguerite maurel | 1740-07-23 | Patin |  |  | [C1740-111.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Maurel, Marguerite | Margueritte maurel | 1741-06-06 | Mutter der Braut |  | Caussade | [C1741-89.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Maurel, Marguerite | Margueritte maurel | 1741-06-06 | Mutter der Braut |  | Caussade | [C1741-89.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Maurel, Marthe | marthe maurel | 1741-11-09 | Mutter des Bräutigams |  | Caussade | [C1741-184.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Maurice, Jeanne | jeanne maurice [?] | 1737-03-16 | Patin |  |  | [C1737a-43.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Maurier, Antoine | Antoine Maurier | 1738-11-11 | Zeuge/Zeugin | tanneur (Gerber) |  | [C1738b-23.10](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Maurier, Antoine | Antoine Maurier | 1738-11-11 | Zeuge/Zeugin | tanneur (Gerber) |  | [C1738b-25.10](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -9748,17 +10524,17 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Maynard, Raymond | raymond Maynard | 1739-07-29 | Pate | tuilier (Ziegler) |  | [C1739-114.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Mazue, Michel | miquel mazue tisseran | 1788-08-04 | Zeuge/Zeugin | tisserand (Weber) | Saint-Sernin | [MS1787-18.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Mercadié, Anne | Anne Mercadié | 1739-11-30 | Patin |  |  | [C1739-183.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Mercadié, Arnaud | arnaud mercadié | 1741-08-18 | Vertreter des Paten |  |  | [C1741-122.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mercadié, Arnaud | arnaud mercadié | 1741-08-18 | Vertreter des Paten |  |  | [C1741-122.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Mercadié, Catherine | catherine de mercadié | 1729-08-14 | Patin |  |  | [R1729-2.5](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) |
-| Mercadié, Géraud | geraud mercadié | 1741-08-18 | Pate |  |  | [C1741-122.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mercadié, Géraud | geraud mercadié | 1741-08-18 | Pate |  |  | [C1741-122.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Mercadier, Anne | anne mercadié | 1731-02-01 | Braut |  | Sainte-Catherine | [R1731-10.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Mercadier, Jeanne | jeanne de mercadier | 1730-10-22 | Patin |  |  | [R1730-46.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Mercadier, Marie | marie mercadier | 1738-02-23 | Patin |  | Joanicou (Caussade) | [MS1737-25.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Mercier, Catherine | catherine mercier | 1741-04-18 | Mutter des Bräutigams |  | Montauban | [C1741-62.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| de Méric de Bellefon, Jacques | jacques de meric de bellefon | 1741-06-13 | Vater des Bräutigams |  | Caussade | [C1741-90.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mercier, Catherine | catherine mercier | 1741-04-18 | Mutter des Bräutigams |  | Montauban | [C1741-62.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| de Méric de Bellefon, Jacques | jacques de meric de bellefon | 1741-06-13 | Vater des Bräutigams |  | Caussade | [C1741-90.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Merveilles, Catherine | catherine merveilles | 1737-08-18 | Patin |  | Montpezat | [C1737-25.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Meux, Marie | marie meux | 1729-09-25 | Mutter |  | Réalville | [R1729b-6.3](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
-| Meynard, Jacques | jacques meynard | 1741-06-29 | Pate | tuilier (Ziegelbrenner) |  | [C1741-97.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Meynard, Jacques | jacques meynard | 1741-06-29 | Pate | tuilier (Ziegelbrenner) |  | [C1741-97.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Meynard, Jeanne | Jeanne Meynard | 1739-03-05 | verstorben |  | Caussade | [C1739-26.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miche, Jeanne | jeanne miche | 1747-10-01 | Patin |  |  | [C1747-6.5](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Michel, Antoine | antoine michel | 1736-09-23 | Pate |  | Monteils | [MS1735-25.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -9772,29 +10548,27 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Mieulet, Etienne | estienne mieulet | 1730-05-08 | Pate |  |  | [R1730-26.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Mieulet, Jeanne | Jeanne mieulet | 1730-05-13 | Kind |  | Dougayrac (Réalville) | [R1730-27.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Mieulet, Pierre | Pierre Mieulet | 1731-03-04 | Kind |  | Pincet (Réalville) | [R1731-21.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
-| Migniau, Guillaume | guillaume migniau | 1741-08-03 | Vater | travailleur (Arbeiter) | Caussade | [C1741-108.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Migniau, Jean | Jean migniau | 1741-08-03 | Kind |  | Caussade | [C1741-108.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Migniau, Guillaume | guillaume migniau | 1741-08-03 | Vater | travailleur (Arbeiter) | Caussade | [C1741-108.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Migniau, Jean | Jean migniau | 1741-08-03 | Kind |  | Caussade | [C1741-108.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Mila, ? | Mr. mila | 1771-12-01 | erwähnt |  |  | [B1771-11.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Miquel, Anne | anne miquél | 1732-09-08 | Patin |  |  | [MS1731-20.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Miquel, Antoine | Antoine Miquel | 1739-11-15 | Pate |  |  | [C1739-175.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Miquel, Antoine | Antoine miquel | 1741-02-09 | Vater der Braut |  | Montpezat | [C1741-18.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Miquel, Antoine | Antoine miquel | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Antoine | Antoine miquel | 1741-02-09 | Vater der Braut |  | Montpezat | [C1741-18.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Miquel, Antoine | Antoine miquel | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Antoinette | thoinette Miquel | 1734-05-30 | Patin |  | Grinhard (Monteils) | [MS1732-22.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Miquel, Antoinette | toinete miquel | 1737-02-10 | Patin |  |  | [C1737a-27.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Antoinette | antoinette miquel | 1737-05-16 | Kind |  | Caussade | [C1737a-60.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Antoinette | toinette miquel | 1738-08-01 | Mutter |  | Caussade | [C1738-138.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Miquel, Antoinette | toinette Miquel | 1738-12-10 | verstorben |  | La Rengade (Caussade) | [C1738b-47.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Miquel, Antoinette | toinette Miquel | 1741-09-13 | Kind |  | Caussade | [C1741-144.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Miquel, Antoinette | toinette miquel de marciel | 1741-09-13 | Patin |  |  | [C1741-144.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Antoinette | toinette Miquel | 1741-09-13 | Kind |  | Caussade | [C1741-144.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Miquel, Antoinette | toinette miquel de marciel | 1741-09-13 | Patin |  |  | [C1741-144.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Arnaud | arnaud miquel | 1737-02-27 | Zeuge/Zeugin |  |  | [MS1737-4.7](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Miquel, Bernarde-Françoise | Bernarde françoise Miquel | 1739-11-15 | Kind |  | Caussade | [C1739-175.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miquel, Catherine | catherine miquel | 1737-02-27 | Mutter der Braut |  | Contines (Réalville) | [MS1737-4.6](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Miquel, Catherine | catherine Miquel | 1739-07-15 | Mutter |  | Caussade | [C1739-99.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miquel, Françoise | françoise Miquel | 1739-09-21 | Patin |  |  | [C1739-146.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Miquel, Françoise | françoise miquel | 1741-02-09 | Braut |  | Montpezat | [C1741-18.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Miquel, Guillaume | guillaume Miquel | 1738-12-10 | Vater | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1738b-47.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Miquel, Guillaume | guillaume Miquel | 1740-07-21 | Pate |  |  | [C1740-110.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Miquel, Guillaume | guillaume miquel | 1741-03-06 | Zeuge/Zeugin |  |  | [C1741-46.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Guillaume | guillaume miquel | 1741-03-06 | Zeuge/Zeugin |  |  | [C1741-46.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Guillaumette | guillelme miquel | 1737-09-15 | Patin |  | Bioule | [MS1737-15.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Miquel, Jacques | jacques miquel | 1737-01-09 | Pate |  |  | [C1737a-5.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Jacques | Jacques miquel | 1738-07-13 | verstorben |  | Caussade | [C1738-126.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -9805,23 +10579,22 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Miquel, Jacques | jacques Miquel | 1740-08-16 | Pate |  | Lapenche | [C1740-118.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Miquel, Jacques | jacques miquel | 1740-11-01 | Pate | brassier (Tagelöhner) |  | [C1740-150.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Miquel, Jacques | jacques Miquel | 1740-12-29 | Zeuge/Zeugin |  |  | [C1740-181.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Miquel, Jacques | jacques miquel | 1741-07-23 | Pate |  |  | [C1741-104.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Jacques | jacques miquel | 1741-07-23 | Pate |  |  | [C1741-104.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Jean | jean miquel | 1737-05-16 | Vater |  | Caussade | [C1737a-60.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Jean | jean miquel | 1738-09-07 | Vertreter des Paten | peigneur de laine (Wollkämmer) |  | [C1738-156.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Miquel, Jean | jean miquel | 1739-06-24 | Pate | peigneur de laine (Wollkämmer) |  | [C1739-84.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miquel, Jean | jean Miquel | 1740-01-04 | Zeuge/Zeugin |  |  | [C1740-1.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Miquel, Jean | jean Miquel | 1740-01-07 | Ehemann | cordonnier (Schuhmacher) | Caussade | [C1740-4.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Miquel, Jean | jean miquel | 1741-03-06 | Ehemann | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1741-46.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Jean | jean miquel | 1741-03-06 | Ehemann | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1741-46.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Jeanne | jeanne Miquel | 1737-01-09 | Patin |  |  | [C1737a-5.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Jeanne | jeanne miquel | 1737-02-04 | Patin |  |  | [C1737a-22.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Miquel, Jeanne | Jeanne Miquel | 1737-07-07 | Kind |  | Caussade | [C1737-5.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Miquel, Jeanne | jeanne Miquel | 1738-07-01 | Patin |  |  | [C1738-113.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Miquel, Laurens | Laurens Miquel | 1740-06-05 | Kind |  | Caussade | [C1740-88.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Miquel, Marguerite | marguerite Miquel | 1737-08-15 | Patin |  | Monteils | [C1737-23.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Miquel, Marie | Marie miquel | 1739-06-24 | Mutter |  | Caussade | [C1739-84.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miquel, Marie | Marie Miquel de denayrou | 1740-06-05 | Patin |  |  | [C1740-88.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Miquel, Marie | Marie Miquel | 1740-12-29 | Mutter |  | Caussade | [C1740-181.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Miquel, Pétronille | petronille miquel | 1741-01-22 | Patin |  |  | [C1741-9.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Pétronille | petronille miquel | 1741-01-22 | Patin |  |  | [C1741-9.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Pierre | pierre miquel | 1730-01-03 | Zeuge/Zeugin |  |  | [LC1730-1.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Miquel, Pierre | pierre miquel | 1731-02-27 | verstorben | métayer (Halbpächter) | Le Colombier | [LC1730-26.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Miquel, Pierre | pierre miquel | 1737-05-14 | Vater der Braut |  | Grinhard (Monteils) | [C1737a-59.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -9829,8 +10602,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Miquel, Pierre | pierre miquel | 1738-10-28 | Zeuge/Zeugin |  |  | [C1738b-19.9](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Miquel, Pierre | pierre Miquel | 1739-03-03 | Pate |  |  | [C1739-25.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Miquel, Pierre | pierre miquel | 1739-09-01 | Zeuge/Zeugin |  |  | [C1739-141.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Miquel, Pierre | pierre Miquel | 1741-02-12 | Pate |  |  | [C1741-20.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Miquel, Pierre | pierre Miquel | 1741-07-23 | Vertreter des Paten |  |  | [C1741-104.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Miquel, Pierre | pierre Miquel | 1741-02-12 | Pate |  |  | [C1741-20.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Miquel, Pierre | pierre Miquel | 1741-07-23 | Vertreter des Paten |  |  | [C1741-104.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Miquel, Pierrette | perrete miquel | 1738-05-29 | Mutter |  | Caussade | [C1738-85.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Miquel, Pons | pons Miquel | 1737-07-07 | Vater | peigneur de laine (Wollkämmer) | Caussade | [C1737-5.2](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Miquel, Raymond | Raymond miquel | 1737-05-16 | Pate |  |  | [C1737a-60.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -9849,7 +10622,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Miramond, Jean | Jean [Miramoud] | 1732-06-22 | Vater |  | Saint-Sernin | [MS1731-17.2](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Miramond, Marie | Marie Miramoud dit astor | 1732-06-22 | Kind |  | Saint-Sernin | [MS1731-17.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Miramond, Marie | marie miramond | 1739-06-25 | Mutter der Braut |  | La Bénèche | [C1739-87.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Moisset, Jeanne | jeanne moisset | 1741-09-03 | Mutter |  | Caussade | [C1741-133.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Moisset, Jeanne | jeanne moisset | 1741-09-03 | Mutter |  | Caussade | [C1741-133.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molas, Joseph | joseph molas | 1738-08-05 | Pate | tisserand (Weber) |  | [C1738-140.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Molas, Joseph | joseph molas | 1738-09-19 | Ehemann | tisserand (Weber) | Caussade | [C1738b-5.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Molas, Joseph | joseph molas | 1738-09-19 | Zeuge/Zeugin |  |  | [C1738b-5.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -9859,44 +10632,42 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Molès, Bernard | bernard moles | 1737-10-07 | Zeuge/Zeugin |  |  | [C1737b-22.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Molès, Bernard | bernard moles | 1738-04-26 | Zeuge/Zeugin |  |  | [C1738-70.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Molès, Bernard | Bernard moles | 1739-08-10 | Pate | peigneur de laine (Wollkämmer) |  | [C1739-126.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Molès, Bernard | bernard moles | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-134.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Etienne | etienne moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Guillaume | guillaume moles | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | Boyse (Caussade) | [C1741-26.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Guillaume | guillaume Moles | 1741-08-15 | Kind |  | Sartré (Caussade) | [C1741-121.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molès, Bernard | bernard moles | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-134.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Etienne | etienne moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Guillaume | guillaume moles | 1741-02-14 | Vater des Bräutigams | travailleur (Arbeiter) | Boyse (Caussade) | [C1741-26.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Guillaume | guillaume Moles | 1741-08-15 | Kind |  | Sartré (Caussade) | [C1741-121.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Moles, Guillaume | guillaume Moles | 1741-11-12 | Kind |  | Boyse (Caussade) | [C1741-187.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moles, Jean | jean moles | 1737-07-17 | Zeuge/Zeugin |  |  | [C1737-9.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Molès, Jean | jean moles | 1738-05-02 | Zeuge/Zeugin |  |  | [C1738-75.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Molès, Jean | jean moles | 1738-09-07 | Zeuge/Zeugin |  |  | [C1738-158.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Molès, Jean | jean moles | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Sartré (Caussade) | [C1741-24.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Jeanne | jeanne Moles | 1741-08-01 | Mutter des Bräutigams |  | Caussade | [C1741-107.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molès, Jean | jean moles | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Sartré (Caussade) | [C1741-24.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Jeanne | jeanne Moles | 1741-08-01 | Mutter des Bräutigams |  | Caussade | [C1741-107.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molès, Jean-Pierre | jean pierre moles | 1739-05-20 | Zeuge/Zeugin |  |  | [C1739-67.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molès, Jean-Pierre | jean pierre moles | 1739-07-22 | Zeuge/Zeugin |  |  | [C1739-107.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molès, Jean-Pierre | jean pierre Moles | 1740-04-24 | Zeuge/Zeugin |  |  | [C1740-64.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Molès, Jean-Pierre | jean pierre Moles | 1740-04-28 | Zeuge/Zeugin |  |  | [C1740-69.9](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Molès, Joseph | joseph moles | 1741-02-14 | Bräutigam |  | Boyse (Caussade) | [C1741-26.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Marguerite | margueritte moles | 1741-02-14 | Braut |  | Sartré (Caussade) | [C1741-24.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Marguerite | margueritte moles | 1741-08-03 | Patin |  |  | [C1741-108.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Marguerite | Margueritte moles de fournie | 1741-08-15 | Patin |  |  | [C1741-121.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molès, Marguerite | margueritte moles | 1741-08-03 | Patin |  |  | [C1741-108.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Marguerite | Margueritte moles de fournie | 1741-08-15 | Patin |  |  | [C1741-121.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molès, Pierre | pierre moles | 1739-04-10 | Zeuge/Zeugin |  |  | [C1739-46.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molès, Pierre | pierre Moles | 1739-06-04 | Vater |  | Les Granges (Caussade) | [C1739-76.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molès, Pierre | pierre Moles | 1739-06-04 | Zeuge/Zeugin |  |  | [C1739-76.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molès, Pierre | pierre Moles | 1740-02-10 | Zeuge/Zeugin |  |  | [C1740-19.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Molès, Pierre | pierre Moles | 1740-02-28 | Pate |  |  | [C1740-28.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Molès, Pierre | pierre moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Molès, Pierre | pierre moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molès, Pierre | pierre moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Molès, Pierre | pierre moles | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-29.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molès, Raymond | raymond moles | 1738-10-02 | Zeuge/Zeugin |  |  | [C1738b-8.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Molès, Raymond | raymond moles | 1741-08-23 | Zeuge/Zeugin |  |  | [C1741-125.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molès, Raymond | raymond moles | 1741-08-23 | Zeuge/Zeugin |  |  | [C1741-125.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molinié, Antoinette | toinette molinié | 1739-03-08 | Patin |  |  | [C1739-28.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molinié, G. | G. molinié | 1737-06-11 | unterschreibt mit |  |  | [C1737a-72.11](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Molinié, Jean | Jean Molinié | 1740-04-13 | verstorben |  | Caussade | [C1740-59.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Molinié, Jean-Thomas | jean Thomas Molinié | 1737-10-27 | Kind |  | Caussade | [C1737b-33.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Molinié, Marie | Marie molinié | 1741-02-04 | verstorben |  | Caussade | [C1741-12.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molinié, Marie | Marie molinié | 1741-02-04 | verstorben |  | Caussade | [C1741-12.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molinié, Pierre | pierre molinié | 1739-01-13 | Zeuge/Zeugin |  |  | [C1739-7.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molinié, Pierre | pierre molinié | 1739-01-22 | Vater der Braut | tisserand (Weber) | Caussade | [C1739-13.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molinié, Pierre | pierre Molinié | 1739-02-10 | Zeuge/Zeugin |  |  | [C1739-18.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Molinié, Pierre | pierre Molinié | 1740-04-13 | Zeuge/Zeugin |  |  | [C1740-59.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Molinié, Pierre | pierre Molinié | 1741-02-04 | Zeuge/Zeugin |  |  | [C1741-12.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Molinié, Pierre | pierre Molinié | 1741-02-04 | Zeuge/Zeugin |  |  | [C1741-12.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Molinié, Renée | Renée Molinié | 1738-09-07 | Patin |  |  | [C1738-157.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Molinié, Suzanne | susanne Molinié | 1737-11-06 | Patin |  |  | [C1737b-40.6](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Molinié, Thomas | thomas [molinié] | 1734-08-14 | Vater |  |  | [MS1732-25.2](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Molinié, Thomas | Thomas Molinié | 1737-10-27 | Vater | marchand (Kaufmann) | Caussade | [C1737b-33.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Molinié, Victor | Victor molinié | 1734-08-14 | Kind |  | Saint-Sernin | [MS1732-25.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
@@ -9904,36 +10675,40 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Molos, Jeanne | jeanne de molos | 1730-09-22 | Mutter |  | Réalville | [R1730-43.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Monbrun, Françoise | françoise monbrun | 1739-01-19 | Patin |  |  | [C1739-10.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Mondot, Antoinette | toinette mondot | 1738-11-12 | Mutter |  | Sol (Caussade) | [C1738b-26.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Monié, Marie | marie monié | 1741-05-08 | Mutter |  | Caussade | [C1741-76.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Monié, Marie | marie monié | 1741-05-08 | Mutter |  | Caussade | [C1741-76.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Monmoutou, François | fransois monimoutou | 1730-02-14 | erwähnt |  |  | [LC1730-3.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Montaignes, ? | Montaignes vic | 1747-10-18 | Geistlicher | vicaire (Vikar) | Caussade | [C1747-0.3](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | Monteils, ? | L'abbé de monteils | 1737-02-20 | unterschreibt mit | abbé (Geistlicher) |  | [C1737a-31.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Monteils, Jean | noble jean de monteils | 1737-02-20 | Pate |  |  | [C1737a-31.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Montet, Antoine | Antoine montet | 1742-02-01 | Vater der Braut |  | Caussade | [C1742-12.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Montet, Antoinette | antoinette montet | 1737-03-03 | Mutter |  | Hof beim Wald von Lavaur (Caussade) | [C1737a-34.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Montet, Françoise | françoise montet | 1742-02-01 | Braut |  | Caussade | [C1742-12.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Montet, Joseph | joseph montet | 1737-03-03 | Pate |  | Cayriech | [C1737a-34.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Montet, Pierre | Pierre Montet | 1730-06-01 | Zeuge/Zeugin |  |  | [R1730-29.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Moret, ? | Mr Morét ptre | 1732-06-26 | Geistlicher | prêtre (Priester) | Caussade | [MS1731-18.4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Moret, Claude | maitre claude moret avocat | 1738-08-30 | verstorben | avocat (Advokat) | Caussade | [C1738-151.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Moret, François | françois Moret de st jean | 1740-03-13 | Vertreter des Paten |  |  | [C1740-36.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Moret, Jean | jean moret | 1741-04-18 | Zeuge/Zeugin |  | Saint-Jean | [C1741-62.11](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Moret, Jean | jean moret | 1741-04-18 | Zeuge/Zeugin |  | Saint-Jean | [C1741-62.11](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moulet, Antoine | antoine Moulet | 1732-12-15 | Kind |  | Griffoulet (Saint-Sernin) | [MS1732-3.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| Moulet, Catherine | catherine moulet | 1741-10-01 | Mutter |  | Grifolet (Caussade) | [C1741-159.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moulet, Françoise | françoise moulet | 1739-01-03 | Mutter |  | Caussade | [C1739-2.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Moulet, Jacques | jacques moulet | 1738-06-03 | Vater des Bräutigams |  | Monteils | [C1738-88.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Moulet, Jacques | jacques moulet | 1738-06-03 | Zeuge/Zeugin |  |  | [C1738-88.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Moulet, Jacques | jacques Moulet | 1739-07-25 | Kind |  | Caussade | [C1739-109.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Moulet, Jacques | jacques Moulet | 1739-07-25 | Pate |  |  | [C1739-109.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Moulet, Jacques | Jacques Moulet | 1742-02-15 | verstorben |  | Caussade | [C1742-19.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Moulet, Jean | Jean Moulet | 1738-07-28 | verstorben | brassier (Tagelöhner) | Caussade | [C1738-135.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Moulet, Jean | jean moulet | 1739-01-13 | Ehemann |  |  | [C1739-7.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Moulet, Jean | jean moulet causon | 1789-05-27 | Kind |  | Grifoulet (Saint-Sernin) | [MS1787-31.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Moulet, Jean | jean moulet causon | 1789-05-27 | Vater |  | Grifoulet (Saint-Sernin) | [MS1787-31.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Moulet, Louise | Loûise Moulet | 1741-07-16 | Kind |  | Caussade | [C1741-101.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Moulet, Louise | Loûise Moulet | 1741-07-16 | Kind |  | Caussade | [C1741-101.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moulet, Marguerite | marguerite moulet | 1737-04-23 | Patin |  |  | [C1737a-54.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Moulet, Marie | Marie moulet | 1738-02-25 | Kind |  | Griffoulet (Saint-Sernin) | [MS1737-26.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Moulet, Marthe | marthe moulet | 1741-03-31 | Patin |  |  | [C1741-56.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Moulet, Marthe | marthe moulet | 1741-03-31 | Patin |  |  | [C1741-56.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moulet, Pierre | pierre Moulet | 1739-07-25 | Vertreter des Paten |  |  | [C1739-109.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Moulis, Jean | jean peyret moulis | 1737-02-27 | Zeuge/Zeugin |  |  | [MS1737-4.8](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Moulis, Jean | jean moulis | 1738-11-23 | Pate | garçon cordonnier (Schuhmachergeselle) |  | [C1738b-32.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Moulis, Jean | jean moulis | 1741-07-30 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1741-105.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Moulis, Jean | jean moulis | 1741-07-30 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1741-105.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Moulis, Jeanne | Jeanne moulis | 1730-05-13 | Patin |  |  | [R1730-27.8](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Moulis, Jeanne | Jeane Moulis | 1736-09-23 | Mutter | métayère (Halbpächterin) | Saint-Sernin | [MS1735-25.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Moulis, Jeanne | jeanne moulis | 1737-02-27 | Mutter des Bräutigams |  |  | [MS1737-4.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
@@ -9945,46 +10720,46 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Mourgués, Barthélemy | barthelemi mourgués | 1738-03-31 | Zeuge/Zeugin | maçon (Maurer) |  | [C1738-55.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Mourgués, Barthélemy | barthelemi mourgués | 1738-05-02 | Zeuge/Zeugin |  |  | [C1738-75.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Mourgués, Barthélemy | barthelemi Mourgués | 1739-08-02 | Zeuge/Zeugin |  |  | [C1739-117.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Mourguès, Barthélemy | barthelemi mourgués | 1741-02-15 | Pate | maçon (Maurer) |  | [C1741-31.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mourguès, Barthélemy | barthelemi mourgués | 1741-02-15 | Pate | maçon (Maurer) |  | [C1741-31.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Mourgués, Jean | Jean Mourgués | 1740-07-03 | Kind |  | Caussade | [C1740-101.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Mourgués, Marie | Marie mourgués | 1738-05-02 | verstorben |  | Caussade | [C1738-75.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Mourgués, Pierre | pierre Mourgués | 1737-08-07 | Kind |  | Caussade | [C1737-19.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Mourliou, Antoine | Antoine Mourliou | 1741-02-05 | Kind |  | Caussade | [C1741-13.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Mourliou, Antoine | Antoine Mourliou | 1741-02-05 | Kind |  | Caussade | [C1741-13.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Mourliou, Pierre | pierre mourliou marchand verrié | 1737-08-07 | Pate | marchand verrier (Glashändler) |  | [C1737-19.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Mourliou, Pierre | pierre Mourliou | 1738-02-27 | Kind |  | Caussade | [C1738-38.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Mourliou, Pierre | pierre Mourliou | 1738-02-27 | Pate |  | Menmert? (Bistum Rodez) | [C1738-38.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Mousset, François | francois mousset | 1797-12-05 | Zeuge/Zeugin | instituteur (Lehrer) | Caussade | [C1797-0.3](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | Murat, Anne | d'Anne murat | 1739-09-01 | Mutter der Braut |  | Caussade | [C1739-141.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Murquet, Jeanne | jeanne mürquet | 1741-03-12 | Mutter |  | La Rengade (Caussade) | [C1741-50.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Murquet, Jeanne | jeanne mürquet | 1741-03-12 | Mutter |  | La Rengade (Caussade) | [C1741-50.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Narbes, Pierre | Pierre narbes brassier | 1731-02-05 | Bräutigam | brassier (Tagelöhner) | Réalville | [R1731-11.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Natalis, Jean | sieur Jean natalis | 1730-05-02 | Vater |  |  | [R1730-24.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Natalis, Jean | sieur Jean natalis | 1730-05-02 | Pate |  |  | [R1730-24.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Natalis, Marie | Marie natalis | 1730-05-02 | Kind |  | Réalville | [R1730-24.1](../kirchenbuecher/realville/1730/lesefassung.md) |
+| Nauville, Michel | michel nauville | 1741-11-01 | Vertreter des Paten |  |  | [C1741-178.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Négril, Jean | jean negril laboureur | 1788-03-02 | Pate | laboureur (Bauer mit eigenem Gespann) | Gasc (Labenèche) | [MS1787-11.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Nelles, Marguerite | marguerite nelles [?] | 1788-02-05 | Mutter der Braut |  |  | [MS1787-9.6](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Neuville, Jean | jean neuville | 1737-12-03 | Pate | faiseur de sabots (Holzschuhmacher) |  | [C1737b-53.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Neuville, Michel | Michel Neuville | 1741-09-13 | Kind |  | Caussade | [C1741-145.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Neuville, Michel | Michel Neuville | 1741-09-13 | Pate |  |  | [C1741-145.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Neuville, Michel | Michel Neuville | 1741-09-13 | Kind |  | Caussade | [C1741-145.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Neuville, Michel | Michel Neuville | 1741-09-13 | Pate |  |  | [C1741-145.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Nonals, Marguerite | marguerite nonals | 1788-10-19 | Mutter |  | Castel (Saint-Sernin) | [MS1787-23.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Nontou, Jean | jean nontou | 1730-09-05 | Pate |  |  | [R1730-42.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Nouailles, Antoine | antoine nouailles | 1771-12-01 | verstorben |  | Bioule, Vorstadt | [B1771-11.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Nouailles, Joseph | joseph nouailhe | 1771-11-10 | Zeuge/Zeugin | tisserand (Weber) | La Bouffière | [B1771-4.5](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Nouailles, Joseph | joseph nouailles | 1771-11-21 | Zeuge/Zeugin | travailleur (Tagelöhner) | La Bouffière | [B1771-9.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
-| Noualhe, Jean | jean noualhe | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Sainte-Catherine | [C1741-26.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Noualhe, Jeanne | jeanne noualhe | 1741-02-14 | Braut |  | Sainte-Catherine | [C1741-26.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Noualhe, Jean | jean noualhe | 1741-02-14 | Vater der Braut | travailleur (Arbeiter) | Sainte-Catherine | [C1741-26.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Novalles, Jeanne | jeanne de novalles | 1729-12-27 | Mutter |  | Réalville | [R1729b-17.3](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Novalles, Marie | marie de novalles | 1729-12-27 | Patin |  | Sainte-Catherine | [R1729b-17.5](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Noyé, ? | d'une fille | 1739-04-25 | verstorben |  | Grieumard (Caussade) | [C1739-54.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Noyé, François | françois noyé | 1739-04-25 | Zeuge/Zeugin |  |  | [C1739-54.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Noyé, François | françois noyé | 1740-10-29 | Zeuge/Zeugin |  |  | [C1740-148.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Noyé, Jacques | jacques noyé | 1740-10-29 | Ehemann | travailleur (Arbeiter) | Grieumard (Caussade) | [C1740-148.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Noyé, Marguerite | marguerite noyé | 1737-02-11 | Mutter |  | Julia (Caussade) | [C1737a-29.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Noyé, Marguerite | Margueritte noyé | 1739-11-29 | Mutter |  | Julia (Caussade) | [C1739-182.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Noyé, Marie | marie noyé | 1742-02-24 | Patin |  |  | [C1742-20.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Noyé, Raymonde | Raymonde noyé | 1740-09-21 | Kind |  | Grieumard (Caussade) | [C1740-129.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Noyer, Etienne | Etienne noyer | 1738-03-02 | Pate |  |  | [C1738-39.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Noyer, Marguerite | margueritte noyer | 1738-03-02 | Mutter |  | Caussade | [C1738-39.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Olié, ? | Mr olié curé dud St Martin | 1732-02-26 | erwähnt | curé de Saint-Martin de Cesquières (Pfarrer) | Saint-Martin de Cesquières | [MS1731-15.7](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Olié, ? | mr olié | 1739-11-25 | erwähnt | curé (Pfarrer) | Saint-Martin de Sesquières | [C1739-180.11](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Olié, ? | olié | 1742-02-06 | Geistlicher | curé (Pfarrer) | Saint-Martin | [C1742-14.7](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Olié, Jeanne | Jeanne olié | 1732-12-15 | Patin |  |  | [MS1732-3.5](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Olieu, François | françois olieu | 1736-02-12 | Kind |  | Saint-Sernin | [MS1735-18.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Olieu, François | françois olieu frere | 1736-02-12 | Pate |  |  | [MS1735-18.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -9996,8 +10771,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Oustry, Marie | marie d'oustry | 1738-04-20 | Mutter |  | Caussade | [C1738-66.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Ouvrié, Jean | jean ouvrié marchand | 1737-06-25 | Vater der Braut | marchand (Kaufmann) | Caussade | [C1737a-81.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Ouvrié, Jean | jean ouvrié marchand | 1737-06-25 | Zeuge/Zeugin | marchand (Kaufmann) |  | [C1737a-81.8](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Ouvrié, Jeanne | jeanne ouvrié | 1741-05-05 | Mutter |  | Caussade | [C1741-75.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Ouvrié, Marie | marie ouvrié | 1741-02-14 | Mutter des Bräutigams |  | Saint-Pierre | [C1741-28.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ouvrié, Jeanne | jeanne ouvrié | 1741-05-05 | Mutter |  | Caussade | [C1741-75.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pagès, ? | deux filles | 1738-11-24 | verstorben |  | Caussade | [C1738b-35.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Pagès, ? | deux filles | 1738-11-24 | verstorben |  | Caussade | [C1738b-35.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Pagès, Abraham | feu abraham pagés | 1737-06-11 | Vater des Bräutigams |  | Caussade | [C1737a-72.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -10009,7 +10783,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pagés, Pierre | pierre pagés | 1738-08-02 | Bräutigam | peigneur de laine (Wollkämmer) | Cayriech | [C1738-139.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pagés, Pierre | pierre pagés | 1738-08-02 | Vater des Bräutigams |  | Cayriech | [C1738-139.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pagès, Pierre | pierre pages | 1755-06-18 | Zeuge/Zeugin | meunier (Müller) | Caussade | [MS1755-7.9](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
-| Pagès, Thomas | thomas pagés | 1741-04-23 | Kind |  | Caussade | [C1741-66.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pagès, Thomas | thomas pagés | 1741-04-23 | Kind |  | Caussade | [C1741-66.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Palesi, Jeanne | jeanne palesi | 1739-10-29 | Patin |  |  | [C1739-169.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Palis, Marguerite | marguerite palis | 1737-01-10 | Mutter der Braut |  | Truc de la Derruane (Caussade) | [MS1737-3.6](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Palmié, ? | Palmié | 1682-01-01 | erwähnt | consul (Ratsherr) | Caussade | [S2019-1.2](../sekundaerquellen/2019_lenglet-caussade/lesefassung.md) |
@@ -10017,18 +10791,17 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Palmié, ? | Palmié l'aîné de Campieu | 1782-09-10 | erwähnt |  | Campieu (Caussade) | [S1908-26.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palmié, Henriette | Henriette Palmié | 1782-09-10 | erwähnt | religieuse (Ordensschwester) | Caussade | [S1908-26.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palmié, Jean | Jean Palmié | 1756-02-18 | erwähnt |  | Caussade | [S1908-23.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
-| Palmié, Jean-Michel | Jean-Michel Palmié | 1685-02-11 | erwähnt | négociant en vin (Weinhändler) | Berlin | [S1908-2.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palmié, Paul | Paul Palmié | 1588-07-08 | erwähnt | bourgeois (Bürger), Zehntpächter | Caussade | [S1908-19.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palmié, Thomas | Thomas Palmié | 1588-07-08 | erwähnt | bourgeois (Bürger) | Caussade | [S1908-19.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Palot, Jean | jean palot | 1739-05-27 | Zeuge/Zeugin | tisserand (Weber) |  | [C1739-73.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Palot, Jean | jean palot | 1741-05-25 | Bräutigam | tisserand (Weber) | Caussade | [C1741-83.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Palot, Jean | jean palot | 1741-05-25 | Bräutigam | tisserand (Weber) | Caussade | [C1741-83.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pan, Françoise | françoise pan | 1788-02-16 | Patin |  | Saint-Sernin | [MS1787-10.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Panissart, Bernard | Bernard panissart | 1738-11-12 | Kind |  | Sol (Caussade) | [C1738b-26.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Panissart, Bernard | bernard panissard | 1739-05-20 | Ehemann | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1739-67.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Panissart, Bernard | bernard panissart | 1741-01-03 | verstorben | travailleur (Arbeiter) | Sol (Caussade) | [C1741-2.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Panissart, Bernard | bernard panissart | 1741-01-03 | verstorben | travailleur (Arbeiter) | Sol (Caussade) | [C1741-2.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Panissart, François | françois panissart | 1738-11-12 | Vater | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1738b-26.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Panissart, François | françois panissard | 1739-05-20 | Zeuge/Zeugin |  |  | [C1739-67.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Panissart, François | françois panissart | 1741-01-03 | Zeuge/Zeugin |  |  | [C1741-2.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Panissart, François | françois panissart | 1741-01-03 | Zeuge/Zeugin |  |  | [C1741-2.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pardaillan, Antoine | Antoine pardaillan | 1739-04-05 | Kind |  | Caussade | [C1739-42.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pardaillan, Marguerite | marguerite pardaillan | 1737-08-18 | Patin |  | Caussade | [C1737-27.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Paris, ? | d'un garçon | 1740-08-24 | verstorben |  | Caussade | [C1740-120.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -10037,10 +10810,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Paris, Françoise | françoise paris | 1739-07-23 | Patin |  |  | [C1739-108.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Paris, Jean-Baptiste | Jean baptiste paris | 1740-03-14 | verstorben |  | Caussade | [C1740-37.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Paris, Jeanne | jeanne paris | 1739-06-24 | Mutter |  | Caussade | [C1739-85.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Paris, Jean-Pierre | jean pierre paris | 1739-07-23 | Kind |  | Caussade | [C1739-108.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Paris, Raymond | Raymond paris | 1738-02-09 | Pate | boulanger (Bäcker) |  | [C1738-23.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Paris, Raymond | Raymond paris | 1739-01-19 | Kind |  | Caussade | [C1739-10.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| de Parra, Antoinette | toinette de parra | 1741-06-13 | Mutter der Braut |  | Caussade | [C1741-90.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Paris, Raymond | raymond paris | 1741-11-02 | Zeuge/Zeugin |  |  | [C1741-182.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| de Parra, Antoinette | toinette de parra | 1741-06-13 | Mutter der Braut |  | Caussade | [C1741-90.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Parrau, Catherine | catherine parrau | 1738-11-19 | Kind |  | Caussade | [C1738b-29.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | de Parrau, Catherine | catherine de parrau | 1738-11-19 | Patin |  |  | [C1738b-29.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | de Parrau, François-Louis | françois Loüis de parrau | 1738-11-19 | Vater |  | Caussade | [C1738b-29.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -10050,24 +10823,26 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Parre, Thomas | thomas pare | 1739-05-28 | Zeuge/Zeugin |  |  | [C1739-74.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Patot, Pierre | pierre patot | 1733-09-20 | Pate |  |  | [MS1732-13.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Pau, Antoine | Antoine pau | 1739-07-21 | Kind |  | Caussade | [C1739-105.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Pau, Antoine | Antoine pau | 1739-07-21 | Vater | brassier (Tagelöhner) | Caussade | [C1739-105.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pau, Antoine | Antoine pau | 1742-01-30 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1742-8.10](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Pau, Jean | jean pau | 1740-03-24 | verstorben |  | Sol (Caussade) | [C1740-43.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Jean | Jean pau | 1740-04-25 | verstorben | brassier (Tagelöhner) | Caussade | [C1740-66.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Jean | Jean pau | 1740-04-25 | Zeuge/Zeugin |  |  | [C1740-66.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Jean | Jean pau | 1740-06-27 | verstorben | métayer (Halbpächter) | La Tourrille (Caussade) | [C1740-96.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Jean | jean pau | 1740-08-30 | Vertreter des Paten |  |  | [C1740-122.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Pau, Jean | Jean pau | 1741-05-08 | Pate | tailleur (Schneider) |  | [C1741-76.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Pau, Pierre | pierre pau | 1741-01-15 | Kind |  | Sol (Caussade) | [C1741-5.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pau, Jean | Jean pau | 1741-05-08 | Pate | tailleur (Schneider) |  | [C1741-76.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pau, Marguerite | Margueritte pau | 1741-12-27 | Kind |  | Caussade | [C1741-202.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pau, Thomas | thomas pau | 1740-03-24 | Zeuge/Zeugin |  |  | [C1740-43.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Thomas | thomas pau | 1740-06-27 | Zeuge/Zeugin |  |  | [C1740-96.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pau, Thomas | thomas pau | 1740-11-10 | Zeuge/Zeugin |  |  | [C1740-159.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Pau, Thomas | tomas pau | 1741-04-30 | Zeuge/Zeugin |  |  | [C1741-70.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Pauliet, Jean | jean pauliet | 1741-02-07 | Zeuge/Zeugin | marchand verrier (Glashändler) |  | [C1741-15.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pau, Thomas | tomas pau | 1741-04-30 | Zeuge/Zeugin |  |  | [C1741-70.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pau, Thomas | thomas pau | 1741-10-03 | Zeuge/Zeugin |  |  | [C1741-161.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pauliet, Jean | jean pauliet | 1741-02-07 | Zeuge/Zeugin | marchand verrier (Glashändler) |  | [C1741-15.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pauliet, Pierre | pierre pauliet | 1737-12-22 | Vertreter des Paten | marchand verrier (Glashändler) |  | [C1737b-60.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Payen, Hélène | heleine payen | 1740-03-22 | verstorben |  | Caussade | [C1740-41.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Payon, Hélène | heleine payon de rigal | 1739-11-05 | Patin |  |  | [C1739-173.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pechcharnant, Elisabeth | Elizabeth pechcharnant | 1742-01-17 | Patin |  |  | [C1742-7.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Pécholier, Antoine | Antoine pecholier | 1738-07-15 | verstorben |  | Caussade | [C1738-127.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Pecholier, Jeanne | jeanne pecholier | 1741-02-10 | Patin |  |  | [C1741-19.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pecholier, Jeanne | jeanne pecholier | 1741-02-10 | Patin |  |  | [C1741-19.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pecholier, Marguerite | Margueritte de pecholier | 1740-10-19 | Patin |  | Bioule | [C1740-142.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pecoul, Arnaud | Arnaud pecoul | 1737-01-22 | Zeuge/Zeugin |  |  | [C1737a-12.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Pécoul, Françoise | françoise pecoul | 1740-03-01 | Braut |  | Saint-Cirguet | [C1740-31.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -10079,9 +10854,9 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pélissier, Jean | jean pelissier | 1740-12-30 | Zeuge/Zeugin | charron (Wagner) |  | [C1740-182.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pellegarric, Jean | Jean pelleguarric | 1739-03-02 | Zeuge/Zeugin |  |  | [C1739-24.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pellegarric, Marie | marie de pellegarric | 1731-06-03 | Patin |  |  | [R1731-34.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
-| Pellegarrie, Antoinette | toinette pellegarrie | 1741-05-01 | Kind |  | La Rengade (Caussade) | [C1741-71.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Pellegarrie, Jean | jean pellegarrie | 1741-05-24 | Zeuge/Zeugin | charpentier (Zimmermann) |  | [C1741-82.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Pellegarrie, Jeanne | jeanne pelleguarrie de denayrou | 1741-07-23 | Patin |  | Sol (Caussade) | [C1741-104.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pellegarrie, Antoinette | toinette pellegarrie | 1741-05-01 | Kind |  | La Rengade (Caussade) | [C1741-71.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pellegarrie, Jean | jean pellegarrie | 1741-05-24 | Zeuge/Zeugin | charpentier (Zimmermann) |  | [C1741-82.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pellegarrie, Jeanne | jeanne pelleguarrie de denayrou | 1741-07-23 | Patin |  | Sol (Caussade) | [C1741-104.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Per, Bernard | Bernard per | 1737-03-03 | Vater |  | Hof beim Wald von Lavaur (Caussade) | [C1737a-34.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Per, Catherine | catherine per | 1787-10-22 | Kind |  | Saint-Sernin | [MS1787-5.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Per, Catherine | catherine per | 1787-10-22 | Patin |  | Saint-Sernin | [MS1787-5.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -10100,19 +10875,21 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Périé, Hugues | hugues — periés | 1739-08-09 | Zeuge/Zeugin |  |  | [C1739-123.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Périé, Jean | Jean [Perié] | 1730-04-16 | Vater |  | Gamarre (Réalville) | [R1730-20.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Périé, Jean | feu jean perié | 1737-07-17 | Vater des Bräutigams |  | Montdoumerc | [C1737-8.3](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| Périé, Jeanne | jeanne Periéz | 1741-11-30 | Braut |  | Caussade | [C1741-192.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Périé, Marguerite | marguerite Perié | 1730-04-16 | Kind |  | Gamarre (Réalville) | [R1730-20.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Périé, Marguerite | marguerite Perié | 1730-04-16 | Patin |  |  | [R1730-20.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Périé, Marguerite | marguerite peries | 1788-01-26 | Mutter |  | Gouzes (Saint-Sernin) | [MS1787-8.3](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Périé, Marie | Marie periés | 1738-11-13 | Mutter |  | Les Granges (Caussade) | [C1738b-27.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Périé, Marie | Marie periès | 1755-01-22 | verstorben |  | Gamarre (Réalville) | [MS1755-1.1](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| Périé, Pierre | pierre Periéz | 1741-11-30 | Zeuge/Zeugin |  |  | [C1741-192.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Périé, Raymond | raymond periés | 1738-10-29 | Pate |  | Monteils | [C1738b-20.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Périès, Bernard | bernard periés | 1741-02-14 | Vater des Bräutigams | tisserand (Weber) | Boyse (Caussade) | [C1741-25.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Périès, Bernard | bernard periés | 1741-02-14 | Vater des Bräutigams | tisserand (Weber) | Boyse (Caussade) | [C1741-25.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Periés, Charlotte | Charlote periés | 1738-05-15 | Kind |  | Caussade | [C1738-79.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Périès, Jean | Jean periés | 1740-06-27 | Kind |  | Caussade | [C1740-95.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Periés, Jeanne | jeanne periés | 1738-02-16 | Braut |  | Caussade | [C1738-29.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Périès, Marie | marie periés | 1740-05-15 | Patin |  |  | [C1740-75.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Périès, Marie | marie periés | 1741-03-05 | Patin |  |  | [C1741-44.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Périès, Pierre | pierre periés | 1741-02-14 | Bräutigam | tisserand (Weber) | Boyse (Caussade) | [C1741-25.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Périès, Marie | marie periés | 1741-03-05 | Patin |  |  | [C1741-44.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Périès, Pierre | pierre periés | 1741-02-14 | Bräutigam | tisserand (Weber) | Boyse (Caussade) | [C1741-25.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pern, Jeanne | jeanne pern Epouse de pierre bosc | 1755-06-08 | Patin |  | Saint-Sernin | [MS1755-5.5](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Perri, Marguerite | marguerite perri | 1737-08-25 | Patin |  | Caussade | [C1737b-2.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Perry, Antoine | antoine perry | 1737-02-26 | Zeuge/Zeugin |  |  | [C1737a-32.8](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -10125,7 +10902,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Perry, Jean | Jean perry | 1737-06-30 | Kind |  | Grifolet (Caussade) | [C1737-2.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Perry, Jean | jean perry | 1738-02-18 | Pate | faiseur de sabots (Holzschuhmacher) |  | [C1738-34.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Perry, Jeanne | jeanne perry | 1739-07-29 | Kind |  | Grifolet (Caussade) | [C1739-114.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Perry, Jean-Pierre | Jean pierre perry | 1741-06-29 | Kind |  | Grifolet (Caussade) | [C1741-97.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Perry, Jean-Pierre | Jean pierre perry | 1741-06-29 | Kind |  | Grifolet (Caussade) | [C1741-97.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Perry, Marguerite | Margueritte perry | 1740-12-07 | verstorben |  | Sartré (Caussade) | [C1740-171.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Perry, Marie | marie perry | 1738-04-08 | Patin |  | Monteils | [C1738-58.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Perry, Marie | marie perry | 1738-11-12 | Patin |  |  | [C1738b-26.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
@@ -10136,23 +10913,24 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Petit, Françoise | françoise petit | 1738-02-11 | Mutter des Bräutigams |  | Montpezat | [C1738-27.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Petit, Marguerite | marguerite de petit | 1730-12-17 | Mutter |  | Le Colombier | [LC1730-19.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Petit, Marie | marie de petit | 1730-12-17 | Patin |  |  | [LC1730-19.5](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Petit, Marie | Marie petit | 1741-02-08 | verstorben |  | Caussade | [C1741-16.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Petit, Marie | Marie petit | 1741-02-08 | verstorben |  | Caussade | [C1741-16.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Petit, Pierre | pierre petit | 1729-09-18 | Zeuge/Zeugin |  |  | [R1729b-4.7](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
+| Petit, Raymond | raymond petit | 1741-10-01 | Pate |  |  | [C1741-159.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Peyrières, Jean | jean peyrieres sarger | 1737-03-29 | Ehemann | sarger (Sergeweber) | Caussade | [C1737a-47.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Peyrières, Jeanne | jeanne peyrieres | 1739-01-20 | Patin |  |  | [C1739-11.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Peyrières, Pierre | pierre peyrieres | 1737-03-29 | Zeuge/Zeugin |  |  | [C1737a-47.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Peyrières, Pierre | pierre peyrieres | 1741-09-09 | Ehemann | tailleur d'habits (Schneider) | Caussade | [C1741-140.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Peyrières, Pierre | pierre peyrieres | 1741-09-09 | Zeuge/Zeugin |  |  | [C1741-140.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Peyrières, Pierre | pierre peyrieres | 1741-09-09 | Ehemann | tailleur d'habits (Schneider) | Caussade | [C1741-140.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Peyrières, Pierre | pierre peyrieres | 1741-09-09 | Zeuge/Zeugin |  |  | [C1741-140.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Peyronenc, ? | mr peyronene | 1740-04-28 | erwähnt | vicaire (Vikar) | Mazerac | [C1740-69.11](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Peyroutou, Marguerite | Margueritte peyroutou | 1735-11-06 | Patin |  |  | [MS1735-14.4](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Peyrusse, ? | sieur peyrusse vicaire de caussade | 1730-02-09 | erwähnt | vicaire (Vikar) | Caussade | [R1730-7.6](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Philippis, Jean | jean philippis | 1740-05-15 | Pate | avocat en parlement (Advokat am Parlament) | Saint-Antonin | [C1740-77.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pichon, ? | un garçon | 1737-12-11 | verstorben |  | Caussade | [C1737b-57.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Pichon, Charles | charles pichon | 1737-12-11 | Zeuge/Zeugin |  |  | [C1737b-57.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Pichon, Jean | Jean pichon | 1740-02-28 | Kind |  | Caussade | [C1740-26.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pichon, Marguerite | Margueritte pichon | 1740-11-02 | Kind |  | Caussade | [C1740-152.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pichon, Marie | Marie pichon | 1738-05-27 | Kind |  | Caussade | [C1738-84.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pichon, Pierre | pierre pichon | 1739-07-13 | Pate | maître tailleur (Schneidermeister) |  | [C1739-98.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pichon, Pierre | pierre pichon | 1741-11-27 | Zeuge/Zeugin |  |  | [C1741-191.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pichou, Antoine | Antoine pichou | 1739-04-26 | Kind |  | Caussade | [C1739-55.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pichou, Charles | charles pichou | 1738-07-16 | Zeuge/Zeugin |  |  | [C1738-128.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pichou, Elisabeth | Elizabeth pichou | 1738-07-16 | verstorben |  | Caussade | [C1738-128.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10173,21 +10951,22 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pionche, ? | Pionche, son métayer catholique | 1794-06-01 | erwähnt | métayer (Halbpächter) | Gouzes (Saint-Sernin) | [S1908-29.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Plainecassagne, Joseph | joseph plainecassaigne | 1739-04-03 | Pate | charpentier (Zimmermann) |  | [C1739-41.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Plantade, Jeanne | jeanne plantade | 1737-11-10 | Patin |  | Caussade | [C1737b-42.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Plantade, Jeanne | jeanne plantade | 1741-11-12 | Patin |  |  | [C1741-186.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pomiès, ? | Pomiès | 1733-02-17 | erwähnt |  |  | [S1908-21.3](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Pomiés, Antoine | Antoine pomiés | 1739-08-04 | verstorben |  | Caussade | [C1739-118.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pomiés, Hélène-Marie-Anne | heleine Marie Anne pomiés | 1739-11-05 | Kind |  | Caussade | [C1739-173.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Pomiès, Jean-François-Paul | Jean françois paul pomiés | 1741-01-08 | Kind |  | Caussade | [C1741-4.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pomiès, Jean-François-Paul | Jean françois paul pomiés | 1741-01-08 | Kind |  | Caussade | [C1741-4.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pomiés, Paul | paul pomiés | 1739-08-04 | Vater | bourgeois (Bürger) | Caussade | [C1739-118.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Pomiès, Paul | paul pomiés | 1741-01-08 | Vater | bourgeois (Bürger) | Caussade | [C1741-4.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pomiès, Paul | paul pomiés | 1741-01-08 | Vater | bourgeois (Bürger) | Caussade | [C1741-4.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pomiés, Suzanne | susanne pomiés | 1739-01-03 | Patin |  |  | [C1739-1.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pomiés, Suzanne | susanne pomiés de molinié | 1741-12-05 | Patin |  |  | [C1741-196.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ponsan, Antoine | Antoine ponsan marchand | 1737-08-17 | Pate | marchand (Kaufmann) | Cahors | [C1737-24.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Ponset, Jeanne | jeanne ponset | 1739-07-21 | Mutter |  | Julia (Caussade) | [C1739-104.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ponset, Marie | marie ponset | 1739-07-21 | Patin |  |  | [C1739-104.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Porramon, Anne | anne de Pourramond | 1731-01-25 | Braut |  | Salcet (Saint-Martin) | [R1731-3.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Porramon, Antoine | Anthoine Pourramond | 1731-04-07 | verstorben |  | Réalville | [R1731-26.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Porramon, Jean | Jean Pourramon | 1731-01-25 | Vater der Braut |  |  | [R1731-3.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Porramon, Jeanne | jeanne porramon | 1730-12-10 | Mutter |  | Réalville | [R1730-53.3](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Porramon, Marie | marie porramon | 1741-01-15 | Patin |  |  | [C1741-5.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Porramon, Marie | marie porramon | 1741-01-15 | Patin |  |  | [C1741-5.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Portal, Antoine | anthoine Portal | 1730-07-02 | Pate |  |  | [R1730-33.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Portal, Antoine | Anthoine Portal dit la verdale | 1731-03-12 | verstorben |  | Réalville | [R1731-23.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Portal, Antoine | antoine portal brassier | 1788-01-26 | Vater | brassier (Tagelöhner) | Gouzes (Saint-Sernin) | [MS1787-8.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -10203,21 +10982,21 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Portal, Marie | marie Portal | 1730-04-23 | Patin |  |  | [R1730-21.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Portal, Marie | marie portal | 1788-01-26 | Kind |  | Gouzes (Saint-Sernin) | [MS1787-8.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Poujade, Etienne | Etiene poujade | 1739-06-24 | Vater | marchand (Kaufmann) | Caussade | [C1739-85.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Poujade, Etienne | Etienne poujade | 1741-04-19 | Zeuge/Zeugin | marchand (Kaufmann) |  | [C1741-63.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Poujade, Etienne | Etienne poujade | 1741-04-19 | Zeuge/Zeugin | marchand (Kaufmann) |  | [C1741-63.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Poujade, Jean-Louis | jean Loüis poujade | 1739-06-24 | Kind |  | Caussade | [C1739-85.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Poujade, Louis | Loüis poujade | 1739-06-24 | Pate |  |  | [C1739-85.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Poujar, Catherine | catherine poujar | 1740-12-29 | verstorben |  | Caussade | [C1740-181.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Poujar, Jean | jean poujar | 1740-12-29 | Vater | serrurier (Schlosser) | Caussade | [C1740-181.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Poujar, Jean | jean poujar | 1740-12-29 | Zeuge/Zeugin |  |  | [C1740-181.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Poujard, Catherine | Catherine poujard | 1739-09-24 | Kind |  | Caussade | [C1739-150.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Poujard, Jacques | Jacques poujard | 1741-07-23 | Kind |  | Caussade | [C1741-104.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Poujard, Jacques | Jacques poujard | 1741-07-23 | Kind |  | Caussade | [C1741-104.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Poujard, Jean | jean poujard | 1738-10-28 | Vater des Bräutigams |  | Molières | [C1738b-19.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Poujard, Pierre | pierre poujard | 1739-09-24 | Pate |  |  | [C1739-150.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Poujol, ? | fille | 1738-08-26 | verstorben |  | La Renyade (Caussade) | [C1738-148.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Poujol, Jean | ean ouiol illegitime | 1730-11-07 | Kind |  |  | [U1730-7.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Poujol, Jean | jean pujol | 1738-08-26 | Zeuge/Zeugin |  |  | [C1738-148.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Poujol, Joseph | ioseph pouiol de monpesat | 1730-11-07 | Vater |  | Montpezat | [U1730-7.3](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Poujol, Marguerite | margueritte poujol | 1741-04-19 | Mutter des Bräutigams |  | Sainte-Victoire | [C1741-63.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Poujol, Marguerite | margueritte poujol | 1741-04-19 | Mutter des Bräutigams |  | Sainte-Victoire | [C1741-63.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Poujol, Pierre | pierre poujol taneur | 1737-05-10 | Pate | tanneur (Gerber) | Caussade | [C1737a-58.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Poulard, Jeanne | jeanne poulard | 1737-11-10 | Kind |  | Caussade | [C1737b-42.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Poulard, Laurens | Laurens poulard | 1737-11-24 | verstorben |  | Caussade | [C1737b-47.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
@@ -10232,6 +11011,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pouselgues, Jeanne | Jeanne pouselgues | 1739-03-08 | Kind |  | Grifolet (Caussade) | [C1739-29.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pouselgues, Jeanne | Jeanne pouselgues | 1739-03-08 | Patin |  |  | [C1739-29.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pouselgues, Jeanne | jeanne pouselgues | 1739-07-26 | Patin |  |  | [C1739-110.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pouzelgues, ? | pouselgues | 1741-11-02 | Zeuge/Zeugin |  |  | [C1741-181.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pouzelgues, Antoine | anthoine Pouselgues | 1729-10-15 | Ehemann |  |  | [R1729b-9.2](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Pouzelgues, Antoine | anthoine pouselgues | 1730-05-13 | Pate |  |  | [R1730-27.6](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Pouzelgues, Antoine | anthoine [Pouselgues] | 1730-10-01 | Vater |  | Réalville | [R1730-44.2](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -10240,16 +11020,17 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Pouzelgues, Antoine | antoine pouselgues | 1737-02-26 | Zeuge/Zeugin |  |  | [C1737a-32.10](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Pouzelgues, Catherine | Catherine Pouselgues | 1730-10-01 | Kind |  | Réalville | [R1730-44.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Pouzelgues, Catherine | catherine pouselgues | 1737-02-26 | Mutter des Bräutigams |  | Grifolet (Caussade) | [C1737a-32.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Pouzelgues, François | françois — pouselgues | 1741-02-14 | Vater der Braut | charpentier (Zimmermann) | Caussade | [C1741-22.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pouzelgues, François | françois — pouselgues | 1741-02-14 | Vater der Braut | charpentier (Zimmermann) | Caussade | [C1741-22.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pouzelgues, Hugues | huges pouselgues | 1734-05-25 | Pate |  |  | [MS1732-21.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
-| Pouzelgues, Jean | jean pouselgues | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Pouzelgues, Jeanne | jeanne pouselgues | 1741-02-14 | Braut |  | Caussade | [C1741-22.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pouzelgues, Jean | jean pouselgues | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-22.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pouzelgues, Jeanne | jeanne pouselgues | 1741-02-14 | Braut |  | Caussade | [C1741-22.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pouzergues, Hugues | hugues pouzergues | 1730-02-09 | Zeuge/Zeugin |  |  | [R1730-7.4](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Pouzergues, Marie | marie pousergues | 1788-10-31 | verstorben |  | Conté (Saint-Sernin) | [MS1787-25.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Pouzergues, Pierre | pierre pousergues | 1788-10-31 | Vater |  | Conté (Saint-Sernin) | [MS1787-25.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Pradal, Anne | Anne pradal | 1738-03-10 | Vertreterin der Patin |  |  | [C1738-47.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pradal, Bernard | bénard pradal | 1740-04-29 | Pate | bourgeois (Bürger) | Montauban | [C1740-71.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Pradines, Antoinette | antoinette pradines | 1741-08-06 | Patin |  |  | [C1741-112.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Pradal, Marie | Marie Pradal de mayné | 1741-10-19 | Patin |  |  | [C1741-169.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pradines, Antoinette | antoinette pradines | 1741-08-06 | Patin |  |  | [C1741-112.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pradines, Jean | jean pradines | 1738-10-02 | Zeuge/Zeugin | tailleur (Schneider) |  | [C1738b-7.10](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Pradines, Jean | jean pradines | 1739-01-22 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1739-13.10](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pradines, Jean | jean pradine | 1739-10-18 | Zeuge/Zeugin | tailleur (Schneider) |  | [C1739-161.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -10272,7 +11053,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Prevot, Antoinette | toinete prevot | 1738-04-13 | Kind |  | Huguenot (Caussade) | [C1738-61.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prevot, Antoinette | toinette prevot | 1739-07-19 | Patin |  |  | [C1739-100.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Prevot, Antoinette | toinette prevot | 1740-04-24 | Vertreterin der Patin |  |  | [C1740-65.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Prévôt, Antoinette | toinette prevot | 1741-08-06 | Patin |  |  | [C1741-111.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prévôt, Antoinette | toinette prevot | 1741-08-06 | Patin |  |  | [C1741-111.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prévôt, Bernard | bernard prevot | 1738-11-23 | Zeuge/Zeugin |  |  | [C1738b-33.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | de Prévôt, Catherine | de Prevôt | 1738-11-19 | Vertreterin der Patin |  |  | [C1738b-29.6](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Prevot, Esther | Ester prevot | 1739-07-19 | Mutter des Bräutigams |  | Raniés (Caussade) | [C1739-102.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -10284,8 +11065,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Prevot, Jean | jean prevot | 1738-04-13 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1738-61.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prévôt, Jean | jean prevot | 1738-11-11 | Vater des Bräutigams |  | Saint-Pierre | [C1738b-25.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Prévôt, Jean | jean prevot | 1739-09-23 | Kind |  | Caussade | [C1739-148.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Prévôt, Jeanne | jeanne prevot | 1741-02-24 | Patin |  |  | [C1741-39.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Prévôt, Jean-Pierre | Jean pierre prevôt | 1741-08-10 | Kind |  | Caussade | [C1741-115.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prévôt, Jeanne | jeanne prevot | 1741-02-24 | Patin |  |  | [C1741-39.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Prévôt, Jean-Pierre | Jean pierre prevôt | 1741-08-10 | Kind |  | Caussade | [C1741-115.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prevot, Léonard | Leonard prevot | 1740-07-06 | Pate | garçon cordonnier (Schuhmachergeselle) |  | [C1740-105.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Prevot, Louise | Louise prevot | 1740-04-02 | Kind |  | Caussade | [C1740-53.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Prévôt, Marie | marie de preuot | 1730-02-21 | Braut |  | Perri (Le Colombier) | [LC1730-5.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -10294,18 +11075,18 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Prevot, Marie | marie prevot | 1737-09-08 | Patin |  |  | [C1737b-9.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Prevot, Marie | marie prevot | 1738-06-04 | Patin |  | Monteils | [C1738-90.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prevot, Marie | Marie prevot | 1740-01-10 | Patin |  |  | [C1740-6.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Prévôt, Marie | Marie prevot | 1741-02-16 | verstorben |  | Caussade | [C1741-33.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Prévôt, Marie | marie prevôt | 1741-02-24 | Vertreterin der Patin |  |  | [C1741-39.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prévôt, Marie | Marie prevot | 1741-02-16 | verstorben |  | Caussade | [C1741-33.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Prévôt, Marie | marie prevôt | 1741-02-24 | Vertreterin der Patin |  |  | [C1741-39.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prévôt, Marie | Marie prevost | 1755-03-09 | Kind |  | Saint-Sernin | [MS1755-4.1](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
-| Prévôt, Marie-Jeanne | Marie jeanne prevot | 1741-02-24 | Kind |  | Huguenot (Caussade) | [C1741-39.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prévôt, Marie-Jeanne | Marie jeanne prevot | 1741-02-24 | Kind |  | Huguenot (Caussade) | [C1741-39.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prevot, Pétronille | petronille prevot | 1740-04-29 | Mutter |  | Caussade | [C1740-70.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Prevot, Suzanne | Suzanne prevot | 1738-03-01 | verstorben |  | Caussade | [C1738-41.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prevot, Suzanne | susanne prevot | 1738-04-15 | Patin |  |  | [C1738-63.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prouysset, Jeanne | jeanne prouysset | 1739-09-23 | Patin |  |  | [C1739-148.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Prouysset, Marie | Marie prouysset | 1739-09-23 | Vertreterin der Patin |  |  | [C1739-148.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Prunès, Bernard | bernard prunes | 1741-05-25 | Vater der Braut | brassier (Tagelöhner) | Labenche | [C1741-86.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prunès, Bernard | bernard prunes | 1741-05-25 | Vater der Braut | brassier (Tagelöhner) | Labenche | [C1741-86.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prunes, Elisabeth | Elizabeth prunes | 1738-05-04 | Patin |  | Caussade | [C1738-77.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Prunès, Elisabeth | Elizabeth prunes | 1741-05-25 | Braut |  | Labenche | [C1741-86.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prunès, Elisabeth | Elizabeth prunes | 1741-05-25 | Braut |  | Labenche | [C1741-86.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prunès, Jacques | jacques prunes | 1740-11-16 | Ehemann |  | Caussade | [C1740-163.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Prunes, Jean | jean prunes | 1737-08-18 | Kind |  | Barrave (Caussade) | [C1737-25.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Prunes, Jean | jean prunes | 1737-08-18 | Pate |  | Caussade | [C1737-25.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
@@ -10313,7 +11094,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Prunes, Jeanne | jeanne de prunes | 1738-08-02 | Mutter der Braut |  | Bouys (Caussade) | [C1738-139.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Prunes, Jeanne | jeanne prunes | 1740-01-24 | Kind |  | Raniés (Caussade) | [C1740-12.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Prunes, Jeanne | jeanne prunes | 1747-10-29 | verstorben | meunière (Müllerin) | Caussade | [C1747-5.1](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
-| Prunès, Marie | Marie prunes | 1741-04-16 | Kind |  | Caussade | [C1741-60.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Prunès, Marie | Marie prunes | 1741-04-16 | Kind |  | Caussade | [C1741-60.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Prunes, Pierre | pierre prunes | 1738-11-30 | Kind |  | Caussade | [C1738b-37.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Prunet, Isaac | izaac [prunet] | 1730-02-12 | Vater |  | Réalville | [R1730-11.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Prunet, Jeanne | Jeanne prunet | 1730-02-12 | Kind |  | Réalville | [R1730-11.1](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -10343,8 +11124,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Queilles, Jean | jean queilles | 1738-06-21 | Zeuge/Zeugin |  |  | [C1738-104.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Queilles, Jean | Jean queilles | 1740-03-31 | verstorben |  | Caussade | [C1740-52.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Queilles, Jeanne | jeanne queilles | 1737-07-07 | Patin |  |  | [C1737-5.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Quercy, Elisabeth | Elizabeth quercy | 1741-02-18 | Patin |  |  | [C1741-34.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Quercy, Fleurette | fleurette quercy | 1741-02-18 | Mutter |  | Caussade | [C1741-34.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Quercy, Elisabeth | Elizabeth quercy | 1741-02-18 | Patin |  |  | [C1741-34.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Quercy, Fleurette | fleurette quercy | 1741-02-18 | Mutter |  | Caussade | [C1741-34.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Quercy, Guillaume | guillaume quercy | 1738-10-11 | verstorben |  | Grieumard (Caussade) | [C1738b-10.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Quercy, Jean | jean quercy | 1730-02-09 | Zeuge/Zeugin |  |  | [R1730-7.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Quercy, Jean | Jean Quercy | 1731-05-13 | Kind |  | Taché (Réalville) | [R1731-32.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -10363,10 +11144,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rafi, Antoine | antoine rafi | 1738-11-11 | Vater des Bräutigams | charpentier (Zimmermann) | Caussade | [C1738b-24.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Rafi, Jacques | jacques rafi brassier | 1737-06-08 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1737a-68.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Rafi, Marguerite | Margueritte rafi | 1739-06-28 | Kind |  | Caussade | [C1739-90.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Rafi, Marie | Marie rafi | 1741-03-02 | Kind |  | Caussade | [C1741-43.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Rafi, Marie | marie rafi | 1741-03-02 | Patin |  |  | [C1741-43.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rafi, Marie | Marie rafi | 1741-03-02 | Kind |  | Caussade | [C1741-43.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rafi, Marie | marie rafi | 1741-03-02 | Patin |  |  | [C1741-43.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ramondou, Antoinette | toinette ramondou | 1738-09-08 | Patin |  |  | [C1738b-1.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Ramounichou, Etienne | etiene ramounichou | 1731-01-10 | Zeuge/Zeugin |  |  | [LC1730-23.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
+| Rampinié, Catherine | catherine rampinié | 1742-02-06 | Mutter der Braut |  | Caussade | [C1742-14.6](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Raquin, Jean-Agricole | Jean-Agricole Raquin | 1793-04-13 | erwähnt |  | Caussade | [S1908-27.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Rascoussié, Pierre | pierre rascoussie | 1730-11-28 | Zeuge/Zeugin |  |  | [LC1730-17.7](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Ratié, Françoise | françoise ratié | 1739-11-15 | Vertreterin der Patin |  |  | [C1739-175.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -10376,6 +11158,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Ratié, Marguerite | margueritte ratié | 1738-02-11 | Mutter der Braut |  | Caussade | [C1738-27.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Ratié, Marguerite | Margueritte ratié | 1739-03-31 | Patin |  |  | [C1739-40.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ratié, Marguerite | Margueritte ratié de martin | 1739-12-27 | Patin |  |  | [C1739-195.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Rau, Bernard | bernard rau | 1742-02-25 | Zeuge/Zeugin |  |  | [C1742-22.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Rau, Gabert | gabert rau | 1738-07-03 | Pate |  |  | [C1738-115.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rau, Gabert | gabert rau | 1739-01-13 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1739-7.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Rau, Gabert | gabert rau | 1740-08-29 | Pate | garçon cordonnier (Schuhmachergeselle) |  | [C1740-121.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -10384,7 +11167,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Raynal, Antoine | antoine Raynal | 1735-09-23 | Kind |  | Saint-Sernin | [MS1735-13.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Raynal, Antoine | Antoine Raynal | 1740-03-30 | verstorben |  | Raniés (Caussade) | [C1740-51.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Raynal, Elisabeth | Elizabeth Raynal | 1740-05-19 | Kind |  | Caussade | [C1740-80.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Raynal, Jeanne | jeanne Raynal | 1741-09-26 | Mutter |  | Caussade | [C1741-154.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Raynal, Jeanne | jeanne Raynal | 1741-09-26 | Mutter |  | Caussade | [C1741-154.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Raynal, Marguerite | marguerite Reinal | 1736-09-16 | Patin |  |  | [MS1735-24.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Raynal, Marguerite | Marguerite reynal veuve de jean soulié | 1737-08-04 | Patin |  | Saint-Sernin | [MS1737-10.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Raynal, Marie | Marie raynal | 1735-09-23 | Patin |  |  | [MS1735-13.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -10395,18 +11178,20 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rebellet, Jean | jean rebellet | 1739-04-14 | Vater des Bräutigams |  | Caussade | [C1739-50.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Rebellet, Jean | jean rebellet | 1740-04-19 | Zeuge/Zeugin |  |  | [C1740-61.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rebellet, Jean | jean rebellet | 1740-04-25 | Zeuge/Zeugin |  |  | [C1740-66.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Rebellet, Jean | jean rebellet | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-141.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rebellet, Jean | jean rebellet | 1741-09-10 | Zeuge/Zeugin |  |  | [C1741-141.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rebières, Jacques | jacques rebieres | 1737-01-22 | Zeuge/Zeugin |  |  | [C1737a-12.6](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Rebières, Pétronille | petronille rebieres | 1738-04-26 | Mutter |  | Caussade | [C1738-70.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Reillé, Antoinette | toinette reillé | 1739-12-05 | Kind |  | Mühle Ratié (Caussade) | [C1739-184.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Reillé, Guillaume | guillaume Reillé | 1738-02-03 | Pate | meunier (Müller) |  | [C1738-19.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Reillé, Guillaume | guillaume reillé | 1738-11-22 | Pate | meunier (Müller) |  | [C1738b-31.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Reillé, Jeanne | jeanne Reillé | 1738-02-03 | Kind |  | Mühle Ratié (Caussade) | [C1738-19.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Reillé, Thomas | thomas reillé | 1741-04-23 | Pate | meunier (Müller) |  | [C1741-66.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Reillé, Thomas | thomas reillé | 1741-04-23 | Pate | meunier (Müller) |  | [C1741-66.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Relié, Guillaume | guillaume reillé munier | 1737-03-05 | Vater des Bräutigams | meunier (Müller) | Caussade | [C1737a-38.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Relié, Guillaume | guillaume Reille | 1737-03-05 | Zeuge/Zeugin |  |  | [C1737a-38.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Relié, Raymond | raymond Relié | 1737-01-15 | Zeuge/Zeugin |  |  | [C1737a-8.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Relié, Raymond | Raymon relié | 1737-03-05 | Zeuge/Zeugin |  |  | [C1737a-36.10](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Rendon, Jean | jean rendon | 1741-11-09 | Bräutigam | cordonnier (Schuhmacher) | Caussade | [C1741-184.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rendon, Pierre | pierre rendon | 1741-11-09 | Vater des Bräutigams | facturier (Tuchunternehmer) | Caussade | [C1741-184.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Resseguié, Antoine | antoine [resseguié] | 1730-11-12 | Vater |  | Réalville | [R1730-49.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Resseguié, Antoinette | Toinete Resseguié | 1730-07-09 | Kind |  | Réalville | [R1730-35.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Resseguié, Géraud | geraud [Resseguié] | 1730-07-09 | Vater |  | Réalville | [R1730-35.2](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -10414,11 +11199,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Resseguié, Jean | Jean [Resseguié] | 1731-05-20 | Vater |  | Réalville | [R1731-33.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Resseguié, Jean Luc | Jean Luc Resseguié | 1731-04-30 | verstorben |  | Réalville | [R1731-30.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Resseguié, Pierre | pierre resseguié | 1730-11-12 | Kind |  | Réalville | [R1730-49.1](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Retournat, Jeanne | jeanne retournat | 1741-02-09 | Mutter der Braut |  | Montpezat | [C1741-18.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Rey, ? | des Rey | 1771-01-01 | erwähnt |  | Berlin | [S1908-10.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Rey, Antoine | anthoine [Rey] | 1731-05-13 | Vater |  | Réalville | [R1731-31.2](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Rey, Elisabeth | Elizabeth Rey | 1740-07-25 | Kind |  | Caussade | [C1740-112.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Rey, Jean | jean rey | 1741-05-25 | Vater der Braut | tisserand (Weber) | Caussade | [C1741-83.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rey, Jean | jean rey | 1741-05-25 | Vater der Braut | tisserand (Weber) | Caussade | [C1741-83.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rey, Jeanne | jeanne rey | 1730-02-12 | Patin |  |  | [R1730-9.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Rey, Marie | Marie Rey | 1737-03-08 | Kind |  | Caussade | [C1737a-41.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Rey, Pierre | Pierre Rey | 1731-05-13 | Kind |  | Réalville | [R1731-31.1](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
@@ -10428,14 +11212,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Reynal, Marie | Marie reynal | 1738-06-01 | Patin |  |  | [C1738-87.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Ribières, Marguerite | margueritte ribieres | 1738-07-08 | Mutter der Braut |  | Caussade | [C1738-119.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Ricard, ? | Ricard chanoine reguliér | 1735-03-19 | Geistlicher | chanoine régulier (Regularkanoniker in Cahors) | Cahors | [MS1735-5.6](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
-| Richard, André | André richard | 1739-07-19 | Bräutigam | brassier (Tagelöhner) | Raniés (Caussade) | [C1739-102.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Richard, ? | un garçon | 1741-11-01 | verstorben |  | Ranié (Caussade) | [C1741-179.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Richard, André | d'André richard | 1741-11-01 | Zeuge/Zeugin |  |  | [C1741-179.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Richard, Arnaud | arnaud richard tisserant | 1737-03-08 | Pate | tisserand (Weber) |  | [C1737a-41.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Richard, François | françois richard | 1739-07-19 | Vater des Bräutigams |  | Raniés (Caussade) | [C1739-102.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Richard, Françoise | françoise Richard | 1740-06-28 | Kind |  | Caussade | [C1740-97.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Richard, Hugues | hugues richard | 1739-06-11 | Vater des Bräutigams |  | Caussade | [C1739-82.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Richard, Jean | jean richard brassier | 1737-04-04 | Pate | brassier (Tagelöhner) |  | [C1737a-48.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Richard, Marguerite | margueritte richard | 1741-02-14 | Braut |  | Caussade | [C1741-27.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Richard, Pierre | pierre richard | 1741-02-14 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1741-27.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Richard, Pierre | pierre richard | 1741-02-14 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1741-27.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Richaud, Guillaume | guillaume richaud | 1740-04-29 | verstorben |  | Caussade | [C1740-70.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Richaud, Guillaume | guillaume richaud | 1740-04-29 | Vater | cordonnier (Schuhmacher) | Caussade | [C1740-70.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rieucau, Marie | Marie Rieucau Epouse de pierre verbié | 1755-03-09 | Patin |  | Saint-Sernin | [MS1755-4.5](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
@@ -10444,7 +11228,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rigail, Aldonce | Aldonce de Rigail | 1685-01-01 | Ehefrau |  |  | [S1908-30.2](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Rigal, ? | rigal | 1740-03-22 | Ehemann | maître chirurgien (Meister-Wundarzt) | Caussade | [C1740-41.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rigal, Géraud | geraud Rigal | 1740-10-26 | Kind |  | Caussade | [C1740-147.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Rigal, Marie | marie Rigal | 1741-04-18 | Mutter der Braut |  | Caussade | [C1741-62.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rigal, Marie | marie Rigal | 1741-04-18 | Mutter der Braut |  | Caussade | [C1741-62.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rigal, Robert | robert rigual | 1730-09-30 | Zeuge/Zeugin |  |  | [LC1730-14.3](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Rigou, Jeanne | jeanne rigou | 1738-06-18 | verstorben |  | Caussade | [C1738-100.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rigou, Marie-Anne | Marie Anne rigou | 1738-06-13 | verstorben |  | Caussade | [C1738-94.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10452,17 +11236,13 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rigou, Pierre | pierre rigou | 1738-06-13 | Zeuge/Zeugin |  |  | [C1738-94.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rigou, Pierre | pierre rigou | 1738-06-18 | Zeuge/Zeugin |  |  | [C1738-100.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rigou, Pierre | pierre rigou | 1740-07-04 | Zeuge/Zeugin |  |  | [C1740-102.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Rival, Anne | Anne rival | 1738-02-24 | Patin |  | Caussade | [C1738-36.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Rival, Anne | Anne rival | 1738-10-16 | Patin |  |  | [C1738b-14.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Rival, Anne | Anne rival | 1738-11-20 | Patin |  |  | [C1738b-30.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Rival, Anne | Anne rival | 1741-02-05 | Patin |  |  | [C1741-13.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
 | Rival, Antoine | sieur antoine rival | 1730-07-30 | Zeuge/Zeugin |  |  | [R1730-37.7](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Rival, Antoine | d'Antoine rival | 1739-08-17 | Ehemann | hôte (Gastwirt) | Caussade | [C1739-133.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Rival, Catherine | catherine rival | 1741-08-05 | verstorben |  | Caussade | [C1741-110.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Rival, Jean | Jean Rival | 1741-05-05 | verstorben |  | Caussade | [C1741-75.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Rival, Jean | Jean Rival | 1741-05-05 | Vater | sellier (Sattler) | Caussade | [C1741-75.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rival, Catherine | catherine rival | 1741-08-05 | verstorben |  | Caussade | [C1741-110.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rival, Jean | Jean Rival | 1741-05-05 | verstorben |  | Caussade | [C1741-75.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rival, Jean | Jean Rival | 1741-05-05 | Vater | sellier (Sattler) | Caussade | [C1741-75.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rival, Jean | me jean Rival [?] bourgois | 1788-02-05 | Zeuge/Zeugin | bourgeois (Bürger) | Caussade | [MS1787-9.7](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Rival, Jean-Pierre | Jean pierre Rival | 1741-02-12 | Kind |  | Caussade | [C1741-20.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rival, Jean-Pierre | Jean pierre Rival | 1741-02-12 | Kind |  | Caussade | [C1741-20.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rival, Marguerite | margueritte de rival | 1738-06-03 | Mutter der Braut |  | Caussade | [C1738-88.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rival, Marguerite | Margueritte rival | 1739-07-25 | Patin |  |  | [C1739-109.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Rival, Pierre | pierre rival hote | 1737-05-14 | Zeuge/Zeugin | hôte (Gastwirt) |  | [C1737a-59.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -10473,19 +11253,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rivière, Marguerite | Margueritte riviere epouse darnaud longagne | 1737-05-12 | Patin |  | Caussade | [MS1737-5.5](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Rivière, Perrette | perrette Riviere | 1739-09-17 | Mutter |  | Caussade | [C1739-144.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Rivières, Elisabeth | Elizabeth rivieres | 1737-07-28 | Mutter der Braut |  | Caussade | [C1737-11.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
-| Ro, Gabert | gabert ro | 1741-08-01 | Bräutigam |  | Caussade | [C1741-107.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Ro, Gabert | gabert ro | 1741-08-01 | Zeuge/Zeugin | tonnelier (Küfer) |  | [C1741-107.8](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Ro, Pierre | pierre ro | 1741-08-01 | Vater des Bräutigams | brassier (Tagelöhner) | Caussade | [C1741-107.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Ro, Pierre | pierre ro | 1741-08-01 | Zeuge/Zeugin |  |  | [C1741-107.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ro, Gabert | gabert ro | 1741-08-01 | Bräutigam |  | Caussade | [C1741-107.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ro, Gabert | gabert ro | 1741-08-01 | Zeuge/Zeugin | tonnelier (Küfer) |  | [C1741-107.8](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ro, Pierre | pierre ro | 1741-08-01 | Vater des Bräutigams | brassier (Tagelöhner) | Caussade | [C1741-107.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ro, Pierre | pierre ro | 1741-08-01 | Zeuge/Zeugin |  |  | [C1741-107.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Roc, François | françois roc | 1740-11-02 | Vater | brassier (Tagelöhner) | Grifolet (Caussade) | [C1740-151.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Roc, Marie | Marie roc | 1740-11-02 | Kind |  | Grifolet (Caussade) | [C1740-151.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rochin, Jean Raymond | Jean raymond rochin | 1730-07-30 | Kind |  | Réalville | [R1730-37.1](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Roconière, Henri | henry roconieres | 1741-06-15 | Kind |  | Caussade | [C1741-92.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Roconière, Henri | henry roconieres | 1741-06-15 | Kind |  | Caussade | [C1741-92.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Roconière, Marguerite | Margueritte roconiere | 1739-11-24 | Patin |  |  | [C1739-179.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roconières, Pierre | pierre roconieres | 1738-01-28 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1738-14.10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Rodès, Jeanne | jeanne rodés | 1741-02-07 | Braut |  | Caussade | [C1741-15.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Rodès, Pierre | pierre rodés | 1741-02-07 | Vater der Braut | charron (Wagner) | Caussade | [C1741-15.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rodès, Jeanne | jeanne rodés | 1741-02-07 | Braut |  | Caussade | [C1741-15.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rodès, Jeanne | jeanne rodés de laserre | 1741-10-29 | Vertreterin der Patin |  |  | [C1741-177.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rodès, Pierre | pierre rodés | 1741-02-07 | Vater der Braut | charron (Wagner) | Caussade | [C1741-15.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rolland, Marie | marie Rollant | 1739-10-06 | Vertreterin der Patin |  |  | [C1739-153.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Rols, Alexis | alexis rols | 1742-02-06 | Vater des Bräutigams | tisserand (Weber) | Saint-Martin | [C1742-14.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Rols, Alexis | alexis rols | 1742-02-06 | Zeuge/Zeugin |  |  | [C1742-14.8](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Rols, Bernard | bernard rols | 1742-02-06 | Bräutigam |  | Saint-Martin | [C1742-14.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | de Romigon, ? | de Romigon | 1728-04-11 | unterschreibt mit | docteur en Sorbonne (Doktor der Theologie) | Paris | [S1728-2.2](../sekundaerquellen/1728_anfrage-an-die-sorbonne/lesefassung.md) |
 | Roques, ? | d'un garçon | 1739-11-03 | verstorben |  | Caussade | [C1739-172.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | jean roques garçon cordonier | 1737-01-13 | Pate | garçon cordonnier (Schuhmachergeselle) |  | [C1737a-6.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -10496,13 +11280,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Roques, Jean | jean roques | 1739-01-22 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1739-13.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | jean roques | 1739-01-22 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1739-13.8](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | jean roques | 1739-03-08 | Pate | boulanger (Bäcker) |  | [C1739-28.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Roques, Jean | Jean roques | 1739-04-12 | Kind |  | Caussade | [C1739-49.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | Jean roques | 1739-04-12 | Pate | brassier (Tagelöhner) | Montalzat | [C1739-49.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | jean roques | 1739-06-24 | Pate | cordonnier (Schuhmacher) |  | [C1739-86.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | jean Roques | 1739-11-03 | Zeuge/Zeugin |  |  | [C1739-172.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roques, Jean | Jean roques | 1740-11-30 | Kind |  | Caussade | [C1740-169.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Roques, Jean | Jean roques | 1740-11-30 | Pate |  |  | [C1740-169.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Roques, Jean | jean roques | 1741-03-02 | Pate |  | Montalzat | [C1741-43.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Roques, Jean | jean roques | 1741-03-02 | Pate |  | Montalzat | [C1741-43.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Roques, Jean | Jean roques | 1741-09-30 | Zeuge/Zeugin |  |  | [C1741-158.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Roques, Jean | Jean roques | 1741-09-30 | Zeuge/Zeugin |  |  | [C1741-158.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Roques, Jeanne | jeanne roques | 1736-12-23 | Mutter |  | Saint-Sernin | [MS1735-26.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Roques, Jeanne | jeanne roques | 1736-12-31 | Mutter |  | Saint-Sernin | [MS1735-27.3](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Roques, Jeanne | jeanne roques | 1737-04-04 | Patin |  |  | [C1737a-48.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
@@ -10518,8 +11303,11 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Roucou, François | françois [Roucou] | 1730-09-22 | Vater |  | Réalville | [R1730-43.2](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Roudès, Jeanne | jeanne roudés | 1740-02-10 | Patin |  |  | [C1740-17.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rouilhé, Jérôme | jerome Roüilhé | 1740-05-18 | Pate | chirurgien (Wundarzt) | L'Hospitalet | [C1740-79.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Rouille, François | françois rouille | 1742-02-01 | Zeuge/Zeugin |  |  | [C1742-12.10](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Rouille, Jean | jean rouille | 1742-02-01 | Zeuge/Zeugin |  |  | [C1742-12.9](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Roujol, André | André roujol | 1739-07-19 | Vater der Braut |  | Caussade | [C1739-101.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Roujol, Jeanne | Jeanne Roujol | 1739-11-01 | Kind |  | Caussade | [C1739-171.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Roujol, Jean-Pierre | Jean pierre roujol | 1742-02-15 | Kind |  | Caussade | [C1742-17.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Rouller, Jean | iean rouller | 1730-09-17 | Pate |  |  | [U1730-6.4](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
 | Roulre, Hugues | hugues roulre | 1771-11-21 | Vater |  | La Bouffière | [B1771-9.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Roulre, Pierre | pierre roulre | 1771-11-21 | verstorben |  | La Bouffière | [B1771-9.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -10533,7 +11321,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Roumigié, Antoinette | antoinette roumygiés | 1733-02-18 | Kind |  | Saint-Sernin | [MS1732-16.1](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Roumigié, Jean | Jean [roumygiés] | 1733-02-18 | Vater | métayer (Halbpächter) | Saint-Sernin | [MS1732-16.2](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Roumigié, Jean | Jean roumigié | 1733-02-18 | Pate |  |  | [MS1732-16.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
-| Rouquette, Jeanne | jeanne rouquette | 1741-06-15 | Patin |  |  | [C1741-92.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rouquette, Jeanne | jeanne rouquette | 1741-06-15 | Patin |  |  | [C1741-92.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rouquette, Pierre | pierre rouquette | 1740-03-01 | Ehemann |  | Saint-Cirguet | [C1740-31.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Rouquier, François | françois rouquier | 1771-11-20 | Pate | forgeron (Schmied) |  | [B1771-8.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Rouquier, Pierre | pierre rouquier | 1771-11-07 | Pate | travailleur (Tagelöhner) |  | [B1771-3.4](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -10545,16 +11333,17 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Rousset, Jean | jean rousset | 1737-09-25 | verstorben | huissier (Gerichtsvollzieher) | Caussade | [C1737b-19.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Rousset, Jeanne | jeanne Rousset / jeanne de rousset | 1737-07-07 | Patin |  | Caussade | [C1737-4.5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Rousset, Marie | Marie rousset | 1739-09-21 | Patin |  |  | [C1739-147.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Rousset, Marie | Marie rousset | 1741-12-28 | Patin |  |  | [C1741-203.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Roux, Pierre | pierre roux | 1731-02-11 | Pate |  |  | [MS1731-4.4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Rouyré, Marie | Marie rouyré | 1738-12-10 | Mutter |  | La Rengade (Caussade) | [C1738b-47.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Rouzau, André | d'andre rouzau | 1738-02-09 | Zeuge/Zeugin |  |  | [C1738-24.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rouzau, Antoine | An Rouzau | 1738-02-06 | Pate |  |  | [C1738-21.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rouzel, Jean | Jean Rouzel | 1731-02-25 | Pate |  |  | [R1731-19.4](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Rouzet, Dominique | dominique rouset | 1771-11-23 | Zeuge/Zeugin | tailleur (Schneider) |  | [B1771-10.2](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
-| Rouzet, Marie | marie rouzet | 1741-08-20 | Mutter |  | Réalville | [C1741-124.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rouzet, Marie | marie rouzet | 1741-08-20 | Mutter |  | Réalville | [C1741-124.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rouzet, Pierre | pierre Rouset de st laurens | 1730-06-04 | Pate |  | Saint-Laurent | [U1730-1.4](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Rozau, André | d'André rozau | 1741-05-03 | Vater |  | Caussade | [C1741-73.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Rozau, Catherine | Catherine Rozau | 1741-05-03 | Kind |  | Caussade | [C1741-73.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Rozau, André | d'André rozau | 1741-05-03 | Vater |  | Caussade | [C1741-73.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Rozau, Catherine | Catherine Rozau | 1741-05-03 | Kind |  | Caussade | [C1741-73.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rozière, Antoine | antoine Roziere | 1737-10-19 | Pate |  | Montricoux | [C1737b-26.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Ruamps, Anne | anne ruamps | 1736-02-19 | Patin |  |  | [MS1735-19.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Ruamps, Antoinette | antoinete de Ruamps | 1730-07-23 | Kind |  |  | [U1730-3.1](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
@@ -10570,24 +11359,34 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Ruamps, Pierre | pierre ruans | 1737-09-26 | Kind |  | Gouzes (Saint-Sernin) | [MS1737-17.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Ruamps, Pierre | pierre ruans son pere | 1737-09-26 | Pate |  |  | [MS1737-17.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Ruamps, Pierre | pierre ruans fils | 1737-09-26 | Vertreter des Paten |  | Saint-Sernin | [MS1737-17.6](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Ruamps, Pierre | pierre ruans | 1741-03-21 | Pate |  |  | [C1741-54.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Ruamps, Pierre | pierre ruans | 1741-03-21 | Pate |  |  | [C1741-54.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ruans, Bernard | bernard ruans | 1771-11-23 | Zeuge/Zeugin | travailleur (Tagelöhner) |  | [B1771-10.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
+| Ruans, Guillaume | guillaume ruans | 1741-10-19 | verstorben |  | La Rengade (Monteils) | [C1741-168.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ruans, Jacques | jacques ruans | 1741-10-19 | Vater | laboureur (Bauer mit eigenem Gespann) | La Rengade (Monteils) | [C1741-168.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ruans, Jacques | jacques ruans | 1741-10-19 | Zeuge/Zeugin |  |  | [C1741-168.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Ruans, Jean | Jean ruans | 1740-05-15 | Kind |  | Caussade | [C1740-75.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Ruans, Pierre | pierre ruans | 1739-06-30 | verstorben |  | Caussade | [C1739-92.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ruans, Pierre | pierre ruans | 1739-06-30 | Zeuge/Zeugin |  |  | [C1739-92.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ruans, Pierre | pierre ruans | 1739-07-12 | Pate |  |  | [C1739-96.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Ruans, Pierre | pierre ruans | 1740-04-03 | Pate |  |  | [C1740-54.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Ruans, Pierre | pierre ruans | 1741-10-26 | verstorben | brassier (Tagelöhner) | La Rengade (Monteils) | [C1741-174.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Ruans, Pierre | pierre ruans | 1741-10-26 | Zeuge/Zeugin |  |  | [C1741-174.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Rucapel, Jeanne | jeanne rucapel | 1739-09-24 | Patin |  |  | [C1739-149.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Rulié, Pierre | pierre rulié | 1738-05-04 | Pate | maître chirurgien (Meister-Wundarzt) | L'Hospitalet | [C1738-77.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Rullié, Jeanne | demoiselle jeanne Rullié de vigourdan | 1737-08-17 | Patin |  |  | [C1737-24.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Rusquin, Marie | Marie rusquin | 1738-09-19 | verstorben |  | Caussade | [C1738b-5.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Sabatié, Anne | Anne sabatié | 1737-04-10 | Mutter |  | Caussade | [C1737a-52.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Sabatié, Antoine | d'Antoine sabatié | 1742-02-27 | Vater | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1742-23.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Sabatié, Antoine | d'Antoine sabatié | 1742-02-27 | Zeuge/Zeugin |  |  | [C1742-23.4](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Sabatié, Jean | jean sabatié | 1742-02-27 | Zeuge/Zeugin |  |  | [C1742-23.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Sabatié, Jeanne | jeanne sabatié | 1738-04-27 | Patin |  | Caussade | [C1738-72.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Sabatié, Jeanne | jeanne sabatié | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-28.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Sabatié, Jeanne | jeanne sabatié | 1741-02-14 | Mutter der Braut |  | Saint-Vincent | [C1741-29.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sabatié, Jeanne | jeanne sabatié | 1741-02-14 | Mutter der Braut |  | Caussade | [C1741-28.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sabatié, Jeanne | jeanne sabatié | 1741-02-14 | Mutter der Braut |  | Saint-Vincent | [C1741-29.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sabatié, Jeanne | Jeanne sabatié | 1742-02-27 | verstorben |  | La Rengade (Caussade) | [C1742-23.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Sabatié, Marie | marie sabatié | 1742-02-15 | Patin |  |  | [C1742-18.5](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Sabatié, Marie-Anne | Marie Anne sabatié | 1738-05-29 | verstorben |  | Caussade | [C1738-85.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Sabatié, Pierre | piere sabatié | 1738-05-29 | Zeuge/Zeugin | forgeron (Schmied) |  | [C1738-85.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Sabatié, Suzanne | Susanne sabatié | 1741-09-21 | verstorben |  | Caussade | [C1741-149.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sabatié, Suzanne | Susanne sabatié | 1741-09-21 | verstorben |  | Caussade | [C1741-149.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sabès, Marie | marie sabes | 1730-02-26 | Patin |  |  | [R1730-15.5](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Saby, Marie | marie de saby | 1730-10-22 | Mutter |  | Réalville | [R1730-46.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Saclet, Marguerite | Margueritte saclet | 1738-02-15 | verstorben |  | Caussade | [C1738-31.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10600,14 +11399,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Saint-Geniès, Antoine | Antoine st geniés pere | 1740-11-03 | Zeuge/Zeugin |  |  | [C1740-153.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Saint-Geniès, Claire | claire st geniés | 1740-06-09 | Mutter |  | La Rengade (Caussade) | [C1740-91.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Saint-Geniès, Marie | Marie s<ain>t geniés | 1739-04-05 | Patin |  |  | [C1739-42.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Saint-Geniès, Pierre | pierre St geniés | 1741-11-12 | Pate | brassier (Tagelöhner) | La Rengade | [C1741-186.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Saint-Hilaire, ? | S<ain>t hylaire | 1738-11-19 | unterschreibt mit |  |  | [C1738b-29.7](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Saint-Jean, Michel | michel st jean | 1737-03-05 | Zeuge/Zeugin |  | Queyriès | [C1737a-39.7](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | de Saint-Jean, Raymond | Raymond de st jean | 1738-08-02 | Zeuge/Zeugin |  |  | [C1738-139.8](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| de Saint-Paul, Jeanne | jeanne de st paul | 1741-08-12 | Mutter der Braut |  | Caussade | [C1741-116.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| de Saint-Paul, Jeanne | jeanne de st paul | 1741-08-12 | Mutter der Braut |  | Caussade | [C1741-116.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Saint-Vincent, ? | S<ain>t vinsant | 1738-11-19 | unterschreibt mit |  |  | [C1738b-29.9](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | de Saint-Vincent de la Bastide d'Antejac, Mathurin | noble Mathurin de st vincent de la bastide d'antegeat | 1739-10-18 | Pate | lieutenant au régiment du Dauphin (Leutnant im Regiment des Dauphins) |  | [C1739-160.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Saiset, Guillaume | guillaume saiset dit courbau | 1730-12-10 | verstorben |  | Le Colombier | [LC1730-18.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
-| Salabert, Marguerite | margueritte salabert | 1741-04-03 | Mutter |  | Caussade | [C1741-57.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Salabert, Marguerite | margueritte salabert | 1741-04-03 | Mutter |  | Caussade | [C1741-57.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Salèles, ? | mr sallelés [?] | 1788-01-26 | erwähnt |  |  | [MS1787-8.6](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Saleles, François | françois saleles | 1737-08-27 | Zeuge/Zeugin |  |  | [C1737b-3.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Salèles, François | françois saleles | 1738-05-26 | Pate | marchand tanneur (Gerber und Händler) |  | [C1738-83.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10617,14 +11417,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Saleles, Louis | Louis saleles | 1737-11-06 | Pate | étudiant (Student) |  | [C1737b-40.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Salèles, Louis-François | Loüis françois saleles | 1738-09-07 | Pate | étudiant (Student) |  | [C1738-157.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Salèles, Marie | Marie salelles | 1740-11-04 | Kind |  | Caussade | [C1740-154.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Salèles, Renée | Renée salelles | 1741-01-17 | Kind |  | Caussade | [C1741-6.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Salèles, Renée | Renée salelles | 1741-01-17 | Kind |  | Caussade | [C1741-6.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Saleles, Suzanne | susanne saleles | 1737-11-06 | Kind |  | Caussade | [C1737b-40.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Salèles, Suzanne | Suzanne Saleles | 1739-01-03 | Kind |  | Caussade | [C1739-1.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Sales, Marguerite | marguerite sales | 1737-07-17 | Mutter der Braut |  | Caussade | [C1737-8.6](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Sales, Marguerite | margueritte sales | 1739-06-24 | Patin |  |  | [C1739-86.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Salès, Marguerite | Margueritte Sales | 1740-01-29 | verstorben |  | Caussade | [C1740-13.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Salesse, Antoine | Antoine salesse | 1741-05-17 | verstorben | tisserand (Weber) | Caussade | [C1741-78.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Salesse, Madeleine | magdelaine salesse | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-83.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Salesse, Antoine | Antoine salesse | 1741-05-17 | verstorben | tisserand (Weber) | Caussade | [C1741-78.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Salesse, Madeleine | magdelaine salesse | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-83.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Salles, Jean | jean sales | 1740-11-17 | Ehemann | brassier (Tagelöhner) | Caussade | [C1740-164.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Salvi, Jean-Pierre | jean pierre salvi | 1739-07-27 | Kind |  | Caussade | [C1739-111.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Sanson, Jeanne | jeanne sanson | 1739-10-18 | Patin |  |  | [C1739-158.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -10658,7 +11458,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Seinchet, Jean | jean seinchet | 1739-05-12 | Vater der Braut | forgeron (Schmied) | Cazals | [C1739-62.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Seinchet, Jean | jean seinchet | 1739-05-12 | Zeuge/Zeugin |  |  | [C1739-62.7](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Seinchet, Jean | jean seinchet | 1740-07-13 | Pate |  |  | [C1740-109.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Sélabissat, Anne | Anne selabissat | 1741-04-23 | Patin |  |  | [C1741-66.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sélabissat, Anne | Anne selabissat | 1741-04-23 | Patin |  |  | [C1741-66.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Selet, ? | sieur selet curé de ste catherine | 1730-02-21 | erwähnt | curé (Pfarrer) | Sainte-Catherine | [R1730-13.7](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Senil, Madeleine | magdelaine senil | 1730-02-05 | Mutter |  | Réalville | [R1730-6.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Sentou, Barthélemie | demoiselle barthelemie saintou | 1730-04-01 | Patin |  |  | [R1730-18.5](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -10673,14 +11473,16 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Sevières, Jacques | jacques sevieres | 1737-10-07 | Zeuge/Zeugin |  |  | [C1737b-23.2](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Seysset, Jean | jean seysset | 1739-01-23 | Pate |  |  | [C1739-12.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Sicard, ? | mr siccard curé | 1737-03-05 | erwähnt | curé (Pfarrer) | Sceaux | [C1737a-36.11](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Sicard, ? | sicard | 1742-01-31 | Geistlicher | curé (Pfarrer) | Saux | [C1742-10.7](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Sicard, André | André sicard | 1737-09-11 | Zeuge/Zeugin |  |  | [C1737b-10.10](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Sicard, Antoine | antoine sicard | 1733-07-12 | Pate |  |  | [MS1732-9.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
+| Sicard, Bertrand | bertrand Sicard | 1742-01-08 | Kind |  | Caussade | [C1742-3.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Sicard, Guillaumette | guillaumette sicard | 1740-03-25 | verstorben |  | Caussade | [C1740-44.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Sicard, Louis | Loüis sicard | 1741-04-19 | Vater des Bräutigams | marchand (Kaufmann) | Sainte-Victoire | [C1741-63.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Sicard, Louis | Loüis sicard | 1741-04-20 | Kind |  | Caussade | [C1741-65.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Sicard, Louis | Loüis sicard | 1741-04-20 | Pate | marchand (Kaufmann) |  | [C1741-65.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sicard, Louis | Loüis sicard | 1741-04-19 | Vater des Bräutigams | marchand (Kaufmann) | Sainte-Victoire | [C1741-63.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sicard, Louis | Loüis sicard | 1741-04-20 | Kind |  | Caussade | [C1741-65.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sicard, Louis | Loüis sicard | 1741-04-20 | Pate | marchand (Kaufmann) |  | [C1741-65.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | de Sicard, Louise | Louise de sicard | 1738-06-03 | Mutter des Bräutigams |  | Monteils | [C1738-88.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Sicard, Louise | Louise sicard | 1741-07-16 | Patin |  |  | [C1741-101.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sicard, Louise | Louise sicard | 1741-07-16 | Patin |  |  | [C1741-101.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sicard, Marguerite | Margueritte sicard | 1738-10-19 | Kind |  | Caussade | [C1738b-16.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Sicard, Marguerite | Marguerite sicard | 1755-06-13 | Mutter |  | Bourrut (Saint-Sernin) | [MS1755-6.3](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Sicard, Marie | Marie Sicard | 1740-07-06 | Kind |  | Caussade | [C1740-105.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -10692,7 +11494,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Sicard, Marthe | Marthe sicard | 1740-03-21 | Patin |  |  | [C1740-38.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Sicard, Pierre | pierre sicard | 1789-07-30 | Pate |  |  | [MS1787-33.4](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Sicue, Jean | jean sicue dit lambert | 1738-02-02 | Pate | charpentier (Zimmermann) | Caussade | [MS1737-21.4](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Sirech, André | André sirech | 1741-06-19 | Kind |  | Caussade | [C1741-94.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sirech, André | André sirech | 1741-06-19 | Kind |  | Caussade | [C1741-94.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sirech, Jean | jean sirech cordonier | 1737-03-21 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1737a-45.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Sirech, Jean | jean sirech | 1738-01-04 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1738-4.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Sirech, Jean | jean sirech | 1738-02-18 | Vater des Bräutigams | maçon (Maurer) | Caussade | [C1738-33.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10702,19 +11504,22 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Sirech, Jean | Jean siriech | 1740-06-07 | Kind |  | Caussade | [C1740-90.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Sirech, Jean | jean siriech | 1740-06-07 | Vertreter des Paten | garçon cordonnier (Schuhmachergeselle) |  | [C1740-90.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Sirech, Jeanne | jeanne siriech | 1740-01-12 | Patin |  |  | [C1740-9.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Siriech, Jean | Jean siriech | 1741-10-13 | verstorben | maçon (Maurer) | Caussade | [C1741-166.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sissou, Madeleine | fëue Magdelaine sissou | 1755-06-18 | Mutter der Braut |  |  | [MS1755-7.6](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | de Sol, ? | mr de Sol curé | 1737-11-28 | erwähnt | curé (Pfarrer) | Savadel | [C1737b-51.11](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | de Sol, ? | mr Sol curé | 1738-01-14 | erwähnt | curé (Pfarrer) | Lavaurette | [C1738-9.11](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Sol, Antoinette | toinette sol | 1741-08-10 | Kind |  | Bouys (Caussade) | [C1741-114.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Sol, Antoinette | toinette sol | 1741-08-10 | Patin |  |  | [C1741-114.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sol, Anne | d'Anne Sol | 1741-12-02 | Mutter des Bräutigams |  | Cayriech | [C1741-194.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sol, Antoinette | toinette sol | 1741-08-10 | Kind |  | Bouys (Caussade) | [C1741-114.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Sol, Antoinette | toinette sol | 1741-08-10 | Patin |  |  | [C1741-114.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sol, Bernard | bernard sol | 1737-11-03 | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1737b-37.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Sol, Bernard | bernard sol | 1741-08-10 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1741-114.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sol, Bernard | bernard sol | 1741-08-10 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1741-114.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sol, Elisabeth | Elizabeth sol | 1737-10-27 | Kind |  | Bouys (Caussade) | [C1737b-32.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Sol, Françoise | françoise sol | 1739-07-21 | Patin |  |  | [C1739-106.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Sol, Hugues | Hugues sol | 1730-08-13 | Pate |  |  | [R1730-38.4](../kirchenbuecher/realville/1730/lesefassung.md) |
+| Sol, Jacques | Jacques Sol | 1741-12-14 | Kind |  | Caussade | [C1741-198.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sol, Jean | jean sol | 1738-06-22 | Pate | laboureur (Bauer mit eigenem Gespann) |  | [C1738-108.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Sol, Jean | Jean Sol | 1740-08-30 | Kind |  | Catalos (Caussade) | [C1740-122.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Sol, Jean | jean sol | 1741-01-01 | Vertreter des Paten |  |  | [C1741-1.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Sol, Jean | jean sol | 1741-01-01 | Vertreter des Paten |  |  | [C1741-1.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Sol, Jean-Bernard | jean bernard sol | 1739-05-17 | Kind |  | Bouys (Caussade) | [C1739-64.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Sol, Jeanne | jeanne sol | 1737-12-07 | Kind |  | Caussade | [C1737b-55.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Sol, Marie-Françoise | Marie françoise sol | 1739-07-21 | Kind |  | Caussade | [C1739-106.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -10731,31 +11536,30 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Souillé, Antoine | Antoine souillé | 1737-04-23 | Pate |  |  | [C1737a-54.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Souillé, Antoine | Antoine souillé | 1740-01-24 | Pate |  |  | [C1740-12.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Souillé, Bernard | bernard souillé | 1738-11-12 | Pate | laboureur (Bauer mit eigenem Gespann) | Saint-Vincent | [C1738b-26.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Souillé, Bernard | bernard souillé | 1741-05-08 | Vater | tisserand (Weber) | Caussade | [C1741-76.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Bernard | bernard souillé | 1741-05-08 | Vater | tisserand (Weber) | Caussade | [C1741-76.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Elisabeth | Elizabeth souillé | 1737-10-27 | Patin |  | Cayrac | [C1737b-32.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Souillé, Elisabeth | elizabeth souillé | 1738-08-02 | Braut |  | Bouys (Caussade) | [C1738-139.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Souillé, François | françois souillé | 1738-08-02 | Vater der Braut |  | Bouys (Caussade) | [C1738-139.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Souillé, François | françois souillé | 1739-03-08 | Pate |  |  | [C1739-29.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Souillé, Guillaume | guillaume souille | 1740-02-20 | Pate |  | Réalville | [C1740-24.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Souillé, Guillaumette | guillaumette souillé | 1739-07-22 | verstorben |  | Grieumard (Caussade) | [C1739-107.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Souillé, Hélène | heleine souillé de cournut | 1741-02-21 | Patin |  |  | [C1741-36.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Hélène | heleine souillé de cournut | 1741-02-21 | Patin |  |  | [C1741-36.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Jean | jean souillé | 1738-08-02 | Zeuge/Zeugin | menuisier (Tischler) | Caussade | [C1738-139.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Souillé, Jean | jean souillé | 1741-08-01 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1741-107.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Jean | jean souillé | 1741-08-01 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1741-107.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Jean | jean Souille | 1771-09-29 | Vater | premier échevin (erster Schöffe) | Réalville | [R1771-2.2](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
-| Souillé, Jeanne | jeanne souillé | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-87.6](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Jeanne | jeanne souillé | 1741-05-25 | Mutter der Braut |  | Caussade | [C1741-87.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Marguerite | margueritte souillé | 1739-11-29 | Patin |  |  | [C1739-182.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Souillé, Marguerite | Margueritte souillé | 1740-08-30 | Patin |  |  | [C1740-122.6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Souillé, Marie | marie souillé de gleye | 1740-10-25 | Patin |  |  | [C1740-145.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Souillé, Marie | Marie souillé | 1741-05-08 | Kind |  | Caussade | [C1741-76.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Marie | Marie souillé | 1741-05-08 | Kind |  | Caussade | [C1741-76.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Marie-Jeanne | Marie jeanne souillé | 1740-02-20 | Kind |  | Caussade | [C1740-24.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Souillé, Pierre | pierre souillé hôte | 1737-06-25 | Zeuge/Zeugin | hôte (Gastwirt) |  | [C1737a-81.10](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Souillé, Pierre | pierre souillé hote | 1737-06-25 | Zeuge/Zeugin | hôte (Gastwirt) |  | [C1737a-82.9](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Souillé, Pierre | pierre souillé | 1740-11-17 | Zeuge/Zeugin |  |  | [C1740-165.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Souillé, Pierre | pierre souillé | 1740-11-30 | Kind |  | Caussade | [C1740-170.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Souillé, Pierre | pierre souillé | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.9](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Souillé, Pierre | pierre souillé | 1741-02-14 | Zeuge/Zeugin |  |  | [C1741-23.9](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souillé, Suzanne | dlle Suzanne Souille | 1771-09-29 | verstorben |  | Réalville | [R1771-2.1](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) |
 | Souliac, Pierre | pierre souliac | 1730-02-26 | Pate |  |  | [R1730-15.4](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Souliagou, Guillaumette | guillaumette souliagou | 1738-02-02 | Patin |  |  | [C1738-17.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulié, Anne | anne Soulié | 1736-02-19 | Kind |  | Saint-Sernin | [MS1735-19.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Soulié, Antoine | Antoine soulié dit laboulbene | 1730-02-04 | verstorben |  | Réalville | [R1730-5.1](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Soulié, Antoine | Antoine Soulié | 1738-07-01 | Pate | sarger (Sergeweber) |  | [C1738-113.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10803,15 +11607,15 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Soulinhac, Jean | jean souliniac | 1738-04-15 | Vater des Bräutigams |  | Caussade | [C1738-62.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulinhac, Jean | jean souliniac | 1738-04-15 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1738-62.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulinhac, Jean | jean souliniac | 1739-02-24 | Zeuge/Zeugin |  |  | [C1739-21.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Soulinhac, Jean | jean soulinhac | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-152.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Soulinhac, Jean | jean soulinhac | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-152.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Soulinhac, Marguerite | Marguerite soulinhac | 1737-01-20 | Patin |  |  | [C1737a-10.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Soulinhac, Pierre | pierre soulinhac | 1738-02-15 | Ehemann | tisserand (Weber) | Caussade | [C1738-31.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulinhac, Pierre | pierre soulinhac | 1738-02-15 | Zeuge/Zeugin |  |  | [C1738-31.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulinhac, Pierre | pierre soulinhac | 1738-04-18 | Zeuge/Zeugin |  |  | [C1738-65.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Soulinhac, Pierre | pierre souliniac | 1738-12-12 | Zeuge/Zeugin |  |  | [C1738b-44.4](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Soulinhac, Pierre | pierre solinhac | 1740-07-28 | Kind |  | Caussade | [C1740-113.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Soulinhac, Pierre | pierre solinhac | 1741-08-06 | Vertreter des Paten |  |  | [C1741-111.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Soulinhac, Pierre | pierre soulinhac | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-152.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Soulinhac, Pierre | pierre solinhac | 1741-08-06 | Vertreter des Paten |  |  | [C1741-111.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Soulinhac, Pierre | pierre soulinhac | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-152.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Souliniac, Jeanne | jeanne souliniac | 1738-02-10 | Patin |  |  | [C1738-25.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Souloumiac, François | françois souloumiac | 1771-11-20 | Kind |  |  | [B1771-8.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | Souloumiac, Jacques | jacques souloumiac | 1797-12-12 | verstorben |  | Caussade | [C1797-3.1](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
@@ -10842,12 +11646,8 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Teulières, Géraud | geraud teulieres | 1740-10-26 | Pate |  |  | [C1740-147.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Teulières, Guillaume | guillaume teulieres Metayer | 1755-06-18 | Vater der Braut | métayer (Halbpächter) | Saint-Sernin | [MS1755-7.5](../kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | Teulières, Guillaumette | guilhaumete Teulieres | 1730-05-12 | Braut |  | Réalville | [R1730-28.2](../kirchenbuecher/realville/1730/lesefassung.md) |
-| Teulières, Hugues | hugues teulieres cordonier | 1737-02-04 | Pate | cordonnier (Schuhmacher) |  | [C1737a-22.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Teulières, Hugues | hugues teulieres | 1737-11-28 | Vater der Braut | charron (Wagner) | Caussade | [C1737b-51.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Teulières, Hugues | hugues teulieres | 1737-11-28 | Zeuge/Zeugin | charron (Wagner) |  | [C1737b-51.7](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Teulières, Hugues | hugues Teulieres | 1738-02-16 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1738-29.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Teulières, Hugues | hugues Teulieres | 1738-02-16 | Zeuge/Zeugin | cordonnier (Schuhmacher) |  | [C1738-30.6](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Teulières, Hugues | d'hugues teulieres | 1740-06-05 | Zeuge/Zeugin | garçon cordonnier (Schuhmachergeselle) |  | [C1740-89.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Teulières, Hugues | hugues teulieres | 1740-10-23 | Pate |  |  | [C1740-144.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Teulières, Jean | jean teullieres | 1737-09-11 | Kind |  | Saint-Sernin | [MS1737-14.1](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Teulières, Jean | jean teuillieres tuillier | 1737-09-11 | Zeuge/Zeugin | tuilier (Ziegler) | Saint-Sernin | [MS1737-14.7](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
@@ -10864,7 +11664,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Teulières, Jeanne | jeanne teulieres | 1788-04-27 | Patin |  |  | [MS1787-12.6](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Teulières, Jeanne | jeanne teulieres | 1788-10-19 | Patin |  | Saint-Sernin | [MS1787-23.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Teulières, Jeanne | jeanne teulieres | 1788-12-15 | Patin |  |  | [MS1787-27.5](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
-| Teulières, Jean-Pierre | Jean pierre teulieres | 1741-04-26 | Kind |  | Caussade | [C1741-67.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Teulières, Jean-Pierre | Jean pierre teulieres | 1741-04-26 | Kind |  | Caussade | [C1741-67.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Teulières, Laurens | Laurent Teulières | 1760-02-03 | Zeuge/Zeugin |  | Caussade | [S1760-1.6](../sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | Teulières, Marguerite | Margueritte teulieres | 1733-08-03 | Mutter |  | Grezel (Réalville) | [MS1732-10.3](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
 | Teulières, Marguerite | Marguot teulieres | 1735-01-06 | Patin |  |  | [MS1735-1.6](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
@@ -10896,6 +11696,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Tierdebars, Jean | Jean tierdebars | 1740-10-30 | Kind |  | Caussade | [C1740-149.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Tierdebart, Antoine | Antoine tierdebar | 1739-12-08 | Kind |  | Caussade | [C1739-187.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Tierdebart, Catherine | Catherine tierdebart | 1738-05-26 | Kind |  | Caussade | [C1738-83.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Tierdebart, Jean-Pierre | Jean pierre tierdebart | 1741-11-21 | Kind |  | Caussade | [C1741-188.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Timbal, Anne | Anne tymbal | 1737-08-03 | verstorben |  | Bouys (Caussade) | [C1737-17.1](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Timbal, Jean | jean timbal | 1729-12-27 | Pate |  | Réalville | [R1729b-17.4](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Timbal, Marie | marie tymbal | 1730-02-08 | Mutter |  | Réalville | [R1730-8.3](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -10907,7 +11708,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Tournon, Etienne | d'Etienne Tournon | 1738-04-20 | Vater | marchand (Kaufmann) | Caussade | [C1738-66.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Tournon, Marie | marie Tournon | 1738-04-20 | Patin |  |  | [C1738-66.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Touscri, Marguerite | margueritte touscri | 1739-05-10 | Mutter |  | Julia (Caussade) | [C1739-60.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Tousseri, Pierre | pierre tousseri | 1741-09-13 | Pate |  |  | [C1741-144.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Tousseri, Pierre | pierre tousseri | 1741-09-13 | Pate |  |  | [C1741-144.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Touzéry, Catherine | Catherine touseri | 1736-09-23 | Patin |  | Lamolayrette | [MS1735-25.5](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Touzéry, François | françois [touzéry] | 1731-05-21 | Vater | métayer (Halbpächter) | Saint-Sernin | [MS1731-7.2](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Touzéry, Jeanne | Jeanne touzéry | 1731-05-21 | Patin |  |  | [MS1731-7.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
@@ -10920,11 +11721,12 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Treilles, Marguerite | Marguot tréilles | 1735-05-28 | verstorben |  | Saint-Sernin | [MS1735-10.1](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md) |
 | Treilles, Marie | feue marie treilles | 1737-07-17 | Mutter |  | Saint-Sernin | [MS1737-9.3](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
 | Treilles, Pierre | pierre treilles | 1788-05-03 | Vater |  | Gouzes (Saint-Sernin) | [MS1787-13.2](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
+| Treillou, Antoine | d'Antoine treillou | 1741-10-25 | Ehemann | travailleur (Arbeiter) | Boyse (Caussade) | [C1741-173.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Treillou, Jean | jean treillou | 1738-10-02 | Vater des Bräutigams |  | Cayriech | [C1738b-7.2](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Treillou, Jean | jean treillou | 1739-08-24 | Zeuge/Zeugin |  |  | [C1739-138.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Treillou, Jean | jean treillou | 1740-07-04 | Zeuge/Zeugin |  |  | [C1740-103.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Treillou, Jeanne | jeanne treillou | 1737-01-17 | Patin |  |  | [C1737a-9.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Treillou, Jean-Pierre | Jean pierre treillou | 1741-06-14 | Kind |  | Caussade | [C1741-91.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Treillou, Jean-Pierre | Jean pierre treillou | 1741-06-14 | Kind |  | Caussade | [C1741-91.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Treillou, Marie | Marie treillou | 1737-01-17 | Mutter |  | Boyse (Caussade) | [C1737a-9.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Tressens, ? | Tressens ptre et vre | 1730-01-01 | Geistlicher | prêtre et vicaire (Priester und Vikar) | Le Colombier | [LC1730-0.1](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | de Turenne, Jean-Antoine | noble jean Antoine de Turene Lapere marquis de sales | 1738-03-19 | Pate | marquis de Sales (Marquis de Sales) |  | [C1738-52.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -10952,21 +11754,25 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Valette, Marie | marie valete | 1731-04-15 | Patin |  |  | [R1731-28.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Valette, Marie | marie valette | 1737-10-20 | Mutter |  | Caussade | [C1737b-27.3](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | La Valette Parisot, ? | mr La valette parisot doyen et curé | 1738-02-11 | erwähnt | doyen et curé (Dekan und Pfarrer) | Montpezat | [C1738-27.11](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| de La Valette de Parisot, ? | de La valette de parisot | 1741-06-06 | Geistlicher | doyen et curé de Montpezat (Dekan und Pfarrer von Montpezat) | Montpezat | [C1741-89.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| de La Valette de Parisot, ? | de La valette de parisot | 1741-06-06 | Geistlicher | doyen et curé de Montpezat (Dekan und Pfarrer von Montpezat) | Montpezat | [C1741-89.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vaurié, Isabeau | izabau vaurié | 1730-04-27 | Vertreterin der Patin |  |  | [R1730-22.6](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Vayrès, Jean | Jean Veyrés | 1731-07-08 | Kind |  | Saint-Sernin | [MS1731-12.1](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Vayrès, Pierre | pierre [Veyrés] | 1731-07-08 | Vater | métayer (Halbpächter) | Saint-Sernin | [MS1731-12.2](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | Vayriou, Jean | jean vayriou | 1739-08-26 | Pate |  |  | [C1739-139.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Vayrou, Jeanne | jeanne vayrou | 1741-10-29 | Patin |  | Marniac | [C1741-177.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vaysse, Guillaumette | guillaumette vaysse | 1739-04-14 | Mutter der Braut |  | Auty | [C1739-50.6](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vaysset, Antoine | d'Antoine vaysset | 1740-04-18 | Zeuge/Zeugin |  |  | [C1740-60.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vaysset, Antoinette | toinette vaysset | 1738-09-15 | verstorben |  | Caussade | [C1738b-4.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Vaysset, Antoinette | toinette vaysset | 1739-12-25 | Mutter |  | Caussade | [C1739-194.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vaysset, Jean | Jean vaysset | 1740-04-18 | verstorben | tisserand (Weber) | Caussade | [C1740-60.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Vaysset, Jean | jean vaysset | 1742-02-06 | Zeuge/Zeugin |  |  | [C1742-14.9](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Vaysset, Jean | jean vaysset | 1742-02-06 | Zeuge/Zeugin |  |  | [C1742-14.10](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Vaysset, Marie | Marie vaysset | 1740-01-07 | verstorben |  | Caussade | [C1740-4.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vayssière, Antoine | Antoine vayssieres | 1738-01-29 | Vater des Bräutigams |  | Saint-Maffre | [C1738-15.2](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vayssière, Henri | henry veyssiere | 1738-08-02 | Zeuge/Zeugin |  | Saint-Hugues? | [C1738-139.10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Vayssière, Jeanne | Jeanne vayssiere | 1741-10-29 | Kind |  | Caussade | [C1741-177.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vayssière, Marguerite | Margueritte vayssiere | 1739-08-26 | Kind |  | Caussade | [C1739-139.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Vayssières, Salvi | salvi vayssieres | 1741-02-12 | Pate | tonnelier (Küfer) |  | [C1741-21.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vayssières, Salvi | salvi vayssieres | 1741-02-12 | Pate | tonnelier (Küfer) |  | [C1741-21.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vénérailles, Jeanne | jeanne venerailles | 1738-11-11 | Mutter des Bräutigams |  | Saint-Pierre | [C1738b-25.3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Ver…, Anne | Anne ver[...] | 1737-01-06 | Mutter |  | Caussade | [C1737a-4.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Verbière, ? | [Kind] verbiere | 1787-09-30 | Kind |  | Saint-Sernin | [MS1787-1.1](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
@@ -10979,29 +11785,27 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Verdier, ? | mr verdiere curé | 1789-09-17 | erwähnt | curé (Pfarrer) | Mirabel | [MS1787-34.10](../kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) |
 | Vergnes, Marie | demoiselle marie vergnes | 1730-05-06 | Mutter |  | Réalville | [R1730-25.3](../kirchenbuecher/realville/1730/lesefassung.md) |
 | Vergnes, Raymond | Raymond vergnhes | 1740-07-10 | Pate |  | Sainte-Victoire | [C1740-106.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Vérines, ? | verines | 1741-04-19 | Geistlicher | vicaire de Sainte-Victoire (Vikar von Sainte-Victoire) | Sainte-Victoire | [C1741-63.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vérines, ? | verines | 1741-04-19 | Geistlicher | vicaire de Sainte-Victoire (Vikar von Sainte-Victoire) | Sainte-Victoire | [C1741-63.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Verlhac, Jeanne | jeanne verlhac | 1738-01-05 | Patin |  |  | [C1738-5.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Verliac, Jacques | jacques verliach brassier | 1737-02-11 | Vater | brassier (Tagelöhner) | Julia (Caussade) | [C1737a-29.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Verliac, Géraud | geraud verliac | 1742-02-24 | Kind |  | Julia (Caussade) | [C1742-20.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Verliac, Pierre | pierre verliach | 1737-02-11 | verstorben |  | Julia (Caussade) | [C1737a-29.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Verliach, Antoinette | toinette verliach | 1739-10-20 | Mutter |  | Bouys (Caussade) | [C1739-162.3](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Verlihac, Jacques | jacques verlihac | 1739-11-29 | Vater | travailleur (Arbeiter) | Julia (Caussade) | [C1739-182.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Verlihac, Pierre | pierre verlihac | 1739-11-29 | Kind |  | Julia (Caussade) | [C1739-182.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Verlihac, Pierre | pierre verlihac | 1739-11-29 | Pate |  |  | [C1739-182.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vernhes, Antoine | antoine vernhes | 1729-09-11 | Kind |  | Bregaire (Réalville) | [R1729b-1.1](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Vernhes, Barthélemy | barthelemy [vernhes] | 1729-09-11 | Vater |  | Bregaire (Réalville) | [R1729b-1.2](../kirchenbuecher/realville/1729-09_1729-12/lesefassung.md) |
 | Veyrès, Antoine | Antoine veyrés | 1740-09-18 | Kind |  | Caussade | [C1740-128.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Veyrès, Elisabeth | Elizabeth veyrés | 1737-04-10 | verstorben |  | Caussade | [C1737a-52.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Veyrès, François | françois veyres | 1741-09-21 | Zeuge/Zeugin |  |  | [C1741-149.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Veyrès, François | françois veyres | 1741-09-21 | Zeuge/Zeugin |  |  | [C1741-149.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Veyrès, Jean | jean veyrés cordonier | 1737-03-17 | Pate | cordonnier (Schuhmacher) |  | [C1737a-44.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Veyrès, Jean | jean veyrés cordonier | 1737-04-10 | Vater | cordonnier (Schuhmacher) | Caussade | [C1737a-52.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Veyrès, Jean | jean veyrés | 1738-02-03 | Kind |  | Caussade | [C1738-18.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Veyrès, Jean | jean veyrés | 1738-02-17 | Zeuge/Zeugin |  |  | [C1738-32.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Veyrès, Jean | jean veyrés | 1740-01-08 | Vater des Bräutigams | travailleur (Arbeiter) | Laval (Castanède) | [C1740-5.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Veyrès, Jean | jean veyrés | 1740-12-18 | Pate | boulanger (Bäcker) |  | [C1740-176.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Veyrès, Jean | jean veyrés | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-133.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Veyrès, Jean | jean veyrés | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-134.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Veyrès, Jean | jean veyrés | 1741-09-21 | Ehemann | cordonnier (Schuhmacher) | Caussade | [C1741-149.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Veyrès, Jean | jean veyrés | 1741-09-21 | Zeuge/Zeugin |  |  | [C1741-149.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Veyrès, Jean | jean veyrés | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-133.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Veyrès, Jean | jean veyrés | 1741-09-03 | Zeuge/Zeugin |  |  | [C1741-134.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Veyrès, Jean | jean veyrés | 1741-09-21 | Ehemann | cordonnier (Schuhmacher) | Caussade | [C1741-149.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Veyrès, Jean | jean veyrés | 1741-09-21 | Zeuge/Zeugin |  |  | [C1741-149.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Veyrès, Jeanne | jeanne veyrés | 1737-07-28 | Mutter des Bräutigams |  | Saint-Vincent | [C1737-11.4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Veyrès, Jean-Pierre | jean pierre veyrés | 1739-10-26 | Vater | laboureur (Bauer mit eigenem Gespann) | Laval (Castanède) | [C1739-167.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Veyrès, Marguerite | Margueritte veyrés | 1739-08-17 | verstorben |  | Caussade | [C1739-133.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -11023,36 +11827,39 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Vialard, Jean | Jean vialard | 1738-11-20 | Kind |  | Caussade | [C1738b-30.1](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Vialard, Marguerite | Margueritte vialard | 1738-04-25 | verstorben |  | Caussade | [C1738-68.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vialars, Arnaud | arnaud uialars | 1730-11-07 | Zeuge/Zeugin |  |  | [U1730-7.6](../kirchenbuecher/unbekannte-pfarrei/1730-06_1730-12/lesefassung.md) |
-| Vialars, Claude | claude vialars | 1741-06-18 | Vater | cordonnier (Schuhmacher) | Caussade | [C1741-93.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Vialars, Jeanne | Jeanne vialars | 1741-06-18 | Kind |  | Caussade | [C1741-93.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vialars, Claude | claude vialars | 1741-06-18 | Vater | cordonnier (Schuhmacher) | Caussade | [C1741-93.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vialars, Jeanne | Jeanne vialars | 1741-06-18 | Kind |  | Caussade | [C1741-93.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vialars, Jeanne | jeanne vialars | 1741-09-26 | Patin |  |  | [C1741-154.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Viales, Pierre | Pierre viales Boucher | 1731-02-01 | Bräutigam | boucher (Metzger) | Réalville | [R1731-10.3](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Vidal, Anne | Anne vidal | 1738-01-28 | Mutter des Bräutigams |  | Caussade | [C1738-14.3](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vidal, Antoine | antoine vidal | 1737-01-30 | Zeuge/Zeugin |  |  | [C1737a-17.4](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Vidal, Antoine | d'Antoine vidal | 1740-01-22 | Zeuge/Zeugin |  |  | [C1740-11.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Vidal, Antoine | d'Antoine vidal | 1741-02-15 | Vater | brassier (Tagelöhner) | Raniés (Caussade) | [C1741-32.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Antoine | d'Antoine vidal | 1741-02-15 | Vater | brassier (Tagelöhner) | Raniés (Caussade) | [C1741-32.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Antoinette | toinette vidal | 1738-11-11 | Mutter der Braut |  | Caussade | [C1738b-25.6](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
+| Vidal, Antoinette | toinette vidal | 1741-10-19 | Mutter |  | La Rengade (Monteils) | [C1741-168.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Bernard | bernard vidal | 1739-10-27 | Vater der Braut | brassier (Tagelöhner) | Rieutord (Septfonds) | [C1739-168.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Vidal, Claude | claude vidal | 1741-02-15 | Kind |  | Raniés (Caussade) | [C1741-32.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Vidal, Claude | Claude vidal | 1741-02-20 | verstorben |  | Raniés (Caussade) | [C1741-35.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Claude | claude vidal | 1741-02-15 | Kind |  | Raniés (Caussade) | [C1741-32.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vidal, Claude | Claude vidal | 1741-02-20 | verstorben |  | Raniés (Caussade) | [C1741-35.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Jean | jean vidal | 1738-06-22 | Kind |  | Raniés (Caussade) | [C1738-107.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vidal, Jean | jean vidal | 1738-06-22 | Pate |  |  | [C1738-107.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Vidal, Jean | jean vidal | 1741-06-01 | Zeuge/Zeugin |  |  | [C1741-88.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Jean | jean vidal | 1741-06-01 | Zeuge/Zeugin |  |  | [C1741-88.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Jean Antoine | jean antoine vidal brassier | 1737-01-30 | Zeuge/Zeugin | brassier (Tagelöhner) |  | [C1737a-17.3](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Vidal, Jean-Baptiste | Jean baptiste vidal | 1741-04-18 | Vater des Bräutigams | docteur en médecine (Doktor der Medizin) | Montauban | [C1741-62.2](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Jean-Baptiste | Jean baptiste vidal | 1741-04-18 | Vater des Bräutigams | docteur en médecine (Doktor der Medizin) | Montauban | [C1741-62.2](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Jeanne | jeanne vidal | 1738-03-19 | Vertreterin der Patin |  |  | [C1738-52.7](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vidal, Jeanne | jeanne vidal | 1738-11-23 | Patin |  |  | [C1738b-32.5](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Vidal, Jeanne | Jeanne vidal | 1740-12-09 | verstorben |  | Caussade | [C1740-173.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Vidal, Jeanne | jeanne vidal | 1741-05-18 | Mutter |  | Caussade | [C1741-79.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Jeanne | jeanne vidal | 1741-05-18 | Mutter |  | Caussade | [C1741-79.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidal, Marguerite | feue margueritte vidal | 1738-02-18 | Mutter der Braut |  | Saint-Sernin | [MS1737-23.6](../kirchenbuecher/saint-sernin-de-montevols/1737-01_1738-02/lesefassung.md) |
-| Vidal, Marguerite | margueritte vidal | 1741-05-25 | Braut |  | Caussade | [C1741-85.4](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Vidal, Pierre | pierre vidal | 1741-05-25 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1741-85.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Vidal, Pierre | pierre vidal | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-85.7](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidal, Marguerite | margueritte vidal | 1741-05-25 | Braut |  | Caussade | [C1741-85.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vidal, Pierre | pierre vidal | 1741-05-25 | Vater der Braut | brassier (Tagelöhner) | Caussade | [C1741-85.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vidal, Pierre | pierre vidal | 1741-05-25 | Zeuge/Zeugin |  |  | [C1741-85.7](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidalet, Jean | Jean vidalet | 1738-09-05 | verstorben |  | Benech (Caussade) | [C1738-154.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vidalet, Jeanne | Jeanne vidalet | 1738-08-29 | verstorben |  | Benech (Caussade) | [C1738-150.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Vidau, Delphine | delphine vidau | 1741-02-22 | Patin |  |  | [C1741-38.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidau, Delphine | delphine vidau | 1741-02-22 | Patin |  |  | [C1741-38.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidau, Jean | jean vidau charpantier | 1737-01-17 | Vater | charpentier (Zimmermann) | Boyse (Caussade) | [C1737a-9.2](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
-| Vidau, Jean | Jean vidau | 1741-02-22 | Kind |  | Boyse (Caussade) | [C1741-38.1](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
-| Vidau, Jean | jean vidau | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-153.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vidau, Jean | Jean vidau | 1741-02-22 | Kind |  | Boyse (Caussade) | [C1741-38.1](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vidau, Jean | jean vidau | 1741-09-24 | Zeuge/Zeugin |  |  | [C1741-153.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Vidau, Jean | jean vidau | 1741-10-25 | Zeuge/Zeugin |  |  | [C1741-173.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vidau, Pierre | pierre vidau | 1737-01-17 | Kind |  | Boyse (Caussade) | [C1737a-9.1](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | de Vielcastel, Marthe | Marthe de vielcastel | 1740-06-15 | verstorben |  | Caussade | [C1740-93.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vierge, Raymond | Raymond vierge | 1730-07-07 | verstorben |  | Réalville | [R1730-34.1](../kirchenbuecher/realville/1730/lesefassung.md) |
@@ -11064,10 +11871,10 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Vignardou, Raymonde | Raymonde vignardou | 1731-05-13 | Patin |  |  | [R1731-32.5](../kirchenbuecher/realville/1731-01_1731-06/lesefassung.md) |
 | Vignardou, Suzanne | Susanne vignardou | 1739-05-06 | verstorben |  | Caussade | [C1739-59.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vignes, Antoine | Antoine vignes | 1737-08-25 | Pate |  | Saint-Vincent | [C1737b-2.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Vignes, Jeanne | jeanne vignes | 1741-05-23 | Patin |  |  | [C1741-81.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vignes, Jeanne | jeanne vignes | 1741-05-23 | Patin |  |  | [C1741-81.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vignes, Marie | Marie vignes | 1740-02-14 | Patin |  | Saint-Vincent | [C1740-22.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vignes, Marie | Marie vignes | 1740-03-27 | Mutter |  | Caussade | [C1740-49.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Vignié, Bernard | bernard vignié | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.10](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vignié, Bernard | bernard vignié | 1741-02-09 | Zeuge/Zeugin |  |  | [C1741-18.10](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vigois, Marie-Anne | Marie-Anne Vigois | 1765-01-01 | erwähnt |  | Caussade | [S1908-7.1](../sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | Vigourdan, Elisabeth | Elizabeth vigourdan | 1737-12-19 | Patin |  |  | [C1737b-58.5](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Vigourdan, Jean | jean vigourdan | 1738-02-03 | Pate | cordonnier (Schuhmacher) |  | [C1738-18.4](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -11076,12 +11883,14 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Vigourdan, Louis-François | Loüis françois vigourdan | 1740-03-13 | Kind |  | Caussade | [C1740-36.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vigourdan, Pierre | pierre vigourdan | 1738-05-04 | Kind |  | Caussade | [C1738-77.1](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vigourdoux, Jean | jean vigourdou[x?] | 1737-01-04 | Vertreter des Paten |  |  | [C1737a-2.5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Vigouroux, ? | une fille | 1742-01-08 | verstorben |  | Fenouillet (Caussade) | [C1742-4.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Vigouroux, André | André vigourous | 1737-09-14 | verstorben |  | Caussade | [C1737b-15.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Vigouroux, Guillaume | guillaume vigourous | 1737-09-14 | Zeuge/Zeugin |  |  | [C1737b-15.4](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Vigouroux, Guillaume | guillaume vigouroux | 1737-11-06 | Kind |  | Caussade | [C1737b-39.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Vigouroux, Jean | jean vigouroux | 1740-05-24 | Zeuge/Zeugin |  |  | [C1740-82.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vigouroux, Jeanne | jeanne vigouroux | 1739-12-17 | Kind |  | Fenouillet (Caussade) | [C1739-192.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vigouroux, Pierre | pierre vigouroux | 1739-12-17 | Pate |  | Monteils | [C1739-192.4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Viguié, Françoise | françoise viguié | 1741-12-25 | Patin |  |  | [C1741-200.6](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Viguié, Jacques | jacques viguie | 1738-10-02 | Zeuge/Zeugin | sarger (Sergeweber) |  | [C1738b-7.8](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Viguié, Jean | iean [uiguie] | 1730-04-21 | Vater |  | Le Colombier | [LC1730-8.2](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | Viguié, Jean | iean viguie | 1730-04-21 | Zeuge/Zeugin |  |  | [LC1730-8.7](../kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
@@ -11092,20 +11901,23 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | Villeneuve, Marie-Jeanne | Marie jeanne villeneuve | 1740-08-15 | Kind |  | Caussade | [C1740-117.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Villeneuve, Pierre | pierre villeneuve | 1740-08-15 | Vater | sarger (Sergeweber) | Caussade | [C1740-117.2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Villeneuve, Victor | noble victor de villeneuve sr de la lande | 1734-08-14 | Pate |  |  | [MS1732-25.4](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md) |
-| Vinel, Pétronille | petronille vinel | 1741-03-15 | Patin |  |  | [C1741-51.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vinel, Pétronille | petronille vinel | 1741-03-15 | Patin |  |  | [C1741-51.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vinel, Pierre | pierre vinel | 1740-05-03 | Vater der Braut | travailleur (Arbeiter) | Caussade | [C1740-72.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Vinel, Pierre | pierre vinel | 1740-05-03 | Zeuge/Zeugin |  |  | [C1740-72.5](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Vinials, Catherine | catherine vinials | 1741-02-12 | Patin |  |  | [C1741-21.5](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| Vinials, Catherine | catherine vinials | 1741-02-12 | Patin |  |  | [C1741-21.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Vitrac, Antoine | d'antoine vitrac | 1738-05-25 | Zeuge/Zeugin |  |  | [C1738-81.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vitrac, Antoine | Antoine vitrat | 1738-06-21 | Zeuge/Zeugin |  |  | [C1738-104.5](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vitrac, Jean | jean vitrac | 1739-01-31 | Zeuge/Zeugin |  |  | [C1739-17.2](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Vitrac, Jean | jean vitrac | 1740-03-07 | Zeuge/Zeugin | charron (Wagner) |  | [C1740-34.3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| de Vivens, Suzanne | susanne de vivens | 1741-06-13 | Mutter des Bräutigams |  | Caussade | [C1741-90.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| de Vivens, Suzanne | susanne de vivens | 1741-06-13 | Mutter des Bräutigams |  | Caussade | [C1741-90.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Viviolle, ? | mr viviolle curé | 1738-08-02 | erwähnt | curé (Pfarrer) | Cayriech | [C1738-139.11](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Vizaret, Pierre | pierre vizaret | 1730-03-11 | verstorben |  | Réalville | [R1730-17.1](../kirchenbuecher/realville/1730/lesefassung.md) |
+| Volpiequante, Antoine | d'Antoine volpiequante | 1742-02-01 | Vater des Bräutigams | travailleur (Arbeiter) | Septfonds | [C1742-12.2](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| Volpiequante, Gabriel | gabriel volpiequante | 1742-02-01 | Bräutigam | travailleur (Arbeiter) | Septfonds | [C1742-12.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | Ynard, ? | mr ynard | 1740-03-01 | erwähnt | vicaire (Vikar) | Saint-Cirguet | [C1740-31.8](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Zafanel, Paule | paule zafanel | 1740-11-17 | verstorben |  | Caussade | [C1740-164.1](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | ?, ? | [Name verloren] | 1737-12-28 | verstorben |  | Caussade | [C1737b-62.1](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| ?, ? | un petit garçon | 1742-02-25 | verstorben |  | Paris | [C1742-22.1](../kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
 | ?, Antoine | antoine [Lücke] | 1731-01-23 | Zeuge/Zeugin |  |  | [MS1731-2.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | ?, Bernarde | bernarde | 1739-11-15 | Patin |  |  | [C1739-175.5](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | ?, Dominique | dominique | 1771-11-23 | verstorben |  | Laguépie | [B1771-10.1](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
@@ -11120,4 +11932,4 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | ?, Marie | Marie [Lücke] | 1732-06-22 | Patin |  |  | [MS1731-17.5](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
 | ?, Marie | marie | 1739-01-31 | verstorben |  | Caussade | [C1739-17.1](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | ?, Marie | marie [...] | 1771-12-08 | Mutter |  |  | [B1771-12.3](../kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
-| ?, Marie-Ester | marie ester de caussade | 1741-07-14 | Mutter |  | Caussade | [C1741-100.3](../kirchenbuecher/caussade/1741-01_1741-09/lesefassung.md) |
+| ?, Marie-Ester | marie ester de caussade | 1741-07-14 | Mutter |  | Caussade | [C1741-100.3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |

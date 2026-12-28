@@ -1519,7 +1519,7 @@ signer.   Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-49.1 | Jean roques | Kind | Caussade |  |
+| C1739-49.1 | Jean roques | Kind | Caussade | Jean Roques (Kind) |
 | C1739-49.2 | Jean roques | Vater | cordonnier (Schuhmacher); Caussade | Jean Roques, Schuhmacher |
 | C1739-49.3 | jeanne granes | Mutter | Caussade | Jeanne Granes, verh. Roques |
 | C1739-49.4 | Jean roques | Pate | brassier (Tagelöhner); Montalzat; kann nicht unterschreiben |  |
@@ -2340,8 +2340,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-77.1 | Jean grieumard | verstorben | Caussade; 3.333 Jahre alt |  |
-| C1739-77.2 | Jean grieumard | Vater | menuisier (Tischler); Caussade |  |
-| C1739-77.3 | jeanne delpech | Mutter | Caussade |  |
+| C1739-77.2 | Jean grieumard | Vater | menuisier (Tischler); Caussade | Jean Grieumard, Tischler |
+| C1739-77.3 | jeanne delpech | Mutter | Caussade | Jeanne Delpech, verh. Grieumard |
 | C1739-77.4 | jacques delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jacques Delteil |
 | C1739-77.5 | d'Antoine miramon | Zeuge/Zeugin | kann nicht unterschreiben | Antoine Miramon, Begräbniszeuge |
 
@@ -2575,9 +2575,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-84.1 | Catherine denayrou | Kind | Caussade |  |
-| C1739-84.2 | jacques denayrou | Vater | sarger (Sergeweber); Caussade |  |
-| C1739-84.3 | Marie miquel | Mutter | Caussade |  |
+| C1739-84.1 | Catherine denayrou | Kind | Caussade | Catherine Denayrou (Kind) |
+| C1739-84.2 | jacques denayrou | Vater | sarger (Sergeweber); Caussade | Jacques Denayrou, Sergeweber |
+| C1739-84.3 | Marie miquel | Mutter | Caussade | Marie Miquel, verh. Denayrou |
 | C1739-84.4 | jean miquel | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben |  |
 | C1739-84.5 | catherine cassan | Patin | kann nicht unterschreiben |  |
 
@@ -3010,7 +3010,7 @@ Lacroix vic.
 |---|---|---|---|---|
 | C1739-99.1 | Catherine granes | Kind | Caussade |  |
 | C1739-99.2 | pierre granes | Vater | tanneur (Gerber); Caussade | Pierre Granes, Gerber |
-| C1739-99.3 | catherine Miquel | Mutter | Caussade |  |
+| C1739-99.3 | catherine Miquel | Mutter | Caussade | Catherine Miquel, verh. Granes |
 | C1739-99.4 | pierre miquel | Pate | sarger (Sergeweber); kann nicht unterschreiben | Pierre Miquel, Sergeweber |
 | C1739-99.5 | catherine conté | Patin | kann nicht unterschreiben | Catherine Conté, verh. Miquel |
 
@@ -3126,10 +3126,10 @@ Lacroix vic.   J = moliniè   Souliagou   J delpech   J. Grieumard   Feyt Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-102.1 | André richard | Bräutigam | brassier (Tagelöhner); Raniés (Caussade); legt vor der Trauung das Glaubensbekenntnis ab |  |
+| C1739-102.1 | André richard | Bräutigam | brassier (Tagelöhner); Raniés (Caussade); legt vor der Trauung das Glaubensbekenntnis ab | André Richard, Tagelöhner |
 | C1739-102.2 | françois richard | Vater des Bräutigams | Raniés (Caussade) |  |
 | C1739-102.3 | Ester prevot | Mutter des Bräutigams | Raniés (Caussade) |  |
-| C1739-102.4 | margueritte delpech | Braut | Pech de Lale (Caussade); legt vor der Trauung das Glaubensbekenntnis ab |  |
+| C1739-102.4 | margueritte delpech | Braut | Pech de Lale (Caussade); legt vor der Trauung das Glaubensbekenntnis ab | Marguerite Delpech, verh. Richard |
 | C1739-102.5 | jacques delpech | Vater der Braut | Pech de Lale (Caussade) |  |
 | C1739-102.6 | Magdelaine delteil | Mutter der Braut | Pech de Lale (Caussade) |  |
 | C1739-102.7 | jean françois pecholier | Beamter | procureur du Roy (Prokurator des Königs); Maître; Caussade; verlangt den Eintrag des Schwurs; unterschreibt | Jean François Pecholier, Prokurator des Königs |
@@ -3210,9 +3210,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-104.1 | Etiene fites | Kind | Julia (Caussade) |  |
-| C1739-104.2 | guillaume fites | Vater | brassier (Tagelöhner); Julia (Caussade) |  |
-| C1739-104.3 | jeanne ponset | Mutter | Julia (Caussade) |  |
+| C1739-104.1 | Etiene fites | Kind | Julia (Caussade) | Etienne Fites (Kind) |
+| C1739-104.2 | guillaume fites | Vater | brassier (Tagelöhner); Julia (Caussade) | Guillaume Fites, Tagelöhner |
+| C1739-104.3 | jeanne ponset | Mutter | Julia (Caussade) | Jeanne Ponset, verh. Fites |
 | C1739-104.4 | Etiene Mourens | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1739-104.5 | marie ponset | Patin | kann nicht unterschreiben |  |
 
@@ -3237,8 +3237,8 @@ signer.   Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-105.1 | Antoine pau | Kind | Caussade |  |
-| C1739-105.2 | Antoine pau | Vater | brassier (Tagelöhner); Caussade |  |
-| C1739-105.3 | Margueritte desquines | Mutter | Caussade |  |
+| C1739-105.2 | Antoine pau | Vater | brassier (Tagelöhner); Caussade | Antoine Pau, Tagelöhner |
+| C1739-105.3 | Margueritte desquines | Mutter | Caussade | Marguerite Desquines, verh. Pau |
 | C1739-105.4 | Antoine carbonel | Pate | kann nicht unterschreiben |  |
 | C1739-105.5 | marie faux | Patin | kann nicht unterschreiben |  |
 
@@ -3321,7 +3321,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-108.1 | jean pierre paris | Kind | Caussade |  |
+| C1739-108.1 | jean pierre paris | Kind | Caussade | Jean-Pierre Paris (Kind) |
 | C1739-108.2 | Raymond paris | Vater | boulanger (Bäcker); Caussade | Raymond Paris, Bäcker |
 | C1739-108.3 | clere delpech | Mutter | Caussade | Claire Delpech, verh. Paris |
 | C1739-108.4 | pierre grieumard | Pate | menuisier (Tischler); unterschreibt | Pierre Grieumard, Tischler |
@@ -4934,9 +4934,9 @@ Lacroix vic.   Cros
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-162.1 | pierre bergines | Kind | Bouys (Caussade) |  |
+| C1739-162.1 | pierre bergines | Kind | Bouys (Caussade) | Pierre Bergines (Kind) |
 | C1739-162.2 | pierre bergines | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) | Pierre Bergines, Bauer mit eigenem Gespann |
-| C1739-162.3 | toinette verliach | Mutter | Bouys (Caussade) |  |
+| C1739-162.3 | toinette verliach | Mutter | Bouys (Caussade) | Antoinette Verliach, verh. Bergines |
 | C1739-162.4 | pierre cros | Pate | cordonnier (Schuhmacher); unterschreibt |  |
 | C1739-162.5 | marie carrat | Patin | kann nicht unterschreiben |  |
 | C1739-162.6 | mr jacot | erwähnt | Monsieur |  |
@@ -5393,16 +5393,16 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlauzun (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Lacroix, Vikar.
+> Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlausur (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Lacroix, Vikar.
 
 **Anmerkungen**
 
-- Lacoste-Monlauzun ist wohl der Nachfolger des Schulmeisters Jacques Moysset, der am 30. November 1737 gestorben war (C1737b-52). Dass seine Frau in der Kirche begraben wird, zeigt sein Ansehen.
+- Lacoste-Monlausur ist wohl der Nachfolger des Schulmeisters Jacques Moysset, der am 30. November 1737 gestorben war (C1737b-52). Dass seine Frau in der Kirche begraben wird, zeigt sein Ansehen.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-177.1 | Margueritte viguié | verstorben | Demoiselle; Caussade; 45 Jahre alt | Marguerite Viguier, verh. Lacoste-Monlauzun |
-| C1739-177.2 | pierre joseph Lacoste Monlausun | Ehemann | maître d'école (Schulmeister); Sieur; Caussade | Pierre-Joseph Lacoste-Monlauzun, Schulmeister |
+| C1739-177.1 | Margueritte viguié | verstorben | Demoiselle; Caussade; 45 Jahre alt | Marguerite Viguier, verh. Lacoste-Monlausur |
+| C1739-177.2 | pierre joseph Lacoste Monlausun | Ehemann | maître d'école (Schulmeister); Sieur; Caussade | Pierre-Joseph Lacoste-Monlausur, Schulmeister |
 | C1739-177.3 | jean delteil | Zeuge/Zeugin |  | Jean Delteil |
 | C1739-177.4 | jean pierre bosq | Zeuge/Zeugin |  | Jean-Pierre Bosq, Begräbniszeuge |
 
@@ -5559,8 +5559,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-182.1 | pierre verlihac | Kind | Julia (Caussade) |  |
-| C1739-182.2 | jacques verlihac | Vater | travailleur (Arbeiter); Julia (Caussade) |  |
-| C1739-182.3 | Margueritte noyé | Mutter | Julia (Caussade) |  |
+| C1739-182.2 | jacques verlihac | Vater | travailleur (Arbeiter); Julia (Caussade) | Jacques Verliac, Tagelöhner |
+| C1739-182.3 | Margueritte noyé | Mutter | Julia (Caussade) | Marguerite Noyé, verh. Verliac |
 | C1739-182.4 | pierre verlihac | Pate | kann nicht unterschreiben |  |
 | C1739-182.5 | margueritte souillé | Patin |  |  |
 | C1739-182.6 | margueritte gibert | Vertreterin der Patin | kann nicht unterschreiben |  |

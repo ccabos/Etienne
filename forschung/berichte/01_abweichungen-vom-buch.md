@@ -121,3 +121,13 @@ Auf den Seiten Netzwerk und Stammbaum stand, die Nachricht vom Tod des Bruders 1
 Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ ist im Buch entfallen. Er beruhte auf dem Bezugsfehler bei Moysset.
 
 Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md)
+
+## Offen: was aus Bericht 13 ins Buch gehört
+
+Noch **nicht** im Buch, weil die Zustimmung fehlt. Grundlage ist [Bericht 13](13_caussade-1741-1742.md).
+
+| Im Buch | Nach den neuen Seiten | Vorschlag |
+|---|---|---|
+| Der Schulmeister heißt „Lacoste-**Monlauzun**“ (Seiten „Caussade im 18. Jahrhundert“ und „Netzwerk“, deutsch und englisch) | So schreibt es der Vikar. Der Mann selbst unterschreibt „Lacostemonlauzeur“, 1908 steht „Lacoste-**Monlausur**“ | Schreibung berichtigen |
+| Über das Leben der Patin nach 1740 steht nichts | Ihr Sohn Jean war 1791 Abgeordneter in Paris | ein Satz auf der Seite „Caussade im 18. Jahrhundert“ |
+| Agnes Palmié als Patin von 1793 ist der einzige persönliche Kontakt der Berliner Palmié im Buch | Schon 1741 war sehr wahrscheinlich der Berliner Palmié Pate in Caussade | ein kurzer Absatz dort und eine Zeile auf der Seite „Netzwerk“ |

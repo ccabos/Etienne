@@ -906,7 +906,7 @@ Lacroix vic.   J Lafont
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-26.1 | Jean pichon | Kind | Caussade |  |
+| C1740-26.1 | Jean pichon | Kind | Caussade | Jean Pichon (Kind) |
 | C1740-26.2 | pierre pichon | Vater | tailleur d'habits (Schneider); Caussade | Pierre Pichon, Schneider |
 | C1740-26.3 | perrete delluc | Mutter | Caussade | Pierrette Delluc, verh. Pichon |
 | C1740-26.4 | jean Lafon | Pate | Réalville; unterschreibt |  |
@@ -1798,7 +1798,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-57.1 | Marie Anne Aillet | Kind | Caussade |  |
+| C1740-57.1 | Marie Anne Aillet | Kind | Caussade | Marie-Anne Aillet (Kind) |
 | C1740-57.2 | d'Antoine Aillet | Vater | charpentier (Zimmermann); Caussade | Antoine Ailet, Zimmermann |
 | C1740-57.3 | jeanne ginouilhac | Mutter | Caussade | Jeanne Ginouilhac, verh. Ailet |
 | C1740-57.4 | guillaume Aillet | Pate | kann nicht unterschreiben |  |
@@ -2753,7 +2753,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-89.1 | Antoine delpech | verstorben | hôte (Gastwirt); Caussade; Méric; 58 Jahre alt |  |
-| C1740-89.2 | d'hugues teulieres | Zeuge/Zeugin | garçon cordonnier (Schuhmachergeselle); kann nicht unterschreiben |  |
+| C1740-89.2 | d'hugues teulieres | Zeuge/Zeugin | garçon cordonnier (Schuhmachergeselle); kann nicht unterschreiben | Hugues Teulières, Schuhmacher |
 | C1740-89.3 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 
 
@@ -4282,26 +4282,27 @@ Lacroix vic.
 pierre joseph Roques fils de jean roques cordonier et de jeanne granes —
 mariés est né le quatorsieme octobre 1740 et a été baptisé le dixsept du meme —
 mois et an, parrain le sieur pierre joseph Lacoste monlausun, marraine
-demoiselle claire st geniés soussignés.   Lacroix vic.   Lacostemonlauzun
+demoiselle claire st geniés soussignés.   Lacroix vic.   Lacostemonlauzur
 claire saint genies
 ```
 
 **Übersetzung**
 
-> Pierre-Joseph Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, ist am 14. Oktober 1740 geboren und am 17. Oktober getauft worden. Pate: der Sieur Pierre-Joseph Lacoste-Monlauzun. Patin: die Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+> Pierre-Joseph Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, ist am 14. Oktober 1740 geboren und am 17. Oktober getauft worden. Pate: der Sieur Pierre-Joseph Lacoste-Monlausur. Patin: die Demoiselle Claire Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
 
 **Anmerkungen**
 
 - Die Patin ist Claire Saint-Geniès, die 1737 Etienne Cabos über die Taufe hielt (C1737-6): Name, Titel und Unterschrift stimmen überein.
 - Pate und Patin heiraten zwei Wochen später (am 3. November, Nr. 153). Der Vater ist Schuhmacher.
+- Der Vikar schreibt den Beinamen „monlausun“, der Mann selbst endet auf „-ur“. So steht er auch im Buch von 1908 („Lacoste-Monlausur“, S1908-33).
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-140.1 | pierre joseph Roques | Kind | Caussade |  |
 | C1740-140.2 | jean roques | Vater | cordonnier (Schuhmacher); Caussade | Jean Roques, Schuhmacher |
 | C1740-140.3 | jeanne granes | Mutter | Caussade | Jeanne Granes, verh. Roques |
-| C1740-140.4 | pierre joseph Lacoste monlausun | Pate | Sieur; unterschreibt | Pierre-Joseph Lacoste-Monlauzun, Schulmeister |
-| C1740-140.5 | claire st geniés | Patin | Demoiselle; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlauzun |
+| C1740-140.4 | pierre joseph Lacoste monlausun | Pate | Sieur; unterschreibt | Pierre-Joseph Lacoste-Monlausur, Schulmeister |
+| C1740-140.5 | claire st geniés | Patin | Demoiselle; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlausur |
 
 
 ## C1740-141 · Taufe · Pierre Fournié
@@ -4661,7 +4662,7 @@ Lacroix vic.   Jean Malèssaigne
 | C1740-152.6 | Elizabeth cayrou | Hebamme | sage-femme (Hebamme) | Elisabeth Cayrou, Hebamme |
 
 
-## C1740-153 · Heirat · Pierre-Joseph Lacoste-Monlauzun und Claire Saint-Geniès
+## C1740-153 · Heirat · Pierre-Joseph Lacoste-Monlausur und Claire Saint-Geniès
 
 **Eintrag:** 3.11.1740 · **Bild:** 23
 
@@ -4676,26 +4677,26 @@ ville et a demoiselle claire st geniés fille du sieur Antoine st geniés marcha
 et de demoiselle marie prevôt aussi mariés et de cette ville, presents le sieur
 Antoine st geniés pere, maitre Louis souliagou avocat et N‹otai›re royal, le
 sieur Antoine delluc et le sieur jean st geniés soussignés. Lacroix vic.
-Lacostemonlauzun   Souliagou   Saintgenies   Feyt curé
+Lacostemonlauzur   Souliagou   Saintgenies   Feyt curé
 claire st genies   Delluc   J Saléles
 [am linken Rand, längs:] Delluc   St geniés   [eine Unterschrift unleserlich]
 ```
 
 **Übersetzung**
 
-> Am 3. November 1740, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre-Joseph Lacoste-Monlauzun, in hiesiger Stadt, und der Demoiselle Claire Saint-Geniès, Tochter des Sieur Antoine Saint-Geniès (Kaufmann) und der Demoiselle Marie Prévôt, Eheleute in hiesiger Stadt, in Gegenwart des Sieur Antoine Saint-Geniès (Vater der Braut), des Louis Souliagou (königlicher Notar und Advokat), des Sieur Antoine Delluc und des Sieur Jean Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
+> Am 3. November 1740, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Sieur Pierre-Joseph Lacoste-Monlausur, in hiesiger Stadt, und der Demoiselle Claire Saint-Geniès, Tochter des Sieur Antoine Saint-Geniès (Kaufmann) und der Demoiselle Marie Prévôt, Eheleute in hiesiger Stadt, in Gegenwart des Sieur Antoine Saint-Geniès (Vater der Braut), des Louis Souliagou (königlicher Notar und Advokat), des Sieur Antoine Delluc und des Sieur Jean Saint-Geniès. Sie haben mit mir unterschrieben. Lacroix, Vikar.
 
 **Anmerkungen**
 
 - Die Braut ist Etiennes Patin. Ihre Unterschrift hat dieselben Buchstabenformen wie 1737 unter Etiennes Taufe (C1737-6). Dieser Eintrag nennt zum ersten Mal ihre Eltern: den Kaufmann Antoine Saint-Geniès und Marie Prévôt.
-- Der Bräutigam ist der Schulmeister; seine erste Frau war am 19. November 1739 begraben worden (C1739-177). Zwei Wochen vor der Hochzeit standen beide Brautleute zusammen Pate.
+- Der Bräutigam ist der Schulmeister (der Vikar schreibt „monlausun“, er selbst „monlauzur“); seine erste Frau war am 19. November 1739 begraben worden (C1739-177). Zwei Wochen vor der Hochzeit standen beide Brautleute zusammen Pate.
 - Unter den Zeugen ist der Advokat und königliche Notar Louis Souliagou, der auch die Glaubensschwüre vom Juli 1739 bezeugt hatte. Auch Pfarrer Feyt unterschreibt.
 - Der Vikar nennt nur die Eltern der Braut.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-153.1 | pierre joseph Lacoste monlausun | Bräutigam | Sieur; Caussade; unterschreibt | Pierre-Joseph Lacoste-Monlauzun, Schulmeister |
-| C1740-153.2 | claire st geniés | Braut | Demoiselle; Caussade; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlauzun |
+| C1740-153.1 | pierre joseph Lacoste monlausun | Bräutigam | Sieur; Caussade; unterschreibt | Pierre-Joseph Lacoste-Monlausur, Schulmeister |
+| C1740-153.2 | claire st geniés | Braut | Demoiselle; Caussade; unterschreibt | Claire Saint-Geniès, verh. Lacoste-Monlausur |
 | C1740-153.3 | Antoine st geniés | Vater der Braut | marchand (Kaufmann); Sieur; Caussade | Antoine Saint-Geniès, Kaufmann |
 | C1740-153.4 | marie prevôt | Mutter der Braut | Demoiselle; Caussade | Marie Prévôt, verh. Saint-Geniès |
 | C1740-153.5 | Antoine st geniés pere | Zeuge/Zeugin | Sieur; unterschreibt |  |
@@ -5414,7 +5415,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-178.1 | hugues bouys | Kind | Caussade |  |
+| C1740-178.1 | hugues bouys | Kind | Caussade | Hugues Bouys (Kind) |
 | C1740-178.2 | hugues bouys | Vater | tisserand (Weber); Caussade | Hugues Bouys, Weber |
 | C1740-178.3 | Margueritte rau | Mutter | Caussade | Marguerite Rau, verh. Bouys |
 | C1740-178.4 | hugues bardou | Pate | kann nicht unterschreiben |  |

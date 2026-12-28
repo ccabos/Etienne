@@ -1299,7 +1299,7 @@ Gleichgesetzte Personen stehen zuerst, danach alle übrigen Erwähnungen nach Fa
 | 1740-10-18 | [C1740-141.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
 | 1740-12-25 | [C1740-179.4](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift; Bruder der Mutter |
 | 1741-02-18 | [C1741-34.4](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre cabos | Pate | cordonnier (Schuhmacher) | sicher | Name, Beruf und Unterschrift |
-| 1741-11-30 | [C1741-192.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Cabos | Zeuge/Zeugin |  | wahrscheinlich | Name; er unterschreibt, der Weber gleichen Namens kann es nicht |
+| 1741-11-30 | [C1741-192.5](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | pierre Cabos | Zeuge/Zeugin |  | wahrscheinlich | Name; die Unterschrift gleicht denen von 1740; der Weber gleichen Namens kann nicht schreiben |
 
 *Zeuge, als 1737 zwei Brautpaare öffentlich katholische Treue schwören. Unterschreibt selbst. Der Weber Pierre Cabos ist sein Bruder (C1740-5). Verwandtschaft mit Laurens Cabos nicht belegt.*
 

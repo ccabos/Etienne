@@ -1685,7 +1685,7 @@ personen:
       - {id: C1740-141.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1740-179.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; Bruder der Mutter"}
       - {id: C1741-34.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
-      - {id: C1741-192.5, sicherheit: wahrscheinlich, grund: "Name; er unterschreibt, der Weber gleichen Namens kann es nicht"}
+      - {id: C1741-192.5, sicherheit: wahrscheinlich, grund: "Name; die Unterschrift gleicht denen von 1740; der Weber gleichen Namens kann nicht schreiben"}
     notiz: "Zeuge, als 1737 zwei Brautpaare öffentlich katholische Treue schwören. Unterschreibt selbst. Der Weber Pierre Cabos ist sein Bruder (C1740-5). Verwandtschaft mit Laurens Cabos nicht belegt."
 
   pierre-cabos-weber:

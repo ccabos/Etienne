@@ -6071,7 +6071,7 @@ signés pour ne sçavoir.
 **Anmerkungen**
 
 - Einer der wenigen Einträge des Pfarrers Feyt. Anders als sein Vikar nennt er weder Eltern noch Berufe.
-- Der Zeuge Pierre Cabos kann schreiben. Damit ist es wahrscheinlich der Schuhmacher; der Weber Pierre Cabos konnte es nicht.
+- Der Zeuge Pierre Cabos kann schreiben. Damit ist es sehr wahrscheinlich der Schuhmacher: Der Weber Pierre Cabos konnte es nicht, und die Unterschrift gleicht denen des Schuhmachers vom Januar und Mai 1740 (C1740-2, C1740-5, C1740-80). Laurens Cabos, Etiennes Vater, unterschrieb 1737 ganz anders, mit großem verschlungenem C (C1737-6).
 - Auch der Zeuge Jean-Pierre Bosc unterschreibt, „bosc“. Der ständige Begräbniszeuge Jean-Pierre Bosq kann nach den Worten des Vikars nicht schreiben. Entweder sind es zwei Männer, oder einer der Einträge ist ungenau.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |

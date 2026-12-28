@@ -1128,7 +1128,7 @@ eintraege:
     personen:
       - {nr: 1, name: "jean thomas pomiés", vn: Jean-Thomas, nn: Pomiés, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "bernard pomiés", vn: Bernard, nn: Pomiés, rolle: vater, g: m, stand: Sieur, ort: "Caussade"}
-      - {nr: 3, name: "marie Solm[…]", vn: Marie, nn: Solm, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade", lesung: unsicher}
+      - {nr: 3, name: "marie Solm[…]", vn: Marie, nn: Solm, nn_alt: [Sol], rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade", lesung: unsicher}
       - {nr: 4, name: "jean Etiene souillagou", vn: Jean-Etienne, nn: Souliagou, rolle: pate, g: m, stand: Sieur, unterschrift: ja}
       - {nr: 5, name: "Marguerite de Belcastel", vn: Marguerite, nn: de Belcastel, rolle: patin, g: w, stand: Demoiselle, unterschrift: ja}
   - nr: 50

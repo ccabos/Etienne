@@ -188,8 +188,8 @@ cavalié
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-5.1 | Jeanne Miquel | Kind | Caussade |  |
-| C1737-5.2 | pons Miquel | Vater | peigneur de laine (Wollkämmer); Caussade |  |
-| C1737-5.3 | françoise Andrieu | Mutter | Caussade |  |
+| C1737-5.2 | pons Miquel | Vater | peigneur de laine (Wollkämmer); Caussade | Pons Miquel, Wollkämmer |
+| C1737-5.3 | françoise Andrieu | Mutter | Caussade | Françoise Andrieu, verh. Miquel |
 | C1737-5.4 | Antoine cavalié | Pate | serrurier (Schlosser); unterschreibt |  |
 | C1737-5.5 | jeanne queilles | Patin | kann nicht unterschreiben |  |
 | C1737-5.6 | Elizabeth cayrou | Hebamme | sage-femme (Hebamme); Caussade |  |
@@ -360,8 +360,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-10.1 | Marie golse | verstorben | Métairie des Obits (Caussade); 12 Monate alt |  |
-| C1737-10.2 | pierre golse | Vater | Métairie des Obits (Caussade); wohl Pächter des Hofs |  |
-| C1737-10.3 | jeanne marnieres | Mutter | Métairie des Obits (Caussade) |  |
+| C1737-10.2 | pierre golse | Vater | Métairie des Obits (Caussade); wohl Pächter des Hofs | Pierre Golse, Arbeiter |
+| C1737-10.3 | jeanne marnieres | Mutter | Métairie des Obits (Caussade) | Jeanne Marnières, verh. Golse |
 | C1737-10.4 | Louis Lacau forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Louis Lacau, Schmied |
 | C1737-10.5 | jean virrac charron | Zeuge/Zeugin | charron (Wagner); kann nicht unterschreiben | Jean Virac, Wagner |
 

@@ -88,6 +88,10 @@ class Bestand(unittest.TestCase):
         netz = (self.db.basis / "personen/netzwerk.md").read_text(encoding="utf-8")
         self.assertIn("| Jean Olieu, Halbpächter des Sieur Cabos | Halbpächter (Person unsicher) | Laurens Cabos | MS1732-21 |", netz)
 
+    def test_marianne_und_marie_anne_sind_derselbe_vorname(self):
+        self.assertEqual(self.db.namen.vorname("Marianne", "Marie-Anne"), 1.0)
+        self.assertEqual(self.db.namen.vorname("Marie-Anne", "Marie Anne"), 1.0)
+
     def test_doppelname_mit_bindestrich_passt_zum_einzelnen_vornamen(self):
         self.assertEqual(self.db.namen.vorname("Jean-Jacques", "Jean"), self.db.namen.vorname("Jean Jacques", "Jean"))
         self.assertGreaterEqual(self.db.namen.vorname("Jean-Jacques", "Jean"), 0.8)

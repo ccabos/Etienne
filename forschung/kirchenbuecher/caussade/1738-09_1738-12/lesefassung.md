@@ -73,15 +73,15 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Jean Pellegarric, Sohn des Jean Pellegarric (Zimmermann) und der Marie Longagne, Eheleute im Dorf La Rengade in dieser Pfarrei, ist am 7. September 1738 geboren und am folgenden Tag getauft worden. Pate: Jean Longagne. Patin: Antoinette Ramondou. Lacroix, Vikar.
+> Jean Pellegarric, Sohn des Jean Pellegarric (Zimmermann) und der Marie Longagne, Eheleute im Dorf La Rengade in dieser Pfarrei, ist am 7. September 1738 geboren und am folgenden Tag getauft worden. Pate: Jean Longagne. Patin: Antoinette Ramondou. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738b-1.1 | jean pelleguarric | Kind | La Rengade (Caussade) | Jean Pellegarric (Kind) |
 | C1738b-1.2 | jean pelleguarric | Vater | charpentier (Zimmermann); La Rengade (Caussade) | Jean Pellegarric, Zimmermann |
 | C1738b-1.3 | marie Longagne | Mutter | La Rengade (Caussade) | Marie Longagne, verh. Pellegarric |
-| C1738b-1.4 | jean Longagne | Pate |  |  |
-| C1738b-1.5 | toinette ramondou | Patin |  |  |
+| C1738b-1.4 | jean Longagne | Pate | kann nicht unterschreiben |  |
+| C1738b-1.5 | toinette ramondou | Patin | kann nicht unterschreiben |  |
 
 
 ## C1738b-2 · Begräbnis · Marie Cros (Kind)
@@ -559,7 +559,7 @@ Lacroix vic.   Bouuar
 | C1738b-18.1 | Marie Magdelaine bovar | Kind | Caussade |  |
 | C1738b-18.2 | claude bovar | Vater | marchand (Kaufmann); Sieur; Caussade | Claude Bovar, Kaufmann |
 | C1738b-18.3 | marie vigourdan | Mutter | Demoiselle; Caussade | Marie Vigourdan, verh. Bovar |
-| C1738b-18.4 | jean pierre bovar | Pate | Bruder des Kindes; unterschreibt „Bouuar“; unterschreibt |  |
+| C1738b-18.4 | jean pierre bovar | Pate | Bruder des Kindes; unterschreibt „Bouuar“; unterschreibt | Jean-Pierre Bovar |
 | C1738b-18.5 | Elizabeth bovar | Patin | Schwester des Kindes; kann nicht unterschreiben |  |
 
 

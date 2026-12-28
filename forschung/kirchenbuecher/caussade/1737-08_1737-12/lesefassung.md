@@ -368,8 +368,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-10.1 | jean fontalba | Bräutigam | cordonnier (Schuhmacher); Caussade; unterschreibt | Jean Fontalba, Schuhmacher |
-| C1737b-10.2 | autre jean fontalba | Vater des Bräutigams | Caussade |  |
-| C1737b-10.3 | jeanne de bartas | Mutter des Bräutigams | Caussade |  |
+| C1737b-10.2 | autre jean fontalba | Vater des Bräutigams | Caussade | Jean Fontalba, Schuhmacher |
+| C1737b-10.3 | jeanne de bartas | Mutter des Bräutigams | Caussade | Jeanne Bartas, verh. Fontalba |
 | C1737b-10.4 | toinete Massip | Braut | Caussade | Antoinette Massip, verh. Fontalba |
 | C1737b-10.5 | Arnaud massip | Vater der Braut | Caussade |  |
 | C1737b-10.6 | jeanne barte | Mutter der Braut | Caussade |  |
@@ -1002,8 +1002,8 @@ Lacroix vic‹aire›   J: Grieumard
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-33.1 | jean Thomas Molinié | Kind | Caussade |  |
-| C1737b-33.2 | Thomas Molinié | Vater | marchand (Kaufmann); Sieur; Caussade |  |
-| C1737b-33.3 | susanne delbrueil | Mutter | Demoiselle; Caussade |  |
+| C1737b-33.2 | Thomas Molinié | Vater | marchand (Kaufmann); Sieur; Caussade | Thomas Molinié, Kaufmann |
+| C1737b-33.3 | susanne delbrueil | Mutter | Demoiselle; Caussade | Suzanne Delbrueil, verh. Molinié |
 | C1737b-33.4 | jean grieumard | Pate | boulanger (Bäcker); unterschreibt |  |
 | C1737b-33.5 | marguerite deille | Patin | kann nicht unterschreiben |  |
 

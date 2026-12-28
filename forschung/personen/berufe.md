@@ -4,24 +4,24 @@
 
 Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbnissen vom 3.1.1737 bis zum 31.12.1741. Wer mehrfach vorkommt, zählt einmal, soweit er in `personen.yaml` zusammengeführt ist. Einige Bräutigame und Bauern wohnten in den Weilern oder in Nachbarorten.
 
-## Gruppen (391 Männer)
+## Gruppen (390 Männer)
 
 | Gruppe | Männer | Anteil |
 |---|---|---|
 | Adel | 1 | unter 1 % |
 | Anrede „Sieur“ oder „Maître“ | 46 | 12 % |
 | Händler ohne diese Anrede | 5 | 1 % |
-| Handwerker, Müller, Wirte, Fuhrleute | 195 | 50 % |
+| Handwerker, Müller, Wirte, Fuhrleute | 194 | 50 % |
 | Bauern und Pächter | 47 | 12 % |
 | Tagelöhner | 73 | 19 % |
 | ohne Angabe | 24 | 6 % |
 
-## Handwerk nach Zweigen (195 Männer)
+## Handwerk nach Zweigen (194 Männer)
 
 | Zweig | Männer | Berufe |
 |---|---|---|
 | Stoffe und Kleidung | 65 | Weber 29, Wollkämmer 13, Schneider 11, Sergeweber 6, Hutmacher 5, Färber 1 |
-| Holz und Bau | 45 | Maurer 13, Zimmermann 12, Tischler 7, Küfer 6, Wagner 3, Holzschuhmacher 2, Steinmetz 2 |
+| Holz und Bau | 44 | Maurer 12, Zimmermann 12, Tischler 7, Küfer 6, Wagner 3, Holzschuhmacher 2, Steinmetz 2 |
 | Schuhe und Leder | 29 | Schuhmacher 27, Gerber 2 |
 | Lebensmittel und Gasthäuser | 31 | Müller 12, Bäcker 11, Gastwirt 6, Ölpresser 1, Fleischer 1 |
 | Metall | 15 | Schmied 6, Schlosser 5, Hufschmied 3, Kesselschmied 1 |
@@ -38,8 +38,8 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Schuhmacher | 27 |
 | Kaufmann | 20 |
 | Arbeiter | 19 |
-| Maurer | 13 |
 | Wollkämmer | 13 |
+| Maurer | 12 |
 | Müller | 12 |
 | Zimmermann | 12 |
 | Bäcker | 11 |
@@ -140,7 +140,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Pierre Calvet, Bürger | bourgeois (Bürger) | Caussade | [C1737a-74](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-72](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-164](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-188](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-47](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Fournié, Gerichtsschreiber | greffier (Gerichtsschreiber) | Caussade | [C1737a-49](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1740-141](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pierre-Joseph Lacoste-Monlausur, Schulmeister |  | Caussade | [C1740-153](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-183](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Thomas Molinié | marchand (Kaufmann) | Caussade | [C1737b-33](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
+| Thomas Molinié, Kaufmann | marchand (Kaufmann) | Caussade | [C1737b-33](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 
 ### Händler ohne diese Anrede
 
@@ -178,7 +178,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Antoine Soulié, Sergeweber | sarger (Sergeweber) | Caussade | [C1739-174](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-24](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Arnaud Gali, Hutmacher | chapelier (Hutmacher) | Caussade | [C1738-134](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-37](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-112](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Barthélemy Mourgués, Maurer | maçon (Maurer) | Caussade | [C1737-19](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md), [C1738-75](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-15](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-117](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-101](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Bernard Granes | tisserand (Weber) | Caussade | [C1740-94](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Bernard Granes, Weber | tisserand (Weber) | Caussade | [C1740-94](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Bernard Prevot, Weber | tisserand (Weber) | Huguenot (Caussade) | [C1738-76](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738b-33](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Bernard Souillé | tisserand (Weber) | Caussade | [C1741-76](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Charles Pichou, Schuhmacher | cordonnier (Schuhmacher) | Caussade | [C1737b-57](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-128](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-55](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-152](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -193,18 +193,18 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Gilles Lugan, Weber | tisserand (Weber) | Caussade | [C1738-10](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738-80](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Guillaume Berbié, Schneider | tailleur (Schneider) | Caussade | [C1737b-14](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-86](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738-95](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1741-21](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Cassaignes, Zimmermann | charpentier (Zimmermann) | Caussade | [C1737a-78](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-117](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Guillaume Couronne | peigneur de laine (Wollkämmer) | Caussade | [C1741-176](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Guillaume Couronne, Wollkämmer | peigneur de laine (Wollkämmer) | Caussade | [C1741-176](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Deilhes, Schlosser | serrurier (Schlosser) | Caussade | [C1739-196](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-3](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-116](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md), [C1741-199](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Delher | maître serrurier (Schlossermeister) | Caussade | [C1737b-27](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
 | Guillaume Fournié, Weber | tisserand (Weber) | Caussade | [C1741-23](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Gibert, Maurer | maçon (Maurer) | Caussade | [C1737a-64](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1740-27](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Guillaume Lacan | forgeron (Schmied) | Caussade | [C1740-111](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Guillaume Loche | tailleur de pierre (Steinmetz) | Caussade | [C1741-99](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Guillaume Loche, Steinmetz | tailleur de pierre (Steinmetz) | Caussade | [C1741-99](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Prunes, Müller | meunier (Müller) | Caussade | [C1738b-37](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1741-60](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Richaud | cordonnier (Schuhmacher) | Caussade | [C1740-70](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Géraud Linon, Schneider | tailleur (Schneider), tailleur d'habits (Schneider) | Caussade | [C1737-4](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md), [C1738-106](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-147](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-37](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Henri Lacan | forgeron (Schmied) | Caussade | [C1740-31](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Hugues Ange | meunier (Müller) | Caussade | [C1739-120](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Hugues Ange, Müller | meunier (Müller) | Caussade | [C1739-120](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Hugues Bouys, Weber | tisserand (Weber) | Caussade | [C1738-152](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1740-178](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-162](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Hugues Bribes, Färber | teinturier (Färber) | Caussade | [C1737a-35](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Hugues Périé, Schuhmachergeselle | cordonnier (Schuhmacher), garçon cordonnier (Schuhmachergeselle), maître cordonnier (Schuhmachermeister) | Montdoumerc | [C1737-8](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md), [C1738-79](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-86](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-123](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-95](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -212,11 +212,10 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Jacques Dubroy, Küfer | tonnelier (Küfer) | Caussade | [C1737a-43](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1739-39](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-172](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Jacques Florentié | charpentier (Zimmermann) | Réalville | [C1741-124](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jacques Roumégous, Schuhmachermeister | maître cordonnier (Schuhmachermeister) | Caussade | [C1739-88](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-89](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-123](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Jean Alard | maçon (Maurer) | Caussade | [C1738-93](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Jean Alard, Maurer | maçon (Maurer) | Caussade | [C1740-174](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-14](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Jean Alard, Maurer | maçon (Maurer) | Caussade | [C1738-93](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1740-174](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-14](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Audouy | meunier (Müller) | Caussade | [C1739-194](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Jean Aurel, Vater der Zwillinge | tailleur (Schneider) | Caussade | [C1737a-56](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1737a-57](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1739-4](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-155](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Jean Bajol | hôte (Gastwirt) | Caussade | [C1737a-53](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
+| Jean Bajol, Gastwirt | hôte (Gastwirt) | Caussade | [C1737a-53](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Jean Bedenes, Küfer | tonnelier (Küfer) | Caussade | [C1737a-66](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-136](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-191](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-55](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Bedé, Müller | meunier (Müller) | Caussade | [C1737a-8](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1739-94](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-68](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-45](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Bedé, Müller | meunier (Müller) | Caussade | [C1741-18](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -254,7 +253,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Jean Lafitte | peigneur de laine (Wollkämmer) | Caussade | [C1741-34](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Laserre der Jüngere, Bäcker | boulanger (Bäcker) | Caussade | [C1739-165](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-119](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Jean Laurens, Hufschmied | maréchal (Hufschmied) | Caussade | [C1738-141](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1740-104](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Jean Lavergne | chapelier (Hutmacher) | Caussade | [C1741-64](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Jean Lavergne, Hutmacher | chapelier (Hutmacher) | Caussade | [C1741-64](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Lavernhe, Hutmacher | chapelier (Hutmacher) | Caussade | [C1737b-9](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1739-151](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-6](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Jean Marnières, Weber | tisserand (Weber) | Caussade | [C1737b-17](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-112](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Jean Massip | peigneur de laine (Wollkämmer) | Caussade | [C1739-129](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -275,7 +274,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Jean Pradines, Schneider | tailleur (Schneider), tailleur d'habits (Schneider) | Caussade | [C1738-25](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-149](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Jean Quercy, Zimmermann | charpentier (Zimmermann) | Grieumard (Caussade) | [C1738b-10](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Jean Rebellet, Weber | tisserand (Weber) | Caussade | [C1739-50](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-87](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-141](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Jean Rendon | cordonnier (Schuhmacher) | Caussade | [C1741-184](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Jean Rendon, Schuhmacher | cordonnier (Schuhmacher) | Caussade | [C1741-184](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Rival | sellier (Sattler) | Caussade | [C1741-75](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Rival, Kesselschmied | chaudronnier (Kesselschmied) | Caussade | [C1737a-59](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-90](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1741-20](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Roques, Bäcker | boulanger (Bäcker) | Montalzat | [C1739-13](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-172](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-169](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
@@ -293,7 +292,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Jean-Pierre Benech, Schuhmacher | cordonnier (Schuhmacher) | Caussade | [C1738-29](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Joseph Bories | peigneur de laine (Wollkämmer) | Caussade | [C1738-22](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Joseph Bories | peigneur de laine (Wollkämmer) | Caussade | [C1740-177](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Joseph Boriès | peigneur de laine (Wollkämmer) | Caussade | [C1741-88](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Joseph Boriès, Wollkämmer | peigneur de laine (Wollkämmer) | Caussade | [C1741-88](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Joseph David, Weber | tisserand (Weber) | Caussade | [C1737a-5](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-12](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738b-40](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1741-40](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Joseph Laserre | boulanger (Bäcker) | Caussade | [C1741-15](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Louis Lacan, Schmied | forgeron (Schmied) | Caussade | [C1738-14](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-16](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-203](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -317,16 +316,16 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Pierre Fonlongue, Schuhmacher | cordonnier (Schuhmacher) | Caussade | [C1737a-27](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1739-153](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pierre Granes, Gerber | tanneur (Gerber) | Caussade | [C1739-99](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pierre Grieumard, Tischler | menuisier (Tischler) | Caussade | [C1737a-40](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1740-15](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Pierre Jougla | maçon (Maurer) | Caussade | [C1739-157](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
+| Pierre Jougla, Maurer | maçon (Maurer) | Caussade | [C1739-157](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pierre Laveyrie | tailleur (Schneider) | Grifolet (Caussade) | [C1737b-45](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md) |
-| Pierre Laveyrie | tailleur (Schneider) | Grifolet (Caussade) | [C1741-159](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pierre Laveyrie, Schneider | tailleur (Schneider) | Grifolet (Caussade) | [C1741-159](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Massip | tisserand (Weber) | Caussade | [C1738-101](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pierre Miquel, Sergeweber | sarger (Sergeweber) | Caussade | [C1739-141](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pierre Molinié, Gastwirt | hôte (Gastwirt) | Caussade | [C1737a-33](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1739-18](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-59](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-12](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Pagès, Ölpresser | presseur d'huile (Ölpresser) | Caussade | [C1737a-72](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738b-35](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1740-9](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-66](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Pagés | peigneur de laine (Wollkämmer) | Cayriech | [C1738-139](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pierre Pichon, Schneider | tailleur d'habits (Schneider) | Caussade | [C1738-84](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1740-26](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-191](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Pierre Périès | tisserand (Weber) | Boyse (Caussade) | [C1741-25](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pierre Périès, Weber | tisserand (Weber) | Boyse (Caussade) | [C1741-25](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Rafi, Bäcker | boulanger (Bäcker) | Caussade | [C1738b-24](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1739-90](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-43](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Raynal, Maurer | maçon (Maurer) | Caussade | [C1738-87](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-66](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-80](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pierre Rigou, Weber | tisserand (Weber) | Caussade | [C1738-94](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738-100](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-160](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
@@ -339,7 +338,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Pierre Soulinhac, Weber | tisserand (Weber) | Caussade | [C1738-62](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738b-43](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1738b-44](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1740-2](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-152](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Tierdebart, Fleischer | maseillier (Fleischer), masselier (Fleischer) | Caussade | [C1738-83](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-187](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-149](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-188](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Villeneuve | sarger (Sergeweber) | Caussade | [C1740-117](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
-| Pons Miquel | peigneur de laine (Wollkämmer) | Caussade | [C1737-5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| Pons Miquel, Wollkämmer | peigneur de laine (Wollkämmer) | Caussade | [C1737-5](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Raymond Cavalié, Schmied | forgeron (Schmied) | Caussade | [C1737b-31](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1740-176](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Raymond Daunac, Weber | tisserand (Weber) | Caussade | [C1739-146](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-40](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1740-50](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Raymond Fournié, Schuhmacher | cordonnier (Schuhmacher) | Caussade | [C1739-43](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-48](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-124](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-84](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -368,7 +367,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Guillaume Miquel | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1738b-47](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Jacques Brillac | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738-39](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Jacques Ruans | laboureur (Bauer mit eigenem Gespann) | La Rengade (Monteils) | [C1741-168](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Jean Boissy | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738-143](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Jean Boissy, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738-143](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Jean Dumas, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Raniés (Caussade) | [C1738b-3](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1741-54](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Gardes | laboureur (Bauer mit eigenem Gespann) | Soullié (Caussade) | [C1737a-54](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md) |
 | Jean Grimal | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738-120](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
@@ -388,7 +387,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Pierre Bouyssi, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Foury (Mazerac) | [C1740-69](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-70](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Cavalié | laboureur (Bauer mit eigenem Gespann) | Les Granges (Caussade) | [C1738b-27](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Pierre David, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Caussade | [C1738-64](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-128](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
-| Pierre Golse |  | Métairie des Obits (Caussade) | [C1737-10](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
+| Pierre Golse, Arbeiter |  | Métairie des Obits (Caussade) | [C1737-10](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md) |
 | Pierre Guibert | laboureur (Bauer mit eigenem Gespann) | Janicou (Caussade) | [C1739-34](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Pierre Guibert, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Janicou (Caussade) | [C1739-87](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-145](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pierre Lacoste | laboureur (Bauer mit eigenem Gespann) | La Rengade (Caussade) | [C1741-50](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -398,7 +397,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Pierre Prevot, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Huguenot (Caussade) | [C1738-61](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1741-39](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Roques, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1737a-48](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1740-106](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pierre Vidalet, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Massal (Caussade) | [C1741-113](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md), [C1741-131](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Ponset Longairou | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1740-156](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
+| Ponset Longairou, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1740-156](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Ponsian Longairou, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Sol (Caussade) | [C1738-35](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738b-46](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
 | Raymond Clémens | laboureur (Bauer mit eigenem Gespann) | La Biasse (Monteils) | [C1741-132](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Raymond Molès, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann) | Sartré (Caussade) | [C1738-108](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1738b-8](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1740-54](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-125](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -466,11 +465,11 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Jean Treillou, Tagelöhner | brassier (Tagelöhner) | Cayriech | [C1738b-7](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md), [C1739-12](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1739-138](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-73](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1740-103](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-91](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jean Vidau, Tagelöhner | brassier (Tagelöhner) | Boyse (Caussade) | [C1741-38](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Arnal, Tagelöhner | brassier (Tagelöhner) | Raniés? (Caussade) | [C1738-52](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-65](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-51](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-41](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| Pierre Auteserre | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Pierre Auteserre, Arbeiter | travailleur (Arbeiter) | Pervillac (Lauzerte) | [C1741-87](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Bergines, Bauer mit eigenem Gespann | laboureur (Bauer mit eigenem Gespann), travailleur (Arbeiter) | Bouys (Caussade) | [C1737a-10](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-124](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-162](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1741-204](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Caubain, Tagelöhner | brassier (Tagelöhner) | Benech (Caussade) | [C1737a-30](../kirchenbuecher/caussade/1737-01_1737-06/lesefassung.md), [C1738-157](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md), [C1739-52](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-20](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md), [C1741-123](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Chastain, Tagelöhner | brassier (Tagelöhner) | Caussade | [C1737b-54](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-138](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
-| Pierre Condi | brassier (Tagelöhner) | Caussade | [C1738-70](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
+| Pierre Condi, Tagelöhner | brassier (Tagelöhner) | Caussade | [C1738-70](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md) |
 | Pierre Crays, Tagelöhner | brassier (Tagelöhner) | La Grave (Monteils) | [C1739-168](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md), [C1740-110](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | Pierre David | travailleur (Arbeiter) | Caussade | [C1741-3](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Pierre Magnié, Arbeiter | travailleur (Arbeiter) | Griffoulet (Caussade) | [C1741-59](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md), [C1741-68](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
@@ -490,7 +489,7 @@ Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbniss
 | Antoine Bedenes |  | Caussade | [C1739-135](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |
 | Antoine Malmary |  | Caussade | [C1740-115](../kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | François-Louis de Parrau |  | Caussade | [C1738b-29](../kirchenbuecher/caussade/1738-09_1738-12/lesefassung.md) |
-| Gabert Ro |  | Caussade | [C1741-107](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
+| Gabert Ro, Schuhmacher |  | Caussade | [C1741-107](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Courpet, Tagelöhner |  | La Rengade (Caussade) | [C1741-48](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Guillaume Lugan |  | Caussade | [C1741-154](../kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
 | Jacques Cambou |  | Saint-Martin (Réalville) | [C1739-25](../kirchenbuecher/caussade/1739-01_1739-12/lesefassung.md) |

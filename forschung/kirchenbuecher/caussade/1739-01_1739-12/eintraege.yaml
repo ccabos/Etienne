@@ -3216,11 +3216,11 @@ eintraege:
       de cette par<oisse> en presence de jean berbié tailleur et de jean delteil qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Pierre Bourdet (Tagelöhner), aus der Pfarrei Paillas, etwa 65 Jahre alt, ist am 28. August 1739 im Hospital dieser Stadt nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Berbié (Schneider) und des Jean Delteil. Lacroix, Vikar.
+      Pierre Bourdet (Tagelöhner), aus der Pfarrei Paillas, etwa 65 Jahre alt, ist am 28. August 1739 im Hospital dieser Stadt nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Berbié (Schneider) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "pierre bourdet", vn: Pierre, nn: Bourdet, rolle: verstorben, g: m, alter: 65, beruf: "brassier (Tagelöhner)", ort: "Paillas"}
-      - {nr: 2, name: "jean berbié", vn: Jean, nn: Berbié, rolle: zeuge, g: m, beruf: "tailleur (Schneider)"}
-      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m}
+      - {nr: 2, name: "jean berbié", vn: Jean, nn: Berbié, rolle: zeuge, g: m, beruf: "tailleur (Schneider)", unterschrift: nein}
+      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 141
     art: heirat
     datum: 1739-09-01
@@ -3264,13 +3264,13 @@ eintraege:
       sçu signer
       Lacroix vic.
     uebersetzung: |-
-      Bernard Martin (Müller), wohnhaft in hiesiger Pfarrei, etwa 33 Jahre alt, ist am 4. September 1739 nach Empfang der Letzten Ölung verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Géraud Martin. Lacroix, Vikar.
+      Bernard Martin (Müller), wohnhaft in hiesiger Pfarrei, etwa 33 Jahre alt, ist am 4. September 1739 nach Empfang der Letzten Ölung verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Géraud Martin. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Im Juni war er noch Trauzeuge bei der Hochzeit seiner wohl nahen Verwandten Marguerite Martin mit François Andrieu gewesen, zusammen mit Géraud Martin (C1739-79)."
     personen:
       - {nr: 1, name: "bernard Martin", vn: Bernard, nn: Martin, rolle: verstorben, g: m, alter: 33, beruf: "meunier (Müller)", ort: "Caussade"}
-      - {nr: 2, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m}
-      - {nr: 3, name: "geraud martin", vn: Géraud, nn: Martin, rolle: zeuge, g: m}
+      - {nr: 2, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 3, name: "geraud martin", vn: Géraud, nn: Martin, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 143
     art: begraebnis
     datum: 1739-09-12
@@ -3349,13 +3349,13 @@ eintraege:
       sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Françoise Daunac, Tochter des Raymond Daunac (Weber) und der Catherine Lacombe, Eheleute in hiesiger Stadt, ist am 20. September 1739 geboren und am folgenden Tag getauft worden. Pate: Gabriel Cayssac (Schuhmacher). Patin: Françoise Miquel. Lacroix, Vikar.
+      Françoise Daunac, Tochter des Raymond Daunac (Weber) und der Catherine Lacombe, Eheleute in hiesiger Stadt, ist am 20. September 1739 geboren und am folgenden Tag getauft worden. Pate: Gabriel Cayssac (Schuhmacher). Patin: Françoise Miquel. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "françoise daunac", vn: Françoise, nn: Daunac, rolle: kind, g: w, ort: "Caussade"}
       - {nr: 2, name: "Raymond daunac", vn: Raymond, nn: Daunac, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
       - {nr: 3, name: "catherine Lacombe", vn: Catherine, nn: Lacombe, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "gabriel cayssac", vn: Gabriel, nn: Cayssac, rolle: pate, g: m, beruf: "cordonnier (Schuhmacher)"}
-      - {nr: 5, name: "françoise Miquel", vn: Françoise, nn: Miquel, rolle: patin, g: w}
+      - {nr: 4, name: "gabriel cayssac", vn: Gabriel, nn: Cayssac, rolle: pate, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: nein}
+      - {nr: 5, name: "françoise Miquel", vn: Françoise, nn: Miquel, rolle: patin, g: w, unterschrift: nein}
   - nr: 147
     art: taufe
     datum: 1739-09-21
@@ -3539,13 +3539,13 @@ eintraege:
       n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Jean-Joseph Marciel, Sohn des Antoine Marciel (Tagelöhner) und der Suzanne Vidal, Eheleute im Dorf Les Granges in dieser Pfarrei, knapp neunzehn Monate alt, ist am 7. Oktober 1739 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Marciel (sein Vater) und des Jacques Delteil. Lacroix, Vikar.
+      Jean-Joseph Marciel, Sohn des Antoine Marciel (Tagelöhner) und der Suzanne Vidal, Eheleute im Dorf Les Granges in dieser Pfarrei, knapp neunzehn Monate alt, ist am 7. Oktober 1739 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Marciel (sein Vater) und des Jacques Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean joseph Marciel", vn: Jean-Joseph, nn: Marciel, rolle: verstorben, g: m, alter: 1.583, ort: "Les Granges (Caussade)"}
       - {nr: 2, name: "d'Antoine Marciel", vn: Antoine, nn: Marciel, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Les Granges (Caussade)"}
       - {nr: 3, name: "susanne vidal", vn: Suzanne, nn: Vidal, rolle: mutter, g: w, ort: "Les Granges (Caussade)"}
-      - {nr: 4, name: "d'Antoine Marciel", vn: Antoine, nn: Marciel, rolle: zeuge, g: m}
-      - {nr: 5, name: "jacques delteil", vn: Jacques, nn: Delteil, rolle: zeuge, g: m}
+      - {nr: 4, name: "d'Antoine Marciel", vn: Antoine, nn: Marciel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jacques delteil", vn: Jacques, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 155
     art: begraebnis
     datum: 1739-10-14
@@ -4029,16 +4029,16 @@ eintraege:
       pere marraine bernarde [Lücke im Original] et a été presentée par françoise ratié qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Bernarde-Françoise Miquel, Tochter des Antoine Miquel (Tagelöhner) und der Catherine Tousseri, Eheleute in hiesiger Pfarrei, ist am 14. November 1739 geboren und am folgenden Tag getauft worden. Pate: Antoine Miquel (der Großvater). Patin: Bernarde, vertreten durch Françoise Ratié. Lacroix, Vikar.
+      Bernarde-Françoise Miquel, Tochter des Antoine Miquel (Tagelöhner) und der Catherine Tousseri, Eheleute in hiesiger Pfarrei, ist am 14. November 1739 geboren und am folgenden Tag getauft worden. Pate: Antoine Miquel (der Großvater). Patin: Bernarde, vertreten durch Françoise Ratié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Für den Nachnamen der Patin hat der Vikar eine Lücke gelassen."
     personen:
       - {nr: 1, name: "Bernarde françoise Miquel", vn: Bernarde-Françoise, nn: Miquel, rolle: kind, g: w, ort: "Caussade"}
       - {nr: 2, name: "Antoine Miquel", vn: Antoine, nn: Miquel, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Caussade"}
       - {nr: 3, name: "catherine tousseri", vn: Catherine, nn: Tousseri, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "Antoine Miquel", vn: Antoine, nn: Miquel, rolle: pate, g: m}
+      - {nr: 4, name: "Antoine Miquel", vn: Antoine, nn: Miquel, rolle: pate, g: m, unterschrift: nein}
       - {nr: 5, name: "bernarde", vn: Bernarde, rolle: patin, g: w}
-      - {nr: 6, name: "françoise ratié", vn: Françoise, nn: Ratié, rolle: patin_vertreterin, g: w}
+      - {nr: 6, name: "françoise ratié", vn: Françoise, nn: Ratié, rolle: patin_vertreterin, g: w, unterschrift: nein}
   - nr: 176
     art: taufe
     datum: 1739-11-16
@@ -4078,14 +4078,14 @@ eintraege:
       L'église de cette par<oisse> en presence de jean delteil et de jean pierre bosq qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlausur (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Lacroix, Vikar.
+      Die Demoiselle Marguerite Viguier, Ehefrau des Sieur Pierre-Joseph Lacoste-Monlausur (Schulmeister), etwa 45 Jahre alt, ist am 18. November 1739 plötzlich verstorben und am folgenden Tag in der Kirche dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Lacoste-Monlausur ist wohl der Nachfolger des Schulmeisters Jacques Moysset, der am 30. November 1737 gestorben war (C1737b-52). Dass seine Frau in der Kirche begraben wird, zeigt sein Ansehen."
     personen:
       - {nr: 1, name: "Margueritte viguié", vn: Marguerite, nn: Viguier, rolle: verstorben, g: w, alter: 45, stand: Demoiselle, ort: "Caussade"}
       - {nr: 2, name: "pierre joseph Lacoste Monlausun", vn: Pierre-Joseph, nn: "Lacoste-Monlausur", rolle: ehemann, g: m, beruf: "maître d'école (Schulmeister)", stand: Sieur, ort: "Caussade"}
-      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m}
-      - {nr: 4, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m}
+      - {nr: 3, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 178
     art: taufe
     datum: 1739-11-22
@@ -4225,14 +4225,14 @@ eintraege:
       signer.
       Lacroix vic.
     uebersetzung: |-
-      Pierre Bedé, Sohn des Antoine Bedé (Müller) und der Anne Mercadié, Eheleute in der Mühle von Treillou in dieser Pfarrei, ist am 29. November 1739 geboren und am folgenden Tag getauft worden. Pate: Pierre Bedé (der Großvater), vertreten durch Barthélemy Bedé (der Onkel). Patin: Anne Mercadié. Lacroix, Vikar.
+      Pierre Bedé, Sohn des Antoine Bedé (Müller) und der Anne Mercadié, Eheleute in der Mühle von Treillou in dieser Pfarrei, ist am 29. November 1739 geboren und am folgenden Tag getauft worden. Pate: Pierre Bedé (der Großvater), vertreten durch Barthélemy Bedé (der Onkel). Patin: Anne Mercadié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "pierre bedé", vn: Pierre, nn: Bedé, rolle: kind, g: m, ort: "Mühle Treillou (Caussade)"}
       - {nr: 2, name: "d'Antoine bedé", vn: Antoine, nn: Bedé, rolle: vater, g: m, beruf: "meunier (Müller)", ort: "Mühle Treillou (Caussade)"}
       - {nr: 3, name: "Anne Mercadié", vn: Anne, nn: Mercadié, rolle: mutter, g: w, ort: "Mühle Treillou (Caussade)"}
       - {nr: 4, name: "pierre bedé", vn: Pierre, nn: Bedé, rolle: pate, g: m}
-      - {nr: 5, name: "barthelimi bedé", vn: Barthélemy, nn: Bedé, rolle: pate_vertreter, g: m}
-      - {nr: 6, name: "Anne Mercadié", vn: Anne, nn: Mercadié, rolle: patin, g: w}
+      - {nr: 5, name: "barthelimi bedé", vn: Barthélemy, nn: Bedé, rolle: pate_vertreter, g: m, unterschrift: nein}
+      - {nr: 6, name: "Anne Mercadié", vn: Anne, nn: Mercadié, rolle: patin, g: w, unterschrift: nein}
   - nr: 184
     art: taufe
     datum: 1739-12-05
@@ -4248,15 +4248,15 @@ eintraege:
       sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Antoinette Reillé, Tochter des Raymond Reillé (Müller) und der Jeanne Conté, Eheleute in der Mühle von Ratié in dieser Pfarrei, ist am 2. Dezember 1739 geboren und am 5. Dezember getauft worden. Pate: Jean Andrieu (Weber) aus Réalville. Patin: Antoinette Portal, verheiratete Reillé. Lacroix, Vikar.
+      Antoinette Reillé, Tochter des Raymond Reillé (Müller) und der Jeanne Conté, Eheleute in der Mühle von Ratié in dieser Pfarrei, ist am 2. Dezember 1739 geboren und am 5. Dezember getauft worden. Pate: Jean Andrieu (Weber) aus Réalville. Patin: Antoinette Portal, verheiratete Reillé. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Die Eltern haben am 5. März 1737 geheiratet (C1737a-38). Die Patin Antoinette Portal ist die Mutter des Vaters."
     personen:
       - {nr: 1, name: "toinette reillé", vn: Antoinette, nn: Reillé, rolle: kind, g: w, ort: "Mühle Ratié (Caussade)"}
       - {nr: 2, name: "Raymond Reillé", vn: Raymond, nn: Reillé, rolle: vater, g: m, beruf: "meunier (Müller)", ort: "Mühle Ratié (Caussade)"}
       - {nr: 3, name: "jeanne conté", vn: Jeanne, nn: Conté, rolle: mutter, g: w, ort: "Mühle Ratié (Caussade)"}
-      - {nr: 4, name: "jean Andrieu", vn: Jean, nn: Andrieu, rolle: pate, g: m, beruf: "tisserand (Weber)", ort: "Réalville"}
-      - {nr: 5, name: "toinette portal de reillé", vn: Antoinette, nn: Portal, rolle: patin, g: w}
+      - {nr: 4, name: "jean Andrieu", vn: Jean, nn: Andrieu, rolle: pate, g: m, beruf: "tisserand (Weber)", ort: "Réalville", unterschrift: nein}
+      - {nr: 5, name: "toinette portal de reillé", vn: Antoinette, nn: Portal, rolle: patin, g: w, unterschrift: nein}
   - nr: 185
     art: begraebnis
     datum: 1739-12-06
@@ -4492,13 +4492,13 @@ eintraege:
       grand pere, marraine Margueritte ratié de martin sa grand mere qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Jean Donnedieu, Sohn des Jean Donnedieu (Zimmermann) und der Catherine Martin, Eheleute in hiesiger Stadt, ist am 24. Dezember 1739 geboren und am 27. Dezember getauft worden. Pate: Jean Donnedieu (Zimmermann) (der Großvater). Patin: Marguerite Ratié, verheiratete Martin (die Großmutter). Lacroix, Vikar.
+      Jean Donnedieu, Sohn des Jean Donnedieu (Zimmermann) und der Catherine Martin, Eheleute in hiesiger Stadt, ist am 24. Dezember 1739 geboren und am 27. Dezember getauft worden. Pate: Jean Donnedieu (Zimmermann) (der Großvater). Patin: Marguerite Ratié, verheiratete Martin (die Großmutter). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean donnedieu", vn: Jean, nn: Donnedieu, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "jean donnedieu", vn: Jean, nn: Donnedieu, rolle: vater, g: m, beruf: "charpentier (Zimmermann)", ort: "Caussade"}
       - {nr: 3, name: "catherine martin", vn: Catherine, nn: Martin, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "jean donnedieu", vn: Jean, nn: Donnedieu, rolle: pate, g: m, beruf: "charpentier (Zimmermann)"}
-      - {nr: 5, name: "Margueritte ratié de martin", vn: Marguerite, nn: Ratié, rolle: patin, g: w}
+      - {nr: 4, name: "jean donnedieu", vn: Jean, nn: Donnedieu, rolle: pate, g: m, beruf: "charpentier (Zimmermann)", unterschrift: nein}
+      - {nr: 5, name: "Margueritte ratié de martin", vn: Marguerite, nn: Ratié, rolle: patin, g: w, unterschrift: nein}
   - nr: 196
     art: taufe
     datum: 1739-12-27

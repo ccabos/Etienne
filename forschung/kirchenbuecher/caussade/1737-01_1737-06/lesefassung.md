@@ -1637,8 +1637,8 @@ Lacroix vic‹aire›   [links:] ne varietur   Liausu juge
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-53.1 | jean bajol | verstorben | Caussade; 10 Monate alt |  |
-| C1737a-53.2 | autre jean bajol hote | Vater | hôte (Gastwirt); Caussade |  |
-| C1737a-53.3 | jeanne Lacombe | Mutter | Caussade |  |
+| C1737a-53.2 | autre jean bajol hote | Vater | hôte (Gastwirt); Caussade | Jean Bajol, Gastwirt |
+| C1737a-53.3 | jeanne Lacombe | Mutter | Caussade | Jeanne Lacombe, verh. Bajol |
 | C1737a-53.4 | jean courtés | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
 
@@ -1841,8 +1841,8 @@ miquel, et marraine antoinette catusse, qui n'ont sçû signer. Feyt curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-60.1 | antoinette miquel | Kind | Caussade |  |
-| C1737a-60.2 | jean miquel | Vater | Caussade |  |
-| C1737a-60.3 | antoinette catusse | Mutter | Caussade |  |
+| C1737a-60.2 | jean miquel | Vater | Caussade | Jean Miquel |
+| C1737a-60.3 | antoinette catusse | Mutter | Caussade | Antoinette Catusse, verh. Miquel |
 | C1737a-60.4 | Raymond miquel | Pate | kann nicht unterschreiben |  |
 | C1737a-60.5 | antoinette catusse | Patin | Namensschwester der Mutter; kann nicht unterschreiben |  |
 | C1737a-60.6 | Feyt curé | Geistlicher | curé (Pfarrer von Caussade); Caussade; unterschreibt | Jean-Joseph Feyt, Pfarrer von Caussade |

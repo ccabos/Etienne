@@ -1480,7 +1480,7 @@ eintraege:
       signer.
       Lacroix vic.
     uebersetzung: |-
-      Marie Baudon, Ehefrau des Jean Loche (Steinmetz), etwa 53 Jahre alt, ist am 16. April 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil. Jean Delteil hat nicht unterschrieben, weil er es nicht kann. Lacroix, Vikar.
+      Marie Baudon, Ehefrau des Jean Loche (Steinmetz), etwa 53 Jahre alt, ist am 16. April 1741 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart ihres Ehemanns und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Marie baudon", vn: Marie, nn: Baudon, rolle: verstorben, g: w, alter: 53, ort: "Caussade"}
       - {nr: 2, name: "jean Loche", vn: Jean, nn: Loche, rolle: ehemann, g: m, beruf: "tailleur de pierre (Steinmetz)", ort: "Caussade", unterschrift: nein, bemerkung: "ist beim Begräbnis zugegen"}
@@ -3013,7 +3013,7 @@ eintraege:
       sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Françoise Caubin, Tochter des Pierre Caubin (Tagelöhner) und der Marie Roumeguié, Eheleute in hiesiger Stadt, etwa 18 Monate alt, ist am 18. August 1741 verstorben und am selben Tag [ohne Angabe des Ortes] begraben worden, in Gegenwart des François Grimal (Schneider). François Grimal hat nicht unterschrieben, weil er es nicht kann. Lacroix, Vikar.
+      Françoise Caubin, Tochter des Pierre Caubin (Tagelöhner) und der Marie Roumeguié, Eheleute in hiesiger Stadt, etwa 18 Monate alt, ist am 18. August 1741 verstorben und am selben Tag [ohne Angabe des Ortes] begraben worden, in Gegenwart ihres Vaters und des François Grimal (Schneider). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft Anfang 1740 (C1740-20)."
     personen:
@@ -3788,15 +3788,15 @@ eintraege:
       en presence de jean roques son pere et de jean roques son oncle qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Jean Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, fast zweieinhalb Jahre alt, ist am 29. September 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Roques (sein Vater) und des Jean Roques (sein Onkel). Lacroix, Vikar.
+      Jean Roques, Sohn des Jean Roques (Schuhmacher) und der Jeanne Granes, Eheleute in hiesiger Stadt, fast zweieinhalb Jahre alt, ist am 29. September 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Roques (sein Vater) und des Jean Roques (sein Onkel). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 12. April 1739 (C1739-49)."
     personen:
       - {nr: 1, name: "Jean roques", vn: Jean, nn: Roques, rolle: verstorben, g: m, alter: 2.5, ort: "Caussade"}
       - {nr: 2, name: "Jean roques", vn: Jean, nn: Roques, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
       - {nr: 3, name: "jeanne granes", vn: Jeanne, nn: Granes, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "Jean roques", vn: Jean, nn: Roques, rolle: zeuge, g: m}
-      - {nr: 5, name: "Jean roques", vn: Jean, nn: Roques, rolle: zeuge, g: m}
+      - {nr: 4, name: "Jean roques", vn: Jean, nn: Roques, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "Jean roques", vn: Jean, nn: Roques, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 159
     art: taufe
     datum: 1741-10-01
@@ -3811,15 +3811,15 @@ eintraege:
       année, parrein raymond petit, marreine Louise catusse qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Raymond Laveyrie, Sohn des Pierre Laveyrie (Schneider) und der Catherine Moulet, Eheleute im Dorf Le Grifolet in dieser Pfarrei, ist am 26. September 1741 geboren und am 1. Oktober getauft worden. Pate: Raymond Petit. Patin: Louise Catusse. Lacroix, Vikar.
+      Raymond Laveyrie, Sohn des Pierre Laveyrie (Schneider) und der Catherine Moulet, Eheleute im Dorf Le Grifolet in dieser Pfarrei, ist am 26. September 1741 geboren und am 1. Oktober getauft worden. Pate: Raymond Petit. Patin: Louise Catusse. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Der Vater stirbt vier Monate später mit etwa 28 Jahren (C1742-9)."
     personen:
       - {nr: 1, name: "raymond Laveyrie", vn: Raymond, nn: Laveyrie, rolle: kind, g: m, ort: "Grifolet (Caussade)"}
       - {nr: 2, name: "pierre Laveyrie", vn: Pierre, nn: Laveyrie, rolle: vater, g: m, beruf: "tailleur (Schneider)", ort: "Grifolet (Caussade)"}
       - {nr: 3, name: "catherine moulet", vn: Catherine, nn: Moulet, rolle: mutter, g: w, ort: "Grifolet (Caussade)"}
-      - {nr: 4, name: "raymond petit", vn: Raymond, nn: Petit, rolle: pate, g: m}
-      - {nr: 5, name: "Louise catusse", vn: Louise, nn: Catusse, rolle: patin, g: w}
+      - {nr: 4, name: "raymond petit", vn: Raymond, nn: Petit, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Louise catusse", vn: Louise, nn: Catusse, rolle: patin, g: w, unterschrift: nein}
   - nr: 160
     art: begraebnis
     datum: 1741-10-03
@@ -3858,15 +3858,15 @@ eintraege:
       presence de thomas pau son pere et d'Antoinne Aillet qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Pierre Pau, Sohn des Thomas Pau (Tagelöhner) und der Marie Rocques, Eheleute im Dorf Sol in dieser Pfarrei, fast zehn Monate alt, ist am 2. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Thomas Pau (sein Vater) und des Antoine Aillet. Lacroix, Vikar.
+      Pierre Pau, Sohn des Thomas Pau (Tagelöhner) und der Marie Rocques, Eheleute im Dorf Sol in dieser Pfarrei, fast zehn Monate alt, ist am 2. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Thomas Pau (sein Vater) und des Antoine Aillet. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 15. Januar 1741 (Nr. 5)."
     personen:
       - {nr: 1, name: "pierre pau", vn: Pierre, nn: Pau, rolle: verstorben, g: m, alter: 0.833, ort: "Sol (Caussade)"}
       - {nr: 2, name: "thomas pau", vn: Thomas, nn: Pau, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Sol (Caussade)"}
       - {nr: 3, name: "marie rocques", vn: Marie, nn: Rocques, rolle: mutter, g: w, ort: "Sol (Caussade)"}
-      - {nr: 4, name: "thomas pau", vn: Thomas, nn: Pau, rolle: zeuge, g: m}
-      - {nr: 5, name: "d'Antoinne Aillet", vn: Antoine, nn: Aillet, rolle: zeuge, g: m}
+      - {nr: 4, name: "thomas pau", vn: Thomas, nn: Pau, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "d'Antoinne Aillet", vn: Antoine, nn: Aillet, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 162
     art: begraebnis
     datum: 1741-10-05
@@ -3881,15 +3881,15 @@ eintraege:
       en presence d'hugues bouys son pere et de jean pierre bosq qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Hugues Bouys, Sohn des Hugues Bouys (Weber) und der Marguerite Rau, Eheleute in hiesiger Stadt, fast zehn Monate alt, ist am 5. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Hugues Bouys (sein Vater) und des Jean-Pierre Bosq. Lacroix, Vikar.
+      Hugues Bouys, Sohn des Hugues Bouys (Weber) und der Marguerite Rau, Eheleute in hiesiger Stadt, fast zehn Monate alt, ist am 5. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Hugues Bouys (sein Vater) und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 24. Dezember 1740 (C1740-178)."
     personen:
       - {nr: 1, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: verstorben, g: m, alter: 0.833, ort: "Caussade"}
       - {nr: 2, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
       - {nr: 3, name: "margueritte rau", vn: Marguerite, nn: Rau, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m}
+      - {nr: 4, name: "hugues bouys", vn: Hugues, nn: Bouys, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 163
     art: begraebnis
     datum: 1741-10-06
@@ -3905,14 +3905,14 @@ eintraege:
       n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Antoine Boyé (Arbeiter), wohnhaft auf dem Pachthof der Madame Gerlié in Pech Bas in dieser Pfarrei, etwa 82 Jahre alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Boyé (sein Sohn) und des Antoine Carbonel. Lacroix, Vikar.
+      Antoine Boyé (Arbeiter), wohnhaft auf dem Pachthof der Madame Gerlié in Pech Bas in dieser Pfarrei, etwa 82 Jahre alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Boyé (sein Sohn) und des Antoine Carbonel. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "„Meterie de Mme Gerlié“: der Pachthof einer Familie, aus der ein Jurist und ein Pfarrer kommen. Welche Frau Gerlié gemeint ist, bleibt offen."
     personen:
       - {nr: 1, name: "Antoine boyé", vn: Antoine, nn: Boyé, rolle: verstorben, g: m, alter: 82, beruf: "travailleur (Arbeiter)", ort: "Pech Bas (Caussade)"}
       - {nr: 2, name: "m<ada>me gerlié", nn: Gerlié, rolle: erwaehnt, g: w, stand: Dame, bemerkung: "Besitzerin des Pachthofs in Pech Bas"}
-      - {nr: 3, name: "jean boyé", vn: Jean, nn: Boyé, rolle: zeuge, g: m}
-      - {nr: 4, name: "d'Antoine carbonel", vn: Antoine, nn: Carbonel, rolle: zeuge, g: m}
+      - {nr: 3, name: "jean boyé", vn: Jean, nn: Boyé, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 4, name: "d'Antoine carbonel", vn: Antoine, nn: Carbonel, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 164
     art: begraebnis
     datum: 1741-10-06
@@ -3927,15 +3927,15 @@ eintraege:
       de cette par<oisse> en presence de son pere et de jean boyé qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Etienne Fites, Sohn des Guillaume Fites (Tagelöhner) und der Jeanne Ponset, Eheleute im Dorf Julia in dieser Pfarrei, zwei Jahre und fast drei Monate alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Guillaume Fites (sein Vater) und des Jean Boyé. Lacroix, Vikar.
+      Etienne Fites, Sohn des Guillaume Fites (Tagelöhner) und der Jeanne Ponset, Eheleute im Dorf Julia in dieser Pfarrei, zwei Jahre und fast drei Monate alt, ist am 5. Oktober 1741 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Guillaume Fites (sein Vater) und des Jean Boyé. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 21. Juli 1739 (C1739-104)."
     personen:
       - {nr: 1, name: "Etienne fites", vn: Etienne, nn: Fites, rolle: verstorben, g: m, alter: 2.25, ort: "Julia (Caussade)"}
       - {nr: 2, name: "guillaume fites", vn: Guillaume, nn: Fites, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Julia (Caussade)"}
       - {nr: 3, name: "jeanne ponset", vn: Jeanne, nn: Ponset, rolle: mutter, g: w, ort: "Julia (Caussade)"}
-      - {nr: 4, name: "son pere", vn: Guillaume, nn: Fites, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean boyé", vn: Jean, nn: Boyé, rolle: zeuge, g: m}
+      - {nr: 4, name: "son pere", vn: Guillaume, nn: Fites, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean boyé", vn: Jean, nn: Boyé, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 165
     art: taufe
     datum: 1741-10-08
@@ -3953,6 +3953,7 @@ eintraege:
       Françoise-Marie Barthe, Tochter des Jean Barthe (Arbeiter) und der Marguerite Bec, Eheleute in Roucou in dieser Pfarrei, ist am 8. Oktober 1741 geboren und am selben Tag getauft worden. Pate: Pierre Barthe (ihr Onkel). Patin: Marie Barthe (ihre Tante). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Roucou liegt gleich vor der Stadt. Dort trafen sich nach einem Brief von 1756 die Protestanten von Caussade am Gründonnerstag (S1908-23). Über die Familie Barthe sagt das nichts."
+      - "Im November 1742 steht dabei, wem der Hof gehört: einem Sieur Rossal (C1742-158). Ein Rossal-Delisle hat auch den Brief von 1756 geschrieben."
     personen:
       - {nr: 1, name: "françoise Marie barthe", vn: Françoise-Marie, nn: Barthe, rolle: kind, g: w, ort: "Roucou (Caussade)"}
       - {nr: 2, name: "jean barthe", vn: Jean, nn: Barthe, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Roucou (Caussade)"}
@@ -4087,15 +4088,15 @@ eintraege:
       cette par<oisse> en presence de jean marnieres son frere et de jean pierre bosc qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Antoinette Marnières, Tochter des Guillaume Marnières (Arbeiter) und der Anne Condi, Eheleute im Dorf Souillé in dieser Pfarrei, fast neun Monate alt, ist am 21. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Marnières (ihr Bruder) und des Jean-Pierre Bosc. Lacroix, Vikar.
+      Antoinette Marnières, Tochter des Guillaume Marnières (Arbeiter) und der Anne Condi, Eheleute im Dorf Souillé in dieser Pfarrei, fast neun Monate alt, ist am 21. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Marnières (ihr Bruder) und des Jean-Pierre Bosc. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 2. Februar 1741 (Nr. 11)."
     personen:
       - {nr: 1, name: "toinette Marnieres", vn: Antoinette, nn: Marnières, rolle: verstorben, g: w, alter: 0.75, ort: "Souillé (Caussade)"}
       - {nr: 2, name: "guillaume Marnieres", vn: Guillaume, nn: Marnières, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: "Souillé (Caussade)"}
       - {nr: 3, name: "d'Anne condi", vn: Anne, nn: Condi, rolle: mutter, g: w, ort: "Souillé (Caussade)"}
-      - {nr: 4, name: "jean marnieres", vn: Jean, nn: Marnières, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean pierre bosc", vn: Jean-Pierre, nn: Bosc, rolle: zeuge, g: m}
+      - {nr: 4, name: "jean marnieres", vn: Jean, nn: Marnières, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean pierre bosc", vn: Jean-Pierre, nn: Bosc, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 172
     art: begraebnis
     datum: 1741-10-23
@@ -4174,15 +4175,15 @@ eintraege:
       matthieu bosc son pere et jean crantele cordonier qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Jean Bosc, Sohn des Mathieu Bosc (Maurer) und der Marie Gridou, Eheleute in hiesiger Stadt, sechs Jahre und fast drei Monate alt, ist am 26. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Mathieu Bosc (sein Vater) und des Jean Crantelle (Schuhmacher). Lacroix, Vikar.
+      Jean Bosc, Sohn des Mathieu Bosc (Maurer) und der Marie Gridou, Eheleute in hiesiger Stadt, sechs Jahre und fast drei Monate alt, ist am 26. Oktober 1741 verstorben und am selben Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Mathieu Bosc (sein Vater) und des Jean Crantelle (Schuhmacher). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Bruder des Jean-Pierre Bosq, der im Februar 1738 getauft wurde (C1738-37)."
     personen:
       - {nr: 1, name: "Jean bosc", vn: Jean, nn: Bosc, rolle: verstorben, g: m, alter: 6.25, ort: "Caussade"}
       - {nr: 2, name: "matthieu bosc", vn: Mathieu, nn: Bosc, rolle: vater, g: m, beruf: "maçon (Maurer)", ort: "Caussade"}
       - {nr: 3, name: "Marie gridou", vn: Marie, nn: Gridou, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "matthieu bosc", vn: Mathieu, nn: Bosc, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean crantele", vn: Jean, nn: Crantelle, rolle: zeuge, g: m, beruf: "cordonnier (Schuhmacher)"}
+      - {nr: 4, name: "matthieu bosc", vn: Mathieu, nn: Bosc, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean crantele", vn: Jean, nn: Crantelle, rolle: zeuge, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: nein}
   - nr: 176
     art: heirat
     datum: 1741-10-27
@@ -4562,7 +4563,7 @@ eintraege:
       presence de pierre pichon son pere et de jean delteil qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Jean Pichon, Sohn des Pierre Pichon (Schneider) und der Pétronille Delluc, Eheleute in hiesiger Stadt, fast zwei Jahre alt, ist am 27. November 1741 verstorben und am selben Tag in der Kirche der Rekollekten begraben worden, in Gegenwart des Pierre Pichon (sein Vater) und des Jean Delteil. Lacroix, Vikar.
+      Jean Pichon, Sohn des Pierre Pichon (Schneider) und der Pétronille Delluc, Eheleute in hiesiger Stadt, fast zwei Jahre alt, ist am 27. November 1741 verstorben und am selben Tag in der Kirche der Rekollekten begraben worden, in Gegenwart des Pierre Pichon (sein Vater) und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Getauft am 28. Februar 1740 (C1740-26). Dort heißt die Mutter Perrette, eine Kurzform von Pétronille."
       - "Begraben in der Kirche der Rekollekten."
@@ -4570,8 +4571,8 @@ eintraege:
       - {nr: 1, name: "Jean pichon", vn: Jean, nn: Pichon, rolle: verstorben, g: m, alter: 2, ort: "Caussade"}
       - {nr: 2, name: "pierre pichon", vn: Pierre, nn: Pichon, rolle: vater, g: m, beruf: "tailleur d'habits (Schneider)", ort: "Caussade"}
       - {nr: 3, name: "petronille delluc", vn: Pétronille, nn: Delluc, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "pierre pichon", vn: Pierre, nn: Pichon, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m}
+      - {nr: 4, name: "pierre pichon", vn: Pierre, nn: Pichon, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 192
     art: heirat
     datum: 1741-11-30
@@ -4592,6 +4593,7 @@ eintraege:
       - "Einer der wenigen Einträge des Pfarrers Feyt. Anders als sein Vikar nennt er weder Eltern noch Berufe."
       - "Der Zeuge Pierre Cabos kann schreiben. Damit ist es sehr wahrscheinlich der Schuhmacher: Der Weber Pierre Cabos konnte es nicht, und die Unterschrift gleicht denen des Schuhmachers vom Januar und Mai 1740 (C1740-2, C1740-5, C1740-80). Laurens Cabos, Etiennes Vater, unterschrieb 1737 ganz anders, mit großem verschlungenem C (C1737-6)."
       - "Auch der Zeuge Jean-Pierre Bosc unterschreibt, „bosc“. Der ständige Begräbniszeuge Jean-Pierre Bosq kann nach den Worten des Vikars nicht schreiben. Entweder sind es zwei Männer, oder einer der Einträge ist ungenau."
+      - "1742 unterschreibt ein Jean-Pierre Bosc bei sechs weiteren Trauungen (C1742-76, C1742-118, C1742-123, C1742-145, C1742-155, C1742-161). Vielleicht hatte der Zeuge schreiben gelernt."
     personen:
       - {nr: 1, name: "Raymond Grieumard", vn: Raymond, nn: Grieumard, rolle: braeutigam, g: m, ort: "Caussade"}
       - {nr: 2, name: "jeanne Periéz", vn: Jeanne, nn: Périé, rolle: braut, g: w, ort: "Caussade"}
@@ -4817,15 +4819,15 @@ eintraege:
       signer.
       Lacroix vic.
     uebersetzung: |-
-      Jeanne Lugan, Tochter des Michel Lugan (Bauer mit eigenem Gespann) und der Raymonde Cagnac, Eheleute im Dorf Grieumard in dieser Pfarrei, ist am 26. Dezember 1741 geboren und am folgenden Tag getauft worden. Pate: Antoine Cagnac (ihr Großvater). Patin: Jeanne Cayla (ihre Großmutter). Lacroix, Vikar.
+      Jeanne Lugan, Tochter des Michel Lugan (Bauer mit eigenem Gespann) und der Raymonde Cagnac, Eheleute im Dorf Grieumard in dieser Pfarrei, ist am 26. Dezember 1741 geboren und am folgenden Tag getauft worden. Pate: Antoine Cagnac (ihr Großvater). Patin: Jeanne Cayla (ihre Großmutter). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Die Eltern hatten im September 1740 geheiratet (C1740-130)."
     personen:
       - {nr: 1, name: "Jeanne Lugan", vn: Jeanne, nn: Lugan, rolle: kind, g: w, ort: "Grieumard (Caussade)"}
       - {nr: 2, name: "Michel Lugan", vn: Michel, nn: Lugan, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Grieumard (Caussade)"}
       - {nr: 3, name: "raymonde cagnhac", vn: Raymonde, nn: Cagnac, rolle: mutter, g: w, ort: "Grieumard (Caussade)"}
-      - {nr: 4, name: "Antoinne — cagnach", vn: Antoine, nn: Cagnac, rolle: pate, g: m}
-      - {nr: 5, name: "jeanne cayla de lugan", vn: Jeanne, nn: Cayla, rolle: patin, g: w}
+      - {nr: 4, name: "Antoinne — cagnach", vn: Antoine, nn: Cagnac, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "jeanne cayla de lugan", vn: Jeanne, nn: Cayla, rolle: patin, g: w, unterschrift: nein}
   - nr: 202
     art: taufe
     datum: 1741-12-27

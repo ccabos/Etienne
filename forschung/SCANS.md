@@ -2,7 +2,7 @@
 
 # Welche Scans sind schon da?
 
-220 Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, 213 davon aus Ancestry-Filmen der Sammlung 62342.
+245 Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, 238 davon aus Ancestry-Filmen der Sammlung 62342.
 
 **So prüfst du ein Bild:** Ancestry nennt eine Datei beim Herunterladen zum Beispiel `i1686357-00419.jpg`. Vorn steht der Film, hinten das Bild. Beides steht auch in der Adresszeile. Der Betrachter selbst zählt um eins höher: „Bild 420 von 500“ ist `00419`.
 
@@ -20,7 +20,7 @@
 | i1686357 | 00483 bis 00499 | 17 | Caussade | 4.1.1740 – 10.8.1740 | [C1740](kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | i1686358 | 00000 bis 00010 | 11 | Caussade | 15.8.1740 – 30.12.1740 | [C1740](kirchenbuecher/caussade/1740-01_1740-12/lesefassung.md) |
 | i1686358 | 00011 bis 00043 | 33 | Caussade | 1.1.1741 – 31.12.1741 | [C1741](kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) |
-| i1686358 | 00044 bis 00047 | 4 | Caussade | 4.1.1742 – 4.3.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) |
+| i1686358 | 00044 bis 00072 | 29 | Caussade | 4.1.1742 – 29.12.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) |
 | i1687216 | 00017 | 1 | Bioule | 2.11.1771 – 8.12.1771 | [B1771](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | i1687279 | 00180 bis 00188 | 9 | Le Colombier (bei Caussade) | 3.1.1730 – 27.2.1731 | [LC1730](kirchenbuecher/le-colombier/1730-01_1731-02/lesefassung.md) |
 | i1687280 | 00300 bis 00305 | 6 | Saint-Sernin de Montevols (bei Caussade) | 2.1.1731 – 16.9.1732 | [MS1731](kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md) |
@@ -37,7 +37,7 @@
 
 | Film | Bilder | Was dort steht oder stehen könnte |
 |---|---|---|
-| i1686358 | 00048 bis 00110 | Caussade, März 1742 bis etwa Ende 1743 (geschätzt): jüngere Geschwister von Etienne, vor allem Anne (um 1742). **Am wichtigsten** |
+| i1686358 | 00073 bis 00180 | Caussade, 1743 bis Ende 1747 (geschätzt): weitere Geschwister von Etienne, etwa der Bruder, der 1769 in der Karibik starb. **Am wichtigsten** |
 | i1687280 | 00326 bis 00425 | Saint-Sernin, Februar 1738 bis Ende 1754: Vorname des Sieur Cabos und Name seines Hofs |
 | i1687280 | 00280 bis 00299 | wahrscheinlich Saint-Sernin vor 1731: seit wann der Sieur Cabos dort einen Hof hatte |
 | i1687280 | 00460 bis 00470 | Saint-Sernin um September 1761 (Bildnummern geschätzt): die Verhaftung von Pastor Rochette |
@@ -205,10 +205,35 @@ Die Links führen zu Ancestry und gehen nur mit Zugang.
 | [00041](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00041) | Caussade | 21.11.1741 – 2.12.1741 | [C1741](kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | `i1686358-00041.jpg` |
 | [00042](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00042) | Caussade | 2.12.1741 – 27.12.1741 | [C1741](kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | `i1686358-00042.jpg` |
 | [00043](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00043) | Caussade | 27.12.1741 – 31.12.1741 | [C1741](kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | `i1686358-00043.jpg` |
-| [00044](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00044) | Caussade | 4.1.1742 – 13.1.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | `i1686358-00044.jpg` |
-| [00045](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00045) | Caussade | 14.1.1742 – 1.2.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | `i1686358-00045.jpg` |
-| [00046](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00046) | Caussade | 1.2.1742 – 15.2.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | `i1686358-00046.jpg` |
-| [00047](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00047) | Caussade | 15.2.1742 – 4.3.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-03/lesefassung.md) | `i1686358-00047.jpg` |
+| [00044](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00044) | Caussade | 4.1.1742 – 13.1.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00044.jpg` |
+| [00045](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00045) | Caussade | 14.1.1742 – 1.2.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00045.jpg` |
+| [00046](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00046) | Caussade | 1.2.1742 – 15.2.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00046.jpg` |
+| [00047](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00047) | Caussade | 15.2.1742 – 4.3.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00047.jpg` |
+| [00048](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00048) | Caussade | 4.3.1742 – 21.3.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00048.jpg` |
+| [00049](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00049) | Caussade | 21.3.1742 – 12.4.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00049.jpg` |
+| [00050](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00050) | Caussade | 12.4.1742 – 18.4.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00050.jpg` |
+| [00051](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00051) | Caussade | 25.4.1742 – 2.5.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00051.jpg` |
+| [00052](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00052) | Caussade | 2.5.1742 – 6.5.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00052.jpg` |
+| [00053](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00053) | Caussade | 8.5.1742 – 22.5.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00053.jpg` |
+| [00054](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00054) | Caussade | 1.6.1742 – 4.6.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00054.jpg` |
+| [00055](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00055) | Caussade | 4.6.1742 – 17.6.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00055.jpg` |
+| [00056](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00056) | Caussade | 19.6.1742 – 27.6.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00056.jpg` |
+| [00057](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00057) | Caussade | 27.6.1742 – 10.7.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00057.jpg` |
+| [00058](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00058) | Caussade | 12.7.1742 – 20.7.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00058.jpg` |
+| [00059](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00059) | Caussade | 22.7.1742 – 29.7.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00059.jpg` |
+| [00060](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00060) | Caussade | 30.7.1742 – 9.8.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00060.jpg` |
+| [00061](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00061) | Caussade | 12.8.1742 – 26.8.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00061.jpg` |
+| [00062](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00062) | Caussade | 27.8.1742 – 29.8.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00062.jpg` |
+| [00063](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00063) | Caussade | 29.8.1742 – 13.9.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00063.jpg` |
+| [00064](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00064) | Caussade | 16.9.1742 – 23.9.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00064.jpg` |
+| [00065](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00065) | Caussade | 25.9.1742 – 30.9.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00065.jpg` |
+| [00066](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00066) | Caussade | 5.10.1742 – 14.10.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00066.jpg` |
+| [00067](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00067) | Caussade | 14.10.1742 – 22.10.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00067.jpg` |
+| [00068](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00068) | Caussade | 26.10.1742 – 18.11.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00068.jpg` |
+| [00069](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00069) | Caussade | 18.11.1742 – 25.11.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00069.jpg` |
+| [00070](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00070) | Caussade | 26.11.1742 – 3.12.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00070.jpg` |
+| [00071](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00071) | Caussade | 3.12.1742 – 14.12.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00071.jpg` |
+| [00072](https://www.ancestry.de/imageviewer/collections/62342/images/i1686358-00072) | Caussade | 26.12.1742 – 29.12.1742 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | `i1686358-00072.jpg` |
 
 ### Film i1687216
 

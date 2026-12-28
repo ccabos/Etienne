@@ -45,13 +45,13 @@ eintraege:
       toinette ramondou nons signés pour ne sçavoir.
       Lacroix vic.
     uebersetzung: |-
-      Jean Pellegarric, Sohn des Jean Pellegarric (Zimmermann) und der Marie Longagne, Eheleute im Dorf La Rengade in dieser Pfarrei, ist am 7. September 1738 geboren und am folgenden Tag getauft worden. Pate: Jean Longagne. Patin: Antoinette Ramondou. Lacroix, Vikar.
+      Jean Pellegarric, Sohn des Jean Pellegarric (Zimmermann) und der Marie Longagne, Eheleute im Dorf La Rengade in dieser Pfarrei, ist am 7. September 1738 geboren und am folgenden Tag getauft worden. Pate: Jean Longagne. Patin: Antoinette Ramondou. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean pelleguarric", vn: Jean, nn: Pellegarric, rolle: kind, g: m, ort: "La Rengade (Caussade)"}
       - {nr: 2, name: "jean pelleguarric", vn: Jean, nn: Pellegarric, rolle: vater, g: m, beruf: "charpentier (Zimmermann)", ort: "La Rengade (Caussade)"}
       - {nr: 3, name: "marie Longagne", vn: Marie, nn: Longagne, rolle: mutter, g: w, ort: "La Rengade (Caussade)"}
-      - {nr: 4, name: "jean Longagne", vn: Jean, nn: Longagne, rolle: pate, g: m}
-      - {nr: 5, name: "toinette ramondou", vn: Antoinette, nn: Ramondou, rolle: patin, g: w}
+      - {nr: 4, name: "jean Longagne", vn: Jean, nn: Longagne, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "toinette ramondou", vn: Antoinette, nn: Ramondou, rolle: patin, g: w, unterschrift: nein}
   - nr: 2
     art: begraebnis
     datum: 1738-09-14

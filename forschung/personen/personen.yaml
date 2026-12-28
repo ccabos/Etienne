@@ -14,6 +14,7 @@ personen:
       - {id: S1760-1.3, sicherheit: wahrscheinlich, grund: "Name und Ort; das Original des Vertrags fehlt"}
       - {id: R1771-4.5, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: MS1732-21.6, sicherheit: möglich, grund: "„Sr Cabos“, 1734 Besitzer eines Pachthofs; Titel und Zeit passen, 1760 verschenkt Laurens Weizenfelder; der Vorname fehlt, auch sein Vater oder ein Bruder kommt in Frage"}
+      - {id: C1742-125.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
     notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771), ein sozialer Aufstieg."
   marie-rey:
     name: Marie Rey
@@ -24,6 +25,7 @@ personen:
       - {id: C1737-6.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1747-7.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: R1771-4.6, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-125.3, sicherheit: sicher, grund: "Name und Ehemann"}
   etienne-cabos:
     name: Etienne Cabos
     kreis: Kernfamilie Cabos
@@ -43,9 +45,11 @@ personen:
   anne-cabos:
     name: Anne Cabos
     kreis: Kernfamilie Cabos
-    leben: "* um 1742"
+    leben: "* 20. September 1742, getauft am 21. September 1742 in Caussade; heiratet am 2. Oktober 1771 in Réalville"
     erwaehnungen:
       - {id: R1771-4.2, sicherheit: sicher}
+      - {id: C1742-125.1, sicherheit: sicher, grund: "Name, Vater und Mutter; das Alter bei der Hochzeit passt auf zwölf Tage genau"}
+    notiz: "Paten waren der Kaufmann Jacques Darquier und seine Frau Anne Barthoumieu."
   jean-cabos:
     name: Jean Cabos
     kreis: Kernfamilie Cabos
@@ -108,6 +112,9 @@ personen:
       - {id: C1741-74.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-169.4, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
       - {id: C1741-193.7, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
+      - {id: C1742-146.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-44.10, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
+      - {id: C1742-95.7, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
   thomas-thuet:
     name: "Thomas Thuet der Jüngere, Kaufmann"
     kreis: Thuet und Palmié
@@ -158,13 +165,14 @@ personen:
   thomas-palmie-arzt:
     name: "Thomas Palmié, Arzt in Caussade"
     kreis: Thuet und Palmié
-    leben: "kauft 1733 das Gut Campieu von seinem Bruder Etienne; 1741 in Caussade, verheiratet mit Jeanne de Carbon"
+    leben: "kauft 1733 das Gut Campieu von seinem Bruder Etienne; 1741–1742 in Caussade, verheiratet mit Jeanne de Carbon"
     erwaehnungen:
       - {id: S1908-21.2, sicherheit: sicher}
       - {id: MS1735-25.6, sicherheit: sicher, grund: "„sieur palmié medecin“: Name, Beruf und Grundbesitz; ein zweiter Arzt dieses Namens ist nicht bekannt"}
       - {id: MS1732-13.6, sicherheit: wahrscheinlich, grund: "„sieur Palmié“ mit Pachthof in derselben Pfarrei, sieben Monate nach dem Kauf von Campieu; der Vorname fehlt"}
       - {id: C1741-178.2, sicherheit: sicher, grund: "Name und Beruf „docteur en medecine“"}
-    notiz: "Sein Pachthof in Saint-Sernin de Montevols ist wahrscheinlich das Gut Campieu, auf dem die Familie ihr Grab hatte. Doktor der medizinischen Fakultät von Montpellier. 1741 lässt er einen Sohn taufen; der abwesende Pate ist sehr wahrscheinlich der Weinhändler Palmié in Berlin."
+      - {id: C1742-164.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+    notiz: "Sein Pachthof in Saint-Sernin de Montevols ist wahrscheinlich das Gut Campieu, auf dem die Familie ihr Grab hatte. Doktor der medizinischen Fakultät von Montpellier. 1741 lässt er einen Sohn taufen; der abwesende Pate ist sehr wahrscheinlich der Weinhändler Palmié in Berlin. Ein zweiter Sohn, Pierre-Thomas, wird am 5. Dezember 1742 getauft; Pate ist Pierre de Carbon, Rat am Parlement von Toulouse."
   jacques-thuet-forst:
     name: "Jacques Thuet, Einnehmer der Forstverwaltung"
     kreis: Thuet und Palmié
@@ -382,6 +390,22 @@ personen:
       - {id: C1742-4.5, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
       - {id: C1742-5.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
       - {id: C1742-19.5, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-33.2, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-56.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-79.9, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-86.10, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-96.5, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-99.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-103.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-112.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-121.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-122.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-128.2, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-129.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-138.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-142.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-144.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-145.12, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
   antoine-bosc:
     name: Antoine Bosc
     kreis: Ortspersonal
@@ -741,6 +765,7 @@ personen:
       - {id: R1771-4.9, sicherheit: möglich, grund: "Name; 1771 Advokat, 34 Jahre Abstand"}
       - {id: C1739-82.8, sicherheit: wahrscheinlich, grund: "seltener Vorname, unterschreibt"}
       - {id: C1739-125.4, sicherheit: wahrscheinlich, grund: "seltener Vorname, unterschreibt"}
+      - {id: C1742-146.4, sicherheit: wahrscheinlich, grund: "Name, Beruf und Unterschrift"}
   raymond-liausu:
     name: "Raymond Liausu, Richter von Caussade"
     kreis: Oberschicht von Caussade
@@ -762,6 +787,7 @@ personen:
       - {id: C1741-62.9, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
       - {id: C1741-90.5, sicherheit: sicher, grund: "Name und Amt"}
       - {id: C1742-0.2, sicherheit: sicher, grund: "Amt und Unterschrift"}
+      - {id: C1742-55.5, sicherheit: sicher, grund: "Amt und Unterschrift; Großvater des Kindes"}
     notiz: "Gibt am 13. Juni 1741 seine Tochter Marguerite dem Pierre de Méric de Bellefon."
   jean-saleles:
     name: "Jean Salèles, Gerber und Händler"
@@ -775,6 +801,7 @@ personen:
       - {id: C1739-1.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1740-154.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-153.9, sicherheit: sicher, grund: "Name und Unterschrift"}
+      - {id: C1742-44.8, sicherheit: wahrscheinlich, grund: "Name, Beruf und Unterschrift"}
   jean-molinie-kaufmann:
     name: "Jean Molinié, Kaufmann"
     kreis: Kaufleute in Caussade
@@ -798,11 +825,12 @@ personen:
       - {id: C1738b-12.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-65.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1741-196.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-56.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
     notiz: "1753 leben in Rotterdam der Pastor Jean Dumas und sein Vetter Pierre aus dem Raum Caussade (S1908-4). Verwandtschaft nicht belegt."
   jacques-massieye:
     name: "Jacques Massieye, Kaufmann aus der Dauphiné"
     kreis: Kaufleute in Caussade
-    leben: "1737–1741 in Caussade, aus La Roche in der Dauphiné; heiratet am 25. Juni 1737 und sehr wahrscheinlich als Witwer am 27. September 1740"
+    leben: "1737–1742 in Caussade, aus La Roche in der Dauphiné; heiratet am 25. Juni 1737 und sehr wahrscheinlich als Witwer am 27. September 1740"
     erwaehnungen:
       - {id: C1737a-81.1, sicherheit: sicher}
       - {id: C1737a-50.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift; Patin ist seine spätere Frau"}
@@ -811,6 +839,7 @@ personen:
       - {id: C1740-131.1, sicherheit: wahrscheinlich, grund: "Name, Beruf, Vater Barthélemy und dieselbe Unterschrift wie 1737; die Mutter heißt hier aber Bonnefoy statt Arduin"}
       - {id: C1741-146.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-73.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-97.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-ouvrie:
     name: "Marguerite Ouvrié"
     kreis: Kaufleute in Caussade
@@ -870,6 +899,7 @@ personen:
       - {id: C1738-90.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-101.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-20.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-43.10, sicherheit: sicher, grund: "Name; Bruder der Braut"}
   jean-aurel:
     name: "Jean Aurel, Vater der Zwillinge"
     kreis: Familien in Caussade
@@ -880,6 +910,7 @@ personen:
       - {id: C1739-4.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-155.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1742-16.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-51.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   francoise-sol:
     name: "Françoise Sol, verh. Aurel"
     kreis: Familien in Caussade
@@ -890,6 +921,7 @@ personen:
       - {id: C1739-4.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-155.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1742-16.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-51.3, sicherheit: sicher, grund: "Name und Ehemann"}
   guillaume-massip:
     name: "Guillaume Massip, Sergeweber"
     kreis: Familien in Caussade
@@ -1691,7 +1723,7 @@ personen:
   pierre-cabos-weber:
     name: "Pierre Cabos, Weber"
     kreis: Cabos in Caussade
-    leben: "1737–1740 in Caussade, Sohn des Joseph Cabos und der Marie Combes, verheiratet mit Jeanne Segond"
+    leben: "1737–1742 in Caussade, Sohn des Joseph Cabos und der Marie Combes, verheiratet mit Jeanne Segond"
     erwaehnungen:
       - {id: C1737-22.2, sicherheit: sicher}
       - {id: C1737b-20.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -1701,17 +1733,20 @@ personen:
       - {id: C1739-143.3, sicherheit: möglich, grund: "Name; kann wie der Weber nicht schreiben; Neffe der Elisabeth Pagès"}
       - {id: C1740-29.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-69.8, sicherheit: wahrscheinlich, grund: "Name; kann wie der Weber nicht schreiben"}
+      - {id: C1742-120.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-157.5, sicherheit: sicher, grund: "Name, Beruf; Onkel des Kindes, schreibunkundig"}
     notiz: "Kann nicht schreiben. Der Schuhmacher gleichen Namens ist sein Bruder (C1740-5). Der Zeuge Pierre Cabos beim Begräbnis des Kindes (C1737-22.4) ist wohl der Vater selbst. Verwandtschaft mit Laurens Cabos nicht belegt. Im Februar 1740 bekommt er wieder eine Tochter Marguerite; die erste war im Mai 1739 gestorben."
 
   jeanne-segond-cabos:
     name: "Jeanne Segond, verh. Cabos"
     kreis: Cabos in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-22.3, sicherheit: sicher}
       - {id: C1737b-20.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-70.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-29.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-120.3, sicherheit: sicher, grund: "Name und Ehemann"}
 
   pierre-cabos-1735:
     name: "Pierre Cabos, Sohn des Webers"
@@ -1798,6 +1833,8 @@ personen:
       - {id: C1740-124.4, sicherheit: sicher, grund: "Name und Beruf"}
       - {id: C1740-177.6, sicherheit: sicher, grund: "Name und Beruf"}
       - {id: C1741-91.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: C1742-163.5, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: C1742-166.4, sicherheit: sicher, grund: "Name und Beruf"}
 
   louis-lacau:
     name: "Louis Lacau, Schmied"
@@ -1819,7 +1856,7 @@ personen:
   jean-combarieu-kaufmann:
     name: "Jean Combarieu, Kaufmann"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-26.5, sicherheit: sicher}
       - {id: C1737a-65.5, sicherheit: wahrscheinlich, grund: "Name und Unterschrift; beide Male vertritt er einen abwesenden Paten"}
@@ -1829,6 +1866,7 @@ personen:
       - {id: C1739-131.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-159.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1740-111.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-29.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
 
   pierre-daynes-bouys:
     name: "Pierre Daynés aus Bouys"
@@ -1917,31 +1955,35 @@ personen:
   marguerite-cabos-patin:
     name: "Marguerite Cabos, verh. Veyrès"
     kreis: Cabos in Caussade
-    leben: "1737–1740 in Caussade, kann nicht schreiben; heiratet am 8. Januar 1740 den Schuhmacher Jean Veyrès"
+    leben: "1737–1742 in Caussade, kann nicht schreiben; heiratet am 8. Januar 1740 den Schuhmacher Jean Veyrès"
     erwaehnungen:
       - {id: C1737b-20.5, sicherheit: sicher}
       - {id: C1740-5.4, sicherheit: wahrscheinlich, grund: "Name; 1737 Patin bei der Tochter des Webers, der 1740 ihr Bruder heißt"}
       - {id: C1740-29.5, sicherheit: wahrscheinlich, grund: "Name; Schwester des Vaters und schon 1737 Patin eines seiner Kinder"}
       - {id: C1740-179.3, sicherheit: sicher, grund: "Name und Ehemann"}
-    notiz: "Tochter des Joseph Cabos und der Marie Combes, Schwester der beiden Pierre."
+      - {id: C1742-134.3, sicherheit: sicher, grund: "Name; Marie Combes, ihre Mutter, ist die Patin"}
+      - {id: C1742-157.3, sicherheit: sicher, grund: "Name und Ehemann; der Weber Pierre Cabos heißt Onkel des Kindes"}
+    notiz: "Tochter des Joseph Cabos und der Marie Combes, Schwester der beiden Pierre. 1742 heißt ihr Mann nicht mehr Jean, sondern Gabriel Veyrès (C1742-134, C1742-157)."
   antoine-thuet:
     name: "Antoine Thuet, Tuchunternehmer"
     kreis: Thuet und Palmié
-    leben: "1737 und 1738 in Caussade, verheiratet mit Jeanne Fournier; 1760 wahrscheinlich noch am Leben"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Fournier; 1760 wahrscheinlich noch am Leben"
     erwaehnungen:
       - {id: C1737b-29.2, sicherheit: sicher}
       - {id: C1738-118.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: S1760-1.9, sicherheit: wahrscheinlich, grund: "Name; als Mann einer Fournier passt er genau als Onkel der Braut Jeanne Fournier"}
       - {id: C1740-84.2, sicherheit: sicher, grund: "Name und Ehefrau"}
-    notiz: "1760 ist ein Antoine Thuet Onkel der Braut Jeanne Fournier (S1760-1). Das passt, weil auch seine Frau eine Fournier war."
+      - {id: C1742-75.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+    notiz: "1760 ist ein Antoine Thuet Onkel der Braut Jeanne Fournier (S1760-1). Das passt, weil auch seine Frau eine Fournier war. Ein Sohn Raymond wird am 10. Juni 1742 getauft."
   jeanne-fournier-thuet:
     name: "Jeanne Fournier, verh. Thuet"
     kreis: Thuet und Palmié
-    leben: "1737 und 1738 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-29.3, sicherheit: sicher}
       - {id: C1738-118.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-84.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-75.3, sicherheit: sicher, grund: "Name und Ehemann"}
     notiz: "Nicht die Frau des Jean Cabos, sondern wahrscheinlich deren Tante."
   anne-francoise-abert:
     name: "Anne-Françoise Abert, verh. Prunes"
@@ -1988,12 +2030,13 @@ personen:
   marguerite-liausu:
     name: "Marguerite Liausu, verh. de Bellefon"
     kreis: Oberschicht von Caussade
-    leben: "1737–1741 in Caussade; heiratet am 13. Juni 1741"
+    leben: "1737–1742 in Caussade; heiratet am 13. Juni 1741"
     erwaehnungen:
       - {id: C1737a-4.5, sicherheit: sicher}
       - {id: C1737b-43.5, sicherheit: wahrscheinlich, grund: "Name; beide Male Patin mit Unterschrift"}
       - {id: C1740-87.5, sicherheit: sicher, grund: "Name und Unterschrift"}
       - {id: C1741-90.4, sicherheit: sicher, grund: "Name, Titel und Unterschrift „marguerite deliausu“"}
+      - {id: C1742-55.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-lacombe-apotheker:
     name: "Jean Lacombe, Apotheker"
     kreis: Lacombe
@@ -2007,6 +2050,7 @@ personen:
       - {id: C1740-142.5, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-90.10, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-169.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-160.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jean-etienne-souliagou:
     name: "Jean-Etienne Souliagou"
     kreis: Oberschicht von Caussade
@@ -2072,6 +2116,7 @@ personen:
       - {id: C1740-92.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
       - {id: C1740-96.3, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
       - {id: C1741-16.4, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
+      - {id: C1742-69.5, sicherheit: wahrscheinlich, grund: "Name; ständiger Begräbniszeuge, schreibunkundig"}
   jean-pierre-bosq-zeuge:
     name: "Jean-Pierre Bosq, Begräbniszeuge"
     kreis: Ortspersonal
@@ -2242,6 +2287,7 @@ personen:
       - {id: R1771-4.4, sicherheit: sicher, grund: "Name und Ehemann, der Notar Antoine Lacombe"}
       - {id: C1739-75.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-74.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-146.3, sicherheit: sicher, grund: "Name und Ehemann"}
     notiz: "Mutter von Pierre Lacombe, der 1771 Etiennes Schwester Anne heiratet."
   marie-lacombe-kind:
     name: "Marie Lacombe (Kind)"
@@ -2297,6 +2343,7 @@ personen:
       - {id: C1738-87.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-66.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-80.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-49.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   catherine-peyrieres:
     name: "Catherine Peyrières, verh. Raynal"
     kreis: Familien in Caussade
@@ -2306,6 +2353,7 @@ personen:
       - {id: C1738-87.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-66.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-80.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-49.3, sicherheit: sicher, grund: "Name und Ehemann"}
   antoine-audouy-mueller:
     name: "Antoine Audouy, Müller"
     kreis: Familien in Caussade
@@ -2328,6 +2376,9 @@ personen:
       - {id: C1737a-38.1, sicherheit: sicher}
       - {id: C1738-19.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-184.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-63.2, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
+      - {id: C1742-80.8, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
+      - {id: C1742-162.4, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
   jeanne-conte:
     name: "Jeanne Conté, verh. Reillé"
     kreis: Familien in Caussade
@@ -2405,6 +2456,7 @@ personen:
       - {id: C1737b-61.4, sicherheit: sicher, grund: "Name und Vater Claude"}
       - {id: C1740-74.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1740-131.8, sicherheit: sicher, grund: "Name und Unterschrift; Trauung der Schwester"}
+      - {id: C1742-54.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   gabert-bouyssou-kind:
     name: "Jean Gabert Bouyssou (Kind)"
     kreis: Familien in Caussade
@@ -2463,7 +2515,7 @@ personen:
       - {id: C1740-152.3, sicherheit: sicher, grund: "Name und Ehemann"}
   antoine-cavalie-schneider:
     name: "Antoine Cavalié, Schneider"
-    leben: "1737–1741 in Caussade, verheiratet mit Jeanne Delpech"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Delpech"
     erwaehnungen:
       - {id: C1737a-26.2, sicherheit: wahrscheinlich, grund: "dieselbe Ehefrau; „cavaille“ schrieb hier der Pfarrer von Saint-Sernin; das Kind von 1737 starb nach fünf Tagen, das nächste kam 16 Monate später"}
       - {id: C1738-97.2, sicherheit: sicher}
@@ -2471,9 +2523,10 @@ personen:
       - {id: C1740-158.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-160.3, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-142.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-62.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jeanne-delpech-cavalie:
     name: "Jeanne Delpech, verh. Cavalié"
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-26.3, sicherheit: wahrscheinlich, grund: "derselbe Ehemann, siehe dort"}
       - {id: C1738-97.3, sicherheit: sicher}
@@ -2481,27 +2534,30 @@ personen:
       - {id: C1740-158.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-160.4, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-142.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-62.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-delpech-ladaunague:
     name: "Jean Delpech de Ladaunague, Bürger"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Madeleine Dufour"
+    leben: "1737–1742 in Caussade, verheiratet mit Madeleine Dufour"
     erwaehnungen:
       - {id: C1737b-44.2, sicherheit: sicher}
       - {id: C1738-69.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1738-74.2, sicherheit: sicher, grund: "Name, Stand und Ehefrau"}
       - {id: C1739-30.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-77.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-108.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
     notiz: "Verliert im April 1738 zwei Töchter binnen fünf Tagen."
   madeleine-dufour:
     name: "Madeleine Dufour, verh. Delpech"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-44.3, sicherheit: sicher}
       - {id: C1738-69.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1738-74.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-30.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-77.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-108.3, sicherheit: sicher, grund: "Name und Ehemann"}
   marie-marthe-delpech-kind:
     name: "Marie-Marthe Delpech (Kind)"
     kreis: Kaufleute in Caussade
@@ -2512,14 +2568,15 @@ personen:
   jeanne-capsal:
     name: "Jeanne Capsal, verh. Ro"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, Patin in den Familien Teulières (dreimal) und Thuet; heiratet am 1. August 1741"
+    leben: "1737–1742 in Caussade, Patin in den Familien Teulières (dreimal) und Thuet; heiratet am 1. August 1741"
     erwaehnungen:
       - {id: C1737a-21.5, sicherheit: sicher}
       - {id: C1737b-29.5, sicherheit: wahrscheinlich, grund: "seltener Name, gleiche Rolle, beide Male schreibunkundig"}
       - {id: C1739-78.5, sicherheit: sicher, grund: "Name; wieder Patin bei Jean Teulières und Jeanne Cabos, schreibunkundig"}
       - {id: C1741-102.5, sicherheit: sicher, grund: "Name; Patin auch bei den beiden älteren Kindern, schreibunkundig"}
       - {id: C1741-107.4, sicherheit: wahrscheinlich, grund: "seltener Name; lebt seit mehreren Jahren in Caussade, heiratet zwei Wochen nach der letzten Patenschaft"}
-    notiz: "Waise aus Cayriech. Heiratet am 1. August 1741 Gabert Ro, den Sohn eines Tagelöhners. Vermutlich Magd im Haus Teulières; belegt ist es nicht."
+      - {id: C1742-169.3, sicherheit: sicher, grund: "Name und Ehemann"}
+    notiz: "Waise aus Cayriech. Heiratet am 1. August 1741 Gabert Ro, den Sohn eines Tagelöhners. Vermutlich Magd im Haus Teulières; belegt ist es nicht. Am 25. Dezember 1742 bringt sie ein Mädchen zur Welt, das der Vikar im Haus tauft und das gleich stirbt."
   jean-massip:
     name: "Jean Massip, Fuhrmann"
     kreis: Familien in Caussade
@@ -2548,23 +2605,25 @@ personen:
   hugues-perie:
     name: "Hugues Périé, Schuhmachergeselle"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Marie Marciel"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Marciel"
     erwaehnungen:
       - {id: C1737-8.1, sicherheit: sicher}
       - {id: C1738-79.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-86.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-123.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1740-95.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-35.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-marciel:
     name: "Marie Marciel, verh. Périé"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-8.2, sicherheit: sicher}
       - {id: C1738-79.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-86.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-123.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-95.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-35.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-ladoux:
     name: "Jean Ladoux, Schuhmacher"
     kreis: Familien in Caussade
@@ -2613,12 +2672,13 @@ personen:
   anne-cavalie:
     name: "Anne Cavalié, verh. Combarieu"
     kreis: Kaufleute in Caussade
-    leben: "1737 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-18.3, sicherheit: sicher}
       - {id: C1737b-18.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-131.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-159.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-29.3, sicherheit: sicher, grund: "Name und Ehemann"}
   barthelemy-mourgues:
     name: "Barthélemy Mourgués, Maurer"
     kreis: Familien in Caussade
@@ -2649,19 +2709,21 @@ personen:
   jean-donnedieu:
     name: "Jean Donnedieu, Zimmermann"
     kreis: Familien in Caussade
-    leben: "1737 in Caussade, verheiratet mit Catherine Martin"
+    leben: "1737–1742 in Caussade, verheiratet mit Catherine Martin"
     erwaehnungen:
       - {id: C1737-21.2, sicherheit: sicher}
       - {id: C1737a-7.1, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-195.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-27.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   catherine-martin:
     name: "Catherine Martin, verh. Donnedieu"
     kreis: Familien in Caussade
-    leben: "1737 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-21.3, sicherheit: sicher}
       - {id: C1737a-7.2, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-195.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-27.3, sicherheit: sicher, grund: "Name und Ehemann"}
   barthelemy-landon:
     name: "Barthélemy Landon, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
@@ -2751,13 +2813,14 @@ personen:
   pierre-bergines:
     name: "Pierre Bergines, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Antoinette Tissac"
+    leben: "1737–1742 in Caussade, verheiratet mit Antoinette Tissac"
     erwaehnungen:
       - {id: C1737a-10.2, sicherheit: sicher}
       - {id: C1738-124.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-162.2, sicherheit: sicher, grund: "Name, Beruf und Dorf"}
       - {id: C1740-100.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1741-204.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-151.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   antoinette-tissac:
     name: "Antoinette Tissac, verh. Bergines"
     kreis: Familien in Caussade
@@ -2798,7 +2861,7 @@ personen:
   jean-theron:
     name: "Jean Théron, Kaufmann"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Jeanne Frayssé"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Frayssé"
     erwaehnungen:
       - {id: C1737a-13.2, sicherheit: sicher}
       - {id: C1738-63.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -2807,10 +2870,11 @@ personen:
       - {id: C1738-131.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-152.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-142.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-39.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jeanne-fraysse:
     name: "Jeanne Frayssé, verh. Théron"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-13.3, sicherheit: sicher}
       - {id: C1738-63.3, sicherheit: sicher, grund: "Name und Ehemann"}
@@ -2819,6 +2883,7 @@ personen:
       - {id: C1738-131.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-152.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-142.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-39.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-raymond-theron-kind:
     name: "Jean Raymond Théron (Kind)"
     kreis: Kaufleute in Caussade
@@ -2894,39 +2959,43 @@ personen:
   francois-linon:
     name: "François Linon, Wagner"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Jeanne Clamans"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Clamans"
     erwaehnungen:
       - {id: C1737a-36.1, sicherheit: sicher}
       - {id: C1737b-56.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-38.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-30.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-32.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jeanne-clamans:
     name: "Jeanne Clamans, verh. Linon"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-36.2, sicherheit: sicher}
       - {id: C1737b-56.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-38.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-30.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-32.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-veyres:
     name: "Jean Veyrès, Schneider"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Catherine Fournié"
+    leben: "1737–1742 in Caussade, verheiratet mit Catherine Fournié"
     erwaehnungen:
       - {id: C1737a-44.2, sicherheit: sicher}
       - {id: C1738-32.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-126.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-134.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-98.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   catherine-fournie:
     name: "Catherine Fournié, verh. Veyrès"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-44.3, sicherheit: sicher}
       - {id: C1738-32.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-126.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-134.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-98.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-veyres-kind:
     name: "Jean Veyrès (Kind)"
     kreis: Familien in Caussade
@@ -2965,20 +3034,28 @@ personen:
   jacques-darquier:
     name: "Jacques Darquier, Kaufmann"
     kreis: Kaufleute in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Anne Barthoumieu"
+    leben: "1737–1742 in Caussade, verheiratet mit Anne Barthoumieu"
     erwaehnungen:
       - {id: C1737a-69.2, sicherheit: sicher}
       - {id: C1738-142.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-45.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-176.9, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-34.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-117.10, sicherheit: sicher, grund: "Name und Unterschrift"}
+      - {id: C1742-125.4, sicherheit: sicher, grund: "Name, Beruf, Unterschrift und Ehefrau"}
+      - {id: C1742-139.4, sicherheit: sicher, grund: "Name und Unterschrift; Schwager des Vaters"}
+    notiz: "Pate von Etiennes Schwester Anne Cabos am 21. September 1742, zusammen mit seiner Frau. Schwager des Kaufmanns François Sicard."
   anne-barthoumieu:
     name: "Anne Barthoumieu, verh. Darquier"
     kreis: Kaufleute in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-69.3, sicherheit: sicher}
       - {id: C1738-142.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-45.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-34.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-125.5, sicherheit: sicher, grund: "Name und Ehemann; unterschreibt „a. barthoumieu“"}
+    notiz: "Patin von Anne Cabos am 21. September 1742. Schwester der Marie Barthoumieu, Tochter des Jean und der Delphine Clausel."
   antoine-gouzes:
     name: "Antoine Gouzes, Weber"
     kreis: Familien in Caussade
@@ -3003,37 +3080,41 @@ personen:
   pierre-calvet:
     name: "Pierre Calvet, Bürger"
     kreis: Kaufleute in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Anne Boudet"
+    leben: "1737–1742 in Caussade, verheiratet mit Anne Boudet"
     erwaehnungen:
       - {id: C1737a-74.2, sicherheit: sicher}
       - {id: C1738-72.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-164.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-188.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-47.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-74.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   anne-boudet:
     name: "Anne Boudet, verh. Calvet"
     kreis: Kaufleute in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-74.3, sicherheit: sicher}
       - {id: C1738-72.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-164.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-188.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-47.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-74.3, sicherheit: sicher, grund: "Name und Ehemann"}
   guillaume-cassaignes:
     name: "Guillaume Cassaignes, Zimmermann"
     kreis: Familien in Caussade
-    leben: "1737–1738 in Caussade, verheiratet mit Anne Cros"
+    leben: "1737–1742 in Caussade, verheiratet mit Anne Cros"
     erwaehnungen:
       - {id: C1737a-78.2, sicherheit: sicher}
       - {id: C1738-117.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-102.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   anne-cros:
     name: "Anne Cros, verh. Cassaignes"
     kreis: Familien in Caussade
-    leben: "1737–1738 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-78.3, sicherheit: sicher}
       - {id: C1738-117.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-102.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-doumerc:
     name: "Jean Doumerc, Tagelöhner"
     kreis: Familien in Caussade
@@ -3058,7 +3139,7 @@ personen:
   jean-andrieu:
     name: "Jean Andrieu, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Françoise Daynés"
+    leben: "1737–1742 in Caussade, verheiratet mit Françoise Daynés"
     erwaehnungen:
       - {id: C1737a-82.1, sicherheit: sicher}
       - {id: C1738-56.2, sicherheit: sicher, grund: "Name und Ehefrau"}
@@ -3066,10 +3147,11 @@ personen:
       - {id: C1740-108.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-98.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1741-155.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-132.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   francoise-daynes:
     name: "Françoise Daynés, verh. Andrieu"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-82.2, sicherheit: sicher}
       - {id: C1738-56.3, sicherheit: sicher, grund: "Name und Ehemann"}
@@ -3077,6 +3159,7 @@ personen:
       - {id: C1740-108.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-98.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-155.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-132.3, sicherheit: sicher, grund: "Name und Ehemann"}
   arnaud-gerlie-2:
     name: "Arnaud Gerlié, Kaufmann"
     kreis: Kaufleute in Caussade
@@ -3129,12 +3212,13 @@ personen:
   jean-fontalba-2:
     name: "Jean Fontalba, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Antoinette Massip"
+    leben: "1737–1742 in Caussade, verheiratet mit Antoinette Massip"
     erwaehnungen:
       - {id: C1737b-10.1, sicherheit: sicher}
       - {id: C1738-121.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-139.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-128.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-161.1, sicherheit: möglich, grund: "Name, Beruf und Eltern; dann wäre er Witwer der Antoinette Massip, sonst ein Bruder gleichen Namens"}
   antoinette-massip:
     name: "Antoinette Massip, verh. Fontalba"
     kreis: Familien in Caussade
@@ -3161,21 +3245,23 @@ personen:
   guillaume-berbie:
     name: "Guillaume Berbié, Schneider"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Antoinette Laserre"
+    leben: "1737–1742 in Caussade, verheiratet mit Antoinette Laserre"
     erwaehnungen:
       - {id: C1737b-14.2, sicherheit: sicher}
       - {id: C1738-86.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1738-95.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-21.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-78.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   antoinette-laserre:
     name: "Antoinette Laserre, verh. Berbié"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-14.3, sicherheit: sicher}
       - {id: C1738-86.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1738-95.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-21.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-78.3, sicherheit: sicher, grund: "Name und Ehemann"}
   catherine-berbie-kind:
     name: "Catherine Berbié (Kind)"
     kreis: Familien in Caussade
@@ -3194,6 +3280,7 @@ personen:
       - {id: C1740-82.4, sicherheit: wahrscheinlich, grund: "Name und Dorf; Sohn des Jean"}
       - {id: C1740-132.3, sicherheit: wahrscheinlich, grund: "Name und Dorf"}
       - {id: C1742-4.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-165.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   francoise-cassan:
     name: "Françoise Cassan, verh. Vigouroux"
     kreis: Familien in Caussade
@@ -3203,6 +3290,7 @@ personen:
       - {id: C1737b-39.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-192.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1742-4.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-165.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-brandois:
     name: "Jean Brandois, Müller"
     kreis: Familien in Caussade
@@ -3285,7 +3373,7 @@ personen:
   raymond-paris:
     name: "Raymond Paris, Bäcker"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Claire Delpech"
+    leben: "1737–1742 in Caussade, verheiratet mit Claire Delpech"
     erwaehnungen:
       - {id: C1737b-58.2, sicherheit: sicher}
       - {id: C1738-147.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -3293,16 +3381,18 @@ personen:
       - {id: C1739-10.4, sicherheit: wahrscheinlich, grund: "Name; unterschreibt, Pate in einer Bäckerfamilie"}
       - {id: C1740-120.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-182.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-93.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   claire-delpech:
     name: "Claire Delpech, verh. Paris"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-58.3, sicherheit: sicher}
       - {id: C1738-147.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-108.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-120.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-182.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-93.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-paris-kind:
     name: "Pierre Paris (Kind)"
     kreis: Familien in Caussade
@@ -3327,19 +3417,21 @@ personen:
   jean-cros:
     name: "Jean Cros, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Elisabeth Bergon"
+    leben: "1737–1742 in Caussade, verheiratet mit Elisabeth Bergon"
     erwaehnungen:
       - {id: C1737b-60.2, sicherheit: sicher}
       - {id: C1738-13.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-112.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-188.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-38.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   elisabeth-bergon:
     name: "Elisabeth Bergon, verh. Cros"
     kreis: Familien in Caussade
-    leben: "1737–1738 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-60.3, sicherheit: sicher}
       - {id: C1738-13.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-38.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-cros-kind:
     name: "Pierre Cros (Kind)"
     kreis: Familien in Caussade
@@ -3544,23 +3636,25 @@ personen:
   jean-barthe:
     name: "Jean Barthe, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marguerite Bée"
+    leben: "1738–1742 in Caussade, verheiratet mit Marguerite Bée"
     erwaehnungen:
       - {id: C1738-30.1, sicherheit: sicher}
       - {id: C1738b-38.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1739-190.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-125.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1741-165.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-158.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-bee:
     name: "Marguerite Bée, verh. Barthe"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-30.2, sicherheit: sicher}
       - {id: C1738b-38.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1739-190.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-125.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-165.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-158.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-bede:
     name: "Jean Bedé, Müller"
     kreis: Familien in Caussade
@@ -3633,17 +3727,19 @@ personen:
   pierre-bouys:
     name: "Pierre Bouys, Wollkämmer"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade, verheiratet mit Marie Bessede"
+    leben: "1738–1742 in Caussade, verheiratet mit Marie Bessede"
     erwaehnungen:
       - {id: C1738-109.2, sicherheit: sicher}
       - {id: C1739-63.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-152.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-bessede:
     name: "Marie Bessede, verh. Bouys"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-109.3, sicherheit: sicher}
       - {id: C1739-63.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-152.3, sicherheit: sicher, grund: "Name und Ehemann"}
   claude-bovar:
     name: "Claude Bovar, Kaufmann"
     kreis: Familien in Caussade
@@ -3806,37 +3902,41 @@ personen:
   jean-delrieu:
     name: "Jean Delrieu, Weber"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Marie Prevot"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Prevot"
     erwaehnungen:
       - {id: C1737b-36.2, sicherheit: sicher}
       - {id: C1739-100.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-111.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-101.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-prevot:
     name: "Marie Prevot, verh. Delrieu"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-36.3, sicherheit: sicher}
       - {id: C1739-100.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-111.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-101.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-denayrou:
     name: "Pierre Denayrou, Sergeweber"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade, verheiratet mit Madeleine Delpech"
+    leben: "1738–1742 in Caussade, verheiratet mit Madeleine Delpech"
     erwaehnungen:
       - {id: C1738-67.2, sicherheit: sicher}
       - {id: C1739-121.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1738b-9.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1739-68.2, sicherheit: wahrscheinlich, grund: "Name; Begräbnis der Eltern"}
       - {id: C1739-156.3, sicherheit: wahrscheinlich, grund: "Name; Begräbnis der Eltern"}
+      - {id: C1742-161.5, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   madeleine-delpech:
     name: "Madeleine Delpech, verh. Denayrou"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-67.3, sicherheit: sicher}
       - {id: C1739-121.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1738b-9.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-161.6, sicherheit: sicher, grund: "Name und Ehemann"}
   jacques-dubroy:
     name: "Jacques Dubroy, Küfer"
     kreis: Familien in Caussade
@@ -3859,12 +3959,13 @@ personen:
   renee-pomies:
     name: "Renée Pomiés, verh. Dumas"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-24.3, sicherheit: sicher}
       - {id: C1738b-12.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-65.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-196.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-56.3, sicherheit: sicher, grund: "Name und Ehemann"}
   francois-fonsagrive:
     name: "François Fonsagrive, Kaufmann"
     kreis: Familien in Caussade
@@ -3888,7 +3989,7 @@ personen:
   raymond-fournie:
     name: "Raymond Fournié, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1739–1741 in Caussade, verheiratet mit Rose Dubroy"
+    leben: "1739–1742 in Caussade, verheiratet mit Rose Dubroy"
     erwaehnungen:
       - {id: C1739-43.2, sicherheit: sicher}
       - {id: C1739-48.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -3898,6 +3999,7 @@ personen:
       - {id: C1740-175.3, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1741-84.1, sicherheit: sicher, grund: "Name und Beruf; seit September 1740 Witwer"}
       - {id: C1741-96.2, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-67.3, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
   rose-dubroy:
     name: "Rose Dubroy, verh. Fournié"
     kreis: Familien in Caussade
@@ -3963,7 +4065,7 @@ personen:
   jean-grieumard-2:
     name: "Jean Grieumard, Bäcker"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Marie Massip"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Massip"
     erwaehnungen:
       - {id: C1737a-62.2, sicherheit: sicher}
       - {id: C1739-45.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -3977,10 +4079,11 @@ personen:
       - {id: C1740-149.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-193.9, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
       - {id: C1741-194.8, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-140.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-massip:
     name: "Marie Massip, verh. Grieumard"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-62.3, sicherheit: sicher}
       - {id: C1739-45.3, sicherheit: sicher, grund: "Name und Ehemann"}
@@ -3988,6 +4091,7 @@ personen:
       - {id: C1739-115.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-167.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-117.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-140.3, sicherheit: sicher, grund: "Name und Ehemann"}
   catherine-grieumard-kind:
     name: "Catherine Grieumard (Kind)"
     kreis: Familien in Caussade
@@ -4123,13 +4227,14 @@ personen:
   pierre-longairou-2:
     name: "Pierre Longairou, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Jacquette Catusse"
+    leben: "1737–1742 in Caussade, verheiratet mit Jacquette Catusse"
     erwaehnungen:
       - {id: C1737a-51.2, sicherheit: sicher}
       - {id: C1738b-14.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-55.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-42.3, sicherheit: sicher, grund: "Name und Dorf; Schwiegersohn des Jean Catusse"}
       - {id: C1740-85.1, sicherheit: wahrscheinlich, grund: "Name und Dorf; seine Frau war acht Wochen zuvor gestorben"}
+      - {id: C1742-138.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   jacquette-catusse:
     name: "Jacquette Catusse, verh. Longairou"
     kreis: Familien in Caussade
@@ -4185,21 +4290,23 @@ personen:
   raymond-moles:
     name: "Raymond Molès, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Antoinette Sol"
+    leben: "1738–1742 in Caussade, verheiratet mit Antoinette Sol"
     erwaehnungen:
       - {id: C1738-108.2, sicherheit: sicher}
       - {id: C1738b-8.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-54.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-125.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-137.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   antoinette-sol:
     name: "Antoinette Sol, verh. Molès"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-108.3, sicherheit: sicher}
       - {id: C1738b-8.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-54.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-125.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-137.3, sicherheit: sicher, grund: "Name und Ehemann"}
   marie-moles-kind:
     name: "Marie Molès (Kind)"
     kreis: Familien in Caussade
@@ -4210,21 +4317,23 @@ personen:
   pierre-molinie:
     name: "Pierre Molinié, Gastwirt"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Jeanne Fraysse"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Fraysse"
     erwaehnungen:
       - {id: C1737a-33.2, sicherheit: sicher}
       - {id: C1739-18.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-59.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-12.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-111.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jeanne-fraysse-2:
     name: "Jeanne Fraysse, verh. Molinié"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-33.3, sicherheit: sicher}
       - {id: C1739-18.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-59.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-12.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-111.3, sicherheit: sicher, grund: "Name und Ehemann"}
   francois-molinie-kind:
     name: "François Molinié (Kind)"
     kreis: Familien in Caussade
@@ -4349,19 +4458,21 @@ personen:
   bernard-pomies:
     name: "Bernard Pomiés, Kaufmann"
     kreis: Familien in Caussade
-    leben: "1737–1738 in Caussade, verheiratet mit Marie Solm"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Solm"
     erwaehnungen:
       - {id: C1737b-49.2, sicherheit: sicher}
       - {id: C1738b-42.2, sicherheit: wahrscheinlich, grund: "Name und Ehefrau; der Nachname der Frau weicht ab („Solviès“)"}
       - {id: C1739-173.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ehefrau; der Nachname der Frau weicht ab („Sol“)"}
+      - {id: C1742-58.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-solm:
     name: "Marie Solm, verh. Pomiés"
     kreis: Familien in Caussade
-    leben: "1737–1738 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-49.3, sicherheit: sicher}
       - {id: C1738b-42.3, sicherheit: wahrscheinlich, grund: "Name und Ehemann; der eigene Nachname weicht ab"}
       - {id: C1739-173.3, sicherheit: wahrscheinlich, grund: "Name und Ehemann; der eigene Nachname weicht ab"}
+      - {id: C1742-58.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-thomas-pomies-kind:
     name: "Jean-Thomas Pomiés (Kind)"
     kreis: Familien in Caussade
@@ -4451,12 +4562,13 @@ personen:
   jean-roques:
     name: "Jean Roques, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Jeanne Granes"
+    leben: "† 31. Mai 1742 in Caussade, verheiratet mit Jeanne Granes"
     erwaehnungen:
       - {id: C1738-119.1, sicherheit: sicher}
       - {id: C1739-49.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-140.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-158.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-67.1, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
   jeanne-granes:
     name: "Jeanne Granes, verh. Roques"
     kreis: Familien in Caussade
@@ -4585,7 +4697,7 @@ personen:
   pierre-soulinhac:
     name: "Pierre Soulinhac, Weber"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Elisabeth Armus"
+    leben: "1738–1742 in Caussade, verheiratet mit Elisabeth Armus"
     erwaehnungen:
       - {id: C1738-62.1, sicherheit: sicher}
       - {id: C1738b-43.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -4593,16 +4705,18 @@ personen:
       - {id: C1740-2.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-113.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1741-152.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-66.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   elisabeth-armus:
     name: "Elisabeth Armus, verh. Soulinhac"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-62.4, sicherheit: sicher}
       - {id: C1738b-43.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1738b-44.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-2.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-152.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-66.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-pierre-soulinhac-kind:
     name: "Jean-Pierre Soulinhac (Kind)"
     kreis: Familien in Caussade
@@ -4679,21 +4793,23 @@ personen:
   claude-vignardou:
     name: "Claude Vignardou, Tagelöhner"
     kreis: Familien in Caussade
-    leben: "1739 in Caussade, verheiratet mit Jeanne Campion"
+    leben: "1739–1742 in Caussade, verheiratet mit Jeanne Campion"
     erwaehnungen:
       - {id: C1739-53.2, sicherheit: sicher}
       - {id: C1739-59.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-65.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   jeanne-campion:
     name: "Jeanne Campion, verh. Vignardou"
     kreis: Familien in Caussade
-    leben: "1739 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-53.3, sicherheit: sicher}
       - {id: C1739-59.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-65.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jacques-roumegous:
     name: "Jacques Roumégous, Schuhmachermeister"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Marie Sicard"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Sicard"
     erwaehnungen:
       - {id: C1739-88.2, sicherheit: sicher}
       - {id: C1739-89.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -4703,6 +4819,8 @@ personen:
       - {id: C1739-61.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1739-62.8, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1740-123.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-80.10, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-86.9, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
   marie-sicard:
     name: "Marie Sicard, verh. Roumégous"
     kreis: Familien in Caussade
@@ -4746,6 +4864,8 @@ personen:
       - {id: C1741-179.4, sicherheit: sicher, grund: "Name und Beruf"}
       - {id: C1741-189.4, sicherheit: sicher, grund: "Name und Beruf"}
       - {id: C1742-4.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: C1742-73.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: C1742-119.4, sicherheit: sicher, grund: "Name und Beruf"}
   louis-souliagou:
     name: "Louis Souliagou, königlicher Notar und Advokat"
     kreis: Oberschicht von Caussade
@@ -4815,6 +4935,7 @@ personen:
       - {id: C1737b-46.5, sicherheit: möglich, grund: "Name; schreibunkundig"}
       - {id: C1738-126.3, sicherheit: möglich, grund: "Name; schreibunkundig"}
       - {id: C1740-58.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-89.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   pierre-granes:
     name: "Pierre Granes, Gerber"
     kreis: Familien in Caussade
@@ -4894,13 +5015,14 @@ personen:
   guillaume-deilhes:
     name: "Guillaume Deilhes, Schlosser"
     kreis: Familien in Caussade
-    leben: "1739–1741 in Caussade, verheiratet mit Marie Valette"
+    leben: "1739–1742 in Caussade, verheiratet mit Marie Valette"
     erwaehnungen:
       - {id: C1739-196.2, sicherheit: sicher}
       - {id: C1740-3.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-8.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-116.1, sicherheit: sicher, grund: "Name und Beruf; seit Januar 1741 Witwer"}
       - {id: C1741-199.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-84.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-valette:
     name: "Marie Valette, verh. Deilhes"
     kreis: Familien in Caussade
@@ -5027,19 +5149,21 @@ personen:
   jean-miquel:
     name: "Jean Miquel, Wollkämmer"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Marguerite Gibilie"
+    leben: "1737–1742 in Caussade, verheiratet mit Marguerite Gibilie"
     erwaehnungen:
       - {id: C1737b-43.2, sicherheit: sicher}
       - {id: C1740-1.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-88.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-126.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-gibilie:
     name: "Marguerite Gibilie, verh. Miquel"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-43.3, sicherheit: sicher}
       - {id: C1740-1.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-88.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-126.3, sicherheit: sicher, grund: "Name und Ehemann"}
   joseph-miquel-kind:
     name: "Joseph Miquel (Kind)"
     kreis: Familien in Caussade
@@ -5080,21 +5204,26 @@ personen:
   jean-pradines:
     name: "Jean Pradines, Schneider"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade, verheiratet mit Elisabeth Gourgés"
+    leben: "1738–1742 in Caussade, verheiratet mit Elisabeth Gourgés"
     erwaehnungen:
       - {id: C1738-25.2, sicherheit: sicher}
       - {id: C1739-149.2, sicherheit: wahrscheinlich, grund: "Name und Ehefrau; der Nachname der Frau weicht ab („Bourgès“)"}
+      - {id: C1742-166.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-167.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-168.3, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   elisabeth-gourges:
     name: "Elisabeth Gourgés, verh. Pradines"
     kreis: Familien in Caussade
-    leben: "1738–1739 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-25.3, sicherheit: sicher}
       - {id: C1739-149.3, sicherheit: wahrscheinlich, grund: "Name und Ehemann; der eigene Nachname weicht ab"}
+      - {id: C1742-166.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-167.3, sicherheit: sicher, grund: "Name und Ehemann"}
   maffre-prevot:
     name: "Maffre Prévôt, Wollkämmer"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marie Gardes"
+    leben: "1738–1742 in Caussade, verheiratet mit Marie Gardes"
     erwaehnungen:
       - {id: C1738b-25.1, sicherheit: sicher}
       - {id: C1739-148.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
@@ -5103,14 +5232,16 @@ personen:
       - {id: C1738b-19.10, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
       - {id: C1740-72.6, sicherheit: wahrscheinlich, grund: "seltener Vorname und Beruf"}
       - {id: C1741-115.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-129.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-gardes-2:
     name: "Marie Gardes, verh. Prévôt"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738b-25.4, sicherheit: sicher}
       - {id: C1739-148.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-115.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-129.3, sicherheit: sicher, grund: "Name und Ehemann"}
   raymond-prunes:
     name: "Raymond Prunes, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
@@ -5242,18 +5373,20 @@ personen:
   jean-lacoste-2:
     name: "Jean Lacoste, Küfer"
     kreis: Familien in Caussade
-    leben: "1737–1739 in Caussade, verheiratet mit Marguerite Meynard"
+    leben: "1737–1742 in Caussade, verheiratet mit Marguerite Meynard"
     erwaehnungen:
       - {id: C1737-13.2, sicherheit: sicher}
       - {id: C1739-145.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ehefrau; der Nachname der Frau weicht ab („Maynard“)"}
       - {id: C1739-178.4, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
+      - {id: C1742-109.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-meynard:
     name: "Marguerite Meynard, verh. Lacoste"
     kreis: Familien in Caussade
-    leben: "1737–1739 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737-13.3, sicherheit: sicher}
       - {id: C1739-145.3, sicherheit: wahrscheinlich, grund: "Name und Ehemann; der eigene Nachname weicht ab"}
+      - {id: C1742-109.3, sicherheit: sicher, grund: "Name und Ehemann"}
   arnaud-lacoste-kind:
     name: "Arnaud Lacoste (Kind)"
     kreis: Familien in Caussade
@@ -5264,9 +5397,10 @@ personen:
   marie-combes-cabos:
     name: "Marie Combes, verh. Cabos"
     kreis: Cabos in Caussade
-    leben: "1740 in Caussade, Witwe des Joseph Cabos"
+    leben: "1740–1742 in Caussade, Witwe des Joseph Cabos"
     erwaehnungen:
       - {id: C1740-5.6, sicherheit: sicher}
+      - {id: C1742-134.6, sicherheit: sicher, grund: "„combes de cabos“, Großmutter des Kindes; der Vorname fehlt"}
   jean-veyres-schuhmacher:
     name: "Jean Veyrès, Schuhmacher"
     kreis: Cabos in Caussade
@@ -5274,6 +5408,7 @@ personen:
     erwaehnungen:
       - {id: C1740-5.1, sicherheit: sicher}
       - {id: C1740-179.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+    notiz: "1742 heißt der Mann der Marguerite Cabos Gabriel Veyrès. Wahrscheinlich derselbe Mann."
   elisabeth-pages:
     name: "Elisabeth Pagès, Witwe Leris"
     kreis: Familien in Caussade
@@ -5371,7 +5506,7 @@ personen:
   pierre-sabatie:
     name: "Pierre Sabatié, Schmied"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-85.2, sicherheit: sicher}
       - {id: C1737a-52.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
@@ -5380,6 +5515,9 @@ personen:
       - {id: C1740-6.5, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1741-119.3, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1740-173.3, sicherheit: möglich, grund: "Name, schreibunkundig"}
+      - {id: C1742-61.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Familie, schreibunkundig"}
+      - {id: C1742-94.4, sicherheit: wahrscheinlich, grund: "Name, Beruf und Familie, schreibunkundig"}
+      - {id: C1742-117.8, sicherheit: wahrscheinlich, grund: "Name, Beruf und Familie, schreibunkundig"}
   marie-marcilhac:
     name: "Marie Marcilhac, verh. Rebellet"
     kreis: Familien in Caussade
@@ -5396,6 +5534,7 @@ personen:
     erwaehnungen:
       - {id: C1739-165.1, sicherheit: sicher}
       - {id: C1740-119.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-26.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   pierre-miquel-sergeweber:
     name: "Pierre Miquel, Sergeweber"
     kreis: Familien in Caussade
@@ -5496,17 +5635,19 @@ personen:
   guillaume-gibert:
     name: "Guillaume Gibert, Maurer"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Jeanne Ebrard"
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Ebrard"
     erwaehnungen:
       - {id: C1737a-64.2, sicherheit: sicher}
       - {id: C1740-27.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-135.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   jeanne-ebrard:
     name: "Jeanne Ebrard, verh. Gibert"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-64.3, sicherheit: sicher}
       - {id: C1740-27.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-135.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jeanne-benech-kind:
     name: "Jeanne Benech (Kind)"
     kreis: Familien in Caussade
@@ -5538,10 +5679,11 @@ personen:
   jeanne-prunieres:
     name: "Jeanne Prunières, verh. Calmettes"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737b-5.4, sicherheit: sicher}
       - {id: C1740-74.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-54.3, sicherheit: sicher, grund: "Name und Ehemann"}
   francois-veyres:
     name: "François Veyrès, Weber"
     kreis: Familien in Caussade
@@ -5559,19 +5701,21 @@ personen:
   jean-moles:
     name: "Jean Molès, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marie Guibert"
+    leben: "1738–1742 in Caussade, verheiratet mit Marie Guibert"
     erwaehnungen:
       - {id: C1738-36.2, sicherheit: sicher}
       - {id: C1740-28.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-121.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-47.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-guibert:
     name: "Marie Guibert, verh. Molès"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-36.3, sicherheit: sicher}
       - {id: C1740-28.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-121.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-47.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-pichon:
     name: "Pierre Pichon, Schneider"
     kreis: Familien in Caussade
@@ -5591,17 +5735,19 @@ personen:
   raymond-grimal:
     name: "Raymond Grimal, Hutmacher"
     kreis: Familien in Caussade
-    leben: "1738–1740 in Caussade, verheiratet mit Françoise Periés"
+    leben: "1738–1742 in Caussade, verheiratet mit Françoise Periés"
     erwaehnungen:
       - {id: C1738-102.2, sicherheit: sicher}
       - {id: C1740-47.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-127.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   francoise-peries:
     name: "Françoise Periés, verh. Grimal"
     kreis: Familien in Caussade
-    leben: "1738–1740 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-102.3, sicherheit: sicher}
       - {id: C1740-47.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-127.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-laurens:
     name: "Jean Laurens, Hufschmied"
     kreis: Familien in Caussade
@@ -5633,6 +5779,8 @@ personen:
       - {id: C1740-105.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-94.4, sicherheit: sicher, grund: "Name; Pate beim Schuhmacher Sirech, unterschreibt"}
       - {id: C1742-3.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-86.7, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-123.7, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
   helene-bassac:
     name: "Hélène Bassac, verh. Sicard"
     kreis: Familien in Caussade
@@ -5660,12 +5808,13 @@ personen:
   anne-pradal:
     name: "Anne Pradal, verh. Lacombe"
     kreis: Familien in Caussade
-    leben: "1739–1741 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-9.3, sicherheit: sicher}
       - {id: C1740-71.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-142.7, sicherheit: sicher, grund: "Name und Unterschrift"}
       - {id: C1741-169.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-160.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-paris:
     name: "Jean Paris, Bäcker"
     kreis: Familien in Caussade
@@ -5691,17 +5840,19 @@ personen:
   pierre-boudet:
     name: "Pierre Boudet, Kaufmann"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade, verheiratet mit Anne Duc"
+    leben: "1739–1742 in Caussade, verheiratet mit Anne Duc"
     erwaehnungen:
       - {id: C1739-51.2, sicherheit: sicher}
       - {id: C1740-100.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-92.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   anne-duc:
     name: "Anne Duc, verh. Boudet"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-51.3, sicherheit: sicher}
       - {id: C1740-100.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-92.3, sicherheit: sicher, grund: "Name und Ehemann"}
   francois-noye:
     name: "François Noyé, Tagelöhner"
     kreis: Familien in Caussade
@@ -5719,38 +5870,43 @@ personen:
   jean-vigourdan:
     name: "Jean Vigourdan, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade, verheiratet mit Marguerite Seinchet"
+    leben: "1739–1742 in Caussade, verheiratet mit Marguerite Seinchet"
     erwaehnungen:
       - {id: C1739-62.1, sicherheit: sicher}
       - {id: C1740-36.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-110.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-seinchet:
     name: "Marguerite Seinchet, verh. Vigourdan"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-62.4, sicherheit: sicher}
       - {id: C1740-36.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-110.3, sicherheit: sicher, grund: "Name und Ehemann"}
   marguerite-martin:
     name: "Marguerite Martin, verh. Andrieu"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-79.4, sicherheit: sicher}
       - {id: C1740-58.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-89.3, sicherheit: sicher, grund: "Name und Ehemann"}
   arnaud-richard:
     name: "Arnaud Richard, Tagelöhner"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade, verheiratet mit Marie Delpech"
+    leben: "1739–1742 in Caussade, verheiratet mit Marie Delpech"
     erwaehnungen:
       - {id: C1739-82.1, sicherheit: sicher}
       - {id: C1740-97.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-116.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-delpech:
     name: "Marie Delpech, verh. Richard"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-82.4, sicherheit: sicher}
       - {id: C1740-97.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-116.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-ruans:
     name: "Pierre Ruans, Weber"
     kreis: Familien in Caussade
@@ -5786,17 +5942,19 @@ personen:
   marie-bories:
     name: "Marie Bories, verh. Laserre"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-165.4, sicherheit: sicher}
       - {id: C1740-119.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-26.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-crays:
     name: "Pierre Crays, Tagelöhner"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade, verheiratet mit Jeanne Vidal"
+    leben: "1739–1742 in Caussade, verheiratet mit Jeanne Vidal"
     erwaehnungen:
       - {id: C1739-168.1, sicherheit: sicher}
       - {id: C1740-110.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-145.13, sicherheit: sicher, grund: "Name und Beruf; Bruder des Bräutigams"}
   jeanne-vidal:
     name: "Jeanne Vidal, verh. Crays"
     kreis: Familien in Caussade
@@ -5828,17 +5986,19 @@ personen:
   antoine-soulie:
     name: "Antoine Soulié, Sergeweber"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade, verheiratet mit Guillaumette Pradal"
+    leben: "1739–1742 in Caussade, verheiratet mit Guillaumette Pradal"
     erwaehnungen:
       - {id: C1739-174.2, sicherheit: sicher}
       - {id: C1740-24.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Ehefrau; die Schreibung eines Nachnamens weicht ab"}
+      - {id: C1742-57.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   guillaumette-pradal:
     name: "Guillaumette Pradal, verh. Soulié"
     kreis: Familien in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-174.3, sicherheit: sicher}
       - {id: C1740-24.3, sicherheit: wahrscheinlich, grund: "Name und Ehemann; die Schreibung eines Nachnamens weicht ab"}
+      - {id: C1742-57.3, sicherheit: sicher, grund: "Name und Ehemann"}
   joseph-vigourdan:
     name: "Joseph Vigourdan, Kaufmann"
     kreis: Familien in Caussade
@@ -5863,10 +6023,12 @@ personen:
   gabriel-veyres-schuhmacher:
     name: "Gabriel Veyrès, Schuhmacher"
     kreis: Cabos in Caussade
-    leben: "1740 in Caussade"
+    leben: "1740–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-29.4, sicherheit: sicher}
-    notiz: "Pate bei der Tochter des Webers Pierre Cabos, sieben Wochen nachdem dessen Schwester Marguerite den Schuhmacher Jean Veyrès geheiratet hat."
+      - {id: C1742-134.2, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: C1742-157.2, sicherheit: sicher, grund: "Name und Beruf"}
+    notiz: "Pate bei der Tochter des Webers Pierre Cabos, sieben Wochen nachdem dessen Schwester Marguerite den Schuhmacher Jean Veyrès geheiratet hat. 1742 heißt er selbst Ehemann der Marguerite Cabos. Bei der Hochzeit und der Taufe von 1740 steht an dieser Stelle Jean Veyrès, ebenfalls Schuhmacher. Wahrscheinlich ist es ein und derselbe Mann, oder sie hat nach Jeans Tod den Gabriel geheiratet; ein Begräbnis oder eine zweite Trauung steht nicht in den Seiten."
   raymond-hermene:
     name: "Raymond Hermène, Wollkämmer"
     kreis: Thuet und Palmié
@@ -5941,6 +6103,7 @@ personen:
       - {id: C1739-171.5, sicherheit: wahrscheinlich, grund: "Name; Pate daneben ist ein Jacques Massieye, Kaufmann wie ihr späterer Mann"}
       - {id: C1739-55.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
       - {id: C1741-146.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-97.3, sicherheit: sicher, grund: "Name und Ehemann"}
     notiz: "War schon im November 1739 neben einem Kaufmann Jacques Massieye Patin (C1739-171); ob das ihr späterer Mann war, ist wegen der anderen Unterschrift offen."
   barthelemy-massieye:
     name: "Barthélemy Massieye"
@@ -5961,10 +6124,11 @@ personen:
   baptiste-gerlie:
     name: "Baptiste Gerlié"
     kreis: Kaufleute in Caussade
-    leben: "1739–1740 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-133.8, sicherheit: sicher}
       - {id: C1739-116.4, sicherheit: sicher, grund: "Name; Pate beim jüngsten Kind seines Vaters"}
+      - {id: C1742-118.9, sicherheit: sicher, grund: "Name und Unterschrift"}
     notiz: "Sohn des Tuchunternehmers Arnaud Gerlié."
   jean-fourniols:
     name: "Jean Fourniols, Kaufmann"
@@ -6155,28 +6319,31 @@ personen:
   pierre-fournie:
     name: "Pierre Fournié, Gerichtsschreiber"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade, verheiratet mit Marie Aliès"
+    leben: "1737–1742 in Caussade, verheiratet mit Marie Aliès"
     erwaehnungen:
       - {id: C1737a-49.2, sicherheit: sicher}
       - {id: C1740-141.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-41.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marie-alies:
     name: "Marie Aliès, verh. Fournié"
     kreis: Familien in Caussade
-    leben: "1737–1740 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-49.3, sicherheit: sicher}
       - {id: C1740-141.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-41.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-rival:
     name: "Pierre Rival, Gastwirt"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade, verheiratet mit Marguerite Archetes"
+    leben: "1737–1742 in Caussade, verheiratet mit Marguerite Archetes"
     erwaehnungen:
       - {id: C1737a-59.3, sicherheit: sicher}
       - {id: C1741-110.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-43.5, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-archetes:
     name: "Marguerite Archetes, verh. Rival"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-59.4, sicherheit: sicher}
       - {id: C1741-110.3, sicherheit: sicher, grund: "Name und Ehemann"}
@@ -6184,6 +6351,7 @@ personen:
       - {id: C1740-149.5, sicherheit: sicher, grund: "Name; als verheiratete Rival bezeichnet"}
       - {id: C1741-20.5, sicherheit: möglich, grund: "Name, schreibunkundig; auch die Frau des André Roujol hieß so"}
       - {id: C1740-47.5, sicherheit: möglich, grund: "Name, schreibunkundig; auch die Frau des André Roujol hieß so"}
+      - {id: C1742-43.6, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-joseph-grieumard-kind:
     name: "Jean-Joseph Grieumard (Kind)"
     kreis: Familien in Caussade
@@ -6288,33 +6456,37 @@ personen:
   antoine-anglars:
     name: "Antoine Anglars, Bäcker"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marguerite Cournut"
+    leben: "1738–1742 in Caussade, verheiratet mit Marguerite Cournut"
     erwaehnungen:
       - {id: C1738-3.2, sicherheit: sicher}
       - {id: C1741-36.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-107.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-cournut:
     name: "Marguerite Cournut, verh. Anglars"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-3.3, sicherheit: sicher}
       - {id: C1741-36.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-107.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-souille:
     name: "Pierre Souillé, Maurer"
     kreis: Familien in Caussade
-    leben: "1738–1740 in Caussade, verheiratet mit Françoise Bessede"
+    leben: "1738–1742 in Caussade, verheiratet mit Françoise Bessede"
     erwaehnungen:
       - {id: C1738-7.2, sicherheit: sicher}
       - {id: C1740-165.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1740-170.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-122.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   francoise-bessede:
     name: "Françoise Bessede, verh. Souillé"
     kreis: Familien in Caussade
-    leben: "1738–1740 in Caussade"
+    leben: "† 15. September 1742 in Caussade"
     erwaehnungen:
       - {id: C1738-7.3, sicherheit: sicher}
       - {id: C1740-165.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1740-170.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-122.1, sicherheit: sicher, grund: "Name und Ehemann"}
   francoise-souille-kind:
     name: "Françoise Souillé (Kind)"
     kreis: Familien in Caussade
@@ -6364,10 +6536,11 @@ personen:
   antoine-lonjoun:
     name: "Antoine Lonjoun, Hufschmied"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marguerite Bonet"
+    leben: "1738–1742 in Caussade, verheiratet mit Marguerite Bonet"
     erwaehnungen:
       - {id: C1738-20.1, sicherheit: sicher}
       - {id: C1741-151.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-95.10, sicherheit: wahrscheinlich, grund: "Name"}
   marguerite-bonet:
     name: "Marguerite Bonet, verh. Lonjoun"
     kreis: Familien in Caussade
@@ -6392,12 +6565,15 @@ personen:
   antoine-bessede:
     name: "Antoine Bessede, Maurer"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marie Grimal"
+    leben: "† 25. Oktober 1742 in Caussade, verheiratet mit Marie Grimal"
     erwaehnungen:
       - {id: C1738-42.2, sicherheit: sicher}
       - {id: C1741-31.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-42.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-86.1, sicherheit: sicher, grund: "Name und Beruf; seit Februar 1741 Witwer"}
+      - {id: C1742-130.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-71.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-147.1, sicherheit: sicher, grund: "Name, Beruf und Vater der ersten Frau als Zeuge"}
   marie-grimal:
     name: "Marie Grimal, verh. Bessede"
     kreis: Familien in Caussade
@@ -6406,6 +6582,7 @@ personen:
       - {id: C1738-42.3, sicherheit: sicher}
       - {id: C1741-31.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-42.1, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-130.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-grieumard-kind:
     name: "Jean Grieumard (Kind)"
     kreis: Familien in Caussade
@@ -6492,17 +6669,19 @@ personen:
   francois-delpech:
     name: "François Delpech, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Antoinette Veyrès"
+    leben: "1738–1742 in Caussade, verheiratet mit Antoinette Veyrès"
     erwaehnungen:
       - {id: C1738-96.2, sicherheit: sicher}
       - {id: C1741-81.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-156.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   antoinette-veyres:
     name: "Antoinette Veyrès, verh. Delpech"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-96.3, sicherheit: sicher}
       - {id: C1741-81.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-156.3, sicherheit: sicher, grund: "Name und Ehemann"}
   elisabeth-cavalie-kind:
     name: "Elisabeth Cavalié (Kind)"
     kreis: Familien in Caussade
@@ -6555,19 +6734,21 @@ personen:
   hugues-bouys:
     name: "Hugues Bouys, Weber"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade, verheiratet mit Marguerite Rau"
+    leben: "1738–1742 in Caussade, verheiratet mit Marguerite Rau"
     erwaehnungen:
       - {id: C1738-152.2, sicherheit: sicher}
       - {id: C1740-178.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
       - {id: C1741-162.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-124.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-rau:
     name: "Marguerite Rau, verh. Bouys"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-152.3, sicherheit: sicher}
       - {id: C1740-178.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1741-162.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-124.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-bosq:
     name: "Jean Bosq, Zimmermann"
     kreis: Familien in Caussade
@@ -6715,17 +6896,21 @@ personen:
   pierre-bouyssi:
     name: "Pierre Bouyssi, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
-    leben: "1740–1741 in Caussade, verheiratet mit Marguerite Léris"
+    leben: "1740–1742 in Caussade, verheiratet mit Marguerite Léris"
     erwaehnungen:
       - {id: C1740-69.1, sicherheit: sicher}
       - {id: C1741-70.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-59.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-88.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   marguerite-leris:
     name: "Marguerite Léris, verh. Bouyssi"
     kreis: Familien in Caussade
-    leben: "1740–1741 in Caussade"
+    leben: "1740–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-69.4, sicherheit: sicher}
       - {id: C1741-70.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-59.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-88.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-crays:
     name: "Jean Crays, Weber"
     kreis: Familien in Caussade
@@ -6787,17 +6972,21 @@ personen:
   jean-alard:
     name: "Jean Alard, Maurer"
     kreis: Familien in Caussade
-    leben: "1740–1741 in Caussade, verheiratet mit Marianne Belaygue"
+    leben: "1738–1742 in Caussade, verheiratet mit Marianne Belaygue"
     erwaehnungen:
       - {id: C1740-174.2, sicherheit: sicher}
       - {id: C1741-14.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1738-93.2, sicherheit: sicher, grund: "Name und Ehepartner; der Vorname der Frau steht einmal als „Marie-Anne“, einmal als „Marianne“"}
+      - {id: C1742-73.2, sicherheit: sicher, grund: "Name und Ehepartner; der Vorname der Frau steht einmal als „Marie-Anne“, einmal als „Marianne“"}
   marianne-belaygue:
     name: "Marianne Belaygue, verh. Alard"
     kreis: Familien in Caussade
-    leben: "1740–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-174.3, sicherheit: sicher}
       - {id: C1741-14.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1738-93.3, sicherheit: sicher, grund: "Name und Ehepartner; der Vorname der Frau steht einmal als „Marie-Anne“, einmal als „Marianne“"}
+      - {id: C1742-73.3, sicherheit: sicher, grund: "Name und Ehepartner; der Vorname der Frau steht einmal als „Marie-Anne“, einmal als „Marianne“"}
   jean-alard-kind:
     name: "Jean Alard (Kind)"
     kreis: Familien in Caussade
@@ -6850,10 +7039,11 @@ personen:
   jean-vidau:
     name: "Jean Vidau, Tagelöhner"
     kreis: Familien in Caussade
-    leben: "1741 in Caussade, verheiratet mit Marie Seysset"
+    leben: "1741–1742 in Caussade, verheiratet mit Marie Seysset"
     erwaehnungen:
       - {id: C1741-38.2, sicherheit: sicher}
       - {id: C1741-153.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-91.2, sicherheit: sicher, grund: "Name und Ehefrau"}
   marie-seysset:
     name: "Marie Seysset, verh. Vidau"
     kreis: Familien in Caussade
@@ -6861,6 +7051,7 @@ personen:
     erwaehnungen:
       - {id: C1741-38.3, sicherheit: sicher}
       - {id: C1741-153.1, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-91.3, sicherheit: sicher, grund: "Name und Ehemann"}
   gabriel-palot:
     name: "Gabriel Palot, Tagelöhner"
     kreis: Familien in Caussade
@@ -6913,17 +7104,22 @@ personen:
   francois-sicard:
     name: "François Sicard, Kaufmann"
     kreis: Familien in Caussade
-    leben: "1741 in Caussade, verheiratet mit Marie Barthoumieu"
+    leben: "1741–1742 in Caussade, verheiratet mit Marie Barthoumieu"
     erwaehnungen:
       - {id: C1741-63.1, sicherheit: sicher}
       - {id: C1741-65.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-139.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-34.4, sicherheit: sicher, grund: "Name und Beruf; Schwager des Vaters"}
   marie-barthoumieu:
     name: "Marie Barthoumieu, verh. Sicard"
     kreis: Familien in Caussade
-    leben: "1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1741-63.4, sicherheit: sicher}
       - {id: C1741-65.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-139.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-34.5, sicherheit: sicher, grund: "Name; Tante des Kindes"}
+      - {id: C1738-142.5, sicherheit: wahrscheinlich, grund: "Name; auch 1742 Patin bei Darquier"}
   pierre-vidalet:
     name: "Pierre Vidalet, Bauer mit eigenem Gespann"
     kreis: Familien in Caussade
@@ -7026,10 +7222,11 @@ personen:
   marie-conte-patin:
     name: "Marie Conté"
     kreis: Thuet und Palmié
-    leben: "1740–1741 in Caussade"
+    leben: "1740–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-100.5, sicherheit: sicher}
       - {id: C1741-47.5, sicherheit: wahrscheinlich, grund: "Name; beide Male Patin im Umkreis der Boudet, schreibunkundig"}
+      - {id: C1742-92.5, sicherheit: wahrscheinlich, grund: "Name; wieder Patin bei Boudet, schreibunkundig"}
     notiz: "Patin beim Kaufmann Pierre Boudet und bei Pierre Calvet und Anne Boudet. Kann nicht schreiben, kommt sonst nirgends vor."
   jean-hermene-schuhmacher:
     name: "Jean Hermène, Schuhmacher"
@@ -7084,6 +7281,7 @@ personen:
     leben: "heiratet am 13. Juni 1741 in Caussade"
     erwaehnungen:
       - {id: C1741-90.1, sicherheit: sicher}
+      - {id: C1742-55.2, sicherheit: sicher, grund: "Name und Ehefrau"}
     notiz: "Schwiegersohn des königlichen Richters."
   etienne-luc-vidal:
     name: "Etienne-Luc Vidal, Arzt aus Montauban"
@@ -7112,10 +7310,12 @@ personen:
   joseph-molinie:
     name: "Joseph Molinié, Kaufmann"
     kreis: Kaufleute in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-72.8, sicherheit: sicher}
       - {id: C1741-6.4, sicherheit: wahrscheinlich, grund: "Name und Stand"}
+      - {id: C1742-159.4, sicherheit: sicher, grund: "Name und Unterschrift"}
+      - {id: C1742-160.5, sicherheit: sicher, grund: "Name und Unterschrift"}
   marie-saleles:
     name: "Marie Salèles"
     kreis: Kaufleute in Caussade
@@ -7167,10 +7367,11 @@ personen:
   jean-boye-hutmacher:
     name: "Jean Boyé, Hutmacher"
     kreis: Familien in Caussade
-    leben: "1739–1741 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-80.5, sicherheit: sicher}
       - {id: C1741-56.4, sicherheit: sicher, grund: "Name und Beruf; Pate beim Kind der Tochter"}
+      - {id: C1742-118.2, sicherheit: sicher, grund: "Name, Beruf, Ehefrau und Unterschrift"}
   guillaume-fournie-weber:
     name: "Guillaume Fournié, Weber"
     kreis: Familien in Caussade
@@ -7206,13 +7407,15 @@ personen:
   antoine-sabatie-schmied:
     name: "Antoine Sabatié, Schmied"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1741-23.10, sicherheit: sicher}
       - {id: C1741-29.10, sicherheit: wahrscheinlich, grund: "Name; derselbe Tag"}
       - {id: C1737b-48.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1738-85.5, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1739-15.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-61.3, sicherheit: wahrscheinlich, grund: "Name, Beruf und Familie"}
+      - {id: C1742-117.2, sicherheit: wahrscheinlich, grund: "Name, Beruf und Familie"}
   joseph-cournut:
     name: "Joseph Cournut, Händler"
     kreis: Familien in Caussade
@@ -7248,7 +7451,7 @@ personen:
   jeanne-mauruc:
     name: "Jeanne Mauruc"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1741-91.6, sicherheit: sicher}
       - {id: C1737b-14.5, sicherheit: wahrscheinlich, grund: "seltener Name, schreibunkundig"}
@@ -7257,6 +7460,8 @@ personen:
       - {id: C1739-136.5, sicherheit: wahrscheinlich, grund: "seltener Name, schreibunkundig"}
       - {id: C1739-157.7, sicherheit: wahrscheinlich, grund: "seltener Name, schreibunkundig"}
       - {id: C1740-170.5, sicherheit: wahrscheinlich, grund: "seltener Name, schreibunkundig"}
+      - {id: C1742-71.6, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
+      - {id: C1742-94.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
     notiz: "Mehrmals Patin, kann nicht schreiben."
   raymond-delpech-boyse:
     name: "Raymond Delpech in Boyse"
@@ -7270,10 +7475,12 @@ personen:
   jean-malessaigne:
     name: "Jean Malessaigne"
     kreis: Familien in Caussade
-    leben: "1740 in Caussade"
+    leben: "1740–1742 in Caussade"
     erwaehnungen:
       - {id: C1740-151.4, sicherheit: sicher}
       - {id: C1740-152.4, sicherheit: sicher, grund: "Name und Unterschrift; derselbe Tag"}
+      - {id: C1742-57.4, sicherheit: sicher, grund: "Name und Unterschrift; hier Wundarztgeselle genannt"}
+      - {id: C1742-100.10, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
   marie-anne-aillet-kind:
     name: "Marie-Anne Aillet (Kind)"
     kreis: Familien in Caussade
@@ -7433,10 +7640,11 @@ personen:
   antoinette-verliach:
     name: "Antoinette Verliach, verh. Bergines"
     kreis: Familien in Caussade
-    leben: "1739–1741 in Caussade"
+    leben: "1739–1742 in Caussade"
     erwaehnungen:
       - {id: C1739-162.3, sicherheit: sicher}
       - {id: C1741-204.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-151.3, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-bergines-kind:
     name: "Pierre Bergines (Kind)"
     kreis: Familien in Caussade
@@ -7479,6 +7687,7 @@ personen:
     erwaehnungen:
       - {id: C1741-18.1, sicherheit: sicher}
       - {id: C1742-24.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+      - {id: C1742-163.3, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
   francoise-miquel:
     name: "Françoise Miquel, verh. Bedé"
     kreis: Familien in Caussade
@@ -7486,6 +7695,7 @@ personen:
     erwaehnungen:
       - {id: C1741-18.4, sicherheit: sicher}
       - {id: C1742-24.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: C1742-163.4, sicherheit: sicher, grund: "Name und Ehemann"}
   anne-cagnac:
     name: "Anne Cagnac, verh. Fournié"
     kreis: Familien in Caussade
@@ -7602,10 +7812,11 @@ personen:
   jeanne-de-carbon:
     name: "Jeanne de Carbon, verh. Palmié"
     kreis: Thuet und Palmié
-    leben: "1741 in Caussade"
+    leben: "1741–1742 in Caussade"
     erwaehnungen:
       - {id: C1741-178.3, sicherheit: sicher}
-    notiz: "Frau des Arztes Thomas Palmié."
+      - {id: C1742-164.3, sicherheit: sicher, grund: "Name und Ehemann"}
+    notiz: "Frau des Arztes Thomas Palmié. Trägt denselben Namen wie Pierre de Carbon, Rat am Parlement von Toulouse und Pate ihres zweiten Sohnes."
   michel-barthelemy-palmie:
     name: "Michel-Barthélemy Palmié"
     kreis: Thuet und Palmié
@@ -7684,6 +7895,7 @@ personen:
     leben: "heiratet am 2. Dezember 1741 in Caussade"
     erwaehnungen:
       - {id: C1741-193.1, sicherheit: sicher}
+      - {id: C1742-155.9, sicherheit: sicher, grund: "Name und Unterschrift; Bruder der Braut"}
   marguerite-fraysse:
     name: "Marguerite Frayssé, verh. Brandouy"
     kreis: Kaufleute in Caussade
@@ -7730,18 +7942,21 @@ personen:
   hugues-teulieres-schuhmacher:
     name: "Hugues Teulières, Schuhmacher"
     kreis: Familien in Caussade
-    leben: "1737–1741 in Caussade"
+    leben: "1737–1742 in Caussade"
     erwaehnungen:
       - {id: C1737a-22.4, sicherheit: sicher}
       - {id: C1738-29.6, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1738-30.6, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1740-89.2, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
       - {id: C1741-166.3, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-67.2, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-110.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-161.9, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
     notiz: "Kann nicht schreiben. Eine Verwandtschaft mit dem Advokaten Teulières ist nicht genannt."
   anne-rival:
     name: "Anne Rival"
     kreis: Familien in Caussade
-    leben: "1738–1741 in Caussade"
+    leben: "1738–1742 in Caussade"
     erwaehnungen:
       - {id: C1738-36.5, sicherheit: sicher}
       - {id: C1738b-14.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
@@ -7749,6 +7964,7 @@ personen:
       - {id: C1741-13.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
       - {id: C1741-195.6, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
       - {id: C1741-198.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
+      - {id: C1742-43.4, sicherheit: möglich, grund: "Name; der Ort stimmt"}
     notiz: "Sechsmal Patin, kann nicht schreiben."
   jeanne-retournat:
     name: "Jeanne Retournat, verh. Miquel"
@@ -7771,6 +7987,771 @@ personen:
     erwaehnungen:
       - {id: C1741-24.4, sicherheit: sicher}
       - {id: C1742-25.3, sicherheit: wahrscheinlich, grund: "Vorname und Ehemann; der Familienname fehlt auf der Seite"}
+  pierre-laveyrie:
+    name: "Pierre Laveyrie, Schneider"
+    kreis: Familien in Caussade
+    leben: "† 30. Januar 1742 in Caussade, verheiratet mit Catherine Moulet"
+    erwaehnungen:
+      - {id: C1741-159.2, sicherheit: sicher}
+      - {id: C1742-9.1, sicherheit: wahrscheinlich, grund: "Name, Beruf und Zeit; beim Tod des Sohnes im April gilt der Vater als verstorben"}
+      - {id: C1742-37.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  pons-miquel:
+    name: "Pons Miquel, Wollkämmer"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Françoise Andrieu"
+    erwaehnungen:
+      - {id: C1737-5.2, sicherheit: sicher}
+      - {id: C1742-119.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  francoise-andrieu-2:
+    name: "Françoise Andrieu, verh. Miquel"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737-5.3, sicherheit: sicher}
+      - {id: C1742-119.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  pierre-golse:
+    name: "Pierre Golse, Arbeiter"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Marnières"
+    erwaehnungen:
+      - {id: C1737-10.2, sicherheit: sicher}
+      - {id: C1742-96.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  jeanne-marnieres-3:
+    name: "Jeanne Marnières, verh. Golse"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737-10.3, sicherheit: sicher}
+      - {id: C1742-96.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  elisabeth-dumas-kind:
+    name: "Elisabeth Dumas (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 24. April 1740, † 1742"
+    erwaehnungen:
+      - {id: C1740-65.1, sicherheit: sicher}
+      - {id: C1742-56.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  jean-bajol:
+    name: "Jean Bajol, Gastwirt"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Lacombe"
+    erwaehnungen:
+      - {id: C1737a-53.2, sicherheit: sicher}
+      - {id: C1742-44.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+  jeanne-lacombe:
+    name: "Jeanne Lacombe, verh. Bajol"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-53.3, sicherheit: sicher}
+      - {id: C1742-44.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  etienne-aurel-kind:
+    name: "Etienne Aurel (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 15. Februar 1742, † 1742"
+    erwaehnungen:
+      - {id: C1742-16.1, sicherheit: sicher}
+      - {id: C1742-51.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  jean-miquel-2:
+    name: "Jean Miquel"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Antoinette Catusse"
+    erwaehnungen:
+      - {id: C1737a-60.2, sicherheit: sicher}
+      - {id: C1742-48.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-45.2, sicherheit: wahrscheinlich, grund: "Name; zehn Tage später stirbt sein Sohn"}
+  antoinette-catusse:
+    name: "Antoinette Catusse, verh. Miquel"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-60.3, sicherheit: sicher}
+      - {id: C1742-48.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-fontalba-3:
+    name: "Jean Fontalba, Schuhmacher"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Jeanne Bartas"
+    erwaehnungen:
+      - {id: C1737b-10.2, sicherheit: sicher}
+      - {id: C1742-161.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-121.1, sicherheit: wahrscheinlich, grund: "Name und Beruf; im November gilt er bei der Trauung des Sohnes als verstorben"}
+  jeanne-bartas:
+    name: "Jeanne Bartas, verh. Fontalba"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737b-10.3, sicherheit: sicher}
+      - {id: C1742-161.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  thomas-molinie:
+    name: "Thomas Molinié, Kaufmann"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade, verheiratet mit Suzanne Delbrueil"
+    erwaehnungen:
+      - {id: C1737b-33.2, sicherheit: sicher}
+      - {id: C1742-159.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  suzanne-delbrueil:
+    name: "Suzanne Delbrueil, verh. Molinié"
+    kreis: Familien in Caussade
+    leben: "1737–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1737b-33.3, sicherheit: sicher}
+      - {id: C1742-159.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-delrieu-kind:
+    name: "Jean Delrieu (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 6. August 1741, † 1742"
+    erwaehnungen:
+      - {id: C1741-111.1, sicherheit: sicher}
+      - {id: C1742-101.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  guillaume-moles-kind:
+    name: "Guillaume Molès (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 15. August 1741, † 1742"
+    erwaehnungen:
+      - {id: C1741-121.1, sicherheit: sicher}
+      - {id: C1742-47.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  pierre-bessede-kind:
+    name: "Pierre Bessede (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 3. März 1738, † 1742"
+    erwaehnungen:
+      - {id: C1738-42.1, sicherheit: sicher}
+      - {id: C1742-130.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  pierre-condi:
+    name: "Pierre Condi, Tagelöhner"
+    kreis: Familien in Caussade
+    leben: "1738–1742 in Caussade, verheiratet mit Pétronille Rebières"
+    erwaehnungen:
+      - {id: C1738-70.2, sicherheit: sicher}
+      - {id: C1742-133.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  petronille-rebieres:
+    name: "Pétronille Rebières, verh. Condi"
+    kreis: Familien in Caussade
+    leben: "1738–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1738-70.3, sicherheit: sicher}
+      - {id: C1742-133.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-boissy:
+    name: "Jean Boissy, Bauer mit eigenem Gespann"
+    kreis: Familien in Caussade
+    leben: "1738–1742 in Caussade, verheiratet mit Françoise Liausu"
+    erwaehnungen:
+      - {id: C1738-143.2, sicherheit: sicher}
+      - {id: C1742-114.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+  francoise-liausu:
+    name: "Françoise Liausu, verh. Boissy"
+    kreis: Familien in Caussade
+    leben: "1738–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1738-143.3, sicherheit: sicher}
+      - {id: C1742-114.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-pierre-prevot-kind:
+    name: "Jean-Pierre Prévôt (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 10. August 1741, † 1742"
+    erwaehnungen:
+      - {id: C1741-115.1, sicherheit: sicher}
+      - {id: C1742-129.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  hugues-ange:
+    name: "Hugues Ange, Müller"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade, verheiratet mit Marthe Teulières"
+    erwaehnungen:
+      - {id: C1739-120.2, sicherheit: sicher}
+      - {id: C1742-162.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  marthe-teulieres:
+    name: "Marthe Teulières, verh. Ange"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1739-120.3, sicherheit: sicher}
+      - {id: C1742-162.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  pierre-jougla:
+    name: "Pierre Jougla, Maurer"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade, verheiratet mit Antoinette Maurue"
+    erwaehnungen:
+      - {id: C1739-157.2, sicherheit: sicher}
+      - {id: C1742-94.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  antoinette-maurue:
+    name: "Antoinette Maurue, verh. Jougla"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1739-157.3, sicherheit: sicher}
+      - {id: C1742-94.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  guillaume-crays:
+    name: "Guillaume Crays"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade, verheiratet mit Marie Aldouard"
+    erwaehnungen:
+      - {id: C1739-168.2, sicherheit: sicher}
+      - {id: C1742-145.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-aldouard:
+    name: "Marie Aldouard, verh. Crays"
+    kreis: Familien in Caussade
+    leben: "1739–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1739-168.3, sicherheit: sicher}
+      - {id: C1742-145.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-bouyssi-kind:
+    name: "Jean Bouyssi (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 8. Mai 1742, † 1742"
+    erwaehnungen:
+      - {id: C1742-59.1, sicherheit: sicher}
+      - {id: C1742-88.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  marguerite-bris:
+    name: "Marguerite Bris, verh. Longairou"
+    kreis: Familien in Caussade
+    leben: "1740–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1740-85.2, sicherheit: sicher}
+      - {id: C1742-138.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  ponset-longairou:
+    name: "Ponset Longairou, Bauer mit eigenem Gespann"
+    kreis: Familien in Caussade
+    leben: "1740–1742 in Caussade, verheiratet mit Marie Baduel"
+    erwaehnungen:
+      - {id: C1740-156.2, sicherheit: sicher}
+      - {id: C1742-149.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marie-baduel-2:
+    name: "Marie Baduel, verh. Longairou"
+    kreis: Familien in Caussade
+    leben: "1740–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1740-156.3, sicherheit: sicher}
+      - {id: C1742-149.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-longairou-kind-2:
+    name: "Jean Longairou (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 6. November 1740, † 1742"
+    erwaehnungen:
+      - {id: C1740-156.1, sicherheit: sicher}
+      - {id: C1742-149.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  pierre-peries:
+    name: "Pierre Périès, Weber"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Catherine Lapara"
+    erwaehnungen:
+      - {id: C1741-25.1, sicherheit: sicher}
+      - {id: C1742-70.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  catherine-lapara:
+    name: "Catherine Lapara, verh. Périès"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-25.4, sicherheit: sicher}
+      - {id: C1742-70.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-vidau-kind:
+    name: "Jean Vidau (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 22. Februar 1741, † 1742"
+    erwaehnungen:
+      - {id: C1741-38.1, sicherheit: sicher}
+      - {id: C1742-91.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  jean-lavergne:
+    name: "Jean Lavergne, Hutmacher"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Suzanne Estarios"
+    erwaehnungen:
+      - {id: C1741-64.2, sicherheit: sicher}
+      - {id: C1742-131.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  suzanne-estarios:
+    name: "Suzanne Estarios, verh. Lavergne"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-64.3, sicherheit: sicher}
+      - {id: C1742-131.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  elisabeth-prunes:
+    name: "Elisabeth Prunès, verh. Bessède"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-86.4, sicherheit: sicher}
+      - {id: C1742-71.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  pierre-auteserre:
+    name: "Pierre Auteserre, Arbeiter"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Françoise Cassan"
+    erwaehnungen:
+      - {id: C1741-87.1, sicherheit: sicher}
+      - {id: C1742-31.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  francoise-cassan-2:
+    name: "Françoise Cassan, verh. Auteserre"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-87.4, sicherheit: sicher}
+      - {id: C1742-31.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  joseph-bories:
+    name: "Joseph Boriès, Wollkämmer"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Antoinette Alric"
+    erwaehnungen:
+      - {id: C1741-88.2, sicherheit: sicher}
+      - {id: C1742-87.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  antoinette-alric:
+    name: "Antoinette Alric, verh. Boriès"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-88.3, sicherheit: sicher}
+      - {id: C1742-87.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  bertrand-cavalie:
+    name: "Bertrand Cavalié, Kaufmann"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Marguerite Maurel"
+    erwaehnungen:
+      - {id: C1741-89.5, sicherheit: sicher}
+      - {id: C1742-43.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  marguerite-maurel:
+    name: "Marguerite Maurel, verh. Cavalié"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-89.6, sicherheit: sicher}
+      - {id: C1742-43.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  guillaume-loche:
+    name: "Guillaume Loche, Steinmetz"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Antoinette Fournié"
+    erwaehnungen:
+      - {id: C1741-99.1, sicherheit: sicher}
+      - {id: C1742-154.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  antoinette-fournie:
+    name: "Antoinette Fournié, verh. Loche"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-99.4, sicherheit: sicher}
+      - {id: C1742-154.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  gabert-ro:
+    name: "Gabert Ro, Schuhmacher"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Jeanne Capsal"
+    erwaehnungen:
+      - {id: C1741-107.1, sicherheit: sicher}
+      - {id: C1742-169.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  anne-cayrou:
+    name: "Anne Cayrou, verh. Deilhes"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-116.4, sicherheit: sicher}
+      - {id: C1742-84.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  abraham-bassac:
+    name: "Abraham Bassac, Schneider"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Guillaumette Colombière"
+    erwaehnungen:
+      - {id: C1741-157.2, sicherheit: sicher}
+      - {id: C1742-123.5, sicherheit: sicher, grund: "Name und Ehefrau"}
+  guillaumette-colombiere:
+    name: "Guillaumette Colombière, verh. Bassac"
+    kreis: Familien in Caussade
+    leben: "† 29. September 1741 in Caussade"
+    erwaehnungen:
+      - {id: C1741-157.1, sicherheit: sicher}
+      - {id: C1742-123.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  catherine-moulet:
+    name: "Catherine Moulet, verh. Laveyrie"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-159.3, sicherheit: sicher}
+      - {id: C1742-37.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  raymond-laveyrie-kind:
+    name: "Raymond Laveyrie (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 1. Oktober 1741, † 1742"
+    erwaehnungen:
+      - {id: C1741-159.1, sicherheit: sicher}
+      - {id: C1742-37.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  guillaume-couronne:
+    name: "Guillaume Couronne, Wollkämmer"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Jeanne Benech"
+    erwaehnungen:
+      - {id: C1741-176.1, sicherheit: sicher}
+      - {id: C1742-141.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  jeanne-benech:
+    name: "Jeanne Benech, verh. Couronne"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-176.4, sicherheit: sicher}
+      - {id: C1742-141.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-rendon:
+    name: "Jean Rendon, Schuhmacher"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Catherine Cayla"
+    erwaehnungen:
+      - {id: C1741-184.1, sicherheit: sicher}
+      - {id: C1742-136.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  catherine-cayla:
+    name: "Catherine Cayla, verh. Rendon"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-184.4, sicherheit: sicher}
+      - {id: C1742-136.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  raymond-brandouy:
+    name: "Raymond Brandouy, Kaufmann"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, verheiratet mit Marie Martin"
+    erwaehnungen:
+      - {id: C1741-193.2, sicherheit: sicher}
+      - {id: C1742-155.5, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  marie-martin:
+    name: "Marie Martin, verh. Brandouy"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-193.3, sicherheit: sicher}
+      - {id: C1742-155.6, sicherheit: sicher, grund: "Name und Ehemann"}
+  etienne-delrieu:
+    name: "Etienne Delrieu"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade, verheiratet mit Marguerite Boyé"
+    erwaehnungen:
+      - {id: C1742-8.1, sicherheit: sicher}
+      - {id: C1742-170.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+  marguerite-boye:
+    name: "Marguerite Boyé, verh. Delrieu"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-8.4, sicherheit: sicher}
+      - {id: C1742-170.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  geraud-lamole:
+    name: "Géraud Lamole, Zimmermann"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade, verheiratet mit Marie Cayla"
+    erwaehnungen:
+      - {id: C1742-10.1, sicherheit: sicher}
+      - {id: C1742-153.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  marie-cayla:
+    name: "Marie Cayla, verh. Lamole"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-10.4, sicherheit: sicher}
+      - {id: C1742-153.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-baptiste-mazens:
+    name: "Jean-Baptiste Mazens, Gerbergeselle"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade, verheiratet mit Jeanne Crantelle"
+    erwaehnungen:
+      - {id: C1742-86.1, sicherheit: sicher}
+      - {id: C1742-105.2, sicherheit: sicher, grund: "Name und Ehefrau"}
+      - {id: C1742-123.8, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+  jeanne-crantelle:
+    name: "Jeanne Crantelle, verh. Mazens"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-86.4, sicherheit: sicher}
+      - {id: C1742-105.3, sicherheit: sicher, grund: "Name und Ehemann"}
+  jean-veyres-kind-2:
+    name: "Jean Veyrès (Kind)"
+    kreis: Familien in Caussade
+    leben: "getauft am 30. September 1742, † 1742"
+    erwaehnungen:
+      - {id: C1742-134.1, sicherheit: sicher}
+      - {id: C1742-157.1, sicherheit: sicher, grund: "Name, Eltern und Alter"}
+  francois-darquier:
+    name: "François Darquier"
+    kreis: Kaufleute in Caussade
+    leben: "* 21. März 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-34.1, sicherheit: sicher}
+    notiz: "Sohn des Jacques Darquier und der Anne Barthoumieu, der Paten von Anne Cabos."
+  marthe-sicard:
+    name: "Marthe Sicard"
+    kreis: Kaufleute in Caussade
+    leben: "* 10. Oktober 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-139.1, sicherheit: sicher}
+    notiz: "Nichte des Jacques Darquier, des Paten von Anne Cabos, der auch ihr Pate ist."
+  marie-anne-cabos:
+    name: "Marie-Anne Cabos, Tochter des Webers"
+    kreis: Cabos in Caussade
+    leben: "* 12. September 1742, getauft am 13. September 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-120.1, sicherheit: sicher}
+    notiz: "Tochter des Webers Pierre Cabos und der Jeanne Segond."
+  jean-cassaignes:
+    name: "Jean Cassaignes"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-7.4, sicherheit: sicher}
+      - {id: C1742-100.11, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+      - {id: C1742-102.4, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+      - {id: C1742-120.4, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+    notiz: "Dreimal Pate und einmal Trauzeuge, kann schreiben."
+  raymond-thuet:
+    name: "Raymond Thuet"
+    kreis: Thuet und Palmié
+    leben: "* 7. Juni 1742, getauft am 10. Juni 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-75.1, sicherheit: sicher}
+    notiz: "Sohn des Antoine Thuet und der Jeanne Fournié."
+  helene-souille:
+    name: "Hélène Souillé, verh. Cournut"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-57.5, sicherheit: sicher}
+      - {id: C1741-36.5, sicherheit: sicher, grund: "Name und Ehename Cournut"}
+      - {id: C1742-41.5, sicherheit: sicher, grund: "Name und Mitpate Raymond Delpech, schreibunkundig"}
+      - {id: C1742-75.5, sicherheit: sicher, grund: "Name und Mitpate Raymond Delpech, schreibunkundig"}
+    notiz: "Schwester des Sergewebers Antoine Souillé. Patin bei Raymond Thuet und bei der Tochter des Gerichtsschreibers Fournié. Kann nicht schreiben."
+  raymond-delpech-student:
+    name: "Raymond Delpech, Student"
+    kreis: Kaufleute in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-41.4, sicherheit: sicher}
+      - {id: C1742-75.4, sicherheit: sicher, grund: "Name, Unterschrift und Mitpatin"}
+    notiz: "Steht 1742 zweimal neben Hélène Souillé Pate, bei der Tochter des Gerichtsschreibers Fournié und bei Raymond Thuet."
+  jeanne-thuet-charles:
+    name: "Jeanne Thuet, Verlobte des Antoine Charlés"
+    kreis: Thuet und Palmié
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-104.3, sicherheit: sicher}
+    notiz: "Bekommt vor der Trauung eine Tochter. Der Eintrag nennt ihre Eltern nicht; zu welchem Zweig sie gehört, ist offen."
+  antoine-charles:
+    name: "Antoine Charlés, Perückenmachergeselle"
+    kreis: Thuet und Palmié
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-104.2, sicherheit: sicher}
+    notiz: "Verlobter der Jeanne Thuet."
+  pierre-thomas-palmie:
+    name: "Pierre-Thomas Palmié"
+    kreis: Thuet und Palmié
+    leben: "* 1. Dezember 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-164.1, sicherheit: sicher}
+    notiz: "Zweiter Sohn des Arztes Thomas Palmié."
+  pierre-de-carbon:
+    name: "Pierre de Carbon, Rat am Parlement von Toulouse"
+    kreis: Thuet und Palmié
+    leben: "1742"
+    erwaehnungen:
+      - {id: C1742-164.4, sicherheit: sicher}
+    notiz: "Abwesender Pate beim Sohn des Arztes Palmié. Trägt den Mädchennamen der Mutter; der Grad der Verwandtschaft ist nicht genannt."
+  anne-palmie:
+    name: "Anne Palmié"
+    kreis: Thuet und Palmié
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-164.6, sicherheit: sicher}
+    notiz: "Patin beim Sohn des Arztes, Demoiselle, kann nicht schreiben."
+  jean-pierre-bovar:
+    name: "Jean-Pierre Bovar"
+    kreis: Kaufleute in Caussade
+    leben: "1738–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1738b-18.4, sicherheit: sicher}
+      - {id: C1742-164.5, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+      - {id: C1742-83.4, sicherheit: wahrscheinlich, grund: "Unterschrift; der Vorname steht dort umgekehrt als „Pierre-Jean“"}
+    notiz: "Vertritt 1742 den Paten aus Toulouse beim Sohn des Arztes Palmié."
+  geraud-lacombe-sohn:
+    name: "Géraud Lacombe, Sohn des Notars"
+    kreis: Lacombe
+    leben: "* 20. Oktober 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-146.1, sicherheit: sicher}
+    notiz: "Bruder des Pierre Lacombe, der 1771 Anne Cabos heiratet."
+  anne-lacombe-delpech:
+    name: "Anne Lacombe, verh. Delpech"
+    kreis: Lacombe
+    leben: "1742 in Caussade, wohl Witwe des Kaufmanns Joseph Delpech"
+    erwaehnungen:
+      - {id: C1742-146.5, sicherheit: sicher}
+      - {id: C1742-155.3, sicherheit: wahrscheinlich, grund: "Name und Ehename; einen Monat später heiratet ein Sohn"}
+    notiz: "Patin beim Sohn des Notars Lacombe, kann nicht schreiben."
+  joseph-delpech-kaufmann:
+    name: "Joseph Delpech, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "* um 1683, † 26. Juni 1741 in Caussade"
+    erwaehnungen:
+      - {id: C1741-96.1, sicherheit: sicher}
+      - {id: C1742-155.2, sicherheit: wahrscheinlich, grund: "Name und Beruf, 1742 verstorben"}
+    notiz: "In der Kirche der Rekollekten begraben."
+  joseph-delpech-sohn:
+    name: "Joseph Delpech, Kaufmann, der Sohn"
+    kreis: Kaufleute in Caussade
+    leben: "heiratet am 22. November 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-155.1, sicherheit: sicher}
+  marie-brandouy:
+    name: "Marie Brandouy, verh. Delpech"
+    kreis: Kaufleute in Caussade
+    leben: "heiratet am 22. November 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-155.4, sicherheit: sicher}
+  bertrand-pradal:
+    name: "Bertrand Pradal, Kartäuser „Dom Brune“"
+    kreis: Oberschicht von Caussade
+    leben: "1742"
+    erwaehnungen:
+      - {id: C1742-160.4, sicherheit: sicher}
+    notiz: "Bruder der Anne Pradal, abwesender Pate beim Sohn des Apothekers Lacombe."
+  marie-lacombe-feyt:
+    name: "Marie Lacombe, verh. Feyt"
+    kreis: Lacombe
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-160.6, sicherheit: sicher}
+    notiz: "Patin beim Sohn des Apothekers; unterschreibt."
+  maffre-delpech:
+    name: "Maffre Delpech, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "1738–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-155.7, sicherheit: sicher}
+      - {id: C1742-12.8, sicherheit: wahrscheinlich, grund: "seltener Vorname und Unterschrift"}
+      - {id: C1742-113.10, sicherheit: wahrscheinlich, grund: "seltener Vorname und Unterschrift"}
+      - {id: C1739-63.4, sicherheit: wahrscheinlich, grund: "seltener Vorname und Unterschrift"}
+      - {id: C1738-27.9, sicherheit: wahrscheinlich, grund: "seltener Vorname und Unterschrift"}
+  sieur-rossal:
+    name: "Sieur Rossal, Besitzer des Hofs in Roucou"
+    kreis: Thuet und Palmié
+    leben: "1742"
+    erwaehnungen:
+      - {id: C1742-158.6, sicherheit: sicher}
+    notiz: "In Roucou trafen sich um 1756 die Protestanten am Gründonnerstag (S1908-23). Der Vorname fehlt."
+  antoinette-de-delfau:
+    name: "Antoinette de Delfau, verh. Liausu"
+    kreis: Oberschicht von Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-55.6, sicherheit: sicher}
+    notiz: "Zweite Frau des Richters Raymond Liausu; unterschreibt „Ladelfaut“."
+  jean-de-meric-kind:
+    name: "Jean de Méric de Bellefon"
+    kreis: Oberschicht von Caussade
+    leben: "* 1. Mai 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-55.1, sicherheit: sicher}
+    notiz: "Enkel des Richters Liausu."
+  jean-pierre-bosc-trauzeuge:
+    name: "Jean-Pierre Bosc, Trauzeuge"
+    kreis: Ortspersonal
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-192.6, sicherheit: sicher}
+      - {id: C1742-76.11, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+      - {id: C1742-118.10, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+      - {id: C1742-123.9, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+      - {id: C1742-145.10, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+      - {id: C1742-155.10, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+      - {id: C1742-161.7, sicherheit: wahrscheinlich, grund: "Name, Rolle und Unterschrift"}
+    notiz: "Unterschreibt ab dem 30. November 1741 bei sieben Trauungen „bosc“. Der Begräbniszeuge gleichen Namens konnte nach den Worten des Vikars nicht schreiben, zuletzt am 9. November 1741. Entweder sind es zwei Männer, oder er hatte schreiben gelernt."
+  pierre-sabatie-sohn:
+    name: "Pierre Sabatié, Schmied, der Sohn"
+    kreis: Familien in Caussade
+    leben: "* um 1704, † 10. Mai 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-61.1, sicherheit: sicher}
+    notiz: "Sohn des alten Schmieds Pierre Sabatié."
+  pierre-sabatie-enkel:
+    name: "Pierre Sabatié, Schmied, der Enkel"
+    kreis: Familien in Caussade
+    leben: "heiratet am 5. September 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-117.1, sicherheit: sicher}
+    notiz: "Sohn des Antoine Sabatié."
+  jacques-boye:
+    name: "Jacques Boyé, Hutmacher"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade, heiratet am 6. September 1742 Marie Hermène"
+    erwaehnungen:
+      - {id: C1742-118.1, sicherheit: sicher}
+      - {id: C1742-92.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+    notiz: "Pate bei Jacques Boudet."
+  petronille-pau:
+    name: "Pétronille Pau"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-60.5, sicherheit: sicher}
+      - {id: C1742-74.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
+    notiz: "Patin bei Calvet und Boudet, kann nicht schreiben."
+  bernard-rau:
+    name: "Bernard Rau"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-74.4, sicherheit: sicher}
+      - {id: C1742-22.5, sicherheit: wahrscheinlich, grund: "Name"}
+    notiz: "Pate beim Sohn des Bürgers Pierre Calvet und der Anne Boudet."
+  jean-pauliet:
+    name: "Jean Pauliet, Glaswarenhändler"
+    kreis: Kaufleute in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-29.4, sicherheit: sicher}
+      - {id: C1742-38.4, sicherheit: sicher, grund: "Name, Beruf und Unterschrift"}
+  marguerite-linon:
+    name: "Marguerite Linon"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-35.5, sicherheit: sicher}
+      - {id: C1742-58.5, sicherheit: wahrscheinlich, grund: "Name, schreibunkundig"}
+  joseph-cambou:
+    name: "Joseph Cambou, Stadtdiener"
+    kreis: Familien in Caussade
+    leben: "* um 1687, † 30. April 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1740-94.4, sicherheit: sicher}
+      - {id: C1742-52.1, sicherheit: wahrscheinlich, grund: "Name; der Schwiegersohn Bernard Granes ist Zeuge"}
+  bernard-granes-weber:
+    name: "Bernard Granes, Weber"
+    kreis: Familien in Caussade
+    leben: "1738–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1740-94.2, sicherheit: sicher}
+      - {id: C1742-52.3, sicherheit: wahrscheinlich, grund: "Name; Schwiegersohn des Toten"}
+      - {id: C1738-119.9, sicherheit: wahrscheinlich, grund: "Name und Beruf"}
+  jean-berbie-schneider:
+    name: "Jean Berbié, Schneider"
+    kreis: Familien in Caussade
+    leben: "heiratet am 19. Juni 1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-78.1, sicherheit: sicher}
+      - {id: C1742-161.10, sicherheit: sicher, grund: "Name und Beruf, schreibunkundig"}
+  pierre-gardes-weber:
+    name: "Pierre Gardes, Weber"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade"
+    erwaehnungen:
+      - {id: C1741-102.4, sicherheit: sicher}
+      - {id: C1742-78.8, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+      - {id: C1742-79.11, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+    notiz: "Pate bei Teulières und Jeanne Cabos, kann nicht schreiben."
+  jacques-delteil-kuefer:
+    name: "Jacques Delteil, Küfer"
+    kreis: Familien in Caussade
+    leben: "1742 in Caussade"
+    erwaehnungen:
+      - {id: C1742-90.4, sicherheit: sicher}
+      - {id: C1742-156.4, sicherheit: wahrscheinlich, grund: "Name und Beruf, schreibunkundig"}
+    notiz: "Vielleicht derselbe wie der Begräbniszeuge Jacques Delteil."
+  jacques-lonjou:
+    name: "Jacques Lonjou, Hufschmied"
+    kreis: Familien in Caussade
+    leben: "1741–1742 in Caussade, heiratet am 24. Juli 1742"
+    erwaehnungen:
+      - {id: C1742-95.1, sicherheit: sicher}
+      - {id: C1741-198.4, sicherheit: wahrscheinlich, grund: "Name, Beruf und Unterschrift"}
+      - {id: C1742-53.9, sicherheit: wahrscheinlich, grund: "Name, Beruf und Unterschrift"}
 
 vermutet:
   - {von: C1737a-21.3, art: "wohl Schwester", zu: C1737-6.2, grund: "Jean Teulières ist 1760 leiblicher Vetter des Jean Cabos (S1760-1)"}
@@ -7796,6 +8777,13 @@ vermutet:
   - {von: C1741-183.1, art: "wohl älterer Bruder", zu: S1908-33.1, grund: "dieselben Eltern"}
   - {von: S1908-33.4, art: "wohl Verwandte", zu: C1737a-72.9, grund: "Tochter des Richters von Caussade; ob Raymond oder Jean Liausu ihr Vater war, ist offen"}
   - {von: C1741-184.4, art: "wohl Schwester", zu: C1742-10.4, grund: "dieselbe Mutter, der Vater beide Male Schneider; sein Vorname weicht ab"}
+  - {von: C1742-134.2, art: "wohl derselbe wie", zu: C1740-5.1, grund: "beide Schuhmacher Veyrès und Mann der Marguerite Cabos; nur der Vorname weicht ab"}
+  - {von: C1742-125.4, art: "vielleicht Verwandter", zu: S1908-20.3, grund: "Familienname Darquier; die Verwandtschaft ist nicht genannt"}
+  - {von: C1742-125.4, art: "vielleicht Verwandter", zu: S1908-17.4, grund: "Familienname Darquier, dieselbe Stadt; die Verwandtschaft ist nicht genannt"}
+  - {von: C1742-164.4, art: "wohl Verwandter", zu: C1742-164.3, grund: "gleicher Familienname, Pate des Sohnes; der Grad ist nicht genannt"}
+  - {von: C1742-164.6, art: "wohl Verwandte", zu: C1742-164.2, grund: "gleicher Familienname, Patin des Sohnes"}
+  - {von: C1742-158.6, art: "wohl Verwandter", zu: S1908-23.2, grund: "Familienname Rossal; der Hof liegt in Roucou, wo der Brief von 1756 den Treffpunkt nennt"}
+  - {von: C1742-104.3, art: "vielleicht Verwandte", zu: C1739-176.2, grund: "Familienname Thuet; der Verlobte ist Geselle eines Perückenmachers, und Jacques Thuet ist Perückenmacher"}
 
 nicht_identisch:
   - {a: B1771-3.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
@@ -7868,3 +8856,6 @@ nicht_identisch:
   - {a: C1741-197.6, b: S1760-1.1, grund: "Sohn des Landarbeiters in Boyse; Etiennes Bruder Jean ist der Sohn des Kaufmanns Laurens Cabos."}
   - {a: C1741-197.2, b: C1737-6.1, grund: "Der Landarbeiter in Boyse ist 1741 Vater; Etienne wurde 1737 geboren."}
   - {a: C1742-5.1, b: C1742-5.3, grund: "Der eine wird begraben, der andere ist als sein Vetter dabei."}
+  - {a: C1742-120.1, b: C1742-125.1, grund: "Zwei Töchter Cabos in derselben Woche getauft: Marie-Anne ist die des Webers Pierre, Anne die des Kaufmanns Laurens."}
+  - {a: C1742-146.1, b: R1771-4.9, grund: "Das Kind ist ein Bruder des Bräutigams von 1771, der Advokat heißt dort sein Vetter."}
+  - {a: C1742-41.4, b: C1742-116.4, grund: "Der eine ist Student und unterschreibt, der andere ist Arbeiter und kann nicht schreiben."}

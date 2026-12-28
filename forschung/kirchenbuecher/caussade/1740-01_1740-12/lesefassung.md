@@ -162,15 +162,15 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Joseph Miquel, Sohn des Jean Miquel (Wollkämmer) und der Marguerite Gibili, Eheleute in hiesiger Stadt, etwa 26 Monate alt, ist am 3. Januar 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Miquel (sein Vater) und des Jean-Pierre Bosq. Lacroix, Vikar.
+> Joseph Miquel, Sohn des Jean Miquel (Wollkämmer) und der Marguerite Gibili, Eheleute in hiesiger Stadt, etwa 26 Monate alt, ist am 3. Januar 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Miquel (sein Vater) und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-1.1 | Joseph Miquel | verstorben | Caussade; 2.167 Jahre alt | Joseph Miquel (Kind) |
 | C1740-1.2 | jean Miquel | Vater | peigneur de laine (Wollkämmer); Caussade | Jean Miquel, Wollkämmer |
 | C1740-1.3 | Margueritte gibili | Mutter | Caussade | Marguerite Gibilie, verh. Miquel |
-| C1740-1.4 | jean Miquel | Zeuge/Zeugin |  |  |
-| C1740-1.5 | jean pierre bosq | Zeuge/Zeugin |  | Jean-Pierre Bosq, Begräbniszeuge |
+| C1740-1.4 | jean Miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1740-1.5 | jean pierre bosq | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
 
 
 ## C1740-2 · Taufe · Pierre Soulinhac
@@ -288,6 +288,7 @@ cabos   Lacroix vic.
 
 - Dieser Eintrag ordnet mehrere Cabos, die bisher einzeln standen: Joseph Cabos, der im Januar 1738 gestorbene Gerichtsdiener (C1738-4), und Marie Combes sind die Eltern von Marguerite, von Pierre dem Schuhmacher und von Pierre dem Weber. Beide Brüder tragen denselben Vornamen.
 - Mit Laurens Cabos wird hier niemand verwandt genannt.
+- Der Bräutigam heißt hier und Ende 1740 (C1740-179) Jean Veyrès. 1742 heißt der Mann der Marguerite Cabos zweimal Gabriel Veyrès, ebenfalls Schuhmacher (C1742-134, C1742-157). Wahrscheinlich ist es derselbe Mann, und der Vikar hat einmal den falschen Vornamen geschrieben.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
@@ -320,7 +321,7 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Marie Lavernhe, Tochter des Jean Lavernhe (Hutmacher) und der Suzanne Estariès, Eheleute in hiesiger Stadt, ist am 8. Januar 1740 geboren und am 10. Januar getauft worden. Pate: Jean Estariès (Schmied) aus Nègrepelisse, vertreten durch Pierre Sabatié (Schmied). Patin: Marie Prevot. Lacroix, Vikar.
+> Marie Lavernhe, Tochter des Jean Lavernhe (Hutmacher) und der Suzanne Estariès, Eheleute in hiesiger Stadt, ist am 8. Januar 1740 geboren und am 10. Januar getauft worden. Pate: Jean Estariès (Schmied) aus Nègrepelisse, vertreten durch Pierre Sabatié (Schmied). Patin: Marie Prevot. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 **Anmerkungen**
 
@@ -332,8 +333,8 @@ Lacroix vic.
 | C1740-6.2 | jean Lavergnhe | Vater | chapelier (Hutmacher); Caussade | Jean Lavernhe, Hutmacher |
 | C1740-6.3 | susanne Estaries | Mutter | Caussade | Suzanne Estaries, verh. Lavernhe |
 | C1740-6.4 | jean Estaries | Pate | forgeron (Schmied); Nègrepelisse |  |
-| C1740-6.5 | pierre sabatié | Vertreter des Paten | forgeron (Schmied) | Pierre Sabatié, Schmied |
-| C1740-6.6 | Marie prevot | Patin |  |  |
+| C1740-6.5 | pierre sabatié | Vertreter des Paten | forgeron (Schmied); kann nicht unterschreiben | Pierre Sabatié, Schmied |
+| C1740-6.6 | Marie prevot | Patin | kann nicht unterschreiben |  |
 
 
 ## C1740-7 · Taufe · Jean Massip
@@ -989,7 +990,7 @@ Lacroix vic.
 **Anmerkungen**
 
 - Das Kind des Webers Pierre Cabos, nicht des Laurens. Es erhält den Namen der Schwester, die am 24. Mai 1739 mit zwanzig Monaten gestorben war (C1739-70).
-- Patin ist wohl die Tante Marguerite Cabos, die sieben Wochen zuvor den Schuhmacher Jean Veyrès geheiratet hatte (Nr. 5). Der Pate Gabriel Veyrès, ebenfalls Schuhmacher, gehört wahrscheinlich zu dessen Familie.
+- Patin ist wohl die Tante Marguerite Cabos, die sieben Wochen zuvor den Schuhmacher Jean Veyrès geheiratet hatte (Nr. 5). Der Pate Gabriel Veyrès, ebenfalls Schuhmacher, gehört wahrscheinlich zu dessen Familie. 1742 wird er selbst als Mann der Marguerite Cabos genannt (C1742-134).
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
@@ -1016,15 +1017,15 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Jean Lacombe, Sohn des Jean Lacombe (Weber) und der Catherine Picontal, Eheleute in hiesiger Stadt, ist am 28. Februar 1740 geboren und am folgenden Tag getauft worden. Pate: Jean Lacombe. Patin: Anne Delrieu. Lacroix, Vikar.
+> Jean Lacombe, Sohn des Jean Lacombe (Weber) und der Catherine Picontal, Eheleute in hiesiger Stadt, ist am 28. Februar 1740 geboren und am folgenden Tag getauft worden. Pate: Jean Lacombe. Patin: Anne Delrieu. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-30.1 | Jean Lacombe | Kind | Caussade |  |
 | C1740-30.2 | Jean Lacombe | Vater | tisserand (Weber); Caussade |  |
 | C1740-30.3 | catherine pecontal | Mutter | Caussade |  |
-| C1740-30.4 | Jean Lacombe | Pate |  |  |
-| C1740-30.5 | Anne delrieu | Patin |  |  |
+| C1740-30.4 | Jean Lacombe | Pate | kann nicht unterschreiben |  |
+| C1740-30.5 | Anne delrieu | Patin | kann nicht unterschreiben |  |
 
 
 ## C1740-31 · Heirat · Henri Lacan und Françoise Pécoul
@@ -2022,7 +2023,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-65.1 | Elizabeth dumas | Kind | Caussade |  |
+| C1740-65.1 | Elizabeth dumas | Kind | Caussade | Elisabeth Dumas (Kind) |
 | C1740-65.2 | jean dumas | Vater | négociant (Großhändler); Sieur; Caussade | Jean Dumas, Kaufmann |
 | C1740-65.3 | renée pomiés | Mutter | Demoiselle; Caussade | Renée Pomiés, verh. Dumas |
 | C1740-65.4 | joseph bonet | Pate | kann nicht unterschreiben |  |
@@ -2636,7 +2637,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-85.1 | pierre Longuayrou | Bräutigam | Sartré (Caussade) | Pierre Longairou, Bauer mit eigenem Gespann |
-| C1740-85.2 | Margueritte bris | Braut | Mirabel; Lesung unsicher |  |
+| C1740-85.2 | Margueritte bris | Braut | Mirabel; Lesung unsicher | Marguerite Bris, verh. Longairou |
 | C1740-85.3 | Martial capdeville | Ehemann | travailleur (Arbeiter); Mirabel |  |
 | C1740-85.4 | jean boyé | Zeuge/Zeugin | travailleur (Arbeiter); kann nicht unterschreiben |  |
 | C1740-85.5 | jean Aurel | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
@@ -2893,9 +2894,9 @@ Lacroix vic.   bories
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-94.1 | Joseph granes | Kind | Caussade; unehelich, die Eltern sind verlobt |  |
-| C1740-94.2 | bernard granes | Vater | tisserand (Weber); Caussade |  |
+| C1740-94.2 | bernard granes | Vater | tisserand (Weber); Caussade | Bernard Granes, Weber |
 | C1740-94.3 | d'Elizabeth cambou | Mutter | Caussade |  |
-| C1740-94.4 | joseph cambou | Pate |  |  |
+| C1740-94.4 | joseph cambou | Pate |  | Joseph Cambou, Stadtdiener |
 | C1740-94.5 | joseph bories | Vertreter des Paten | peigneur de laine (Wollkämmer); unterschreibt |  |
 | C1740-94.6 | jeanne granes de roques | Patin | de Roques; kann nicht unterschreiben |  |
 
@@ -4097,7 +4098,7 @@ Feyt curé
 
 **Übersetzung**
 
-> Catherine Delteil, Tochter des Pierre Delteil (Hufschmied) und der Marie Bonhommé, Eheleute, 14 Jahre alt, ist am 2. Oktober 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden. Zugegen waren ihre Eltern und andere Verwandte. Feyt, Pfarrer.
+> Catherine Delteil, Tochter des Pierre Delteil (Hufschmied) und der Marie Bonhommé, Eheleute, 14 Jahre alt, ist am 2. Oktober 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden. Zugegen waren ihre Eltern und andere Verwandte. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
 
 **Anmerkungen**
 
@@ -4196,7 +4197,7 @@ Feyt curé
 
 **Übersetzung**
 
-> Jean Quercy, Sohn des Pierre Quercy (Tagelöhner) und der Marie Arados, Eheleute im Dorf Bouys in dieser Pfarrei, ist am 9. Oktober 1740 geboren und am 12. Oktober getauft worden. Pate: Jean Arados aus Labenche. Patin: Anne Treilles, Ehefrau des Antoine Calvet. Feyt, Pfarrer.
+> Jean Quercy, Sohn des Pierre Quercy (Tagelöhner) und der Marie Arados, Eheleute im Dorf Bouys in dieser Pfarrei, ist am 9. Oktober 1740 geboren und am 12. Oktober getauft worden. Pate: Jean Arados aus Labenche. Patin: Anne Treilles, Ehefrau des Antoine Calvet. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
 
 **Anmerkungen**
 
@@ -4207,8 +4208,8 @@ Feyt curé
 | C1740-137.1 | jean quercy | Kind | Bouys (Caussade) |  |
 | C1740-137.2 | pierre | Vater | brassier (Tagelöhner); Bouys (Caussade) |  |
 | C1740-137.3 | marie d'Arados | Mutter | Bouys (Caussade) |  |
-| C1740-137.4 | jean Arados | Pate | Labenche |  |
-| C1740-137.5 | anne Treilhes | Patin |  |  |
+| C1740-137.4 | jean Arados | Pate | Labenche; kann nicht unterschreiben |  |
+| C1740-137.5 | anne Treilhes | Patin | kann nicht unterschreiben |  |
 | C1740-137.6 | d'antoine Calvet | erwähnt |  |  |
 
 
@@ -4785,9 +4786,9 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-156.1 | Jean Longuairou | Kind | Sol (Caussade) |  |
-| C1740-156.2 | ponset Longuairou | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) |  |
-| C1740-156.3 | marie baduel | Mutter | Sol (Caussade) |  |
+| C1740-156.1 | Jean Longuairou | Kind | Sol (Caussade) | Jean Longairou (Kind) |
+| C1740-156.2 | ponset Longuairou | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) | Ponset Longairou, Bauer mit eigenem Gespann |
+| C1740-156.3 | marie baduel | Mutter | Sol (Caussade) | Marie Baduel, verh. Longairou |
 | C1740-156.4 | jean baduel | Pate | Saint-Vincent; kann nicht unterschreiben |  |
 | C1740-156.5 | petronille Longuairou | Patin | kann nicht unterschreiben |  |
 

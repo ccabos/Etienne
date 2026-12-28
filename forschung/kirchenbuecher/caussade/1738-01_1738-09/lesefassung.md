@@ -926,7 +926,7 @@ Lacroix vic.   jean bosq   Delpech
 | C1738-27.6 | margueritte ratié | Mutter der Braut | Caussade |  |
 | C1738-27.7 | jean donnedieu | Zeuge/Zeugin | charpentier (Zimmermann); kann nicht unterschreiben |  |
 | C1738-27.8 | jean queilles | Zeuge/Zeugin | kann nicht unterschreiben |  |
-| C1738-27.9 | maffré delpech | Zeuge/Zeugin | unterschreibt |  |
+| C1738-27.9 | maffré delpech | Zeuge/Zeugin | unterschreibt | Maffre Delpech, Kaufmann |
 | C1738-27.10 | jean bosq | Zeuge/Zeugin | unterschreibt |  |
 | C1738-27.11 | mr La valette parisot doyen et curé | erwähnt | doyen et curé (Dekan und Pfarrer); Monsieur; Montpezat |  |
 
@@ -1350,7 +1350,7 @@ signer.   Lacroix vic
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-42.1 | pierre bessede | Kind | Caussade |  |
+| C1738-42.1 | pierre bessede | Kind | Caussade | Pierre Bessede (Kind) |
 | C1738-42.2 | d'Antoine bessede | Vater | maçon (Maurer); Caussade | Antoine Bessede, Maurer |
 | C1738-42.3 | marie grimal | Mutter | Caussade | Marie Grimal, verh. Bessede |
 | C1738-42.4 | pierre rival | Pate | die angekündigte Unterschrift fehlt auf der Seite; unterschreibt |  |
@@ -2145,8 +2145,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-70.1 | toinette condi | verstorben | Caussade; 6 Jahre alt |  |
-| C1738-70.2 | pierre condi | Vater | brassier (Tagelöhner); Caussade |  |
-| C1738-70.3 | petronille rebieres | Mutter | Caussade |  |
+| C1738-70.2 | pierre condi | Vater | brassier (Tagelöhner); Caussade | Pierre Condi, Tagelöhner |
+| C1738-70.3 | petronille rebieres | Mutter | Caussade | Pétronille Rebières, verh. Condi |
 | C1738-70.4 | pierre condi | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738-70.5 | bernard moles | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
@@ -2803,8 +2803,8 @@ Lacroix vic
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-93.1 | Marie Alard | verstorben | Caussade; 4.417 Jahre alt |  |
-| C1738-93.2 | jean Alard | Vater | maçon (Maurer); Caussade |  |
-| C1738-93.3 | Marieanne belaygue | Mutter | Caussade |  |
+| C1738-93.2 | jean Alard | Vater | maçon (Maurer); Caussade | Jean Alard, Maurer |
+| C1738-93.3 | Marieanne belaygue | Mutter | Caussade | Marianne Belaygue, verh. Alard |
 | C1738-93.4 | jacques delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jacques Delteil |
 | C1738-93.5 | jean pierre bosq | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
 
@@ -3551,7 +3551,7 @@ Lacroix vic.   jean rocques
 | C1738-119.6 | margueritte ribieres | Mutter der Braut | Caussade |  |
 | C1738-119.7 | jean roques | Zeuge/Zeugin | unterschreibt; Lesung unsicher |  |
 | C1738-119.8 | jean roques | Zeuge/Zeugin |  |  |
-| C1738-119.9 | bernard granes | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben |  |
+| C1738-119.9 | bernard granes | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben | Bernard Granes, Weber |
 | C1738-119.10 | jean granes | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Jean Granes, Schuhmacher |
 | C1738-119.11 | mr Martin curé | erwähnt | curé (Pfarrer); Montalzat |  |
 
@@ -4207,7 +4207,7 @@ g‹uillaume› Molinié   Darquier
 | C1738-142.2 | jacques darquier | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Jacques Darquier, Kaufmann |
 | C1738-142.3 | Anne \|\| barthoumieu | Mutter | Caussade | Anne Barthoumieu, verh. Darquier |
 | C1738-142.4 | guillaume Molinié | Pate | Sieur; unterschreibt | Guillaume Molinié |
-| C1738-142.5 | marie barthoumieu | Patin | unterschreibt |  |
+| C1738-142.5 | marie barthoumieu | Patin | unterschreibt | Marie Barthoumieu, verh. Sicard |
 
 
 ## C1738-143 · Begräbnis · Pierre Boissy (Kind)
@@ -4232,8 +4232,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-143.1 | Pierre boissy | verstorben | Caussade; 9 Jahre alt |  |
-| C1738-143.2 | jean boissy | Vater | laboureur (Bauer mit eigenem Gespann); Caussade |  |
-| C1738-143.3 | françoise Liausu | Mutter | Caussade |  |
+| C1738-143.2 | jean boissy | Vater | laboureur (Bauer mit eigenem Gespann); Caussade | Jean Boissy, Bauer mit eigenem Gespann |
+| C1738-143.3 | françoise Liausu | Mutter | Caussade | Françoise Liausu, verh. Boissy |
 | C1738-143.4 | jean boissy | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738-143.5 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 

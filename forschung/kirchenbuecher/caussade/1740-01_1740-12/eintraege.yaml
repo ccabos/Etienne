@@ -68,13 +68,13 @@ eintraege:
       de cette par<oisse> en presence de jean Miquel son pere et de jean pierre bosq qui n'ont sçu signer
       Lacroix vic.
     uebersetzung: |-
-      Joseph Miquel, Sohn des Jean Miquel (Wollkämmer) und der Marguerite Gibili, Eheleute in hiesiger Stadt, etwa 26 Monate alt, ist am 3. Januar 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Miquel (sein Vater) und des Jean-Pierre Bosq. Lacroix, Vikar.
+      Joseph Miquel, Sohn des Jean Miquel (Wollkämmer) und der Marguerite Gibili, Eheleute in hiesiger Stadt, etwa 26 Monate alt, ist am 3. Januar 1740 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Miquel (sein Vater) und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Joseph Miquel", vn: Joseph, nn: Miquel, rolle: verstorben, g: m, alter: 2.167, ort: "Caussade"}
       - {nr: 2, name: "jean Miquel", vn: Jean, nn: Miquel, rolle: vater, g: m, beruf: "peigneur de laine (Wollkämmer)", ort: "Caussade"}
       - {nr: 3, name: "Margueritte gibili", vn: Marguerite, nn: Gibili, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "jean Miquel", vn: Jean, nn: Miquel, rolle: zeuge, g: m}
-      - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m}
+      - {nr: 4, name: "jean Miquel", vn: Jean, nn: Miquel, rolle: zeuge, g: m, unterschrift: nein}
+      - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 2
     art: taufe
     datum: 1740-01-06
@@ -163,6 +163,7 @@ eintraege:
     anmerkungen:
       - "Dieser Eintrag ordnet mehrere Cabos, die bisher einzeln standen: Joseph Cabos, der im Januar 1738 gestorbene Gerichtsdiener (C1738-4), und Marie Combes sind die Eltern von Marguerite, von Pierre dem Schuhmacher und von Pierre dem Weber. Beide Brüder tragen denselben Vornamen."
       - "Mit Laurens Cabos wird hier niemand verwandt genannt."
+      - "Der Bräutigam heißt hier und Ende 1740 (C1740-179) Jean Veyrès. 1742 heißt der Mann der Marguerite Cabos zweimal Gabriel Veyrès, ebenfalls Schuhmacher (C1742-134, C1742-157). Wahrscheinlich ist es derselbe Mann, und der Vikar hat einmal den falschen Vornamen geschrieben."
     personen:
       - {nr: 1, name: "jean veyrés", vn: Jean, nn: Veyrès, rolle: braeutigam, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Laval (Castanède)"}
       - {nr: 2, name: "jean veyrés", vn: Jean, nn: Veyrès, rolle: vater_braeutigam, g: m, beruf: "travailleur (Arbeiter)", ort: "Laval (Castanède)", lebt: nein}
@@ -189,7 +190,7 @@ eintraege:
       pierre sabatié forgeron faisant pour lui, marraine Marie prevot qui n'ont sçu signer.
       Lacroix vic.
     uebersetzung: |-
-      Marie Lavernhe, Tochter des Jean Lavernhe (Hutmacher) und der Suzanne Estariès, Eheleute in hiesiger Stadt, ist am 8. Januar 1740 geboren und am 10. Januar getauft worden. Pate: Jean Estariès (Schmied) aus Nègrepelisse, vertreten durch Pierre Sabatié (Schmied). Patin: Marie Prevot. Lacroix, Vikar.
+      Marie Lavernhe, Tochter des Jean Lavernhe (Hutmacher) und der Suzanne Estariès, Eheleute in hiesiger Stadt, ist am 8. Januar 1740 geboren und am 10. Januar getauft worden. Pate: Jean Estariès (Schmied) aus Nègrepelisse, vertreten durch Pierre Sabatié (Schmied). Patin: Marie Prevot. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Sie erhält den Namen der Schwester, die im September 1739 mit zwei Jahren gestorben war (C1739-151)."
     personen:
@@ -197,8 +198,8 @@ eintraege:
       - {nr: 2, name: "jean Lavergnhe", vn: Jean, nn: Lavernhe, rolle: vater, g: m, beruf: "chapelier (Hutmacher)", ort: "Caussade"}
       - {nr: 3, name: "susanne Estaries", vn: Suzanne, nn: Estariès, rolle: mutter, g: w, ort: "Caussade"}
       - {nr: 4, name: "jean Estaries", vn: Jean, nn: Estariès, rolle: pate, g: m, beruf: "forgeron (Schmied)", ort: "Nègrepelisse"}
-      - {nr: 5, name: "pierre sabatié", vn: Pierre, nn: Sabatié, rolle: pate_vertreter, g: m, beruf: "forgeron (Schmied)"}
-      - {nr: 6, name: "Marie prevot", vn: Marie, nn: Prevot, rolle: patin, g: w}
+      - {nr: 5, name: "pierre sabatié", vn: Pierre, nn: Sabatié, rolle: pate_vertreter, g: m, beruf: "forgeron (Schmied)", unterschrift: nein}
+      - {nr: 6, name: "Marie prevot", vn: Marie, nn: Prevot, rolle: patin, g: w, unterschrift: nein}
   - nr: 7
     art: taufe
     datum: 1740-01-10
@@ -698,7 +699,7 @@ eintraege:
       Marguerite Cabos, Tochter des Pierre Cabos (Weber) und der Jeanne Segond, Eheleute in hiesiger Stadt, ist am 27. Februar 1740 geboren und am folgenden Tag getauft worden. Pate: Gabriel Veyrès (Schuhmacher). Patin: Marguerite Cabos. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Das Kind des Webers Pierre Cabos, nicht des Laurens. Es erhält den Namen der Schwester, die am 24. Mai 1739 mit zwanzig Monaten gestorben war (C1739-70)."
-      - "Patin ist wohl die Tante Marguerite Cabos, die sieben Wochen zuvor den Schuhmacher Jean Veyrès geheiratet hatte (Nr. 5). Der Pate Gabriel Veyrès, ebenfalls Schuhmacher, gehört wahrscheinlich zu dessen Familie."
+      - "Patin ist wohl die Tante Marguerite Cabos, die sieben Wochen zuvor den Schuhmacher Jean Veyrès geheiratet hatte (Nr. 5). Der Pate Gabriel Veyrès, ebenfalls Schuhmacher, gehört wahrscheinlich zu dessen Familie. 1742 wird er selbst als Mann der Marguerite Cabos genannt (C1742-134)."
     personen:
       - {nr: 1, name: "Margueritte cabos", vn: Marguerite, nn: Cabos, rolle: kind, g: w, ort: "Caussade"}
       - {nr: 2, name: "pierre cabos", vn: Pierre, nn: Cabos, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
@@ -719,13 +720,13 @@ eintraege:
       nons signés pour ne sçavoir.
       Lacroix vic.
     uebersetzung: |-
-      Jean Lacombe, Sohn des Jean Lacombe (Weber) und der Catherine Picontal, Eheleute in hiesiger Stadt, ist am 28. Februar 1740 geboren und am folgenden Tag getauft worden. Pate: Jean Lacombe. Patin: Anne Delrieu. Lacroix, Vikar.
+      Jean Lacombe, Sohn des Jean Lacombe (Weber) und der Catherine Picontal, Eheleute in hiesiger Stadt, ist am 28. Februar 1740 geboren und am folgenden Tag getauft worden. Pate: Jean Lacombe. Patin: Anne Delrieu. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Jean Lacombe", vn: Jean, nn: Lacombe, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "Jean Lacombe", vn: Jean, nn: Lacombe, rolle: vater, g: m, beruf: "tisserand (Weber)", ort: "Caussade"}
       - {nr: 3, name: "catherine pecontal", vn: Catherine, nn: Picontal, rolle: mutter, g: w, ort: "Caussade"}
-      - {nr: 4, name: "Jean Lacombe", vn: Jean, nn: Lacombe, rolle: pate, g: m}
-      - {nr: 5, name: "Anne delrieu", vn: Anne, nn: Delrieu, rolle: patin, g: w}
+      - {nr: 4, name: "Jean Lacombe", vn: Jean, nn: Lacombe, rolle: pate, g: m, unterschrift: nein}
+      - {nr: 5, name: "Anne delrieu", vn: Anne, nn: Delrieu, rolle: patin, g: w, unterschrift: nein}
   - nr: 31
     art: heirat
     datum: 1740-03-01
@@ -3086,7 +3087,7 @@ eintraege:
       et mere, et autres parents non signés pour ne sçavoir.
       Feyt curé
     uebersetzung: |-
-      Catherine Delteil, Tochter des Pierre Delteil (Hufschmied) und der Marie Bonhommé, Eheleute, 14 Jahre alt, ist am 2. Oktober 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden. Zugegen waren ihre Eltern und andere Verwandte. Feyt, Pfarrer.
+      Catherine Delteil, Tochter des Pierre Delteil (Hufschmied) und der Marie Bonhommé, Eheleute, 14 Jahre alt, ist am 2. Oktober 1740 nach Empfang der Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden. Zugegen waren ihre Eltern und andere Verwandte. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
     anmerkungen:
       - "Von Pfarrer Feyt. Namen von Zeugen nennt er nicht."
     personen:
@@ -3161,15 +3162,15 @@ eintraege:
       signé pour ne sçavoir de ce requis par moy
       Feyt curé
     uebersetzung: |-
-      Jean Quercy, Sohn des Pierre Quercy (Tagelöhner) und der Marie Arados, Eheleute im Dorf Bouys in dieser Pfarrei, ist am 9. Oktober 1740 geboren und am 12. Oktober getauft worden. Pate: Jean Arados aus Labenche. Patin: Anne Treilles, Ehefrau des Antoine Calvet. Feyt, Pfarrer.
+      Jean Quercy, Sohn des Pierre Quercy (Tagelöhner) und der Marie Arados, Eheleute im Dorf Bouys in dieser Pfarrei, ist am 9. Oktober 1740 geboren und am 12. Oktober getauft worden. Pate: Jean Arados aus Labenche. Patin: Anne Treilles, Ehefrau des Antoine Calvet. Sie haben nicht unterschrieben, weil sie es nicht können. Feyt, Pfarrer.
     anmerkungen:
       - "Beim Vater fehlt der Familienname, weil er derselbe ist wie beim Kind."
     personen:
       - {nr: 1, name: "jean quercy", vn: Jean, nn: Quercy, rolle: kind, g: m, ort: "Bouys (Caussade)"}
       - {nr: 2, name: "pierre", vn: Pierre, nn: Quercy, rolle: vater, g: m, beruf: "brassier (Tagelöhner)", ort: "Bouys (Caussade)"}
       - {nr: 3, name: "marie d'Arados", vn: Marie, nn: Arados, rolle: mutter, g: w, ort: "Bouys (Caussade)"}
-      - {nr: 4, name: "jean Arados", vn: Jean, nn: Arados, rolle: pate, g: m, ort: "Labenche"}
-      - {nr: 5, name: "anne Treilhes", vn: Anne, nn: Treilles, rolle: patin, g: w}
+      - {nr: 4, name: "jean Arados", vn: Jean, nn: Arados, rolle: pate, g: m, ort: "Labenche", unterschrift: nein}
+      - {nr: 5, name: "anne Treilhes", vn: Anne, nn: Treilles, rolle: patin, g: w, unterschrift: nein}
       - {nr: 6, name: "d'antoine Calvet", vn: Antoine, nn: Calvet, rolle: erwaehnt, g: m}
   - nr: 138
     art: taufe

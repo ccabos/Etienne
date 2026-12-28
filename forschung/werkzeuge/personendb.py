@@ -236,6 +236,9 @@ class Namen:
     def vorname(self, a, b):
         """Vergleicht alle Teile; „Marie“ passt zu „Jeanne Marie“, aber schwächer als volle Gleichheit."""
         ta, tb = re.split(r"[\s-]+", str(a)), re.split(r"[\s-]+", str(b))   # auch „Jean-Jacques“
+        ga, gb = self.vor.get(falten(" ".join(ta))), self.vor.get(falten(" ".join(tb)))
+        if ga and gb and ga[0] == gb[0]:                    # „Marie-Anne“ und „Marianne“
+            return 1.0
 
         def teil(x, y):
             if x.endswith(".") or y.endswith("."):          # Initiale

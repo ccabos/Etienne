@@ -8,20 +8,36 @@ This chapter draws on parish register pages from Caussade and the neighbouring p
 
 ## A Small Town with Long Roads
 
-Around 1780 Caussade had about **4,000 inhabitants**, roughly half of them in the surrounding hamlets. Markets were held on Mondays and Thursdays, and in 1733 there were ten annual fairs. Weavers, wool combers, tailors, rope makers and locksmiths worked in the town, farmers and tenants in the countryside.
+Around 1780 Caussade had about **4,000 inhabitants**, roughly half of them in the surrounding hamlets. Markets were held on Mondays and Thursdays, and in 1733 there were ten annual fairs. The town was mainly a place of craftsmen, the hamlets of farmers and tenants.
 
 For a long time there were no good roads. The main road from Paris to Toulouse was opened here only in **1743**, when Etienne was six years old. Heavy goods travelled by water: the town had its own quay at Cayrac on the Aveyron. Flour, dried plums and saffron were stored there. Boats took them to Bordeaux, and ships carried them on to **Holland, Prussia, England and Canada**. Salt, sea fish, sugar and coffee came back.
 
 Some people grew rich on this. In 1781 five or six families were counted that trade had made wealthy. The poll tax in Caussade came to a little over 12 livres per taxpayer, against 8 to 9 in the neighbouring towns.
 
+### How People Made a Living
+
+From January 1737 to early September 1738 the parish register names 217 fathers and bridegrooms in Caussade. More than half of them, 117 men, lived from a craft or trade:
+
+| Trade | Men | Most common occupations |
+|-------|-----|-------------------------|
+| Cloth and clothing | 38 | 15 weavers, 9 tailors, 7 wool combers, 3 hatters |
+| Wood and building | 29 | 8 masons, 8 carpenters, 5 joiners, 4 coopers |
+| Shoes and leather | 19 | 17 shoemakers, 2 tanners |
+| Food and inns | 17 | 5 millers, 5 bakers, 5 innkeepers |
+| Metal | 8 | 5 smiths, 2 locksmiths |
+| Others | 6 | 2 rope makers, a carter, a candle maker |
+
+There were also 31 farmers and tenants, 28 day labourers, and 31 men who lived from commerce, property or an educated profession. Laurens Cabos was one of them. One man was noble, and for nine nothing is stated. For women the register almost never gives an occupation, except for midwives and tenant farmers.
+
 ## Life and Death in the Parish Register
 
-So far, 340 entries from Caussade, Réalville and Saint-Sernin have been read in full. They date from 1729 to 1797, most of them from the years 1729 to 1737. For the half year before Etienne's birth, this covers every baptism, wedding and burial in Caussade.
+So far, 656 parish register entries from Caussade and the surrounding parishes have been read in full, a little over half of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 7 September 1738, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and the first year after it.
 
-- **Baptised quickly:** In Caussade 50 of 59 children were baptised within two days, none later than after five. The midwife Elizabeth Cayrou baptised one child at home straight away. In the countryside people often waited for Sunday.
-- **Dead early:** From January to mid-July 1737, ten of the 21 people buried in Caussade were children, nine of them no older than two.
+- **Baptised quickly:** In Caussade 118 of 167 children were baptised within two days, none later than after six. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
+- **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 26 were dead by September 1738, about one in four. In the summer of 1738, 33 children under seven died, compared with eleven the summer before. The merchant Jean Théron lost three children in three weeks. The register gives no reason.
+- **Buried by rank:** Of the 102 people who died between August 1737 and September 1738, only eleven were buried in a church. One of them was Pétronille, daughter of Etienne's godfather Prunes. She was about 19.
 - **Named after the godparents:** Almost every child received the first name of its godfather or godmother. This is how Etienne got his name: his godfather was called Etienne Prunes.
-- **Writing as a dividing line:** Of 178 people in Caussade for whom it is recorded, only 49 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
+- **Writing as a dividing line:** Of 478 people in Caussade for whom it is recorded, only 123 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
 
 ---
 
@@ -39,7 +55,7 @@ The figures were obtained in different ways and are only roughly comparable. Par
 
 **The price of faith.** Only the Catholic priest could validly record a birth or a marriage. Without his entry, inheritance and property were at risk. This is why Protestants, too, had their children baptised as Catholics. Public offices were officially closed to them. In 1717 the royal intendant expelled thirteen "new converts" from the town council, among them a Teulières, a Fournier and a Palmié. We meet these three names again in the [network of the Cabos family](netzwerk.md).
 
-**Death made it visible.** Those who refused the last rites were buried at dusk without church honours, often on their own land beneath cypress trees. The Palmié, Thuet and Fournier families had such graves on their estates.
+**Death made it visible.** Those who refused the last rites were buried at dusk without church honours, often on their own land beneath cypress trees. The Palmié, Thuet and Fournier families had such graves on their estates. This was not without exception: Antoine Thuet's three-year-old daughter Elisabeth was buried in the Catholic cemetery in 1738.
 
 **Slowly, things improved.** From 1763 the Protestants of Caussade kept their own registers without waiting for permission. In 1787 the Edict of Tolerance gave them valid civil status again. By then Etienne had been living abroad for years.
 
@@ -86,9 +102,29 @@ The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienn
 
 ### Respected and Well Connected
 
-Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of 75 fathers and bridegrooms named in the parish register from January to mid-July 1737, only eleven were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
+Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of the 217 fathers and bridegrooms named in the parish register from January 1737 to September 1738, only 26 were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
 
-**The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens. In 1743 a lawyer of this name was buried in Caussade without church honours, very probably the same man. Etienne was five or six years old at the time. So he presumably grew up knowing what refusal cost.
+**The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens, which would make little Pierre Etienne's cousin. He lived for only sixteen and a half months:
+
+![Burial of Pierre Teulières, 1738](images/begraebnis-pierre-teulieres-1738.jpg)
+
+*Pierre Teulières, son of the lawyer Jean Teulières and of Jeanne Cabos, dies on 19 June 1738 and is buried in the parish cemetery the next day.*
+
+In 1743 a lawyer named Jean Teulières was buried in Caussade without church honours, very probably Pierre's father. Etienne was five or six years old at the time. So he presumably grew up knowing what refusal cost.
+
+### Godparents Only for the Register?
+
+Respected families usually chose at least one godparent who was able to sign the baptism entry. At 22 baptisms between January 1737 and September 1738 the father bore a title or held a respected office. In only three of them neither godparent could write:
+
+| Parents | Baptism | Godparents |
+|---------|---------|------------|
+| Jean Teulières, lawyer, and **Jeanne Cabos** | 3 February 1737 | the day labourer Pierre Martin and **Jeanne Capsal** |
+| Antoine Thuet, cloth manufacturer, and Jeanne Fournier | 22 October 1737 | François Andrieu and **Jeanne Capsal** |
+| Pierre Calvet, townsman of means, and Anne Boudet | 27 April 1738 | the carter Jean Massip and Jeanne Sabatié |
+
+In Caussade, Teulières, Thuet, Fournier and Boudet are names of Protestants and "new converts". Two of the three couples even chose the same godmother. Perhaps these godparents were only meant to satisfy the rules, so that the entry was valid. This cannot be proven.
+
+Five months after Jeanne Cabos, Etienne's parents did it differently. The surgeon Prunes and Claire Saint-Geniès both signed. Outwardly, then, Laurens and Marie behaved like a respected Catholic family.
 
 ### A Farm in the Countryside
 
@@ -160,7 +196,7 @@ He may have been the same man, having saved himself by going to the Caribbean. S
 | Rotterdam | in 1753 the merchant Boudet and the Dumas cousins | citizen 1780 |
 | Berlin | the Palmié wine merchants | from 1792/93 |
 
-Thomas Thuet visited his uncle in Berlin in 1766 and returned to Caussade in December. Since Jean's wedding in 1760 the Cabos family had been related by marriage to an Antoine Thuet, probably of the same family. So Etienne may have heard at first hand how to get to Stettin and Berlin.
+Thomas Thuet visited his uncle in Berlin in 1766 and returned to Caussade in December. Since Jean's wedding in 1760 the Cabos family had been related by marriage to an Antoine Thuet, probably of the same family. He had cloth made and traded in it. He was the uncle of the bride, Jeanne Fournier. The register of 1737 shows where the connection probably came from: his own wife was also called Jeanne Fournier and was probably her aunt. So Etienne may have heard at first hand how to get to Stettin and Berlin.
 
 Around 1770 there was less to keep him in Caussade than before. One brother had died in the Caribbean, his father was dead and his mother probably too, and his sister married in Réalville in October 1771. In July 1772 Etienne stood at the altar in Stettin.
 
@@ -179,6 +215,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1729 | | Laurens marries Marie Rey |
 | 1734 | | A Sieur Cabos owns a farm in Saint-Sernin |
 | 1737 | Three people marrying swear in public to remain Catholic | Jeanne Cabos and Jean Teulières have a son baptised; Etienne is born |
+| 1738 | Strikingly many children die in the summer | Jeanne's son Pierre Teulières dies |
 | 1743 | Paris-Toulouse road opened | The lawyer Teulières is probably buried without church honours |
 | 1747 | | Pierre baptised, godfather on Grenada |
 | 1760 | | Jean has a Protestant wedding |
@@ -195,7 +232,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 
 ## Sources and Open Questions
 
-- **Parish registers:** Caussade 1737, 1747 and 1797; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1736 and 1787-1789
+- **Parish registers:** Caussade 1737-1738 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
 - **Firmin Galabert and Louis Boscus:** *La Ville de Caussade*, Montauban 1908, especially pp. 166, 181-187, 227-268 and 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **The priest Feyt's enquiry to the Sorbonne**, 1728, edited by [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (population, investments in Saint-Domingue)

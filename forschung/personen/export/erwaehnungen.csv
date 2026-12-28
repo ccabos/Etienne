@@ -1306,8 +1306,8 @@ C1737a-25.2,1737-02-09,begraebnis,Caussade,françois beyronat brassier,François
 C1737a-25.3,1737-02-09,begraebnis,Caussade,catherine picou,Catherine,Picou,mutter,w,,,,Julia (Caussade),,,sicher,,1687,1722,
 C1737a-25.4,1737-02-09,begraebnis,Caussade,guillaume grieumard,Guillaume,Grieumard,zeuge,m,,,,,nein,,sicher,,1647,1723,
 C1737a-26.1,1737-02-09,taufe,Caussade,antoinette cavaillé,Antoinette,Cavaillé,kind,w,,,,Caussade,,,sicher,,1737,1737,
-C1737a-26.2,1737-02-09,taufe,Caussade,antoine cavaille,Antoine,Cavaillé,vater,m,,,,Caussade,,,sicher,,1662,1721,
-C1737a-26.3,1737-02-09,taufe,Caussade,jeanne delpech,Jeanne,Delpech,mutter,w,,,,Caussade,,,sicher,,1687,1722,
+C1737a-26.2,1737-02-09,taufe,Caussade,antoine cavaille,Antoine,Cavaillé,vater,m,,,,Caussade,,,sicher,,1662,1721,antoine-cavalie-schneider
+C1737a-26.3,1737-02-09,taufe,Caussade,jeanne delpech,Jeanne,Delpech,mutter,w,,,,Caussade,,,sicher,,1687,1722,jeanne-delpech-cavalie
 C1737a-26.4,1737-02-09,taufe,Caussade,jean combarrieu,Jean,Combarrieu,pate,m,,,,,ja,,sicher,,1652,1730,jean-combarieu-kaufmann
 C1737a-26.5,1737-02-09,taufe,Caussade,antoinette perri,Antoinette,Perry,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-26.6,1737-02-09,taufe,Caussade,Gerlié curé de St Sernin,,Gerlié,priester,m,,curé (Pfarrer),,Saint-Sernin,ja,,sicher,,1649,1713,gerlie-francois
@@ -1532,14 +1532,14 @@ C1737a-64.3,1737-05-30,taufe,Caussade,jeanne Ebrart,Jeanne,Ebrard,mutter,w,,,,Ca
 C1737a-64.4,1737-05-30,taufe,Caussade,jean gibert travailleur,Jean,Gibert,pate,m,,travailleur (Arbeiter),,Mirabel,nein,,sicher,,1652,1730,
 C1737a-64.5,1737-05-30,taufe,Caussade,susanne Ebrart,Suzanne,Ebrard,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737a-65.1,1737-05-30,taufe,Caussade,Marie Anne Auteserre,Marie Anne,Auteserre,kind,w,,,,Caussade,,,sicher,,1737,1737,
-C1737a-65.2,1737-05-30,taufe,Caussade,françois Auteserre menuisier,François,Auteserre,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1662,1721,
-C1737a-65.3,1737-05-30,taufe,Caussade,Marie Anne dumas,Marie Anne,Dumas,mutter,w,,,,Caussade,,,sicher,,1687,1722,
+C1737a-65.2,1737-05-30,taufe,Caussade,françois Auteserre menuisier,François,Auteserre,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1662,1721,francois-auteserre
+C1737a-65.3,1737-05-30,taufe,Caussade,Marie Anne dumas,Marie Anne,Dumas,mutter,w,,,,Caussade,,,sicher,,1687,1722,marie-anne-dumas
 C1737a-65.4,1737-05-30,taufe,Caussade,jean dumas marchand,Jean,Dumas,pate,m,,marchand (Kaufmann),,,,,sicher,,1652,1730,jean-dumas-kaufmann
 C1737a-65.5,1737-05-30,taufe,Caussade,jean combarieu,Jean,Combarrieu,pate_vertreter,m,,,,,ja,,sicher,,1652,1725,jean-combarieu-kaufmann
 C1737a-65.6,1737-05-30,taufe,Caussade,marie Auteserre,Marie,Auteserre,patin,w,,,,,,,sicher,,1652,1730,
 C1737a-65.7,1737-05-30,taufe,Caussade,Marie hermin,Marie,Hermein,patin_vertreterin,w,,,,,nein,,sicher,,1652,1725,
 C1737a-66.1,1737-06-01,taufe,Caussade,jean bedenes,Jean,Bedenes,kind,m,,,,Caussade,,,sicher,,1737,1737,
-C1737a-66.2,1737-06-01,taufe,Caussade,autre jean bedenes tonnelier,Jean,Bedenes,vater,m,,tonnelier (Böttcher),,Caussade,,,sicher,,1662,1721,jean-bedenes
+C1737a-66.2,1737-06-01,taufe,Caussade,autre jean bedenes tonnelier,Jean,Bedenes,vater,m,,tonnelier (Küfer),,Caussade,,,sicher,,1662,1721,jean-bedenes
 C1737a-66.3,1737-06-01,taufe,Caussade,Elizabeth Massip,Elisabeth,Massip,mutter,w,,,,Caussade,,,sicher,,1687,1722,elisabeth-massip
 C1737a-66.4,1737-06-01,taufe,Caussade,jean grieumard boulanger,Jean,Grieumard,pate,m,,boulanger (Bäcker),,,ja,,sicher,,1652,1730,
 C1737a-66.5,1737-06-01,taufe,Caussade,marguerite ouvrié,Marguerite,Ouvrié,patin,w,,,,,ja,,sicher,,1652,1730,marguerite-ouvrie
@@ -1934,8 +1934,8 @@ C1737b-56.3,1737-12-09,taufe,Caussade,jeanne clemans,Jeanne,Clemans,mutter,w,,,,
 C1737b-56.4,1737-12-09,taufe,Caussade,Raymond Lilon,Raymond,Linon,pate,m,,,,,nein,,sicher,,1652,1730,
 C1737b-56.5,1737-12-09,taufe,Caussade,Marthe sicard,Marthe,Sicard,patin,w,,,,,nein,,sicher,,1652,1730,
 C1737b-57.1,1737-12-11,begraebnis,Caussade,un garçon,,Pichon,verstorben,m,0.001,,,Caussade,,,sicher,,1735,1738,
-C1737b-57.2,1737-12-11,begraebnis,Caussade,marie raf[…],Marie,Raf,mutter,w,,,,Caussade,,,unsicher,,1687,1722,
-C1737b-57.3,1737-12-11,begraebnis,Caussade,charles pichon,Charles,Pichon,vater,m,,,,Caussade,,,sicher,,1662,1721,
+C1737b-57.2,1737-12-11,begraebnis,Caussade,marie raf[…],Marie,Raf,mutter,w,,,,Caussade,,,unsicher,,1687,1722,marie-rafi
+C1737b-57.3,1737-12-11,begraebnis,Caussade,charles pichon,Charles,Pichon,vater,m,,,,Caussade,,,sicher,,1662,1721,charles-pichou
 C1737b-57.4,1737-12-11,begraebnis,Caussade,catherine sarrobert,Catherine,Sarrobert,hebamme,w,,sage-femme (Hebamme),,Caussade,,,sicher,,1647,1723,catherine-sarroubert
 C1737b-57.5,1737-12-11,begraebnis,Caussade,charles pichon,Charles,Pichon,zeuge,m,,,,,nein,,sicher,,1647,1723,
 C1737b-57.6,1737-12-11,begraebnis,Caussade,jean Lacombe,Jean,Lacombe,zeuge,m,,,,,nein,,sicher,,1647,1723,
@@ -2155,7 +2155,7 @@ C1738-3.4,1738-01-05,taufe,Caussade,joseph cournut,Joseph,Cournut,pate,m,,voitur
 C1738-3.5,1738-01-05,taufe,Caussade,jeanne Anglars,Jeanne,Anglars,patin,w,,,,Cos,nein,,sicher,,1653,1731,
 C1738-4.1,1738-01-04,begraebnis,Caussade,joseph cabos,Joseph,Cabos,verstorben,m,67,sergent (Gerichtsdiener),,Caussade,,,sicher,,1662,1680,joseph-cabos-sergent
 C1738-4.2,1738-01-04,begraebnis,Caussade,jean sirech,Jean,Sirech,zeuge,m,,cordonnier (Schuhmacher),,,nein,,sicher,,1648,1724,
-C1738-4.3,1738-01-04,begraebnis,Caussade,thomas dubroy,Thomas,Dubroy,zeuge,m,,tonnelier (Böttcher),,,nein,,sicher,,1648,1724,thomas-dubroy
+C1738-4.3,1738-01-04,begraebnis,Caussade,thomas dubroy,Thomas,Dubroy,zeuge,m,,tonnelier (Küfer),,,nein,,sicher,,1648,1724,thomas-dubroy
 C1738-5.1,1738-01-05,taufe,Caussade,jeanne Margueritte condi,Jeanne-Marguerite,Condi,kind,w,,,,Janicou (Caussade),,,sicher,,1738,1738,
 C1738-5.2,1738-01-05,taufe,Caussade,Arnaud condi,Arnaud,Condi,vater,m,,brassier (Tagelöhner),,Janicou (Caussade),,,sicher,,1663,1722,
 C1738-5.3,1738-01-05,taufe,Caussade,françoise bouniol,Françoise,Bouniol,mutter,w,,,,Janicou (Caussade),,,sicher,,1688,1723,
@@ -2217,7 +2217,7 @@ C1738-14.7,1738-01-28,heirat,Caussade,henry Lacan,Henri,Lacan,zeuge,m,,forgeron 
 C1738-14.8,1738-01-28,heirat,Caussade,jean besse,Jean,Besse,zeuge,m,,marchand facturier (Tuchhersteller und Händler),,,ja,,sicher,,1648,1724,
 C1738-14.9,1738-01-28,heirat,Caussade,jean bosq,Jean,Bosq,zeuge,m,,,,,ja,,sicher,,1648,1724,
 C1738-14.10,1738-01-28,heirat,Caussade,pierre roconieres,Pierre,Roconières,zeuge,m,,forgeron (Schmied),,,ja,,sicher,,1648,1724,
-C1738-15.1,1738-01-29,heirat,Caussade,Salvi vayssiere,Salvi,Vayssière,braeutigam,m,,tonnelier (Böttcher),,Saint-Maffre,,,sicher,,1668,1723,
+C1738-15.1,1738-01-29,heirat,Caussade,Salvi vayssiere,Salvi,Vayssière,braeutigam,m,,tonnelier (Küfer),,Saint-Maffre,,,sicher,,1668,1723,
 C1738-15.2,1738-01-29,heirat,Caussade,Antoine vayssieres,Antoine,Vayssière,vater_braeutigam,m,,,,Saint-Maffre,,nein,sicher,,1608,1706,
 C1738-15.3,1738-01-29,heirat,Caussade,catherine veyriou,Catherine,Veyriou,mutter_braeutigam,w,,,,Saint-Maffre,,,sicher,,1628,1708,
 C1738-15.4,1738-01-29,heirat,Caussade,toinette Lasserre,Antoinette,Lasserre,braut,w,,,,Caussade,,,sicher,,1678,1725,
@@ -2405,7 +2405,7 @@ C1738-46.3,1738-03-09,taufe,Caussade,marie mateth,Marie,Matet,mutter,w,,,,Boyse 
 C1738-46.4,1738-03-09,taufe,Caussade,jean crabié,Jean,Crabié,pate,m,,,,Réalville,nein,,sicher,,1653,1731,
 C1738-46.5,1738-03-09,taufe,Caussade,marie crabié,Marie,Crabié,patin,w,,,,Caussade,nein,,sicher,,1653,1731,
 C1738-47.1,1738-03-10,taufe,Caussade,Marie Lacombe,Marie,Lacombe,kind,w,,,,Caussade,,,sicher,,1738,1738,marie-lacombe-kind
-C1738-47.2,1738-03-10,taufe,Caussade,maitre Antoine Lacombe notaire,Antoine,Lacombe,vater,m,,notaire (Notar),,Caussade,,,sicher,,1663,1722,antoine-lacombe
+C1738-47.2,1738-03-10,taufe,Caussade,maitre Antoine Lacombe notaire,Antoine,Lacombe,vater,m,,notaire (Notar),Maître,Caussade,,,sicher,,1663,1722,antoine-lacombe
 C1738-47.3,1738-03-10,taufe,Caussade,Marthe Lafon,Marthe,Lafon,mutter,w,,,Demoiselle,Caussade,,,sicher,,1688,1723,marthe-lafon
 C1738-47.4,1738-03-10,taufe,Caussade,jean Lacombe,Jean,Lacombe,pate,m,,apothicaire (Apotheker),Sieur,,ja,,sicher,,1653,1731,jean-lacombe-apotheker
 C1738-47.5,1738-03-10,taufe,Caussade,Marie Lacombe,Marie,Lacombe,patin,w,,,Demoiselle,,,,sicher,,1653,1731,
@@ -2454,7 +2454,7 @@ C1738-56.3,1738-04-01,taufe,Caussade,françoise dagnés,Françoise,Dagnés,mutte
 C1738-56.4,1738-04-01,taufe,Caussade,jean Andrieu,Jean,Andrieu,pate,m,,laboureur (Bauer mit eigenem Gespann),,,nein,,sicher,,1653,1731,
 C1738-56.5,1738-04-01,taufe,Caussade,magdelaine ratié,Madeleine,Ratié,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-57.1,1738-04-02,begraebnis,Caussade,Mari Lacombe,Marie,Lacombe,verstorben,w,0.066,,,Caussade,,,sicher,,1736,1739,marie-lacombe-kind
-C1738-57.2,1738-04-02,begraebnis,Caussade,maitre Antoine LaCombe notaire,Antoine,Lacombe,vater,m,,notaire (Notar),,Caussade,,,sicher,,1663,1722,antoine-lacombe
+C1738-57.2,1738-04-02,begraebnis,Caussade,maitre Antoine LaCombe notaire,Antoine,Lacombe,vater,m,,notaire (Notar),Maître,Caussade,,,sicher,,1663,1722,antoine-lacombe
 C1738-57.3,1738-04-02,begraebnis,Caussade,Marthe Lafon,Marthe,Lafon,mutter,w,,,Demoiselle,Caussade,,,sicher,,1688,1723,marthe-lafon
 C1738-57.4,1738-04-02,begraebnis,Caussade,d'Antoine miramon,Antoine,Miramon,zeuge,m,,,,,nein,,sicher,,1648,1724,antoine-miramon
 C1738-57.5,1738-04-02,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-delteil
@@ -2527,8 +2527,8 @@ C1738-70.3,1738-04-26,begraebnis,Caussade,petronille rebieres,Pétronille,Rebiè
 C1738-70.4,1738-04-26,begraebnis,Caussade,pierre condi,Pierre,Condi,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-70.5,1738-04-26,begraebnis,Caussade,bernard moles,Bernard,Molès,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-71.1,1738-04-26,begraebnis,Caussade,Antoine Auteserre,Antoine,Auteserre,verstorben,m,4.5,,,Caussade,,,sicher,,1732,1735,
-C1738-71.2,1738-04-26,begraebnis,Caussade,françois Auteserre,François,Auteserre,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1663,1722,
-C1738-71.3,1738-04-26,begraebnis,Caussade,Marianne dumas,Marianne,Dumas,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-71.2,1738-04-26,begraebnis,Caussade,françois Auteserre,François,Auteserre,vater,m,,menuisier (Tischler),,Caussade,,,sicher,,1663,1722,francois-auteserre
+C1738-71.3,1738-04-26,begraebnis,Caussade,Marianne dumas,Marianne,Dumas,mutter,w,,,,Caussade,,,sicher,,1688,1723,marie-anne-dumas
 C1738-71.4,1738-04-26,begraebnis,Caussade,françois Auteserre,François,Auteserre,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-71.5,1738-04-26,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-delteil
 C1738-72.1,1738-04-27,taufe,Caussade,Marie jeanne calvet,Marie-Jeanne,Calvet,kind,w,,,,Caussade,,,sicher,,1738,1738,
@@ -2664,8 +2664,8 @@ C1738-96.3,1738-06-15,taufe,Caussade,toinette veyrés,Antoinette,Veyrès,mutter,
 C1738-96.4,1738-06-15,taufe,Caussade,jean Andrieu,Jean,Andrieu,pate,m,,laboureur (Bauer mit eigenem Gespann),,Caussade,nein,,sicher,,1653,1731,
 C1738-96.5,1738-06-15,taufe,Caussade,marie belregard,Marie,Belregard,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-97.1,1738-06-15,taufe,Caussade,jeanne cavalié,Jeanne,Cavalié,kind,w,,,,Caussade,,,sicher,,1738,1738,
-C1738-97.2,1738-06-15,taufe,Caussade,Antoine cavalié,Antoine,Cavalié,vater,m,,tailleur (Schneider),,Caussade,,,sicher,,1663,1722,
-C1738-97.3,1738-06-15,taufe,Caussade,jeanne delpech,Jeanne,Delpech,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-97.2,1738-06-15,taufe,Caussade,Antoine cavalié,Antoine,Cavalié,vater,m,,tailleur (Schneider),,Caussade,,,sicher,,1663,1722,antoine-cavalie-schneider
+C1738-97.3,1738-06-15,taufe,Caussade,jeanne delpech,Jeanne,Delpech,mutter,w,,,,Caussade,,,sicher,,1688,1723,jeanne-delpech-cavalie
 C1738-97.4,1738-06-15,taufe,Caussade,françois delpech,François,Delpech,pate,m,,praticien (Rechtskundiger),,,ja,,sicher,,1653,1731,
 C1738-97.5,1738-06-15,taufe,Caussade,jeanne fabre,Jeanne,Fabre,patin,w,,,,,nein,,sicher,,1653,1731,
 C1738-98.1,1738-06-15,begraebnis,Caussade,jean Lacombe,Jean,Lacombe,verstorben,m,4,,,Caussade,,,sicher,,1733,1735,jean-lacombe-kind-1734
@@ -2828,8 +2828,8 @@ C1738-127.3,1738-07-15,begraebnis,Caussade,demoiselle toinette fregevise,Antoine
 C1738-127.4,1738-07-15,begraebnis,Caussade,jacques delteil,Jacques,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jacques-delteil
 C1738-127.5,1738-07-15,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge
 C1738-128.1,1738-07-16,begraebnis,Caussade,Elizabeth pichou,Elisabeth,Pichou,verstorben,w,2,,,Caussade,,,sicher,,1735,1737,
-C1738-128.2,1738-07-16,begraebnis,Caussade,charles pichou,Charles,Pichou,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1663,1722,
-C1738-128.3,1738-07-16,begraebnis,Caussade,marie rafi,Marie,Rafi,mutter,w,,,,Caussade,,,sicher,,1688,1723,
+C1738-128.2,1738-07-16,begraebnis,Caussade,charles pichou,Charles,Pichou,vater,m,,cordonnier (Schuhmacher),,Caussade,,,sicher,,1663,1722,charles-pichou
+C1738-128.3,1738-07-16,begraebnis,Caussade,marie rafi,Marie,Rafi,mutter,w,,,,Caussade,,,sicher,,1688,1723,marie-rafi
 C1738-128.4,1738-07-16,begraebnis,Caussade,charles pichou,Charles,Pichou,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-128.5,1738-07-16,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge
 C1738-129.1,1738-07-17,begraebnis,Caussade,françois Eché,François,Eché,verstorben,m,,,,Caussade,,,sicher,,1648,1724,
@@ -2866,7 +2866,7 @@ C1738-135.1,1738-07-28,begraebnis,Caussade,Jean Moulet,Jean,Moulet,verstorben,m,
 C1738-135.2,1738-07-28,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-delteil
 C1738-135.3,1738-07-28,begraebnis,Caussade,Laurens grand,Laurens,Grand,zeuge,m,,,,,nein,,sicher,,1648,1724,
 C1738-136.1,1738-07-30,begraebnis,Caussade,Guillaume bedenes,Guillaume,Bedenes,verstorben,m,4.667,,,Caussade,,,sicher,,1732,1735,
-C1738-136.2,1738-07-30,begraebnis,Caussade,jean bedenes,Jean,Bedenes,vater,m,,tonnelier (Böttcher),,Caussade,,,sicher,,1663,1722,jean-bedenes
+C1738-136.2,1738-07-30,begraebnis,Caussade,jean bedenes,Jean,Bedenes,vater,m,,tonnelier (Küfer),,Caussade,,,sicher,,1663,1722,jean-bedenes
 C1738-136.3,1738-07-30,begraebnis,Caussade,d'Elizabeth massip,Elisabeth,Massip,mutter,w,,,,Caussade,,,sicher,,1688,1723,elisabeth-massip
 C1738-136.4,1738-07-30,begraebnis,Caussade,jean delteil,Jean,Delteil,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-delteil
 C1738-136.5,1738-07-30,begraebnis,Caussade,jean pierre bosq,Jean-Pierre,Bosq,zeuge,m,,,,,nein,,sicher,,1648,1724,jean-pierre-bosq-zeuge

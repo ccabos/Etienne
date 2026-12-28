@@ -820,8 +820,8 @@ qui na sçû signé. par moy   combarrieu   Gerlié curé de S‹ain›t Sernin
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-26.1 | antoinette cavaillé | Kind | Caussade |  |
-| C1737a-26.2 | antoine cavaille | Vater | Caussade |  |
-| C1737a-26.3 | jeanne delpech | Mutter | Caussade |  |
+| C1737a-26.2 | antoine cavaille | Vater | Caussade | Antoine Cavalié, Schneider |
+| C1737a-26.3 | jeanne delpech | Mutter | Caussade | Jeanne Delpech, verh. Cavalié |
 | C1737a-26.4 | jean combarrieu | Pate | unterschreibt | Jean Combarieu, Kaufmann |
 | C1737a-26.5 | antoinette perri | Patin | kann nicht unterschreiben |  |
 | C1737a-26.6 | Gerlié curé de St Sernin | Geistlicher | curé (Pfarrer); Saint-Sernin; unterschreibt | François Gerlié, der jüngere Pfarrer von Saint-Sernin |
@@ -1982,8 +1982,8 @@ Lacroix vic‹aire›   combarieu
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-65.1 | Marie Anne Auteserre | Kind | Caussade |  |
-| C1737a-65.2 | françois Auteserre menuisier | Vater | menuisier (Tischler); Caussade |  |
-| C1737a-65.3 | Marie Anne dumas | Mutter | Caussade |  |
+| C1737a-65.2 | françois Auteserre menuisier | Vater | menuisier (Tischler); Caussade | François Auteserre, Tischler |
+| C1737a-65.3 | Marie Anne dumas | Mutter | Caussade | Marie Anne Dumas, verh. Auteserre |
 | C1737a-65.4 | jean dumas marchand | Pate | marchand (Kaufmann); abwesend, vertreten durch Jean Combarieu | Jean Dumas, Kaufmann |
 | C1737a-65.5 | jean combarieu | Vertreter des Paten | unterschreibt | Jean Combarieu, Kaufmann |
 | C1737a-65.6 | marie Auteserre | Patin | abwesend, vertreten durch Marie Hermin |  |
@@ -2005,12 +2005,12 @@ Lacroix vic‹aire›   marguerite douurié   J: Grieumard
 
 **Übersetzung**
 
-> Jean Bedenes, Sohn des Jean, Böttcher, und der Elisabeth Massip, Eheleute aus hiesiger Stadt, ist am 31. Mai 1737 geboren und am 1. Juni getauft worden. Pate: Jean Grieumard, Bäcker. Patin: Marguerite Ouvrié. Beide haben mit mir unterschrieben. Lacroix, Vikar.
+> Jean Bedenes, Sohn des Jean, Küfer, und der Elisabeth Massip, Eheleute aus hiesiger Stadt, ist am 31. Mai 1737 geboren und am 1. Juni getauft worden. Pate: Jean Grieumard, Bäcker. Patin: Marguerite Ouvrié. Beide haben mit mir unterschrieben. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-66.1 | jean bedenes | Kind | Caussade |  |
-| C1737a-66.2 | autre jean bedenes tonnelier | Vater | tonnelier (Böttcher); Caussade | Jean Bedenes, Böttcher |
+| C1737a-66.2 | autre jean bedenes tonnelier | Vater | tonnelier (Küfer); Caussade | Jean Bedenes, Küfer |
 | C1737a-66.3 | Elizabeth Massip | Mutter | Caussade | Elisabeth Massip, verh. Bedenes |
 | C1737a-66.4 | jean grieumard boulanger | Pate | boulanger (Bäcker); unterschreibt |  |
 | C1737a-66.5 | marguerite ouvrié | Patin | unterschreibt „marguerite douurié“; unterschreibt | Marguerite Ouvrié |

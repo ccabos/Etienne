@@ -1529,10 +1529,10 @@ eintraege:
       parrain jean grieumard boulanger, marraine marguerite ouvrié soussignés avec moy
       Lacroix vic<aire>   marguerite douurié   J: Grieumard
     uebersetzung: |-
-      Jean Bedenes, Sohn des Jean, Böttcher, und der Elisabeth Massip, Eheleute aus hiesiger Stadt, ist am 31. Mai 1737 geboren und am 1. Juni getauft worden. Pate: Jean Grieumard, Bäcker. Patin: Marguerite Ouvrié. Beide haben mit mir unterschrieben. Lacroix, Vikar.
+      Jean Bedenes, Sohn des Jean, Küfer, und der Elisabeth Massip, Eheleute aus hiesiger Stadt, ist am 31. Mai 1737 geboren und am 1. Juni getauft worden. Pate: Jean Grieumard, Bäcker. Patin: Marguerite Ouvrié. Beide haben mit mir unterschrieben. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean bedenes", vn: Jean, nn: Bedenes, rolle: kind, g: m, ort: "Caussade"}
-      - {nr: 2, name: "autre jean bedenes tonnelier", vn: Jean, nn: Bedenes, rolle: vater, g: m, beruf: "tonnelier (Böttcher)", ort: "Caussade"}
+      - {nr: 2, name: "autre jean bedenes tonnelier", vn: Jean, nn: Bedenes, rolle: vater, g: m, beruf: "tonnelier (Küfer)", ort: "Caussade"}
       - {nr: 3, name: "Elizabeth Massip", vn: Elisabeth, nn: Massip, rolle: mutter, g: w, ort: "Caussade"}
       - {nr: 4, name: "jean grieumard boulanger", vn: Jean, nn: Grieumard, rolle: pate, g: m, beruf: "boulanger (Bäcker)", unterschrift: ja}
       - {nr: 5, name: "marguerite ouvrié", vn: Marguerite, nn: Ouvrié, rolle: patin, g: w, unterschrift: ja, bemerkung: "unterschreibt „marguerite douurié“"}

@@ -19,13 +19,13 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 
 ## 2. Wie man lebte
 
-**Schnell getauft.** In Caussade lagen 1737 und 1747 bei 50 von 59 Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als fünf. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
+**Schnell getauft.** In Caussade lagen 1737, 1738 und 1747 bei 118 von 167 Taufen zwischen Geburt und Taufe höchstens zwei Tage, nie mehr als sechs. In Réalville wartete man oft auf den Sonntag, meist drei bis fünf Tage. Die Hebamme Elizabeth Cayrou taufte ein Kind sofort zu Hause; die Kirche holte die Zeremonien nach (C1737-5). [Beleg]
 
-**Früh gestorben.** In Caussade sind im ersten Halbjahr 1737 zehn der 21 Begrabenen Kinder, neun davon höchstens zwei Jahre alt; vier weitere tote Säuglinge nennt nur ein Randvermerk. In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
+**Früh gestorben.** Von 99 Kindern, die 1737 in Caussade getauft wurden, waren im September 1738 mindestens 26 tot ([Bericht 09](09_caussade-1737-1738.md)). In Réalville wurden 1729–1731 dagegen nur Erwachsene ins Begräbnisregister eingetragen. [Beleg]
 
-**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Handwerk und Textil prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. Unter den Vätern und Bräutigamen von 1737 sind Tagelöhner (10) und Bauern (9) am häufigsten, dann Schuhmacher (6) und Zimmerleute (5). [Beleg]
+**Berufe.** Weber, Wollkämmer, Sergeweber, Schneider, Seiler, Schlosser, Fuhrmann, Müller, Holzschuhmacher, Tagelöhner. Handwerk und Textil prägen die Stadt; in den Weilern (Grifolet, Combet, Poujoula) leben Bauern und Pächter. Unter den 217 Vätern und Bräutigamen von Januar 1737 bis September 1738 sind Bauern (29) und Tagelöhner (28) am häufigsten, dann Schuhmacher (17), Weber (15) und Schneider (9). Alle Berufe mit Belegen stehen in [berufe.md](../personen/berufe.md). [Beleg]
 
-**Schreiben trennt die Schichten.** Auf den Seiten von 1737 und 1747 ist für 178 unterscheidbare Personen vermerkt, ob sie unterschreiben: 49 können es, 127 nicht, bei zweien schwankt es. Im engsten Umkreis von Laurens und Marie unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
+**Schreiben trennt die Schichten.** Auf den Seiten von 1737, 1738 und 1747 ist für 478 unterscheidbare Personen vermerkt, ob sie unterschreiben: 123 können es, 345 nicht, bei zehn schwankt es. Im engsten Umkreis von Laurens und Marie unterschreiben **alle**, bei denen es vermerkt ist, auch die Frauen (Claire Saint-Geniès, Jeanne Delpech, Anne Cabos, „Cabos de Larrieu“). [Beleg]
 
 **Ort des Grabes als Rang.** Die Tochter des ersten Schöffen von Réalville wurde 1771 in der Kirche begraben, die übrigen Toten auf dem Friedhof (R1771-2). [Beleg]
 
@@ -40,16 +40,19 @@ Kennzeichnung: **[Beleg]** steht in einer Quelle, **[Schluss]** ist daraus abgel
 | 1760 | (Vertrag) gibt dem Sohn zwei bestellte Felder | Vettern Teulières (Großkaufmann) und Lacombe (Rechtskundiger) |
 | 1771 | **bourgeois**, verstorben | Tochter heiratet den Sohn eines königlichen Notars |
 
-**Vergleich mit den Nachbarn.** Die Seiten aus Caussade von Januar bis Mitte Juli 1737 (C1737a und C1737) nennen 75 verschiedene Väter und Bräutigame. Zugrunde liegen Taufen, Hochzeiten und Begräbnisse; wer mehrfach vorkommt, zählt einmal. [Beleg]
+**Vergleich mit den Nachbarn.** Die Seiten aus Caussade vom 3. Januar 1737 bis zum 7. September 1738 nennen 217 verschiedene Väter und Bräutigame. Zugrunde liegen Taufen, Hochzeiten und Begräbnisse; wer mehrfach vorkommt, zählt einmal. Die Liste entsteht bei jedem `bauen` neu: [berufe.md](../personen/berufe.md). [Beleg]
 
-| Gruppe | Männer |
-|---|---|
-| Adel („noble“) | 1 |
-| Anrede „Sieur“ oder „Maître“: Kaufleute, Bürger, Advokat, Gerichtsschreiber, Wundarzt, Schulmeister | 11, darunter Laurens Cabos |
-| Handwerker, Müller, Gastwirte, Fuhrmann | 37 |
-| Bauern und Pächter | 9 |
-| Tagelöhner | 10 |
-| ohne Angabe | 7 |
+| Gruppe | Männer | Anteil |
+|---|---|---|
+| Adel („noble“) | 1 | unter 1 % |
+| Anrede „Sieur“ oder „Maître“: Kaufleute, Bürger, Advokat, Notar, Prokurator, Gerichtsschreiber, zwei Wundärzte, Schulmeister | 26, darunter Laurens Cabos | 12 % |
+| Händler ohne diese Anrede | 5 | 2 % |
+| Handwerker, Müller, Gastwirte, Fuhrmann | 117 | 54 % |
+| Bauern und Pächter | 31 | 14 % |
+| Tagelöhner | 28 | 13 % |
+| ohne Angabe | 9 | 4 % |
+
+Eine frühere Zählung bis Mitte Juli 1737 kam auf 75 Männer, davon ebenfalls elf mit Anrede und zehn Tagelöhner. Einige Männer ohne Beruf ließen sich seither durch spätere Einträge zuordnen.
 
 Unter den siebzehn Mitgliedern des Stadtrats von 1717 werden sechzehn mit Namen genannt, keiner heißt Cabos (S. 186). Der Name kommt im ganzen Buch von 1908 nur viermal vor. [Beleg]
 

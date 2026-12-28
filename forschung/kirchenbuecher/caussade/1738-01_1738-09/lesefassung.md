@@ -215,7 +215,7 @@ Lacroix vic‹aire›
 
 **Übersetzung**
 
-> Joseph Cabos (Gerichtsdiener), aus hiesiger Stadt, etwa 67 Jahre alt, ist am 3. Januar 1738 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Sirech (Schuhmacher) und des Thomas Dubroy (Böttcher). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Joseph Cabos (Gerichtsdiener), aus hiesiger Stadt, etwa 67 Jahre alt, ist am 3. Januar 1738 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Sirech (Schuhmacher) und des Thomas Dubroy (Küfer). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 **Anmerkungen**
 
@@ -227,7 +227,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1738-4.1 | joseph cabos | verstorben | sergent (Gerichtsdiener); Caussade; 67 Jahre alt | Joseph Cabos, Gerichtsdiener |
 | C1738-4.2 | jean sirech | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
-| C1738-4.3 | thomas dubroy | Zeuge/Zeugin | tonnelier (Böttcher); kann nicht unterschreiben | Thomas Dubroy, Küfer |
+| C1738-4.3 | thomas dubroy | Zeuge/Zeugin | tonnelier (Küfer); kann nicht unterschreiben | Thomas Dubroy, Küfer |
 
 
 ## C1738-5 · Taufe · Jeanne-Marguerite Condi
@@ -549,11 +549,11 @@ pour ne sçavoir.   Lacroix vic.
 
 **Übersetzung**
 
-> Am 29. Januar 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Salvi Vayssière (Böttcher), Sohn des verstorbenen Antoine Vayssière und der Catherine Veyriou, aus der Pfarrei Saint-Maffre, und der Antoinette Lasserre, Tochter des Jean Lasserre (Bäcker) und der Marguerite Berbié, Eheleute in hiesiger Stadt, in Gegenwart des Jean Lasserre (Bäcker), des Joseph Lasserre, des Jean Teissedou (Weber) und des Jean Veyriou aus Saint-Maffre. Der Vikar von Saint-Maffre, Herr Soleil, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Am 29. Januar 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Salvi Vayssière (Küfer), Sohn des verstorbenen Antoine Vayssière und der Catherine Veyriou, aus der Pfarrei Saint-Maffre, und der Antoinette Lasserre, Tochter des Jean Lasserre (Bäcker) und der Marguerite Berbié, Eheleute in hiesiger Stadt, in Gegenwart des Jean Lasserre (Bäcker), des Joseph Lasserre, des Jean Teissedou (Weber) und des Jean Veyriou aus Saint-Maffre. Der Vikar von Saint-Maffre, Herr Soleil, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1738-15.1 | Salvi vayssiere | Bräutigam | tonnelier (Böttcher); Saint-Maffre |  |
+| C1738-15.1 | Salvi vayssiere | Bräutigam | tonnelier (Küfer); Saint-Maffre |  |
 | C1738-15.2 | Antoine vayssieres | Vater des Bräutigams | Saint-Maffre |  |
 | C1738-15.3 | catherine veyriou | Mutter des Bräutigams | Saint-Maffre |  |
 | C1738-15.4 | toinette Lasserre | Braut | Caussade |  |
@@ -1494,7 +1494,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-47.1 | Marie Lacombe | Kind | Caussade | Marie Lacombe (Kind) |
-| C1738-47.2 | maitre Antoine Lacombe notaire | Vater | notaire (Notar); Caussade | Antoine Lacombe, königlicher Notar |
+| C1738-47.2 | maitre Antoine Lacombe notaire | Vater | notaire (Notar); Maître; Caussade | Antoine Lacombe, königlicher Notar |
 | C1738-47.3 | Marthe Lafon | Mutter | Demoiselle; Caussade | Marthe Lafon, verh. Lacombe |
 | C1738-47.4 | jean Lacombe | Pate | apothicaire (Apotheker); Sieur; unterschreibt | Jean Lacombe, Apotheker |
 | C1738-47.5 | Marie Lacombe | Patin | Demoiselle |  |
@@ -1773,7 +1773,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-57.1 | Mari Lacombe | verstorben | Caussade; 24 Tage alt | Marie Lacombe (Kind) |
-| C1738-57.2 | maitre Antoine LaCombe notaire | Vater | notaire (Notar); Caussade | Antoine Lacombe, königlicher Notar |
+| C1738-57.2 | maitre Antoine LaCombe notaire | Vater | notaire (Notar); Maître; Caussade | Antoine Lacombe, königlicher Notar |
 | C1738-57.3 | Marthe Lafon | Mutter | Demoiselle; Caussade | Marthe Lafon, verh. Lacombe |
 | C1738-57.4 | d'Antoine miramon | Zeuge/Zeugin | kann nicht unterschreiben | Antoine Miramon, Begräbniszeuge |
 | C1738-57.5 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
@@ -2172,8 +2172,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-71.1 | Antoine Auteserre | verstorben | Caussade; 4.5 Jahre alt |  |
-| C1738-71.2 | françois Auteserre | Vater | menuisier (Tischler); Caussade |  |
-| C1738-71.3 | Marianne dumas | Mutter | Caussade |  |
+| C1738-71.2 | françois Auteserre | Vater | menuisier (Tischler); Caussade | François Auteserre, Tischler |
+| C1738-71.3 | Marianne dumas | Mutter | Caussade | Marie Anne Dumas, verh. Auteserre |
 | C1738-71.4 | françois Auteserre | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738-71.5 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 
@@ -2915,8 +2915,8 @@ Lacroix vic.   f. Delpech
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-97.1 | jeanne cavalié | Kind | Caussade |  |
-| C1738-97.2 | Antoine cavalié | Vater | tailleur (Schneider); Caussade |  |
-| C1738-97.3 | jeanne delpech | Mutter | Caussade |  |
+| C1738-97.2 | Antoine cavalié | Vater | tailleur (Schneider); Caussade | Antoine Cavalié, Schneider |
+| C1738-97.3 | jeanne delpech | Mutter | Caussade | Jeanne Delpech, verh. Cavalié |
 | C1738-97.4 | françois delpech | Pate | praticien (Rechtskundiger); unterschreibt |  |
 | C1738-97.5 | jeanne fabre | Patin | kann nicht unterschreiben |  |
 
@@ -3803,8 +3803,8 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-128.1 | Elizabeth pichou | verstorben | Caussade; 2 Jahre alt |  |
-| C1738-128.2 | charles pichou | Vater | cordonnier (Schuhmacher); Caussade |  |
-| C1738-128.3 | marie rafi | Mutter | Caussade |  |
+| C1738-128.2 | charles pichou | Vater | cordonnier (Schuhmacher); Caussade | Charles Pichou, Schuhmacher |
+| C1738-128.3 | marie rafi | Mutter | Caussade | Marie Rafi, verh. Pichou |
 | C1738-128.4 | charles pichou | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1738-128.5 | jean pierre bosq | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
 
@@ -4020,12 +4020,12 @@ Lacroix vic.
 
 **Übersetzung**
 
-> Guillaume Bedenes, Sohn des Jean Bedenes (Böttcher) und der Elisabeth Massip, Eheleute in hiesiger Stadt, vier Jahre und acht Monate alt, ist am 29. Juli 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Guillaume Bedenes, Sohn des Jean Bedenes (Küfer) und der Elisabeth Massip, Eheleute in hiesiger Stadt, vier Jahre und acht Monate alt, ist am 29. Juli 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-136.1 | Guillaume bedenes | verstorben | Caussade; 4.667 Jahre alt |  |
-| C1738-136.2 | jean bedenes | Vater | tonnelier (Böttcher); Caussade | Jean Bedenes, Böttcher |
+| C1738-136.2 | jean bedenes | Vater | tonnelier (Küfer); Caussade | Jean Bedenes, Küfer |
 | C1738-136.3 | d'Elizabeth massip | Mutter | Caussade | Elisabeth Massip, verh. Bedenes |
 | C1738-136.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 | C1738-136.5 | jean pierre bosq | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |

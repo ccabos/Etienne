@@ -19,11 +19,15 @@
 | Source | What it contains | Period |
 |--------|------------------|--------|
 | Parish register Réalville | Weddings and baptisms after the parents' marriage, for comparison | July 1729 to June 1731 |
-| Parish register Caussade | All entries before and shortly after Etienne's baptism, among them Jeanne Cabos and Jean Teulières and the weddings with an oath on 28 July | January to August 1737 |
-| Parish register Saint-Sernin de Montevols | The farm of the "Sieur Cabos" (1734), the farm of the doctor Palmié (1736) | 1731 to 1736 |
+| Parish register Caussade | All entries before and after Etienne's baptism, among them the baptism and death of Pierre Teulières, the weddings with an oath on 28 July 1737 and the Thuet family | January 1737 to September 1738 |
+| Parish register Saint-Sernin de Montevols | The farm of the "Sieur Cabos" (1734), the farm of the doctor Palmié (1736) | January 1731 to February 1738 |
+| Parish register Saint-Sernin de Montevols | Single pages for comparison | January to September 1755 |
 | Parish register Saint-Sernin de Montevols | The parish shortly before and at the start of the Revolution | September 1787 to December 1789 |
+| Parish register Le Colombier | A neighbouring parish, for comparison | January 1730 to February 1731 |
+| Parish register of a rural parish whose name is still unknown | Two pages for comparison | June to December 1730 |
+| Parish register Bioule | One page for comparison | November and December 1771 |
 
-*The originals are held by the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). The images of these four registers come from the Ancestry collection listed in German as "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (no. 62342). The volume with Etienne's baptism probably has the shelfmark AD 82, ac037-gg9. For most of the other volumes the shelfmark has not been established yet.*
+*The originals are held by the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). The images of these registers come from the Ancestry collection listed in German as "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (no. 62342). The booklet with Etienne's baptism bears the shelfmark 6 E 037-5 on its last page. For most of the other volumes the shelfmark has not been established yet.*
 
 ### Prussia (Stettin)
 

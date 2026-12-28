@@ -49,7 +49,7 @@ T = {
         "wit": ["Raymond Rochin, Vertreter", "des königlichen Prokurators", "Joseph Laëns, Wundarzt",
                 "Pierre Alauzet, Notar", "Pierre Soulié, Kaufmann"],
         "sister": "wohl seine Schwester",
-        "advocate": ["1737 Taufe des Sohnes Pierre. Er ist", "Advokat; wohl 1743 ohne kirchliche",
+        "advocate": ["Sohn Pierre, * 1737, † 1738. Er ist", "Advokat; wohl 1743 ohne kirchliche",
                      "Ehren begraben"],
         "farm": ["Pachthof in Saint-Sernin", "gehört 1734 einem „Sieur Cabos“,", "am ehesten Laurens"],
         "parish": "dieselbe Pfarrei", "related": "verwandt",
@@ -60,7 +60,7 @@ T = {
         "pierre": ["Pierre Cabos", "getauft am 1. November", "Patin: Jeanne Delpech"],
         "delpech": ["Pierre Delpech", "lebt auf Grenada; Pate"],
         "jean": ["Kaufmann; protestantisch getraut", "Vettern: Laurens und Jean Teulières, P. Lacombe"],
-        "antoine": ["Antoine Thuet", "Onkel der Braut"],
+        "antoine": ["Antoine Thuet", "Onkel der Braut; auch", "seine Frau: J. Fournier"],
         "thomas": ["Thomas Thuet", "Weinhändler; 1766", "beim Onkel in Berlin"],
         "brothers": "Brüder", "letters": "Briefe",
         "jthuet": ["Jean Thuet", "Laden in Cap-Français", "ab 1764"],
@@ -78,7 +78,7 @@ T = {
         "pal3": ["Antoine-Thomas Palmié", "sein Sohn, † 1811"],
         "legend": ["Familie Cabos", "Verwandtschaft und Heirat", "Patenschaft, Trauzeugen",
                    "Handel, Briefe, Landbesitz", "gestrichelt: vermutet, nicht belegt"],
-        "source": ["Quellen: Kirchenbücher Caussade 1737 und 1747, Réalville 1729 und 1771, Saint-Sernin de Montevols 1734 und 1736;",
+        "source": ["Quellen: Kirchenbücher Caussade 1737, 1738 und 1747, Réalville 1729 und 1771, Saint-Sernin de Montevols 1734 und 1736;",
                    "Auszug Heirat 1760; Taufe Berlin 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Dezember 2026."],
     },
     "en": {
@@ -92,7 +92,7 @@ T = {
         "wit": ["Raymond Rochin, deputy of", "the royal prosecutor", "Joseph Laëns, surgeon",
                 "Pierre Alauzet, notary", "Pierre Soulié, merchant"],
         "sister": "probably his sister",
-        "advocate": ["son Pierre baptised in 1737; he is", "a lawyer, probably buried without",
+        "advocate": ["son Pierre, * 1737, † 1738; he is", "a lawyer, probably buried without",
                      "church honours in 1743"],
         "farm": ["Farm in Saint-Sernin", "owned in 1734 by a “Sieur Cabos”,", "most likely Laurens"],
         "parish": "same parish", "related": "related",
@@ -103,7 +103,7 @@ T = {
         "pierre": ["Pierre Cabos", "baptised on 1 November", "godmother: J. Delpech"],
         "delpech": ["Pierre Delpech", "lives on Grenada; godfather"],
         "jean": ["merchant; Protestant wedding", "cousins: Laurens and Jean Teulières, P. Lacombe"],
-        "antoine": ["Antoine Thuet", "the bride's uncle"],
+        "antoine": ["Antoine Thuet", "the bride's uncle; his", "wife: also J. Fournier"],
         "thomas": ["Thomas Thuet", "wine merchant; 1766", "with his uncle in Berlin"],
         "brothers": "brothers", "letters": "letters",
         "jthuet": ["Jean Thuet", "shop in Cap-Français", "from 1764"],
@@ -121,7 +121,7 @@ T = {
         "pal3": ["Antoine-Thomas Palmié", "his son, † 1811"],
         "legend": ["Cabos family", "kinship and marriage", "godparents, witnesses",
                    "trade, letters, land", "dashed: conjecture, not documented"],
-        "source": ["Sources: parish registers Caussade 1737 and 1747, Réalville 1729 and 1771, Saint-Sernin de Montevols 1734 and 1736;",
+        "source": ["Sources: parish registers Caussade 1737, 1738 and 1747, Réalville 1729 and 1771, Saint-Sernin de Montevols 1734 and 1736;",
                    "extract of the 1760 marriage; Berlin baptism 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of December 2026."],
     },
 }
@@ -237,9 +237,9 @@ def build(lang):
     branch(1760, X_RIGHT - 6)
     jf_l, jf_r = c.couple(X_RIGHT, Y[1760], "Jean Cabos", "Jeanne Fournier", t["jean"])
     x_th = 748
-    c.link(f"M{jf_r + 10:.0f} {mid(1760)}H{x_th + 150}V{Y[1760] + 77}H{x_th + width(t['antoine'][0], NAME) + 10:.0f}")
-    c.person(x_th, Y[1760] + 84, t["antoine"])
-    c.link(f"M{x_th + 30} {Y[1760] + 114}V{Y[1766] - 24}", SOFT, 1.5, DASH)
+    c.link(f"M{jf_r + 10:.0f} {mid(1760)}H{x_th + 150}V{Y[1760] + 65}H{x_th + width(t['antoine'][0], NAME) + 10:.0f}")
+    c.person(x_th, Y[1760] + 72, t["antoine"])
+    c.link(f"M{x_th + 30} {Y[1760] + 121}V{Y[1766] - 24}", SOFT, 1.5, DASH)
 
     # 1766 the Thuet brothers and the Palmié firm
     _, tt_r = c.person(x_th, Y[1766], t["thomas"])

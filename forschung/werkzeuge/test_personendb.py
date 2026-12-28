@@ -2,7 +2,7 @@
 import unittest
 from itertools import combinations
 
-from personendb import Datenbank, aehnlichkeit, bereiche, suche
+from personendb import BERUFSGRUPPEN, Datenbank, aehnlichkeit, bereiche, maenner_mit_beruf, suche
 
 
 class Namensvergleich(unittest.TestCase):
@@ -95,6 +95,12 @@ class Bestand(unittest.TestCase):
     def test_verlobte_eltern_gelten_nicht_als_verheiratet(self):
         self.assertIn(("C1737a-71.2", "verlobt", "C1737a-71.3", "ehe"), self.db.bez)
         self.assertNotIn(("C1737a-71.2", "verheiratet", "C1737a-71.3", "ehe"), self.db.bez)
+
+    def test_berufsstatistik_zaehlt_jeden_mann_einmal(self):
+        gruppe_von = {e.id: g for g, es in maenner_mit_beruf(self.db) for e in es}
+        self.assertEqual(sum(len(es) for _, es in maenner_mit_beruf(self.db)), len(gruppe_von))
+        for eid, nr in (("C1737-6.2", 1), ("C1738-47.2", 1), ("C1737a-31.2", 0), ("C1737b-18.2", 2), ("C1737a-34.2", 4), ("C1737-24.2", 1)):
+            self.assertEqual(gruppe_von[eid], BERUFSGRUPPEN[nr], eid)      # Laurens Cabos und der Notar: „Sieur“, „Maître“
 
     def test_nicht_verheiratete_eltern_bleiben_unverheiratet(self):
         """„non mariés“: Jacques Delmas und Perrette Balés, September 1737."""

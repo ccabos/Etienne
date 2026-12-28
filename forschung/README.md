@@ -28,6 +28,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |
 | [SCANS.md](SCANS.md) | Welche Filme und Bilder schon erfasst sind und welche noch fehlen |
 | [personen/familiennamen.md](personen/familiennamen.md) | Namen, die mehrfach vorkommen |
+| [personen/berufe.md](personen/berufe.md) | Berufsstatistik für Caussade ab Januar 1737, entsteht bei jedem `bauen` neu |
 | [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
 | `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
 | `sekundaerquellen/` | Ausgewertete Aufsätze und Bücher; Auszüge, deren Original fehlt |

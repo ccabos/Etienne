@@ -72,22 +72,25 @@ Etiennes Vater, **Laurens Cabos**, war Kaufmann. Am 14. Juli 1729 heiratete er *
 
 Am Tag nach seiner Geburt, dem 10. Juli 1737, wurde der kleine Etienne getauft. Sein Pate war der Wundarzt Etienne Prunes, von dem er auch seinen Vornamen hat, seine Patin Claire Saint-Geniès.
 
+Dass Etienne groß wurde, war nicht selbstverständlich. Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im September 1738 mindestens 26 tot. Eines davon war Pierre, der Sohn der Jeanne Cabos und des Advokaten Jean Teulières, wahrscheinlich Etiennes Vetter.
+
 Etienne hatte mindestens zwei Brüder und eine Schwester: **Jean Cabos**, der am 3. Februar 1760 in Caussade **Jeanne Fournier** heiratete und vor Dezember 1797 starb, **Pierre Cabos**, der am 1. November 1747 getauft wurde - zehn Jahre nach Etienne -, sowie **Anne Cabos** (geboren um 1742), die am 2. Oktober 1771 in Saint-Jean de Réalville bei Caussade den **Pierre Lacombe** heiratete. Die Trauung Jeans wurde vom protestantischen Pastor Lafond "im Désert" (im Untergrund) vollzogen - ein Akt des religiösen Widerstands in einer Zeit, als der Protestantismus verboten war. Annes Heiratseintrag von 1771 verrät zudem ein wichtiges Detail: Der Vater Laurens wird dort als verstorben bezeichnet - **er starb also zwischen 1760 und 1771**. Das Wort *"feus"* steht in der Mehrzahl, vermutlich lebte also auch die Mutter nicht mehr. Ein Bruder, dessen Vorname nicht überliefert ist, starb nach der [Stadtgeschichte von Galabert und Boscus](caussade.md#zwei-bruder) (1908, S. 258) am 11. Dezember 1769 in der Karibik. Ob das Pierre war oder ein weiterer Bruder, ist offen.
 
 ### Wo die Familie stand
 
-Wie lebten die Cabos im Vergleich zu ihren Nachbarn? Einen Anhaltspunkt gibt das Kirchenbuch. Von Januar bis Mitte Juli 1737, als Etienne geboren wurde, nennt es in Caussade 75 Väter und Bräutigame:
+Wie lebten die Cabos im Vergleich zu ihren Nachbarn? Einen Anhaltspunkt gibt das Kirchenbuch. Von Januar 1737 bis Anfang September 1738, also rund um Etiennes Geburt, nennt es in Caussade 217 Väter und Bräutigame:
 
-| Wer sie waren | Männer |
-|---------------|--------|
-| Adlige | 1 |
-| Kaufleute, Bürger, Juristen, ein Wundarzt, ein Lehrer (Anrede "Sieur" oder "Maître") | 11, darunter Laurens Cabos |
-| Handwerker, Müller, Wirte, ein Fuhrmann | 37 |
-| Bauern und Pächter | 9 |
-| Tagelöhner | 10 |
-| ohne Angabe | 7 |
+| Wer sie waren | Männer | Anteil |
+|---------------|--------|--------|
+| Adlige | 1 | unter 1 % |
+| Kaufleute, Bürger, Juristen, zwei Wundärzte, ein Lehrer (Anrede "Sieur" oder "Maître") | 26, darunter Laurens Cabos | 12 % |
+| Händler ohne diese Anrede | 5 | 2 % |
+| Handwerker, Müller, Wirte, ein Fuhrmann | 117 | 54 % |
+| Bauern und Pächter | 31 | 14 % |
+| Tagelöhner | 28 | 13 % |
+| ohne Angabe | 9 | 4 % |
 
-Laurens gehörte also zu der kleinen Gruppe, die von Handel, Besitz oder einem gebildeten Beruf lebte. Das zeigt auch die Unterschrift: Nur gut ein Viertel der Menschen, bei denen es für Caussade vermerkt ist, konnte den eigenen Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
+Laurens gehörte also zu der kleinen Gruppe, die von Handel, Besitz oder einem gebildeten Beruf lebte. Nur etwa jeder achte Mann wurde wie er mit "Sieur" oder "Maître" angesprochen. Den Abstand zeigt auch die Unterschrift: Nur gut ein Viertel der Menschen, bei denen es für Caussade vermerkt ist, konnte den eigenen Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
 
 Herausragend war die Familie nicht. Die Cabos waren weder adlig noch unter den Stadträten, die 1717 genannt werden. Von einem großen Handelshaus wie dem der Palmié in Berlin ist bei ihnen nichts bekannt. Die Stadtgeschichte von 1908 nennt den Namen auf mehreren Hundert Seiten nur viermal.
 
@@ -98,7 +101,7 @@ Wahrscheinlich beruhte ihr Auskommen auch auf der Arbeit anderer. 1734 gehörte 
 Paten, Trauzeugen und angeheiratete Familien zeigen, auf wen sich die Cabos stützen konnten. In der Nähe waren das Kaufleute, Wundärzte, Notare und ein Advokat. In der Ferne reichten die Verbindungen in zwei Richtungen:
 
 - **In die Karibik:** Pierres Pate lebte 1747 auf der Insel Grenada. Etiennes Bruder starb 1769 im Hospital von Cap-Français im heutigen Haiti. Der Reichtum dieser Inseln beruhte auf Sklavenarbeit. Dass die Cabos am Sklavenhandel beteiligt waren, ist nicht belegt.
-- **Nach Norden:** Jeans Frau Jeanne Fournier war die Nichte eines Antoine Thuet. Wahrscheinlich aus derselben Familie stammte Thomas Thuet, der in Caussade Wein für seinen Onkel Palmié in Berlin einkaufte. Auch die Palmié kamen aus Caussade.
+- **Nach Norden:** Jeans Frau Jeanne Fournier war die Nichte des Tuchunternehmers Antoine Thuet. Wahrscheinlich aus derselben Familie stammte Thomas Thuet, der in Caussade Wein für seinen Onkel Palmié in Berlin einkaufte. Auch die Palmié kamen aus Caussade.
 
 Legt man Etiennes späteren Weg daneben, tauchen dieselben Orte wieder auf:
 

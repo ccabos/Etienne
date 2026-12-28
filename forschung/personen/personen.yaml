@@ -2010,6 +2010,42 @@ personen:
     erwaehnungen:
       - {id: C1737a-2.3, sicherheit: sicher}
       - {id: C1738-60.3, sicherheit: sicher, grund: "Name und Ehemann; Perrette ist die Kurzform"}
+  francois-auteserre:
+    name: "François Auteserre, Tischler"
+    leben: "1737–1738 in Caussade, verheiratet mit Marie Anne Dumas"
+    erwaehnungen:
+      - {id: C1737a-65.2, sicherheit: sicher}
+      - {id: C1738-71.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
+  marie-anne-dumas:
+    name: "Marie Anne Dumas, verh. Auteserre"
+    leben: "1737–1738 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-65.3, sicherheit: sicher}
+      - {id: C1738-71.3, sicherheit: wahrscheinlich, grund: "Marianne steht für Marie Anne; derselbe Ehemann"}
+  charles-pichou:
+    name: "Charles Pichou, Schuhmacher"
+    leben: "1737–1738 in Caussade, verheiratet mit Marie Rafi"
+    erwaehnungen:
+      - {id: C1737b-57.3, sicherheit: wahrscheinlich, grund: "Vorname, Ehefrau und Stadt; Pichon oder Pichou ist in der Handschrift kaum zu unterscheiden"}
+      - {id: C1738-128.2, sicherheit: sicher}
+  marie-rafi:
+    name: "Marie Rafi, verh. Pichou"
+    leben: "1737–1738 in Caussade"
+    erwaehnungen:
+      - {id: C1737b-57.2, sicherheit: wahrscheinlich, grund: "derselbe Ehemann; der Name ist am Blattrand beschädigt"}
+      - {id: C1738-128.3, sicherheit: sicher}
+  antoine-cavalie-schneider:
+    name: "Antoine Cavalié, Schneider"
+    leben: "1737–1738 in Caussade, verheiratet mit Jeanne Delpech"
+    erwaehnungen:
+      - {id: C1737a-26.2, sicherheit: wahrscheinlich, grund: "dieselbe Ehefrau; „cavaille“ schrieb hier der Pfarrer von Saint-Sernin; das Kind von 1737 starb nach fünf Tagen, das nächste kam 16 Monate später"}
+      - {id: C1738-97.2, sicherheit: sicher}
+  jeanne-delpech-cavalie:
+    name: "Jeanne Delpech, verh. Cavalié"
+    leben: "1737–1738 in Caussade"
+    erwaehnungen:
+      - {id: C1737a-26.3, sicherheit: wahrscheinlich, grund: "derselbe Ehemann, siehe dort"}
+      - {id: C1738-97.3, sicherheit: sicher}
   jean-delpech-ladaunague:
     name: "Jean Delpech de Ladaunague, Bürger"
     kreis: Kaufleute in Caussade
@@ -2391,7 +2427,7 @@ personen:
       - {id: C1737a-59.2, sicherheit: sicher}
       - {id: C1738-90.3, sicherheit: sicher, grund: "Name und Ehemann"}
   jean-bedenes:
-    name: "Jean Bedenes, Böttcher"
+    name: "Jean Bedenes, Küfer"
     kreis: Familien in Caussade
     leben: "1737–1738 in Caussade, verheiratet mit Elisabeth Massip"
     erwaehnungen:

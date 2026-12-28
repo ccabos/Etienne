@@ -19,11 +19,15 @@
 | Quelle | Was dort steht | Zeitraum |
 |--------|----------------|----------|
 | Kirchenbuch Réalville | Hochzeiten und Taufen nach der Heirat der Eltern, zum Vergleich | Juli 1729 bis Juni 1731 |
-| Kirchenbuch Caussade | Alle Einträge vor und kurz nach Etiennes Taufe, darunter Jeanne Cabos und Jean Teulières und die Hochzeiten mit Schwur vom 28. Juli | Januar bis August 1737 |
-| Kirchenbuch Saint-Sernin de Montevols | Der Pachthof des "Sieur Cabos" (1734), der Hof des Arztes Palmié (1736) | 1731 bis 1736 |
+| Kirchenbuch Caussade | Alle Einträge vor und nach Etiennes Taufe, darunter Taufe und Tod des Pierre Teulières, die Hochzeiten mit Schwur vom 28. Juli 1737 und die Familie Thuet | Januar 1737 bis September 1738 |
+| Kirchenbuch Saint-Sernin de Montevols | Der Pachthof des "Sieur Cabos" (1734), der Hof des Arztes Palmié (1736) | Januar 1731 bis Februar 1738 |
+| Kirchenbuch Saint-Sernin de Montevols | Einzelne Seiten zum Vergleich | Januar bis September 1755 |
 | Kirchenbuch Saint-Sernin de Montevols | Die Pfarrei kurz vor und zu Beginn der Revolution | September 1787 bis Dezember 1789 |
+| Kirchenbuch Le Colombier | Eine Nachbarpfarrei, zum Vergleich | Januar 1730 bis Februar 1731 |
+| Kirchenbuch einer Landpfarrei, deren Name noch unbekannt ist | Zwei Seiten zum Vergleich | Juni bis Dezember 1730 |
+| Kirchenbuch Bioule | Eine Seite zum Vergleich | November und Dezember 1771 |
 
-*Die Originale liegen in den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). Die Bilder dieser vier Register stammen aus der Ancestry-Sammlung "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (Nr. 62342). Der Band mit Etiennes Taufe hat vermutlich die Signatur AD 82, ac037-gg9. Für die meisten anderen Bände ist die Signatur noch nicht festgestellt.*
+*Die Originale liegen in den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). Die Bilder dieser Register stammen aus der Ancestry-Sammlung "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (Nr. 62342). Das Heft mit Etiennes Taufe trägt auf seiner letzten Seite die Signatur 6 E 037-5. Für die meisten anderen Bände ist die Signatur noch nicht festgestellt.*
 
 ### Preußen (Stettin)
 

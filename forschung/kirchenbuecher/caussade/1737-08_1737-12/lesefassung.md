@@ -1696,8 +1696,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-57.1 | un garçon | verstorben | Caussade; 0 Tage alt |  |
-| C1737b-57.2 | marie raf[…] | Mutter | Caussade; Lesung unsicher |  |
-| C1737b-57.3 | charles pichon | Vater | Caussade |  |
+| C1737b-57.2 | marie raf[…] | Mutter | Caussade; Lesung unsicher | Marie Rafi, verh. Pichou |
+| C1737b-57.3 | charles pichon | Vater | Caussade | Charles Pichou, Schuhmacher |
 | C1737b-57.4 | catherine sarrobert | Hebamme | sage-femme (Hebamme); Caussade | Catherine Sarroubert, Hebamme |
 | C1737b-57.5 | charles pichon | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737b-57.6 | jean Lacombe | Zeuge/Zeugin | kann nicht unterschreiben |  |

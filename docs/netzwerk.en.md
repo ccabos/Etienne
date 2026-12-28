@@ -26,14 +26,14 @@ Four things stand out:
 
 | Family | Connection to the Cabos | What else we know |
 |--------|-------------------------|-------------------|
-| Lacombe | cousins; notary of the 1760 marriage contract; Pierre marries Anne Cabos in 1771 | notaries in Caussade for several generations |
-| Teulières | Jeanne Cabos is the wife of the lawyer Jean in 1737; cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert"; the lawyer is probably buried without church honours in 1743 |
+| Lacombe | cousins; notary of the 1760 marriage contract; Pierre marries Anne Cabos in 1771 | notaries in Caussade for several generations; Pierre's parents Antoine and Marthe Lafon lose a three-week-old daughter in 1738 |
+| Teulières | Jeanne Cabos is the wife of the lawyer Jean in 1737, their son Pierre dies in 1738; cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert"; the lawyer is probably buried without church honours in 1743 |
 | Fournier | Jeanne marries Jean Cabos in 1760 | off the council in 1682 and 1717 |
-| Thuet | Antoine is the uncle of Jean's wife | merchants, letters about Etienne |
+| Thuet | Antoine is the uncle of Jean's wife; in 1737 his own wife is also called Jeanne Fournier | cloth manufacturer and merchants, letters about Etienne; the same godmother as the Teulières |
 | Palmié | land in the same parish as the Cabos (1731-1736); Agnes is godmother to Etienne's youngest son in 1793 | one branch stayed in Caussade, among them the doctor Thomas; another went to Berlin as wine merchants |
 | Delpech | godparents of Pierre in 1747: Jeanne and two men called Pierre | a Delpech arrests Pastor Rochette in 1761 |
 | Saint-Geniès | Claire is Etienne's godmother in 1737 | in 1761 a surgeon on the council |
-| Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; Etienne Cabos later becomes a barber and dentist |
+| Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; a daughter is buried in the parish church in 1738; Etienne Cabos later becomes a barber and dentist |
 | Rey | family of the mother Marie; "M." or "A. Rey" signs in 1771 | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
 | Larrieu | in 1730 Marianne Larrieu signs as the wife of a Cabos ("Larieu de cabos"), in 1771 a "Cabos de Larrieu" signs at Anne's wedding | notary in Réalville; probably related to the Cabos by two marriages |
 | Bribes | Marie Cabos is the wife of the dyer Hugues in 1737 | perhaps another sister of Laurens |
@@ -49,10 +49,11 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. The hanging in effigy comes from the letters of the Thuet and Palmié families. For the death the town history of 1908 gives no reference (p. 258); it probably comes from the same letters. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
-**Conjecture** applies to seven links:
+**Conjecture** applies to eight links:
 
 - The condemned elder brother and the man who died in Cap-Français may be the same person.
 - Antoine Thuet and Thomas Thuet were probably related.
+- Antoine Thuet's wife Jeanne Fournier was probably the aunt of Jean's wife of the same name. This would explain why Antoine is called her uncle in 1760.
 - Agnes Palmié probably belonged to the wine merchant family from Caussade.
 - "Cabos de Larrieu" was probably a sister or aunt of Etienne.
 - Jeanne Cabos, wife of the lawyer Teulières, was probably a sister of Laurens. This would explain why the Teulières are called cousins of the family in 1760.

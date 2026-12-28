@@ -125,7 +125,7 @@ eintraege:
       presence de jean sirech cordonier et de thomas dubroy tonellier qui n'ont sçeu signer
       Lacroix vic<aire>
     uebersetzung: |-
-      Joseph Cabos (Gerichtsdiener), aus hiesiger Stadt, etwa 67 Jahre alt, ist am 3. Januar 1738 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Sirech (Schuhmacher) und des Thomas Dubroy (Böttcher). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+      Joseph Cabos (Gerichtsdiener), aus hiesiger Stadt, etwa 67 Jahre alt, ist am 3. Januar 1738 nach Empfang aller Sakramente verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Sirech (Schuhmacher) und des Thomas Dubroy (Küfer). Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Der älteste bisher bekannte Cabos in Caussade im 18. Jahrhundert: geboren um 1671. Dem Alter nach könnte er zur Generation von Laurens' Eltern gehören; eine Verwandtschaft nennt der Eintrag nicht."
       - "Ein sergent war ein Gerichtsdiener: Er stellte Vorladungen zu und vollstreckte Urteile. Kein Familienmitglied wird als Zeuge genannt."
@@ -133,7 +133,7 @@ eintraege:
     personen:
       - {nr: 1, name: "joseph cabos", vn: Joseph, nn: Cabos, rolle: verstorben, g: m, alter: 67, beruf: "sergent (Gerichtsdiener)", ort: "Caussade"}
       - {nr: 2, name: "jean sirech", vn: Jean, nn: Sirech, rolle: zeuge, g: m, beruf: "cordonnier (Schuhmacher)", unterschrift: nein}
-      - {nr: 3, name: "thomas dubroy", vn: Thomas, nn: Dubroy, rolle: zeuge, g: m, beruf: "tonnelier (Böttcher)", unterschrift: nein}
+      - {nr: 3, name: "thomas dubroy", vn: Thomas, nn: Dubroy, rolle: zeuge, g: m, beruf: "tonnelier (Küfer)", unterschrift: nein}
   - nr: 5
     art: taufe
     datum: 1738-01-05
@@ -385,9 +385,9 @@ eintraege:
       jean teissedou tisseran de cette par<oisse>, jean veiriou de la par<oisse> de s<ain>t maffré non signés —
       pour ne sçavoir.   Lacroix vic.
     uebersetzung: |-
-      Am 29. Januar 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Salvi Vayssière (Böttcher), Sohn des verstorbenen Antoine Vayssière und der Catherine Veyriou, aus der Pfarrei Saint-Maffre, und der Antoinette Lasserre, Tochter des Jean Lasserre (Bäcker) und der Marguerite Berbié, Eheleute in hiesiger Stadt, in Gegenwart des Jean Lasserre (Bäcker), des Joseph Lasserre, des Jean Teissedou (Weber) und des Jean Veyriou aus Saint-Maffre. Der Vikar von Saint-Maffre, Herr Soleil, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+      Am 29. Januar 1738, nach der Verkündigung des Aufgebots und ohne dass ein Hindernis oder ein Einspruch bekannt geworden wäre, ist in dieser Kirche der Ehesegen erteilt worden dem Salvi Vayssière (Küfer), Sohn des verstorbenen Antoine Vayssière und der Catherine Veyriou, aus der Pfarrei Saint-Maffre, und der Antoinette Lasserre, Tochter des Jean Lasserre (Bäcker) und der Marguerite Berbié, Eheleute in hiesiger Stadt, in Gegenwart des Jean Lasserre (Bäcker), des Joseph Lasserre, des Jean Teissedou (Weber) und des Jean Veyriou aus Saint-Maffre. Der Vikar von Saint-Maffre, Herr Soleil, hat schriftlich zugestimmt. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
-      - {nr: 1, name: "Salvi vayssiere", vn: Salvi, nn: Vayssière, rolle: braeutigam, g: m, beruf: "tonnelier (Böttcher)", ort: "Saint-Maffre"}
+      - {nr: 1, name: "Salvi vayssiere", vn: Salvi, nn: Vayssière, rolle: braeutigam, g: m, beruf: "tonnelier (Küfer)", ort: "Saint-Maffre"}
       - {nr: 2, name: "Antoine vayssieres", vn: Antoine, nn: Vayssière, rolle: vater_braeutigam, g: m, ort: "Saint-Maffre", lebt: nein}
       - {nr: 3, name: "catherine veyriou", vn: Catherine, nn: Veyriou, rolle: mutter_braeutigam, g: w, ort: "Saint-Maffre"}
       - {nr: 4, name: "toinette Lasserre", vn: Antoinette, nn: Lasserre, rolle: braut, g: w, ort: "Caussade"}
@@ -1113,7 +1113,7 @@ eintraege:
       Marie Lacombe, Tochter des Antoine Lacombe (Notar) und der Demoiselle Marthe Lafon, Eheleute in hiesiger Stadt, ist am 8. März 1738 geboren und am 10. März getauft worden. Pate: der Sieur Jean Lacombe (Apotheker). Patin: die Demoiselle Marie Lacombe, vertreten durch die Demoiselle Anne Pradal, verheiratete Lacombe. Der Text kündigt Unterschriften an; auf der Seite steht nur die des Vikars. Sie haben mit mir unterschrieben. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Marie Lacombe", vn: Marie, nn: Lacombe, rolle: kind, g: w, ort: "Caussade"}
-      - {nr: 2, name: "maitre Antoine Lacombe notaire", vn: Antoine, nn: Lacombe, rolle: vater, g: m, beruf: "notaire (Notar)", ort: "Caussade"}
+      - {nr: 2, name: "maitre Antoine Lacombe notaire", vn: Antoine, nn: Lacombe, rolle: vater, g: m, beruf: "notaire (Notar)", stand: Maître, ort: "Caussade"}
       - {nr: 3, name: "Marthe Lafon", vn: Marthe, nn: Lafon, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
       - {nr: 4, name: "jean Lacombe", vn: Jean, nn: Lacombe, rolle: pate, g: m, beruf: "apothicaire (Apotheker)", stand: Sieur, unterschrift: ja}
       - {nr: 5, name: "Marie Lacombe", vn: Marie, nn: Lacombe, rolle: patin, g: w, stand: Demoiselle}
@@ -1328,7 +1328,7 @@ eintraege:
       Marie Lacombe, Tochter des Antoine Lacombe (Notar) und der Demoiselle Marthe Lafon, Eheleute in hiesiger Stadt, geboren am 8. März 1738, 24 Tage alt, ist am 1. April 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Antoine Miramon und des Jean Delteil. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Mari Lacombe", vn: Marie, nn: Lacombe, rolle: verstorben, g: w, alter: 0.066, ort: "Caussade"}
-      - {nr: 2, name: "maitre Antoine LaCombe notaire", vn: Antoine, nn: Lacombe, rolle: vater, g: m, beruf: "notaire (Notar)", ort: "Caussade"}
+      - {nr: 2, name: "maitre Antoine LaCombe notaire", vn: Antoine, nn: Lacombe, rolle: vater, g: m, beruf: "notaire (Notar)", stand: Maître, ort: "Caussade"}
       - {nr: 3, name: "Marthe Lafon", vn: Marthe, nn: Lafon, rolle: mutter, g: w, stand: Demoiselle, ort: "Caussade"}
       - {nr: 4, name: "d'Antoine miramon", vn: Antoine, nn: Miramon, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
@@ -3064,10 +3064,10 @@ eintraege:
       par<oisse> en presence de jean delteil et de jean pierre bosq non signés pour ne sçavoir.
       Lacroix vic.
     uebersetzung: |-
-      Guillaume Bedenes, Sohn des Jean Bedenes (Böttcher) und der Elisabeth Massip, Eheleute in hiesiger Stadt, vier Jahre und acht Monate alt, ist am 29. Juli 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+      Guillaume Bedenes, Sohn des Jean Bedenes (Küfer) und der Elisabeth Massip, Eheleute in hiesiger Stadt, vier Jahre und acht Monate alt, ist am 29. Juli 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "Guillaume bedenes", vn: Guillaume, nn: Bedenes, rolle: verstorben, g: m, alter: 4.667, ort: "Caussade"}
-      - {nr: 2, name: "jean bedenes", vn: Jean, nn: Bedenes, rolle: vater, g: m, beruf: "tonnelier (Böttcher)", ort: "Caussade"}
+      - {nr: 2, name: "jean bedenes", vn: Jean, nn: Bedenes, rolle: vater, g: m, beruf: "tonnelier (Küfer)", ort: "Caussade"}
       - {nr: 3, name: "d'Elizabeth massip", vn: Elisabeth, nn: Massip, rolle: mutter, g: w, ort: "Caussade"}
       - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}

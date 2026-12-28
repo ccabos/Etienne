@@ -53,6 +53,19 @@ ALTER_NACH_ROLLE = {
 }
 ALTER_SONST = (14, 90)
 
+# Berufsstatistik: ein Ort, dessen Register in diesen Jahren ohne Lücke gelesen ist.
+BERUFE_AUS = ("Caussade", 1737, 1740)
+BERUFSGRUPPEN = ("Adel", "Anrede „Sieur“ oder „Maître“", "Händler ohne diese Anrede", "Handwerker, Müller, Wirte, Fuhrleute",
+                 "Bauern und Pächter", "Tagelöhner", "ohne Angabe")
+GEWERBE = {          # Teil des französischen Berufs -> Zweig des Handwerks
+    "Stoffe und Kleidung": "tisserand|toilier|sarger|peigneur|tailleur|chapelier|teinturier",
+    "Holz und Bau": "charpentier|menuisier|maçon|tonnelier|charron|faiseur de sabots",
+    "Schuhe und Leder": "cordonnier|tanneur",
+    "Lebensmittel und Gasthäuser": "meunier|boulanger|hôte|masselier|presseur d'huile",
+    "Metall": "forgeron|maréchal|serrurier|chaudronnier",
+    "Übrige": "",
+}
+
 
 # ---------------------------------------------------------------- Namensvergleich
 
@@ -842,6 +855,70 @@ def kandidaten_bericht(db):
     schreibe(db.basis / "personen/kandidaten.md", "\n".join(t))
 
 
+def berufsgruppe(nennungen):
+    """Ordnet alle Nennungen eines Mannes einer der BERUFSGRUPPEN zu."""
+    stand = {e.roh.get("stand") or "" for e in nennungen}
+    beruf = " ".join(e.beruf or "" for e in nennungen)
+    adel, herr, handel, handwerk, bauer, tagelohn, offen = BERUFSGRUPPEN
+    if any(s.startswith("noble") for s in stand):
+        return adel
+    if stand & {"Sieur", "Maître"}:
+        return herr
+    if re.search("marchand|trafiquant", beruf):
+        return handel
+    if re.search("brassier|travailleur", beruf):
+        return tagelohn
+    if "laboureur" in beruf or not beruf.strip() and any("Pächter" in e.roh.get("bemerkung", "") for e in nennungen):
+        return bauer
+    return handwerk if beruf.strip() else offen
+
+
+def maenner_mit_beruf(db):
+    """Alle Väter und Bräutigame aus BERUFE_AUS, jeder nur einmal: [(Gruppe, [Nennungen])]."""
+    ort, von, bis = BERUFE_AUS
+    leute = defaultdict(list)
+    for e in db.erw.values():
+        if e.seite["ort"] == ort and von <= e.jahr <= bis and e.rolle in ("vater", "braeutigam"):
+            leute[db.person_von.get(e.id, e.id)].append(e)
+    return [(berufsgruppe(es), es) for es in leute.values()]
+
+
+def berufsbericht(db):
+    ort, *_ = BERUFE_AUS
+    pfad_von = {s["seite"]["id"]: rel(s["pfad"], db.basis / "personen") for s in db.seiten}
+    alle = maenner_mit_beruf(db)
+    tage = [e.datum for _, es in alle for e in es]
+    zahl = Counter(g for g, _ in alle)
+    berufe, zweige = Counter(), defaultdict(Counter)
+    for gruppe, es in alle:
+        # Meister und Gesellen zählen bei ihrem Beruf mit
+        deutsch = {re.sub(r"^Meister-|(?<!Schul)meister$|geselle$", "", b.split("(", 1)[-1].rstrip("?)")) for b in (e.beruf for e in es) if b}
+        beruf = min(deutsch, key=len) if deutsch else "ohne Angabe"
+        berufe[beruf] += 1
+        if gruppe == BERUFSGRUPPEN[3]:
+            zweige[next(z for z, muster in GEWERBE.items() if re.search(muster, " ".join(e.beruf or "" for e in es)))][beruf] += 1
+    anteil = lambda n: "unter 1 %" if 0 < n / len(alle) < .01 else f"{100 * n / len(alle):.0f} %"
+    t = [f"# Berufe in {ort}\n",
+         f"Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbnissen vom {d(min(tage))} bis zum {d(max(tage))}. "
+         "Wer mehrfach vorkommt, zählt einmal, soweit er in `personen.yaml` zusammengeführt ist. "
+         "Einige Bräutigame und Bauern wohnten in den Weilern oder in Nachbarorten.\n",
+         f"## Gruppen ({len(alle)} Männer)\n",
+         tabelle(["Gruppe", "Männer", "Anteil"], [[g, zahl[g], anteil(zahl[g])] for g in BERUFSGRUPPEN]),
+         f"## Handwerk nach Zweigen ({sum(map(Counter.total, zweige.values()))} Männer)\n",
+         tabelle(["Zweig", "Männer", "Berufe"],
+                 [[z, zweige[z].total(), ", ".join(f"{b} {n}" for b, n in zweige[z].most_common())] for z in GEWERBE if zweige[z]]),
+         "## Einzelne Berufe\n",
+         tabelle(["Beruf", "Männer"], [[b, n] for b, n in sorted(berufe.items(), key=lambda x: (-x[1], x[0]))]),
+         "## Wer gezählt wurde\n"]
+    for g in BERUFSGRUPPEN:
+        t.append(f"### {g}\n")
+        t.append(tabelle(["Name", "Beruf", "Ort", "Erwähnungen"], sorted(
+            [personentitel(db, es[0].id), ", ".join(sorted({e.beruf for e in es if e.beruf})), es[0].ort or "",
+             ", ".join(f"[{e.eintrag_id}]({pfad_von[e.seite['id']]}/lesefassung.md)" for e in sorted(es, key=lambda e: e.datum))]
+            for h, es in alle if h == g)))
+    schreibe(db.basis / "personen/berufe.md", "\n".join(t))
+
+
 def kurz(e):
     return f"{e.roh['name']}, {ROLLEN[e.rolle]} {e.jahr} ({e.id})"
 
@@ -1023,8 +1100,9 @@ def main(argv=None):
         register(db)
         kandidaten_bericht(db)
         familiennamen(db)
+        berufsbericht(db)
         exporte(db, *netzwerk(db))
-        print("Lesefassungen, INDEX.md, SCANS.md, Register, Kandidaten, Familiennamen, Netzwerk und CSV neu erzeugt.")
+        print("Lesefassungen, INDEX.md, SCANS.md, Register, Kandidaten, Familiennamen, Berufe, Netzwerk und CSV neu erzeugt.")
     return 0
 
 

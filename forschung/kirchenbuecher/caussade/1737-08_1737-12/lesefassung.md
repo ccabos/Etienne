@@ -283,9 +283,9 @@ ffonsagrive   françois fabre   Feyt Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-7.1 | françois fonsagrive | Bräutigam | marchand (Kaufmann); Sieur; Caussade; unterschreibt |  |
+| C1737b-7.1 | françois fonsagrive | Bräutigam | marchand (Kaufmann); Sieur; Caussade; unterschreibt | François Fonsagrive, Kaufmann |
 | C1737b-7.2 | antoine fonsagrive | Vater des Bräutigams | marchand (Kaufmann); Caussade; Der Beruf ist aus dem Stand des Sohnes erschlossen |  |
-| C1737b-7.3 | catherine fourniols | Braut | Caussade |  |
+| C1737b-7.3 | catherine fourniols | Braut | Caussade | Catherine Fourniols, verh. Fonsagrive |
 | C1737b-7.4 | jean fourniols | Vater der Braut | Caussade |  |
 | C1737b-7.5 | jean Molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
 | C1737b-7.6 | guillaume molinier | Zeuge/Zeugin | Monsieur; unterschreibt |  |
@@ -597,7 +597,7 @@ Lacroix vic‹aire›   jean Cavalié   Combarieu
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-18.1 | jean pierre Combarieu | Kind | Caussade |  |
+| C1737b-18.1 | jean pierre Combarieu | Kind | Caussade | Jean-Pierre Combarieu (Kind) |
 | C1737b-18.2 | jean combarieu | Vater | marchand tanneur (Gerber und Händler); Caussade | Jean Combarieu, Kaufmann |
 | C1737b-18.3 | Anne cavalié | Mutter | Caussade | Anne Cavalié, verh. Combarieu |
 | C1737b-18.4 | jean Lavernhe | Pate | serrurier (Schlosser); Caylus |  |
@@ -811,9 +811,9 @@ Feyt Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-26.1 | jean antoine Besse | Kind | Caussade |  |
-| C1737b-26.2 | jean Besse | Vater | hôte (Gastwirt); Caussade |  |
-| C1737b-26.3 | marie Roziere | Mutter | Caussade |  |
+| C1737b-26.1 | jean antoine Besse | Kind | Caussade | Jean-Antoine Besse (Kind) |
+| C1737b-26.2 | jean Besse | Vater | hôte (Gastwirt); Caussade | Jean Besse, Gastwirt |
+| C1737b-26.3 | marie Roziere | Mutter | Caussade | Marie Rozière, verh. Besse |
 | C1737b-26.4 | antoine Roziere | Pate | Sieur; Montricoux; unterschreibt |  |
 | C1737b-26.5 | anne Gerlié | Patin | kann nicht unterschreiben |  |
 
@@ -975,8 +975,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-32.1 | Elizabeth sol | Kind | Bouys (Caussade) |  |
-| C1737b-32.2 | jean sol | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) |  |
-| C1737b-32.3 | marguerite souillé | Mutter | Bouys (Caussade) |  |
+| C1737b-32.2 | jean sol | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) | Jean Sol, Bauer mit eigenem Gespann |
+| C1737b-32.3 | marguerite souillé | Mutter | Bouys (Caussade) | Marguerite Souillé, verh. Sol |
 | C1737b-32.4 | jean fournié | Pate | tisserand (Weber); Caussade; kann nicht unterschreiben |  |
 | C1737b-32.5 | Elizabeth souillé | Patin | Cayrac; kann nicht unterschreiben |  |
 
@@ -1084,8 +1084,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-36.1 | Anne delrieu | Kind | Caussade |  |
-| C1737b-36.2 | jean delrieu | Vater | tisserand (Weber); Caussade |  |
-| C1737b-36.3 | marie prevot | Mutter | Caussade |  |
+| C1737b-36.2 | jean delrieu | Vater | tisserand (Weber); Caussade | Jean Delrieu, Weber |
+| C1737b-36.3 | marie prevot | Mutter | Caussade | Marie Prevot, verh. Delrieu |
 | C1737b-36.4 | mafré prevot | Pate | peigneur de laine (Wollkämmer); kann nicht unterschreiben |  |
 | C1737b-36.5 | Anne delrieu | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -1381,7 +1381,7 @@ Lacroix vic‹aire›
 | C1737b-46.2 | [And]rieu | Vater | brassier (Tagelöhner); Caussade; Lesung unsicher |  |
 | C1737b-46.3 | Elizabeth Laguarde | Mutter | Caussade |  |
 | C1737b-46.4 | jean andrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
-| C1737b-46.5 | françois andrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1737b-46.5 | françois andrieu | Zeuge/Zeugin | kann nicht unterschreiben | François Andrieu, Tagelöhner |
 
 
 ## C1737b-47 · Begräbnis · Laurens Poulard (Kind)
@@ -1461,9 +1461,9 @@ Lacroix vic‹aire›   Marguerite de belcastel
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-49.1 | jean thomas pomiés | Kind | Caussade |  |
-| C1737b-49.2 | bernard pomiés | Vater | Sieur; Caussade |  |
-| C1737b-49.3 | marie Solm[…] | Mutter | Demoiselle; Caussade; Lesung unsicher |  |
+| C1737b-49.1 | jean thomas pomiés | Kind | Caussade | Jean-Thomas Pomiés (Kind) |
+| C1737b-49.2 | bernard pomiés | Vater | Sieur; Caussade | Bernard Pomiés, Kaufmann |
+| C1737b-49.3 | marie Solm[…] | Mutter | Demoiselle; Caussade; Lesung unsicher | Marie Solm, verh. Pomiés |
 | C1737b-49.4 | jean Etiene souillagou | Pate | Sieur; unterschreibt | Jean-Etienne Souliagou |
 | C1737b-49.5 | Marguerite de Belcastel | Patin | Demoiselle; unterschreibt |  |
 
@@ -1583,9 +1583,9 @@ Lacroix vic‹aire›   naville
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737b-53.1 | catherine Roujol | Kind | Caussade |  |
-| C1737b-53.2 | jean Roujol | Vater | hôte (Gastwirt); Caussade |  |
-| C1737b-53.3 | Marthe cros | Mutter | Caussade |  |
+| C1737b-53.1 | catherine Roujol | Kind | Caussade | Catherine Roujol (Kind) |
+| C1737b-53.2 | jean Roujol | Vater | hôte (Gastwirt); Caussade | Jean Roujol, Gastwirt |
+| C1737b-53.3 | Marthe cros | Mutter | Caussade | Marthe Cros, verh. Roujol |
 | C1737b-53.4 | jean neuville | Pate | faiseur de sabots (Holzschuhmacher); unterschreibt |  |
 | C1737b-53.5 | catherine cassan | Patin | kann nicht unterschreiben |  |
 
@@ -1642,8 +1642,8 @@ Lacroix vic‹aire›   aurel   sol
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-55.1 | jeanne sol | Kind | Caussade |  |
-| C1737b-55.2 | jean sol | Vater | hôte (Gastwirt); Caussade |  |
-| C1737b-55.3 | Marguerite pagés | Mutter | Caussade |  |
+| C1737b-55.2 | jean sol | Vater | hôte (Gastwirt); Caussade | Jean Sol, Gastwirt |
+| C1737b-55.3 | Marguerite pagés | Mutter | Caussade | Marguerite Pagès, verh. Sol |
 | C1737b-55.4 | jean aurel | Pate | tailleur (Schneider); unterschreibt |  |
 | C1737b-55.5 | jeanne massip | Patin | kann nicht unterschreiben |  |
 
@@ -1846,9 +1846,9 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-62.1 | [Name verloren] | verstorben | Caussade; 38 Jahre alt |  |
-| C1737b-62.2 | jean granes | Ehemann | cordonnier (Schuhmacher); Caussade |  |
+| C1737b-62.2 | jean granes | Ehemann | cordonnier (Schuhmacher); Caussade | Jean Granes, Schuhmacher |
 | C1737b-62.3 | jean granes | Zeuge/Zeugin | kann nicht unterschreiben |  |
-| C1737b-62.4 | pierre granes | Zeuge/Zeugin | tanneur (Gerber); kann nicht unterschreiben |  |
+| C1737b-62.4 | pierre granes | Zeuge/Zeugin | tanneur (Gerber); kann nicht unterschreiben | Pierre Granes, Gerber |
 
 
 ## C1737b-63 · Begräbnis · Kind Gerlié (ohne Vornamen)

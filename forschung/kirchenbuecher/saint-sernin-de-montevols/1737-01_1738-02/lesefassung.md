@@ -527,7 +527,7 @@ Teulieres     jean teulieres
 | MS1737-14.2 | antoine teullieres tuillier | Vater | tuilier (Ziegler); Saint-Sernin |  |
 | MS1737-14.3 | marie de condi | Mutter | Saint-Sernin; aus Cayrac |  |
 | MS1737-14.4 | jean verbier | Pate | Saint-Sernin; kann nicht unterschreiben |  |
-| MS1737-14.5 | Marie tuillieres | Patin | Saint-Sernin; kann nicht unterschreiben |  |
+| MS1737-14.5 | Marie tuillieres | Patin | Saint-Sernin; kann nicht unterschreiben | Marie Teulières, verh. Sol |
 | MS1737-14.6 | Monsieur jean teullieres avocat | Zeuge/Zeugin | avocat (Advokat); Monsieur; unterschreibt „Teulieres“ mit Schnörkel; unterschreibt | Jean Teulières, Advokat |
 | MS1737-14.7 | jean teuillieres tuillier | Zeuge/Zeugin | tuilier (Ziegler); Saint-Sernin; zuerst als Großvater bezeichnet, dann gestrichen; unterschreibt „jean teulieres“; unterschreibt |  |
 

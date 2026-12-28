@@ -2365,9 +2365,9 @@ eintraege:
     uebersetzung: |-
       François Cassan, Sohn des François Cassan (Bauer mit eigenem Gespann) und der verstorbenen Françoise Roques, wohnhaft im Dorf Bénech in dieser Pfarrei, elfeinhalb Jahre alt, ist am 20. Juni 1738 nach Beichte und Letzter Ölung verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Queilles und des Antoine Vitrac. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
-      - {nr: 1, name: "françois cassan", vn: François, nn: Cassan, rolle: verstorben, g: m, alter: 11.5, ort: "Bénech (Caussade)"}
-      - {nr: 2, name: "françois cassan", vn: François, nn: Cassan, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Bénech (Caussade)"}
-      - {nr: 3, name: "françoise roques", vn: Françoise, nn: Roques, rolle: mutter, g: w, ort: "Bénech (Caussade)", lebt: nein}
+      - {nr: 1, name: "françois cassan", vn: François, nn: Cassan, rolle: verstorben, g: m, alter: 11.5, ort: "Benech (Caussade)"}
+      - {nr: 2, name: "françois cassan", vn: François, nn: Cassan, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Benech (Caussade)"}
+      - {nr: 3, name: "françoise roques", vn: Françoise, nn: Roques, rolle: mutter, g: w, ort: "Benech (Caussade)", lebt: nein}
       - {nr: 4, name: "jean queilles", vn: Jean, nn: Queilles, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "Antoine vitrat", vn: Antoine, nn: Vitrac, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 105
@@ -3378,9 +3378,9 @@ eintraege:
     uebersetzung: |-
       Jeanne Vidalet, Tochter des Jean Vidalet (Bauer mit eigenem Gespann) und der Elisabeth Salus, Eheleute im Dorf Bénech in dieser Pfarrei, knapp zwölf Jahre alt, ist am 28. August 1738 verstorben und am folgenden Tag auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des Jean Delteil und des Jean-Pierre Bosq. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
-      - {nr: 1, name: "Jeanne vidalet", vn: Jeanne, nn: Vidalet, rolle: verstorben, g: w, alter: 12, ort: "Bénech (Caussade)"}
-      - {nr: 2, name: "jean vidalet", vn: Jean, nn: Vidalet, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Bénech (Caussade)"}
-      - {nr: 3, name: "d'Elizabeth salus", vn: Elisabeth, nn: Salus, rolle: mutter, g: w, ort: "Bénech (Caussade)", lesung: unsicher, varianten: ["Salles"]}
+      - {nr: 1, name: "Jeanne vidalet", vn: Jeanne, nn: Vidalet, rolle: verstorben, g: w, alter: 12, ort: "Benech (Caussade)"}
+      - {nr: 2, name: "jean vidalet", vn: Jean, nn: Vidalet, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Benech (Caussade)"}
+      - {nr: 3, name: "d'Elizabeth salus", vn: Elisabeth, nn: Salus, rolle: mutter, g: w, ort: "Benech (Caussade)", lesung: unsicher, varianten: ["Salles"]}
       - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 151
@@ -3464,9 +3464,9 @@ eintraege:
     anmerkungen:
       - "Eine Woche nach seiner Schwester Jeanne."
     personen:
-      - {nr: 1, name: "Jean vidalet", vn: Jean, nn: Vidalet, rolle: verstorben, g: m, alter: 1.25, ort: "Bénech (Caussade)"}
-      - {nr: 2, name: "Jean vidalet", vn: Jean, nn: Vidalet, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Bénech (Caussade)"}
-      - {nr: 3, name: "Elizabeth satus", vn: Elisabeth, nn: Salus, rolle: mutter, g: w, ort: "Bénech (Caussade)", lesung: unsicher, varianten: ["Salles"]}
+      - {nr: 1, name: "Jean vidalet", vn: Jean, nn: Vidalet, rolle: verstorben, g: m, alter: 1.25, ort: "Benech (Caussade)"}
+      - {nr: 2, name: "Jean vidalet", vn: Jean, nn: Vidalet, rolle: vater, g: m, beruf: "laboureur (Bauer mit eigenem Gespann)", ort: "Benech (Caussade)"}
+      - {nr: 3, name: "Elizabeth satus", vn: Elisabeth, nn: Salus, rolle: mutter, g: w, ort: "Benech (Caussade)", lesung: unsicher, varianten: ["Salles"]}
       - {nr: 4, name: "jean delteil", vn: Jean, nn: Delteil, rolle: zeuge, g: m, unterschrift: nein}
       - {nr: 5, name: "jean pierre bosq", vn: Jean-Pierre, nn: Bosq, rolle: zeuge, g: m, unterschrift: nein}
   - nr: 155

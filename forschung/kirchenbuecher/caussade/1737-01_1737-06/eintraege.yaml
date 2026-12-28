@@ -1018,15 +1018,15 @@ eintraege:
     rand: "Bat."
     titel: "Pierre Dubroy"
     original: |-
-      pierre dubroy fils a jacques dubroy touiller [?] et a catherine delbreuil mariés
+      pierre dubroy fils a jacques dubroy touniller et a catherine delbreuil mariés
       de la p<rese>nte ville est né le quinsieme mars mille sept cens trente sept et a été batisé le lendemain
       parrain pierre delbreuil, marrine jeanne maurice [?] non signés pour ne sçavoir.
       Lacroix vic<aire>
     uebersetzung: |-
-      Pierre Dubroy, Sohn des Jacques, Leinenweber oder -händler?, und der Catherine Delbreil, Eheleute aus hiesiger Stadt, ist am 15. März 1737 geboren und am 16. März getauft worden. Pate: Pierre Delbreil. Patin: Jeanne Maurice. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+      Pierre Dubroy, Sohn des Jacques, Küfer, und der Catherine Delbreil, Eheleute aus hiesiger Stadt, ist am 15. März 1737 geboren und am 16. März getauft worden. Pate: Pierre Delbreil. Patin: Jeanne Maurice. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "pierre dubroy", vn: Pierre, nn: Dubroy, rolle: kind, g: m, ort: "Caussade"}
-      - {nr: 2, name: "jacques dubroy touiller [?]", vn: Jacques, nn: Dubroy, rolle: vater, g: m, beruf: "toilier? (Leinenweber oder -händler?)", ort: "Caussade"}
+      - {nr: 2, name: "jacques dubroy touniller", vn: Jacques, nn: Dubroy, rolle: vater, g: m, beruf: "tonnelier (Küfer)", ort: "Caussade"}
       - {nr: 3, name: "catherine delbreuil", vn: Catherine, nn: Delbreil, rolle: mutter, g: w, ort: "Caussade", varianten: ["Delbreuil"]}
       - {nr: 4, name: "pierre delbreuil", vn: Pierre, nn: Delbreil, rolle: pate, g: m, unterschrift: nein, varianten: ["Delbreuil"]}
       - {nr: 5, name: "jeanne maurice [?]", vn: Jeanne, nn: Maurice, rolle: patin, g: w, unterschrift: nein, lesung: unsicher}

@@ -98,9 +98,9 @@ Lacroix vic‹aire›   grieumard
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-1.1 | Marie grieumard | Kind | Caussade |  |
-| C1737a-1.2 | Jean grieumard menuisier | Vater | menuisier (Tischler); Caussade |  |
-| C1737a-1.3 | toinete bernad[ou?] | Mutter | Caussade; Lesung unsicher (auch: Bernad) |  |
+| C1737a-1.1 | Marie grieumard | Kind | Caussade | Marie Grieumard (Kind) |
+| C1737a-1.2 | Jean grieumard menuisier | Vater | menuisier (Tischler); Caussade | Jean Grieumard, Tischler |
+| C1737a-1.3 | toinete bernad[ou?] | Mutter | Caussade; Lesung unsicher (auch: Bernad) | Antoinette Bernadou, verh. Grieumard |
 | C1737a-1.4 | Jean grieumard menuisier | Pate | menuisier (Tischler); ob der Vater selbst oder ein Namensvetter, bleibt offen; unterschreibt |  |
 | C1737a-1.5 | marie audouy | Patin | abwesend, vertreten durch Marie Alard |  |
 | C1737a-1.6 | marie alard | Vertreterin der Patin | kann nicht unterschreiben |  |
@@ -298,8 +298,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-8.1 | jean bedé munier | Bräutigam | meunier (Müller); Caussade |  |
-| C1737a-8.2 | françoise cas | Braut | Caussade |  |
+| C1737a-8.1 | jean bedé munier | Bräutigam | meunier (Müller); Caussade | Jean Bedé, Müller |
+| C1737a-8.2 | françoise cas | Braut | Caussade | Françoise Cas, verh. Bedé |
 | C1737a-8.3 | pierre cas tisseran | Zeuge/Zeugin | tisserand (Weber); kann nicht unterschreiben |  |
 | C1737a-8.4 | raymond Relié | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737a-8.5 | jean Laserre boulanger | Zeuge/Zeugin | boulanger (Bäcker); kann nicht unterschreiben |  |
@@ -475,7 +475,7 @@ Lacroix vic‹aire›   J. molinié   Saleles pere
 |---|---|---|---|---|
 | C1737a-14.1 | jeanne Saleles | Kind | Caussade |  |
 | C1737a-14.2 | sieur jean saleles marchand taneur | Vater | marchand tanneur (Gerber und Händler); Sieur; Caussade; unterschreibt | Jean Salèles, Gerber und Händler |
-| C1737a-14.3 | demoiselle Renée Molinié | Mutter | Demoiselle; Caussade |  |
+| C1737a-14.3 | demoiselle Renée Molinié | Mutter | Demoiselle; Caussade | Renée Molinié, verh. Salèles |
 | C1737a-14.4 | sieur jean molinié bourgeois et Marchand | Pate | bourgeois et marchand (Bürger und Kaufmann); Sieur; unterschreibt | Jean Molinié, Kaufmann |
 | C1737a-14.5 | demoiselle jeanne de descousis | Patin | Demoiselle; kann nicht unterschreiben |  |
 
@@ -529,9 +529,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-16.1 | Anne Lacoste | Kind | La Rengade (Caussade) |  |
-| C1737a-16.2 | jean Lacoste laboureur | Vater | laboureur (Bauer mit eigenem Gespann); La Rengade (Caussade) |  |
-| C1737a-16.3 | jeanne savi murguet | Mutter | La Rengade (Caussade); dit Murguet |  |
+| C1737a-16.1 | Anne Lacoste | Kind | La Rengade (Caussade) | Anne Lacoste (Kind) |
+| C1737a-16.2 | jean Lacoste laboureur | Vater | laboureur (Bauer mit eigenem Gespann); La Rengade (Caussade) | Jean Lacoste, Bauer mit eigenem Gespann |
+| C1737a-16.3 | jeanne savi murguet | Mutter | La Rengade (Caussade); dit Murguet | Jeanne Savi, verh. Lacoste |
 | C1737a-16.4 | pierre quans [ruans?] | Pate | La Rengade (Caussade); kann nicht unterschreiben; Lesung unsicher (auch: Ruans) |  |
 | C1737a-16.5 | Anne savi murguet | Patin | Saint-Vincent; dit Murguet; kann nicht unterschreiben |  |
 
@@ -730,9 +730,9 @@ Lacroix vic‹aire›   Lacombe
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-23.1 | Marie Cassier | Kind | Caussade |  |
-| C1737a-23.2 | jacques cassier | Vater | Caussade |  |
-| C1737a-23.3 | Marie daris | Mutter | Caussade; Lesung unsicher (auch: Claris) |  |
+| C1737a-23.1 | Marie Cassier | Kind | Caussade | Marie Cassier (Kind) |
+| C1737a-23.2 | jacques cassier | Vater | Caussade | Jacques Cassier |
+| C1737a-23.3 | Marie daris | Mutter | Caussade; Lesung unsicher (auch: Claris) | Marie Daris, verh. Cassier |
 | C1737a-23.4 | sieur geraud Lacombe | Pate | Sieur; unterschreibt | Géraud Lacombe |
 | C1737a-23.5 | demoiselle Marie Liausu | Patin | Demoiselle; kann nicht unterschreiben |  |
 
@@ -766,7 +766,7 @@ en presence de jean bosq et de [...] Lac‹roix›
 |---|---|---|---|---|
 | C1737a-24.1 | [namenlose Tochter] | verstorben | Caussade; lebte höchstens einen Tag; 1 Tage alt |  |
 | C1737a-24.2 | sieur jean dumas bourgeois et marchand | Vater | bourgeois et marchand (Bürger und Kaufmann); Sieur; Caussade | Jean Dumas, Kaufmann |
-| C1737a-24.3 | Demoiselle renée pomiés | Mutter | Demoiselle; Caussade |  |
+| C1737a-24.3 | Demoiselle renée pomiés | Mutter | Demoiselle; Caussade | Renée Pomiés, verh. Dumas |
 | C1737a-24.4 | jean bosq | Zeuge/Zeugin |  |  |
 
 
@@ -1030,9 +1030,9 @@ Lacroix vic‹aire›   F. Delpech
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-33.1 | françois Molinié | Kind | Caussade |  |
-| C1737a-33.2 | pierre molinié hote | Vater | hôte (Gastwirt); Caussade |  |
-| C1737a-33.3 | jeanne fraysse | Mutter | Caussade |  |
+| C1737a-33.1 | françois Molinié | Kind | Caussade | François Molinié (Kind) |
+| C1737a-33.2 | pierre molinié hote | Vater | hôte (Gastwirt); Caussade | Pierre Molinié, Gastwirt |
+| C1737a-33.3 | jeanne fraysse | Mutter | Caussade | Jeanne Fraysse, verh. Molinié |
 | C1737a-33.4 | françois delpech sarger | Pate | sarger (Sergeweber); unterschreibt |  |
 | C1737a-33.5 | marguerite Lafon | Patin | abwesend, vertreten durch Marianne Delpech |  |
 | C1737a-33.6 | marianne delpech | Vertreterin der Patin | kann nicht unterschreiben |  |
@@ -1338,7 +1338,7 @@ Lacroix vic‹aire›
 **Original**
 
 ```text
-pierre dubroy fils a jacques dubroy touiller [?] et a catherine delbreuil mariés
+pierre dubroy fils a jacques dubroy touniller et a catherine delbreuil mariés
 de la p‹rese›nte ville est né le quinsieme mars mille sept cens trente sept et a été batisé le lendemain
 parrain pierre delbreuil, marrine jeanne maurice [?] non signés pour ne sçavoir.
 Lacroix vic‹aire›
@@ -1346,13 +1346,13 @@ Lacroix vic‹aire›
 
 **Übersetzung**
 
-> Pierre Dubroy, Sohn des Jacques, Leinenweber oder -händler?, und der Catherine Delbreil, Eheleute aus hiesiger Stadt, ist am 15. März 1737 geboren und am 16. März getauft worden. Pate: Pierre Delbreil. Patin: Jeanne Maurice. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Pierre Dubroy, Sohn des Jacques, Küfer, und der Catherine Delbreil, Eheleute aus hiesiger Stadt, ist am 15. März 1737 geboren und am 16. März getauft worden. Pate: Pierre Delbreil. Patin: Jeanne Maurice. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-43.1 | pierre dubroy | Kind | Caussade |  |
-| C1737a-43.2 | jacques dubroy touiller [?] | Vater | toilier? (Leinenweber oder -händler?); Caussade |  |
-| C1737a-43.3 | catherine delbreuil | Mutter | Caussade |  |
+| C1737a-43.2 | jacques dubroy touniller | Vater | tonnelier (Küfer); Caussade | Jacques Dubroy, Küfer |
+| C1737a-43.3 | catherine delbreuil | Mutter | Caussade | Catherine Delbreil, verh. Dubroy |
 | C1737a-43.4 | pierre delbreuil | Pate | kann nicht unterschreiben |  |
 | C1737a-43.5 | jeanne maurice [?] | Patin | kann nicht unterschreiben; Lesung unsicher |  |
 
@@ -1581,8 +1581,8 @@ Lacroix vic‹aire›   jean Riual
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-51.1 | jean Longairou | Kind | Caussade |  |
-| C1737a-51.2 | pierre Longairou laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Caussade |  |
-| C1737a-51.3 | jacquete catusse | Mutter | Caussade |  |
+| C1737a-51.2 | pierre Longairou laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Caussade | Pierre Longairou, Bauer mit eigenem Gespann |
+| C1737a-51.3 | jacquete catusse | Mutter | Caussade | Jacquette Catusse, verh. Longairou |
 | C1737a-51.4 | jean rival chaudronier | Pate | chaudronnier (Kesselschmied); unterschreibt | Jean Rival, Kesselschmied |
 | C1737a-51.5 | jeanne boyé | Patin | kann nicht unterschreiben |  |
 
@@ -1899,9 +1899,9 @@ Lacroix vic‹aire›   g massip   J. Grieumard
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-62.1 | catherine grieumard | Kind | Caussade |  |
-| C1737a-62.2 | jean grieumard boulanger | Vater | boulanger (Bäcker); Caussade; unterschreibt |  |
-| C1737a-62.3 | marie massip | Mutter | Caussade |  |
+| C1737a-62.1 | catherine grieumard | Kind | Caussade | Catherine Grieumard (Kind) |
+| C1737a-62.2 | jean grieumard boulanger | Vater | boulanger (Bäcker); Caussade; unterschreibt | Jean Grieumard, Bäcker |
+| C1737a-62.3 | marie massip | Mutter | Caussade | Marie Massip, verh. Grieumard |
 | C1737a-62.4 | pierre massip hôte | Pate | hôte (Gastwirt); abwesend, vertreten durch Guillaume Massip |  |
 | C1737a-62.5 | guillaume massip | Vertreter des Paten | unterschreibt | Guillaume Massip, Sergeweber |
 | C1737a-62.6 | catherine bosque | Patin | kann nicht unterschreiben |  |
@@ -2145,7 +2145,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737a-71.1 | françoise gouses | Kind | Caussade |  |
 | C1737a-71.2 | Antoine gouses tisseran | Vater | tisserand (Weber); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) | Antoine Gouzes, Weber |
-| C1737a-71.3 | guillaumete roujol | Mutter | Caussade | Guillaumette Roujol, Partnerin von Antoine Gouzes |
+| C1737a-71.3 | guillaumete roujol | Mutter | Caussade | Guillaumette Roujol, verh. Gouzes |
 | C1737a-71.4 | jean cros cordonier | Pate | cordonnier (Schuhmacher); unterschreibt |  |
 | C1737a-71.5 | françoise bec | Patin | kann nicht unterschreiben |  |
 
@@ -2180,8 +2180,8 @@ Feyt curé   J. Saléles   G. molinié
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-72.1 | pierre pagés presseur d'huile | Bräutigam | presseur d'huile (Ölpresser); Caussade; unterschreibt |  |
-| C1737a-72.2 | françoise bec | Braut | Caussade; kann nicht unterschreiben |  |
+| C1737a-72.1 | pierre pagés presseur d'huile | Bräutigam | presseur d'huile (Ölpresser); Caussade; unterschreibt | Pierre Pagès, Ölpresser |
+| C1737a-72.2 | françoise bec | Braut | Caussade; kann nicht unterschreiben | Françoise Bec, verh. Pagès |
 | C1737a-72.3 | feu abraham pagés | Vater des Bräutigams | Caussade |  |
 | C1737a-72.4 | galiarde picou | Mutter des Bräutigams | Caussade |  |
 | C1737a-72.5 | joseph [bec] tailleur | Vater der Braut | tailleur (Schneider); Caussade |  |
@@ -2328,8 +2328,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-77.1 | Raymonde guibert | verstorben | Janicou (Caussade) |  |
-| C1737a-77.2 | françois guibert laboureur | Ehemann | laboureur (Bauer mit eigenem Gespann); Janicou (Caussade); kann nicht unterschreiben |  |
+| C1737a-77.1 | Raymonde guibert | verstorben | Janicou (Caussade) | Raymonde Guibert, verh. Guibert |
+| C1737a-77.2 | françois guibert laboureur | Ehemann | laboureur (Bauer mit eigenem Gespann); Janicou (Caussade); kann nicht unterschreiben | François Guibert, Bauer mit eigenem Gespann |
 | C1737a-77.3 | Raymond andrieu | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
 
@@ -2520,8 +2520,8 @@ laboureur, marraine jeanne hermin non signés pour ne sçavoir. Lacroix vic‹ai
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-83.1 | jean benech vidalet | Kind | Benech (Caussade); dit Vidalet; Nottaufe zu Hause |  |
-| C1737a-83.2 | jean benech vidalet laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Benech (Caussade); dit Vidalet |  |
-| C1737a-83.3 | Elizabeth satus | Mutter | Benech (Caussade) |  |
+| C1737a-83.2 | jean benech vidalet laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Benech (Caussade); dit Vidalet | Jean Vidalet, Bauer mit eigenem Gespann |
+| C1737a-83.3 | Elizabeth satus | Mutter | Benech (Caussade) | Elisabeth Salus, verh. Vidalet |
 | C1737a-83.4 | jean bec laboureur | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1737a-83.5 | jeanne hermin | Patin | kann nicht unterschreiben |  |
 | C1737a-83.6 | catherine sarrobet | erwähnt | hat das Kind notgetauft, wohl die Hebamme | Catherine Sarroubert, Hebamme |

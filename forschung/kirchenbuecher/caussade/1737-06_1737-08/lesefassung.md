@@ -95,8 +95,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-2.1 | Jean perry | Kind | Grifolet (Caussade) |  |
-| C1737-2.2 | Antoine perry | Vater | faiseur de sabots (Holzschuhmacher); Grifolet (Caussade) |  |
-| C1737-2.3 | catherine blau | Mutter | Grifolet (Caussade) |  |
+| C1737-2.2 | Antoine perry | Vater | faiseur de sabots (Holzschuhmacher); Grifolet (Caussade) | Antoine Perry, Holzschuhmacher |
+| C1737-2.3 | catherine blau | Mutter | Grifolet (Caussade) | Catherine Blau, verh. Perry |
 | C1737-2.4 | jean queilles | Pate | Saint-Cirq; kann nicht unterschreiben |  |
 | C1737-2.5 | catherine pouselgues | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -256,9 +256,9 @@ G Molinié
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-7.1 | guillaume henry bernadou | Kind | Caussade |  |
-| C1737-7.2 | pierre bernadou | Vater | meunier (Müller); Caussade |  |
-| C1737-7.3 | marie Audouy | Mutter | Caussade |  |
+| C1737-7.1 | guillaume henry bernadou | Kind | Caussade | Guillaume Henry Bernadou (Kind) |
+| C1737-7.2 | pierre bernadou | Vater | meunier (Müller); Caussade | Pierre Bernadou, Müller |
+| C1737-7.3 | marie Audouy | Mutter | Caussade | Marie Audouy, verh. Bernadou |
 | C1737-7.4 | noble guillaume henry durieu | Pate | Adel, seigneur de Ségadènes |  |
 | C1737-7.5 | demoiselle marguerite de Lanause | Patin | Adel, Demoiselle |  |
 | C1737-7.6 | sieur guillaume Molinié | Vertreter des Paten | Sieur; unterschreibt |  |
@@ -516,7 +516,7 @@ Lacroix vic‹aire›
 | C1737-14.1 | pierre Ladoux | verstorben | Caussade; 2 Monate alt | Pierre Ladoux (Kind) |
 | C1737-14.2 | jean Ladoux cordonier | Vater | cordonnier (Schuhmacher); Caussade; seit etwa acht Monaten hier, vorher in Albi | Jean Ladoux, Schuhmacher |
 | C1737-14.3 | marie palafré | Mutter | Caussade | Marie Palafré, verh. Ladoux |
-| C1737-14.4 | jacques roumegous cordonier | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
+| C1737-14.4 | jacques roumegous cordonier | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Jacques Roumégous, Schuhmachermeister |
 | C1737-14.5 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
 
 
@@ -541,8 +541,8 @@ sçavoir.   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-15.1 | guillaumette calvet | Kind | Caussade |  |
-| C1737-15.2 | antoine Calvet | Vater | Caussade |  |
-| C1737-15.3 | anne Treilhes | Mutter | Caussade |  |
+| C1737-15.2 | antoine Calvet | Vater | Caussade | Antoine Calvet, Tagelöhner |
+| C1737-15.3 | anne Treilhes | Mutter | Caussade | Anne Treilhes, verh. Calvet |
 | C1737-15.4 | jean calvet | Pate | Monteils; kann nicht unterschreiben |  |
 | C1737-15.5 | guillaumette Brugeres | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -770,7 +770,7 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-23.1 | Marie Marguerite Landon | Kind | Sol (Caussade) |  |
+| C1737-23.1 | Marie Marguerite Landon | Kind | Sol (Caussade) | Marie Marguerite Landon (Kind) |
 | C1737-23.2 | barthelemi Landon | Vater | Sol (Caussade) | Barthélemy Landon, Bauer mit eigenem Gespann |
 | C1737-23.3 | Marie Lombral | Mutter | Sol (Caussade) | Marie Lombral, verh. Landon |
 | C1737-23.4 | pierre broue Laboureur | Pate | laboureur (Bauer mit eigenem Gespann); Saint-Vincent; kann nicht unterschreiben |  |
@@ -803,8 +803,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-24.1 | Antoine Bovar | Kind | Caussade |  |
-| C1737-24.2 | sieur claude Bovar | Vater | Sieur; Caussade |  |
-| C1737-24.3 | demoiselle marie vigourdan | Mutter | Demoiselle; Caussade |  |
+| C1737-24.2 | sieur claude Bovar | Vater | Sieur; Caussade | Claude Bovar, Kaufmann |
+| C1737-24.3 | demoiselle marie vigourdan | Mutter | Demoiselle; Caussade | Marie Vigourdan, verh. Bovar |
 | C1737-24.4 | Antoine ponsan marchand | Pate | marchand (Kaufmann); Cahors; abwesend, vertreten durch Etienne Prunes |  |
 | C1737-24.5 | sieur Etiene prunes maitre chirurgien | Vertreter des Paten | maître chirurgien (Meister-Wundarzt); Sieur; unterschreibt | Etienne Prunes, Wundarzt |
 | C1737-24.6 | demoiselle jeanne Rullié de vigourdan | Patin | Demoiselle; „de Vigourdan“, wohl die Großmutter oder eine angeheiratete Verwandte mütterlicherseits; unterschreibt |  |
@@ -890,7 +890,7 @@ Lacroix vic‹aire›   pardeillan   Bousquet
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-27.1 | Marguerite bousquet | Kind | Caussade |  |
+| C1737-27.1 | Marguerite bousquet | Kind | Caussade | Marguerite Bousquet (Kind) |
 | C1737-27.2 | jean bousquet cordonier | Vater | cordonnier (Schuhmacher); Caussade; Unterschrift „Bousquet“ ohne Vornamen, wohl der Vater; unterschreibt | Jean Bousquet, Schuhmacher |
 | C1737-27.3 | marguerite rigal | Mutter | Caussade | Marguerite Rigal, verh. Bousquet |
 | C1737-27.4 | jacques pardaillan maitre chirurgien | Pate | maître chirurgien (Meister-Wundarzt); Sieur; Caussade; unterschreibt | Jacques Pardaillan, Wundarzt |

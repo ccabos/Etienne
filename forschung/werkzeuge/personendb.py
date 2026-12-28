@@ -54,7 +54,7 @@ ALTER_NACH_ROLLE = {
 ALTER_SONST = (14, 90)
 
 # Berufsstatistik: ein Ort, dessen Register in diesen Jahren ohne Lücke gelesen ist.
-BERUFE_AUS = ("Caussade", 1737, 1741)
+BERUFE_AUS = ("Caussade", 1737, 1742)
 BERUFSGRUPPEN = ("Adel", "Anrede „Sieur“ oder „Maître“", "Händler ohne diese Anrede", "Handwerker, Müller, Wirte, Fuhrleute",
                  "Bauern und Pächter", "Tagelöhner", "ohne Angabe")
 GEWERBE = {          # Teil des französischen Berufs -> Zweig des Handwerks

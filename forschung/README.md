@@ -27,6 +27,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/11_caussade-1740.md](berichte/11_caussade-1740.md) | dieselben Paten in beiden Familien Thuet, weitere Übertritte auf dem Sterbebett, die Küferfamilie Dubroy; bis Oktober 1740 kein jüngeres Geschwister von Etienne |
 | [berichte/12_caussade-1740-1741.md](berichte/12_caussade-1740-1741.md) | Etiennes Patin heiratet den Schulmeister, sein Pate Prunes stirbt 1741; die einfachen Paten der Häuser Teulières, Thuet und Boudet kannten sich; Kindersterben im Spätsommer 1741 |
 | [berichte/13_caussade-1741-1742.md](berichte/13_caussade-1741-1742.md) | Der Berliner Palmié 1741 als abwesender Pate in Caussade; der erste Sohn von Etiennes Patin und ihr späterer Sohn, der Abgeordnete von 1791 |
+| [berichte/14_caussade-1742.md](berichte/14_caussade-1742.md) | Etiennes Schwester Anne, geboren am 20. September 1742, und ihre Paten Darquier; der Hof Rossal in Roucou; ein zweiter Sohn des Arztes Palmié |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |

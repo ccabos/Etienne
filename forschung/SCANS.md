@@ -37,7 +37,7 @@
 
 | Film | Bilder | Was dort steht oder stehen könnte |
 |---|---|---|
-| i1686358 | 00073 bis 00180 | Caussade, 1743 bis Ende 1747 (geschätzt): weitere Geschwister von Etienne, etwa der Bruder, der 1769 in der Karibik starb. **Am wichtigsten** |
+| i1686358 | 00073 bis 00220 | Caussade, 1743 bis Ende 1747 (geschätzt): weitere Geschwister von Etienne, etwa der Bruder, der 1769 in der Karibik starb. **Am wichtigsten** |
 | i1687280 | 00326 bis 00425 | Saint-Sernin, Februar 1738 bis Ende 1754: Vorname des Sieur Cabos und Name seines Hofs |
 | i1687280 | 00280 bis 00299 | wahrscheinlich Saint-Sernin vor 1731: seit wann der Sieur Cabos dort einen Hof hatte |
 | i1687280 | 00460 bis 00470 | Saint-Sernin um September 1761 (Bildnummern geschätzt): die Verhaftung von Pastor Rochette |

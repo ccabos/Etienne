@@ -42,7 +42,7 @@ Seit 1685 gab es in Caussade dem Gesetz nach nur noch Katholiken. Der Pfarrer sa
 
 - **Taufe und Ehe:** Gültig war nur, was der katholische Pfarrer eintrug. Ohne seinen Eintrag waren Erbe und Besitz in Gefahr. Deshalb ließen auch Protestanten ihre Kinder katholisch taufen. Etiennes Taufe verrät also nichts über den Glauben seiner Eltern.
 - **Politik:** 1717 warf der Vertreter des Königs dreizehn "Neubekehrte" aus dem Stadtrat, weil sie nicht wie Katholiken lebten. Nur vier Mitglieder blieben übrig.
-- **Tod:** Wer die Sakramente ablehnte, wurde in der Dämmerung ohne kirchliche Ehren begraben. So erging es 1743 dem Advokaten Jean Teulières, wahrscheinlich Etiennes Onkel. Andere gaben erst am Ende nach: Der Schneider Jacques Carbonel starb 1740, "nachdem er seiner Religion entsagt hatte".
+- **Tod:** Wer die Sakramente ablehnte, wurde in der Dämmerung ohne kirchliche Ehren begraben. So erging es 1743 dem Advokaten Jean Teulières, wahrscheinlich Etiennes Onkel. Andere gaben erst am Ende nach: 1740 entsagten binnen gut zehn Wochen drei alte Leute auf dem Sterbebett ihrer Religion. Sie wurden kirchlich begraben.
 - **Gewalt:** Im September 1761 wurde vor der Stadt der Pastor François Rochette verhaftet. Protestanten versuchten ihn zu befreien, bei Réalville wurden fünf bis zehn von ihnen erschossen. Rochette wurde in Toulouse hingerichtet. Etienne war 24 Jahre alt.
 
 Erst danach ließ der Druck nach. Ab 1763 führten die Protestanten von Caussade eigene Register, 1787 erkannte der König ihre Geburten und Ehen wieder an. Da lebte Etienne längst im Ausland.

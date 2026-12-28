@@ -63,7 +63,17 @@ The figures were obtained in different ways and are only roughly comparable. Par
 
 *"[...] aprés avoir renoncé a sa religion est mort dans la communion de l'église": after having renounced his religion, he died in the communion of the Church.*
 
-By law this "religion" had not existed for 55 years. The curate mentions it all the same, as if everyone knew. The words "in the communion of the Church" appear in only six of the 257 burial entries. All six of the dead were born before 1685, when people in Caussade could still be openly Protestant. The other five were probably known as Protestants too.
+By law this "religion" had not existed for 55 years. The curate mentions it all the same, as if everyone knew.
+
+Three days after Carbonel, Claire Delpech died, about 80 years old and the widow of a tailor. She too had first "renounced her religion". In April the weaver Pierre Gouzes followed, aged about 76:
+
+![Burial of Pierre Gouzes, 1740](images/uebertritt-pierre-gouzes-1740.jpg)
+
+*"[...] aprés avoir abjuré sa religion est decedé dans la communion de l'eglise": after having abjured his religion, he died in the communion of the Church.*
+
+Pierre Gouzes was very probably the father of a bridegroom who had been made to swear in front of the parish nine months earlier. More about that wedding follows below. So the son gave in when he wanted to marry, the father only shortly before his death.
+
+From January 1737 to October 1740 the words "in the communion of the Church" appear in only nine of 304 burial entries. Three of these entries mention the conversion explicitly. The other six were probably known as Protestants too. One of them was Claire Delpech's husband, who died two months before her. Eight of the nine were born before 1685, when people in Caussade could still be openly Protestant.
 
 **Slowly, things improved.** From 1763 the Protestants of Caussade kept their own registers without waiting for permission. In 1787 the Edict of Tolerance gave them valid civil status again. By then Etienne had been living abroad for years.
 
@@ -239,7 +249,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1737 | Three people marrying swear in public to remain Catholic | Jeanne Cabos and Jean Teulières have a son baptised; Etienne is born |
 | 1738 | Strikingly many children die in the summer | Jeanne's son Pierre Teulières dies |
 | 1739 | Three more couples marry with a public oath; a Thuet and a Palmié have a daughter baptised | Jeanne Cabos and Jean Teulières have a son Jean baptised |
-| 1740 | A tailor renounces his religion on his deathbed | |
+| 1740 | Three old people renounce their religion on their deathbeds | |
 | 1743 | Paris-Toulouse road opened | The lawyer Teulières is probably buried without church honours |
 | 1747 | | Pierre baptised, godfather on Grenada |
 | 1760 | | Jean has a Protestant wedding |
@@ -256,7 +266,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 
 ## Sources and Open Questions
 
-- **Parish registers:** Caussade January 1737 to February 1740 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
+- **Parish registers:** Caussade January 1737 to October 1740 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
 - **Firmin Galabert and Louis Boscus:** *La Ville de Caussade*, Montauban 1908, especially pp. 166, 181-187, 227-268 and 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **The priest Feyt's enquiry to the Sorbonne**, 1728, edited by [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (population, investments in Saint-Domingue)

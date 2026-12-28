@@ -42,7 +42,7 @@ By law there had been only Catholics in Caussade since 1685. The parish priest s
 
 - **Baptism and marriage:** Only what the Catholic priest entered in his register was valid. Without his entry, inheritance and property were at risk. So Protestants, too, had their children baptized as Catholics. Etienne's baptism therefore says nothing about his parents' faith.
 - **Politics:** In 1717 the king's representative threw thirteen "new converts" off the town council because they did not live as Catholics. Only four members were left.
-- **Death:** Anyone who refused the sacraments was buried at dusk without church honours. This happened in 1743 to the lawyer Jean Teulières, probably Etienne's uncle. Others gave in only at the end: the tailor Jacques Carbonel died in 1740 "after having renounced his religion".
+- **Death:** Anyone who refused the sacraments was buried at dusk without church honours. This happened in 1743 to the lawyer Jean Teulières, probably Etienne's uncle. Others gave in only at the end: in 1740, within little more than ten weeks, three old people renounced their religion on their deathbeds. They were given church burials.
 - **Violence:** In September 1761 the pastor François Rochette was arrested outside the town. Protestants tried to free him, and near Réalville five to ten of them were shot dead. Rochette was executed in Toulouse. Etienne was 24 years old.
 
 Only then did the pressure ease. From 1763 the Protestants of Caussade kept their own registers, and in 1787 the king recognized their births and marriages again. By then Etienne had long been living abroad.

@@ -63,7 +63,17 @@ Die Zahlen sind verschieden erhoben und nur grob vergleichbar. Ein Teil des Rüc
 
 *"[...] aprés avoir renoncé a sa religion est mort dans la communion de l'église": Nachdem er seiner Religion entsagt hatte, starb er in der Gemeinschaft der Kirche.*
 
-Dem Gesetz nach gab es diese "Religion" seit 55 Jahren nicht mehr. Der Vikar schreibt trotzdem von ihr, als wüsste jeder Bescheid. Die Worte "in der Gemeinschaft der Kirche" stehen nur bei sechs der 257 Begräbnisse. Alle sechs Verstorbenen waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte. Wahrscheinlich galten auch die anderen fünf als Protestanten.
+Dem Gesetz nach gab es diese "Religion" seit 55 Jahren nicht mehr. Der Vikar schreibt trotzdem von ihr, als wüsste jeder Bescheid.
+
+Drei Tage nach Carbonel starb Claire Delpech, etwa 80 Jahre alt und Witwe eines Schneiders. Auch sie hatte vorher "ihrer Religion entsagt". Im April folgte der Weber Pierre Gouzes mit etwa 76 Jahren:
+
+![Begräbnis des Pierre Gouzes 1740](images/uebertritt-pierre-gouzes-1740.jpg)
+
+*"[...] aprés avoir abjuré sa religion est decedé dans la communion de l'eglise": Nachdem er seiner Religion abgeschworen hatte, starb er in der Gemeinschaft der Kirche.*
+
+Pierre Gouzes war sehr wahrscheinlich der Vater eines Bräutigams, der neun Monate zuvor vor der Gemeinde hatte schwören müssen. Von dieser Hochzeit ist weiter unten die Rede. Der Sohn gab also nach, als er heiraten wollte, der Vater erst kurz vor dem Tod.
+
+Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis Oktober 1740 nur bei neun von 304 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen sechs Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Acht der neun waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
 
 **Es wurde langsam besser.** Ab 1763 führten die Protestanten von Caussade eigene Register, ohne auf eine Erlaubnis zu warten. 1787 gab ihnen das Toleranzedikt wieder einen gültigen Personenstand. Da lebte Etienne schon seit Jahren im Ausland.
 
@@ -239,7 +249,7 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1737 | Drei Brautleute schwören öffentlich, katholisch zu bleiben | Jeanne Cabos und Jean Teulières lassen einen Sohn taufen; Etienne wird geboren |
 | 1738 | Im Sommer sterben auffallend viele Kinder | Jeannes Sohn Pierre Teulières stirbt |
 | 1739 | Drei weitere Paare heiraten mit öffentlichem Schwur; ein Thuet und eine Palmié lassen eine Tochter taufen | Jeanne Cabos und Jean Teulières lassen einen Sohn Jean taufen |
-| 1740 | Ein Schneider entsagt auf dem Sterbebett seiner Religion | |
+| 1740 | Drei alte Leute entsagen auf dem Sterbebett ihrer Religion | |
 | 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
 | 1747 | | Pierre getauft, Pate auf Grenada |
 | 1760 | | Jean lässt sich protestantisch trauen |
@@ -256,7 +266,7 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 
 ## Quellen und offene Fragen
 
-- **Kirchenbücher:** Caussade Januar 1737 bis Februar 1740 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
+- **Kirchenbücher:** Caussade Januar 1737 bis Oktober 1740 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
 - **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-187, 227-268 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue)

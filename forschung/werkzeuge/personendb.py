@@ -56,7 +56,7 @@ ALTER_SONST = (14, 90)
 # Berufsstatistik: ein Ort, dessen Register in diesen Jahren ohne Lücke gelesen ist.
 BERUFE_AUS = ("Caussade", 1737, 1742)
 BERUFSGRUPPEN = ("Adel", "Anrede „Sieur“ oder „Maître“", "Händler ohne diese Anrede", "Handwerker, Müller, Wirte, Fuhrleute",
-                 "Bauern und Pächter", "Tagelöhner", "ohne Angabe")
+                 "Bauern und Pächter", "Tagelöhner und Arbeiter", "ohne Angabe")
 GEWERBE = {          # Teil des französischen Berufs -> Zweig des Handwerks
     "Stoffe und Kleidung": "tisserand|toilier|sarger|peigneur|tailleur(?! de pierre)|chapelier|teinturier",
     "Holz und Bau": "charpentier|menuisier|maçon|tailleur de pierre|tonnelier|charron|faiseur de sabots",
@@ -910,7 +910,8 @@ def berufsgruppe(nennungen):
         return herr
     if re.search("marchand|trafiquant", beruf):
         return handel
-    if re.search("brassier|travailleur", beruf):
+    # Mancher „laboureur“ heißt ab 1741 „travailleur“, umgekehrt kommt es nicht vor. Er zählt weiter als Bauer.
+    if "brassier" in beruf or "travailleur" in beruf and "laboureur" not in beruf:
         return tagelohn
     if "laboureur" in beruf or not beruf.strip() and any("Pächter" in e.roh.get("bemerkung", "") for e in nennungen):
         return bauer
@@ -945,7 +946,8 @@ def berufsbericht(db):
     t = [f"# Berufe in {ort}\n",
          f"Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbnissen vom {d(min(tage))} bis zum {d(max(tage))}. "
          "Wer mehrfach vorkommt, zählt einmal, soweit er in `personen.yaml` zusammengeführt ist. "
-         "Einige Bräutigame und Bauern wohnten in den Weilern oder in Nachbarorten.\n",
+         "Einige Bräutigame und Bauern wohnten in den Weilern oder in Nachbarorten. "
+         "Wer zuerst „laboureur“ (Bauer mit eigenem Gespann) und später „travailleur“ (Arbeiter) heißt, zählt als Bauer.\n",
          f"## Gruppen ({len(alle)} Männer)\n",
          tabelle(["Gruppe", "Männer", "Anteil"], [[g, zahl[g], anteil(zahl[g])] for g in BERUFSGRUPPEN]),
          f"## Handwerk nach Zweigen ({sum(map(Counter.total, zweige.values()))} Männer)\n",

@@ -244,7 +244,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-3.1 | Êtienne david | Kind | Caussade |  |
-| C1741-3.2 | pierre david | Vater | travailleur (Arbeiter); Caussade |  |
+| C1741-3.2 | pierre david | Vater | travailleur (Arbeiter); Caussade | Pierre David, Bauer mit eigenem Gespann |
 | C1741-3.3 | guillaumette burgeres | Mutter | Caussade |  |
 | C1741-3.4 | Êtienne burgeres | Pate | kann nicht unterschreiben |  |
 | C1741-3.5 | marie Aguié | Patin | kann nicht unterschreiben; Lesung unsicher |  |
@@ -1221,7 +1221,7 @@ Lacroix vic.   pierre cabos
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-34.1 | pierre Lafitte | Kind | Caussade |  |
-| C1741-34.2 | jean Lafitte | Vater | peigneur de laine (Wollkämmer); Caussade |  |
+| C1741-34.2 | jean Lafitte | Vater | peigneur de laine (Wollkämmer); Caussade | Jean Lafite, Wollkämmer |
 | C1741-34.3 | fleurette quercy | Mutter | Caussade |  |
 | C1741-34.4 | pierre cabos | Pate | cordonnier (Schuhmacher); unterschreibt | Pierre Cabos, Schuhmacher |
 | C1741-34.5 | Elizabeth quercy | Patin | kann nicht unterschreiben |  |
@@ -1699,7 +1699,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-50.1 | Jeanne Lacoste | Kind | La Rengade (Caussade) |  |
-| C1741-50.2 | pierre Lacoste | Vater | laboureur (Bauer mit eigenem Gespann); La Rengade (Caussade) |  |
+| C1741-50.2 | pierre Lacoste | Vater | laboureur (Bauer mit eigenem Gespann); La Rengade (Caussade) | Jean Lacoste, Bauer mit eigenem Gespann |
 | C1741-50.3 | jeanne mürquet | Mutter | La Rengade (Caussade); Lesung unsicher |  |
 | C1741-50.4 | françois Lacoste | Pate | kann nicht unterschreiben |  |
 | C1741-50.5 | jeanne marnieres | Patin | kann nicht unterschreiben |  |
@@ -2143,7 +2143,7 @@ Lacroix vic.   Lavernhe   Estario   catherine laverenhe
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-64.1 | Jean Lavergnhe | Kind | Caussade |  |
-| C1741-64.2 | jean Lavergnhe | Vater | chapelier (Hutmacher); Caussade; unterschreibt | Jean Lavergne, Hutmacher |
+| C1741-64.2 | jean Lavergnhe | Vater | chapelier (Hutmacher); Caussade; unterschreibt | Jean Lavernhe, Hutmacher |
 | C1741-64.3 | susanne — Estarios | Mutter | Caussade | Suzanne Estarios, verh. Lavergne |
 | C1741-64.4 | jean Estarios | Pate | forgeron (Schmied); unterschreibt |  |
 | C1741-64.5 | catherine Lavergnhe | Patin | unterschreibt |  |
@@ -2417,7 +2417,7 @@ Lacroix vic.   massiéyé   catherine fonssagriv‹e›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-73.1 | Catherine Rozau | Kind | Caussade |  |
-| C1741-73.2 | d'André rozau | Vater | Caussade |  |
+| C1741-73.2 | d'André rozau | Vater | Caussade | André Rouzau, Schneider |
 | C1741-73.3 | marie Lafargue | Mutter | Caussade |  |
 | C1741-73.4 | jacques massieye | Pate | marchand (Kaufmann); Sieur; unterschreibt | Jacques Massieye, Kaufmann aus der Dauphiné |
 | C1741-73.5 | catherine fonssagrive | Patin | unterschreibt | Catherine Fonsagrive |
@@ -3077,7 +3077,7 @@ Lacroix vic.   Delpech
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-93.1 | Jeanne vialars | Kind | Caussade |  |
-| C1741-93.2 | claude vialars | Vater | cordonnier (Schuhmacher); Caussade |  |
+| C1741-93.2 | claude vialars | Vater | cordonnier (Schuhmacher); Caussade | Claude Vialard, Schuhmacher |
 | C1741-93.3 | raymonde bosq | Mutter | Caussade |  |
 | C1741-93.4 | françois delpech | Pate | praticien (Rechtskundiger); unterschreibt | François Delpech, Rechtskundiger |
 | C1741-93.5 | jeanne delpech | Patin | kann nicht unterschreiben |  |
@@ -3554,7 +3554,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-108.1 | Jean migniau | Kind | Caussade |  |
-| C1741-108.2 | guillaume migniau | Vater | travailleur (Arbeiter); Caussade |  |
+| C1741-108.2 | guillaume migniau | Vater | travailleur (Arbeiter); Caussade | Guillaume Maniau, Tagelöhner |
 | C1741-108.3 | raymonde martin | Mutter | Caussade |  |
 | C1741-108.4 | jean donnedieu | Pate | charpentier (Zimmermann); kann nicht unterschreiben |  |
 | C1741-108.5 | margueritte moles | Patin | kann nicht unterschreiben |  |
@@ -5540,7 +5540,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-175.1 | Jean bosc | verstorben | Caussade; 6.25 Jahre alt |  |
-| C1741-175.2 | matthieu bosc | Vater | maçon (Maurer); Caussade |  |
+| C1741-175.2 | matthieu bosc | Vater | maçon (Maurer); Caussade | Mathieu Bosq, Maurer |
 | C1741-175.3 | Marie gridou | Mutter | Caussade |  |
 | C1741-175.4 | matthieu bosc | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1741-175.5 | jean crantele | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Jean Crantelle, Schuhmacher |
@@ -5889,7 +5889,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-186.1 | pierre bosc | Kind | Caussade |  |
-| C1741-186.2 | jean bosc | Vater | brassier (Tagelöhner); Caussade |  |
+| C1741-186.2 | jean bosc | Vater | brassier (Tagelöhner); Caussade | Jean Bosq, Zimmermann |
 | C1741-186.3 | jeanne cassaignes | Mutter | Caussade |  |
 | C1741-186.4 | pierre St geniés | Pate | brassier (Tagelöhner); La Rengade; kann nicht unterschreiben |  |
 | C1741-186.5 | jeanne plantade | Patin | kann nicht unterschreiben |  |
@@ -6373,7 +6373,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1741-201.1 | Jeanne Lugan | Kind | Grieumard (Caussade) |  |
-| C1741-201.2 | Michel Lugan | Vater | laboureur (Bauer mit eigenem Gespann); Grieumard (Caussade) |  |
+| C1741-201.2 | Michel Lugan | Vater | laboureur (Bauer mit eigenem Gespann); Grieumard (Caussade) | Michel Lugan, Bauer mit eigenem Gespann |
 | C1741-201.3 | raymonde cagnhac | Mutter | Grieumard (Caussade) |  |
 | C1741-201.4 | Antoinne — cagnach | Pate | kann nicht unterschreiben |  |
 | C1741-201.5 | jeanne cayla de lugan | Patin | kann nicht unterschreiben |  |

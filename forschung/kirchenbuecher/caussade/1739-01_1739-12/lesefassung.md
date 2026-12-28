@@ -185,7 +185,7 @@ marraine jeanne masuc non signés pour ne sçavoir.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-2.1 | Jean valade | Kind | Caussade |  |
-| C1739-2.2 | françois valade | Vater | brassier (Tagelöhner); Caussade |  |
+| C1739-2.2 | françois valade | Vater | brassier (Tagelöhner); Caussade | François Valade, Tagelöhner |
 | C1739-2.3 | françoise moulet | Mutter | Caussade |  |
 | C1739-2.4 | jean dumas | Pate | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1739-2.5 | jeanne masuc | Patin | kann nicht unterschreiben |  |
@@ -215,7 +215,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-3.1 | jean valade | verstorben | Caussade; 2 Tage alt |  |
-| C1739-3.2 | françois valade | Vater | brassier (Tagelöhner); Caussade |  |
+| C1739-3.2 | françois valade | Vater | brassier (Tagelöhner); Caussade | François Valade, Tagelöhner |
 | C1739-3.3 | de jean — valade | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
 
@@ -1869,7 +1869,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1739-61.1 | pierre quercy | Bräutigam | brassier (Tagelöhner); Bouys (Caussade) |  |
+| C1739-61.1 | pierre quercy | Bräutigam | brassier (Tagelöhner); Bouys (Caussade) | Pierre Quercy, Tagelöhner |
 | C1739-61.2 | marie d'arades | Braut | Montauban |  |
 | C1739-61.3 | jean calvet | Zeuge/Zeugin | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1739-61.4 | jacques roumegous | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben | Jacques Roumégous, Schuhmachermeister |
@@ -3826,7 +3826,7 @@ Lacroix vic.   Lacombe
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-125.1 | geraud bayol | Kind | Caussade |  |
-| C1739-125.2 | jean bayol | Vater | marchand (Kaufmann); Caussade |  |
+| C1739-125.2 | jean bayol | Vater | marchand (Kaufmann); Caussade | Jean Bajol, Gastwirt und Kaufmann |
 | C1739-125.3 | jeanne Labombe | Mutter | Caussade |  |
 | C1739-125.4 | geraud Lacombe | Pate | marchand (Kaufmann); Sieur; unterschreibt | Géraud Lacombe |
 | C1739-125.5 | Elizabeth courtés | Patin | kann nicht unterschreiben | Elisabeth Courtés, verh. Fournié |
@@ -3883,7 +3883,7 @@ Grieumard   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-127.1 | Suzanne Bourrel | Kind | Caussade |  |
-| C1739-127.2 | jean Bourrel | Vater | tapissier (Tapezierer); Caussade |  |
+| C1739-127.2 | jean Bourrel | Vater | tapissier (Tapezierer); Caussade | Jean Bourel, Tapezierer |
 | C1739-127.3 | marie magdelaine Bosq | Mutter | Caussade |  |
 | C1739-127.4 | jean pierre Grieumard | Pate | menuisier (Tischler); unterschreibt | Jean Pierre Grieumard, Tischler |
 | C1739-127.5 | Suzanne miquel | Patin | kann nicht unterschreiben |  |
@@ -4394,7 +4394,7 @@ Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1739-144.1 | Marie condy | Kind | Caussade |  |
-| C1739-144.2 | pierre Condy | Vater | Caussade |  |
+| C1739-144.2 | pierre Condy | Vater | Caussade | Pierre Condi, Tagelöhner |
 | C1739-144.3 | perrette Riviere | Mutter | Caussade |  |
 | C1739-144.4 | jean Barthe | Pate | kann nicht unterschreiben |  |
 | C1739-144.5 | marie Teulieres | Patin | kann nicht unterschreiben |  |

@@ -1524,7 +1524,7 @@ jean bayol pere de L'epouse et Le sieur Antoine Lacombe notaire soussignés.
 | C1742-44.2 | jean Aboulene | Vater des Bräutigams | sarger (Sergeweber); Caussade |  |
 | C1742-44.3 | jeanne saleles | Mutter des Bräutigams | Caussade |  |
 | C1742-44.4 | jeanne bayol | Braut | Caussade; unterschreibt |  |
-| C1742-44.5 | jean bayol | Vater der Braut | marchand (Kaufmann); Caussade | Jean Bajol, Gastwirt |
+| C1742-44.5 | jean bayol | Vater der Braut | marchand (Kaufmann); Caussade | Jean Bajol, Gastwirt und Kaufmann |
 | C1742-44.6 | jeanne Lacombe | Mutter der Braut | Caussade | Jeanne Lacombe, verh. Bajol |
 | C1742-44.7 | jean Aboulene | Zeuge/Zeugin | unterschreibt |  |
 | C1742-44.8 | jean saleles | Zeuge/Zeugin | négociant (Großhändler); Sieur; unterschreibt | Jean Salèles, Gerber und Händler |
@@ -1695,7 +1695,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1742-50.1 | françois Lacoste | verstorben | La Rengade (Caussade); 13 Jahre alt |  |
-| C1742-50.2 | jean Lacoste | Vater | La Rengade (Caussade) |  |
+| C1742-50.2 | jean Lacoste | Vater | La Rengade (Caussade) | Jean Lacoste, Bauer mit eigenem Gespann |
 | C1742-50.3 | jeanne murguet | Mutter | La Rengade (Caussade) |  |
 | C1742-50.4 | jean Lacoste | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1742-50.5 | pierre Longagne | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -4267,7 +4267,7 @@ signé pour ne scavoir.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1742-131.1 | Pierre Lavergne | Kind | Caussade |  |
-| C1742-131.2 | jean Lavergne | Vater | chapelier (Hutmacher); Caussade | Jean Lavergne, Hutmacher |
+| C1742-131.2 | jean Lavergne | Vater | chapelier (Hutmacher); Caussade | Jean Lavernhe, Hutmacher |
 | C1742-131.3 | Susanne Estarios | Mutter | Caussade | Suzanne Estarios, verh. Lavergne |
 | C1742-131.4 | Pierre Lavergne | Pate | unterschreibt |  |
 | C1742-131.5 | anne Estarios d'hermene | Patin | kann nicht unterschreiben |  |
@@ -4839,7 +4839,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1742-149.1 | Jean Longuayrou | verstorben | Sol (Caussade); 2 Jahre alt | Jean Longairou (Kind) |
-| C1742-149.2 | pons Longuayrou | Vater | travailleur (Arbeiter); Sol (Caussade); kann nicht unterschreiben | Ponset Longairou, Bauer mit eigenem Gespann |
+| C1742-149.2 | pons Longuayrou | Vater | travailleur (Arbeiter); Sol (Caussade); kann nicht unterschreiben | Ponsian Longairou, Bauer mit eigenem Gespann |
 | C1742-149.3 | marie baduel | Mutter | Sol (Caussade) | Marie Baduel, verh. Longairou |
 | C1742-149.4 | jacques baduel | Zeuge/Zeugin | kann nicht unterschreiben |  |
 

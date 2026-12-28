@@ -16,28 +16,28 @@ Some people grew rich on this. In 1781 five or six families were counted that tr
 
 ### How People Made a Living
 
-From January 1737 to February 1740 the parish register names 305 fathers and bridegrooms in Caussade. A little over half of them, 156 men, lived from a craft or trade:
+From January 1737 to December 1742 the parish register names 407 fathers and bridegrooms in Caussade. Just under half of them, 198 men, lived from a craft or trade:
 
 | Trade | Men | Most common occupations |
 |-------|-----|-------------------------|
-| Cloth and clothing | 49 | 21 weavers, 9 tailors, 9 wool combers, 5 serge weavers |
-| Wood and building | 39 | 11 carpenters, 10 masons, 7 joiners, 5 coopers |
-| Shoes and leather | 24 | 22 shoemakers, 2 tanners |
-| Food and inns | 24 | 10 millers, 9 bakers, 3 innkeepers |
-| Metal | 11 | 6 smiths, 4 locksmiths |
-| Others | 9 | 2 rope makers, 2 upholsterers, a carter, a candle maker |
+| Cloth and clothing | 62 | 30 weavers, 11 tailors, 10 wool combers, 5 hatters, 5 serge weavers |
+| Wood and building | 46 | 12 carpenters, 12 masons, 7 joiners, 6 coopers |
+| Shoes and leather | 33 | 30 shoemakers, 3 tanners |
+| Food and inns | 31 | 12 millers, 12 bakers, 5 innkeepers |
+| Metal | 16 | 7 smiths, 4 farriers, 4 locksmiths |
+| Others | 10 | 2 rope makers, a carter, a gardener, a wigmaker |
 
-There were also 43 farmers and tenants, 48 day labourers, and 43 men who lived from commerce, property or an educated profession. Laurens Cabos was one of them. One man was noble, and for 14 nothing is stated. For women the register almost never gives an occupation, except for midwives and tenant farmers.
+There were also 51 farmers and tenants, 75 day labourers and workers, and 58 men who lived from commerce, property or an educated profession. Laurens Cabos was one of them. One man was noble, and for 24 nothing is stated. For women the register almost never gives an occupation, except for midwives and tenant farmers.
 
 ## Life and Death in the Parish Register
 
-So far, almost 1,500 parish register entries from Caussade and the surrounding parishes have been read in full, more than three quarters of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 29 December 1742, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and his first five years. The figures below run to February 1740.
+So far, almost 1,500 parish register entries from Caussade and the surrounding parishes have been read in full, more than three quarters of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 29 December 1742, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and his first five years. The figures below are based on these six years.
 
-- **Baptised quickly:** In Caussade 196 of 281 children were baptised within two days, none later than after seven. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
-- **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 42 were dead by February 1740, more than four in ten. In the summer of 1738, 33 children under seven died, compared with eleven the summer before. The merchant Jean Théron lost three children in three weeks. The register gives no reason.
-- **Buried by rank:** Of the 257 people who died in these three years, only 18 were buried in a church. One of them was Pétronille, daughter of Etienne's godfather Prunes. She was about 19.
+- **Baptised quickly:** In Caussade 367 of 550 children were baptised within two days, none later than after eight. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
+- **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 44 were dead by the end of 1742, more than four in ten. Summers differed greatly: from June to August 1738, 33 children under seven died, in 1740 only three. In August and September 1741 there were 26 again. The merchant Jean Théron lost three children in three weeks in 1738. The register gives no reason.
+- **Buried by rank:** Of the 462 people who died in these six years, only 27 were buried in a church. One of them was Pétronille, daughter of Etienne's godfather Prunes. She was about 19.
 - **Named after the godparents:** Almost every child received the first name of its godfather or godmother. This is how Etienne got his name: his godfather was called Etienne Prunes.
-- **Writing as a dividing line:** Of some 700 people in Caussade for whom it is recorded, only about 170 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
+- **Writing as a dividing line:** Of some 1,100 people in Caussade for whom it is recorded, only about 270 could definitely sign their name. In the closest circle around Etienne's parents everyone could, including the women.
 
 ---
 
@@ -73,7 +73,7 @@ Three days after Carbonel, Claire Delpech died, about 80 years old and the widow
 
 Pierre Gouzes was very probably the father of a bridegroom who had been made to swear in front of the parish nine months earlier. More about that wedding follows below. So the son gave in when he wanted to marry, the father only shortly before his death.
 
-From January 1737 to September 1741 the words "in the communion of the Church" appear in only eleven of 382 burial entries. Three of these entries mention the conversion explicitly. The other eight were probably known as Protestants too. One of them was Claire Delpech's husband, who died two months before her. Ten of the eleven were born before 1685, when people in Caussade could still be openly Protestant.
+From January 1737 to December 1742 the words "in the communion of the Church" appear in only twelve of 462 burial entries. Three of these entries mention the conversion explicitly. The other nine were probably known as Protestants too. One of them was Claire Delpech's husband, who died two months before her. Going by the ages given, eleven of the twelve were born before 1685, when people in Caussade could still be openly Protestant.
 
 **Meetings outside the town.** Around 1756, Protestants gathered every year on Maundy Thursday at Roucou, just outside the gates of Caussade. This is how the town history of 1908 reads a letter that Captain Rossal-Delisle wrote from the Caribbean at the time. In 1742 the parish register mentions a farm there that belonged to a Sieur Rossal. So they probably met on this family's land.
 
@@ -108,7 +108,7 @@ The vicar general also had to give special authorisation.
 
 **Oaths were sworn in Caussade too.** On Sunday, 28 July 1737, two couples married in the church where Etienne had just been baptised. He was 19 days old. Three of the four partners first had to profess their faith and swear to "live and die in the bosom of the Catholic Church". A "multitude of assembled parishioners" listened. They also submitted to the penalties against "relaps", converts who returned to Protestantism. The royal prosecutor had the oath written into the parish register, so that it could be used later if necessary. Laurens and Marie had promised almost the same in 1729, but without this threat.
 
-**Two years later it happened again.** On Sunday, 19 July 1739, three more couples married with the same oath. That makes five of the 58 weddings between January 1737 and February 1740. All five took place on a Sunday, when the parish was gathered. Otherwise people mostly married on a Tuesday.
+**Two years later it happened again.** On Sunday, 19 July 1739, three more couples married with the same oath. Of the 121 weddings between January 1737 and December 1742, these five remained the only ones. All five took place on a Sunday, when the parish was gathered. Otherwise people mostly married on a Tuesday, and only two other couples on a Sunday.
 
 **Who had to swear.** For one of the couples we know what came before. The weaver Antoine Gouzes and Guillaumette Roujol had two daughters baptised, in June 1737 and in July 1738. The curate called the parents "betrothed", not married. So they were living together without a church wedding. This is exactly what the priest Feyt had held against the Reformed in 1728: a contract before the notary was enough for them. The case supports the view that such oaths were asked of people whom the Church regarded as Protestants. Whether Laurens and Marie, too, had lived together without a wedding is not known.
 
@@ -126,7 +126,7 @@ The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienn
 
 ### Respected and Well Connected
 
-Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of the 305 fathers and bridegrooms named in the parish register from January 1737 to February 1740, only 38 were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
+Laurens Cabos is described as a merchant and "Sieur" in 1729, 1737 and 1747, and in 1771, after his death, as "bourgeois". His marriage witnesses were a notary, a surgeon, a merchant and, perhaps in his official role, the deputy of the royal prosecutor. His daughter married the son of a royal notary. Of the 407 fathers and bridegrooms named in the parish register from January 1737 to December 1742, only 50 were addressed as "Sieur" or "Maître". So the Cabos belonged to a small educated class, but not to the nobility or the large trading houses.
 
 **The aunt and the lawyer.** In February 1737, five months before Etienne's birth, the lawyer **Jean Teulières** and his wife **Jeanne Cabos** had a son baptised. She was probably a sister of Laurens, which would make little Pierre Etienne's cousin. He lived for only sixteen and a half months:
 
@@ -138,19 +138,25 @@ In 1743 a lawyer named Jean Teulières was buried in Caussade without church hon
 
 ### Godparents Only for the Register?
 
-Respected families usually chose at least one godparent who was able to sign the baptism entry. At 41 baptisms between January 1737 and February 1740 the father bore a title or held a respected office. In only five of them neither godparent could write (for one more nothing is recorded):
+Respected families usually chose at least one godparent who was able to sign the baptism entry. At 83 baptisms between January 1737 and December 1742 the father bore a title or held a respected office. In only 15 of them nobody on the godparents' side could write (for one more nothing is recorded). In four of these cases an absent godparent was represented by someone else. The remaining eleven belong to only seven couples:
 
 | Parents | Baptism | Godparents |
 |---------|---------|------------|
 | Jean Teulières, lawyer, and **Jeanne Cabos** | 3 February 1737 | the day labourer Pierre Martin and **Jeanne Capsal** |
+| | 18 July 1741 | the weaver Pierre Gardes and **Jeanne Capsal** |
 | Antoine Thuet, cloth manufacturer, and Jeanne Fournier | 22 October 1737 | François Andrieu and **Jeanne Capsal** |
+| | 29 May 1740 | the wool comber **Raymond Hermène** and **Jeanne Laforêt** |
+| Jacques Thuet, wigmaker, and a Demoiselle Palmié | 16 November 1739 | the wool comber **Raymond Hermène** and **Jeanne Laforêt** |
 | Pierre Calvet, townsman of means, and Anne Boudet | 27 April 1738 | the carter Jean Massip and Jeanne Sabatié |
+| | 8 March 1741 | the mason Pierre Jougla and **Marie Conte** |
+| | 8 June 1742 | Bernard Rau and Pétronille Pau |
+| Pierre Boudet, merchant, and Anne Duc | 2 July 1740 | the farmer Pierre Bergines and **Marie Conté** |
 | Jean Rigal, "Sieur", and Marie Teulières | 12 August 1739 | the cooper Thomas Dubroy and Jeanne Mauruc |
-| Jacques Thuet, wigmaker, and a Demoiselle Palmié | 16 November 1739 | the wool comber Raymond Hermène and Jeanne Laforêt |
+| Bernard Pomiés, merchant, and Marie Sol | 6 May 1742 | the workman Bernard Couderc and Marguerite Linon |
 
-In Caussade, Teulières, Thuet, Fournier, Boudet and Palmié are names of Protestants and "new converts". Two of the couples even chose the same godmother. And the cooper Dubroy had himself had to swear in public in 1737. Perhaps these godparents were only meant to satisfy the rules, so that the entry was valid. This cannot be proven.
+In Caussade, Teulières, Thuet, Fournier, Boudet and Palmié are names of Protestants and "new converts". Six of the seven couples bear one of them. And the cooper Dubroy had himself had to swear in public in 1737. Perhaps these godparents were only meant to satisfy the rules, so that the entry was valid. This cannot be proven. At other baptisms, five of these couples did have a godparent who could write.
 
-**Some of these godparents knew each other.** Jeanne Capsal was also godmother to children of Jeanne Cabos in 1739 and 1741. Raymond Hermène and Jeanne Laforêt stood as godparents once more in 1740, for Antoine Thuet. And when Jeanne Capsal married on 1 August 1741, Raymond Hermène was one of her four witnesses:
+**Some of these godparents knew each other.** Jeanne Capsal appears three times in the table, and in 1739 she was also godmother to another child of Jeanne Cabos. Raymond Hermène and Jeanne Laforêt stood as godparents together in both Thuet families, Marie Conté probably for both Calvet and Boudet. And when Jeanne Capsal married on 1 August 1741, Raymond Hermène was one of her four witnesses:
 
 ![Marriage of Jeanne Capsal, 1741](images/heirat-jeanne-capsal-1741.jpg)
 

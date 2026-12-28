@@ -769,7 +769,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-22.1 | jeanne bories | Kind | Caussade |  |
-| C1738-22.2 | joseph bories | Vater | peigneur de laine (Wollkämmer); Caussade |  |
+| C1738-22.2 | joseph bories | Vater | peigneur de laine (Wollkämmer); Caussade | Joseph Boriès, Wollkämmer |
 | C1738-22.3 | toinete Abrie | Mutter | Caussade; Lesung unsicher (auch: Alric) |  |
 | C1738-22.4 | jean berbié | Pate | unterschreibt |  |
 | C1738-22.5 | jeanne bories | Patin | kann nicht unterschreiben |  |
@@ -1217,7 +1217,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-37.1 | jean pierre bosq | Kind | Caussade |  |
-| C1738-37.2 | Matthieu bosq | Vater | maçon (Maurer); Caussade |  |
+| C1738-37.2 | Matthieu bosq | Vater | maçon (Maurer); Caussade | Mathieu Bosq, Maurer |
 | C1738-37.3 | Marie gridon | Mutter | Caussade |  |
 | C1738-37.4 | gautié bosq | Pate | unterschreibt |  |
 | C1738-37.5 | Lucie talart | Patin | Caussade; kann nicht unterschreiben |  |
@@ -2969,7 +2969,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-99.1 | Margueritte bourel | verstorben | Caussade; 2.167 Jahre alt |  |
-| C1738-99.2 | jean bourel | Vater | tapissier (Tapezierer); Caussade |  |
+| C1738-99.2 | jean bourel | Vater | tapissier (Tapezierer); Caussade | Jean Bourel, Tapezierer |
 | C1738-99.3 | marie magdelaine bosq | Mutter | Caussade |  |
 | C1738-99.4 | jean pierre bosq | Zeuge/Zeugin | kann nicht unterschreiben | Jean-Pierre Bosq, Begräbniszeuge |
 | C1738-99.5 | jacques delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jacques Delteil |
@@ -3454,7 +3454,7 @@ non signés pour ne scavoir.   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1738-116.1 | Margueritte Soulié | Kind | Caussade |  |
-| C1738-116.2 | d'antoine Soulié | Vater | sarger (Sergeweber); Caussade |  |
+| C1738-116.2 | d'antoine Soulié | Vater | sarger (Sergeweber); Caussade | Antoine Soulié, Sergeweber |
 | C1738-116.3 | guillaumette d'ambrés | Mutter | Caussade |  |
 | C1738-116.4 | Estienne d'ambrés | Pate | Montpezat; kann nicht unterschreiben |  |
 | C1738-116.5 | margueritte martin | Patin | Saint-Pierre de Milhac; kann nicht unterschreiben |  |

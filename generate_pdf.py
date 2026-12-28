@@ -7,6 +7,7 @@ import io
 import sys
 import logging
 import markdown
+from html import unescape
 from urllib.parse import quote, unquote
 from fpdf import FPDF
 from PIL import Image as PILImage
@@ -223,6 +224,15 @@ def md_to_html(md_text):
     # fpdf2's write_html does not support nested formatting tags inside <td>
     # or <th> cells (it raises NotImplementedError on <strong>/<em>/<a> inside
     # them). Strip those tags inside table cells while keeping the text.
+    # Tables with line breaks are drawn by render_multiline_table() instead:
+    # there bold and italic survive as fpdf2 markdown.
+    def keep_emphasis(m):
+        table = m.group(0)
+        if '<br' not in table:
+            return table
+        return re.sub(r'</?em>', '__', re.sub(r'</?strong>', '**', table))
+    html = re.sub(r'<table>.*?</table>', keep_emphasis, html, flags=re.DOTALL)
+
     def strip_inner_tags(m):
         cell = m.group(0)
         return re.sub(r'</?(?:strong|em|a|code|b|i)\b[^>]*>', '', cell)
@@ -408,6 +418,20 @@ class BookPDF(FPDF):
             print(f"    Image error ({os.path.basename(img_path)}): {e}")
             pass
 
+    def render_multiline_table(self, table_html):
+        """Draw a table whose cells contain line breaks; write_html would tear it apart."""
+        self.set_font('LibSerif', '', 10)
+        self.set_text_color(30, 30, 30)
+        self.set_draw_color(200, 200, 200)
+        self.ln(3)
+        with self.table(borders_layout="HORIZONTAL_LINES", line_height=5, padding=(1.5, 2), text_align="LEFT",
+                        markdown=True) as table:
+            for row_html in re.findall(r'<tr>(.*?)</tr>', table_html, flags=re.DOTALL):
+                row = table.row()
+                for cell in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', row_html, flags=re.DOTALL):
+                    row.cell(unescape(re.sub(r'<[^>]+>', '', re.sub(r'<br\s*/?>\s*', '\n', cell))).strip())
+        self.ln(4)
+
     def render_transcript_box(self, text):
         """Render a transcript blockquote as a visually distinct box with background and left border.
 
@@ -526,6 +550,8 @@ class BookPDF(FPDF):
                     plain_text = re.sub(r'[ \t]+', ' ', plain_text).strip()
                     if plain_text:
                         self.render_transcript_box(plain_text)
+                elif part.startswith('<table>') and '<br' in part:
+                    self.render_multiline_table(part)
                 else:
                     part = balance_tags(part)
                     if not part.strip():

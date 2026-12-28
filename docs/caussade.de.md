@@ -16,28 +16,28 @@ Davon wurden einige reich. 1781 zählte man fünf oder sechs Familien, die der H
 
 ### Wovon die Leute lebten
 
-Das Kirchenbuch nennt von Januar 1737 bis Februar 1740 in Caussade 305 Väter und Bräutigame. Gut die Hälfte, 156 Männer, lebte von einem Handwerk oder Gewerbe:
+Das Kirchenbuch nennt von Januar 1737 bis Dezember 1742 in Caussade 407 Väter und Bräutigame. Knapp die Hälfte, 198 Männer, lebte von einem Handwerk oder Gewerbe:
 
 | Gewerbe | Männer | Häufigste Berufe |
 |---------|--------|------------------|
-| Stoffe und Kleidung | 49 | 21 Weber, 9 Schneider, 9 Wollkämmer, 5 Sergeweber |
-| Holz und Bau | 39 | 11 Zimmerleute, 10 Maurer, 7 Tischler, 5 Küfer |
-| Schuhe und Leder | 24 | 22 Schuhmacher, 2 Gerber |
-| Lebensmittel und Gasthäuser | 24 | 10 Müller, 9 Bäcker, 3 Gastwirte |
-| Metall | 11 | 6 Schmiede, 4 Schlosser |
-| Übrige | 9 | 2 Seiler, 2 Tapezierer, ein Fuhrmann, ein Kerzenmacher |
+| Stoffe und Kleidung | 62 | 30 Weber, 11 Schneider, 10 Wollkämmer, 5 Hutmacher, 5 Sergeweber |
+| Holz und Bau | 46 | 12 Zimmerleute, 12 Maurer, 7 Tischler, 6 Küfer |
+| Schuhe und Leder | 33 | 30 Schuhmacher, 3 Gerber |
+| Lebensmittel und Gasthäuser | 31 | 12 Müller, 12 Bäcker, 5 Gastwirte |
+| Metall | 16 | 7 Schmiede, 4 Hufschmiede, 4 Schlosser |
+| Übrige | 10 | 2 Seiler, ein Fuhrmann, ein Gärtner, ein Perückenmacher |
 
-Dazu kamen 43 Bauern und Pächter, 48 Tagelöhner und 43 Männer, die von Handel, Besitz oder einem gebildeten Beruf lebten. Zu ihnen gehörte Laurens Cabos. Einer war adlig, bei 14 fehlt die Angabe. Bei Frauen nennt das Kirchenbuch fast nie einen Beruf, außer bei Hebammen und Pächterinnen.
+Dazu kamen 51 Bauern und Pächter, 75 Tagelöhner und Arbeiter und 58 Männer, die von Handel, Besitz oder einem gebildeten Beruf lebten. Zu ihnen gehörte Laurens Cabos. Einer war adlig, bei 24 fehlt die Angabe. Bei Frauen nennt das Kirchenbuch fast nie einen Beruf, außer bei Hebammen und Pächterinnen.
 
 ## Leben und Sterben im Kirchenbuch
 
-Bisher sind fast 1500 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, mehr als drei Viertel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 29. Dezember 1742 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten fünf Jahre. Die folgenden Zahlen reichen bis Februar 1740.
+Bisher sind fast 1500 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, mehr als drei Viertel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 29. Dezember 1742 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten fünf Jahre. Auf diesen sechs Jahren beruhen die folgenden Zahlen.
 
-- **Schnell getauft:** In Caussade kamen 196 von 281 Kindern innerhalb von zwei Tagen zur Taufe, keines später als nach sieben. War ein Kind in Gefahr, taufte es die Hebamme gleich zu Hause. Auf dem Land wartete man oft auf den Sonntag.
-- **Früh gestorben:** Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im Februar 1740 mindestens 42 tot, also mehr als vier von zehn. Im Sommer 1738 starben 33 Kinder unter sieben Jahren, im Sommer davor elf. Der Kaufmann Jean Théron verlor in drei Wochen drei Kinder. Einen Grund nennt das Kirchenbuch nicht.
-- **Begraben nach Rang:** Von den 257 Toten dieser drei Jahre kamen nur 18 in eine Kirche. Zu ihnen gehörte Pétronille, die Tochter von Etiennes Pate Prunes. Sie wurde etwa 19 Jahre alt.
+- **Schnell getauft:** In Caussade kamen 367 von 550 Kindern innerhalb von zwei Tagen zur Taufe, keines später als nach acht. War ein Kind in Gefahr, taufte es die Hebamme gleich zu Hause. Auf dem Land wartete man oft auf den Sonntag.
+- **Früh gestorben:** Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren Ende 1742 mindestens 44 tot, also mehr als vier von zehn. Die Sommer waren sehr verschieden: 1738 starben von Juni bis August 33 Kinder unter sieben Jahren, 1740 nur drei. Im August und September 1741 waren es wieder 26. Der Kaufmann Jean Théron verlor 1738 in drei Wochen drei Kinder. Einen Grund nennt das Kirchenbuch nicht.
+- **Begraben nach Rang:** Von den 462 Toten dieser sechs Jahre kamen nur 27 in eine Kirche. Zu ihnen gehörte Pétronille, die Tochter von Etiennes Pate Prunes. Sie wurde etwa 19 Jahre alt.
 - **Benannt nach den Paten:** Fast jedes Kind bekam den Vornamen seines Paten oder seiner Patin. So kam Etienne zu seinem Namen: Sein Pate hieß Etienne Prunes.
-- **Schreiben als Grenze:** Von rund 700 Menschen, bei denen es für Caussade vermerkt ist, konnten nur etwa 170 sicher ihren Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
+- **Schreiben als Grenze:** Von rund 1100 Menschen, bei denen es für Caussade vermerkt ist, konnten nur etwa 270 sicher ihren Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
 
 ---
 
@@ -73,7 +73,7 @@ Drei Tage nach Carbonel starb Claire Delpech, etwa 80 Jahre alt und Witwe eines 
 
 Pierre Gouzes war sehr wahrscheinlich der Vater eines Bräutigams, der neun Monate zuvor vor der Gemeinde hatte schwören müssen. Von dieser Hochzeit ist weiter unten die Rede. Der Sohn gab also nach, als er heiraten wollte, der Vater erst kurz vor dem Tod.
 
-Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis September 1741 nur bei elf von 382 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen acht Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Zehn der elf waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
+Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis Dezember 1742 nur bei zwölf von 462 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen neun Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Elf der zwölf waren nach dem angegebenen Alter vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
 
 **Treffen vor der Stadt.** Um 1756 kamen Protestanten jedes Jahr am Gründonnerstag in Roucou zusammen, vor den Toren von Caussade. So deutet die Stadtgeschichte von 1908 einen Brief, den der Kapitän Rossal-Delisle damals aus der Karibik schrieb. 1742 nennt das Kirchenbuch dort einen Hof, der einem Sieur Rossal gehörte. Wahrscheinlich trafen sie sich also auf dem Land dieser Familie.
 
@@ -108,7 +108,7 @@ Dazu kam ein Sonderauftrag des Generalvikars.
 
 **Auch in Caussade wurde geschworen.** Am Sonntag, dem 28. Juli 1737, heirateten zwei Paare in der Kirche, in der man Etienne gerade getauft hatte. Er war 19 Tage alt. Drei der vier Brautleute mussten vorher ihren Glauben bekennen und schwören, "im Schoß der katholischen Kirche leben und sterben" zu wollen. Eine "Menge versammelter Pfarrkinder" hörte zu. Sie unterwarfen sich auch den Strafen gegen "relaps", also gegen Bekehrte, die wieder protestantisch wurden. Der Prokurator des Königs ließ den Schwur ins Kirchenbuch schreiben, um nötigenfalls darauf zurückgreifen zu können. Laurens und Marie hatten 1729 fast dasselbe versprochen, aber ohne diese Drohung.
 
-**Zwei Jahre später noch einmal.** Am Sonntag, dem 19. Juli 1739, heirateten drei weitere Paare mit demselben Schwur. Von den 58 Hochzeiten zwischen Januar 1737 und Februar 1740 waren es damit fünf. Alle fünf fanden an einem Sonntag statt, wenn die Gemeinde versammelt war. Sonst heiratete man meist am Dienstag.
+**Zwei Jahre später noch einmal.** Am Sonntag, dem 19. Juli 1739, heirateten drei weitere Paare mit demselben Schwur. Von den 121 Hochzeiten zwischen Januar 1737 und Dezember 1742 blieben es diese fünf. Alle fünf fanden an einem Sonntag statt, wenn die Gemeinde versammelt war. Sonst heiratete man meist am Dienstag, nur zwei andere Paare an einem Sonntag.
 
 **Wer schwören musste.** Bei einem der Paare kennen wir die Vorgeschichte. Der Weber Antoine Gouzes und Guillaumette Roujol ließen im Juni 1737 und im Juli 1738 zwei Töchter taufen. Der Vikar nannte die Eltern "Verlobte", nicht Eheleute. Sie lebten also ohne kirchliche Trauung zusammen. Genau das hatte Pfarrer Feyt 1728 den Reformierten vorgeworfen: Ihnen genüge der Vertrag beim Notar. Dieser Fall stützt die Annahme, dass solche Schwüre Menschen trafen, die der Kirche als Protestanten galten. Ob auch Laurens und Marie vorher ohne Trauung zusammenlebten, ist nicht bekannt.
 
@@ -126,7 +126,7 @@ Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/
 
 ### Angesehen und gut vernetzt
 
-Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren ein Notar, ein Wundarzt, ein Kaufmann und, vielleicht von Amts wegen, der Vertreter des königlichen Prokurators. Die Tochter heiratete den Sohn eines königlichen Notars. Von den 305 Vätern und Bräutigamen, die das Kirchenbuch von Januar 1737 bis Februar 1740 nennt, trugen nur 38 die Anrede "Sieur" oder "Maître". Die Cabos gehörten also zu einer kleinen gebildeten Schicht, aber nicht zum Adel und nicht zu den großen Handelshäusern.
+Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771 nach seinem Tod als "bourgeois". Seine Trauzeugen waren ein Notar, ein Wundarzt, ein Kaufmann und, vielleicht von Amts wegen, der Vertreter des königlichen Prokurators. Die Tochter heiratete den Sohn eines königlichen Notars. Von den 407 Vätern und Bräutigamen, die das Kirchenbuch von Januar 1737 bis Dezember 1742 nennt, trugen nur 50 die Anrede "Sieur" oder "Maître". Die Cabos gehörten also zu einer kleinen gebildeten Schicht, aber nicht zum Adel und nicht zu den großen Handelshäusern.
 
 **Die Tante und der Advokat.** Im Februar 1737, fünf Monate vor Etiennes Geburt, ließ der Advokat **Jean Teulières** mit seiner Frau **Jeanne Cabos** einen Sohn taufen. Sie war wahrscheinlich eine Schwester von Laurens und der kleine Pierre also Etiennes Vetter. Er wurde nur sechzehneinhalb Monate alt:
 
@@ -138,19 +138,25 @@ Laurens Cabos wird 1729, 1737 und 1747 als Kaufmann und "Sieur" bezeichnet, 1771
 
 ### Paten nur für das Kirchenbuch?
 
-Angesehene Familien wählten meist mindestens einen Paten, der den Taufeintrag auch unterschreiben konnte. Bei 41 Taufen zwischen Januar 1737 und Februar 1740 trug der Vater einen Titel oder ein angesehenes Amt. Nur bei fünf konnten beide Paten nicht schreiben (bei einer weiteren fehlt die Angabe):
+Angesehene Familien wählten meist mindestens einen Paten, der den Taufeintrag auch unterschreiben konnte. Bei 83 Taufen zwischen Januar 1737 und Dezember 1742 trug der Vater einen Titel oder ein angesehenes Amt. Nur bei 15 konnte niemand auf der Patenseite schreiben (bei einer weiteren fehlt die Angabe). In vier dieser Fälle ließ sich ein abwesender Pate vertreten. Die übrigen elf verteilen sich auf nur sieben Elternpaare:
 
 | Eltern | Taufe | Paten |
 |--------|-------|-------|
 | Jean Teulières, Advokat, und **Jeanne Cabos** | 3. Februar 1737 | der Tagelöhner Pierre Martin und **Jeanne Capsal** |
+| | 18. Juli 1741 | der Weber Pierre Gardes und **Jeanne Capsal** |
 | Antoine Thuet, Tuchunternehmer, und Jeanne Fournier | 22. Oktober 1737 | François Andrieu und **Jeanne Capsal** |
+| | 29. Mai 1740 | der Wollkämmer **Raymond Hermène** und **Jeanne Laforêt** |
+| Jacques Thuet, Perückenmacher, und eine Demoiselle Palmié | 16. November 1739 | der Wollkämmer **Raymond Hermène** und **Jeanne Laforêt** |
 | Pierre Calvet, Bürger, und Anne Boudet | 27. April 1738 | der Fuhrmann Jean Massip und Jeanne Sabatié |
+| | 8. März 1741 | der Maurer Pierre Jougla und **Marie Conte** |
+| | 8. Juni 1742 | Bernard Rau und Pétronille Pau |
+| Pierre Boudet, Kaufmann, und Anne Duc | 2. Juli 1740 | der Bauer Pierre Bergines und **Marie Conté** |
 | Jean Rigal, "Sieur", und Marie Teulières | 12. August 1739 | der Küfer Thomas Dubroy und Jeanne Mauruc |
-| Jacques Thuet, Perückenmacher, und eine Demoiselle Palmié | 16. November 1739 | der Wollkämmer Raymond Hermène und Jeanne Laforêt |
+| Bernard Pomiés, Kaufmann, und Marie Sol | 6. Mai 1742 | der Arbeiter Bernard Couderc und Marguerite Linon |
 
-Teulières, Thuet, Fournier, Boudet und Palmié sind in Caussade Namen von Protestanten und "Neubekehrten". Zwei der Paare nahmen sogar dieselbe Patin. Und der Küfer Dubroy hatte 1737 selbst öffentlich schwören müssen. Vielleicht sollten diese Paten nur die Vorschrift erfüllen, damit der Eintrag gültig war. Beweisen lässt sich das nicht.
+Teulières, Thuet, Fournier, Boudet und Palmié sind in Caussade Namen von Protestanten und "Neubekehrten". Sechs der sieben Paare tragen einen davon. Und der Küfer Dubroy hatte 1737 selbst öffentlich schwören müssen. Vielleicht sollten diese Paten nur die Vorschrift erfüllen, damit der Eintrag gültig war. Beweisen lässt sich das nicht. Bei anderen Taufen hatten fünf dieser Paare einen Paten, der schreiben konnte.
 
-**Einige dieser Paten kannten sich.** Jeanne Capsal hielt auch 1739 und 1741 Kinder der Jeanne Cabos über die Taufe. Raymond Hermène und Jeanne Laforêt standen 1740 noch einmal bei Antoine Thuet Pate. Und als Jeanne Capsal am 1. August 1741 heiratete, war Raymond Hermène einer ihrer vier Trauzeugen:
+**Einige dieser Paten kannten sich.** Jeanne Capsal steht dreimal in der Tabelle und war 1739 auch Patin bei einem weiteren Kind der Jeanne Cabos. Raymond Hermène und Jeanne Laforêt standen in beiden Familien Thuet gemeinsam Pate, Marie Conté wahrscheinlich bei Calvet und bei Boudet. Und als Jeanne Capsal am 1. August 1741 heiratete, war Raymond Hermène einer ihrer vier Trauzeugen:
 
 ![Heirat der Jeanne Capsal 1741](images/heirat-jeanne-capsal-1741.jpg)
 

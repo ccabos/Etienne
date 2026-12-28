@@ -838,7 +838,7 @@ catherine de Bee[?] qui n'ont sçeu signer   Feyt Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-27.1 | Guillaume delhéres | Kind | Caussade |  |
-| C1737b-27.2 | guillaume delhés | Vater | maître serrurier (Schlossermeister); Caussade |  |
+| C1737b-27.2 | guillaume delhés | Vater | maître serrurier (Schlossermeister); Caussade | Guillaume Deilhes, Schlosser |
 | C1737b-27.3 | marie valette | Mutter | Caussade |  |
 | C1737b-27.4 | guillaume Couronne | Pate | Belfort; kann nicht unterschreiben |  |
 | C1737b-27.5 | catherine de Bee | Patin | kann nicht unterschreiben; Lesung unsicher |  |
@@ -1345,7 +1345,7 @@ non signés pour ne sçavoir.   Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737b-45.1 | Marguerite Laveyrie | Kind | Grifolet (Caussade) |  |
-| C1737b-45.2 | pierre Laveyrie | Vater | tailleur (Schneider); Grifolet (Caussade) |  |
+| C1737b-45.2 | pierre Laveyrie | Vater | tailleur (Schneider); Grifolet (Caussade) | Pierre Laveyrie, Schneider |
 | C1737b-45.3 | catherine mour[…] | Mutter | Grifolet (Caussade); Lesung unsicher |  |
 | C1737b-45.4 | pierre barrau | Pate | Saint-Martin; kann nicht unterschreiben |  |
 | C1737b-45.5 | marguerite catusse | Patin | Moulet (Caussade); kann nicht unterschreiben |  |

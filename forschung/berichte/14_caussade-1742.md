@@ -105,7 +105,7 @@ Eine Verbindung zu Etiennes Familie nennt weiterhin kein Eintrag.
 
 **Schreiben.** 67 von 197 Männern und 11 von 70 Frauen, bei denen es vermerkt ist, können unterschreiben. Seit Januar 1737 sind es 208 von 708 Männern und 60 von 401 Frauen. Anne Barthoumieu, Annes Patin, gehört zu den wenigen Frauen.
 
-**Berufe.** Für 1737 bis 1742 sind 430 Väter und Bräutigame bekannt: 210 Handwerker, Müller, Wirte oder Fuhrleute, 88 Tagelöhner, 50 mit der Anrede „Sieur“ oder „Maître“, 45 Bauern und Pächter ([Berufsstatistik](../personen/berufe.md)).
+**Berufe.** Für 1737 bis 1742 sind 407 Väter und Bräutigame bekannt: 198 Handwerker, Müller, Wirte oder Fuhrleute, 75 Tagelöhner und Arbeiter, 51 Bauern und Pächter, 50 mit der Anrede „Sieur“ oder „Maître“ ([Berufsstatistik](../personen/berufe.md)).
 
 ## 8. Eine Berichtigung
 

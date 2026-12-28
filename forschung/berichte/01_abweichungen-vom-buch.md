@@ -142,3 +142,25 @@ Ebenfalls seit dem 28. Dezember 2026 im Buch. Grundlage ist [Bericht 14](14_caus
 | Annes Paten kommen nicht vor | der Kaufmann Jacques Darquier und seine Frau Anne Barthoumieu; der Name Darquier war mit den Palmié in Berlin und Caussade verschwägert | ein kurzer Absatz und eine Zeile auf der Seite „Netzwerk“, mit dem Hinweis, dass die Verwandtschaft nicht belegt ist |
 | Treffen der Protestanten in Roucou | 1742 gehört dort ein Hof einem Sieur Rossal; ein Rossal-Delisle schrieb den Brief von 1756 | ein Satz |
 | Quellenseite: Kirchenbuch Caussade bis September 1741 | lückenlos bis Dezember 1742 | Zeitraum anpassen |
+
+## Erledigt: die Zahlen im Buch bis Ende 1742
+
+Die Statistiken auf der Startseite und im Kapitel „Caussade im 18. Jahrhundert“ endeten im Februar 1740 oder im September 1741. Seit dem 28. Dezember 2026 beruhen alle auf den lückenlosen Seiten vom 3. Januar 1737 bis zum 29. Dezember 1742, deutsch und englisch.
+
+| Angabe | vorher | jetzt |
+|---|---|---|
+| Väter und Bräutigame | 305 | 407 |
+| davon Handwerker, Müller, Wirte, Fuhrleute | 156 (51 %) | 198 (49 %) |
+| davon Bauern und Pächter | 43 (14 %) | 51 (13 %) |
+| davon Tagelöhner und Arbeiter | 48 (16 %) | 75 (18 %) |
+| davon „Sieur“ oder „Maître“ | 38 (12 %) | 50 (12 %) |
+| binnen zwei Tagen getauft | 196 von 281 | 367 von 550 |
+| Kinder von 1737, die nachweislich gestorben sind | 42 von 99 | 44 von 99 |
+| in einer Kirche begraben | 18 von 257 | 27 von 462 |
+| „in der Gemeinschaft der Kirche“ gestorben | 11 von 382 | 12 von 462 |
+| Hochzeiten mit Glaubensschwur | 5 von 58 | 5 von 121 |
+| sicher schreibkundig | etwa 170 von 700 | etwa 270 von 1100 |
+| Taufen in angesehenen Häusern | 41 | 83 |
+| davon ohne schreibkundigen Paten | 5 | 15, davon 4 mit einem Vertreter |
+
+**Wie gezählt wurde.** Vor der Zählung sind in der Personendatenbank 23 Männer zusammengeführt worden, die wegen einer abweichenden Schreibung doppelt vorkamen, zum Beispiel „Bosq“ und „Bosc“. Von 1741 an nennt der Vikar manchen Mann „travailleur“ (Arbeiter), der vorher „laboureur“ (Bauer mit eigenem Gespann) hieß. Er zählt weiter als Bauer. Umgekehrt kommt der Wechsel nicht vor.

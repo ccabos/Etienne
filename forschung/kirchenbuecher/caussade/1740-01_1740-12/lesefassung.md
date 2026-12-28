@@ -3950,7 +3950,7 @@ Lacroix vic.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1740-130.1 | Michel Lugan | Bräutigam | Lugan-Bas (Monteils) |  |
+| C1740-130.1 | Michel Lugan | Bräutigam | Lugan-Bas (Monteils) | Michel Lugan, Bauer mit eigenem Gespann |
 | C1740-130.2 | jean Lugan | Vater des Bräutigams | travailleur (Arbeiter); Lugan-Bas (Monteils) |  |
 | C1740-130.3 | jeanne cayla | Mutter des Bräutigams | Lugan-Bas (Monteils) |  |
 | C1740-130.4 | Raymonde canihac | Braut | Grieumard (Caussade) |  |
@@ -4206,7 +4206,7 @@ Feyt curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-137.1 | jean quercy | Kind | Bouys (Caussade) |  |
-| C1740-137.2 | pierre | Vater | brassier (Tagelöhner); Bouys (Caussade) |  |
+| C1740-137.2 | pierre | Vater | brassier (Tagelöhner); Bouys (Caussade) | Pierre Quercy, Tagelöhner |
 | C1740-137.3 | marie d'Arados | Mutter | Bouys (Caussade) |  |
 | C1740-137.4 | jean Arados | Pate | Labenche; kann nicht unterschreiben |  |
 | C1740-137.5 | anne Treilhes | Patin | kann nicht unterschreiben |  |
@@ -4787,7 +4787,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-156.1 | Jean Longuairou | Kind | Sol (Caussade) | Jean Longairou (Kind) |
-| C1740-156.2 | ponset Longuairou | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) | Ponset Longairou, Bauer mit eigenem Gespann |
+| C1740-156.2 | ponset Longuairou | Vater | laboureur (Bauer mit eigenem Gespann); Sol (Caussade) | Ponsian Longairou, Bauer mit eigenem Gespann |
 | C1740-156.3 | marie baduel | Mutter | Sol (Caussade) | Marie Baduel, verh. Longairou |
 | C1740-156.4 | jean baduel | Pate | Saint-Vincent; kann nicht unterschreiben |  |
 | C1740-156.5 | petronille Longuairou | Patin | kann nicht unterschreiben |  |
@@ -5389,7 +5389,7 @@ Lacroix vic.   pierre bories
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-177.1 | pierre bories | Kind | Caussade |  |
-| C1740-177.2 | joseph bories | Vater | peigneur de laine (Wollkämmer); Caussade |  |
+| C1740-177.2 | joseph bories | Vater | peigneur de laine (Wollkämmer); Caussade | Joseph Boriès, Wollkämmer |
 | C1740-177.3 | toinette Alvie | Mutter | Caussade; Lesung unsicher |  |
 | C1740-177.4 | pierre bories | Pate | unterschreibt |  |
 | C1740-177.5 | jeanne bec | Patin | kann nicht unterschreiben |  |
@@ -5508,7 +5508,7 @@ Lacroix vic.
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1740-181.1 | catherine poujar | verstorben | Caussade; 15 Monate alt |  |
-| C1740-181.2 | jean poujar | Vater | serrurier (Schlosser); Caussade |  |
+| C1740-181.2 | jean poujar | Vater | serrurier (Schlosser); Caussade | Jean Poujard, Schlosser |
 | C1740-181.3 | Marie Miquel | Mutter | Caussade |  |
 | C1740-181.4 | jean poujar | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1740-181.5 | jacques Miquel | Zeuge/Zeugin | kann nicht unterschreiben |  |

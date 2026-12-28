@@ -1637,7 +1637,7 @@ Lacroix vic‹aire›   [links:] ne varietur   Liausu juge
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-53.1 | jean bajol | verstorben | Caussade; 10 Monate alt |  |
-| C1737a-53.2 | autre jean bajol hote | Vater | hôte (Gastwirt); Caussade | Jean Bajol, Gastwirt |
+| C1737a-53.2 | autre jean bajol hote | Vater | hôte (Gastwirt); Caussade | Jean Bajol, Gastwirt und Kaufmann |
 | C1737a-53.3 | jeanne Lacombe | Mutter | Caussade | Jeanne Lacombe, verh. Bajol |
 | C1737a-53.4 | jean courtés | Zeuge/Zeugin | kann nicht unterschreiben |  |
 

@@ -83,7 +83,7 @@ Wie die Delpech in das Umfeld der Familie passen, zeigt das Kapitel [Das Netzwer
 | **Jean Cabos** | Sohn | ca. 1730? - vor 12/1797 | [Hochzeit 1760](hochzeit-jean-1760.md) |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin |
 | **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
-| **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | ca. 1742 - ? | Heirat 1771 |
+| **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |
 
 ---
 

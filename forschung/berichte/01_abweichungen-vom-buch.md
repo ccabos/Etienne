@@ -122,23 +122,23 @@ Der Abschnitt „Besonders bemerkenswert: Der Schulmeister“ ist im Buch entfal
 
 Quelle: [C1737](../kirchenbuecher/caussade/1737-06_1737-08/lesefassung.md)
 
-## Offen: was aus Bericht 13 ins Buch gehört
+## Erledigt: was aus Bericht 13 ins Buch kam
 
-Noch **nicht** im Buch, weil die Zustimmung fehlt. Grundlage ist [Bericht 13](13_caussade-1741-1742.md).
+Seit dem 28. Dezember 2026 im Buch, deutsch und englisch. Grundlage ist [Bericht 13](13_caussade-1741-1742.md).
 
-| Im Buch | Nach den neuen Seiten | Vorschlag |
+| Bisher im Buch | Nach den neuen Seiten | Geändert |
 |---|---|---|
 | Der Schulmeister heißt „Lacoste-**Monlauzun**“ (Seiten „Caussade im 18. Jahrhundert“ und „Netzwerk“, deutsch und englisch) | So schreibt es der Vikar. Der Mann selbst unterschreibt „Lacostemonlauzeur“, 1908 steht „Lacoste-**Monlausur**“ | Schreibung berichtigen |
 | Über das Leben der Patin nach 1740 steht nichts | Ihr Sohn Jean war 1791 Abgeordneter in Paris | ein Satz auf der Seite „Caussade im 18. Jahrhundert“ |
 | Agnes Palmié als Patin von 1793 ist der einzige persönliche Kontakt der Berliner Palmié im Buch | Schon 1741 war sehr wahrscheinlich der Berliner Palmié Pate in Caussade | ein kurzer Absatz dort und eine Zeile auf der Seite „Netzwerk“ |
 
-## Offen: was aus Bericht 14 ins Buch gehört
+## Erledigt: was aus Bericht 14 ins Buch kam
 
-Ebenfalls noch **nicht** im Buch. Grundlage ist [Bericht 14](14_caussade-1742.md).
+Ebenfalls seit dem 28. Dezember 2026 im Buch. Grundlage ist [Bericht 14](14_caussade-1742.md).
 
-| Im Buch | Nach den neuen Seiten | Vorschlag |
+| Bisher im Buch | Nach den neuen Seiten | Geändert |
 |---|---|---|
 | Anne Cabos, „um 1742“ geboren (Startseite, Stammbaum, „Caussade im 18. Jahrhundert“, Netzwerk, deutsch und englisch) | **geboren am 20. September 1742, getauft am 21. September 1742 in Caussade** (C1742-125) | Datum eintragen, den Eintrag im Bild zeigen |
 | Annes Paten kommen nicht vor | der Kaufmann Jacques Darquier und seine Frau Anne Barthoumieu; der Name Darquier war mit den Palmié in Berlin und Caussade verschwägert | ein kurzer Absatz und eine Zeile auf der Seite „Netzwerk“, mit dem Hinweis, dass die Verwandtschaft nicht belegt ist |
 | Treffen der Protestanten in Roucou | 1742 gehört dort ein Hof einem Sieur Rossal; ein Rossal-Delisle schrieb den Brief von 1756 | ein Satz |
-| Quellenseite: Kirchenbuch Caussade bis März 1742 | lückenlos bis Dezember 1742 | Zeitraum anpassen |
+| Quellenseite: Kirchenbuch Caussade bis September 1741 | lückenlos bis Dezember 1742 | Zeitraum anpassen |

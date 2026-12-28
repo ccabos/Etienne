@@ -15,7 +15,7 @@ graph TD
     H1 --> C["👤 Etienne Cabos<br/>1737-1808<br/>⭐ Caussade 🪦 Berlin"]
     H1 --> S1["👦 Jean Cabos<br/>~1730 - before Dec. 1797<br/>⭐🪦 Caussade"]
     H1 --> S2["👦 Pierre Cabos<br/>1747-?<br/>⭐ Caussade"]
-    H1 --> S3["👧 Anne Cabos<br/>~1742-?<br/>⭐ Caussade"]
+    H1 --> S3["👧 Anne Cabos<br/>1742-?<br/>⭐ Caussade"]
     H1 --> S4["👤 ??? Cabos<br/>?-1769<br/>🪦 Cap-Français"]
 
     S3 --> H4["💒 Marriage<br/>Oct 2, 1771<br/>Réalville"]
@@ -159,8 +159,9 @@ graph TD
 
 [→ Caussade in the 18th Century](caussade.md)
 
-#### 👧 Anne Cabos (~1742-?)
-- **Birth:** ca. 1742 (calculated from the age given as "about 29 years" in the marriage entry)
+#### 👧 Anne Cabos (1742-?)
+- **Birth:** September 20, 1742 in Caussade
+- **Baptism:** September 21, 1742; godparents were the merchant Jacques Darquier and his wife Anne Barthoumieu
 - **Marriage:** October 2, 1771 in Saint-Jean de Réalville (near Caussade) with **Pierre Lacombe**
 - **Husband:** Pierre Lacombe (ca. 1736), son of Antoine Lacombe of Caussade
 - **Special Note:** The marriage required an episcopal **dispensation for consanguinity in the third degree** - the Cabos and Lacombe families were therefore related

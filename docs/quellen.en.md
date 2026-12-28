@@ -8,6 +8,7 @@
 |--------|-------------|------|
 | Kirchenbuch Réalville | Marriage record Laurens Cabos and Marie Rey | July 14, 1729 |
 | Kirchenbuch Caussade | Baptism record Etienne Cabos | July 10, 1737 |
+| Kirchenbuch Caussade | Baptism record Anne Cabos | September 21, 1742 |
 | Kirchenbuch Caussade | Baptism record Pierre Cabos | November 1, 1747 |
 | Notary Lacombe, Caussade | Marriage contract Jean Cabos and Jeanne Fournier (modern extract only) | February 3, 1760 |
 | Protestant register Montauban (1757-1764) | Wedding of Jean Cabos by Pastor Lafond ("au Désert") | February 8, 1760 |
@@ -19,7 +20,7 @@
 | Source | What it contains | Period |
 |--------|------------------|--------|
 | Parish register Réalville | Weddings and baptisms after the parents' marriage, for comparison | July 1729 to June 1731 |
-| Parish register Caussade | All entries before and after Etienne's baptism, among them the baptism and death of Pierre Teulières, the five weddings with an oath of 1737 and 1739, the deathbed conversions of 1740, the marriage of Etienne's godmother, the death of his godfather and the Thuet and Palmié families | January 1737 to September 1741 |
+| Parish register Caussade | All entries before and after Etienne's baptism, among them the baptism and death of Pierre Teulières, the five weddings with an oath of 1737 and 1739, the deathbed conversions of 1740, the marriage of Etienne's godmother, the death of his godfather and the Thuet and Palmié families | January 1737 to December 1742 |
 | Parish register Saint-Sernin de Montevols | The farm of the "Sieur Cabos" (1734), the farm of the doctor Palmié (1736) | January 1731 to February 1738 |
 | Parish register Saint-Sernin de Montevols | Single pages for comparison | January to September 1755 |
 | Parish register Saint-Sernin de Montevols | The parish shortly before and at the start of the Revolution | September 1787 to December 1789 |
@@ -158,7 +159,7 @@ These databases demonstrably or very probably contain material on the Cabos fami
 | [Archion](https://www.archion.de/) / Landeskirchliches Archiv Greifswald | Church registers of the Stettin garrison parish (the originals are held there) |
 | Geheimes Staatsarchiv PK Berlin / Ancestry | Prussian **military church registers** (filmed by the Mormons, partly online at Ancestry) - possible regimental records |
 | [Archives du Parlement de Toulouse (sacs à procès)](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110) | Possible condemnation par contumace of the brother "executed in effigy" |
-| [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) | Church registers of Caussade/Réalville: baptism of Anne (~1742), burial of Laurens (1760-1771), possibly further siblings |
+| [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) | Church registers of Caussade/Réalville: burial of Laurens (1760-1771), possibly further siblings |
 | [FamilySearch](https://www.familysearch.org/) | Digitized [Isenburg pass of 1780](https://familysearch.org/ark:/61903/3:1:3QS7-89QV-ZV7J?i=404&cc=2037907) and Tarn-et-Garonne registers |
 
 ---

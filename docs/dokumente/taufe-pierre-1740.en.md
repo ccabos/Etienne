@@ -83,7 +83,7 @@ The chapter [The Network](../netzwerk.md) shows how the Delpechs fit into the fa
 | **Jean Cabos** | Son | ca. 1730? - before 12/1797 | [Marriage 1760](hochzeit-jean-1760.md) |
 | **Etienne Cabos** | Son | 1737 - 1808 | Baptism 1737, Death Berlin |
 | **Pierre Cabos** | Son | 1747 - ? | Baptism 1747 |
-| **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | ca. 1742 - ? | Marriage 1771 |
+| **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | 1742 - ? | Baptism 1742, marriage 1771 |
 
 ---
 

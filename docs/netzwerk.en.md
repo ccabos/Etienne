@@ -18,7 +18,7 @@ Four things stand out:
 1. **The family had connections in both directions.** One godfather lived on Grenada, one brother died in Cap-Français, and Etienne went to Stettin.
 2. **The Thuet family links both sides.** One brother traded in the Caribbean, the other with Berlin. One Thuet was the uncle of Jean's wife, another was married to a Palmié in 1739.
 3. **Cabos and Palmié already had land in the same small parish in 1734.** This was three years before Etienne's birth. The lawyer Teulières owned a farm there too.
-4. **In the end the circle closes.** In 1793 a Palmié from Berlin was godmother to Etienne's youngest son. The Palmié wine merchants came from Caussade.
+4. **In the end the circle closes.** The Palmié wine merchants came from Caussade. In 1741 the Berlin Palmié was very probably godfather to a child in Etienne's home town, and in 1793 a Palmié from Berlin was godmother to his youngest son.
 
 ---
 
@@ -30,16 +30,17 @@ Four things stand out:
 | Teulières | Jeanne Cabos is the wife of the lawyer Jean in 1737, their son Pierre dies in 1738, a son Jean is baptised in 1739, a daughter Jeanne in 1741; cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert"; the lawyer is probably buried without church honours in 1743 |
 | Fournier | Jeanne marries Jean Cabos in 1760 | off the council in 1682 and 1717 |
 | Thuet | Antoine is the uncle of Jean's wife; in 1737 his own wife is also called Jeanne Fournier | cloth manufacturer and merchants, letters about Etienne; the same godmother as the Teulières; a witness at her wedding in 1741 is the godfather of two Thuet children; the wigmaker Jacques is married to a Palmié in 1739 |
-| Palmié | land in the same parish as the Cabos (1731-1736); Agnes is godmother to Etienne's youngest son in 1793 | one branch stayed in Caussade, among them the doctor Thomas; another went to Berlin as wine merchants; probably related to the Thuet by two marriages |
+| Palmié | land in the same parish as the Cabos (1731-1736); Agnes is godmother to Etienne's youngest son in 1793 | one branch stayed in Caussade, among them the doctor Thomas; another went to Berlin as wine merchants; in 1741 the Berlin merchant Jean-Michel is very probably godfather to the doctor's son; probably related to the Thuet by two marriages |
+| Darquier | the merchant Jacques and his wife Anne Barthoumieu are Anne's godparents in 1742 | Marie Darquier was the wife of the Berlin apothecary Antoine Palmié, Isabeau that of a Michel Palmié in Caussade in 1706 |
 | Delpech | godparents of Pierre in 1747: Jeanne and two men called Pierre | a Delpech arrests Pastor Rochette in 1761 |
-| Saint-Geniès | Claire, daughter of the merchant Antoine, is Etienne's godmother in 1737 | Claire marries the schoolmaster Lacoste-Monlauzun in 1740; in 1761 a surgeon on the council |
+| Saint-Geniès | Claire, daughter of the merchant Antoine, is Etienne's godmother in 1737 | Claire marries the schoolmaster Lacoste-Monlausur in 1740, their son Jean is a deputy in Paris in 1791; in 1761 a surgeon on the council |
 | Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; dies in April 1741 and is buried in the parish church, like his daughter. So Etienne Cabos, later a barber and dentist, cannot have learned from him |
 | Rey | family of the mother Marie; "M." or "A. Rey" signs in 1771 | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
 | Larrieu | in 1730 in Réalville and in 1739 in Caussade Marianne Larrieu signs as the wife of a Cabos ("Larieu de cabos"), in 1771 a "Cabos de Larrieu" signs at Anne's wedding | notary in Réalville; probably related to the Cabos by two marriages |
 | Bribes | Marie Cabos is the wife of the dyer Hugues in 1737 | perhaps another sister of Laurens |
 | Olieu | sharecroppers of Sieur Cabos in Saint-Sernin, 1734 | peasant family with at least six children |
 
-The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Delpech, Saint-Geniès and Rey.
+The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Darquier, Delpech, Saint-Geniès and Rey.
 
 ---
 
@@ -49,7 +50,7 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. The hanging in effigy comes from the letters of the Thuet and Palmié families. For the death the town history of 1908 gives no reference (p. 258); it probably comes from the same letters. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
-**Conjecture** applies to nine links:
+**Conjecture** applies to ten links:
 
 - The condemned elder brother and the man who died in Cap-Français may be the same person.
 - Antoine Thuet and Thomas Thuet were probably related.
@@ -60,6 +61,7 @@ The same name does not always mean the same family. In the right-hand column, ki
 - Jeanne Cabos, wife of the lawyer Teulières, was probably a sister of Laurens. This would explain why the Teulières are called cousins of the family in 1760.
 - The "Sieur Cabos" with the farm in Saint-Sernin was most likely Laurens. The first name is missing.
 - The doctor Thomas Palmié probably belonged to the same family as the Berlin wine merchants. The exact degree is unknown.
+- The absent godfather Jean-Michel Palmié of 1741 was very probably the Berlin wine merchant. The baptism entry does not say where he lived.
 
 !!! tip "What would complete the network"
     The most promising sources are the Caussade baptisms from 1729 to 1736, which might name the elder brother, the Protestant registers from 1763, and the burial entries of Cap-Français from December 1769.

@@ -103,6 +103,13 @@ Son of Laurens Cabos (merchant) and Marie Rey
 </div>
 
 <div class="timeline-item right" style="margin-top: 10px;">
+<div class="timeline-year">1742</div>
+<div class="timeline-event">👶 <a href="../dokumente/hochzeit-anne-1771/#annes-baptism-1742">Baptism Anne Cabos</a></div>
+<div class="timeline-location">September 21 - Caussade</div>
+Younger sister of Etienne
+</div>
+
+<div class="timeline-item left" style="margin-top: 10px;">
 <div class="timeline-year">1747</div>
 <div class="timeline-event">👶 <a href="../dokumente/taufe-pierre-1740/">Baptism Pierre Cabos</a></div>
 <div class="timeline-location">November 1 - Caussade</div>
@@ -110,7 +117,7 @@ Younger brother of Etienne.<br>
 The godfather lives on Grenada in the Caribbean
 </div>
 
-<div class="timeline-item left" style="margin-top: 10px;">
+<div class="timeline-item right" style="margin-top: 10px;">
 <div class="timeline-year">1760</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-jean-1760/">Wedding Jean Cabos</a></div>
 <div class="timeline-location">February 3/8 - Caussade</div>
@@ -329,6 +336,7 @@ Burial on December 24, 1866
 | Year | Age | Event | Place |
 |------|-------|----------|-----|
 | 1737 | 0 | Birth & Baptism | Caussade, France |
+| 1742 | 5 | Sister Anne born | Caussade |
 | 1747 | 10 | Brother Pierre born | Caussade |
 | 1760 | 23 | Brother Jean marries Jeanne Fournier | Caussade |
 | 1761-62 | 24-25 | Rochette Affair - Executions | Caussade/Toulouse |

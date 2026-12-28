@@ -136,7 +136,7 @@ Früher stützte sich diese Seite auf eine Sterbeurkunde von 1796. Dieser Beleg 
 | **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737-1808 | Taufe 1737, Tod Berlin 1808 |
 | **[Pierre Cabos](taufe-pierre-1740.md)** | Sohn | 1747 - ? | Taufe 1747 |
-| **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | ca. 1742 - ? | Heirat 1771 |
+| **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |
 
 ### Soziales Netzwerk
 

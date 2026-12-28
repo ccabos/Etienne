@@ -137,7 +137,7 @@ def clean_markdown(text, file_dir):
     def merge_italic_into_bq(m):
         bq_block = m.group(1).rstrip('\n')
         italic = m.group(2)
-        return bq_block + '\n>\n> ' + italic + '\n'
+        return bq_block + '\n>\n> ' + italic + '\n\n'   # blank line: the next paragraph stays outside the box
     # Run repeatedly so consecutive translations get merged in turn
     prev = None
     while prev != text:
@@ -152,7 +152,7 @@ def clean_markdown(text, file_dir):
     def merge_uebersetzung(m):
         bq_block = m.group(1).rstrip('\n')
         translation = m.group(2)
-        return bq_block + '\n>\n> ' + translation + '\n'
+        return bq_block + '\n>\n> ' + translation + '\n\n'
     text = bq_uebersetzung_pattern.sub(merge_uebersetzung, text)
 
     # Admonitions: render as bold-italic intro paragraph (NOT blockquote/transcript box)

@@ -60,10 +60,24 @@ The remainder of the text records:
 | Fact | Details |
 |------|---------|
 | **Name** | Anne Cabos |
-| **Birth** | ca. 1742 (calculated from the age given as "about 29 years") |
+| **Birth** | September 20, 1742 in Caussade |
+| **Baptism** | September 21, 1742 in Caussade |
+| **Godparents** | Jacques Darquier, merchant, and his wife Anne Barthoumieu |
 | **Parents** | Laurens Cabos and Marie Rey (identical with Etienne's parents) |
 | **Marriage** | October 2, 1771 in Saint-Jean de Réalville |
 | **Husband** | Pierre Lacombe (ca. 1736), son of Antoine Lacombe of Caussade |
+
+### Anne's Baptism 1742
+
+![Baptism entry Anne Cabos 1742](../images/taufe-anne-1742.jpg){ loading=lazy }
+
+*Baptism entry in the parish register of Caussade, September 21, 1742. The godparents' signatures are at the bottom right.*
+
+> *"Anne cabos fille du sieur Laurens cabos marchand et de demoiselle marie rey mariés de cette ville est née Le vingtieme septembre mil sept cents quarante deux et a été baptisée Le Lendemain, parrain Le sieur Jacques darquier marchand, marreine Anne barthoumieu son epouse soussignés."*
+
+*Anne Cabos, daughter of Sieur Laurens Cabos, merchant, and Demoiselle Marie Rey, a married couple of this town, was born on September 20, 1742 and baptized the following day. Godfather: Sieur Jacques Darquier, merchant. Godmother: Anne Barthoumieu, his wife. Both have signed.*
+
+So the age in the marriage entry is correct: Anne had turned 29 twelve days before the wedding. She was five years younger than Etienne. In the years between, Laurens and Marie had no other child baptized in Caussade. The chapter [Caussade in the 18th Century](../caussade.md#annes-godparents) explains who the godparents were.
 
 ### Both Parents Were Probably Dead by 1771
 
@@ -101,10 +115,9 @@ Unlike brother Jean, who was married in a Protestant ceremony "in the Désert" (
 | **Jean Cabos** | Son | ca. 1730? - before December 1797 | Marriage 1760, death of his widow 1797 |
 | **Etienne Cabos** | Son | 1737 - 1808 | Baptism 1737, death Berlin 1808 |
 | **Pierre Cabos** | Son | 1747 - ? | Baptism 1747 |
-| **Anne Cabos** | Daughter | ca. 1742 - ? | Marriage 1771 |
+| **Anne Cabos** | Daughter | 1742 - ? | Baptism 1742, marriage 1771 |
 
 !!! question "Open questions"
-    - **Baptismal entry Anne**: Anne's baptism (ca. 1742) should be found in the church register of Caussade
     - **Descendants**: Did Anne and Pierre Lacombe have children?
     - **The degree of kinship**: Through whom exactly were Lacombe and Cabos related in the third degree? The answer could reveal further family members
     - **Death date Laurens**: The burial entry of Laurens Cabos (between 1760 and 1771) should be found in Caussade
@@ -114,6 +127,7 @@ Unlike brother Jean, who was married in a Protestant ceremony "in the Désert" (
 ## Sources
 
 - Church register of Saint-Jean de Réalville, marriage entry October 2, 1771
+- Parish register of Caussade, baptism entry September 21, 1742
 - Tarn-et-Garonne, France, birth, marriage and death registers, 1750-1912
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 

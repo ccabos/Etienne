@@ -136,7 +136,7 @@ This page used to rely on a death certificate of 1796. That evidence falls away,
 | **Jean Cabos** | Son | ca. 1730? - before December 1797 | Marriage 1760, death of his widow 1797 |
 | **Etienne Cabos** | Son | 1737-1808 | Baptism 1737, Death Berlin 1808 |
 | **[Pierre Cabos](taufe-pierre-1740.md)** | Son | 1747 - ? | Baptism 1747 |
-| **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | ca. 1742 - ? | Marriage 1771 |
+| **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | 1742 - ? | Baptism 1742, marriage 1771 |
 
 ### Social Network
 

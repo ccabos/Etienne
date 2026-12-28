@@ -60,10 +60,24 @@ Der weitere Text vermerkt:
 | Fakt | Details |
 |------|---------|
 | **Name** | Anne Cabos |
-| **Geburt** | ca. 1742 (aus der Altersangabe "etwa 29 Jahre" errechnet) |
+| **Geburt** | 20. September 1742 in Caussade |
+| **Taufe** | 21. September 1742 in Caussade |
+| **Paten** | Jacques Darquier, Kaufmann, und seine Frau Anne Barthoumieu |
 | **Eltern** | Laurens Cabos und Marie Rey (identisch mit Etiennes Eltern) |
 | **Hochzeit** | 2. Oktober 1771 in Saint-Jean de Réalville |
 | **Ehemann** | Pierre Lacombe (ca. 1736), Sohn von Antoine Lacombe aus Caussade |
+
+### Annes Taufe 1742
+
+![Taufeintrag Anne Cabos 1742](../images/taufe-anne-1742.jpg){ loading=lazy }
+
+*Taufeintrag im Kirchenbuch von Caussade, 21. September 1742. Unten rechts die Unterschriften der Paten.*
+
+> *"Anne cabos fille du sieur Laurens cabos marchand et de demoiselle marie rey mariés de cette ville est née Le vingtieme septembre mil sept cents quarante deux et a été baptisée Le Lendemain, parrain Le sieur Jacques darquier marchand, marreine Anne barthoumieu son epouse soussignés."*
+
+*Anne Cabos, Tochter des Sieur Laurens Cabos, Kaufmann, und der Demoiselle Marie Rey, Eheleute in dieser Stadt, ist am 20. September 1742 geboren und am folgenden Tag getauft worden. Pate: der Sieur Jacques Darquier, Kaufmann. Patin: Anne Barthoumieu, seine Frau. Beide haben unterschrieben.*
+
+Das Alter im Heiratseintrag stimmt also: Anne war zwölf Tage vor der Hochzeit 29 geworden. Zwischen Etienne und ihr liegen fünf Jahre. In dieser Zeit ließen Laurens und Marie in Caussade kein anderes Kind taufen. Wer die Paten waren, steht im Kapitel [Caussade im 18. Jahrhundert](../caussade.md#annes-paten).
 
 ### Die Eltern waren 1771 wohl beide tot
 
@@ -101,10 +115,9 @@ Anders als Bruder Jean, der 1760 "im Désert" (im Untergrund) protestantisch get
 | **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin 1808 |
 | **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
-| **Anne Cabos** | Tochter | ca. 1742 - ? | Heirat 1771 |
+| **Anne Cabos** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |
 
 !!! question "Offene Fragen"
-    - **Taufeintrag Anne**: Annes Taufe (ca. 1742) müsste sich im Kirchenregister von Caussade finden lassen
     - **Nachkommen**: Hatten Anne und Pierre Lacombe Kinder?
     - **Der Verwandtschaftsgrad**: Über wen genau waren Lacombe und Cabos im dritten Grad verwandt? Die Antwort könnte weitere Familienmitglieder erschließen
     - **Sterbedatum Laurens**: Der Begräbniseintrag von Laurens Cabos (zwischen 1760 und 1771) müsste in Caussade zu finden sein
@@ -114,6 +127,7 @@ Anders als Bruder Jean, der 1760 "im Désert" (im Untergrund) protestantisch get
 ## Quellen
 
 - Kirchenregister Saint-Jean de Réalville, Heiratseintrag 2. Oktober 1771
+- Kirchenbuch Caussade, Taufeintrag 21. September 1742
 - Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)
 

@@ -27,7 +27,7 @@ The [Bulletin of 1907](bulletin-1907.md) reports that Etienne's **older brother*
 - **Judgment registers of the Parlement de Toulouse (Série B)** - this is where the actual condemnation in absentia and its execution "in effigy" would be recorded. These registers are largely **not yet digitized** and must be consulted in the reading room in Toulouse.
 - **[Sacs à procès of the Parlement de Toulouse](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110)** (case-file finding aid, online): search by name in the *"parties"* field for **Cabos** (also variants *Cabosse, Cabau, Cabot*), *"lieux des faits"* = **Caussade**, period **1758-1765**. Also filterable directly as open data at [data.haute-garonne.fr](https://data.haute-garonne.fr/explore/dataset/sacs-a-proces-du-parlement-de-toulouse-lot-02/table/). *Note:* only ~14,000-15,000 cases have been catalogued so far; the database is incomplete.
 - **French army desertion lists** (for hypothesis B): [Service historique de la Défense, Vincennes](https://www.servicehistorique.sga.defense.gouv.fr/) - a deserter "Etienne Cabos", born ~1737 in Caussade, would be traceable there with regiment and date.
-- **Caussade baptisms from mid-1729 to 1736** (for hypothesis A): is there another son of Laurens and Marie? Already read are Réalville from July 1729 to June 1731, Caussade from January 1737 to February 1740 and Saint-Sernin from January 1731 to February 1738; he is not there. The register needed probably has the shelfmark AD 82, ac037-gg9. [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
+- **Caussade baptisms from mid-1729 to 1736** (for hypothesis A): is there another son of Laurens and Marie? Already read are Réalville from July 1729 to June 1731, Caussade from January 1737 to December 1742 and Saint-Sernin from January 1731 to February 1738; he is not there. The register needed probably has the shelfmark AD 82, ac037-gg9. [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 
 ---
 
@@ -60,7 +60,7 @@ The [death entry of the mother (1810)](sterbeurkunde-justine-1810.md) names a **
 - **Death in Cap-Français on 11 December 1769**: parish registers of Saint-Domingue in the French overseas archives (Archives nationales d'outre-mer, Aix-en-Provence). The entry might give the brother's first name.
 - **Marriage of Jeanne Cabos and the lawyer Jean Teulières** (before February 1737): a marriage contract would name her parents, and so probably those of Laurens too.
 - **The farm of the "Sieur Cabos" in Saint-Sernin de Montevols** (1734): tax registers (*compoix*) and notarial files might give a first name and the location.
-- **Baptismal entry of the sister [Anne](hochzeit-anne-1771.md)** (~1742) and a possible **further brother** before 1737: Caussade church registers, [AD Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
+- **A possible further brother**, born before 1737 or after 1742: Caussade church registers, [AD Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 - **Burial of the father Laurens Cabos** (died [between 1760 and 1771](hochzeit-anne-1771.md)): likewise Caussade.
 - **The Lacombe-Cabos degree of kinship**: the [dispensation of 1771](hochzeit-anne-1771.md) proves consanguinity in the third degree - through whom? The answer could open up further branches of the family.
 - **Descendants of Anne and Pierre Lacombe**: notarial and church registers of Réalville/Caussade.
@@ -84,7 +84,6 @@ The [death entry of the mother (1810)](sterbeurkunde-justine-1810.md) names a **
 | ⭐⭐ | Missing / early-deceased children | Open Archives Rotterdam + Berlin church registers |
 | ⭐⭐⭐ | Further brother | Caussade baptisms 1729-1736 (AD 82, probably ac037-gg9) |
 | ⭐⭐ | Who died in Cap-Français in 1769? | Overseas archives, Aix-en-Provence |
-| ⭐⭐ | Baptism of Anne (~1742) | Caussade church registers (AD 82) |
 | ⭐ | Etienne's military entry | Military church registers (GStA PK / Ancestry), Vincennes |
 | ⭐ | Original dental advertisements | ULB Saxony-Anhalt, online (in progress) |
 

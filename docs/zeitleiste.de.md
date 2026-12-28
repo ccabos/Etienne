@@ -103,6 +103,13 @@ Sohn von Laurens Cabos (Kaufmann) und Marie Rey
 </div>
 
 <div class="timeline-item right" style="margin-top: 10px;">
+<div class="timeline-year">1742</div>
+<div class="timeline-event">👶 <a href="../dokumente/hochzeit-anne-1771/#annes-taufe-1742">Taufe Anne Cabos</a></div>
+<div class="timeline-location">21. September - Caussade</div>
+Jüngere Schwester von Etienne
+</div>
+
+<div class="timeline-item left" style="margin-top: 10px;">
 <div class="timeline-year">1747</div>
 <div class="timeline-event">👶 <a href="../dokumente/taufe-pierre-1740/">Taufe Pierre Cabos</a></div>
 <div class="timeline-location">1. November - Caussade</div>
@@ -110,7 +117,7 @@ Jüngerer Bruder von Etienne.<br>
 Der Pate lebt auf Grenada in der Karibik
 </div>
 
-<div class="timeline-item left" style="margin-top: 10px;">
+<div class="timeline-item right" style="margin-top: 10px;">
 <div class="timeline-year">1760</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-jean-1760/">Hochzeit Jean Cabos</a></div>
 <div class="timeline-location">3./8. Februar - Caussade</div>
@@ -329,6 +336,7 @@ Begräbnis am 24. Dezember 1866
 | Jahr | Alter | Ereignis | Ort |
 |------|-------|----------|-----|
 | 1737 | 0 | Geburt & Taufe | Caussade, Frankreich |
+| 1742 | 5 | Schwester Anne geboren | Caussade |
 | 1747 | 10 | Bruder Pierre geboren | Caussade |
 | 1760 | 23 | Bruder Jean heiratet Jeanne Fournier | Caussade |
 | 1761-62 | 24-25 | Affäre Rochette - Hinrichtungen | Caussade/Toulouse |

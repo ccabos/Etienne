@@ -8,6 +8,7 @@
 |--------|--------------|-------|
 | Kirchenbuch Réalville | Heiratseintrag Laurens Cabos und Marie Rey | 14. Juli 1729 |
 | Kirchenbuch Caussade | Taufeintrag Etienne Cabos | 10. Juli 1737 |
+| Kirchenbuch Caussade | Taufeintrag Anne Cabos | 21. September 1742 |
 | Kirchenbuch Caussade | Taufeintrag Pierre Cabos | 1. November 1747 |
 | Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier (nur moderner Auszug) | 3. Februar 1760 |
 | Protestantisches Register Montauban (1757-1764) | Trauung Jean Cabos durch Pastor Lafond ("au Désert") | 8. Februar 1760 |
@@ -19,7 +20,7 @@
 | Quelle | Was dort steht | Zeitraum |
 |--------|----------------|----------|
 | Kirchenbuch Réalville | Hochzeiten und Taufen nach der Heirat der Eltern, zum Vergleich | Juli 1729 bis Juni 1731 |
-| Kirchenbuch Caussade | Alle Einträge vor und nach Etiennes Taufe, darunter Taufe und Tod des Pierre Teulières, die fünf Hochzeiten mit Schwur von 1737 und 1739, die Übertritte auf dem Sterbebett von 1740, die Heirat von Etiennes Patin, der Tod seines Paten und die Familien Thuet und Palmié | Januar 1737 bis September 1741 |
+| Kirchenbuch Caussade | Alle Einträge vor und nach Etiennes Taufe, darunter Taufe und Tod des Pierre Teulières, die fünf Hochzeiten mit Schwur von 1737 und 1739, die Übertritte auf dem Sterbebett von 1740, die Heirat von Etiennes Patin, der Tod seines Paten und die Familien Thuet und Palmié | Januar 1737 bis Dezember 1742 |
 | Kirchenbuch Saint-Sernin de Montevols | Der Pachthof des "Sieur Cabos" (1734), der Hof des Arztes Palmié (1736) | Januar 1731 bis Februar 1738 |
 | Kirchenbuch Saint-Sernin de Montevols | Einzelne Seiten zum Vergleich | Januar bis September 1755 |
 | Kirchenbuch Saint-Sernin de Montevols | Die Pfarrei kurz vor und zu Beginn der Revolution | September 1787 bis Dezember 1789 |
@@ -158,7 +159,7 @@ Diese Datenbanken enthalten nachweislich oder sehr wahrscheinlich Material zur F
 | [Archion](https://www.archion.de/) / Landeskirchliches Archiv Greifswald | Kirchenbücher der Stettiner Garnisongemeinde (dort liegen die Originale) |
 | Geheimes Staatsarchiv PK Berlin / Ancestry | Preußische **Militärkirchenbücher** (von den Mormonen verfilmt, teilweise bei Ancestry online) - mögliche Regimentsnachweise |
 | [Archives du Parlement de Toulouse (sacs à procès)](https://archives.haute-garonne.fr/n/les-sacs-a-proces-du-parlement-de-toulouse/n:110) | Mögliche Verurteilung par contumace des "in effigie hingerichteten" Bruders |
-| [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) | Kirchenbücher Caussade/Réalville: Taufe Anne (~1742), Begräbnis Laurens (1760-1771), evtl. weitere Geschwister |
+| [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/) | Kirchenbücher Caussade/Réalville: Begräbnis Laurens (1760-1771), evtl. weitere Geschwister |
 | [FamilySearch](https://www.familysearch.org/) | Digitalisat des [Isenburger Passes von 1780](https://familysearch.org/ark:/61903/3:1:3QS7-89QV-ZV7J?i=404&cc=2037907) und Register Tarn-et-Garonne |
 
 ---

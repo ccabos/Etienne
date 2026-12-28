@@ -31,7 +31,7 @@ Dazu kamen 43 Bauern und Pächter, 48 Tagelöhner und 43 Männer, die von Handel
 
 ## Leben und Sterben im Kirchenbuch
 
-Bisher sind mehr als 1200 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, fast drei Viertel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 26. September 1741 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten vier Jahre. Die folgenden Zahlen reichen bis Februar 1740.
+Bisher sind fast 1500 Kirchenbucheinträge aus Caussade und den Pfarreien ringsum vollständig gelesen, mehr als drei Viertel davon aus Caussade selbst. Sie stammen aus den Jahren 1729 bis 1789. Für die Zeit vom 3. Januar 1737 bis zum 29. Dezember 1742 liegt jede Taufe, Hochzeit und Beerdigung in Caussade vor, also für das halbe Jahr vor Etiennes Geburt und seine ersten fünf Jahre. Die folgenden Zahlen reichen bis Februar 1740.
 
 - **Schnell getauft:** In Caussade kamen 196 von 281 Kindern innerhalb von zwei Tagen zur Taufe, keines später als nach sieben. War ein Kind in Gefahr, taufte es die Hebamme gleich zu Hause. Auf dem Land wartete man oft auf den Sonntag.
 - **Früh gestorben:** Von den 99 Kindern, die 1737 in Caussade getauft wurden, waren im Februar 1740 mindestens 42 tot, also mehr als vier von zehn. Im Sommer 1738 starben 33 Kinder unter sieben Jahren, im Sommer davor elf. Der Kaufmann Jean Théron verlor in drei Wochen drei Kinder. Einen Grund nennt das Kirchenbuch nicht.
@@ -74,6 +74,8 @@ Drei Tage nach Carbonel starb Claire Delpech, etwa 80 Jahre alt und Witwe eines 
 Pierre Gouzes war sehr wahrscheinlich der Vater eines Bräutigams, der neun Monate zuvor vor der Gemeinde hatte schwören müssen. Von dieser Hochzeit ist weiter unten die Rede. Der Sohn gab also nach, als er heiraten wollte, der Vater erst kurz vor dem Tod.
 
 Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis September 1741 nur bei elf von 382 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen acht Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Zehn der elf waren vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
+
+**Treffen vor der Stadt.** Um 1756 kamen Protestanten jedes Jahr am Gründonnerstag in Roucou zusammen, vor den Toren von Caussade. So deutet die Stadtgeschichte von 1908 einen Brief, den der Kapitän Rossal-Delisle damals aus der Karibik schrieb. 1742 nennt das Kirchenbuch dort einen Hof, der einem Sieur Rossal gehörte. Wahrscheinlich trafen sie sich also auf dem Land dieser Familie.
 
 **Es wurde langsam besser.** Ab 1763 führten die Protestanten von Caussade eigene Register, ohne auf eine Erlaubnis zu warten. 1787 gab ihnen das Toleranzedikt wieder einen gültigen Personenstand. Da lebte Etienne schon seit Jahren im Ausland.
 
@@ -160,13 +162,15 @@ Etiennes Eltern machten es fünf Monate nach Jeanne Cabos anders. Der Wundarzt P
 
 ### Was aus Etiennes Paten wurde
 
-**Die Patin heiratete den Schulmeister.** Claire Saint-Geniès war die Tochter des Kaufmanns Antoine Saint-Geniès und der Marie Prévôt. Am 3. November 1740 wurde sie die Frau von Pierre-Joseph Lacoste-Monlauzun, der ein Jahr zuvor als Schulmeister von Caussade genannt wird. Dass es dieselbe Claire ist, dafür spricht ihre Unterschrift:
+**Die Patin heiratete den Schulmeister.** Claire Saint-Geniès war die Tochter des Kaufmanns Antoine Saint-Geniès und der Marie Prévôt. Am 3. November 1740 wurde sie die Frau von Pierre-Joseph Lacoste-Monlausur, der ein Jahr zuvor als Schulmeister von Caussade genannt wird. Dass es dieselbe Claire ist, dafür spricht ihre Unterschrift:
 
 ![Drei Unterschriften der Claire Saint-Geniès](images/unterschriften-claire-saint-genies.jpg)
 
 *Oben die Unterschrift unter Etiennes Taufe von 1737, in der Mitte eine vom Oktober 1740, unten die von ihrer Hochzeit im November 1740.*
 
 Etienne war damals drei Jahre alt. Ob er später beim Mann seiner Patin lesen und schreiben lernte, wissen wir nicht.
+
+**Ihr Sohn ging in die Politik.** Jean Lacoste-Monlausur zog im Oktober 1791 als Abgeordneter in die Gesetzgebende Versammlung nach Paris. Um 1800 war er Bürgermeister von Caussade. Etienne lebte 1791 in Rotterdam. Ob er den Sohn seiner Patin kannte, ist nicht belegt.
 
 **Der Pate starb früh.** Etienne Prunes starb am 28. April 1741 mit etwa 47 Jahren. Er wurde in der Pfarrkirche begraben, wie drei Jahre zuvor seine Tochter:
 
@@ -175,6 +179,12 @@ Etienne war damals drei Jahre alt. Ob er später beim Mann seiner Patin lesen un
 *"Etienne prunes maitre chirurgien de cette ville agé de quarante sept ans ou environ [...]": Etienne Prunes, Meister-Wundarzt in dieser Stadt, etwa 47 Jahre alt.*
 
 Etienne Cabos war beim Tod seines Paten noch keine vier Jahre alt. Er wurde später Barbier und Zahnarzt, aber beim Paten kann er das Handwerk nicht gelernt haben.
+
+### Annes Paten
+
+Am 20. September 1742 wurde Etiennes Schwester **Anne** geboren und am Tag darauf [getauft](dokumente/hochzeit-anne-1771.md#annes-taufe-1742). Ihr Pate war der Kaufmann **Jacques Darquier**, der auch Stoffe herstellen ließ, ihre Patin seine Frau Anne Barthoumieu. Wie bei Etienne konnten beide unterschreiben.
+
+Der Name Darquier führt wieder nach Berlin. Marie Darquier war die Frau des Apothekers Antoine Palmié, der aus Caussade nach Berlin gezogen war. Isabeau Darquier war 1706 in Caussade mit einem Michel Palmié verheiratet. Ob Jacques zu dieser Familie gehörte, steht nirgends.
 
 ### Ein Hof auf dem Land
 
@@ -211,6 +221,14 @@ Nach 1685 flohen Leute aus Caussade nach Preußen und Holland. Die Verwandten zu
 *"Jeanne thuet fille au sieur jacques thuet maitre perruquier et a demoiselle palmié": Den Vornamen der Mutter ließ der Vikar weg.*
 
 Nach der Stadtgeschichte von 1908 heiratete auch eine Schwester des Berliner Weinhändlers Jean-Michel einen Thuet, mit Vornamen Thomas. Vermutlich gab es also zwei Ehen zwischen den beiden Familien.
+
+**Ein Pate in Berlin.** Am 1. November 1741 ließ der Arzt Thomas Palmié seinen Sohn Michel-Barthélemy taufen. Pate war ein Jean-Michel Palmié. Er war nicht da, ein anderer vertrat ihn:
+
+![Taufe des Michel-Barthélemy Palmié 1741](images/taufe-palmie-1741.jpg)
+
+*"[...] parrain jean Michel palmié absent et a eté presenté par michel nauville": Pate Jean-Michel Palmié, abwesend und vertreten durch Michel Nauville.*
+
+Sehr wahrscheinlich war das der Weinhändler in Berlin. Die Stadtgeschichte von 1908 kennt nur einen Mann dieses Namens. Dann nannte eine angesehene Familie im katholischen Kirchenbuch ganz offen einen Paten, der bei den Flüchtlingen in Berlin lebte. Etienne war damals vier Jahre alt.
 
 **Läden in der Karibik.** Etwa zehn Familien aus Caussade hatten Geld in Saint-Domingue angelegt, dem heutigen Haiti. Thomas Thuets Bruder Jean betrieb ab 1764 einen Laden in Cap-Français.
 
@@ -276,7 +294,8 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1738 | Im Sommer sterben auffallend viele Kinder | Jeannes Sohn Pierre Teulières stirbt |
 | 1739 | Drei weitere Paare heiraten mit öffentlichem Schwur; ein Thuet und eine Palmié lassen eine Tochter taufen | Jeanne Cabos und Jean Teulières lassen einen Sohn Jean taufen |
 | 1740 | Drei alte Leute entsagen auf dem Sterbebett ihrer Religion | Etiennes Patin heiratet den Schulmeister |
-| 1741 | | Etiennes Pate Prunes stirbt; Jeanne Cabos und Jean Teulières lassen eine Tochter Jeanne taufen |
+| 1741 | Ein Palmié, wohl der Berliner Weinhändler, wird Pate beim Sohn des Arztes | Etiennes Pate Prunes stirbt; Jeanne Cabos und Jean Teulières lassen eine Tochter Jeanne taufen |
+| 1742 | Ein Sieur Rossal besitzt einen Hof in Roucou | Anne wird geboren |
 | 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
 | 1747 | | Pierre getauft, Pate auf Grenada |
 | 1760 | | Jean lässt sich protestantisch trauen |
@@ -293,7 +312,7 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 
 ## Quellen und offene Fragen
 
-- **Kirchenbücher:** Caussade Januar 1737 bis September 1741 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
+- **Kirchenbücher:** Caussade Januar 1737 bis Dezember 1742 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
 - **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-187, 227-268 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue)

@@ -31,7 +31,7 @@ There were also 43 farmers and tenants, 48 day labourers, and 43 men who lived f
 
 ## Life and Death in the Parish Register
 
-So far, more than 1,200 parish register entries from Caussade and the surrounding parishes have been read in full, almost three quarters of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 26 September 1741, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and his first four years. The figures below run to February 1740.
+So far, almost 1,500 parish register entries from Caussade and the surrounding parishes have been read in full, more than three quarters of them from Caussade itself. They date from 1729 to 1789. For the time from 3 January 1737 to 29 December 1742, this covers every baptism, wedding and burial in Caussade: the half year before Etienne's birth and his first five years. The figures below run to February 1740.
 
 - **Baptised quickly:** In Caussade 196 of 281 children were baptised within two days, none later than after seven. If a child was in danger, the midwife baptised it at home straight away. In the countryside people often waited for Sunday.
 - **Dead early:** Of the 99 children baptised in Caussade in 1737, at least 42 were dead by February 1740, more than four in ten. In the summer of 1738, 33 children under seven died, compared with eleven the summer before. The merchant Jean Théron lost three children in three weeks. The register gives no reason.
@@ -74,6 +74,8 @@ Three days after Carbonel, Claire Delpech died, about 80 years old and the widow
 Pierre Gouzes was very probably the father of a bridegroom who had been made to swear in front of the parish nine months earlier. More about that wedding follows below. So the son gave in when he wanted to marry, the father only shortly before his death.
 
 From January 1737 to September 1741 the words "in the communion of the Church" appear in only eleven of 382 burial entries. Three of these entries mention the conversion explicitly. The other eight were probably known as Protestants too. One of them was Claire Delpech's husband, who died two months before her. Ten of the eleven were born before 1685, when people in Caussade could still be openly Protestant.
+
+**Meetings outside the town.** Around 1756, Protestants gathered every year on Maundy Thursday at Roucou, just outside the gates of Caussade. This is how the town history of 1908 reads a letter that Captain Rossal-Delisle wrote from the Caribbean at the time. In 1742 the parish register mentions a farm there that belonged to a Sieur Rossal. So they probably met on this family's land.
 
 **Slowly, things improved.** From 1763 the Protestants of Caussade kept their own registers without waiting for permission. In 1787 the Edict of Tolerance gave them valid civil status again. By then Etienne had been living abroad for years.
 
@@ -160,13 +162,15 @@ Five months after Jeanne Cabos, Etienne's parents did it differently. The surgeo
 
 ### What Became of Etienne's Godparents
 
-**His godmother married the schoolmaster.** Claire Saint-Geniès was the daughter of the merchant Antoine Saint-Geniès and Marie Prévôt. On 3 November 1740 she became the wife of Pierre-Joseph Lacoste-Monlauzun, who is named as schoolmaster of Caussade a year earlier. Her signature suggests that she is the same Claire:
+**His godmother married the schoolmaster.** Claire Saint-Geniès was the daughter of the merchant Antoine Saint-Geniès and Marie Prévôt. On 3 November 1740 she became the wife of Pierre-Joseph Lacoste-Monlausur, who is named as schoolmaster of Caussade a year earlier. Her signature suggests that she is the same Claire:
 
 ![Three signatures of Claire Saint-Geniès](images/unterschriften-claire-saint-genies.jpg)
 
 *Top: the signature under Etienne's baptism in 1737. Middle: one from October 1740. Bottom: the one from her wedding in November 1740.*
 
 Etienne was three years old at the time. Whether he later learned to read and write from his godmother's husband is not known.
+
+**Her son went into politics.** In October 1791 Jean Lacoste-Monlausur went to Paris as a deputy to the Legislative Assembly. Around 1800 he was mayor of Caussade. Etienne was living in Rotterdam in 1791. Whether he knew his godmother's son is not documented.
 
 **His godfather died early.** Etienne Prunes died on 28 April 1741 at the age of about 47. He was buried in the parish church, as his daughter had been three years before:
 
@@ -175,6 +179,12 @@ Etienne was three years old at the time. Whether he later learned to read and wr
 *"Etienne prunes maitre chirurgien de cette ville agé de quarante sept ans ou environ [...]": Etienne Prunes, master surgeon of this town, about 47 years old.*
 
 Etienne Cabos was not yet four when his godfather died. He later became a barber and dentist, but he cannot have learned the trade from his godfather.
+
+### Anne's Godparents
+
+Etienne's sister **Anne** was born on 20 September 1742 and [baptised](dokumente/hochzeit-anne-1771.md#annes-baptism-1742) the next day. Her godfather was the merchant **Jacques Darquier**, who also had cloth made, and her godmother was his wife Anne Barthoumieu. As with Etienne, both could sign their names.
+
+The name Darquier leads back to Berlin. Marie Darquier was the wife of the apothecary Antoine Palmié, who had moved from Caussade to Berlin. Isabeau Darquier was married to a Michel Palmié in Caussade in 1706. Whether Jacques belonged to this family is not recorded anywhere.
 
 ### A Farm in the Countryside
 
@@ -211,6 +221,14 @@ After 1685 people from Caussade fled to Prussia and Holland. Their relatives at 
 *"Jeanne thuet fille au sieur jacques thuet maitre perruquier et a demoiselle palmié": the curate left out the mother's first name.*
 
 According to the town history of 1908, a sister of the Berlin wine merchant Jean-Michel also married a Thuet, whose first name was Thomas. So there were presumably two marriages between the two families.
+
+**A godfather in Berlin.** On 1 November 1741 the doctor Thomas Palmié had his son Michel-Barthélemy baptised. The godfather was a Jean-Michel Palmié. He was not there, and someone else stood in for him:
+
+![Baptism of Michel-Barthélemy Palmié, 1741](images/taufe-palmie-1741.jpg)
+
+*"[...] parrain jean Michel palmié absent et a eté presenté par michel nauville": godfather Jean-Michel Palmié, absent and represented by Michel Nauville.*
+
+This was very probably the wine merchant in Berlin. The town history of 1908 knows only one man of that name. If so, a respected family quite openly named, in the Catholic parish register, a godfather who lived among the refugees in Berlin. Etienne was four years old at the time.
 
 **Shops in the Caribbean.** About ten families from Caussade had invested money in Saint-Domingue, today's Haiti. Thomas Thuet's brother Jean ran a shop in Cap-Français from 1764.
 
@@ -276,7 +294,8 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 | 1738 | Strikingly many children die in the summer | Jeanne's son Pierre Teulières dies |
 | 1739 | Three more couples marry with a public oath; a Thuet and a Palmié have a daughter baptised | Jeanne Cabos and Jean Teulières have a son Jean baptised |
 | 1740 | Three old people renounce their religion on their deathbeds | Etienne's godmother marries the schoolmaster |
-| 1741 | | Etienne's godfather Prunes dies; Jeanne Cabos and Jean Teulières have a daughter Jeanne baptised |
+| 1741 | A Palmié, probably the Berlin wine merchant, is godfather to the doctor's son | Etienne's godfather Prunes dies; Jeanne Cabos and Jean Teulières have a daughter Jeanne baptised |
+| 1742 | A Sieur Rossal owns a farm at Roucou | Anne is born |
 | 1743 | Paris-Toulouse road opened | The lawyer Teulières is probably buried without church honours |
 | 1747 | | Pierre baptised, godfather on Grenada |
 | 1760 | | Jean has a Protestant wedding |
@@ -293,7 +312,7 @@ Around 1770 there was less to keep him in Caussade than before. One brother had 
 
 ## Sources and Open Questions
 
-- **Parish registers:** Caussade January 1737 to September 1741 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
+- **Parish registers:** Caussade January 1737 to December 1742 and 1747; Réalville 1729-1731 and 1771; Saint-Sernin de Montevols 1731-1738, 1755 and 1787-1789; also single pages from Le Colombier and Bioule. Civil death register of Caussade 1797
 - **Firmin Galabert and Louis Boscus:** *La Ville de Caussade*, Montauban 1908, especially pp. 166, 181-187, 227-268 and 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
 - **The priest Feyt's enquiry to the Sorbonne**, 1728, edited by [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (population, investments in Saint-Domingue)

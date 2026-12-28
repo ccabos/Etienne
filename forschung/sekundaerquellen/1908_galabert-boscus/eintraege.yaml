@@ -442,7 +442,8 @@ eintraege:
     uebersetzung: |-
       Die Standesregister [gemeint sind die Kirchenbücher] zeigen uns ab 1734 verschiedene Protestanten wie die Thuet, die ihre Kinder zur katholischen Taufe brachten, dann aber, wenn die letzte Stunde kam, ohne den Priester zu rufen, ihren langen Schlaf unter dem üppigen Grün ihrer Güter antraten.
     anmerkungen:
-      - "Wichtig für die Suche: In den Taufen von Caussade ab 1734 stehen Kinder der Thuet. In den gelesenen Monaten Januar bis Juli 1737 kommt der Name nicht vor."
+      - "Wichtig für die Suche: In den Taufen von Caussade ab 1734 stehen Kinder der Thuet. Belegt ist das jetzt für Jeanne, getauft am 22. Oktober 1737 (C1737b-29)."
+      - "Für die Begräbnisse gilt der Satz nicht ausnahmslos: Elisabeth Thuet, drei Jahre alt, kam 1738 auf den Friedhof der Pfarrei (C1738-118)."
       - "Eine katholische Taufe sagt also nichts über den Glauben der Eltern. Das gilt auch für die Taufe von Etienne Cabos 1737."
     personen:
       - {nr: 1, name: "les Thuet", nn: Thuet, rolle: erwaehnt, ort: Caussade, lebt: ja, bemerkung: "die Familie, ohne Vornamen"}

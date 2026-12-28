@@ -17,6 +17,16 @@ class Namensvergleich(unittest.TestCase):
                      ("Fournier", "Fontalbe"), ("Delteil", "Delbrel"), ("Massip", "Miquel")]:
             self.assertLess(aehnlichkeit(a, b), 0.72, (a, b))
 
+    def test_abkuerzung_aendert_kein_ergebnis(self):
+        """Mit Schwelle bricht der Vergleich früher ab, ähnliche Namen behalten ihren Wert."""
+        namen = ["Cabos", "Cabot", "Massip", "Massis", "Lacam", "Lacan", "Lacau", "Vayssié", "Vaysset",
+                 "Picontal", "Pechcontal", "Teulières", "Tuilleres", "Thuet", "Imbert", "Unbert"]
+        for a, b in combinations(namen, 2):
+            voll, kurz = aehnlichkeit(a, b), aehnlichkeit(a, b, 0.78)
+            self.assertEqual(kurz >= 0.78, voll >= 0.78, (a, b))
+            if voll >= 0.78:
+                self.assertEqual(kurz, voll, (a, b))
+
 
 class Bestand(unittest.TestCase):
     @classmethod
@@ -85,6 +95,11 @@ class Bestand(unittest.TestCase):
     def test_verlobte_eltern_gelten_nicht_als_verheiratet(self):
         self.assertIn(("C1737a-71.2", "verlobt", "C1737a-71.3", "ehe"), self.db.bez)
         self.assertNotIn(("C1737a-71.2", "verheiratet", "C1737a-71.3", "ehe"), self.db.bez)
+
+    def test_nicht_verheiratete_eltern_bleiben_unverheiratet(self):
+        """„non mariés“: Jacques Delmas und Perrette Balés, September 1737."""
+        self.assertIn(("C1737b-13.2", "unverheiratet", "C1737b-13.3", "ehe"), self.db.bez)
+        self.assertNotIn(("C1737b-13.2", "verheiratet", "C1737b-13.3", "ehe"), self.db.bez)
 
 
 if __name__ == "__main__":

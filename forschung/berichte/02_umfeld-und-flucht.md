@@ -127,17 +127,17 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 
 | Familie | Verbindung zu den Cabos | Warum wichtig |
 |---|---|---|
-| **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
+| **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft; der Notar Antoine und Marthe Lafon, Annes spätere Schwiegereltern, lassen 1738 eine Tochter taufen | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
 | **Larrieu** | „Larieu de cabos“ unterschreibt 1730, „Cabos de Larrieu“ 1771 | wohl zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
 | **Laëns, Alauzet, Rochin** | Trauzeugen 1729; Laëns ist 1730 Pate neben Marianne Larrieu | führende Schicht von Réalville; Alauzets Akten könnten den Ehevertrag enthalten |
-| **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche |
+| **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche; Jeannes Sohn Pierre stirbt 1738 |
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |
 | **Fournier** | Familie von Jeans Frau | protestantischer Konsul bis 1682, Stadtrat bis 1717; Verwandtschaft nicht belegt |
-| **Thuet** | Onkel von Jeans Frau | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für das, was über Etienne gedruckt wurde (S. 263); in Caussade seit 1455 genannt (S. 387) |
+| **Thuet** | Antoine, Onkel von Jeans Frau, war selbst mit einer Fournier verheiratet | Kaufleute zwischen Caussade, Cap-Français und Berlin; ihre Briefe sind die Quelle für das, was über Etienne gedruckt wurde (S. 263); in Caussade seit 1455 genannt (S. 387) |
 | **Palmié** | Agnes Palmié geb. Rauch ist 1793 Patin von Etiennes Sohn (Buch, Taufe Berlin) | stammen **nachweislich aus Caussade** (S. 182–183), Onkel von Thomas Thuet; ein Zweig in La Rochelle, einer auf dem Gut Campieu (S. 239, 241); der Arzt Thomas hat 1736 Halbpächter in derselben Pfarrei wie die Cabos |
 | **Delpech** | Paten 1747 | ein Zweig lebte auf Grenada; ein anderer führte 1761 die Streife, die Pastor Rochette festnahm |
 | **Saint-Geniès** | Patin Etiennes 1737 | Etienne Saint-Géniès, 1737 schon Wundarzt, war 1761 Konsul; Verwandtschaft nicht belegt |
-| **Prunes** | Etiennes Pate, Wundarzt | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
+| **Prunes** | Etiennes Pate, Wundarzt; seine Tochter wird 1738 in der Pfarrkirche begraben | Etienne wird später Barbier und Zahnarzt, also Berufe aus demselben Umfeld |
 
 ### Die Handelsstraße der Leute aus Caussade
 
@@ -154,10 +154,11 @@ Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie,
 
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
-**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
+**In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (1737, 1738, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):
 
 | Name | Fund | Einordnung |
 |---|---|---|
+| Thuet | 1737 Taufe der Jeanne, 1738 Tod der Elisabeth, Töchter des Tuchunternehmers Antoine Thuet und der Jeanne Fournier ([C1737b-29](../kirchenbuecher/caussade/1737-08_1737-12/lesefassung.md), [C1738-118](../kirchenbuecher/caussade/1738-01_1738-09/lesefassung.md)) | wahrscheinlich der Onkel von Jean Cabos’ Braut ([Bericht 09](09_caussade-1737-1738.md)) |
 | Thuet | 1797 ein „citoyen Thuet“ als Besitzer eines Pachtguts in Combet ([C1797-2](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)) | wohl die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1731 „Mr palmié bourgéois“ ([MS1731-4](../kirchenbuecher/saint-sernin-de-montevols/1731-01_1732-09/lesefassung.md)) und 1733 „sieur palmié“ ([MS1732-13](../kirchenbuecher/saint-sernin-de-montevols/1732-10_1734-09/lesefassung.md)) als Besitzer eines Pachthofs in Saint-Sernin, mit denselben Halbpächtern | die Kaufmannsfamilie; Vorname fehlt |
 | Palmié | 1736 „sieur palmié medecin“ als Besitzer eines Pachthofs dort ([MS1735-25](../kirchenbuecher/saint-sernin-de-montevols/1735-01_1736-12/lesefassung.md)) | der Arzt Thomas, der 1733 das Gut Campieu von seinem Bruder in La Rochelle kaufte; der Hof ist wahrscheinlich Campieu |
@@ -181,7 +182,7 @@ Dazu kommt Antoine Thuet, 1760 als Onkel von Jeanne Fournier Zeuge ihres Ehevert
 | 1782 | der Berliner Palmié bricht mit dem Vetter in Campieu, dessen Tochter Ordensschwester wird (S. 241) | |
 | 1793 | | Jean übernimmt Nationalgut in Saint-Sernin (S. 337) |
 
-**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor. Eine frühere Berührung gibt es aber: Um 1734 hatten der Arzt Palmié und ein Sieur Cabos Pachthöfe in derselben kleinen Pfarrei ([Bericht 06](06_saint-sernin-1731-1736.md)).
+**Die Verbindung zu den Cabos** läuft über eine Heiratskette: Jean Cabos heiratete 1760 Jeanne Fournier. Ihr Onkel war Antoine Thuet, der selbst mit einer Jeanne Fournier verheiratet war. Der ältere Thomas Thuet war mit einer Schwester des Berliner Weinhändlers Jean-Michel Palmié verheiratet (S. 183). Wie Antoine und Thomas Thuet verwandt waren, ist offen. Als Paten oder Zeugen der Cabos kommen weder Palmié noch Thuet in den gelesenen Registern vor. Eine frühere Berührung gibt es aber: Um 1734 hatten der Arzt Palmié und ein Sieur Cabos Pachthöfe in derselben kleinen Pfarrei ([Bericht 06](06_saint-sernin-1731-1736.md)).
 
 ### Woher der Wohlstand kam
 

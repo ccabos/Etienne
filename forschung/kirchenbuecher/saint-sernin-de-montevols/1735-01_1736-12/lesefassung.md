@@ -471,8 +471,8 @@ Moy   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1735-13.1 | antoine Raynal | Kind | Saint-Sernin |  |
-| MS1735-13.2 | pierre [Raynal] | Vater | Saint-Sernin |  |
-| MS1735-13.3 | Catin peyriéres | Mutter | Saint-Sernin; „Catin“, Kurzform von Catherine |  |
+| MS1735-13.2 | pierre [Raynal] | Vater | Saint-Sernin | Pierre Raynal, Maurer |
+| MS1735-13.3 | Catin peyriéres | Mutter | Saint-Sernin; „Catin“, Kurzform von Catherine | Catherine Peyrières, verh. Raynal |
 | MS1735-13.4 | antoine Lacam | Pate |  |  |
 | MS1735-13.5 | Marie raynal | Patin |  |  |
 

@@ -76,7 +76,7 @@ Im selben Zeitraum stehen 65 Taufen im Register. Das bestätigt die Schätzung v
 | Waren die beiden Pierre Cabos mit Laurens verwandt? | Heirat Cabos × Segond, vor 1735; Eheverträge in Caussade |
 | War Raymond Rochin 1729 von Amts wegen dabei? | weitere Trauungen mit Auflagen in Réalville, 1720 bis 1729 |
 | Wer war der ältere Bruder? | weiterhin Taufen Caussade 1729 bis 1736 |
-| Kamen nach Etienne weitere Kinder? | Film i1686357 ab Bild 422 |
+| Kamen nach Etienne weitere Kinder? | Bis zum 7. September 1738 keines ([Bericht 09](09_caussade-1737-1738.md)); weiter mit Film i1686357 ab Bild 451 |
 
 ## 7. Wie sicher die Lesung ist
 

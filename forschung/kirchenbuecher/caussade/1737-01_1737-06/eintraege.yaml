@@ -8,7 +8,7 @@ seite:
   sprache: Französisch
   schreiber: "Vikar Lacroix, einige Taufen und Trauungen Pfarrer Feyt"
   archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“)"
-  signatur: null
+  signatur: "6 E 037-5 (Bleistift auf der letzten Seite des Hefts, C1737b, seite-9.jpg)"
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715"
   status: "vollständig gelesen, zweite Lesung offen"
   bilder:
@@ -156,17 +156,17 @@ eintraege:
     rand: "Bat."
     titel: "Françoise Crantelle"
     original: |-
-      françoise Crantele fille a jean crantele cordonier et a jeanne quans [ruans?] mariés de
+      françoise Crantele fille a jean crantele cordonier et a jeanne ruans mariés de
       la p<rese>nte ville est née le onzieme janvier mille sept cens trente sept et a été batisée le
       treizieme du meme mois et an parrain jean roques garçon cordonier, marrine
       françoise berbié non signés pour ne sçavoir.
       Lacroix vic<aire>
     uebersetzung: |-
-      Françoise Crantelle, Tochter des Jean, Schuhmacher, und der Jeanne Quans, Eheleute aus hiesiger Stadt, ist am 11. Januar 1737 geboren und am 13. Januar getauft worden. Pate: Jean Roques, Schuhmachergeselle. Patin: Françoise Berbié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+      Françoise Crantelle, Tochter des Jean, Schuhmacher, und der Jeanne Ruans, Eheleute aus hiesiger Stadt, ist am 11. Januar 1737 geboren und am 13. Januar getauft worden. Pate: Jean Roques, Schuhmachergeselle. Patin: Françoise Berbié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "françoise Crantele", vn: Françoise, nn: Crantelle, rolle: kind, g: w, ort: "Caussade"}
       - {nr: 2, name: "jean crantele cordonier", vn: Jean, nn: Crantelle, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: "Caussade"}
-      - {nr: 3, name: "jeanne quans [ruans?]", vn: Jeanne, nn: Quans, rolle: mutter, g: w, ort: "Caussade", lesung: unsicher, varianten: ["Ruans"]}
+      - {nr: 3, name: "jeanne ruans", vn: Jeanne, nn: Ruans, rolle: mutter, g: w, ort: "Caussade"}
       - {nr: 4, name: "jean roques garçon cordonier", vn: Jean, nn: Roques, rolle: pate, g: m, beruf: "garçon cordonnier (Schuhmachergeselle)", unterschrift: nein}
       - {nr: 5, name: "françoise berbié", vn: Françoise, nn: Berbié, rolle: patin, g: w, unterschrift: nein}
   - nr: 7
@@ -314,16 +314,16 @@ eintraege:
     titel: "Jean Raymond Théron"
     original: |-
       jean Raymond theron fils au sieur jean theron Marchand et a demoiselle jeanne
-      Layssé mariés de la p<rese>nte ville est né le vingtieme janvier mille sept cens trente sept et a
+      fayssé [sic] mariés de la p<rese>nte ville est né le vingtieme janvier mille sept cens trente sept et a
       été batisé le vingt troisieme du meme mois et an parrain noble jean de prevot de la
       bastide de st vincent, marrine Marguerite theron de panat, de montricoux qui n'a sçu signer
       Lacroix vic<aire>   saint uainsant   Theron
     uebersetzung: |-
-      Jean Raymond Théron, Sohn des Sieur Jean, Kaufmann, und der Demoiselle Jeanne Layssé, Eheleute aus hiesiger Stadt, ist am 20. Januar 1737 geboren und am 23. Januar getauft worden. Pate: der adlige Jean Prévôt. Patin: Marguerite Théron, aus Montricoux. Der Pate und der Vater haben unterschrieben. Die Patin kann es nicht. Lacroix, Vikar.
+      Jean Raymond Théron, Sohn des Sieur Jean, Kaufmann, und der Demoiselle Jeanne Frayssé, Eheleute aus hiesiger Stadt, ist am 20. Januar 1737 geboren und am 23. Januar getauft worden. Pate: der adlige Jean Prévôt. Patin: Marguerite Théron, aus Montricoux. Der Pate und der Vater haben unterschrieben. Die Patin kann es nicht. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean Raymond theron", vn: "Jean Raymond", nn: Théron, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "sieur jean theron Marchand", vn: Jean, nn: Théron, rolle: vater, g: m, beruf: "marchand (Kaufmann)", stand: "Sieur", ort: "Caussade", unterschrift: ja}
-      - {nr: 3, name: "demoiselle jeanne Layssé", vn: Jeanne, nn: Layssé, rolle: mutter, g: w, stand: "Demoiselle", ort: "Caussade"}
+      - {nr: 3, name: "demoiselle jeanne fayssé", vn: Jeanne, nn: Frayssé, rolle: mutter, g: w, stand: "Demoiselle", ort: "Caussade", bemerkung: "geschrieben ohne r; 1738 viermal „frayssé“ (C1738-63, 111, 123, 131)"}
       - {nr: 4, name: "noble jean de prevot de la bastide de st vincent", vn: Jean, nn: Prévôt, rolle: pate, g: m, stand: "noble (adlig)", unterschrift: ja, bemerkung: "„de la bastide de St Vincent“, unterschreibt „saint uainsant“"}
       - {nr: 5, name: "Marguerite theron de panat", vn: Marguerite, nn: Théron, rolle: patin, g: w, ort: "Montricoux", unterschrift: nein, bemerkung: "„de Panat“"}
   - nr: 14
@@ -469,16 +469,16 @@ eintraege:
     titel: "Jean Pardaillan"
     original: |-
       jean pardaillan fils au sieur jacques pardaillan maitre chirurgien et a marie
-      gellue mariés de la p<rese>nte ville est né le premier fevrier mille sept cens trente sept et a été
+      delluc mariés de la p<rese>nte ville est né le premier fevrier mille sept cens trente sept et a été
       batisé le lendemain, parrain le sieur jean saleles marchand taneur, marrine demoi<selle>
       marie Martin de brandoui soussignés avec moy.   marie martin
       Lacroix vic<aire>   J. Saleles
     uebersetzung: |-
-      Jean Pardaillan, Sohn des Sieur Jacques, Meister-Wundarzt, und der Marie Gellue, Eheleute aus hiesiger Stadt, ist am 1. Februar 1737 geboren und am 2. Februar getauft worden. Pate: Sieur Jean Salèles, Gerber und Händler. Patin: Demoiselle Marie Martin. Beide haben mit mir unterschrieben. Lacroix, Vikar.
+      Jean Pardaillan, Sohn des Sieur Jacques, Meister-Wundarzt, und der Marie Delluc, Eheleute aus hiesiger Stadt, ist am 1. Februar 1737 geboren und am 2. Februar getauft worden. Pate: Sieur Jean Salèles, Gerber und Händler. Patin: Demoiselle Marie Martin. Beide haben mit mir unterschrieben. Lacroix, Vikar.
     personen:
       - {nr: 1, name: "jean pardaillan", vn: Jean, nn: Pardaillan, rolle: kind, g: m, ort: "Caussade"}
       - {nr: 2, name: "sieur jacques pardaillan maitre chirurgien", vn: Jacques, nn: Pardaillan, rolle: vater, g: m, beruf: "maître chirurgien (Meister-Wundarzt)", stand: "Sieur", ort: "Caussade"}
-      - {nr: 3, name: "marie gellue", vn: Marie, nn: Gellue, rolle: mutter, g: w, ort: "Caussade", lesung: unsicher, varianten: ["Gellué"]}
+      - {nr: 3, name: "marie delluc", vn: Marie, nn: Delluc, rolle: mutter, g: w, ort: "Caussade"}
       - {nr: 4, name: "sieur jean saleles marchand taneur", vn: Jean, nn: Salèles, rolle: pate, g: m, beruf: "marchand tanneur (Gerber und Händler)", stand: "Sieur", unterschrift: ja}
       - {nr: 5, name: "demoiselle marie Martin de brandoui", vn: Marie, nn: Martin, rolle: patin, g: w, stand: "Demoiselle", unterschrift: ja, bemerkung: "„de Brandoui“"}
   - nr: 21
@@ -498,7 +498,8 @@ eintraege:
       Pierre Teulières, Sohn des Maître Jean, Advokat am Parlament, und der Demoiselle Jeanne Cabos, Eheleute, ist am 2. Februar 1737 geboren und am 3. Februar getauft worden. Pate: Pierre Martin, Tagelöhner. Patin: Jeanne Capsal. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
     anmerkungen:
       - "Hier steht die Verbindung, die den Ehevertrag von 1760 erklärt: Dort heißt Jean Teulières leiblicher Vetter von Jean Cabos. Jeanne Cabos ist also wahrscheinlich eine Schwester des Laurens Cabos."
-      - "Auffällig sind die Paten: ein Tagelöhner und eine Frau, beide schreiben nicht. Bei allen anderen Vätern mit Titel auf diesen Seiten unterschreibt mindestens ein Pate. Das kann heißen, dass die Taufe hier nur Pflicht war."
+      - "Auffällig sind die Paten: ein Tagelöhner und eine Frau, beide schreiben nicht. Bei allen anderen Vätern mit Titel auf diesen Seiten unterschreibt mindestens ein Pate. Das kann heißen, dass die Taufe hier nur Pflicht war. Jeanne Capsal ist im Oktober 1737 auch Patin bei den Thuet (C1737b-29)."
+      - "Pierre starb am 19. Juni 1738 mit sechzehneinhalb Monaten (C1738-103)."
       - "1743 wurde der Advokat Jean Teuillères ohne kirchliche Ehren begraben, weil er die Sakramente nicht genommen hatte (S1908-17). Name, Beruf und Ort passen auf diesen Vater."
     personen:
       - {nr: 1, name: "pierre Teulieres", vn: Pierre, nn: Teulières, rolle: kind, g: m, ort: "Caussade"}

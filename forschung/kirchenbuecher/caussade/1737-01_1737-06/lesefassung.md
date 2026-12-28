@@ -11,7 +11,7 @@
 | Datierung | Sicher: Jeder Eintrag nennt 1737. |
 | Schreiber | Vikar Lacroix, einige Taufen und Trauungen Pfarrer Feyt |
 | Archiv | Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“) |
-| Signatur | fehlt noch |
+| Signatur | 6 E 037-5 (Bleistift auf der letzten Seite des Hefts, C1737b, seite-9.jpg) |
 | Link | https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715 |
 | Stand | vollständig gelesen, zweite Lesung offen |
 
@@ -127,9 +127,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-2.1 | Jean gabert bouysou | Kind | Caussade |  |
-| C1737a-2.2 | pierre bouysou cordonier | Vater | cordonnier (Schuhmacher); Caussade |  |
-| C1737a-2.3 | perrete grimal | Mutter | Caussade |  |
+| C1737a-2.1 | Jean gabert bouysou | Kind | Caussade | Jean Gabert Bouyssou (Kind) |
+| C1737a-2.2 | pierre bouysou cordonier | Vater | cordonnier (Schuhmacher); Caussade | Pierre Bouyssou, Schuhmacher |
+| C1737a-2.3 | perrete grimal | Mutter | Caussade | Pétronille Grimal, verh. Bouyssou |
 | C1737a-2.4 | gabert cayrou | Pate | abwesend, vertreten durch Jean Vigourdoux |  |
 | C1737a-2.5 | jean vigourdou[x?] | Vertreter des Paten | kann nicht unterschreiben |  |
 | C1737a-2.6 | françoise cassan | Patin | kann nicht unterschreiben |  |
@@ -190,7 +190,7 @@ Lacroix vic‹aire›   Lacombe   margeritte deliausu
 | C1737a-4.2 | Etiene cassaignes charpantier | Vater | charpentier (Zimmermann); Caussade |  |
 | C1737a-4.3 | Anne ver[...] | Mutter | Caussade; Lesung unsicher |  |
 | C1737a-4.4 | sieur Geraud Lacombe | Pate | Sieur; unterschreibt | Géraud Lacombe |
-| C1737a-4.5 | demoiselle Marguerite Liausu | Patin | Demoiselle; unterschreibt „margeritte deliausu“; unterschreibt |  |
+| C1737a-4.5 | demoiselle Marguerite Liausu | Patin | Demoiselle; unterschreibt „margeritte deliausu“; unterschreibt | Marguerite Liausu |
 
 
 ## C1737a-5 · Taufe · Jacques David
@@ -213,9 +213,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-5.1 | Jacques david | Kind | Caussade |  |
-| C1737a-5.2 | joseph david tisseran | Vater | tisserand (Weber); Caussade |  |
-| C1737a-5.3 | Marguerite donnedieu | Mutter | Caussade |  |
+| C1737a-5.1 | Jacques david | Kind | Caussade | Jacques David (Kind) |
+| C1737a-5.2 | joseph david tisseran | Vater | tisserand (Weber); Caussade | Joseph David, Weber |
+| C1737a-5.3 | Marguerite donnedieu | Mutter | Caussade | Marguerite Donnedieu, verh. David |
 | C1737a-5.4 | jacques miquel | Pate | kann nicht unterschreiben |  |
 | C1737a-5.5 | jeanne Miquel | Patin | kann nicht unterschreiben |  |
 
@@ -227,7 +227,7 @@ Lacroix vic‹aire›
 **Original**
 
 ```text
-françoise Crantele fille a jean crantele cordonier et a jeanne quans [ruans?] mariés de
+françoise Crantele fille a jean crantele cordonier et a jeanne ruans mariés de
 la p‹rese›nte ville est née le onzieme janvier mille sept cens trente sept et a été batisée le
 treizieme du meme mois et an parrain jean roques garçon cordonier, marrine
 françoise berbié non signés pour ne sçavoir.
@@ -236,13 +236,13 @@ Lacroix vic‹aire›
 
 **Übersetzung**
 
-> Françoise Crantelle, Tochter des Jean, Schuhmacher, und der Jeanne Quans, Eheleute aus hiesiger Stadt, ist am 11. Januar 1737 geboren und am 13. Januar getauft worden. Pate: Jean Roques, Schuhmachergeselle. Patin: Françoise Berbié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
+> Françoise Crantelle, Tochter des Jean, Schuhmacher, und der Jeanne Ruans, Eheleute aus hiesiger Stadt, ist am 11. Januar 1737 geboren und am 13. Januar getauft worden. Pate: Jean Roques, Schuhmachergeselle. Patin: Françoise Berbié. Sie haben nicht unterschrieben, weil sie es nicht können. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-6.1 | françoise Crantele | Kind | Caussade |  |
-| C1737a-6.2 | jean crantele cordonier | Vater | cordonnier (Schuhmacher); Caussade |  |
-| C1737a-6.3 | jeanne quans [ruans?] | Mutter | Caussade; Lesung unsicher (auch: Ruans) |  |
+| C1737a-6.1 | françoise Crantele | Kind | Caussade | Françoise Crantelle (Kind) |
+| C1737a-6.2 | jean crantele cordonier | Vater | cordonnier (Schuhmacher); Caussade | Jean Crantelle, Schuhmacher |
+| C1737a-6.3 | jeanne ruans | Mutter | Caussade | Jeanne Ruans, verh. Crantelle |
 | C1737a-6.4 | jean roques garçon cordonier | Pate | garçon cordonnier (Schuhmachergeselle); kann nicht unterschreiben |  |
 | C1737a-6.5 | françoise berbié | Patin | kann nicht unterschreiben |  |
 
@@ -269,8 +269,8 @@ Lacroix vic‹aire›   [unten:] ne varietur   Liausu juge
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-7.1 | jean donadieu charpantier | Bräutigam | charpentier (Zimmermann); Caussade |  |
-| C1737a-7.2 | catherine martin | Braut | Caussade |  |
+| C1737a-7.1 | jean donadieu charpantier | Bräutigam | charpentier (Zimmermann); Caussade | Jean Donnedieu, Zimmermann |
+| C1737a-7.2 | catherine martin | Braut | Caussade | Catherine Martin, verh. Donnedieu |
 | C1737a-7.3 | jean martin laboureur | Zeuge/Zeugin | laboureur (Bauer mit eigenem Gespann); kann nicht unterschreiben |  |
 | C1737a-7.4 | jean donnedieu charpantier | Zeuge/Zeugin | charpentier (Zimmermann); kann nicht unterschreiben |  |
 | C1737a-7.5 | jean grimal tailleur | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
@@ -357,9 +357,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-10.1 | Marguerite bergine | Kind | Bouys (Caussade) |  |
-| C1737a-10.2 | pierre bergine laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) |  |
-| C1737a-10.3 | toinete tissac [tassac?] | Mutter | Bouys (Caussade); Lesung unsicher (auch: Tassac) |  |
+| C1737a-10.1 | Marguerite bergine | Kind | Bouys (Caussade) | Marguerite Bergines (Kind) |
+| C1737a-10.2 | pierre bergine laboureur | Vater | laboureur (Bauer mit eigenem Gespann); Bouys (Caussade) | Pierre Bergines, Bauer mit eigenem Gespann |
+| C1737a-10.3 | toinete tissac [tassac?] | Mutter | Bouys (Caussade); Lesung unsicher (auch: Tassac) | Antoinette Tissac, verh. Bergines |
 | C1737a-10.4 | jean bergine tisseran | Pate | tisserand (Weber); kann nicht unterschreiben |  |
 | C1737a-10.5 | Marguerite soulinhac | Patin | kann nicht unterschreiben |  |
 
@@ -387,9 +387,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-11.1 | jeanne salvi | Kind | Caussade |  |
-| C1737a-11.2 | jean salvi boulanger | Vater | boulanger (Bäcker); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) |  |
-| C1737a-11.3 | Marthe viguier | Mutter | Caussade |  |
+| C1737a-11.1 | jeanne salvi | Kind | Caussade | Jeanne Salvi (Kind) |
+| C1737a-11.2 | jean salvi boulanger | Vater | boulanger (Bäcker); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) | Jean Salvi, Bäcker |
+| C1737a-11.3 | Marthe viguier | Mutter | Caussade | Marthe Viguier, Partnerin von Jean Salvi |
 | C1737a-11.4 | jean courtés tisseran | Pate | tisserand (Weber); kann nicht unterschreiben |  |
 | C1737a-11.5 | jeanne benech | Patin | kann nicht unterschreiben |  |
 
@@ -433,7 +433,7 @@ Lacroix vic‹aire›
 
 ```text
 jean Raymond theron fils au sieur jean theron Marchand et a demoiselle jeanne
-Layssé mariés de la p‹rese›nte ville est né le vingtieme janvier mille sept cens trente sept et a
+fayssé [sic] mariés de la p‹rese›nte ville est né le vingtieme janvier mille sept cens trente sept et a
 été batisé le vingt troisieme du meme mois et an parrain noble jean de prevot de la
 bastide de st vincent, marrine Marguerite theron de panat, de montricoux qui n'a sçu signer
 Lacroix vic‹aire›   saint uainsant   Theron
@@ -441,13 +441,13 @@ Lacroix vic‹aire›   saint uainsant   Theron
 
 **Übersetzung**
 
-> Jean Raymond Théron, Sohn des Sieur Jean, Kaufmann, und der Demoiselle Jeanne Layssé, Eheleute aus hiesiger Stadt, ist am 20. Januar 1737 geboren und am 23. Januar getauft worden. Pate: der adlige Jean Prévôt. Patin: Marguerite Théron, aus Montricoux. Der Pate und der Vater haben unterschrieben. Die Patin kann es nicht. Lacroix, Vikar.
+> Jean Raymond Théron, Sohn des Sieur Jean, Kaufmann, und der Demoiselle Jeanne Frayssé, Eheleute aus hiesiger Stadt, ist am 20. Januar 1737 geboren und am 23. Januar getauft worden. Pate: der adlige Jean Prévôt. Patin: Marguerite Théron, aus Montricoux. Der Pate und der Vater haben unterschrieben. Die Patin kann es nicht. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-13.1 | jean Raymond theron | Kind | Caussade |  |
-| C1737a-13.2 | sieur jean theron Marchand | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt |  |
-| C1737a-13.3 | demoiselle jeanne Layssé | Mutter | Demoiselle; Caussade |  |
+| C1737a-13.1 | jean Raymond theron | Kind | Caussade | Jean Raymond Théron (Kind) |
+| C1737a-13.2 | sieur jean theron Marchand | Vater | marchand (Kaufmann); Sieur; Caussade; unterschreibt | Jean Théron, Kaufmann |
+| C1737a-13.3 | demoiselle jeanne fayssé | Mutter | Demoiselle; Caussade; geschrieben ohne r; 1738 viermal „frayssé“ (C1738-63, 111, 123, 131) | Jeanne Frayssé, verh. Théron |
 | C1737a-13.4 | noble jean de prevot de la bastide de st vincent | Pate | noble (adlig); „de la bastide de St Vincent“, unterschreibt „saint uainsant“; unterschreibt |  |
 | C1737a-13.5 | Marguerite theron de panat | Patin | Montricoux; „de Panat“; kann nicht unterschreiben |  |
 
@@ -559,8 +559,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-17.1 | Antoine vidal | Bräutigam | Raniès (Caussade); 30 Jahre alt |  |
-| C1737a-17.2 | marie barreau | Braut | Saint-Julien |  |
+| C1737a-17.1 | Antoine vidal | Bräutigam | Raniès (Caussade); 30 Jahre alt | Antoine Vidal, Bauer mit eigenem Gespann |
+| C1737a-17.2 | marie barreau | Braut | Saint-Julien | Marie Barreau, verh. Vidal |
 | C1737a-17.3 | jean antoine vidal brassier | Zeuge/Zeugin | brassier (Tagelöhner); kann nicht unterschreiben |  |
 | C1737a-17.4 | antoine vidal | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737a-17.5 | pierre barreau | Zeuge/Zeugin | kann nicht unterschreiben |  |
@@ -631,7 +631,7 @@ Lacroix vic‹aire›
 
 ```text
 jean pardaillan fils au sieur jacques pardaillan maitre chirurgien et a marie
-gellue mariés de la p‹rese›nte ville est né le premier fevrier mille sept cens trente sept et a été
+delluc mariés de la p‹rese›nte ville est né le premier fevrier mille sept cens trente sept et a été
 batisé le lendemain, parrain le sieur jean saleles marchand taneur, marrine demoi‹selle›
 marie Martin de brandoui soussignés avec moy.   marie martin
 Lacroix vic‹aire›   J. Saleles
@@ -639,13 +639,13 @@ Lacroix vic‹aire›   J. Saleles
 
 **Übersetzung**
 
-> Jean Pardaillan, Sohn des Sieur Jacques, Meister-Wundarzt, und der Marie Gellue, Eheleute aus hiesiger Stadt, ist am 1. Februar 1737 geboren und am 2. Februar getauft worden. Pate: Sieur Jean Salèles, Gerber und Händler. Patin: Demoiselle Marie Martin. Beide haben mit mir unterschrieben. Lacroix, Vikar.
+> Jean Pardaillan, Sohn des Sieur Jacques, Meister-Wundarzt, und der Marie Delluc, Eheleute aus hiesiger Stadt, ist am 1. Februar 1737 geboren und am 2. Februar getauft worden. Pate: Sieur Jean Salèles, Gerber und Händler. Patin: Demoiselle Marie Martin. Beide haben mit mir unterschrieben. Lacroix, Vikar.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-20.1 | jean pardaillan | Kind | Caussade |  |
-| C1737a-20.2 | sieur jacques pardaillan maitre chirurgien | Vater | maître chirurgien (Meister-Wundarzt); Sieur; Caussade |  |
-| C1737a-20.3 | marie gellue | Mutter | Caussade; Lesung unsicher (auch: Gellué) |  |
+| C1737a-20.1 | jean pardaillan | Kind | Caussade | Jean Pardaillan (Kind) |
+| C1737a-20.2 | sieur jacques pardaillan maitre chirurgien | Vater | maître chirurgien (Meister-Wundarzt); Sieur; Caussade | Jacques Pardaillan, Wundarzt |
+| C1737a-20.3 | marie delluc | Mutter | Caussade | Marie Delluc, verh. Pardaillan |
 | C1737a-20.4 | sieur jean saleles marchand taneur | Pate | marchand tanneur (Gerber und Händler); Sieur; unterschreibt | Jean Salèles, Gerber und Händler |
 | C1737a-20.5 | demoiselle marie Martin de brandoui | Patin | Demoiselle; „de Brandoui“; unterschreibt |  |
 
@@ -671,16 +671,17 @@ Lacroix vic‹aire›
 **Anmerkungen**
 
 - Hier steht die Verbindung, die den Ehevertrag von 1760 erklärt: Dort heißt Jean Teulières leiblicher Vetter von Jean Cabos. Jeanne Cabos ist also wahrscheinlich eine Schwester des Laurens Cabos.
-- Auffällig sind die Paten: ein Tagelöhner und eine Frau, beide schreiben nicht. Bei allen anderen Vätern mit Titel auf diesen Seiten unterschreibt mindestens ein Pate. Das kann heißen, dass die Taufe hier nur Pflicht war.
+- Auffällig sind die Paten: ein Tagelöhner und eine Frau, beide schreiben nicht. Bei allen anderen Vätern mit Titel auf diesen Seiten unterschreibt mindestens ein Pate. Das kann heißen, dass die Taufe hier nur Pflicht war. Jeanne Capsal ist im Oktober 1737 auch Patin bei den Thuet (C1737b-29).
+- Pierre starb am 19. Juni 1738 mit sechzehneinhalb Monaten (C1738-103).
 - 1743 wurde der Advokat Jean Teuillères ohne kirchliche Ehren begraben, weil er die Sakramente nicht genommen hatte (S1908-17). Name, Beruf und Ort passen auf diesen Vater.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-21.1 | pierre Teulieres | Kind | Caussade |  |
+| C1737a-21.1 | pierre Teulieres | Kind | Caussade | Pierre Teulières, Sohn des Advokaten |
 | C1737a-21.2 | maitre jean Teulieres avocat en parlement | Vater | avocat en parlement (Advokat am Parlament); Maître; Caussade | Jean Teulières, Advokat |
 | C1737a-21.3 | demoiselle jeanne cabos | Mutter | Demoiselle; Caussade | Jeanne Cabos, verh. Teulières |
 | C1737a-21.4 | pierre martin brassier | Pate | brassier (Tagelöhner); kann nicht unterschreiben |  |
-| C1737a-21.5 | jeanne capsal | Patin | kann nicht unterschreiben |  |
+| C1737a-21.5 | jeanne capsal | Patin | kann nicht unterschreiben | Jeanne Capsal, Patin |
 
 
 ## C1737a-22 · Taufe · Hugues Daniel Lacoste
@@ -927,8 +928,8 @@ Lacroix vic‹aire›   marie saleles
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-30.1 | Marie caubain | Kind | Benech (Caussade) |  |
-| C1737a-30.2 | pierre caubain dit Labute brassier | Vater | brassier (Tagelöhner); Benech (Caussade); dit Labute |  |
-| C1737a-30.3 | marie rouméguié | Mutter | Benech (Caussade) |  |
+| C1737a-30.2 | pierre caubain dit Labute brassier | Vater | brassier (Tagelöhner); Benech (Caussade); dit Labute | Pierre Caubain, Tagelöhner |
+| C1737a-30.3 | marie rouméguié | Mutter | Benech (Caussade) | Marie Rouméguié, verh. Caubain |
 | C1737a-30.4 | sieur jean saleles marchand taneur | Pate | marchand tanneur (Gerber und Händler); Sieur; unterschreibt | Jean Salèles, Gerber und Händler |
 | C1737a-30.5 | demoiselle marie saleles | Patin | Demoiselle; unterschreibt |  |
 
@@ -996,8 +997,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-32.1 | pierre perry brassier | Bräutigam | brassier (Tagelöhner); Grifolet (Caussade); 29 Jahre alt |  |
-| C1737a-32.2 | jeanne courdesse | Braut | Saint-Jean de Lavade; 27 Jahre alt |  |
+| C1737a-32.1 | pierre perry brassier | Bräutigam | brassier (Tagelöhner); Grifolet (Caussade); 29 Jahre alt | Pierre Perry, Tagelöhner |
+| C1737a-32.2 | jeanne courdesse | Braut | Saint-Jean de Lavade; 27 Jahre alt | Jeanne Courdesse, verh. Perry |
 | C1737a-32.3 | jean perry travailleur | Vater des Bräutigams | travailleur (Arbeiter); Grifolet (Caussade) |  |
 | C1737a-32.4 | catherine pouselgues | Mutter des Bräutigams | Grifolet (Caussade) |  |
 | C1737a-32.5 | feu guillaume courdesse | Vater der Braut |  |  |
@@ -1122,8 +1123,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-36.1 | françois Linon charron | Bräutigam | charron (Wagner); Sceaux; 25 Jahre alt |  |
-| C1737a-36.2 | jeanne clamans | Braut | Caussade; 20 Jahre alt |  |
+| C1737a-36.1 | françois Linon charron | Bräutigam | charron (Wagner); Sceaux; 25 Jahre alt | François Linon, Wagner |
+| C1737a-36.2 | jeanne clamans | Braut | Caussade; 20 Jahre alt | Jeanne Clamans, verh. Linon |
 | C1737a-36.3 | Raymond Linon travailleur | Vater des Bräutigams | travailleur (Arbeiter); Sceaux |  |
 | C1737a-36.4 | marie massip | Mutter des Bräutigams | Sceaux |  |
 | C1737a-36.5 | feu jean clamans brassier | Vater der Braut | brassier (Tagelöhner); Caussade |  |
@@ -1192,8 +1193,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-38.1 | Raymond Reillé | Bräutigam | Caussade; 28 Jahre alt |  |
-| C1737a-38.2 | jeanne conte | Braut | Grezel (Réalville); 23 Jahre alt |  |
+| C1737a-38.1 | Raymond Reillé | Bräutigam | Caussade; 28 Jahre alt | Raymond Reillé, Müller |
+| C1737a-38.2 | jeanne conte | Braut | Grezel (Réalville); 23 Jahre alt | Jeanne Conté, verh. Reillé |
 | C1737a-38.3 | guillaume reillé munier | Vater des Bräutigams | meunier (Müller); Caussade |  |
 | C1737a-38.4 | toinete portal | Mutter des Bräutigams | Caussade |  |
 | C1737a-38.5 | pierre conté | Vater der Braut | Grezel (Réalville) |  |
@@ -1376,9 +1377,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-44.1 | jean veyrés | Kind | Caussade |  |
-| C1737a-44.2 | autre jean veyrés [...] de tailleur | Vater | tailleur (Schneider); Caussade |  |
-| C1737a-44.3 | catherine fournié | Mutter | Caussade |  |
+| C1737a-44.1 | jean veyrés | Kind | Caussade | Jean Veyrès (Kind) |
+| C1737a-44.2 | autre jean veyrés [...] de tailleur | Vater | tailleur (Schneider); Caussade | Jean Veyrès, Schneider |
+| C1737a-44.3 | catherine fournié | Mutter | Caussade | Catherine Fournié, verh. Veyrès |
 | C1737a-44.4 | jean veyrés cordonier | Pate | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
 | C1737a-44.5 | toinete fournié | Patin | Caussade; kann nicht unterschreiben |  |
 
@@ -1689,7 +1690,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737a-55.1 | jean doulet tailleur | verstorben | tailleur (Schneider); Caussade; 58 Jahre alt |  |
 | C1737a-55.2 | françois grimal tailleur | Zeuge/Zeugin | tailleur (Schneider); kann nicht unterschreiben |  |
-| C1737a-55.3 | jacques delteil | Zeuge/Zeugin | kann nicht unterschreiben |  |
+| C1737a-55.3 | jacques delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jacques Delteil |
 
 
 ## C1737a-56 · Taufe · Jean Aurel
@@ -1775,11 +1776,11 @@ poujol
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-58.1 | Pierre Ladoux | Kind | Caussade |  |
-| C1737a-58.2 | jean Ladoux cordonnier | Vater | cordonnier (Schuhmacher); Caussade; vor fünf Monaten aus Albi zugezogen |  |
-| C1737a-58.3 | marie palafré | Mutter | Caussade |  |
+| C1737a-58.1 | Pierre Ladoux | Kind | Caussade | Pierre Ladoux (Kind) |
+| C1737a-58.2 | jean Ladoux cordonnier | Vater | cordonnier (Schuhmacher); Caussade; vor fünf Monaten aus Albi zugezogen | Jean Ladoux, Schuhmacher |
+| C1737a-58.3 | marie palafré | Mutter | Caussade | Marie Palafré, verh. Ladoux |
 | C1737a-58.4 | pierre poujol taneur | Pate | tanneur (Gerber); Caussade; unterschreibt |  |
-| C1737a-58.5 | perrette prunes | Patin | Caussade; unterschreibt „perete de prunes“; unterschreibt |  |
+| C1737a-58.5 | perrette prunes | Patin | Caussade; unterschreibt „perete de prunes“; unterschreibt | Pétronille Prunes |
 | C1737a-58.6 | Feyt curé | Geistlicher | curé (Pfarrer von Caussade); Caussade; unterschreibt | Jean-Joseph Feyt, Pfarrer von Caussade |
 
 
@@ -1808,7 +1809,7 @@ Lacombe
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-59.1 | jean rival chaudronier | Bräutigam | chaudronnier (Kesselschmied); Caussade; unterschreibt | Jean Rival, Kesselschmied |
-| C1737a-59.2 | jeanne Miquel | Braut | Grinhard (Monteils) |  |
+| C1737a-59.2 | jeanne Miquel | Braut | Grinhard (Monteils) | Jeanne Miquel, verh. Rival |
 | C1737a-59.3 | pierre rival hôte | Vater des Bräutigams | hôte (Gastwirt); Caussade |  |
 | C1737a-59.4 | marguerite d'archetes [?] | Mutter des Bräutigams | Caussade; Lesung unsicher |  |
 | C1737a-59.5 | pierre miquel | Vater der Braut | Grinhard (Monteils) |  |
@@ -2009,8 +2010,8 @@ Lacroix vic‹aire›   marguerite douurié   J: Grieumard
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-66.1 | jean bedenes | Kind | Caussade |  |
-| C1737a-66.2 | autre jean bedenes tonnelier | Vater | tonnelier (Böttcher); Caussade |  |
-| C1737a-66.3 | Elizabeth Massip | Mutter | Caussade |  |
+| C1737a-66.2 | autre jean bedenes tonnelier | Vater | tonnelier (Böttcher); Caussade | Jean Bedenes, Böttcher |
+| C1737a-66.3 | Elizabeth Massip | Mutter | Caussade | Elisabeth Massip, verh. Bedenes |
 | C1737a-66.4 | jean grieumard boulanger | Pate | boulanger (Bäcker); unterschreibt |  |
 | C1737a-66.5 | marguerite ouvrié | Patin | unterschreibt „marguerite douurié“; unterschreibt | Marguerite Ouvrié |
 
@@ -2086,8 +2087,8 @@ Lacroix vic‹aire›   [links:] ne varietur   Liausu juge
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-69.1 | pierre darquier | verstorben | Caussade; 15 Monate alt |  |
-| C1737a-69.2 | sieur jacques darquier marchant | Vater | marchand (Kaufmann); Sieur; Caussade |  |
-| C1737a-69.3 | Anne barthoumieu | Mutter | Caussade |  |
+| C1737a-69.2 | sieur jacques darquier marchant | Vater | marchand (Kaufmann); Sieur; Caussade | Jacques Darquier, Kaufmann |
+| C1737a-69.3 | Anne barthoumieu | Mutter | Caussade | Anne Barthoumieu, verh. Darquier |
 | C1737a-69.4 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
 | C1737a-69.5 | jean virrac [vivrac?] charron | Zeuge/Zeugin | charron (Wagner); kann nicht unterschreiben; Lesung unsicher (auch: Vivrac) | Jean Virac, Wagner |
 
@@ -2143,8 +2144,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-71.1 | françoise gouses | Kind | Caussade |  |
-| C1737a-71.2 | Antoine gouses tisseran | Vater | tisserand (Weber); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) |  |
-| C1737a-71.3 | guillaumete roujol | Mutter | Caussade |  |
+| C1737a-71.2 | Antoine gouses tisseran | Vater | tisserand (Weber); Caussade; mit der Mutter des Kindes nur verlobt („fiancés“) | Antoine Gouzes, Weber |
+| C1737a-71.3 | guillaumete roujol | Mutter | Caussade | Guillaumette Roujol, Partnerin von Antoine Gouzes |
 | C1737a-71.4 | jean cros cordonier | Pate | cordonnier (Schuhmacher); unterschreibt |  |
 | C1737a-71.5 | françoise bec | Patin | kann nicht unterschreiben |  |
 
@@ -2240,8 +2241,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-74.1 | Etiene calvet | verstorben | Caussade; 10 Monate alt |  |
-| C1737a-74.2 | sieur pierre calvet bourgeois | Vater | bourgeois (Bürger); Sieur; Caussade |  |
-| C1737a-74.3 | demoiselle Anne boudet | Mutter | Demoiselle; Caussade |  |
+| C1737a-74.2 | sieur pierre calvet bourgeois | Vater | bourgeois (Bürger); Sieur; Caussade | Pierre Calvet, Bürger |
+| C1737a-74.3 | demoiselle Anne boudet | Mutter | Demoiselle; Caussade | Anne Boudet, verh. Calvet |
 | C1737a-74.4 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
 | C1737a-74.5 | louis Lacau forgeron | Zeuge/Zeugin | forgeron (Schmied); kann nicht unterschreiben | Louis Lacau, Schmied |
 
@@ -2266,7 +2267,7 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-75.1 | Giles Lugan tisseran | verstorben | tisserand (Weber); Caussade; 36 Jahre alt |  |
+| C1737a-75.1 | Giles Lugan tisseran | verstorben | tisserand (Weber); Caussade; 36 Jahre alt | Gilles Lugan, Weber |
 | C1737a-75.2 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 | C1737a-75.3 | jean douliach | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
@@ -2357,8 +2358,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737a-78.1 | joseph cassaignes | verstorben | Caussade; 6 Monate alt |  |
-| C1737a-78.2 | guillaume cassaignes charpantier | Vater | charpentier (Zimmermann); Caussade; kann nicht unterschreiben |  |
-| C1737a-78.3 | Anne cros | Mutter | Caussade |  |
+| C1737a-78.2 | guillaume cassaignes charpantier | Vater | charpentier (Zimmermann); Caussade; kann nicht unterschreiben | Guillaume Cassaignes, Zimmermann |
+| C1737a-78.3 | Anne cros | Mutter | Caussade | Anne Cros, verh. Cassaignes |
 | C1737a-78.4 | jean cros cordonier | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
 
 
@@ -2409,9 +2410,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-80.1 | Marie jeanne doumerc | Kind | Caussade |  |
-| C1737a-80.2 | jean doumerc brassier | Vater | brassier (Tagelöhner); Caussade |  |
-| C1737a-80.3 | elizabeth venerailles | Mutter | Caussade |  |
+| C1737a-80.1 | Marie jeanne doumerc | Kind | Caussade | Marie Jeanne Doumerc (Kind) |
+| C1737a-80.2 | jean doumerc brassier | Vater | brassier (Tagelöhner); Caussade | Jean Doumerc, Tagelöhner |
+| C1737a-80.3 | elizabeth venerailles | Mutter | Caussade | Elisabeth Venerailles, verh. Doumerc |
 | C1737a-80.4 | guillaume massip sarger | Pate | sarger (Sergeweber); unterschreibt | Guillaume Massip, Sergeweber |
 | C1737a-80.5 | marie prevot | Patin | kann nicht unterschreiben |  |
 
@@ -2482,8 +2483,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737a-82.1 | jean andrieu | Bräutigam | Caussade |  |
-| C1737a-82.2 | françoise daynés | Braut | Bouys (Caussade) |  |
+| C1737a-82.1 | jean andrieu | Bräutigam | Caussade | Jean Andrieu, Bauer mit eigenem Gespann |
+| C1737a-82.2 | françoise daynés | Braut | Bouys (Caussade) | Françoise Daynés, verh. Andrieu |
 | C1737a-82.3 | Raymond andrieu laboureur | Vater des Bräutigams | laboureur (Bauer mit eigenem Gespann); Caussade |  |
 | C1737a-82.4 | marie delbreuil | Mutter des Bräutigams | Caussade |  |
 | C1737a-82.5 | pierre daynés | Vater der Braut | Bouys (Caussade) | Pierre Daynés aus Bouys |

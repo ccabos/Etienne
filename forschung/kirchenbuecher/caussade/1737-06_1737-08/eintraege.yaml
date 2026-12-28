@@ -12,12 +12,12 @@ seite:
     - {datei: seite-3.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 420", original: "i1686357-00420.jpg"}
     - {datei: seite-4.jpg, herkunft: "Ancestry, Sammlung 62342, Film i1686357, Bild 421", original: "i1686357-00421.jpg"}
   archiv: "Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342)"
-  signatur: "vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019; es kann auch das Doppel für das Gericht sein, siehe Bericht 05"
+  signatur: "6 E 037-5 (Bleistift auf der letzten Seite des Hefts, C1737b, seite-9.jpg)"
   link: "https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715"
   status: "vollständig gelesen; Seiten 2 bis 4 am vergrößerten Bild geprüft"
   bemerkungen:
     - "Die Seite davor ist C1737a-83 (seite-11.jpg dort); beide schließen ohne Lücke aneinander an."
-    - "Vier Seiten ohne Lücke. Die nächste Seite ist i1686357-00422; dort steht der Schluss von Nr. 27."
+    - "Vier Seiten ohne Lücke. Danach folgt C1737b; die ersten Zeilen dort sind der Schluss von Nr. 27."
     - "Das heruntergeladene Bild 418 ist bytegleich mit dem Bild der Taufe Etiennes im Buch."
     - "Runder Stempel des Archivs („…ONNE“) auf den Seiten 2 und 4. Rechts ist die Schrift an vielen Zeilen beschnitten; ergänzte Buchstaben stehen in spitzen Klammern."
 eintraege:
@@ -675,21 +675,23 @@ eintraege:
   - nr: 27
     art: taufe
     datum: 1737-08-18
-    datum_unsicher: true
     ereignis: 1737-08-18
     bild: [4]
     rand: "[B]at."
-    titel: "Marguerite Bousquet (Schluss fehlt)"
-    unvollstaendig: true
+    titel: "Marguerite Bousquet"
     original: |-
       Marguerite bousquet fille a jean bousquet cordonier et a marguerite rigal
       mariés de la p<resen>te ville est née le dixhuitieme aout mille sept cens trente sept et a été
-      [Fortsetzung auf der nächsten Seite, i1686357-00422]
+      || batisée le meme jour, parrain le sieur jacques pardaillan maitre chirurg<ien>
+      soussigné, marraine marguerite pardaillan de cette ville, qui n'a signé pour ne s<çavoir>
+      Lacroix vic<aire>   pardeillan   Bousquet
     uebersetzung: |-
-      Marguerite Bousquet, Tochter des Schuhmachers Jean Bousquet und der Marguerite Rigal, Eheleute in hiesiger Stadt, ist am 18. August 1737 geboren und [Fortsetzung fehlt]
+      Marguerite Bousquet, Tochter des Schuhmachers Jean Bousquet und der Marguerite Rigal, Eheleute in hiesiger Stadt, ist am 18. August 1737 geboren und am selben Tag getauft worden. Pate: der Sieur Jacques Pardaillan (Meister-Wundarzt); Patin: Marguerite Pardaillan aus hiesiger Stadt. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Auch der Vater hat unterschrieben. Lacroix, Vikar.
     anmerkungen:
-      - "Das Taufdatum steht auf der nächsten Seite; hier ist der Tag der Geburt eingesetzt."
+      - "Der Schluss steht auf dem folgenden Bild, C1737b, seite-1.jpg."
     personen:
       - {nr: 1, name: "Marguerite bousquet", vn: Marguerite, nn: Bousquet, rolle: kind, g: w, ort: Caussade}
-      - {nr: 2, name: "jean bousquet cordonier", vn: Jean, nn: Bousquet, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: Caussade}
+      - {nr: 2, name: "jean bousquet cordonier", vn: Jean, nn: Bousquet, rolle: vater, g: m, beruf: "cordonnier (Schuhmacher)", ort: Caussade, unterschrift: ja, bemerkung: "Unterschrift „Bousquet“ ohne Vornamen, wohl der Vater"}
       - {nr: 3, name: "marguerite rigal", vn: Marguerite, nn: Rigal, rolle: mutter, g: w, ort: Caussade}
+      - {nr: 4, name: "jacques pardaillan maitre chirurgien", vn: Jacques, nn: Pardaillan, rolle: pate, g: m, beruf: "maître chirurgien (Meister-Wundarzt)", stand: Sieur, ort: Caussade, unterschrift: ja}
+      - {nr: 5, name: "marguerite pardaillan", vn: Marguerite, nn: Pardaillan, rolle: patin, g: w, ort: Caussade, unterschrift: nein}

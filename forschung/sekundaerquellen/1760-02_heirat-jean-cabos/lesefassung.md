@@ -51,7 +51,7 @@
 | S1760-1.6 | Laurent Teulières | Zeuge/Zeugin | Caussade |  |
 | S1760-1.7 | Pierre Lacombe praticien | Zeuge/Zeugin | praticien (Rechtskundiger); Caussade | Pierre Lacombe |
 | S1760-1.8 | Jean Pierre Fournier | Zeuge/Zeugin | bourgeois; Caussade |  |
-| S1760-1.9 | Antoine Thuet | Zeuge/Zeugin | bourgeois; Caussade |  |
+| S1760-1.9 | Antoine Thuet | Zeuge/Zeugin | bourgeois; Caussade | Antoine Thuet, Tuchunternehmer |
 | S1760-1.10 | Pierre Fournier | Zeuge/Zeugin | bourgeois; Caussade |  |
 | S1760-1.11 | Jean Teulières | Zeuge/Zeugin | négociant (Großkaufmann); Caussade |  |
 | S1760-1.12 | Sieur Fraysse | erwähnt | Sieur; Caussade |  |

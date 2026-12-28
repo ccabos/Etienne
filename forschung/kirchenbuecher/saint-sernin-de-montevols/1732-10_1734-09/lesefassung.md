@@ -753,9 +753,9 @@ Monteils par Moy.   Gerlié Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| MS1732-22.1 | Jean lacombe | Kind | Saint-Sernin |  |
-| MS1732-22.2 | guilhaume [lacombe] | Vater | métayer (Halbpächter); Saint-Sernin |  |
-| MS1732-22.3 | Jeanne pechcontal | Mutter | métayère (Halbpächterin); Saint-Sernin |  |
+| MS1732-22.1 | Jean lacombe | Kind | Saint-Sernin | Jean Lacombe (Kind) |
+| MS1732-22.2 | guilhaume [lacombe] | Vater | métayer (Halbpächter); Saint-Sernin | Guillaume Lacombe, Tagelöhner |
+| MS1732-22.3 | Jeanne pechcontal | Mutter | métayère (Halbpächterin); Saint-Sernin | Jeanne Pechcontal, verh. Lacombe |
 | MS1732-22.4 | Jean gisbert | Pate |  |  |
 | MS1732-22.5 | thoinette Miquel | Patin | Grinhard (Monteils) |  |
 

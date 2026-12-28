@@ -714,7 +714,8 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 
 **Anmerkungen**
 
-- Wichtig für die Suche: In den Taufen von Caussade ab 1734 stehen Kinder der Thuet. In den gelesenen Monaten Januar bis Juli 1737 kommt der Name nicht vor.
+- Wichtig für die Suche: In den Taufen von Caussade ab 1734 stehen Kinder der Thuet. Belegt ist das jetzt für Jeanne, getauft am 22. Oktober 1737 (C1737b-29).
+- Für die Begräbnisse gilt der Satz nicht ausnahmslos: Elisabeth Thuet, drei Jahre alt, kam 1738 auf den Friedhof der Pfarrei (C1738-118).
 - Eine katholische Taufe sagt also nichts über den Glauben der Eltern. Das gilt auch für die Taufe von Etienne Cabos 1737.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |

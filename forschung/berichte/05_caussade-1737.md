@@ -22,7 +22,7 @@ Am 3. Februar 1737 wird Pierre getauft, Sohn des „maître Jean Teulières, avo
 
 **Konfession.** Galabert und Boscus schreiben, dass Menschen, die ohne die Sakramente starben, in der Dämmerung und außerhalb des Friedhofs begraben wurden. Dann folgt: „Ainsi fut-il fait en 1743 pour Thomas Lacoste, **Jean Teuillères** et Castelbou, avocats“ (S. 187, [S1908-17](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)). Name, Beruf und Ort stimmen, der Abstand beträgt sechs Jahre. [Schluss, gut gestützt]
 
-**Die Paten.** Auf den Seiten von 1737 tragen acht Taufväter einen Titel (Sieur, Maître oder Adel). Bei sieben von ihnen unterschreibt mindestens ein Pate. Nur beim Advokaten Teulières stehen ein Tagelöhner und eine Frau, die beide nicht schreiben können. [Beleg] Das passt zu einer Taufe, die man nur der Form halber vollzog. Pfarrer Feyt beschrieb diese Haltung schon 1728. [Hypothese]
+**Die Paten.** Auf den Seiten von 1737 tragen acht Taufväter einen Titel (Sieur, Maître oder Adel). Bei sieben von ihnen unterschreibt mindestens ein Pate. Nur beim Advokaten Teulières stehen ein Tagelöhner und eine Frau, die beide nicht schreiben können. [Beleg] Das passt zu einer Taufe, die man nur der Form halber vollzog. Pfarrer Feyt beschrieb diese Haltung schon 1728. [Hypothese] Im Oktober 1737 ist dieselbe Frau, Jeanne Capsal, auch Patin bei den protestantischen Thuet ([Bericht 09](09_caussade-1737-1738.md)). Pierre selbst starb am 19. Juni 1738.
 
 ### Was das für die Familie bedeutet
 
@@ -93,7 +93,7 @@ Eine königliche Erklärung vom 9. April 1736 verlangte zwei gleichwertige Regis
 
 Das passt zu diesem Film: Direkt vor Januar 1737 stehen Seiten aus Montevols von 1789, nicht Caussade 1736. [Schluss] Allgemein gilt es in dieser Gegend aber nicht: In Le Colombier gibt es schon 1730 zwei Ausfertigungen ([Bericht 07](07_saint-sernin-1737-1755_le-colombier.md)).
 
-- **Zurückblättern hilft in diesem Film also vermutlich nicht.** Die Jahre 1729 bis 1736 liegen in der Serie der Gemeinde, Signatur AD 82, ac037-gg9.
+- **Zurückblättern hilft in diesem Film also vermutlich nicht.** Die Jahre 1729 bis 1736 liegen in der Serie der Gemeinde, Signatur AD 82, ac037-gg9. Das Heft auf diesem Film trägt dagegen die Signatur 6 E 037-5.
 - **Vorwärtsblättern lohnt sich dagegen.** Der Film hat 500 Bilder, Etiennes Taufe steht auf Bild 418. Bleibt er bei Caussade, reicht er bis etwa 1740 oder Anfang 1741. Dort können jüngere Geschwister stehen. Der Film hat die Nummer **i1686357** ([Ancestry, nur mit Zugang](https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715)). Es ist nicht der Film i1687280 mit Saint-Sernin 1731–1755.
 
 Dieselbe Erklärung könnte auch erklären, warum tote Kinder in Caussade 1737 eingetragen werden, in Réalville 1730 aber nicht. [Hypothese]

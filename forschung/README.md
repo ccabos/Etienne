@@ -22,6 +22,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/06_saint-sernin-1731-1736.md](berichte/06_saint-sernin-1731-1736.md) | Der Pachthof des Sieur Cabos 1734 und seine Nachbarn, der Arzt Palmié, der Advokat Teulières und die Valada; eine Hochzeit nach Abschwörung; Gouzes und Pastor Rochette |
 | [berichte/07_saint-sernin-1737-1755_le-colombier.md](berichte/07_saint-sernin-1737-1755_le-colombier.md) | Der Advokat Teulières persönlich in Saint-Sernin, die Lhospital in Gouzes, die Herren von Le Colombier; welcher Ancestry-Film was enthält |
 | [berichte/08_caussade-juli-august-1737.md](berichte/08_caussade-juli-august-1737.md) | Zwei Hochzeiten mit Schwur vor der Gemeinde, 19 Tage nach Etiennes Geburt; ein Schuhmacher und ein Weber Pierre Cabos |
+| [berichte/09_caussade-1737-1738.md](berichte/09_caussade-1737-1738.md) | Das Jahr nach Etiennes Geburt: Tod des kleinen Vetters Teulières, Antoine Thuet und seine Frau Fournier, neue Cabos, das Kindersterben im Sommer 1738 |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |

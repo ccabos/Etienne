@@ -206,7 +206,7 @@ Lacombe p.tre deputé   gisbert prieur
 | R1771-4.1 | M.r pierre Lacombe | Bräutigam | Monsieur; Caussade; 35 Jahre alt; unterschreibt | Pierre Lacombe |
 | R1771-4.2 | Dem.lle anne Cabos | Braut | Demoiselle; Réalville; 29 Jahre alt; unterschreibt | Anne Cabos |
 | R1771-4.3 | M.e antoine Lacombe | Vater des Bräutigams | notaire royal (königlicher Notar); Maître; Caussade | Antoine Lacombe, königlicher Notar |
-| R1771-4.4 | Dem.lle marthe Lafon | Mutter des Bräutigams | Demoiselle; Caussade |  |
+| R1771-4.4 | Dem.lle marthe Lafon | Mutter des Bräutigams | Demoiselle; Caussade | Marthe Lafon, verh. Lacombe |
 | R1771-4.5 | feus S.r Laurent Cabos | Vater der Braut | bourgeois (Bürger); Sieur | Laurens Cabos |
 | R1771-4.6 | Dem.lle marie Rey | Mutter der Braut | Demoiselle | Marie Rey |
 | R1771-4.7 | jean pierre Lacombe | Geistlicher | prêtre obituaire (Obituarpriester); Caussade; unterschreibt |  |

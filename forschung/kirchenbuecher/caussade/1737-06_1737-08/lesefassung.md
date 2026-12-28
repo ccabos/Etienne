@@ -10,14 +10,14 @@
 | Jahr | 1737 |
 | Schreiber | Vikar Lacroix (die meisten Einträge), Pfarrer Joseph Feyt (Einträge 4, 15 und 26) |
 | Archiv | Archives départementales de Tarn-et-Garonne, über Ancestry („Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912“, Sammlung 62342) |
-| Signatur | vermutlich AD 82, ac037-gg9 (1729–1739); so zitiert bei Lenglet 2019; es kann auch das Doppel für das Gericht sein, siehe Bericht 05 |
+| Signatur | 6 E 037-5 (Bleistift auf der letzten Seite des Hefts, C1737b, seite-9.jpg) |
 | Link | https://www.ancestry.de/imageviewer/collections/62342/images/i1686357-00418?pid=123715 |
 | Stand | vollständig gelesen; Seiten 2 bis 4 am vergrößerten Bild geprüft |
 
 **Zur Seite**
 
 - Die Seite davor ist C1737a-83 (seite-11.jpg dort); beide schließen ohne Lücke aneinander an.
-- Vier Seiten ohne Lücke. Die nächste Seite ist i1686357-00422; dort steht der Schluss von Nr. 27.
+- Vier Seiten ohne Lücke. Danach folgt C1737b; die ersten Zeilen dort sind der Schluss von Nr. 27.
 - Das heruntergeladene Bild 418 ist bytegleich mit dem Bild der Taufe Etiennes im Buch.
 - Runder Stempel des Archivs („…ONNE“) auf den Seiten 2 und 4. Rechts ist die Schrift an vielen Zeilen beschnitten; ergänzte Buchstaben stehen in spitzen Klammern.
 
@@ -69,8 +69,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-1.1 | guillaume massip | verstorben | Caussade; 15 Monate alt |  |
-| C1737-1.2 | Jean massis / jean massip | Vater | voiturier (Fuhrmann); Caussade; kann nicht unterschreiben |  |
-| C1737-1.3 | marie Aymard | Mutter | Caussade |  |
+| C1737-1.2 | Jean massis / jean massip | Vater | voiturier (Fuhrmann); Caussade; kann nicht unterschreiben | Jean Massip, Fuhrmann |
+| C1737-1.3 | marie Aymard | Mutter | Caussade | Marie Aymard, verh. Massip |
 | C1737-1.4 | pierre massip | Zeuge/Zeugin | kann nicht unterschreiben |  |
 
 
@@ -157,7 +157,7 @@ Feyt Curé
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-4.1 | jeanne Linon | Kind | Caussade |  |
+| C1737-4.1 | jeanne Linon | Kind | Caussade | Jeanne Linon (Kind) |
 | C1737-4.2 | geraud Linon | Vater | Caussade | Géraud Linon, Schneider |
 | C1737-4.3 | antoinette queilles | Mutter | Caussade | Antoinette Queilles |
 | C1737-4.4 | S.r jean Clement | Pate | maître d'hôtel (Haushofmeister); Sieur; Versailles / Colombié; unterschreibt |  |
@@ -293,8 +293,8 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-8.1 | hugues perié garçon cordonier | Bräutigam | garçon cordonnier (Schuhmachergeselle); Montdoumerc |  |
-| C1737-8.2 | marie marciel | Braut | Caussade |  |
+| C1737-8.1 | hugues perié garçon cordonier | Bräutigam | garçon cordonnier (Schuhmachergeselle); Montdoumerc | Hugues Périé, Schuhmachergeselle |
+| C1737-8.2 | marie marciel | Braut | Caussade | Marie Marciel, verh. Périé |
 | C1737-8.3 | feu jean perié | Vater des Bräutigams | Montdoumerc |  |
 | C1737-8.4 | jeanne mieu [?] | Mutter des Bräutigams | Montdoumerc; Lesung unsicher |  |
 | C1737-8.5 | Antoine marciel tisseran | Vater der Braut | tisserand (Weber); Caussade; kann nicht unterschreiben |  |
@@ -452,7 +452,7 @@ Lavernhe   pierre cabos
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-12.1 | thomas dubroi / dubroy tonneillier | Bräutigam | tonnelier (Küfer); Caussade; legt vor der Trauung das Glaubensbekenntnis ab |  |
+| C1737-12.1 | thomas dubroi / dubroy tonneillier | Bräutigam | tonnelier (Küfer); Caussade; legt vor der Trauung das Glaubensbekenntnis ab | Thomas Dubroy, Küfer |
 | C1737-12.2 | marie barthe | Braut | Saint-Julien |  |
 | C1737-12.3 | jean dubroi tonneillier | Vater des Bräutigams | tonnelier (Küfer); Caussade |  |
 | C1737-12.4 | jeanne carbonel | Mutter des Bräutigams | Caussade |  |
@@ -513,9 +513,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-14.1 | pierre Ladoux | verstorben | Caussade; 2 Monate alt |  |
-| C1737-14.2 | jean Ladoux cordonier | Vater | cordonnier (Schuhmacher); Caussade; seit etwa acht Monaten hier, vorher in Albi |  |
-| C1737-14.3 | marie palafré | Mutter | Caussade |  |
+| C1737-14.1 | pierre Ladoux | verstorben | Caussade; 2 Monate alt | Pierre Ladoux (Kind) |
+| C1737-14.2 | jean Ladoux cordonier | Vater | cordonnier (Schuhmacher); Caussade; seit etwa acht Monaten hier, vorher in Albi | Jean Ladoux, Schuhmacher |
+| C1737-14.3 | marie palafré | Mutter | Caussade | Marie Palafré, verh. Ladoux |
 | C1737-14.4 | jacques roumegous cordonier | Zeuge/Zeugin | cordonnier (Schuhmacher); kann nicht unterschreiben |  |
 | C1737-14.5 | jean delteil soneur des cloches | Zeuge/Zeugin | sonneur des cloches (Glöckner); kann nicht unterschreiben | Jean Delteil |
 
@@ -572,9 +572,9 @@ Lacroix vic‹aire›
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-16.1 | Marie jeanne delluc | Kind | Caussade; Lesung unsicher (auch: Dellue) |  |
-| C1737-16.2 | sieur Antoine delluc bourgeois et marchand | Vater | bourgeois et marchand (Bürger und Kaufmann); Sieur; Caussade; Lesung unsicher (auch: Dellue) |  |
-| C1737-16.3 | demoiselle marie couronne | Mutter | Demoiselle; Caussade |  |
+| C1737-16.1 | Marie jeanne delluc | Kind | Caussade; Lesung unsicher (auch: Dellue) | Marie Jeanne Delluc (Kind) |
+| C1737-16.2 | sieur Antoine delluc bourgeois et marchand | Vater | bourgeois et marchand (Bürger und Kaufmann); Sieur; Caussade; Lesung unsicher (auch: Dellue) | Antoine Delluc, Bürger und Kaufmann |
+| C1737-16.3 | demoiselle marie couronne | Mutter | Demoiselle; Caussade | Marie Couronne, verh. Delluc |
 | C1737-16.4 | sieur Antoine delluc | Pate | Sieur; unterschreibt; Lesung unsicher (auch: Dellue) |  |
 | C1737-16.5 | demoiselle susanne delluc | Patin | Demoiselle; kann nicht unterschreiben; Lesung unsicher (auch: Dellue) |  |
 
@@ -627,7 +627,7 @@ Lacroix vic‹aire›
 |---|---|---|---|---|
 | C1737-18.1 | marie combarieu | verstorben | Caussade; 2.25 Jahre alt |  |
 | C1737-18.2 | jean combarieu taneur | Vater | tanneur (Gerber); Caussade | Jean Combarieu, Kaufmann |
-| C1737-18.3 | Anne cavalié | Mutter | Caussade |  |
+| C1737-18.3 | Anne cavalié | Mutter | Caussade | Anne Cavalié, verh. Combarieu |
 | C1737-18.4 | jean delteil | Zeuge/Zeugin | kann nicht unterschreiben | Jean Delteil |
 | C1737-18.5 | jean bosq | Zeuge/Zeugin | „non signés“, ohne den Zusatz, dass er es nicht könne |  |
 
@@ -652,8 +652,8 @@ non signés pour ne sçavoir.   Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-19.1 | pierre Mourgués | Kind | Caussade |  |
-| C1737-19.2 | barthelemi mourgués masson | Vater | maçon (Maurer); Caussade |  |
-| C1737-19.3 | catherine grimal | Mutter | Caussade |  |
+| C1737-19.2 | barthelemi mourgués masson | Vater | maçon (Maurer); Caussade | Barthélemy Mourgués, Maurer |
+| C1737-19.3 | catherine grimal | Mutter | Caussade | Catherine Grimal, verh. Mourgués |
 | C1737-19.4 | pierre mourliou marchand verrié | Pate | marchand verrier (Glashändler); kann nicht unterschreiben |  |
 | C1737-19.5 | marie quilhau | Patin | Caussade; kann nicht unterschreiben; Lesung unsicher (auch: Guilhau) |  |
 
@@ -712,8 +712,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-21.1 | un garçon [donnedieu] | verstorben | Caussade; ohne Vornamen, zu Hause notgetauft; 0 Tage alt |  |
-| C1737-21.2 | jean donnedieu son pere | Vater | Caussade; kann nicht unterschreiben |  |
-| C1737-21.3 | catherine martin | Mutter | Caussade |  |
+| C1737-21.2 | jean donnedieu son pere | Vater | Caussade; kann nicht unterschreiben | Jean Donnedieu, Zimmermann |
+| C1737-21.3 | catherine martin | Mutter | Caussade | Catherine Martin, verh. Donnedieu |
 | C1737-21.4 | jean donnedieu son grand pere | Zeuge/Zeugin | kann nicht unterschreiben |  |
 | C1737-21.5 | catherine sarroubert sage femme | Hebamme | sage-femme (Hebamme); Caussade | Catherine Sarroubert, Hebamme |
 
@@ -771,8 +771,8 @@ Lacroix vic‹aire›
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-23.1 | Marie Marguerite Landon | Kind | Sol (Caussade) |  |
-| C1737-23.2 | barthelemi Landon | Vater | Sol (Caussade) |  |
-| C1737-23.3 | Marie Lombral | Mutter | Sol (Caussade) |  |
+| C1737-23.2 | barthelemi Landon | Vater | Sol (Caussade) | Barthélemy Landon, Bauer mit eigenem Gespann |
+| C1737-23.3 | Marie Lombral | Mutter | Sol (Caussade) | Marie Lombral, verh. Landon |
 | C1737-23.4 | pierre broue Laboureur | Pate | laboureur (Bauer mit eigenem Gespann); Saint-Vincent; kann nicht unterschreiben |  |
 | C1737-23.5 | marguerite Miquel | Patin | Monteils; kann nicht unterschreiben |  |
 
@@ -858,36 +858,40 @@ jean Cavalié   marie de cavalie
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| C1737-26.1 | Etienne Cavallier | Kind | Caussade |  |
-| C1737-26.2 | jean Cavallier serrurier | Vater | serrurier (Schlosser); Caussade; unterschreibt |  |
-| C1737-26.3 | marie Largentié | Mutter | Caussade |  |
+| C1737-26.1 | Etienne Cavallier | Kind | Caussade | Etienne Cavalié (Kind) |
+| C1737-26.2 | jean Cavallier serrurier | Vater | serrurier (Schlosser); Caussade; unterschreibt | Jean Cavalié, Schlosser |
+| C1737-26.3 | marie Largentié | Mutter | Caussade | Marie Largentié, verh. Cavalié |
 | C1737-26.4 | sr Etienne Largentié etudiant | Pate | étudiant (Student); Sieur; Caylus; abwesend, vertreten durch Jean Combarieu |  |
 | C1737-26.5 | jean combarieu marchand | Vertreter des Paten | marchand (Kaufmann); Caussade; unterschreibt | Jean Combarieu, Kaufmann |
 | C1737-26.6 | marie cavaillé / marie de cavalie | Patin | Caussade; unterschreibt |  |
 
 
-## C1737-27 · Taufe · Marguerite Bousquet (Schluss fehlt)
+## C1737-27 · Taufe · Marguerite Bousquet
 
-**Eintrag:** 18.8.1737 (geschätzt) · **Geburt:** 18.8.1737 · **Randvermerk:** [B]at. · **Bild:** 4
+**Eintrag:** 18.8.1737 · **Geburt:** 18.8.1737 · **Randvermerk:** [B]at. · **Bild:** 4
 
 **Original**
 
 ```text
 Marguerite bousquet fille a jean bousquet cordonier et a marguerite rigal
 mariés de la p‹resen›te ville est née le dixhuitieme aout mille sept cens trente sept et a été
-[Fortsetzung auf der nächsten Seite, i1686357-00422]
+|| batisée le meme jour, parrain le sieur jacques pardaillan maitre chirurg‹ien›
+soussigné, marraine marguerite pardaillan de cette ville, qui n'a signé pour ne s‹çavoir›
+Lacroix vic‹aire›   pardeillan   Bousquet
 ```
 
 **Übersetzung**
 
-> Marguerite Bousquet, Tochter des Schuhmachers Jean Bousquet und der Marguerite Rigal, Eheleute in hiesiger Stadt, ist am 18. August 1737 geboren und [Fortsetzung fehlt]
+> Marguerite Bousquet, Tochter des Schuhmachers Jean Bousquet und der Marguerite Rigal, Eheleute in hiesiger Stadt, ist am 18. August 1737 geboren und am selben Tag getauft worden. Pate: der Sieur Jacques Pardaillan (Meister-Wundarzt); Patin: Marguerite Pardaillan aus hiesiger Stadt. Der Pate hat mit mir unterschrieben, die Patin nicht, weil sie es nicht kann. Auch der Vater hat unterschrieben. Lacroix, Vikar.
 
 **Anmerkungen**
 
-- Das Taufdatum steht auf der nächsten Seite; hier ist der Tag der Geburt eingesetzt.
+- Der Schluss steht auf dem folgenden Bild, C1737b, seite-1.jpg.
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | C1737-27.1 | Marguerite bousquet | Kind | Caussade |  |
-| C1737-27.2 | jean bousquet cordonier | Vater | cordonnier (Schuhmacher); Caussade |  |
-| C1737-27.3 | marguerite rigal | Mutter | Caussade |  |
+| C1737-27.2 | jean bousquet cordonier | Vater | cordonnier (Schuhmacher); Caussade; Unterschrift „Bousquet“ ohne Vornamen, wohl der Vater; unterschreibt | Jean Bousquet, Schuhmacher |
+| C1737-27.3 | marguerite rigal | Mutter | Caussade | Marguerite Rigal, verh. Bousquet |
+| C1737-27.4 | jacques pardaillan maitre chirurgien | Pate | maître chirurgien (Meister-Wundarzt); Sieur; Caussade; unterschreibt | Jacques Pardaillan, Wundarzt |
+| C1737-27.5 | marguerite pardaillan | Patin | Caussade; kann nicht unterschreiben |  |

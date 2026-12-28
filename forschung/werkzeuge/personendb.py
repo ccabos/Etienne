@@ -30,6 +30,7 @@ ARTEN = {
     "taufe": "Taufe", "begraebnis": "Begräbnis", "heirat": "Heirat", "tod": "Sterbefall (zivil)",
     "vertrag": "Vertrag", "nachricht": "Nachricht", "amtspersonen": "Amtspersonen",
 }
+PAARE_OHNE_TRAUUNG = ("verlobt", "unverheiratet")        # „fiancés“, „non mariés“
 ROLLEN = {
     "kind": "Kind", "vater": "Vater", "mutter": "Mutter", "pate": "Pate", "patin": "Patin",
     "pate_vertreter": "Vertreter des Paten", "patin_vertreterin": "Vertreterin der Patin",
@@ -92,6 +93,7 @@ LIGATUR = {p for x, y in (("m", "in"), ("m", "ni"), ("m", "ui"), ("m", "rn"), ("
                           ("u", "ii"), ("n", "ii"), ("h", "li"), ("y", "ij")) for p in ((x, y), (y, x))}
 
 
+@lru_cache(maxsize=None)
 def _luecken(s):
     """Kosten für das Auslassen jedes einzelnen Buchstabens."""
     return [0.2 if i > 0 and c == s[i - 1]                      # Doppelbuchstabe
@@ -100,8 +102,11 @@ def _luecken(s):
 
 
 @lru_cache(maxsize=None)
-def abstand(a, b):
-    """Gewichteter Editierabstand: Lesefehler sind billig, echte Unterschiede teuer."""
+def abstand(a, b, grenze=math.inf):
+    """Gewichteter Editierabstand: Lesefehler sind billig, echte Unterschiede teuer.
+
+    Liegt er sicher über „grenze“, bricht die Rechnung ab und liefert unendlich.
+    """
     ka, kb = _luecken(a), _luecken(b)
     zeile = [0.0]
     for k in kb:
@@ -123,21 +128,30 @@ def abstand(a, b):
                 wert = min(wert, davor[j] + 0.45)
             neu.append(wert)
         davor, zeile = zeile, neu
+        if min(zeile) > grenze and min(davor) > grenze:     # beide Zeilen, wegen der Ligaturen
+            return math.inf
     return zeile[-1]
 
 
 @lru_cache(maxsize=None)
-def aehnlichkeit(a, b):
-    """0 = völlig verschieden, 1 = gleich."""
+def aehnlichkeit(a, b, ab=0.0):
+    """0 = völlig verschieden, 1 = gleich. Werte unter „ab“ dürfen als 0 erscheinen."""
     fa, fb = falten(a), falten(b)
     if not fa or not fb:
         return 0.0
     if fa == fb:
         return 1.0
-    schrift = 1 - abstand(fa, fb) / max(len(fa), len(fb))
+    def anteil(x, y):
+        n = max(len(x), len(y))
+        return 1 - abstand(x, y, (1 - ab) * n + 1e-9 if ab else math.inf) / n
+
+    schrift = anteil(fa, fb)
     la, lb = lautform(fa), lautform(fb)
-    laut = 0.96 * (1 - abstand(la, lb) / max(len(la), len(lb), 1)) if la and lb else 0.0
+    laut = 0.96 * anteil(la, lb) if la and lb else 0.0
     return max(0.0, schrift, laut)
+
+
+GLEICHER_NAME = 0.78        # ab dieser Ähnlichkeit können zwei Familiennamen derselbe sein
 
 
 class Namen:
@@ -159,11 +173,11 @@ class Namen:
         treffer = getattr(self, art).get(falten(name))
         return treffer[1] if treffer else name
 
-    def nachname(self, a, b):
+    def nachname(self, a, b, ab=0.0):
         ga, gb = self.nach.get(falten(a)), self.nach.get(falten(b))
         if ga and gb and ga[0] == gb[0]:
             return 1.0 if falten(a) == falten(b) else 0.95
-        return aehnlichkeit(a, b)
+        return aehnlichkeit(a, b, ab)
 
     def vorname(self, a, b):
         """Vergleicht alle Teile; „Marie“ passt zu „Jeanne Marie“, aber schwächer als volle Gleichheit."""
@@ -297,7 +311,7 @@ class Datenbank:
 
             verbinde(rolle["vater"], "Vater", haupt, "familie")
             verbinde(rolle["mutter"], "Mutter", haupt, "familie")
-            paar = "verlobt" if e.get("eltern") == "verlobt" else "verheiratet"      # „fiancés“ statt „mariés“
+            paar = e.get("eltern") or "verheiratet"      # „fiancés“: verlobt, „non mariés“: unverheiratet
             verbinde(rolle["vater"], paar, rolle["mutter"], "ehe")
             verbinde(rolle["braeutigam"], "verheiratet", rolle["braut"], "ehe")
             for seite in ("braeutigam", "braut"):
@@ -334,7 +348,7 @@ class Datenbank:
         if not hasattr(self, "_verw"):
             self._verw = defaultdict(lambda: defaultdict(list))
             for von, art, zu, _ in self.bez:
-                if art in ("verheiratet", "verlobt"):
+                if art in ("verheiratet", *PAARE_OHNE_TRAUUNG):
                     self._verw[von]["Ehepartner"].append(self.erw[zu])
                     self._verw[zu]["Ehepartner"].append(self.erw[von])
                 elif art in ("Vater", "Mutter"):
@@ -375,7 +389,7 @@ class Datenbank:
             return None
         s_nn, na, nb = max(((self.namen.nachname(x, y), x, y) for x in a.nachnamen() for y in b.nachnamen()),
                            key=lambda t: t[0])
-        if s_nn < 0.78:
+        if s_nn < GLEICHER_NAME:
             return None
         punkte = self.gewicht(na, "nach") * (s_nn - 0.6) / 0.4
         gruende = [f"Nachname {na} = {nb}" if s_nn == 1 else f"Nachname {na} ~ {nb} ({s_nn:.0%})"]
@@ -454,8 +468,17 @@ class Datenbank:
 
     def kandidaten(self):
         """Noch nicht gleichgesetzte Paare, je Personenpaar nur der beste Treffer."""
-        beste = {}
+        beste, passt = {}, {}
+        namen = {i: tuple(e.nachnamen()) for i, e in self.erw.items()}
         for a, b in combinations(self.erw.values(), 2):
+            paar = namen[a.id], namen[b.id]
+            if paar[0] > paar[1]:
+                paar = paar[::-1]
+            if paar not in passt:               # jedes Namenspaar nur einmal vergleichen
+                passt[paar] = any(self.namen.nachname(x, y, GLEICHER_NAME) >= GLEICHER_NAME
+                                  for x in paar[0] for y in paar[1])
+            if not passt[paar]:
+                continue
             pa, pb = self.person_von.get(a.id, a.id), self.person_von.get(b.id, b.id)
             if pa == pb:
                 continue
@@ -494,7 +517,7 @@ class Datenbank:
         gruppen = []
         for n in namen:
             for g in gruppen:
-                if self.namen.nachname(n, g[0]) >= 0.9:
+                if self.namen.nachname(n, g[0], 0.9) >= 0.9:
                     g.append(n)
                     break
             else:
@@ -547,8 +570,8 @@ class Datenbank:
                         fehler.append(f"{eid}.{p['nr']}: geburt muss [frühestens, spätestens] sein")
                     if p.get("unterschrift") not in (None, "ja", "nein"):
                         fehler.append(f"{eid}.{p['nr']}: unterschrift muss ja oder nein sein")
-                if e.get("eltern") not in (None, "verlobt"):
-                    fehler.append(f"{eid}: eltern kennt nur den Wert „verlobt“")
+                if e.get("eltern") not in (None, *PAARE_OHNE_TRAUUNG):
+                    fehler.append(f"{eid}: eltern kennt nur „verlobt“ und „unverheiratet“")
                 for b in e.get("beziehungen") or []:
                     if not {b["von"], b["zu"]} <= nummern:
                         fehler.append(f"{eid}: Beziehung verweist auf fehlende Person")

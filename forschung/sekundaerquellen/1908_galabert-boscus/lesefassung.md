@@ -18,7 +18,8 @@
 **Zur Seite**
 
 - Ganzes Buch: [PDF, 464 Seiten, 18 MB](galabert-boscus_1908_la-ville-de-caussade.pdf). Von S. 127 bis 310 gilt: Buchseite = PDF-Seite minus 28. Davor und danach verschieben mitgezählte Bildtafeln den Abstand (S. 38 = PDF 60, S. 79 = PDF 103, S. 321 = PDF 351, S. 387 = PDF 419); maßgeblich ist die gedruckte Seitenzahl. Gemeinfrei; Quelle: gallica.bnf.fr / Bibliothèque nationale de France, nicht kommerzielle Nutzung mit dieser Angabe frei.
-- Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 321. Verlesene Formen wurden mitgesucht.
+- Abschrift des ganzen Buches als Textdatei, französisch, mit Seitenzahlen und Fußnoten: [la-ville-de-caussade_1908.txt](la-ville-de-caussade_1908.txt). Wie sie entstand und wie genau sie ist, steht am Anfang der Datei.
+- Der Name Cabos kommt genau viermal vor: S. 166, 258, 263 und 321. Verlesene Formen wurden mitgesucht, die vollständige Abschrift bestätigt die Zahl.
 - Die Stellen auf S. 258 und 263 stützen sich auf den Briefwechsel Thuet–Palmié (1750–1811), damals im Besitz von Mme Valmary, geb. Thuet. Auf denselben Briefen beruht der Aufsatz von 1907 (S1907). Beide Texte sind also keine unabhängigen Zeugen.
 - Für örtliche Ereignisse nutzen die Verfasser die ungedruckten „Mémoires des Lacombe“: Notare der Familie Lacombe schrieben 150 Jahre lang die Stadtereignisse zwischen ihre Urkunden (S. 175, Fußnote 3; damals Notariat Granié in Caussade).
 
@@ -543,7 +544,7 @@ Il y avait en 1771 à Berlin des Rey, oncles d'Antoine-Thomas Palmié.
 
 > Ces déconfès [ausgelassen] étaient, en vertu d'une ordonnance royale de 1736, enterrés à la brune, sans les honneurs de la sépulture ecclésiastique. [ausgelassen] on allait déposer leur dépouille mortelle dans un coin de leurs domaines, au pied de cyprès [ausgelassen]
 >
-> [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu, celui de Pomiés, est de l'autre côté du Traversié, près de la route de Labénèche, sous trois ormes séculaires; celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
+> [Fußnote:] Le tombeau de la famille Palmié est au domaine de Campieu, celui de Pomiés, est de l'autre côté du Traversié, près de la route de Labénêche, sous trois ormes séculaires; celui de Thuet, au domaine de Gouzes; celui de la famille Fournier est à la Rengade.
 
 **Übersetzung**
 

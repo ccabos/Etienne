@@ -4,7 +4,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 
 | Hochgeladene Quelle | Ablage |
 |---|---|
-| Galabert/Boscus, La Ville de Caussade (1908) | [PDF](sekundaerquellen/1908_galabert-boscus/galabert-boscus_1908_la-ville-de-caussade.pdf), gemeinfrei |
+| Galabert/Boscus, La Ville de Caussade (1908) | [PDF](sekundaerquellen/1908_galabert-boscus/galabert-boscus_1908_la-ville-de-caussade.pdf), gemeinfrei; [ganzer Text](sekundaerquellen/1908_galabert-boscus/la-ville-de-caussade_1908.txt) (französisch) |
 | Jean Donat († 1944), Consultation en Sorbonne | [PDF](sekundaerquellen/1728_anfrage-an-die-sorbonne/donat_consultation-en-sorbonne.pdf), gemeinfrei |
 | Catherine Lenglet, A Caussade, la résurgence des antagonismes (2019) | geschützt, nur [Auswertung](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) und [Link](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) |
 

@@ -23,7 +23,9 @@ https://gallica.bnf.fr/ark:/12148/bpt6k378588t. Gemeinfrei: Firmin Galabert star
 Entstehung: maschinelle Lesungen des Bildes, untereinander verglichen und an allen auffälligen Stellen am Bild
 berichtigt. Der Anhang ab S. 355 (Latein, Okzitanisch, altes Französisch) wurde Seite für Seite am Bild gelesen.
 Letzte Stichprobe im Hauptteil: neun zufällige Seiten, rund 2.800 Wörter, drei kleine Lesefehler (berichtigt).
-Einzelne Fehler sind also noch zu erwarten; vor einem Zitat bitte die Bildseite ansehen.
+Die Seiten 139 bis 339 wurden danach beim Übersetzen noch einmal ganz gelesen und gut 40 Lesefehler berichtigt,
+meist abgebrochene Buchstaben. In den übrigen Teilen sind einzelne Fehler dieser Art also noch zu erwarten;
+vor einem Zitat bitte die Bildseite ansehen.
 
 
 [Couverture]
@@ -1089,7 +1091,7 @@ Les services funèbres étaient l'objet de dépenses très considérables. De no
 
 Pareilles dépenses se renouvelaient à la neuvaine et à l'anniversaire ; le seigneur faisait quelquefois cet honneur à son vassal ou serviteur fidèle ; par reconnaissance, le serviteur en faisait proportionnellement autant à son seigneur.
 
-En tête du cortège funèbre venaient dix, vingt, cent chapelains défrayés et pavés par la famille. Ce luxe augmentait avec la classe sociale et la fortune du défunt, si bien que, aux funérailles d'Hugues de Cardaillac, seigneur de Bioule, que ses frères Bertrand, futur évêque de Montauban, et Jean, futur patriarche d'Alexandrie, accompagnèrent à sa dernière demeure au mois de septembre 1336, on ne compta pas moins de 104 draps d'or et de 1061 torches de cire.
+En tête du cortège funèbre venaient dix, vingt, cent chapelains défrayés et payés par la famille. Ce luxe augmentait avec la classe sociale et la fortune du défunt, si bien que, aux funérailles d'Hugues de Cardaillac, seigneur de Bioule, que ses frères Bertrand, futur évêque de Montauban, et Jean, futur patriarche d'Alexandrie, accompagnèrent à sa dernière demeure au mois de septembre 1336, on ne compta pas moins de 104 draps d'or et de 1061 torches de cire.
 
 Il est vrai enfin que la guerre de Cent ans, non moins que le gaspillage financier de l'Etat et des communes, vinrent réduire le paysan à la misère ; mais il n'en reste pas moins que cette époque fut la plus prospère sans conteste de notre histoire (1) :
 
@@ -2689,7 +2691,7 @@ Les Montalbanais, qui avaient besoin de s'approvisionner après le long siège s
 
 qu'ils ne vinssent aux oreilles du comte de Vaillac. Celui-ci qui, avec son régiment, résidait à Caylus dont il était gouverneur, fit prévenir Punhet qui commandait pour le roi à Caussade. A la demande de ce dernier, un secours envoyé par Thémines arriva fort à propos de Cahors. Déjà Balaguier avait escaladé le rempart avec 300 hommes et s'était emparé du temple (le presbytère actuel), il fut repoussé avec perte. Raymond Cavanhac, Verlhac, Salignac et Lagasquerie restèrent sur le carreau, et Balaguier lui-même fut pris en opérant sa retraite. Jourdes, Saint-Amans, M. de Rouyre et autres chefs saint-antoninois subirent le même sort. Les catholiques perdirent une cinquantaine d'hommes, et n'eurent que trente blessés, parmi lesquels Vaillac et M. de Saint-Cirq (1). Cette tentative aurait eu lieu le 17 janvier 1622 (2).
 
-A la suite de la prise de la ville par le duc de Thémines, le Parlement avait donné un édit pour la démolition des tours, fossés, portes et bastions, et baillé commission sur ce point à M. de Rotondy ; il semble toutefois que cette mesure ne fut point exécutée (3). lin effet, Anne de Cadillac, commissaire du Parlement de Toulouse, se trouvait, dès le 1er juillet 1622, à Caussade, pour veiller à l'exécution de l'édit royal de Montpellier touchant la démolition des fortifications. Les villes voisines fournirent des manœuvres pour ce travail : 50 hommes, à cinq sous par jour, avaient été envoyés de Montpezat le 24 avril (4). Les huguenots s'opposèrent de tout leur pouvoir
+A la suite de la prise de la ville par le duc de Thémines, le Parlement avait donné un édit pour la démolition des tours, fossés, portes et bastions, et baillé commission sur ce point à M. de Rotondy ; il semble toutefois que cette mesure ne fut point exécutée (3). En effet, Anne de Cadillac, commissaire du Parlement de Toulouse, se trouvait, dès le 1er juillet 1622, à Caussade, pour veiller à l'exécution de l'édit royal de Montpellier touchant la démolition des fortifications. Les villes voisines fournirent des manœuvres pour ce travail : 50 hommes, à cinq sous par jour, avaient été envoyés de Montpezat le 24 avril (4). Les huguenots s'opposèrent de tout leur pouvoir
 
 ———
 
@@ -2710,9 +2712,9 @@ La ville de Montpezat avait déjà fourni pour 50 livres du pain et de l'avoine,
 
 Le 14 juin 1623 le collège Pélegry avait affermé, au prix de 360 livres, sa part des dîmes ; quatre jours après, le 19 juin, le recteur François Fages afferma l'autre moitié au même prix à Jean Labelle, Mathieu Veyrac et Jacques Veyrac (2).
 
-Cette année se signala part un hiver très rigoureux, la neige n'ayant pas cessé, à partir du 1er décembre, de couvrir la terre pendant trois mois ; les fèves périrent, la vigne gela, mais il y eut une belle récolte en blé.
+Cette année se signala par un hiver très rigoureux, la neige n'ayant pas cessé, à partir du 1er décembre, de couvrir la terre pendant trois mois ; les fèves périrent, la vigne gela, mais il y eut une belle récolte en blé.
 
-Catholiques et protestants procédèrent séparément à l'élection des six consuls ; d'où procès. Un arrêt du Conseil du roi, rendu à Saint-Germain-en-Laye, le 11 septembre 1624, maintint les consuls catholiques qui étaient M. de Prévost, sieur de la Bastide d'Antéjac, Reversat, Bap, Duc, Prunes et un paysan. Les consuls protestants qui avaient pris possession et qui avaient exercé, furent ôtés au mois d'octobre. L'arrêt du conseil portait que, à l'avenir, on élirait trois catholiques et trois réformés et que de plus le temple ne serait pas rebâti. Les commissaires exécuteurs furent D'Austry et Par-dailhan, gouverneur de Niort (3). Cela n'empêcha pas les protestants de n'élire, le 1er janvier 1627, que des coreligionnaires ;
+Catholiques et protestants procédèrent séparément à l'élection des six consuls ; d'où procès. Un arrêt du Conseil du roi, rendu à Saint-Germain-en-Laye, le 11 septembre 1624, maintint les consuls catholiques qui étaient M. de Prévost, sieur de la Bastide d'Antéjac, Reversat, Bap, Duc, Prunes et un paysan. Les consuls protestants qui avaient pris possession et qui avaient exercé, furent ôtés au mois d'octobre. L'arrêt du conseil portait que, à l'avenir, on élirait trois catholiques et trois réformés et que de plus le temple ne serait pas rebâti. Les commissaires exécuteurs furent D'Austry et Pardailhan, gouverneur de Niort (3). Cela n'empêcha pas les protestants de n'élire, le 1er janvier 1627, que des coreligionnaires ;
 
 ———
 
@@ -2727,7 +2729,7 @@ Catholiques et protestants procédèrent séparément à l'élection des six con
 
 les catholiques portèrent plainte au Parlement le surlendemain ; il intervint un accord le 18 mars (1).
 
-Arnaud de Prévost était gendre de Pierre de Lapeyrère et il lui succéda dans la seigneurie de la Bastide (2). Pierre était le frère d'Isaac de Lapeyrère, chef de secte, qui fit imprimer en Hollande, en 1655, un traité des Préadamites, c'est-à-dire des hommes qui auraient existé avant Adam. Desmarais, professeur de théologie, à Groningue, et d'autres auteurs réfutèrent cette erreur. Condamné en Flandre par les Inquisiteurs, La Pevrère, qui dut à la protection du Prince de Condé de quitter la prison de Bruxelles, appela de la sentence à Rome. Le pape Alexandre VII, prenant en pitié ses rêveries, l'accueillit avec bonté ; l'auteur fit imprimer une réfutation de son propre ouvrage, et il mourut catholique à Paris, dans le monastère de Notre-Dame des Vertus (3). Pendant le siège de Montauban, il avait commandé une compagnie des gardes de Rohan.
+Arnaud de Prévost était gendre de Pierre de Lapeyrère et il lui succéda dans la seigneurie de la Bastide (2). Pierre était le frère d'Isaac de Lapeyrère, chef de secte, qui fit imprimer en Hollande, en 1655, un traité des Préadamites, c'est-à-dire des hommes qui auraient existé avant Adam. Desmarais, professeur de théologie, à Groningue, et d'autres auteurs réfutèrent cette erreur. Condamné en Flandre par les Inquisiteurs, La Peyrère, qui dut à la protection du Prince de Condé de quitter la prison de Bruxelles, appela de la sentence à Rome. Le pape Alexandre VII, prenant en pitié ses rêveries, l'accueillit avec bonté ; l'auteur fit imprimer une réfutation de son propre ouvrage, et il mourut catholique à Paris, dans le monastère de Notre-Dame des Vertus (3). Pendant le siège de Montauban, il avait commandé une compagnie des gardes de Rohan.
 
 Vers la mi-janvier 1625, le bruit ayant couru que Rohan s'était emparé de l'île de Ré, les huguenots, partisans de la guerre, relevèrent la tête ; Caussade feut en allarme, d'autant plus que plusieurs corneguerre donarent l'espouvante à quelques-uns qui vuidarent tout à Montauban (4) ; d'autres se retirèrent à Septfonds où ils restèrent jusqu'au mois de février suivant (5).
 
@@ -2918,7 +2920,7 @@ NOMBREUSES ABJURATIONS
 
 SYNODE PROTESTANT ET JUBILÉ DE 1657
 
-Le recteur Jean de Lacombe, docteur en théologie, installé en 1630, était de la famille des seigneurs de Léribosc et de Monteils, laquelle était originaire de Caussade. Deux de ses frères, Blaise et Bernard, étaient l'un enseigne, l'autre lieutenant de la compagnie de Gabriel de Ferron, sieur de Virelade, au régiment de Navarre ; ils avaient pris part au siège de Montauban, et le 9 octobre 1621, ils se trouvaient en garnison à Caussade, sous le commandement de Jean de Punbet, sieur de Peyrilhe, gouverneur pour le roi (1).
+Le recteur Jean de Lacombe, docteur en théologie, installé en 1630, était de la famille des seigneurs de Léribosc et de Monteils, laquelle était originaire de Caussade. Deux de ses frères, Blaise et Bernard, étaient l'un enseigne, l'autre lieutenant de la compagnie de Gabriel de Ferron, sieur de Virelade, au régiment de Navarre ; ils avaient pris part au siège de Montauban, et le 9 octobre 1621, ils se trouvaient en garnison à Caussade, sous le commandement de Jean de Punhet, sieur de Peyrilhe, gouverneur pour le roi (1).
 
 L'action de ce prêtre fut considérable et son ministère fécond ; il répara les ruines matérielles et morales accumulées depuis l'introduction de la Réforme. 149 abjurations obtenues par lui, et notées au fur et à mesure dans les registres de l'état-civil, et celles qu'avaient amenées les prédications jubilaires, avaient grossi le chiffre des catholiques. Sans oser nous fier
 
@@ -2941,7 +2943,7 @@ Le 3 mars 1631 le recteur rétablit aux portes de la ville et dans la campagne s
 
 (2) Mémoires de Jacques Thuet, déjà cité.
 
-(3) Le hameau dis Granges se trouve dans la section de Servanac, commune de Saint-Antonin. — A moins d'indication contraire, les actes concernant le curé Lacombe ont leur source dans les notes intéressantes insérées à l'occasion, par ce prêtre, dans les registres paroissiaux qui, aux Archives de Caussade, forment l'Etat civil, GG.
+(3) Le hameau des Granges se trouve dans la section de Servanac, commune de Saint-Antonin. — A moins d'indication contraire, les actes concernant le curé Lacombe ont leur source dans les notes intéressantes insérées à l'occasion, par ce prêtre, dans les registres paroissiaux qui, aux Archives de Caussade, forment l'Etat civil, GG.
 
 
 [p. 159]
@@ -2984,7 +2986,7 @@ Supposé, ce que nous ignorons, que les dimensions atteignent ou dépassent cell
 
 le 8 juillet 1674 (1). Il ne parait pas que les protestants aient été autrement molestés.
 
-L'affaire avant été délaissée pendant plusieurs années, le curé Mathurin Foulquié, qui était obligé de louer une maison, réclama le 26 décembre 1686, le prix du ferme aux marguilliers. Ceux-ci portèrent plainte aux consuls, et l'assemblée générale du 23 mars suivant accorda, conformément à l'avis de l'évêque, une somme de 1500 livres, dont 300 pour l'achat du terrain à bâtir, 900 pour la construction et 300 pour les arrérages du loyer. Toutefois on ne mit pas la main à l'œuvre tout de suite ; c'est le 9 décembre 1691 que le conseil autorisa le curé à élever la maison presbytérale, près de la porte Vermeille, à l'endroit où était jadis le vieux temple (2) ; c'est le presbytère actuel.
+L'affaire ayant été délaissée pendant plusieurs années, le curé Mathurin Foulquié, qui était obligé de louer une maison, réclama le 26 décembre 1686, le prix du ferme aux marguilliers. Ceux-ci portèrent plainte aux consuls, et l'assemblée générale du 23 mars suivant accorda, conformément à l'avis de l'évêque, une somme de 1500 livres, dont 300 pour l'achat du terrain à bâtir, 900 pour la construction et 300 pour les arrérages du loyer. Toutefois on ne mit pas la main à l'œuvre tout de suite ; c'est le 9 décembre 1691 que le conseil autorisa le curé à élever la maison presbytérale, près de la porte Vermeille, à l'endroit où était jadis le vieux temple (2) ; c'est le presbytère actuel.
 
 La construction du chœur entraina de plus longs délais. Encore en 1702 la ville était en procès avec la communauté de Montalzat et avec le collège Pélegry, qui, aux termes de l'article 21 de l'édit d'avril 1695, étaient tenus de contribuer à ce travail à proportion des fruits décimaux perçus. Le procès durait encore en 1731 ; à cette date l'évêque de Cahors s'entremit entre la communauté, les Chartreux, les habitants de Montalzat et M. Feyt, recteur (3). Enfin, deux adjudications des travaux eurent lieu en la maison presbytérale de Caussade, les 11 et 12 mai 1732 ; noble Pierre Leblanc, sieur de Saint-Florien, professeur de droit en l'Université de Cahors représentait le collège Pélegry ; le travail fut entrepris par François et Jean Mourgues, père et fils, tailleurs de pierre à Septfonds, pour le prix de 3,700 livres (4).
 
@@ -3005,7 +3007,7 @@ En outre du jubilé de 1650 dont nous allons parler, la population avait été p
 
 du recteur Jean de Lacombe ; les conversions dues à sa piété, étaient infiniment plus respectables que les abjurations en masse provoquées par les dragonnades ; il y a tout lieu de les croire sincères, car elles avaient eu lieu individuellement et peu à peu, sous l'action de la vertu et de la prière. Elles eussent été peut-être plus nombreuses encore, sans un voyage à Paris que fit le recteur au mois de janvier 1658, à cause d'un procès qu'il eut à soutenir contre l'évêque de Cahors, et dont nous parlerons plus loin ; son absence dura deux ans et demi (1).
 
-Une émotion profonde secoua le pays, à l'occasion d'un jubilé, dont les solennités concordèrent avec un synode protestant tenu à Caussade. Alain de Solminihac, évêque de Cahors, avant résolu de faire prêcher une mission générale dans son diocèse, à l'occasion du jubilé du pape Alexandre VII, avait réuni autour de lui des chanoines et des ecclésiastiques savants. Il avait commencé le 24 février 1657, il allait ouvrir la 25e station à Montpezat, quand il apprit la prochaine tenue d'un synode protestant à Caussade. Accompagné de plusieurs missionnaires et du sieur Des Isles, député de la Propagation de la foi et habile controversiste, il alla lui-même ouvrir le jubilé deux jours avant l'ouverture du synode.
+Une émotion profonde secoua le pays, à l'occasion d'un jubilé, dont les solennités concordèrent avec un synode protestant tenu à Caussade. Alain de Solminihac, évêque de Cahors, ayant résolu de faire prêcher une mission générale dans son diocèse, à l'occasion du jubilé du pape Alexandre VII, avait réuni autour de lui des chanoines et des ecclésiastiques savants. Il avait commencé le 24 février 1657, il allait ouvrir la 25e station à Montpezat, quand il apprit la prochaine tenue d'un synode protestant à Caussade. Accompagné de plusieurs missionnaires et du sieur Des Isles, député de la Propagation de la foi et habile controversiste, il alla lui-même ouvrir le jubilé deux jours avant l'ouverture du synode.
 
 Les paroisses voisines, dans un large rayon, y furent convoquées. Conduites par leurs curés en chape, marchant en procession, elles étaient reçues par le clergé à l'entrée de la ville et amenées à l'église. La matinée, après la messe, était consacrée à des instructions épiscopales, que les populations avides écoutaient durant des heures entières.
 
@@ -3113,7 +3115,7 @@ d'une grande dévotion et d'un grand concours : le jour de la fête, 30 avril 16
 
 Jean de Lacombe, recteur, testa le 2 septembre 1673 ; il était mort le 11 novembre 1674, où sa sœur Jeanne, épouse de Cadène, bourgeois de Gourdon, remit les actes de la cure aux marguilliers ; il voulut reposer dans la chapelle Saint-Eutrope, à côté de son frère Hugues
 
-Jean Lacombe, dont le zèle ne saurait être nié, avait eu de puissantes relations. Distingué par le cardinal Richelieu, 1 ! avait été, en 1642, employé par le puissant ministre aux affaires touchant l'extirpation de l'hérésie ; le Parlement et les intendants de Guyenne lui avaient confié, en 1627 et années suivantes, diverses mesures concernant l'exécution de l'édit de pacification à Caussade ; le duc d'Epernon l'avait chargé de veiller à ce que les rebelles ne rebâtissent pas les temples de Nègrepelisse et d'Albias. Durant la révolte des Croquants, il avait servi d'intermédiaire entre les révoltés et le pouvoir ; le comte d'Harcourt l'avait remercié du concours qu'il avait apporté à pacifier les troubles de la Fronde ; enfin le prince de Condé l'avait nommé son aumônier ordinaire. Fort de l'appui
+Jean Lacombe, dont le zèle ne saurait être nié, avait eu de puissantes relations. Distingué par le cardinal Richelieu, il avait été, en 1642, employé par le puissant ministre aux affaires touchant l'extirpation de l'hérésie ; le Parlement et les intendants de Guyenne lui avaient confié, en 1627 et années suivantes, diverses mesures concernant l'exécution de l'édit de pacification à Caussade ; le duc d'Epernon l'avait chargé de veiller à ce que les rebelles ne rebâtissent pas les temples de Nègrepelisse et d'Albias. Durant la révolte des Croquants, il avait servi d'intermédiaire entre les révoltés et le pouvoir ; le comte d'Harcourt l'avait remercié du concours qu'il avait apporté à pacifier les troubles de la Fronde ; enfin le prince de Condé l'avait nommé son aumônier ordinaire. Fort de l'appui
 
 ———
 
@@ -3145,7 +3147,7 @@ Cependant nous ne saurions taire que le Père Des Vergnes, prieur du couvent de 
 
 ———
 
-(1) Vie du Bienheureux Alain de Solminihac, 4 p. in-4°, avec portrait, édité par la Maison de la Presse, 5, rue Bavard, Paris.
+(1) Vie du Bienheureux Alain de Solminihac, 4 p. in-4°, avec portrait, édité par la Maison de la Presse, 5, rue Bayard, Paris.
 
 (2) Archives de Caussade, Etat-civil, f° 63.
 
@@ -3190,7 +3192,7 @@ Cette mesure, provoquée par l'intendant Foucault, était légitime et ne consti
 
 [p. 174]
 
-Il paraît que cette mesure fut trouvée inique, par le pouvoir lui-même, car elle ne sortit pas son effet : les lettres-patentes du 17 novembre 1688, enregistrées à Caussade, nommant Jean de Valada, sieur de. Goudou et capitaine au régiment de Bresse, à la charge de capitaine-châtelain nous apprennent que la dite charge possédée pendant cinquante ans par le sieur François du Calvet de la Garde, ayant vaqué, le roi en pourvut Alexandre de Calvet, sieur de la Barthe, fils de François ; ce n'est qu'au décès de ce dernier qu'il en fut fait don au sieur de Valada, neveu du précédent (1).
+Il paraît que cette mesure fut trouvée inique, par le pouvoir lui-même, car elle ne sortit pas son effet : les lettres-patentes du 17 novembre 1688, enregistrées à Caussade, nommant Jean de Valada, sieur de Goudou et capitaine au régiment de Bresse, à la charge de capitaine-châtelain nous apprennent que la dite charge possédée pendant cinquante ans par le sieur François du Calvet de la Garde, ayant vaqué, le roi en pourvut Alexandre de Calvet, sieur de la Barthe, fils de François ; ce n'est qu'au décès de ce dernier qu'il en fut fait don au sieur de Valada, neveu du précédent (1).
 
 Indépendamment des agissements du pouvoir, il y avait un mouvement incontestable de conversions ; nous en avons enregistré bon nombre, il y en eut d'autres encore ; notons en 1680 celles de Claire Hermenc et Marie Prunes, du hameau de Gouzes ; en 1682, Jeanne Prévot et Catherine Derrua abjurèrent en l'église Saint-Martin de Lastours (2) ; en 1758, Cyprien Cayrou, de Monteils, à Puylaroque (3) ; les registres de l'Etat-civil nous en fourniraient peut-être d'autres s'ils avaient été conservés.
 
@@ -3316,7 +3318,7 @@ Pendant que Antoine prenait le chemin de l'étranger, son frère Samuel Daliès 
 
 ———
 
-(1) Archives du château ' Espanel. Correspondance Daliès père..., déjà cité.
+(1) Archives du château d'Espanel. Correspondance Daliès père..., déjà cité.
 
 (2) Archives de Caussade, Registre des délibérations communales, 10 septembre 1684. Archives de Réalville, CC. Etat des dépenses de 1704.
 
@@ -3398,7 +3400,7 @@ Antoine Palmié, apothicaire, était à Berlin en 1686 ; il y épousa Marie Darq
 
 (2) Correspondance d'Etienne et de Jean-Etienne Garrisson, négociants à Amsterdam, 1700-1748. Enorme stock de lettres communiqué par Mme Léonce Attié.
 
-(3) H. de France, Les Montalbanais et le Refuge. Cet ouvrage nous a fourni presque tous les renseignements ci-dessus sur les Réfugiés ; ce qui suit modifie quelque peu son travail et même y ajoute. Nous devons une préci sion sur les Valada, à M. L. Attié à Caussade.
+(3) H. de France, Les Montalbanais et le Refuge. Cet ouvrage nous a fourni presque tous les renseignements ci-dessus sur les Réfugiés ; ce qui suit modifie quelque peu son travail et même y ajoute. Nous devons une précision sur les Valada, à M. L. Attié à Caussade.
 
 
 [p. 183]
@@ -3442,13 +3444,13 @@ François Prévôt qui, en 1776, abandonna le commerce à Stettin, était-il le 
 
 En 1701, Sénilh adressait par l'intermédiaire d'Etienne Garrisson d'Amsterdam, un billet à M. de Garrisson père, conseiller à la Cour des Aides de Montauban. Il vivait encore en 1705 (1).
 
-Dès que le Régent eut pris en main les rènes du pouvoir, il y eut une légère détente dans la persécution : quelques Réfugiés, plus intrigants, riches ou favorisés, obtinrent des passe-ports pour rentrer momentanément dans leurs familles, sous prétexte de règlements de compte ou de négoce ; n'étaient les assemblées du désert qui avaient déjà commencé et qui inspiraient de l'ombrage, les permissions de séjour eussent été plus nombreuses. C'est ainsi que le baron Daliès passa six mois dans sa famille, en juin 1716 ; nous le retrouvons à Montauban de novembre 1734 à mai 1736. Menant à l'étranger la vie fastueuse que devaient mener plus tard les grands seigneurs de l'émigration, il était quelquefois à la Have, d'où il repartait pour Genève en juillet 1722 ; nous le trouvons dans cette ville en 1727, avec le baron de Meauzac ; au mois d'avril 1739, il était à Lausanne avec sa fille Mme de Portail, se plaignant toujours de la modicité des secours que son fils lui envoyait.
+Dès que le Régent eut pris en main les rènes du pouvoir, il y eut une légère détente dans la persécution : quelques Réfugiés, plus intrigants, riches ou favorisés, obtinrent des passe-ports pour rentrer momentanément dans leurs familles, sous prétexte de règlements de compte ou de négoce ; n'étaient les assemblées du désert qui avaient déjà commencé et qui inspiraient de l'ombrage, les permissions de séjour eussent été plus nombreuses. C'est ainsi que le baron Daliès passa six mois dans sa famille, en juin 1716 ; nous le retrouvons à Montauban de novembre 1734 à mai 1736. Menant à l'étranger la vie fastueuse que devaient mener plus tard les grands seigneurs de l'émigration, il était quelquefois à la Haye, d'où il repartait pour Genève en juillet 1722 ; nous le trouvons dans cette ville en 1727, avec le baron de Meauzac ; au mois d'avril 1739, il était à Lausanne avec sa fille Mme de Portail, se plaignant toujours de la modicité des secours que son fils lui envoyait.
 
 Quant au marquis de Caumont, il habita quelquefois la Haye, d'autres fois Berlin où il rejoignait M. de Portail, enfin le plus souvent Hameln, où il réclamait chaque année de son gendre l'envoi de quelques tonneaux de vin pour sa provision. C'est dans cette dernière ville qu'il mourut au mois de décembre
 
 ———
 
-(1) Correspondance d'Etienne Garrisson, déjà cité. On voit d'après cette correspondance que, en 1700, la colonie française était établie à Amsterdam de puis près de 15 ans.
+(1) Correspondance d'Etienne Garrisson, déjà cité. On voit d'après cette correspondance que, en 1700, la colonie française était établie à Amsterdam depuis près de 15 ans.
 
 
 [p. 185]
@@ -3604,7 +3606,7 @@ Le 14 septembre 1627, Me Pierre Pécholier signait à un acte comme escolier de 
 
 ———
 
-(1) Archives Je Caussade. Registre des délibérations communales de 1773. Cahier des doléances de 1789. Communiqué par M. Léonce Galabert.
+(1) Archives de Caussade. Registre des délibérations communales de 1773. Cahier des doléances de 1789. Communiqué par M. Léonce Galabert.
 
 (2) Archives de Tarn-et-Garonne, Registre de Jean de Boria, notaire de Caylus.
 
@@ -3650,7 +3652,7 @@ Revenant aux catholiques, le 8 décembre 1684, Guillaume Delluc et Antoine Ségu
 
 Arrivés le 29 janvier 1682, les Récollets s'établirent le 30 juin à la gache Estivenque, dans la maison de Jean Aché ; les consuls leur firent approprier l'immeuble en neuf chambrettes, avec couloir et chapelle et sacristie pavées (2).
 
-Plus tard ils élevèrent un établissement qui servit de collège jusqu'en 1791 ; il y avait deux corps de bâtiment en retour d'équerrre, plus un troisième qui servait de chapelle. Ces religieux s'établirent comme missionnaires et dans le but de travailler à la conversion de ceux de la R. P. R. Dans ce bu. l'intendant Lescalopier leur alloua 300 livres de gages (3).
+Plus tard ils élevèrent un établissement qui servit de collège jusqu'en 1791 ; il y avait deux corps de bâtiment en retour d'équerrre, plus un troisième qui servait de chapelle. Ces religieux s'établirent comme missionnaires et dans le but de travailler à la conversion de ceux de la R. P. R. Dans ce but l'intendant Lescalopier leur alloua 300 livres de gages (3).
 
 Ils furent agréés par la ville, sur la proposition du premier consul Hermenc, le 5 février 1681, mais sans subvention aucune. La ville vit cette fondation de bon œil, attendu qu'il y a mille communians, outre les six paroisses de la juridiction qui sont en grand nombre catholiques, et vu qu'ils venaient en aide au clergé séculier ; néanmoins le conseil refusa quelques jours après de contribuer à l'édification du couvent et de l'église. Cependant quand la population vit ces religieux s'adonner à l'enseignement, le conseil reconnaissant établit en leur faveur, le 5 juillet 1682, un mandement de 34 livres sur les fermiers des
 
@@ -3799,7 +3801,7 @@ Primitivement tous les habitants prenaient part aux délibérations
 
 communales, mais, quand à une date que nous ne pouvons préciser, le peuple se fut désintéressé des affaires publiques, les consuls eurent un conseil politique, auquel, en 1668, assistèrent douze membres ; le curé en était membre de droit. Les conseillers étaient élus chaque année en corps de communauté ; ils étaient tenus de se trouver aux assemblées consulaires, et en cas d'absence ils devaient être remplacés. Pas plus que le syndic chargé de poursuivre les affaires de la comunauté, ils ne pouvaient toucher aucuns gages ni salaires.
 
-Il y avait en outre un double conseil composé de vingt-quatre habitants, pour, avec l'assistance des consuls, deliberer de tondes les affaires qui arriveront à la communauté, à la reserve des impositions et autres conseils importants pour se defendre ou commencer procès, auquel cas toute la communauté s'assemblera pour deliberer en conseil general.
+Il y avait en outre un double conseil composé de vingt-quatre habitants, pour, avec l'assistance des consuls, deliberer de toudes les affaires qui arriveront à la communauté, à la reserve des impositions et autres conseils importants pour se defendre ou commencer procès, auquel cas toute la communauté s'assemblera pour deliberer en conseil general.
 
 Il y avait encore quatre assesseurs chargés de cotiser les tailles, non rééligibles avant trois ans, ayant chacun 10 livres de gages ; c'est pourquoi ils demeuraient responsables des augmentations ou diminutions arbitraires de cotes.
 
@@ -3852,7 +3854,7 @@ Le 22 mars 1717 testèrent de même M. de Lolmie, seigneur de Lapenche, et dame 
 
 [p. 207]
 
-Le o mai 1705 ils citèrent à leur barre trois habitants cabaretiers de la Rengade, où les jeunes gens de Saint-Martin de Cesquières, quittant le travail, se rendaient malgré la défense de leur curé, pour jouer au rampeau, boire et blasphémer ; pour le bien public et la gloire de Dieu, ils leur défendirent de faire hostellerie.
+Le 9 mai 1705 ils citèrent à leur barre trois habitants cabaretiers de la Rengade, où les jeunes gens de Saint-Martin de Cesquières, quittant le travail, se rendaient malgré la défense de leur curé, pour jouer au rampeau, boire et blasphémer ; pour le bien public et la gloire de Dieu, ils leur défendirent de faire hostellerie.
 
 Ils avaient condamné au fouet Barrière, voleur, qui fut mis au carcan un jour de foire, et exécuté par le bourreau de Montauban, le 22 juin 1682 (1). Ils défendaient aux aubergistes de donner à boire pendant les offices (2). Ils confisquaient le vin étranger introduit en ville malgré les règlements (3). Le 15 mai 1660, ils avaient, à la requête de Raymond Pouzelgues et du procureur du roi, condamné Jean Sales père, aux galères, et Jean Sales fils, à 25 livres d'amende et au bannissement (4).
 
@@ -4076,7 +4078,7 @@ Mais l'hôpital de Caussade devait être absorbé à son tour. En vertu d'un arr
 
 En 1709, le terrible hiver dont le souvenir n'est pas encore perdu, commença par une forte gelée le 7 janvier ; toutes les rivières furent prises, et la glace atteignit en certains endroits l'épaisseur de quatre à cinq pans. Tous les arbres fruitiers périrent, de gros ormes se fendirent et les vignes éprouvèrent de grands dommages ; enfin tous les noyers, dont il y avait dans le pays une grande quantité fort gros, furent gelés. Les pluies abondantes et les brouillards qui suivirent furent nuisibles à la récolte qui fut fort médiocre.
 
-La charité publique dut subvenir aux besoins des pauvres ; le 23 mai, un édit du Parlement ordonna aux évêques, prieurs et curés de remettre dans ce but le dixième de leurs revenus. Les curés des diverses paroisses dressèrent une liste des personnes qui étaient dans le besoin, et, à l'aide d'une commission, ils s'efforcèrent de soulager les malheureux. La commis sion était composée des maire, syndic et consuls, de noble Jean de Lacombe, sieur de Léribose, Joseph de Valada, ancien capitaine, Pierre Maleville et Pierre Fournier, bourgeois, Mathurin
+La charité publique dut subvenir aux besoins des pauvres ; le 23 mai, un édit du Parlement ordonna aux évêques, prieurs et curés de remettre dans ce but le dixième de leurs revenus. Les curés des diverses paroisses dressèrent une liste des personnes qui étaient dans le besoin, et, à l'aide d'une commission, ils s'efforcèrent de soulager les malheureux. La commission était composée des maire, syndic et consuls, de noble Jean de Lacombe, sieur de Léribosc, Joseph de Valada, ancien capitaine, Pierre Maleville et Pierre Fournier, bourgeois, Mathurin
 
 ———
 
@@ -4122,7 +4124,7 @@ L'horrible peste, qui désola Marseille en 1721, vint jeter la frayeur dans tout
 
 (1) Mémoires Lacombe, déjà cité.
 
-(2) Devant Jean Pécholier, notaire, Etienne Fraïssé, conseiller et médecin ordinaire du roi, épousa Paule de Valada, fille de Paul, docteur et avocat. Elle était assistée de son père Paul, docteur et avocat en la Cour, de Jacques Dupuy, conseiller du roi, lieutenant au sénéchal, son aieul, de sa mère Paule Dupuy ; dot : 6,000 livres. L'époux était assisté de Daniel Fraïssé, bachelier en droit, son frère, et de Mlle de Trapan, veuve de Jean Fraïssé, bachelier en droit, juge du Colombier. Les témoins furent François de Rabastens, conseiller du roi, juge-mage de la sénéchaussée de Quercy, seigneur du Colombier, Joseph du Valada, docteur et avocat, Henri de Sailhis, seigneur de Saint-Nauphary, Jean Durban, bourgeois, Raymond Rossal, Jean Pécholier, docteur en droit. Le mariage fut célébré en l'église prétendue réformée (27 octobre 1669), (Original, pareil, aux arch. de M. L. Boscus).
+(2) Devant Jean Pécholier, notaire, Etienne Fraïssé, conseiller et médecin ordinaire du roi, épousa Paule de Valada, fille de Paul, docteur et avocat. Elle était assistée de son père Paul, docteur et avocat en la Cour, de Jacques Dupuy, conseiller du roi, lieutenant au sénéchal, son aieul, de sa mère Paule Dupuy ; dot : 6,000 livres. L'époux était assisté de Daniel Fraïssé, bachelier en droit, son frère, et de Mlle de Trapan, veuve de Jean Fraïssé, bachelier en droit, juge du Colombier. Les témoins furent François de Rabastens, conseiller du roi, juge-mage de la sénéchaussée de Quercy, seigneur du Colombier, Joseph du Valada, docteur et avocat, Henri de Sailhis, seigneur de Saint-Nauphary, Jean Durban, bourgeois, Raymond Rossal, Jean Pécholier, docteur en droit. Le mariage fut célébré en l'église prétendue réformée (27 octobre 1669), (Original, parch. aux arch. de M. L. Boscus).
 
 (3) Mémoires Lacombe, déjà cité.
 
@@ -4211,7 +4213,7 @@ Le prieuré de Monteils avait été possédé en 1710 par Pierre-Jean-François
 
 (2) Archives du château d'Espanel. Lettre du 8 août 1758 à Me Delpont not. de Monclar.
 
-(3) Archives de M° Valmary. Lettre de Jacques Thuet de Montauban, 29 mai 1784, à son cousin Thomas Thuet à Caussade. — Arch. du château d'Espanel. Acte sous seing privé, consenti par J. BB. Calvet, vicaire de la cathédrale de Pamiers, au nom de Charles-François de Lacombe, grand vicaire de Pamiers, en vertu d'une procuration du 12 janvier 1784, devant Conferon, notaire à Pamiers.
+(3) Archives de Me Valmary. Lettre de Jacques Thuet de Montauban, 29 mai 1784, à son cousin Thomas Thuet à Caussade. — Arch. du château d'Espanel. Acte sous seing privé, consenti par J. BB. Calvet, vicaire de la cathédrale de Pamiers, au nom de Charles-François de Lacombe, grand vicaire de Pamiers, en vertu d'une procuration du 12 janvier 1784, devant Conferon, notaire à Pamiers.
 
 (4) Le cadastre de 1459 mentionne un Molieras comme tenancier à Caussade. En 1671 Louis de Molières était trésorier général de France à Montauban ; ses fis et petits-fils furent présidents à la Cour des Aides à Montauban. (Arch. du château d'Espanel. Copie de lettres et brouillon de la généalogie présentée à M. d'Hozier).
 
@@ -4281,7 +4283,7 @@ Saint-Alvère à Moissac. (Arch. du château d'Espanel). Cf. encore dans O. de G
 
 (1) Cathala-Coture, Histoire du Querci, déjà cité, III, 128.
 
-(2) M. O. De Grenier-Fajal (Fr. Rochette et les trois frères de Grenier) p. 66, se référant à la relation faite par Lacombe, notaire, (Etude Granier, Reg. de 1762, f° 73), et qu'il ne cite pas, prétend que le soulèvement eut lieu à l'instigation de Pierre Lavastrou, prêtre, docteur en théologie et curé de Caussade et dit Soignait de St-Martin, second consul. Or les Mémoires Lacombe ne disent rien de pareil. Une lettre de M. de Richemond (Fr. Rochette.) p. CLXXXIII, n° 168, dit avec moins de passion : Des malveillants répandent le bruit que les protestants allaient tenter un coup de main pour délivrer le captif ; mais la vérité est
+(2) M. O. De Grenier-Fajal (Fr. Rochette et les trois frères de Grenier) p. 66, se référant à la relation faite par Lacombe, notaire, (Etude Granier, Reg. de 1762, f° 73), et qu'il ne cite pas, prétend que le soulèvement eut lieu à l'instigation de Pierre Lavastrou, prêtre, docteur en théologie et curé de Caussade et de Seignan de St-Martin, second consul. Or les Mémoires Lacombe ne disent rien de pareil. Une lettre de M. de Richemond (Fr. Rochette.) p. CLXXXIII, n° 168, dit avec moins de passion : Des malveillants répandent le bruit que les protestants allaient tenter un coup de main pour délivrer le captif ; mais la vérité est
 
 
 [p. 230]
@@ -4421,7 +4423,7 @@ Le parlement de Toulouse voyait le 9 juillet 1779, soutenir sept fois de suite �
 
 Cette persistance obtint enfin gain de cause.
 
-En 1747 et 1757 les protestants tenaient les synodes du Haut-Languedoc et du Montalbanais. En 1764 les députés des églises du Eau, Nègrepelisse, Bioule, Saint-Antonin, Caussade et Réalville tenaient le 15 avril un colloque : pour ne pas envoyer leurs enfants aux écoles catholiques, ils entretenaient des régents particuliers jusque dans les hameaux de Grimal, de Magnol, etc. L'année suivante ils n'eurent pas moins de cinq assemblées des églises de Réalville, Bioule, Saint-Antonin, Nègrepelisse et Caussade ; dans ces assemblées tenues à La Bouffière, à Léojac, aux Valettes, à Vinche, près de Réalville, l'on répartit les 900 livres d'honoraires du ministre Richard, la pension de la veuve du ministre Rochette, outre quelques autres points de discipline, comme les réunions à tour de rôle tous les cinq dimanches.
+En 1747 et 1757 les protestants tenaient les synodes du Haut-Languedoc et du Montalbanais. En 1764 les députés des églises du Fau, Nègrepelisse, Bioule, Saint-Antonin, Caussade et Réalville tenaient le 15 avril un colloque : pour ne pas envoyer leurs enfants aux écoles catholiques, ils entretenaient des régents particuliers jusque dans les hameaux de Grimal, de Magnol, etc. L'année suivante ils n'eurent pas moins de cinq assemblées des églises de Réalville, Bioule, Saint-Antonin, Nègrepelisse et Caussade ; dans ces assemblées tenues à La Bouffière, à Léojac, aux Valettes, à Vinche, près de Réalville, l'on répartit les 900 livres d'honoraires du ministre Richard, la pension de la veuve du ministre Rochette, outre quelques autres points de discipline, comme les réunions à tour de rôle tous les cinq dimanches.
 
 On décida que dorénavant il n'y aurait plus de baptêmes au
 
@@ -4501,7 +4503,7 @@ Pour ces divers motifs, le nombre des protestants avait fortement baissé dans n
 
 ———
 
-(1) La correspondance, commerciale de Thomas Thuet parle d'une Catinelle Boudet, qui, en 1764, le 14 novembre, porta ses hardes au couvent des Dames-Noires de Montauban ; d'une cousine Labarthe et d'une grosse commère (24 mars 1772), qui entrèrent dans le cloître ; de Palmié l'aîné de Campieu, qui fut renié par son cousin de Berlin, le 10 septembre 1782 ; sa fille, Henriette, devint religieuse Mirepoise et mourut à Caussade en 1798.
+(1) La correspondance commerciale de Thomas Thuet parle d'une Catinelle Boudet, qui, en 1764, le 14 novembre, porta ses hardes au couvent des Dames-Noires de Montauban ; d'une cousine Labarthe et d'une grosse commère (24 mars 1772), qui entrèrent dans le cloître ; de Palmié l'aîné de Campieu, qui fut renié par son cousin de Berlin, le 10 septembre 1782 ; sa fille, Henriette, devint religieuse Mirepoise et mourut à Caussade en 1798.
 
 (2) F. Salèles. Quelques notions hist... est du même avis.
 
@@ -4559,7 +4561,7 @@ chemin royal de Caussade à Septfonds, appelé grande route du Rouergue, et plus
 
 En 1703, l'intendant Legendre demanda à la communauté 200 journées de charrois et 200 journées de manœuvres pour réparer la route menant à Réalville ; toutefois, la grande route nationale de Paris à Toulouse ne fut ouverte qu'en 1743 ; peu après on y fit planter des ormeaux, et elle fut désormais l'objet d'un entretien régulier. En 1759, les sous-ingénieurs Bonié et Bouquié construisirent le pont sur la Lère, au coin de la maison François Salèles, marchand (2) ; en 1769, le pont d'Albias, entraîné une première fois par les eaux, n'était pas encore relevé (3).
 
-A défaut de grandes routes, le commerce jadis se faisait principalement par eau ; les rivières, véritables chemins qui marchent, comme on l'a dit, emportaient les marchandises sur des barques, à l'instar des trains de nos voies ferrées. Au milieu du dix-septième siècle, à y avait à Verdun 400 matelots inscrits (4)), et au retour de leurs expéditions ils avaient, dit la tradition, les poches cousues d'or ; les vieillards ont vu à Moissac les fêtes nautiques de la Pentecôte, la flotille des mariniers qui emportaient à l'Océan les farines et les produits du sol.
+A défaut de grandes routes, le commerce jadis se faisait principalement par eau ; les rivières, véritables chemins qui marchent, comme on l'a dit, emportaient les marchandises sur des barques, à l'instar des trains de nos voies ferrées. Au milieu du dix-septième siècle, il y avait à Verdun 400 matelots inscrits (4)), et au retour de leurs expéditions ils avaient, dit la tradition, les poches cousues d'or ; les vieillards ont vu à Moissac les fêtes nautiques de la Pentecôte, la flotille des mariniers qui emportaient à l'Océan les farines et les produits du sol.
 
 L'Aveyron était navigable jusqu'à Montricoux, du moins en hiver. Il existait depuis le XVIe siècle une Bourse des marchands, semblable à nos tribunaux de commerce, et où ressortissaient les litiges. Comme Mirabel et Réalville, la ville de Caussade avait à Cayrac, au bord de l'Aveyron, au lieu dit Cabarrot, un quai et des docks où étaient déposés les balles de farine, les barils de prunes, les safrans, etc. Ces marchandises
 
@@ -4647,7 +4649,7 @@ Nous consacrerons donc quelques pages à ce commerce ; nous allons décrire, d'a
 
 Après avoir reçu du P. Valois, au collège des Jésuites de la Rochelle, des notions élémentaires de mathématiques, d'astronomie et de géométrie, il débuta comme pilotin, sous le patronage de Rossal-Delisle, son compatriote ; le 10 décembre 1751, il s'embarquait sur l'Aimable-Esther, capitaine Raboteau, en rade de Chef-de-Baye. Le navire, armé de six pièces de canon, comptait 37 hommes d'équipage dont 3 mousses, 13 matelots, 2 officiers mariniers. Arrivé à la Côte de Guinée au bout de quarante-cinq jours, après une traversée pénible où il avait fallu jeter les canons à la mer, le capitaine et Rossal traitèrent avec les chefs des tribus ; pour gagner leurs sympathies, ils firent de grands cadeaux au personnel innombrable de la cour de ces petits potentats. Ayant acheté 199 nègres le navire remonta la Côte, mit trente-trois jours pour arriver de l'île du Prince à l'île San-Thomé ; après avoir fait provision d'eau et de vivres, et donné un grand repas aux nègres pour les rafraîchir, il mit le cap sur Saint-Domingue et entreprit la traversée de l'Océan.
 
-LA, pendant de longs jours, sous les feux du Tropique, l'équipage n'eut pas d'autre distraction que les menus incidents de la vie maritime : tantôt la rencontre de bancs entiers de poissons qui faisaient croire à un fond de mer, tantôt la pêche de thons énormes dont un seul suffisait à rassasier deux-cents
+Là, pendant de longs jours, sous les feux du Tropique, l'équipage n'eut pas d'autre distraction que les menus incidents de la vie maritime : tantôt la rencontre de bancs entiers de poissons qui faisaient croire à un fond de mer, tantôt la pêche de thons énormes dont un seul suffisait à rassasier deux-cents
 
 
 [p. 251]
@@ -4912,7 +4914,7 @@ de Lafitte à Fronton, une fois ceux de Larrazet et ceux de Nolet à Aucamville,
 
 Plus tard, en 1775, on fit passer les raisins au four, et même on les fit bouillir dans des chaudières, et alors les Berlinois payaient 240 livres le tonneau, et l'année suivante 430 livres ; plus tard encore, les propriétaires récoltants recoururent à des manipulations nocives. On avait eu recours à des coupages avec des vins du Languedoc ou même du Roussillon en 1769 (2) ; ces vins coupés, ayant perdu de leur finesse, on les remonta quelquefois avec des Beni Carlos et des Alicante.
 
-Plus tard le commerce périclita, le chiffre d'affaires baissa considérablement, les prix s'avilirent par la concurrence des vins de Montauban qu'une compagnie essaya de vendre à Stettin. en 1792, Thomas Thuet n'expédiait plus que trois tonneaux (le tonneau égale 4 barriques bordelaises, c'est-à-dire 228 litres × 4 = 912 litres) de vins de Cahors. Le commerce souffrit du change sur les assignats, et encore plus de l'état de
+Plus tard le commerce périclita, le chiffre d'affaires baissa considérablement, les prix s'avilirent par la concurrence des vins de Montauban qu'une compagnie essaya de vendre à Stettin. En 1792, Thomas Thuet n'expédiait plus que trois tonneaux (le tonneau égale 4 barriques bordelaises, c'est-à-dire 228 litres × 4 = 912 litres) de vins de Cahors. Le commerce souffrit du change sur les assignats, et encore plus de l'état de
 
 ———
 
@@ -4975,7 +4977,7 @@ L'épizootie qui, en 1776, avait ravagé le Béarn et la Gascogne, avait été p
 
 sur le marché 1,000 à 1,200 juments, chevaux, poulains, mulets, ânes (1) ; mais ces ventes avantageuses n'avaient pas continué. Sous le Consulat, Caussade n'était plus qu'un bourg de passage auquel les jours de marché, les troupes courant à la frontière et les courriers maintenaient un peu de vie et d'animation.
 
-En 1789, il y avait, en effet, la Poste aux lettres, avec 22 chevaux, un bureau de lettres et de dépêches, établi à la fin de 1767 (2), avec un directeur en titre qui était Paul Boudet-Du-mas (3), ainsi qu'un bureau de messagerie royale avec 28 chevaux. Le courrier de Paris y arrivait trois fois par semaine, et il faisait le trajet en six jours ; mais les Messageries n'employaient pas à ce trajet moins de vingt-deux jours (4). Les marchés étaient abondamment pourvus ; il s'y faisait un grand commerce de blé, fèves, millet, fil, chanvre, toiles, prunes sèches, safran, œufs, laine, bestiaux (5).
+En 1789, il y avait, en effet, la Poste aux lettres, avec 22 chevaux, un bureau de lettres et de dépêches, établi à la fin de 1767 (2), avec un directeur en titre qui était Paul Boudet-Dumas (3), ainsi qu'un bureau de messagerie royale avec 28 chevaux. Le courrier de Paris y arrivait trois fois par semaine, et il faisait le trajet en six jours ; mais les Messageries n'employaient pas à ce trajet moins de vingt-deux jours (4). Les marchés étaient abondamment pourvus ; il s'y faisait un grand commerce de blé, fèves, millet, fil, chanvre, toiles, prunes sèches, safran, œufs, laine, bestiaux (5).
 
 Par les belles routes de Paris et de Lyon, arrivaient tous les soirs grand nombre d'attelages à quatre ou cinq chevaux, qui faisaient l'effet d'un train de chemin de fer. Les diligences, la malle-poste ajoutaient au mouvement ; puis c'était quelquefois les estafettes à franc-étrier, au chapeau en toile cirée, en bottes à revers, qui portaient les ordres pressants, et que l'on hissait en toute hâte sur des chevaux frais.
 
@@ -5124,13 +5126,13 @@ La canne des tisserands valait 2 m. 070851, d'où le pan revenait à 0 m. 230095
 
 [p. 276]
 
-dans le pays. Cependant, la mesure des étoffes était la même que celle de Montauban où la canne valait I m. 840757.
+dans le pays. Cependant, la mesure des étoffes était la même que celle de Montauban où la canne valait 1 m. 840757.
 
 La canne carrée, qui servait à évaluer les bois de construction, à mesurer l'aire des maisons la superficie des planchers, était la même que celle de Montauban, soit 3 m. 38838455 ; d'où le pan carré valait 0 m. 05294351.
 
-On ne faisait pas grand usage des mesures du bois de chauffage ; c'étaient les mêmes qu'à Montauban ; la canne, soit 16 pans de long sur 4 pans de haut, valait 4 m. 09316 ; le pan valait o m. 51164.
+On ne faisait pas grand usage des mesures du bois de chauffage ; c'étaient les mêmes qu'à Montauban ; la canne, soit 16 pans de long sur 4 pans de haut, valait 4 m. 09316 ; le pan valait 0 m. 51164.
 
-Pour les mesures du vin, l'unité était la pinte qui servait à la vente au détail ; elle valait 1 litre 57 ; elle se subdivisait en 2 pouchons et le pouchon en deux uchaux ; le pouchon valant 0 l. 678, l'uchau 0 l.39. La contenance des barriques variait de 22 à 28 veltes. L'huile se vendait à la livre qui valait o litre 50 (1).
+Pour les mesures du vin, l'unité était la pinte qui servait à la vente au détail ; elle valait 1 litre 57 ; elle se subdivisait en 2 pouchons et le pouchon en deux uchaux ; le pouchon valant 0 l. 678, l'uchau 0 l.39. La contenance des barriques variait de 22 à 28 veltes. L'huile se vendait à la livre qui valait 0 litre 50 (1).
 
 Les temps étaient bien changés depuis la charte de 1306 qui avait déterminé les droits et les obligations du seigneur ; les obligations de défense, police, justice, voirie, etc. avaient été assumées par la royauté. Il ne resta plus au baron aucun droit sur l'administration communale, il ne pouvait ni présider ni convoquer le conseil, il n'en faisait même pas partie. Sujet lui-même à la capitation et aux vingtièmes, il ne pouvait ni répartir l'impôt ni fixer le contingent de la milice ; tout au plus par ses relations obtenait-il quelquefois pour la ville exemption de logement de troupes. Établir des routes, régler les corvées était l'affaire de l'intendant, du subdélégué et des consuls. Quant aux ateliers de charité, il y était appelé, non pour les administrer mais pour fournir des fonds, et il ne se dérobait pas à l'appel. En fait de justice, son pouvoir était aussi nul, le juge étant nommé par le roi ; il ne pouvait donc lui dicter ses sentences, et c'est bien à tort que des journalistes sans vergogne ou trop ignorants entretiennent périodiquement
 
@@ -5192,7 +5194,7 @@ Le cahier protestait contre la réunion de l'hôpital, avec son revenu de 600 li
 
 ———
 
-(1) Arch. du château d'Espanel Registre des dépenses de Couderc, régisseur du château de Monteils, pour M, de Molières.
+(1) Arch. du château d'Espanel Registre des dépenses de Couderc, régisseur du château de Monteils, pour M. de Molières.
 
 
 [p. 281]
@@ -5230,7 +5232,7 @@ Le lendemain arriva un courrier extraordinaire aggravant encore l'alarme ; la vi
 
 (1) Daliès portrait : écartelé au 1er et 4e de gueules au lévrier passant d'argent ; aux 2e et 3e d'argent à 3 fasces d'azur, à la bande de gueules chargée de 3 étoiles d'or brochant sur le tout.
 
-(2) A mains de référence particulière, tous les documents concernant la Révolution nous ont été fournis par les archives municipales de Caussade. Ces archives ne sont pas classées, ce qui a permis de faire disparaître diverses pièces importantes.
+(2) A moins de référence particulière, tous les documents concernant la Révolution nous ont été fournis par les archives municipales de Caussade. Ces archives ne sont pas classées, ce qui a permis de faire disparaître diverses pièces importantes.
 
 (3) Paou est dérivé du latin pavor (prononcez pauor), qui signifie frayeur, crainte.
 
@@ -5351,7 +5353,7 @@ messes basses, et léguant 400 francs aux pauvres de sa paroisse, autant à ceux
 
 (1) Testament mystique aux arch. de M. L. Boscus. Voici une clause de son 9 février 1791, adressée aux officiers municipaux de Caussade.
 
-(2) Archives de Caussade. Lettre du directoire du département du Loi, du testament. Après des legs aux paroisses de Lauzerte, de Saint-Jacques de Moissac, de Saint-Jean Lespinasse, près Saint-Céré, il dit : « Je lègue... aux pauvres de ma malheureuse paroisse de SaintVincent d'Antéjac, quoy qu'ils m'ayent abandonné, moy qui suis leur véritable pasteur, pour s'attacher à un étranger, pareille somme de cent livres ».
+(2) Archives de Caussade. Lettre du directoire du département du Lot, du testament. Après des legs aux paroisses de Lauzerte, de Saint-Jacques de Moissac, de Saint-Jean Lespinasse, près Saint-Céré, il dit : « Je lègue... aux pauvres de ma malheureuse paroisse de SaintVincent d'Antéjac, quoy qu'ils m'ayent abandonné, moy qui suis leur véritable pasteur, pour s'attacher à un étranger, pareille somme de cent livres ».
 
 Ces derniers mots voulaient-ils dire qu'il est avec la loi des accommodements et que ses paroissiens auraient pu, au moyen d'un biais, le garder pour curé, comme fit Caussade à M. Fonsagrives ?
 
@@ -5424,7 +5426,7 @@ Etonné de cette tolérance, ému peut-être des observations de ses confrères,
 
 Pour ne laisser aucun doute sur ses sentiments, il affirma que son intention n'avait jamais été de donner son assentiment à la constitution civile du clergé, mais seulement de se conformer à toutes les lois politiques de l'Etat.
 
-Non content de cette protestation, il revint encore à la charge le 24 janvier 1793 : « Lorsque j'ai prêté, dit-il, le serment ordonné par la loi du 12 août de l'année dernière, je l'ai fait après mûre réflexion, sans pouvoir rien découvrir dans son objet qui compromît la religion ; cependant je ne puis pas douter que des personnes, qui n'ont point pesé la teneur, de ce serment, l'inculpent et le croient contraire à la foi ». Il finit en protestant ne vouloir porter « par mon serment aucune atteinte au culte de la religion catholique, apostolique et romaine, dont j'ai l'avantage de faire profession, déclarant expressément que je ne suis ni ne veux être lié par mon serment, que relativement aux lois civiles et politiques de la patrie » (1).
+Non content de cette protestation, il revint encore à la charge le 24 janvier 1793 : « Lorsque j'ai prêté, dit-il, le serment ordonné par la loi du 12 août de l'année dernière, je l'ai fait après mûre réflexion, sans pouvoir rien découvrir dans son objet qui compromît la religion ; cependant je ne puis pas douter que des personnes, qui n'ont point pesé la teneur de ce serment, l'inculpent et le croient contraire à la foi ». Il finit en protestant ne vouloir porter « par mon serment aucune atteinte au culte de la religion catholique, apostolique et romaine, dont j'ai l'avantage de faire profession, déclarant expressément que je ne suis ni ne veux être lié par mon serment, que relativement aux lois civiles et politiques de la patrie » (1).
 
 Il bénéficia de la tolérance des officiers municipaux et il ne fut point inquiété ; nous le retrouverons exerçant publiquement ses fonctions au mois de prairial an III, après s'être caché durant la Terreur.
 
@@ -5445,7 +5447,7 @@ relatée, de quatre commissaires municipaux remplaçant Delpech-Saintou et son c
 
 En masse, le peuple de Caussade était bon et sincère ; il croyait à la liberté, mais ses désirs n'allaient guère au-delà de la suppression des droits féodaux et de la dîme, ou pour mieux dire d'une meilleure répartition du produit de cette dernière ; il désirait le vote par tête après la réunion des trois Ordres. Il saluait, il est vrai, dans la réunion des Etats-Généraux, l'aurore de jours meilleurs, mais aucune des réformes qu'il désirait et qu'il avait notées dans le cahier des doléances n'avait un caractère politique, encore moins une tendance antidynastique. Les abus qui s'étaient perpétués et qui grandissaient dans le gouvernement auraient pu être supprimés sans bouleverser nos institutions et surtout sans les crimes qui se commirent ; mais les commissaires, étrangers ambitieux qui n'avaient rien à perdre et tout à gagner, virent là une occasion de se maintenir au pouvoir. Ils furent à Caussade les pourvoyeurs de la guillotine, ils remplirent les prisons de suspects.
 
-Reconnaissons qu'ils furent aidés dans cette œuvre néfaste. B. de F. protestant, n'avait obtenu qu'une infime minorité quand, le 27 décembre 1791. il se présenta aux suffrages de la Société des Amis de la Constitution, dont les membres, tant protestants que catholiques, étaient connus par leurs sentiments royalistes. Sa vengeance devait être terrible (1).
+Reconnaissons qu'ils furent aidés dans cette œuvre néfaste. B. de F. protestant, n'avait obtenu qu'une infime minorité quand, le 27 décembre 1791, il se présenta aux suffrages de la Société des Amis de la Constitution, dont les membres, tant protestants que catholiques, étaient connus par leurs sentiments royalistes. Sa vengeance devait être terrible (1).
 
 D'autres y trouvèrent le moyen de satisfaire de vieilles rancunes religieuses. Nous en donnerons la preuve suivante, sans préjudice de celles qui se trouveront en leur lieu. Pendant la Terreur en juin 1794, passait sur la route de Paris un convoi de prêtres enchaînés, escortés par la gendarmerie : « Tu les vois ceux-là ? dit Lhospital de Gouzes à Pionche, son métayer catholique ; tu vois qu'on les fait descendre ; on les y
 
@@ -5529,7 +5531,7 @@ Vaïsse poursuivit son enquête pendant quatre jours ; craignant que la garde na
 
 [p. 300]
 
-réquisitionner les gardes nationales des villes voisines. Cette précaution n'était pas inutile, car le soir du 18, devant l'auberge Besse où il logeait, il fut interpellé en ces termes peu rassurants, par Pierre Souloumiac, dit Troubi, tisserand : Prenez garde à ce que vous fairez, et ne faites mention dans votre verbal que de ceux qui doivent y être, car autrement. ! L'interpellateur fut mis le lendemain sous les verroux.
+réquisitionner les gardes nationales des villes voisines. Cette précaution n'était pas inutile, car le soir du 18, devant l'auberge Besse où il logeait, il fut interpellé en ces termes peu rassurants, par Pierre Souloumiac, dit Troubi, tisserand : Prenez garde à ce que vous fairez, et ne faites mention dans votre verbal que de ceux qui doivent y être, car autrement...! L'interpellateur fut mis le lendemain sous les verroux.
 
 Quelques jours après, le 6 mars, le directoire du département craignant que la réaction royaliste, qui relevait aussi la tête à Caylus, à Montpezat et à Molières, ne fît des progrès, suspendait la municipalité de Caussade.
 
@@ -5628,13 +5630,13 @@ Nous ne saurions oublier deux autres victimes de la tyrannie. C'étaient Joseph 
 
 au reste par le Dictionnaire de Prudhomme. Autre erreur de la liste Salèles : elle fixe l'exécution au 4 messidor au lieu du 3.
 
-C. Daux. Histoire de l'Eglise de Montauban, II, 67, reproduit la liste des condamnés établie par b'. Salèles dans Quelques notions historiques.
+C. Daux. Histoire de l'Eglise de Montauban, II, 67, reproduit la liste des condamnés établie par F. Salèles dans Quelques notions historiques.
 
 Les Annales patriotiques et littéraires, n° du 4 messidor au 2 ne mentionnent pas les condamnés suivants : Jean Azam, Pierre Moulet, Jean Savy-Labat. Encore une fois nous nous en tenons au texte du jugement officiel.
 
 (1) C. Daux. Histoire de l'Eglise de Montauban, II, 67.
 
-(2) L. Prudhomme. Dictionnaire des individus envoyés à la mort révolutionnairement, 2 vol. in-8°, aux noms Aboulin, I, 1, et Godail, 1, 427. — Détenu à Montauban, Aboulenc aurait pu s'évader comme Rémèsy, son compagnon, de Caylus ; il n'en voulut rien faire, comptant sur son innocence. 11 habitait la maison occupée aujourd'hui par Mme Veuve Debernat section E, nos 403-405-406. Profondément atteinte dans son affection, sa mère à la nouvelle de sa mort, se cloîtra volontairement ; sa fille Suzanne, était âgée de trois ans ; elle fit la première communion au galetas de la maison Delpech-Saintou (Souvenir de ses petites-filles Mesdames Camille Boy et Zélie Langlade, nées Mazelié).
+(2) L. Prudhomme. Dictionnaire des individus envoyés à la mort révolutionnairement, 2 vol. in-8°, aux noms Aboulin, I, 1, et Godail, I, 427. — Détenu à Montauban, Aboulenc aurait pu s'évader comme Rémèsy, son compagnon, de Caylus ; il n'en voulut rien faire, comptant sur son innocence. Il habitait la maison occupée aujourd'hui par Mme Veuve Debernat section E, nos 403-405-406. Profondément atteinte dans son affection, sa mère à la nouvelle de sa mort, se cloîtra volontairement ; sa fille Suzanne, était âgée de trois ans ; elle fit la première communion au galetas de la maison Delpech-Saintou (Souvenir de ses petites-filles Mesdames Camille Boy et Zélie Langlade, nées Mazelié).
 
 
 [p. 304]
@@ -5802,7 +5804,7 @@ Ce qui est hors de doute, c'est que plusieurs, qui avaient femmes et enfants, s'
 
 son origine nobiliaire, donna ses épaulettes, sa chaîne d'or et son épée de commandant de la garde nationale et s'engagea comme simple cavalier (14 avril 1793). L'un des 19 volontaires chargés d'aller le 23 mai, combattre contre les brigands de la Lozère, s'excusa sur ses infirmités ; le 19 mai il offrit en retour de contribuer d'un franc par jour au soutien des familles des partants ; c'était Colomb. Le citoyen Izarn montra encore moins de patriotisme, aussi mérita-t-il d'être rayé de la Société populaire, le 2 juin.
 
-Le registre où s'inscrivaient les volontaires fut porté, du local de la Société populaire à la Maine, afin que les citoyens pussent s'inscrire librement et prouver que s'il y eut des erreurs dans notre ville elles étaient abjurées. Cette phrase était une invite à ceux qui s'étaient compromis dans les manifestations royalistes, à se relever dans l'opinion. C'est ce que comprit Pierre Pécholier ; aussi pour sauver son frère aîné Jean-François, détenu depuis deux mois, il quitta son commerce de draperie, sa femme et ses enfants, et s'engagea pour combattre en Lozère ; la Société en revanche lui délivra un certificat, assurant que le retour de son frère dans la ville n'y apporterait aucun trouble. Après des chants autour de l'arbre de la liberté, après distribution d'une pistole à chaque volontaire, et la promesse que la commune veillerait sur les besoins de leurs familles, 25 volontaires partirent le 3 juin (1). Le 8 mars 1794 il fut distribué 15.605 livres 4 sols 5 deniers à titre de secours aux diverses familles.
+Le registre où s'inscrivaient les volontaires fut porté, du local de la Société populaire à la Mairie, afin que les citoyens pussent s'inscrire librement et prouver que s'il y eut des erreurs dans notre ville elles étaient abjurées. Cette phrase était une invite à ceux qui s'étaient compromis dans les manifestations royalistes, à se relever dans l'opinion. C'est ce que comprit Pierre Pécholier ; aussi pour sauver son frère aîné Jean-François, détenu depuis deux mois, il quitta son commerce de draperie, sa femme et ses enfants, et s'engagea pour combattre en Lozère ; la Société en revanche lui délivra un certificat, assurant que le retour de son frère dans la ville n'y apporterait aucun trouble. Après des chants autour de l'arbre de la liberté, après distribution d'une pistole à chaque volontaire, et la promesse que la commune veillerait sur les besoins de leurs familles, 25 volontaires partirent le 3 juin (1). Le 8 mars 1794 il fut distribué 15.605 livres 4 sols 5 deniers à titre de secours aux diverses familles.
 
 Nous ne pouvons suivre tous ces braves sur les divers champs de bataille ; nous mentionnerons cependant Jacques Boudet, qui le 20 frimaire an XII, (12 décembre 1803) était colonel du 10° chasseurs à Pignerol ; Lasserre, canonnier à Eylau, Jean Bories, sergent de la 21° demi-brigade, volontaire de 1792, qui combattit aux armées du Rhin et Moselle, Nord, Sambre et Meuse, Intérieur, Angleterre et Italie et qui reçut son congé à Milan, le 4 floréal an VII (23 avril 1799), ayant eu le crâne ouvert et
 
@@ -5843,7 +5845,7 @@ Les besoins des armées étaient grands, le trésor était vide ; au lieu de rec
 
 soldats qui combattaient à la frontière, comme aussi de ne pas laisser mourir de faim les habitants des communes où la récolte avait été insuffisante ; mais combien il était dur pour le laboureur de se voir enlever le fruit de son travail, sans qu'on lui laissât quelquefois le strict nécessaire pour sa famille ; et son cœur se remplissait de haine quand il voyait les agents chargés de la réquisition insulter à sa détresse par leur luxe, garnir à ses dépens leur maison d'une belle batterie de cuisine, ou donner aux animaux de basse-cour des grains que lui cultivateur avait péniblement gagnés.
 
-Les réquisitions étaient donc plus impopulaires que l'impôt, aussi on les déguisa quelquefois sous l'appellation de souscriptions volontaires ou d'emprunt forcé, et chacun fut invité à s'inscrire à la Mairie (26 mai 1793) ; les citoyens savaient que le refus était dangereux et ils s'exécutaient. C'est par ce moyen que la ville fournit, le 1er germinal an II (21 mars 1794) 478 chemises, 73 bas, 10 souliers, 4 guêtres, 3 draps de lit, 29 livres de fil et 117 livres 5 sols en numéraire, pour les soldats de la République. Cela ne suffit pas ; trois jours après on réquisitionna encore chez plusieurs citoyens de la toile et du fil. Le 10 germinal (30 mars 1794) il était réquisitionné 12 sabres, 128 paires de souliers. Dans les églises on prit 48 chandeliers, 2 croix de laiton, d'autres croix et des plats formant un total de 125 livres de cuivre. Le 3 frimaire an II (23 novembre 1793) 12 bœufs étaient pris peur être payés au maximum. Le 4 floréal (23 avril 1794) on porta à l'hotel-de-ville 500 chemises, 349 livres de chanvre qui devait être payé au maximum ; le 13 floréal la ville fournit 3.289 livres de linge, vieux drapeaux et chiffons pour pâte à papier ; le 24 messidor on réclama du fil pour toiles à voiles ; le 18 fructidor 12 douzaines d'œufs pour l'hôpital de la Liberté, le 1er thermidor 300 sacs de blé ; le 19 les fers, fontes, plaques de cheminées prirent le chemin qu'avaient pris les cloches et furent convertis en canons ; le 23, ce fut le tour de l'argenterie inutile des églises, et le reste de l'orfèvrerie suivit le même chemin le 4 frimaire (24 novembre).
+Les réquisitions étaient donc plus impopulaires que l'impôt, aussi on les déguisa quelquefois sous l'appellation de souscriptions volontaires ou d'emprunt forcé, et chacun fut invité à s'inscrire à la Mairie (26 mai 1793) ; les citoyens savaient que le refus était dangereux et ils s'exécutaient. C'est par ce moyen que la ville fournit, le 1er germinal an II (21 mars 1794) 478 chemises, 73 bas, 10 souliers, 4 guêtres, 3 draps de lit, 29 livres de fil et 117 livres 5 sols en numéraire, pour les soldats de la République. Cela ne suffit pas ; trois jours après on réquisitionna encore chez plusieurs citoyens de la toile et du fil. Le 10 germinal (30 mars 1794) il était réquisitionné 12 sabres, 128 paires de souliers. Dans les églises on prit 48 chandeliers, 2 croix de laiton, d'autres croix et des plats formant un total de 125 livres de cuivre. Le 3 frimaire an II (23 novembre 1793) 12 bœufs étaient pris pour être payés au maximum. Le 4 floréal (23 avril 1794) on porta à l'hotel-de-ville 500 chemises, 349 livres de chanvre qui devait être payé au maximum ; le 13 floréal la ville fournit 3.289 livres de linge, vieux drapeaux et chiffons pour pâte à papier ; le 24 messidor on réclama du fil pour toiles à voiles ; le 18 fructidor 12 douzaines d'œufs pour l'hôpital de la Liberté, le 1er thermidor 300 sacs de blé ; le 19 les fers, fontes, plaques de cheminées prirent le chemin qu'avaient pris les cloches et furent convertis en canons ; le 23, ce fut le tour de l'argenterie inutile des églises, et le reste de l'orfèvrerie suivit le même chemin le 4 frimaire (24 novembre).
 
 Le 8 fructidor la literie des émigrés avait été envoyée aux hôpitaux. Enfin le 4 frimaire an III (25 novembre 1794) le
 
@@ -5928,7 +5930,7 @@ Malgré la réaction thermidorienne, le culte n'avait pu s'exercer que en secret
 
 religion retrouva une ombre de liberté. Alors les prêtres qui s'étaient cachés, qui avaient célébré les offices dans les granges, au milieu des ténèbres de la nuit, souvent dénoncés par les patriotes, traqués par la police, purent de nouveau se montrer au grand jour ; toute cérémonie resta interdite sur la voie publique et la République défendit de salarier aucun culte.
 
-Se réclamant de la déclaration des droits de l'homme, se soumettant aux lois purement civiles, les prêtres Joseph Clavières, Bosc, Caulet, Fonsagrives déclarèrent vouloir exercer le culte catholique dans les églises rouvertes. Au mois d'août toutes les paroisses étaient déjà desservies, dont deux sans déclaration. Mais un mois ne s'était pas écoulé que ce serment ne suffisait plus ; les 3 et 15 septembre les prêtres durent signer la déclaration suivante : « Je reconnais que l'universalité des citoyens français est le souverain, et je promets soumission et ! obéissance aux lois de la République. » Les prêtres la signèrent. La Convention ne se tint pas pour battue : le 14 brumaire an IV (5 novembre 1795) elle fit revivre les lois du 26 août 1792 et des 29 et 30 du 1er mois de l'an second, relatives aux ecclésiastiques ; enfin elle ordonna qu'ils seraient déportés dans les vingt-quatre heures. Dépassant notablement le délai et faisant preuve d'une bienveillance dangeureuse, Lacoste-Monlausur, procureur de la commune, donna dix jours aux deux prêtres pour se présenter devant l'administration du département. Clavières et Fonsagrives, qui avaient été rendus à la liberté en vertu d'un arrêt du Comité du Salut Public, eurent le temps de disparaître,
+Se réclamant de la déclaration des droits de l'homme, se soumettant aux lois purement civiles, les prêtres Joseph Clavières, Bosc, Caulet, Fonsagrives déclarèrent vouloir exercer le culte catholique dans les églises rouvertes. Au mois d'août toutes les paroisses étaient déjà desservies, dont deux sans déclaration. Mais un mois ne s'était pas écoulé que ce serment ne suffisait plus ; les 3 et 15 septembre les prêtres durent signer la déclaration suivante : « Je reconnais que l'universalité des citoyens français est le souverain, et je promets soumission et obéissance aux lois de la République. » Les prêtres la signèrent. La Convention ne se tint pas pour battue : le 14 brumaire an IV (5 novembre 1795) elle fit revivre les lois du 26 août 1792 et des 29 et 30 du 1er mois de l'an second, relatives aux ecclésiastiques ; enfin elle ordonna qu'ils seraient déportés dans les vingt-quatre heures. Dépassant notablement le délai et faisant preuve d'une bienveillance dangeureuse, Lacoste-Monlausur, procureur de la commune, donna dix jours aux deux prêtres pour se présenter devant l'administration du département. Clavières et Fonsagrives, qui avaient été rendus à la liberté en vertu d'un arrêt du Comité du Salut Public, eurent le temps de disparaître,
 
 Fonsagrives fut recherché par la gendarmerie à Caussade et à Saintou, les 19-20-21 frimaire an VI (9-10-11 décembre 1797) ; à la même date Cyprien Caulet ne fut pas rencontré au presbytère, ni dans la maison Linas à Saint-Martin de Cesquières. Clavières, sexagénaire et infirme, fut d'abord reclus à Cahors, ensuite mis en surveillance à Caussade par le directoire du district ; il avait fait la déclaration prescrite par l'article 6 de la loi du 7 vendémiaire an IV (29 septembre 1795) ; en 1797 il prêta le serment de haine à la royauté, de même que Jean-Louis-Paul Mathieu qui exerçait à la Bénêche ; il exerça dans
 
@@ -6063,7 +6065,7 @@ La Révolution nous a valu aussi la suppression de la dîme (2) Cette charge que
 
 ———
 
-(1) Dans l'intervalle de 1893 à 1934, les recettes de l'Enregistrement à Caussade ont varié, par année, de 106.706 frs. à 77-352 frs.
+(1) Dans l'intervalle de 1893 à 1904, les recettes de l'Enregistrement à Caussade ont varié, par année, de 106.706 frs. à 77.352 frs.
 
 (2) Nous ne mettons pas en ligne de compte les 900 francs de chacun des curés des trois autres paroisses de la commune, car ces paroisses avaient leurs dîmes à part.
 

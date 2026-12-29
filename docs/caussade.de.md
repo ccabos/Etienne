@@ -14,6 +14,22 @@ Gute Straßen gab es lange nicht. Die große Straße von Paris nach Toulouse wur
 
 Davon wurden einige reich. 1781 zählte man fünf oder sechs Familien, die der Handel wohlhabend gemacht hatte. Die Kopfsteuer lag in Caussade bei gut 12 Livres je Steuerpflichtigem, in den Nachbarstädten bei 8 bis 9.
 
+### Tore, Türme und Glocken
+
+Als Etienne klein war, lag Caussade noch hinter Mauern. Abends läutete die Glocke zum Löschen der Feuer, denn in einer Stadt aus Fachwerk war ein Brand die größte Gefahr. Dann schlief die Stadt bei geschlossenen Toren. Den Brauch gab es noch 1908: Jeden Abend um zehn Uhr schlug die große Glocke hunderteinmal.
+
+1750 ließ ein Ingenieur des Königs zwei der alten Stadttore abreißen, weil sie verfielen. Etienne war zwölf. Von einem der beiden blieb der viereckige Turm Maleville stehen.
+
+Über den Dächern stand der Kirchturm. Früher trug seine Spitze einen hölzernen Erzengel Michael. 1718 schlug der Blitz ein, und die Figur brannte vierundzwanzig Stunden lang. Seit 1730 saß dort ein eisernes Kreuz mit Wetterfahne. 1743 bekam der Turm zwei neue Glocken. Die kleinere bezahlte der Pfarrer Joseph Feyt selbst, von dem noch die Rede sein wird. 1781 kletterte der Sohn eines Maurers zum Spaß bis zum Kreuz hinauf und band das schwarze Band seiner Perücke daran fest.
+
+![Der Kirchturm von Caussade, Tafel aus dem Buch von 1908](images/kirchturm-caussade-1908.jpg){ width="620" }
+
+*Der Turm der Pfarrkirche über den Dächern von Caussade, Ausschnitt aus einer Bildtafel der Stadtgeschichte von 1908.*
+
+**Wer regierte.** An der Spitze der Stadt standen Konsuln in Scharlachrot und Schwarz. Gewählt wurde jedes Jahr am ersten Sonntag im September. Sie setzten die Preise für Brot und Fleisch fest und prüften Maße und Gewichte. Gegen Ende der alten Zeit gab es allerdings auch Bürgermeister, die ihr Amt allein dem König verdankten.
+
+**Dunkle Nächte, langsame Post.** Die erste Laterne kam wohl 1761: Der Gouverneur ließ sie aufhängen, damit die Markthalle nachts beleuchtet war. Ein eigenes Postbüro gab es erst seit Ende 1767. 1789 kam der Kurier aus Paris dreimal in der Woche, nach sechs Tagen Fahrt. Fracht war zweiundzwanzig Tage unterwegs.
+
 ### Wovon die Leute lebten
 
 Das Kirchenbuch nennt von Januar 1737 bis Dezember 1742 in Caussade 407 Väter und Bräutigame. Knapp die Hälfte, 198 Männer, lebte von einem Handwerk oder Gewerbe:
@@ -28,6 +44,18 @@ Das Kirchenbuch nennt von Januar 1737 bis Dezember 1742 in Caussade 407 Väter u
 | Übrige | 10 | 2 Seiler, ein Fuhrmann, ein Gärtner, ein Perückenmacher |
 
 Dazu kamen 51 Bauern und Pächter, 75 Tagelöhner und Arbeiter und 58 Männer, die von Handel, Besitz oder einem gebildeten Beruf lebten. Zu ihnen gehörte Laurens Cabos. Einer war adlig, bei 24 fehlt die Angabe. Bei Frauen nennt das Kirchenbuch fast nie einen Beruf, außer bei Hebammen und Pächterinnen.
+
+### Was ein Junge hier lernen konnte
+
+Die Stadt bezahlte zwei Schulmeister, beide zusammen mit 300 Livres im Jahr. Wer mehr lernen wollte, ging ins Kolleg der Rekollekten, eines Zweigs der Franziskaner, die "von der Grammatik bis zur Philosophie" unterrichteten.
+
+Viele Protestanten mieden die Schulen von Caussade. Zwischen 1750 und 1760 schickten sie ihre Söhne zum Schulmeister Chauveau nach Saint-Antonin oder sogar zu den Jesuiten nach La Rochelle. Dort lernten die Jungen, was man für den Handel in Übersee brauchte: den Standort eines Schiffes bestimmen, Konten führen, Rechnungen schreiben.
+
+1754 strich die Stadt den Franziskanern den Zuschuss, weil sie mit dem Unterricht nicht zufrieden war. Der Vorsteher des Klosters verteidigte sich beim Vertreter des Königs. Die Stadthistoriker geben seine Antwort so wieder:
+
+> *"Es sei unmöglich, einer Jugend Geschmack an der Bildung beizubringen, die unwiderstehlich zum Handel hingezogen werde, deren glühende Phantasie den Onkeln und älteren Brüdern über den Ozean folge und die den Augenblick ersehne, in dem sie zu ihnen stoßen dürfe."*
+
+Etienne war damals sechzehn oder siebzehn. Welche Schule er besucht hatte, wissen wir nicht. Aber zu dieser Jugend gehörte er. Ein Bruder ging über den Ozean, er selbst nach Norden.
 
 ## Leben und Sterben im Kirchenbuch
 
@@ -55,6 +83,8 @@ Die Zahlen sind verschieden erhoben und nur grob vergleichbar. Ein Teil des Rüc
 
 **Der Preis des Bekenntnisses.** Nur der katholische Pfarrer konnte eine Geburt oder eine Ehe gültig eintragen. Ohne seinen Eintrag waren Erbe und Besitz in Gefahr. Deshalb ließen auch Protestanten ihre Kinder katholisch taufen. Öffentliche Ämter waren ihnen offiziell verschlossen. 1717 warf der Intendant dreizehn "Neubekehrte" aus dem Stadtrat, darunter einen Teulières, einen Fournier und einen Palmié. Diese drei Namen begegnen uns im [Netzwerk der Familie Cabos](netzwerk.md) wieder.
 
+**Verkaufen nur mit Erlaubnis.** Auch über ihren Besitz konnten Protestanten nicht frei verfügen. 1738 brauchte Pierre Boudet eine Genehmigung, um eines seiner drei Häuser für 300 Livres zu verkaufen. Meist wurde sie erteilt. Der Kaufmann Etienne Palmié aus La Rochelle bekam die seine 1733 vom König selbst: Er durfte das Gut Campieu mitsamt dem Familiengrab für 8000 Livres an seinen Bruder Thomas verkaufen, den Arzt in Caussade.
+
 **Der Tod machte es sichtbar.** Wer die Sterbesakramente ablehnte, wurde in der Dämmerung ohne kirchliche Ehren begraben, oft auf dem eigenen Land unter Zypressen. Die Familien Palmié, Thuet und Fournier hatten solche Gräber auf ihren Gütern. Ausnahmslos galt das nicht: Antoine Thuets dreijährige Tochter Elisabeth kam 1738 auf den katholischen Friedhof.
 
 **Manche gaben erst am Ende nach.** Im Februar 1740 starb der Schneider Jacques Carbonel mit etwa 67 Jahren:
@@ -75,9 +105,13 @@ Pierre Gouzes war sehr wahrscheinlich der Vater eines Bräutigams, der neun Mona
 
 Die Worte "in der Gemeinschaft der Kirche" stehen von Januar 1737 bis Dezember 1742 nur bei zwölf von 462 Begräbnissen. Drei dieser Einträge nennen den Übertritt ausdrücklich. Wahrscheinlich galten auch die anderen neun Verstorbenen als Protestanten. Einer von ihnen war Claire Delpechs Mann, der zwei Monate vor ihr starb. Elf der zwölf waren nach dem angegebenen Alter vor 1685 geboren, also in der Zeit, als man in Caussade noch offen protestantisch sein durfte.
 
+**Tausende auf den Wiesen.** Im Herbst 1744 versammelten sich die Protestanten der Gegend jeden Sonntag unter freiem Himmel, meist bei Nègrepelisse, rund zehn Kilometer südlich von Caussade. Wie viele kamen, darüber gehen die Berichte weit auseinander: 1200 schreibt ein Advokat, zehn- bis fünfzehntausend stehen in der Chronik der Notare Lacombe, 25.000 nennt ein Mann aus einem Weiler bei Réalville in seinem Hausbuch. Dort wurden Paare aufgeboten, die seit Jahren ohne Trauung zusammenlebten.
+
+**Dragoner in der Stadt.** Am 13. Dezember traf man sich in Léojac, auf der Wiese einer Witwe aus Caussade. Elf Tage später, am Heiligen Abend, lagen Dragoner in Caussade. Einquartiert waren sie *"chez les gens de la religion"*, also bei den Protestanten. Zur nächsten Versammlung am 3. Januar wagten sich nur noch 120 Menschen. Etienne war sieben Jahre alt. Ob auch seine Eltern Soldaten aufnehmen mussten, wissen wir nicht.
+
 **Treffen vor der Stadt.** Um 1756 kamen Protestanten jedes Jahr am Gründonnerstag in Roucou zusammen, vor den Toren von Caussade. So deutet die Stadtgeschichte von 1908 einen Brief, den der Kapitän Rossal-Delisle damals aus der Karibik schrieb. 1742 nennt das Kirchenbuch dort einen Hof, der einem Sieur Rossal gehörte. Wahrscheinlich trafen sie sich also auf dem Land dieser Familie.
 
-**Es wurde langsam besser.** Ab 1763 führten die Protestanten von Caussade eigene Register, ohne auf eine Erlaubnis zu warten. 1787 gab ihnen das Toleranzedikt wieder einen gültigen Personenstand. Da lebte Etienne schon seit Jahren im Ausland.
+**Es wurde langsam besser.** Ab 1763 führten die Protestanten von Caussade eigene Register, ohne auf eine Erlaubnis zu warten. In manchen Weilern bezahlten sie eigene Schulmeister, und 1779 bauten sie ihr Gotteshaus wieder auf. 1787 gab ihnen das Toleranzedikt wieder einen gültigen Personenstand. Da lebte Etienne schon seit Jahren im Ausland.
 
 ---
 
@@ -218,7 +252,7 @@ Der Name Palmié kehrt am Ende von Etiennes Leben wieder. Fast 60 Jahre später 
 
 Nach 1685 flohen Leute aus Caussade nach Preußen und Holland. Die Verwandten zu Hause machten aus dieser Trennung ein Geschäft.
 
-**Wein nach Norden.** Der Apotheker Antoine Palmié aus Caussade lebte 1686 in Berlin. Sein Neffe Jean-Michel gründete dort ein großes Weinhandelshaus und ließ jedes Jahr 200 bis 600 Fässer aus der Gegend von Cahors kommen. Den Einkauf besorgte sein Bruder, später sein Neffe **Thomas Thuet** aus Caussade. Die Fässer gingen über Bordeaux nach Amsterdam, Hamburg oder **Stettin**.
+**Wein nach Norden.** Der Apotheker Antoine Palmié aus Caussade lebte 1686 in Berlin. Sein Neffe Jean-Michel gründete dort ein großes Weinhandelshaus und ließ jedes Jahr 200 bis 600 Fässer aus der Gegend von Cahors kommen. Den Einkauf besorgte sein Bruder, später sein Neffe **Thomas Thuet** aus Caussade. Die Fässer gingen über Bordeaux nach Amsterdam, Hamburg oder **Stettin**. Dazu kamen Geschenke für Berliner Feinschmecker: 1773 trafen eingelegte Gänseviertel und getrüffelte Truthähne nach dreizehn Tagen in gutem Zustand dort ein.
 
 **Zwei Familien heiraten untereinander.** Dass die Thuet und die Palmié verwandt waren, zeigt auch das Kirchenbuch. Im November 1739, Etienne war zwei Jahre alt, ließen der Perückenmacher Jacques Thuet und seine Frau eine Tochter taufen:
 
@@ -236,15 +270,39 @@ Nach der Stadtgeschichte von 1908 heiratete auch eine Schwester des Berliner Wei
 
 Sehr wahrscheinlich war das der Weinhändler in Berlin. Die Stadtgeschichte von 1908 kennt nur einen Mann dieses Namens. Dann nannte eine angesehene Familie im katholischen Kirchenbuch ganz offen einen Paten, der bei den Flüchtlingen in Berlin lebte. Etienne war damals vier Jahre alt.
 
-**Läden in der Karibik.** Etwa zehn Familien aus Caussade hatten Geld in Saint-Domingue angelegt, dem heutigen Haiti. Thomas Thuets Bruder Jean betrieb ab 1764 einen Laden in Cap-Français.
+**Läden in der Karibik.** Etwa zehn Familien aus Caussade hatten Geld in Saint-Domingue angelegt, dem heutigen Haiti. Thomas Thuets Bruder Jean betrieb ab 1764 einen Laden in Cap-Français. Er verkaufte, was man von zu Hause kannte: Pflaumen, Würste, Socken aus Saint-Antonin und Fässchen mit eingelegter Gans, außerdem Schuhe, Kupfertöpfe und Hüte. Auch Bücher hatte er, Rousseaus "Nouvelle Héloïse" und hundert Exemplare des anstößigen Romans "Thérèse philosophe". Den Roman versteckte man in mehreren Warenballen, aus Angst vor der Bücherkontrolle in Bordeaux.
 
-**Der Handel mit Menschen.** Ein Teil des Wohlstands kam aus dem Sklavenhandel. Das schreiben schon die Stadthistoriker von 1908. Thomas Thuet fuhr zwischen 1751 und 1756 auf zwei Sklavenschiffen mit; auf der zweiten kaufte der Kapitän in Westafrika 307 Gefangene, darunter 77 Kinder. Ein Mädchen kaufte Thuet selbst. Eine Beteiligung der Familie Cabos ist nicht belegt. Zucker und Kaffee, die auch in Caussade verkauft wurden, stammten jedoch von den Plantagen der Inseln.
+Das Leben dort war teuer. Ein Besuch des Arztes kostete 30 Livres, ein Zimmer 1800. Eine einzige Krankheit kostete Jean Thuet 1767 nach eigener Rechnung 6000 Livres, den entgangenen Gewinn eingeschlossen. Allerdings war das Geld auf der Insel viel weniger wert als in Europa.
+
+**Reich oder tot.** Wie es denen erging, die ihr Glück in der Ferne suchten, erzählt die Stadtgeschichte:
+
+- Der ältere **Sénilh** starb um 1764 in Kanada und hinterließ rund 300.000 Livres.
+- Der Kupferschmied **Rival** starb 1756 in Cap-Français, der Wundarzt **Lacombe** dort spätestens 1768.
+- Ein **Pomiès** verlor 1770 beim Erdbeben auf Saint-Domingue sein ganzes Vermögen.
+- **Degals** starb 1787 auf der Insel Saint-Thomas, "arm wie Hiob".
+- Ein Bruder von Etienne, ein **Cabos** ohne Vornamen, starb 1769 im Hospital von Cap-Français. Von ihm ist weiter unten die Rede.
+
+**Der Handel mit Menschen.** Ein Teil des Wohlstands kam aus dem Sklavenhandel. Das schreiben schon die Stadthistoriker von 1908. Thomas Thuet fuhr zwischen 1751 und 1756 auf zwei Sklavenschiffen mit; auf der zweiten kaufte der Kapitän in Westafrika 307 Gefangene, darunter 77 Kinder. Ein Mädchen kaufte Thuet selbst. Sein Bruder Jean bekam für den Anfang in Cap-Français von einem Landsmann Waren für 12.000 Livres und einen schwarzen Jungen als Diener. Eine Beteiligung der Familie Cabos ist nicht belegt. Zucker und Kaffee, die auch in Caussade verkauft wurden, stammten jedoch von den Plantagen der Inseln.
+
+**Zwei Menschen aus den Kolonien lebten in Caussade.** 1767 brachte Thomas Thuet einen kleinen Jungen aus Saint-Domingue mit. Man nannte ihn Zamor. Noch um 1900 erzählte eine alte Frau von ihm, denn in der Stadt war er zum Kinderschreck geworden. Um dieselbe Zeit zog die Witwe eines Etienne Delpech von der Insel Grenada nach Caussade. Sie brachte eine Frau mit, die 1765 in der Kirche getauft wurde. Die Stadtgeschichte nennt ihre Hautfarbe, aber nicht ihren Namen. Auf Grenada lebte 1747 auch Pierre Delpech, der [Pate von Etiennes Bruder Pierre](dokumente/taufe-pierre-1740.md). Ob die beiden Delpech verwandt waren, ist nicht belegt.
 
 ---
 
 ## September 1761: die Stadt in Waffen
 
-In der Nacht zum 14. September 1761 griff eine Streife vor den Toren von Caussade den Pastor **François Rochette** auf. Er kam aus Gouzes, einem Weiler der Pfarrei Saint-Sernin. Am 14. war Jahrmarkt, und Protestanten aus der ganzen Umgebung versuchten ihn zu befreien. Bei Réalville wurden fünf bis zehn Protestanten erschossen, viele flohen. Rochette und drei adlige Brüder starben im Februar 1762 in Toulouse, zwei weitere Männer kamen auf die Galeeren. Mehr dazu steht auf der Seite zum [Bulletin von 1907](dokumente/bulletin-1907.md).
+In der Nacht zum 14. September 1761 griff eine Streife vor den Toren von Caussade den Pastor **François Rochette** auf. Er kam aus Gouzes, einem Weiler der Pfarrei Saint-Sernin. Dorthin hatte man ihn zur Taufe eines Kindes gerufen. Am 14. war Jahrmarkt, und Protestanten aus der ganzen Umgebung versuchten ihn zu befreien. Bei Réalville wurden fünf bis zehn Protestanten erschossen, viele flohen. Rochette und drei adlige Brüder starben im Februar 1762 in Toulouse, zwei weitere Männer kamen auf die Galeeren. Mehr dazu steht auf der Seite zum [Bulletin von 1907](dokumente/bulletin-1907.md).
+
+**Ein Zufall.** Gegen Mitternacht warteten zwei Männer am Stadtrand auf den Pastor. Ein Bäcker kam vorbei, nach einem anderen Bericht eine Kuchenverkäuferin auf dem Weg zum Jahrmarkt. Im Dunkeln hielt man die beiden für Diebe und holte die Wache.
+
+**Eine Verleugnung?** Der Führer der Streife fragte leise seinen Stellvertreter Frayssé-Delon, ob er den Reiter kenne. Frayssé-Delon war selbst Protestant und sogar Ältester der Gemeinde. Er sagte nein. Vielleicht hatte er Rochette im Dunkeln wirklich nicht erkannt. Ein Aliès aus La Rochelle nannte ihn danach spöttisch "den zweiten Band des heiligen Petrus", denn auch Petrus hatte seinen Herrn verleugnet.
+
+**Eine Stadt bei Kerzenlicht.** Am Jahrmarktstag steckten sich viele Katholiken weiße Kokarden an den Hut, um einander zu erkennen. Mehrere Männer aus der Umgebung wurden verprügelt und eingesperrt. In der Nacht mussten auf Befehl des Bürgermeisters Kerzen in den Fenstern brennen, und auf dem Kirchturm stand ein Posten, bereit, Sturm zu läuten.
+
+**Voltaire mischt sich ein.** Mehrmals schrieb er dem Gouverneur der Provinz, um Rochette zu retten. Am 27. November klang das so:
+
+> *"Ob man den Prediger Rochette hängt oder ihm eine Abtei gibt, ist für das Gedeihen des Frankenreichs ganz gleichgültig; aber ich meine, das Parlement muss ihn zum Strang verurteilen, und der König muss ihn begnadigen."*
+
+Der König begnadigte ihn nicht.
 
 Die Fronten waren nicht so klar, wie man denkt. Die Bürgerwache von Caussade führte Boudet, der selbst Protestant war. Die Streife leitete ein **Delpech**, und unter den Ratsherren war der Wundarzt Etienne **Saint-Géniès**. Dieselben Familiennamen tragen die Taufpaten der Cabos-Kinder. Ob es Verwandte waren, ist nicht belegt.
 
@@ -270,20 +328,56 @@ Mit dem anderen ist Etienne gemeint: Auf S. 263 nennen ihn die Verfasser mit vol
 
 Es kann derselbe Mann gewesen sein, der sich in die Karibik gerettet hatte. Beweisen lässt es sich bisher nicht. Mit Rochette hatte das Urteil eher nichts zu tun: Dieselben Verfasser schildern die Affäre genau und stellen keine Verbindung her.
 
+**Wo die Antwort stehen könnte.** Die Notare der Familie Lacombe schrieben 150 Jahre lang zwischen ihre Urkunden, was in Caussade geschah. In diese Familie heiratete Etiennes Schwester Anne 1771 ein, ihr Schwiegervater war der Notar Antoine Lacombe. 1908 lag die Chronik noch in einem Notariat der Stadt, gedruckt wurde sie nie. Galabert und Boscus haben sie benutzt und den Grund für das Urteil trotzdem nicht genannt. Gezielt nach den Cabos durchgesehen hat sie aber vermutlich noch niemand.
+
+### Was man zu Hause über ihn erzählte
+
+Etiennes Ruf in Caussade war schlecht. Galabert und Boscus zählen ihn zu den Protestanten, die "aus weniger rühmlichen Gründen" ins Ausland gingen:
+
+![Der Abschnitt über Etienne Cabos, Galabert und Boscus 1908, S. 263](images/etienne-abenteurer-1908.png){ width="760" }
+
+*"[...] Es wäre schwer, die vielen Verwandlungen dieses Abenteurers zu beschreiben: Er war Barbier, Bader, Parfümeur, Zahnreißer, dann Soldat im Regiment Brevern in Berlin, wo er kräftig Stockschläge bekam, um das preußische Exerzieren zu lernen; nachdem seine Frau die Erbschaft eines Offiziers an sich gebracht hatte, flüchtete er nach Holland [...]." (S. 263)*
+
+Die Verfasser stützen sich auf die Briefe der Thuet und Palmié. Zu Hause erfuhr man also noch 1802, wie es Etienne ging. Nicht alles stimmt: In Stettin heiratete er schon 1772 und nicht erst um 1775, und die Franzosen besetzten Holland erst 1795. Was von diesen Behauptungen zu halten ist, steht beim [Bulletin von 1907](dokumente/bulletin-1907.md), das fast denselben Text enthält.
+
 ### Etiennes Stationen waren Orte der Landsleute
 
 | Ort | Wer aus dem Raum Caussade dort war | Etienne Cabos |
 |-----|------------------------------------|---------------|
-| Stettin | Hafen für den Wein der Firma Palmié | Hochzeit 1772 |
+| Stettin | Hafen für den Wein der Firma Palmié; das Handelshaus eines François Prévôt, vielleicht aus Caussade | Hochzeit 1772 |
 | Rotterdam | 1753 der Kaufmann Boudet und die Vettern Dumas | Bürger 1780 |
-| Berlin | die Weinhändler Palmié | ab 1792/93 |
+| Berlin | die Weinhändler Palmié; 1771 ihre Verwandten namens Rey | ab 1792/93 |
 
 Thomas Thuet besuchte 1766 seinen Onkel in Berlin und kam im Dezember nach Caussade zurück. Seit Jeans Heirat 1760 waren die Cabos mit einem Antoine Thuet verschwägert, wahrscheinlich aus derselben Familie. Er ließ Tuche herstellen und handelte damit. Er war der Onkel der Braut Jeanne Fournier. Das Kirchenbuch von 1737 zeigt, woher die Verbindung wohl kam: Seine eigene Frau hieß ebenfalls Jeanne Fournier und war wahrscheinlich ihre Tante. Etienne könnte also aus erster Hand gehört haben, wie man nach Stettin und Berlin kommt.
+
+**Prévôt in Stettin.** François Prévôt hatte dort ein mächtiges Handelshaus gegründet. 1776 setzte er sich als reicher Mann zur Ruhe. Schon die Verfasser von 1908 fragten sich, ob er aus Caussade stammte, wo es eine Familie dieses Namens gab. Jean Prévôt war 1717 einer der dreizehn "Neubekehrten", die den Stadtrat verlassen mussten. Und die Mutter von Etiennes Patin hieß **Marie Prévôt**.
+
+**Rey in Berlin.** 1771 lebten in Berlin Leute namens Rey. Sie waren Onkel des Antoine-Thomas Palmié aus der Familie der Weinhändler. Etiennes Mutter hieß **Marie Rey**.
+
+Bisher sind das nur gleiche Namen, und beide sind in Frankreich häufig. Sollte sich eine der Spuren bestätigen, dann erwarteten Etienne im Norden nicht nur Landsleute. In Stettin wären es Verwandte seiner Patin gewesen, in Berlin Verwandte seiner Mutter.
 
 Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik gestorben, der Vater war tot, die Mutter vermutlich auch, die Schwester heiratete im Oktober 1771 nach Réalville. Im Juli 1772 stand Etienne in Stettin vor dem Traualtar.
 
 !!! warning "Beleg und Vermutung"
     Belegt sind die Orte, die Daten und die Handelswege. Dass Etienne durch die Kaufleute nach Stettin kam, ist eine Vermutung. Die Verfasser von 1908 deuten "weniger rühmliche Gründe" für seinen Weggang an, nennen aber keine.
+
+---
+
+## Und dann kam die Revolution
+
+Etienne lebte seit mindestens siebzehn Jahren im Ausland, als die Revolution seine Heimatstadt erreichte. Sein Bruder Jean war wahrscheinlich noch dort.
+
+**Das Jahr der Angst.** Am Morgen des 31. Juli 1789 warnte ein Brief aus Cahors vor 30.000 Räubern. Die Sturmglocke läutete, und aus den Dörfern strömten Menschen mit Heugabeln, Flinten und Äxten nach Caussade. Die Räuber gab es nicht.
+
+**Der Handel bricht zusammen.** Im Oktober 1791 kam die Nachricht vom Aufstand der Versklavten in Saint-Domingue. Die Geschäfte mit den Inseln hörten auf. Caussade stellte keine Strümpfe mehr her, die Mühlen schlossen, die Pressen der Hutmacher standen still, und die Thuet kehrten aus Bordeaux heim.
+
+**Die Protestanten an der Macht.** 1793 drehte sich das Blatt. Nach Catherine Lenglet (2019) übernahmen die alten protestantischen Familien die Stadt und setzten die Revolution mit Zwang durch. An der Spitze ihres Klubs stand Jean Lacoste-Monlausur, der **Sohn von Etiennes Patin**.
+
+**"Rochette ist gerächt!"** Als im Januar 1793 die Nachricht vom Tod des Königs eintraf, rissen sich einige Handwerker die Kokarde der Revolution vom Hut und steckten sich schwarze an. Am 21. Juni 1794 starben sechzehn Männer aus Caussade in Paris unter der Guillotine: einige von ihnen, dazu der Pfarrer, ein ehemaliger Friedensrichter und zwei Delpech, Vater und Sohn. Galabert und Boscus berichten, daraufhin seien Leute im Festtagsgewand durch Caussade gezogen und hätten gerufen: "Rochette ist gerächt!" Ein Delpech hatte 1761 die Streife geführt. Die Nacht vor dem Jahrmarkt war also auch nach mehr als dreißig Jahren nicht vergessen. Die Hinrichtungen bestätigt Lenglet. Den Ruf überliefern nur die beiden älteren Verfasser, die deutlich aus der Sicht der Opfer schreiben.
+
+**Fast wäre die Turmspitze verschwunden.** Im April 1794 schrieb die Stadt auch den Abbruch der Kirchturmspitze aus, wie es ein Abgesandter aus Paris befohlen hatte. Der Bürgermeister Boyer verschleppte die Sache bis zu Robespierres Sturz. So blieb der Turm stehen, unter dem Etienne getauft worden war.
+
+**Sieben Namen.** 1795 nahm man in Caussade sieben Anhängern der Schreckensherrschaft die Waffen ab. Drei Namen auf der Liste kennen wir aus [Jeans Ehevertrag von 1760](dokumente/hochzeit-jean-1760.md): Joseph **Fournier**, Jacques **Thuet** und "**Cabos**, Kaufmann". Das war vermutlich Jean selbst, denn auch er war Kaufmann. Was man den sieben im Einzelnen vorwarf, steht nicht da. Weiter ging die Vergeltung nicht, nur der Spott blieb: Einem von ihnen, Pierre Lhospital, riefen junge Leute im Mai abends "Robes Pierre de Lhospital!" nach.
 
 ---
 
@@ -303,25 +397,33 @@ Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik
 | 1741 | Ein Palmié, wohl der Berliner Weinhändler, wird Pate beim Sohn des Arztes | Etiennes Pate Prunes stirbt; Jeanne Cabos und Jean Teulières lassen eine Tochter Jeanne taufen |
 | 1742 | Ein Sieur Rossal besitzt einen Hof in Roucou | Anne wird geboren |
 | 1743 | Straße Paris-Toulouse eröffnet | Der Advokat Teulières wird wohl ohne kirchliche Ehren begraben |
+| 1744 | Tausende Protestanten versammeln sich auf den Wiesen, Dragoner kommen in die Stadt | |
 | 1747 | | Pierre getauft, Pate auf Grenada |
+| 1750 | Zwei Stadttore werden abgerissen | |
+| 1754 | Die Franziskaner klagen, die Jugend wolle nur noch nach Übersee | |
 | 1760 | | Jean lässt sich protestantisch trauen |
 | 1761 | Pastor Rochette wird verhaftet | |
 | 1763 | Protestanten führen eigene Register | |
 | 1766 | Thomas Thuet aus Berlin zurück | |
+| 1767 | Thomas Thuet bringt einen Jungen aus Saint-Domingue mit | |
 | 1769 | | Ein Bruder stirbt in Cap-Français |
 | 1771 | | Anne heiratet; der Vater ist tot, die Mutter wohl auch |
 | 1772 | | Etienne heiratet in Stettin |
+| 1779 | Die Protestanten bauen ihr Gotteshaus wieder auf | |
 | 1787 | Das Toleranzedikt beendet das Verbot | |
-| 1795 | Anhänger der Schreckensherrschaft entwaffnet | Darunter ein Kaufmann Cabos, vielleicht Jean |
+| 1791 | Der Aufstand in Saint-Domingue bringt den Handel zum Erliegen | |
+| 1793 | Protestantische Familien übernehmen die Stadt | Der Sohn von Etiennes Patin leitet den Klub der Revolutionäre |
+| 1794 | Sechzehn Männer aus Caussade werden in Paris hingerichtet | |
+| 1795 | Anhänger der Schreckensherrschaft entwaffnet | Darunter ein Kaufmann Cabos, vermutlich Jean |
 
 ---
 
 ## Quellen und offene Fragen
 
 - **Kirchenbücher:** Caussade Januar 1737 bis Dezember 1742 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
-- **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-187, 227-268 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t))
+- **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-188, 195-198, 204-206, 216-219, 225, 227-274, 282, 297-303, 311 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Die Kapitel zum 17. und 18. Jahrhundert gibt es jetzt auch [auf Deutsch](https://github.com/ccabos/etienne/tree/main/forschung/sekundaerquellen/1908_galabert-boscus/uebersetzung). Beim Jahr 1744 ist die letzte Ziffer im Druck beschädigt; es passt, weil der 13. Dezember in diesem Jahrzehnt nur 1744 auf einen Sonntag fiel
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
-- **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue)
+- **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue, Revolutionsjahre)
 - **Bulletin archéologique**, 1907: siehe [eigene Seite](dokumente/bulletin-1907.md)
 
 Vollständige Angaben stehen im [Quellenverzeichnis](quellen.md). Alle Abschriften, Übersetzungen und Belege liegen in der [Forschungssammlung auf GitHub](https://github.com/ccabos/etienne/tree/main/forschung).

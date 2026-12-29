@@ -157,6 +157,10 @@ Nur Isenburg fällt aus dieser Reihe. [Schluss: Das Muster ist auffällig, eine 
 
 Rey hieß auch Etiennes Mutter. Der Name ist häufig. Wäre es dieselbe Familie, dann wäre Etienne mit den Berliner Palmié verschwägert gewesen. [Hypothese]
 
+**Prévôt in Stettin.** François Prévôt gründete in Stettin „une maison puissante“, zog sich 1776 reich zurück und übergab an Louis Gilet, den Bruder eines Reeders aus Bordeaux (S. 264). Galabert und Boscus fragen selbst, ob er von Thomas Prévôt abstammt, dem Zeugen der Emanzipation des Etienne Thuet 1685 (S. 184). In Caussade ist der Name mehrfach belegt: Jean Prévôt gehört 1717 zu den dreizehn ausgeschlossenen „Neubekehrten“ (S. 186), und Marie Prévôt ist die Mutter von Etiennes Patin Claire Saint-Geniès (C1740-153). Etienne heiratet 1772 in Stettin. Bisher ist das nur Namensgleichheit; Prévôt ist ein häufiger Name. [Hypothese] Nächster Schritt: Trau- und Taufbücher der französisch-reformierten Gemeinde Stettin nach Prévôt und Gilet durchsehen, auch als Paten und Zeugen. Eine einfache Suche im Netz (Dezember 2026) brachte nichts.
+
+**Der Sohn der Patin in der Schreckenszeit.** Jean Lacoste-Monlausur, Sohn der Claire Saint-Geniès (S. 287), war 1793 Präsident der Volksgesellschaft in Caussade (Lenglet 2019, S. 49). 1795 wurde dort ein „Cabos, marchand“ zusammen mit einem Fournier und einem Thuet entwaffnet (S. 321). Der Kreis um die Familie Cabos findet sich also auf der Seite der Revolutionäre wieder. [Schluss]
+
 ### Palmié und Thuet: was die französischen Quellen hergeben
 
 **In den Kirchenbüchern steht wenig.** Gelesen sind Seiten aus Caussade (Januar 1737 bis März 1742, 1747, 1797), Réalville (1729–1731, 1771) und Saint-Sernin de Montevols (1731–1736, 1787–1789):

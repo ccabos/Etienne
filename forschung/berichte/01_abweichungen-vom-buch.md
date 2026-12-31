@@ -164,3 +164,17 @@ Die Statistiken auf der Startseite und im Kapitel „Caussade im 18. Jahrhundert
 | davon ohne schreibkundigen Paten | 5 | 15, davon 4 mit einem Vertreter |
 
 **Wie gezählt wurde.** Vor der Zählung sind in der Personendatenbank 23 Männer zusammengeführt worden, die wegen einer abweichenden Schreibung doppelt vorkamen, zum Beispiel „Bosq“ und „Bosc“. Von 1741 an nennt der Vikar manchen Mann „travailleur“ (Arbeiter), der vorher „laboureur“ (Bauer mit eigenem Gespann) hieß. Er zählt weiter als Bauer. Umgekehrt kommt der Wechsel nicht vor.
+
+## Die vollständige Berufstabelle
+
+Seit dem 31. Dezember 2026 steht im Kapitel „Caussade im 18. Jahrhundert“ eine einzige Tabelle mit allen Gruppen und Berufen, deutsch und englisch. Sie entspricht der [Berufsstatistik](../personen/berufe.md), die `personendb.py` erzeugt. Beim Vervollständigen haben sich fünf Zahlen geändert, auch auf der Startseite:
+
+| Gruppe | vorher | jetzt | Grund |
+|---|---|---|---|
+| Adel | 1 | 2 | Baron François-Louis de Parrau (C1738b-29) stand unter „ohne Angabe“ |
+| Händler ohne „Sieur“ oder „Maître“ | 8 | 9 | Jean Moulet war Gastwirt und „négociant“ (C1739-109) und zählt nun wie die anderen Gastwirte, die Handel trieben |
+| Handwerk und Gewerbe | 198 (49 %) | 197 (48 %) | derselbe Jean Moulet |
+| Tagelöhner und Arbeiter | 75 (18 %) | 77 (19 %) | bei Jean Goutières und Jean Vigouroux steht der Beruf erst beim Begräbnis der Ehefrau (C1739-47, C1740-82) |
+| ohne Angabe | 24 (6 %) | 21 (5 %) | die drei Männer oben |
+
+Außerdem stehen der Speisewirt, der Sattler, der Nadler und der Tapezierer jetzt bei den Zweigen, zu denen ihre Arbeit gehört, und nicht mehr unter „Übrige“.

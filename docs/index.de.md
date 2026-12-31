@@ -90,13 +90,13 @@ Wie lebten die Cabos im Vergleich zu ihren Nachbarn? Einen Anhaltspunkt gibt das
 
 | Wer sie waren | Männer | Anteil |
 |---------------|--------|--------|
-| Adlige | 1 | unter 1 % |
+| Adlige | 2 | unter 1 % |
 | Kaufleute, Bürger, Juristen, Ärzte, Wundärzte, zwei Lehrer, ein Apotheker (Anrede "Sieur" oder "Maître") | 50, darunter Laurens Cabos | 12 % |
-| Händler ohne diese Anrede | 8 | 2 % |
-| Handwerker, Müller, Wirte, ein Fuhrmann | 198 | 49 % |
+| Händler ohne diese Anrede | 9 | 2 % |
+| Handwerker, Müller, Wirte, ein Fuhrmann | 197 | 48 % |
 | Bauern und Pächter | 51 | 13 % |
-| Tagelöhner und Arbeiter | 75 | 18 % |
-| ohne Angabe | 24 | 6 % |
+| Tagelöhner und Arbeiter | 77 | 19 % |
+| ohne Angabe | 21 | 5 % |
 
 Laurens gehörte also zu der kleinen Gruppe, die von Handel, Besitz oder einem gebildeten Beruf lebte. Nur etwa jeder achte Mann wurde wie er mit "Sieur" oder "Maître" angesprochen. Den Abstand zeigt auch die Unterschrift: Nur etwa ein Viertel der Menschen, bei denen es für Caussade vermerkt ist, konnte den eigenen Namen schreiben. Im engsten Kreis um Etiennes Eltern konnten es alle, auch die Frauen.
 

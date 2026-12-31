@@ -90,13 +90,13 @@ How did the Cabos live compared with their neighbours? The parish register gives
 
 | Who they were | Men | Share |
 |---------------|-----|-------|
-| Noblemen | 1 | under 1% |
+| Noblemen | 2 | under 1% |
 | Merchants, townsmen of means, men of law, doctors, surgeons, two teachers, an apothecary (addressed as "Sieur" or "Maître") | 50, among them Laurens Cabos | 12% |
-| Traders without this form of address | 8 | 2% |
-| Craftsmen, millers, innkeepers, a carter | 198 | 49% |
+| Traders without this form of address | 9 | 2% |
+| Craftsmen, millers, innkeepers, a carter | 197 | 48% |
 | Farmers and tenants | 51 | 13% |
-| Day labourers and workers | 75 | 18% |
-| not stated | 24 | 6% |
+| Day labourers and workers | 77 | 19% |
+| not stated | 21 | 5% |
 
 Laurens thus belonged to the small group that lived from trade, property or an educated profession. Only about one man in eight was addressed, like him, as "Sieur" or "Maître". Signatures show the same gap: only about a quarter of the people for whom it is recorded in Caussade could write their own name. In the closest circle around Etienne's parents everyone could, including the women.
 

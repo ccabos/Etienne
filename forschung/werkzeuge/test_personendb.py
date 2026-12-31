@@ -2,7 +2,7 @@
 import unittest
 from itertools import combinations
 
-from personendb import BERUFSGRUPPEN, Datenbank, aehnlichkeit, bereiche, maenner_mit_beruf, suche
+from personendb import BERUFSGRUPPEN, Datenbank, aehnlichkeit, bereiche, berufszahlen, maenner_mit_beruf, suche
 
 
 class Namensvergleich(unittest.TestCase):
@@ -105,6 +105,15 @@ class Bestand(unittest.TestCase):
         self.assertEqual(sum(len(es) for _, es in maenner_mit_beruf(self.db)), len(gruppe_von))
         for eid, nr in (("C1737-6.2", 1), ("C1738-47.2", 1), ("C1737a-31.2", 0), ("C1737b-18.2", 2), ("C1737a-34.2", 4), ("C1737-24.2", 1)):
             self.assertEqual(gruppe_von[eid], BERUFSGRUPPEN[nr], eid)      # Laurens Cabos und der Notar: „Sieur“, „Maître“
+
+    def test_berufsstatistik_nutzt_auch_andere_eintraege_desselben_mannes(self):
+        gruppe_von = {e.id: g for g, es in maenner_mit_beruf(self.db) for e in es}
+        self.assertEqual(gruppe_von["C1739-7.1"], BERUFSGRUPPEN[5])        # Tagelöhner erst beim Begräbnis der Frau
+        self.assertEqual(gruppe_von["C1738b-29.2"], BERUFSGRUPPEN[0])      # Stand „Adel“, kein Beruf
+        self.assertEqual(gruppe_von["C1738-88.1"], BERUFSGRUPPEN[2])       # Gastwirt und „négociant“
+        zahlen = berufszahlen(self.db)
+        self.assertEqual(sum(z.total() for z in zahlen.values()), len(maenner_mit_beruf(self.db)))
+        self.assertEqual(zahlen[BERUFSGRUPPEN[1]]["Schulmeister"], 2)
 
     def test_nicht_verheiratete_eltern_bleiben_unverheiratet(self):
         """„non mariés“: Jacques Delmas und Perrette Balés, September 1737."""

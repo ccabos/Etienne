@@ -57,12 +57,13 @@ ALTER_SONST = (14, 90)
 BERUFE_AUS = ("Caussade", 1737, 1742)
 BERUFSGRUPPEN = ("Adel", "Anrede „Sieur“ oder „Maître“", "Händler ohne diese Anrede", "Handwerker, Müller, Wirte, Fuhrleute",
                  "Bauern und Pächter", "Tagelöhner und Arbeiter", "ohne Angabe")
+HANDEL = "marchand|trafiquant|négociant"
 GEWERBE = {          # Teil des französischen Berufs -> Zweig des Handwerks
-    "Stoffe und Kleidung": "tisserand|toilier|sarger|peigneur|tailleur(?! de pierre)|chapelier|teinturier",
+    "Stoffe und Kleidung": "tisserand|toilier|sarger|peigneur|tailleur(?! de pierre)|chapelier|teinturier|tapissier",
     "Holz und Bau": "charpentier|menuisier|maçon|tailleur de pierre|tonnelier|charron|faiseur de sabots",
-    "Schuhe und Leder": "cordonnier|tanneur",
-    "Lebensmittel und Gasthäuser": "meunier|boulanger|hôte|masselier|presseur d'huile",
-    "Metall": "forgeron|maréchal|serrurier|chaudronnier",
+    "Schuhe und Leder": "cordonnier|tanneur|sellier",
+    "Lebensmittel und Gasthäuser": "meunier|boulanger|hôte|traiteur|masselier|presseur d'huile",
+    "Metall": "forgeron|maréchal|serrurier|chaudronnier|épinglier",
     "Übrige": "",
 }
 
@@ -904,11 +905,11 @@ def berufsgruppe(nennungen):
     stand = {e.roh.get("stand") or "" for e in nennungen}
     beruf = " ".join(e.beruf or "" for e in nennungen)
     adel, herr, handel, handwerk, bauer, tagelohn, offen = BERUFSGRUPPEN
-    if any(s.startswith("noble") for s in stand):
+    if any(s.startswith(("noble", "Adel")) for s in stand):
         return adel
     if stand & {"Sieur", "Maître"}:
         return herr
-    if re.search("marchand|trafiquant", beruf):
+    if re.search(HANDEL, beruf):
         return handel
     # Mancher „laboureur“ heißt ab 1741 „travailleur“, umgekehrt kommt es nicht vor. Er zählt weiter als Bauer.
     if "brassier" in beruf or "travailleur" in beruf and "laboureur" not in beruf:
@@ -919,42 +920,74 @@ def berufsgruppe(nennungen):
 
 
 def maenner_mit_beruf(db):
-    """Alle Väter und Bräutigame aus BERUFE_AUS, jeder nur einmal: [(Gruppe, [Nennungen])]."""
+    """Alle Väter und Bräutigame aus BERUFE_AUS, jeder nur einmal: [(Gruppe, [Nennungen])].
+
+    Fehlt dort der Beruf, zählen auch die übrigen Nennungen des Mannes aus denselben Jahren,
+    etwa als Pate oder beim Begräbnis seiner Frau."""
     ort, von, bis = BERUFE_AUS
-    leute = defaultdict(list)
+    leute, sonst = defaultdict(list), defaultdict(list)
     for e in db.erw.values():
-        if e.seite["ort"] == ort and von <= e.jahr <= bis and e.rolle in ("vater", "braeutigam"):
-            leute[db.person_von.get(e.id, e.id)].append(e)
+        if e.seite["ort"] == ort and von <= e.jahr <= bis:
+            (leute if e.rolle in ("vater", "braeutigam") else sonst)[db.person_von.get(e.id, e.id)].append(e)
+    for person, es in leute.items():
+        if not any(e.beruf for e in es):
+            es += [e for e in sonst[person] if e.beruf]
     return [(berufsgruppe(es), es) for es in leute.values()]
+
+
+def hauptberuf(gruppe, nennungen):
+    """Ein Beruf je Mann, auf Deutsch. Meister und Gesellen zählen bei ihrem Beruf mit."""
+    beruf = " ".join(e.beruf or "" for e in nennungen)
+    _, herr, _, _, bauer, tagelohn, _ = BERUFSGRUPPEN
+    if gruppe == herr and re.search(HANDEL, beruf):
+        return "Kaufmann"
+    if gruppe == bauer:
+        return "Bauer mit eigenem Gespann" if "laboureur" in beruf else "Pächter"
+    if gruppe == tagelohn:
+        return "Tagelöhner" if "brassier" in beruf else "Arbeiter"
+    deutsch = {re.sub(r"^Meister-|(?<!Schul)meister$|geselle$", "", b.split("(", 1)[-1].rstrip("?)"))
+               for b in (e.beruf for e in nennungen) if b}
+    return min(deutsch, key=lambda b: (len(b), b)) if deutsch else "ohne Angabe"
+
+
+def berufszahlen(db):
+    """Die Tabelle des Buchs: {Gruppe oder Zweig des Handwerks: Counter der Berufe}."""
+    zahlen = defaultdict(Counter)
+    for gruppe, es in maenner_mit_beruf(db):
+        beruf = hauptberuf(gruppe, es)
+        if gruppe == BERUFSGRUPPEN[3]:
+            alle = " ".join(e.beruf or "" for e in es)
+            gruppe = next(z for z, muster in GEWERBE.items() if re.search(muster, alle))
+        zahlen[gruppe][beruf] += 1
+    return zahlen
 
 
 def berufsbericht(db):
     ort, *_ = BERUFE_AUS
     pfad_von = {s["seite"]["id"]: rel(s["pfad"], db.basis / "personen") for s in db.seiten}
     alle = maenner_mit_beruf(db)
+    zahlen = berufszahlen(db)
     tage = [e.datum for _, es in alle for e in es]
-    zahl = Counter(g for g, _ in alle)
-    berufe, zweige = Counter(), defaultdict(Counter)
-    for gruppe, es in alle:
-        # Meister und Gesellen zählen bei ihrem Beruf mit
-        deutsch = {re.sub(r"^Meister-|(?<!Schul)meister$|geselle$", "", b.split("(", 1)[-1].rstrip("?)")) for b in (e.beruf for e in es) if b}
-        beruf = min(deutsch, key=lambda b: (len(b), b)) if deutsch else "ohne Angabe"
-        berufe[beruf] += 1
-        if gruppe == BERUFSGRUPPEN[3]:
-            zweige[next(z for z, muster in GEWERBE.items() if re.search(muster, " ".join(e.beruf or "" for e in es)))][beruf] += 1
     anteil = lambda n: "unter 1 %" if 0 < n / len(alle) < .01 else f"{100 * n / len(alle):.0f} %"
+    zeile = lambda name, z: [name, z.total(), anteil(z.total()), ", ".join(f"{n} {b}" for b, n in z.most_common())]
+    zeilen = []
+    for g in BERUFSGRUPPEN:
+        if g == BERUFSGRUPPEN[3]:
+            n = sum(zahlen[z].total() for z in GEWERBE)
+            zeilen += [[f"**{g}**", n, anteil(n), ""]] + [zeile(f"– {z}", zahlen[z]) for z in GEWERBE]
+        else:
+            zeilen.append(zeile(f"**{g}**", zahlen[g]))
+    zeilen.append(["**zusammen**", len(alle), "100 %", ""])
     t = [f"# Berufe in {ort}\n",
          f"Gezählt sind alle Väter und Bräutigame aus Taufen, Hochzeiten und Begräbnissen vom {d(min(tage))} bis zum {d(max(tage))}. "
          "Wer mehrfach vorkommt, zählt einmal, soweit er in `personen.yaml` zusammengeführt ist. "
          "Einige Bräutigame und Bauern wohnten in den Weilern oder in Nachbarorten. "
-         "Wer zuerst „laboureur“ (Bauer mit eigenem Gespann) und später „travailleur“ (Arbeiter) heißt, zählt als Bauer.\n",
-         f"## Gruppen ({len(alle)} Männer)\n",
-         tabelle(["Gruppe", "Männer", "Anteil"], [[g, zahl[g], anteil(zahl[g])] for g in BERUFSGRUPPEN]),
-         f"## Handwerk nach Zweigen ({sum(map(Counter.total, zweige.values()))} Männer)\n",
-         tabelle(["Zweig", "Männer", "Berufe"],
-                 [[z, zweige[z].total(), ", ".join(f"{b} {n}" for b, n in zweige[z].most_common())] for z in GEWERBE if zweige[z]]),
-         "## Einzelne Berufe\n",
-         tabelle(["Beruf", "Männer"], [[b, n] for b, n in sorted(berufe.items(), key=lambda x: (-x[1], x[0]))]),
+         "Fehlt der Beruf, zählt die Angabe aus einem anderen Eintrag derselben Jahre, etwa vom Begräbnis der Ehefrau.\n",
+         "Jeder Mann steht mit einem Beruf in der Tabelle. Wer Handel trieb und daneben ein Handwerk oder Gasthaus hatte, zählt bei den Händlern. "
+         "Wer zuerst „laboureur“ (Bauer mit eigenem Gespann) und später „travailleur“ (Arbeiter) heißt, zählt als Bauer; "
+         "wer „brassier“ und „travailleur“ heißt, als Tagelöhner.\n",
+         f"## Alle Berufe ({len(alle)} Männer)\n",
+         tabelle(["Gruppe", "Männer", "Anteil", "Berufe"], zeilen),
          "## Wer gezählt wurde\n"]
     for g in BERUFSGRUPPEN:
         t.append(f"### {g}\n")

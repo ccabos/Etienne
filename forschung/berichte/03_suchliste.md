@@ -29,13 +29,29 @@ Erledigt: Saint-Sernin de Montevols 1731 bis 1736 ([Bericht 06](06_saint-sernin-
 
 Was 1907 und 1908 über Etienne und den im Bildnis gehängten Bruder gedruckt wurde, stammt aus dem Briefwechsel zwischen Thomas Thuet in Caussade und den Palmié in Berlin (1750–1811). Für den Tod des Bruders 1769 nennt das Buch von 1908 keine Quelle (S. 258); wahrscheinlich ist es derselbe Briefwechsel. 1908 gehörte er Mme Valmary, geb. Thuet. Im Original könnte stehen, wie der ältere Bruder hieß, was er getan hat und wie Etienne nach Stettin kam.
 
-Fragen kann man bei diesen Stellen:
+Mme Valmary gehörte 1908 auch die Tour d'Arles in Caussade (S. 66), die heute [der Stadt gehört](https://www.tourisme-quercy-caussadais.fr/fr/fiche/patrimoine-culturel/la-tour-d-arles-caussade_TFO5821060/). Wo die Briefe heute liegen, ist unbekannt.
 
-- Les Amis du Vieux Caussade et de son Pays (dort hielt Jean Badia seinen Vortrag)
-- Société archéologique et historique de Tarn-et-Garonne, Montauban
-- Archives départementales de Tarn-et-Garonne, Privatarchive
+Die Spuren, das Aussichtsreichste zuerst (Stand 31. Dezember 2026; die Webseiten sind nur aus Suchauszügen bekannt):
 
-Einen Anfragebrief auf Französisch kann ich vorbereiten.
+| Spur | Was dafür spricht |
+|---|---|
+| **Les Amis du Vieux Caussade et de son Pays**, [11 Impasse du Treilhou, 82300 Caussade](http://www.caussade-patrimoine.com/association.php), [avcp@caussade-patrimoine.com](http://www.patrimoine-environnement.fr/membre-les-amis-du-vieux-caussade-et-de-son-pays/) (Stand 2019) | Thomas Thuet ist eine Hauptfigur in Jean Badias Vortrag von 2015 (Nr. 5 oben). Ein Vortrag von Jean Badia und Catherine Lenglet am 27. September 2016 beruhte laut Ankündigung auf „archives locales et privées“ der Kaufleute. Vermutlich haben beide Familienpapiere gesehen. |
+| **Jean Badia, „Les aventuriers caussadais du XVIIIe siècle outre-mer“**, [Bulletin de la Société archéologique de Tarn-et-Garonne, Bd. 111, 1986](https://www.geneanet.org/bibliotheque-genealogie/doc/3111029/bulletin-de-la-societe-archeologique-de-tarn-et-garonne-1986-t111) | Das Register des Bandes nennt den Namen Thuet 13-mal. Die Fußnoten könnten den Fundort der Briefe angeben. |
+| **Archives départementales de Tarn-et-Garonne, Montauban**, Privatarchive (Serie J) und Bestand der Société archéologique ([Verzeichnis 20 J](https://recherche.archives82.fr/file/misc/FRAD082_20J.pdf)) | Suchwörter: Thuet, Valmary, Palmié, Boscus, Galabert. Auch Abschriften und Notizen der Verfasser von 1908 könnten erhalten sein. |
+| **Nachkommen Valmary** | Eine [Todesanzeige von 1941](https://en.geneanet.org/fonds/individus/?go=1&nom=VALMARY&place__0__=Lafran%C3%A7aise&size=50) nennt die Witwe von Elie Valmary, geb. Rosa Thuet. Ob sie die Besitzerin von 1908 war, ist offen. |
+| **Archives nationales, Fonds Boudet, 483 AP 4** | Catherine Lenglet hat ihn 2019 benutzt und nennt die Boudet und die Thuet verschwägert. Ob dort Papiere der Thuet liegen, ist nicht belegt. |
+
+Entwurf für eine Anfrage beim Verein in Caussade, noch nicht verschickt:
+
+> Madame, Monsieur,
+>
+> Je fais des recherches sur mon ancêtre Etienne Cabos, né à Caussade en 1737 et mort en 1808. MM. Galabert et Boscus (1908, p. 263) le citent d'après la correspondance de Thomas Thuet avec la famille Palmié de Berlin, alors conservée chez Mme Valmary, née Thuet.
+>
+> Savez-vous où se trouvent aujourd'hui ces lettres et le livre de raison de Thomas Thuet ? M. Badia ou Mme Lenglet les ont-ils consultés ? Je cherche surtout les passages sur Etienne Cabos et sur son frère aîné, exécuté en effigie à Caussade.
+>
+> Pourriez-vous transmettre ma demande à M. Badia et à Mme Lenglet ?
+>
+> Avec mes remerciements et mes salutations distinguées
 
 ## B. Kirchenbücher und Standesregister
 

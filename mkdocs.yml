@@ -33,6 +33,7 @@ nav:
   - Zeitleiste: zeitleiste.md
   - Stammbaum: stammbaum.md
   - Caussade im 18. Jahrhundert: caussade.md
+  - Berufe in Caussade: berufe.md
   - Das Netzwerk: netzwerk.md
   - Historische Dokumente:
     - Übersicht: dokumente/index.md
@@ -102,6 +103,7 @@ plugins:
             Zeitleiste: Timeline
             Stammbaum: Family Tree
             Caussade im 18. Jahrhundert: Caussade in the 18th Century
+            Berufe in Caussade: Occupations in Caussade
             Das Netzwerk: The Network
             Historische Dokumente: Historical Documents
             Übersicht: Overview

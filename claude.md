@@ -78,7 +78,7 @@ mkdocs build                  # Build static site to /site
 
 Separate from the book: transcribed parish registers, a person database and reports. Not published by MkDocs and not part of the PDF.
 
-- Research results enter the book through two chapters: `docs/caussade.*.md` and `docs/netzwerk.*.md` (chart: `generate_network.py`, German and English)
+- Research results enter the book through two chapters: `docs/caussade.*.md` and `docs/netzwerk.*.md` (chart: `generate_network.py`, German and English); the full list of occupations is on `docs/berufe.*.md`
 - When a register contradicts a book page, record it in `forschung/berichte/01_abweichungen-vom-buch.md` and correct the page (German and English) only after the user agrees
 - File names with outdated years (`taufe-pierre-1740`, `1760-02-03-Jean cabos…jpg`, `1796-11-04-Tod Jean.jpg`) are kept on purpose so that links stay valid; the pages state the correct dates
 - One folder per register section: images + `eintraege.yaml` (source of truth) + generated `lesefassung.md`

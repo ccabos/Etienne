@@ -33,6 +33,7 @@ NAV = [
     ("Zeitleiste", "zeitleiste.de.md"),
     ("Stammbaum", "stammbaum.de.md"),
     ("Caussade im 18. Jahrhundert", "caussade.de.md"),
+    ("Berufe in Caussade", "berufe.de.md"),
     ("Das Netzwerk", "netzwerk.de.md"),
     ("Historische Dokumente", "dokumente/index.de.md"),
     ("Historische Karten", "dokumente/karte-1777.de.md"),
@@ -581,7 +582,7 @@ class BookPDF(FPDF):
 def load_sections():
     """Load all section content."""
     main_sections = {"index.de.md", "zeitleiste.de.md", "stammbaum.de.md",
-                     "caussade.de.md", "netzwerk.de.md", "quellen.de.md"}
+                     "caussade.de.md", "berufe.de.md", "netzwerk.de.md", "quellen.de.md"}
     sections = []
     for nav_title, filename in NAV:
         filepath = os.path.join(DOCS_DIR, filename)

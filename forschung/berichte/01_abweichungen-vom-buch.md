@@ -167,7 +167,7 @@ Die Statistiken auf der Startseite und im Kapitel „Caussade im 18. Jahrhundert
 
 ## Die vollständige Berufstabelle
 
-Seit dem 31. Dezember 2026 steht im Kapitel „Caussade im 18. Jahrhundert“ eine einzige Tabelle mit allen Gruppen und Berufen, deutsch und englisch. Sie entspricht der [Berufsstatistik](../personen/berufe.md), die `personendb.py` erzeugt. Beim Vervollständigen haben sich fünf Zahlen geändert, auch auf der Startseite:
+Seit dem 31. Dezember 2026 gibt es im Buch die Seite „Berufe in Caussade“ mit einer Tabelle aller Gruppen und Berufe, deutsch und englisch. Das Kapitel „Caussade im 18. Jahrhundert“ zeigt nur die Summen. Die Zahlen entsprechen der [Berufsstatistik](../personen/berufe.md), die `personendb.py` erzeugt. Beim Vervollständigen haben sich fünf Zahlen geändert, auch auf der Startseite:
 
 | Gruppe | vorher | jetzt | Grund |
 |---|---|---|---|

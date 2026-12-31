@@ -34,24 +34,18 @@ Als Etienne klein war, lag Caussade noch hinter Mauern. Abends läutete die Gloc
 
 Das Kirchenbuch nennt von Januar 1737 bis Dezember 1742 in Caussade 407 Väter und Bräutigame. Knapp die Hälfte lebte von einem Handwerk oder Gewerbe, knapp ein Drittel waren Bauern, Tagelöhner oder Arbeiter:
 
-| Gruppe | Männer | Berufe |
+| Gruppe | Männer | Anteil |
 |--------|--------|--------|
-| **Adel** | **2** (unter 1 %) | François de Belcastel, Herr von Escayrac, und der Baron François-Louis de Parrau |
-| **Kaufleute, Bürger und gebildete Berufe** (Anrede "Sieur" oder "Maître") | **50** (12 %) | 25 Kaufleute, darunter Laurens Cabos, 10 Bürger ("bourgeois"), 2 Ärzte, 2 Wundärzte, 2 Schulmeister, der königliche Prokurator, ein Advokat, ein Notar, ein Gerichtsschreiber, ein Apotheker, ein Gastwirt, ein Kerzenmacher, ein Perückenmacher, einer ohne Angabe |
-| **Händler ohne diese Anrede** | **9** (2 %) | 3 Kaufleute, 2 Händler, ein Glashändler, dazu 2 Gastwirte und ein Gerber, die auch Handel trieben |
-| **Handwerk und Gewerbe** | **197** (48 %) | *davon:* |
-| – Stoffe und Kleidung | 63 (15 %) | 30 Weber, 11 Schneider, 10 Wollkämmer, 5 Hutmacher, 5 Sergeweber, ein Färber, ein Tapezierer |
-| – Holz und Bau | 46 (11 %) | 12 Zimmerleute, 12 Maurer, 7 Tischler, 6 Küfer, 4 Wagner, 3 Steinmetze, 2 Holzschuhmacher |
-| – Schuhe und Leder | 34 (8 %) | 30 Schuhmacher, 3 Gerber, ein Sattler |
-| – Lebensmittel und Gasthäuser | 31 (8 %) | 12 Müller, 12 Bäcker, 4 Gastwirte, ein Speisewirt, ein Fleischer, ein Ölpresser |
-| – Metall | 17 (4 %) | 7 Schmiede, 4 Hufschmiede, 4 Schlosser, ein Kesselschmied, ein Nadler |
-| – Übrige | 6 (1 %) | 2 Seiler, ein Fuhrmann, ein Gärtner, ein Perückenmacher, ein Siebmacher |
-| **Bauern und Pächter** | **51** (13 %) | 50 Bauern mit eigenem Gespann, ein Pächter |
-| **Tagelöhner und Arbeiter** | **77** (19 %) | 60 Tagelöhner, 17 Arbeiter |
-| **ohne Angabe** | **21** (5 %) | |
-| **zusammen** | **407** | |
+| Adel | 2 | unter 1 % |
+| Kaufleute, Bürger und gebildete Berufe (Anrede "Sieur" oder "Maître"), darunter Laurens Cabos | 50 | 12 % |
+| Händler ohne diese Anrede | 9 | 2 % |
+| Handwerk und Gewerbe | 197 | 48 % |
+| Bauern und Pächter | 51 | 13 % |
+| Tagelöhner und Arbeiter | 77 | 19 % |
+| ohne Angabe | 21 | 5 % |
+| **zusammen** | **407** | **100 %** |
 
-Jeder Mann steht nur einmal in der Tabelle, auch wenn er zwei Berufe hatte. Die Anteile sind gerundet. Bei Frauen nennt das Kirchenbuch fast nie einen Beruf, außer bei Hebammen und Pächterinnen.
+Die häufigsten Handwerker waren Weber und Schuhmacher, je 30 Männer. Bei Frauen nennt das Kirchenbuch fast nie einen Beruf, außer bei Hebammen und Pächterinnen. Welche Berufe zu jeder Gruppe gehören, zeigt die Seite [Berufe in Caussade](berufe.md).
 
 ### Was ein Junge hier lernen konnte
 

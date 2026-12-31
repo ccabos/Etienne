@@ -2,7 +2,7 @@
 
 ![Hochzeitseintrag Stettin 1772](../images/hochzeit-stettin-1772.jpg){ loading=lazy }
 
-*"Stephan Cabos Soldat von H Major v Arnim C. mit Frau Justine Maria Siercken aus Templin"*
+*"Stephan Cabos Soldat von H Major v Arnim C. mit Jungfer Justine Maria Siercken aus Templin"*
 
 *Er wanderte aus Frankreich aus und heiratete am 16. Juli 1772 in Stettin Maria Justine Siercken. Sie wurde am 28.1.1754 in Templin bei Berlin als Tochter eines Stadtmusikers geboren.*
 

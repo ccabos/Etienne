@@ -178,3 +178,7 @@ Seit dem 31. Dezember 2026 gibt es im Buch die Seite „Berufe in Caussade“ mi
 | ohne Angabe | 24 (6 %) | 21 (5 %) | die drei Männer oben |
 
 Außerdem stehen der Speisewirt, der Sattler, der Nadler und der Tapezierer jetzt bei den Zweigen, zu denen ihre Arbeit gehört, und nicht mehr unter „Übrige“.
+
+## Die Braut von 1772
+
+Unter dem Bild der Stettiner Heirat stand „mit Frau Justine Maria Siercken“. Im Register steht „Jgfr“, also Jungfer. Eine Zeile darüber heißt eine Witwe dagegen „Frau“. Seit dem 31. Dezember 2026 steht im Buch „Jungfer“, deutsch und englisch.

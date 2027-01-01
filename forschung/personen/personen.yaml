@@ -15,7 +15,8 @@ personen:
       - {id: R1771-4.5, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: MS1732-21.6, sicherheit: möglich, grund: "„Sr Cabos“, 1734 Besitzer eines Pachthofs; Titel und Zeit passen, 1760 verschenkt Laurens Weizenfelder; der Vorname fehlt, auch sein Vater oder ein Bruder kommt in Frage"}
       - {id: C1742-125.2, sicherheit: sicher, grund: "Name, Beruf und Ehefrau"}
-    notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771), ein sozialer Aufstieg."
+      - {id: R1804-2.3, sicherheit: sicher, grund: "Name, Ort, Ehefrau und Stand „bourgeois“"}
+    notiz: "Wird vom „marchand“ (1729–1747) zum „bourgeois“ (1771 und 1804 so genannt), ein sozialer Aufstieg."
   marie-rey:
     name: Marie Rey
     kreis: Kernfamilie Cabos
@@ -26,6 +27,7 @@ personen:
       - {id: C1747-7.3, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: R1771-4.6, sicherheit: sicher, grund: "Name und Ehemann"}
       - {id: C1742-125.3, sicherheit: sicher, grund: "Name und Ehemann"}
+      - {id: R1804-2.4, sicherheit: sicher, grund: "Name, Ort und Ehemann"}
   etienne-cabos:
     name: Etienne Cabos
     kreis: Kernfamilie Cabos
@@ -53,7 +55,7 @@ personen:
   jean-cabos:
     name: Jean Cabos
     kreis: Kernfamilie Cabos
-    leben: "† zwischen Februar 1760 und 19. Dezember 1797; das Buch nennt den 4. November 1796 ohne sichtbaren Beleg"
+    leben: "* vermutlich zwischen 1731 und 1736, † zwischen Februar 1760 und 19. Dezember 1797"
     erwaehnungen:
       - {id: S1760-1.1, sicherheit: sicher}
       - {id: S1760-2.1, sicherheit: sicher}
@@ -75,13 +77,16 @@ personen:
     erwaehnungen:
       - {id: S1908-9.1, sicherheit: sicher}
     notiz: "Bruder Etiennes. In Frage kommen der „effigierte“ ältere Bruder, Pierre oder ein weiterer Bruder."
-  cabos-de-larrieu:
-    name: "[Vorname unbekannt] Cabos, verh. Larrieu"
+  marthe-cabos:
+    name: "Marthe Cabos, verh. Larrieu"
     kreis: Kernfamilie Cabos
-    leben: "1771 in Réalville"
+    leben: "* um 1730 Caussade, † 29. Mai 1804 Réalville"
     erwaehnungen:
-      - {id: R1771-4.12, sicherheit: sicher}
-    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit einem Larrieu, vielleicht dem Notar Pierre, sollte in den Büchern von Réalville oder Caussade stehen. 1730 unterschreibt in Réalville umgekehrt eine Marianne Larrieu als „Larieu de cabos“. Dass es dieselbe Frau ist, die 41 Jahre später die Namen vertauscht, ist unwahrscheinlich, aber nicht ausgeschlossen. **Hinweis aus einem Ancestry-Stammbaum (Januar 2027, Quelle noch offen):** eine Marthe Cabos, gestorben 1804, Frau eines Pierre Larrieu, mit Kindern von 1766 und 1767. Siehe Bericht 15."
+      - {id: R1804-2.1, sicherheit: sicher}
+      - {id: R1767-2.3, sicherheit: sicher, grund: "Name, Ehemann und Ort"}
+      - {id: R1767-8.3, sicherheit: sicher, grund: "Name, Ehemann und Ort"}
+      - {id: R1771-4.12, sicherheit: sicher, grund: "„Cabos de larrieu“ neben dem Notar Larrieu: Name, Ehemann und Ort; der Vorname fehlt"}
+    notiz: "**Schwester Etiennes**, nach ihrem Alter wohl das älteste Kind. Frau des Notars Pierre Larrieu in Réalville. Bekannt sind Marie (1766–1767), Pierre-Laurens (* 24. August 1767) und der Schwiegersohn Joseph Duchemin Larrieu in Montauban. Nicht zu verwechseln mit der Marthe Cabos, die 1843 in Montalzat lebt (MZ1843)."
   jeanne-fournier:
     name: Jeanne Fournier
     kreis: Fournier
@@ -197,9 +202,13 @@ personen:
   pierre-larrieu:
     name: Pierre Larrieu, Notar
     kreis: Larrieu
-    leben: "lebte 1771 in Réalville"
+    leben: "Notar in Réalville, belegt 1758–1804"
     erwaehnungen:
       - {id: R1771-4.10, sicherheit: sicher}
+      - {id: R1767-2.2, sicherheit: sicher, grund: "Name, Amt und Ort"}
+      - {id: R1767-8.2, sicherheit: sicher, grund: "Name, Amt und Ehefrau"}
+      - {id: R1804-2.2, sicherheit: sicher, grund: "Name, Amt und Ehefrau"}
+    notiz: "**Etiennes Schwager**, Mann der Marthe Cabos. Schrieb 1771 Annes Ehevertrag. In der Liste der Eheverträge steht er 69-mal als Notar, zuerst im Juni 1758, zuletzt im Dezember 1781. Sein Vater war wohl der Pierre Larrieu in Mirabel, der 1767 schon tot war."
   geraud-linon:
     name: Géraud Linon, Schneider
     kreis: Linon
@@ -430,9 +439,16 @@ personen:
   jean-serrieres:
     name: Jean Serrières, Glöckner
     kreis: Ortspersonal
-    leben: "in Réalville 1771"
+    leben: "in Réalville 1767–1771"
     erwaehnungen:
       - {id: R1771-1.2, sicherheit: sicher}
+      - {id: R1767-1.1, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-4.6, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-5.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-6.5, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-7.4, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-8.5, sicherheit: sicher, grund: "Name und Beruf"}
+      - {id: R1767-9.4, sicherheit: sicher, grund: "Name und Beruf"}
       - {id: R1771-2.4, sicherheit: sicher, grund: "Beruf genannt"}
       - {id: R1771-3.4, sicherheit: sicher, grund: "Beruf genannt"}
       - {id: R1771-5.5, sicherheit: sicher, grund: "Beruf genannt"}
@@ -570,12 +586,13 @@ personen:
   pierre-rousseau:
     name: "Pierre Rousseau, Anwalt"
     kreis: Oberschicht von Réalville
-    leben: "lebte 1729–1730 in Réalville"
+    leben: "lebte 1729–1730 in Réalville, vielleicht noch 1767"
     erwaehnungen:
       - {id: R1729b-10.2, sicherheit: sicher}
       - {id: R1730-55.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: R1730-16.4, sicherheit: sicher, grund: "Name und Stand"}
-    notiz: "Pate zusammen mit Marianne Larrieu."
+      - {id: R1767-2.4, sicherheit: möglich, grund: "Name und Beruf, und die Patin neben ihm trägt den Familiennamen seiner Frau; nach 37 Jahren kann es auch ein Sohn sein"}
+    notiz: "Pate 1730 zusammen mit Marianne Larrieu. 1767 ist ein Advokat Pierre Rousseau Pate des Sohnes von Marthe Cabos."
   francoise-de-cure:
     name: "Françoise de Cure"
     kreis: Oberschicht von Réalville
@@ -586,10 +603,12 @@ personen:
   marguerite-de-cure:
     name: "Marguerite de Cure"
     kreis: Oberschicht von Réalville
-    leben: "lebte 1730 in Réalville"
+    leben: "lebte 1730 in Réalville, 1767 wohl als Witwe Larrieu in Mirabel"
     erwaehnungen:
       - {id: R1730-6.5, sicherheit: sicher}
       - {id: R1730-55.6, sicherheit: sicher, grund: "Name und Stand"}
+      - {id: R1767-2.5, sicherheit: wahrscheinlich, grund: "Name und Stand, beide Male neben dem Advokaten Pierre Rousseau; 37 Jahre Abstand"}
+    notiz: "1767 Witwe eines Pierre Larrieu und Patin beim Sohn des Notars Pierre Larrieu und der Marthe Cabos, also wohl die Mutter des Notars."
   honore-alard:
     name: "Honoré Alard, Richter"
     kreis: Oberschicht von Réalville
@@ -600,23 +619,40 @@ personen:
       - {id: R1731-0.3, sicherheit: sicher, grund: "Name und Amt"}
     notiz: "Königlicher Rat und Richter. Zeichnet jede Registerseite ab, auch die mit der Trauung Cabos-Rey."
   gisbert:
-    name: "Gisbert, Prior von Réalville"
+    name: "Gisbert, Prior von Réalville (der Ältere)"
     kreis: Geistliche
-    leben: "1729–1734 Prior, 1771 vielleicht noch im Amt"
+    leben: "1729–1734 Prior, 1767 wohl als „ancien prieur“ noch am Leben"
     erwaehnungen:
       - {id: R1729-1.7, sicherheit: sicher}
       - {id: R1729b-0.1, sicherheit: sicher, grund: "Name und Amt"}
       - {id: R1730-0.1, sicherheit: sicher, grund: "Name und Amt"}
       - {id: R1730-29.7, sicherheit: sicher, grund: "Name und Amt"}
       - {id: R1731-0.1, sicherheit: sicher, grund: "Name und Amt"}
-      - {id: R1771-4.8, sicherheit: möglich, grund: "gleicher Name, gleiches Amt; dazwischen liegen 42 Jahre, es kann auch ein Neffe sein"}
+      - {id: R1767-2.8, sicherheit: wahrscheinlich, grund: "„anc prieur“, mit zittriger Hand, während auf derselben Seite ein anderer Gisbert als Prior zeichnet"}
       - {id: MS1732-1.3, sicherheit: sicher, grund: "Name und Amt"}
       - {id: MS1732-26.6, sicherheit: sicher, grund: "Name und Amt"}
       - {id: MS1731-8.2, sicherheit: sicher, grund: "Name und Amt"}
       - {id: MS1731-9.2, sicherheit: sicher, grund: "Name und Amt"}
       - {id: MS1731-10.6, sicherheit: sicher, grund: "Name und Amt"}
       - {id: MS1731-16.2, sicherheit: sicher, grund: "Name und Amt"}
-    notiz: "Traute Laurens Cabos und Marie Rey und 1730 Marie de Cabos und Pierre Anglas."
+    notiz: "Traute 1729 Laurens Cabos und Marie Rey und 1730 Marie de Cabos und Pierre Anglas. Taufte 1767 wohl den Enkel Pierre-Laurens Larrieu."
+  antoine-gisbert:
+    name: "Antoine Gisbert, Prior von Réalville (der Jüngere)"
+    kreis: Geistliche
+    leben: "1767–1771 Prior"
+    erwaehnungen:
+      - {id: R1771-4.8, sicherheit: sicher}
+      - {id: R1767-0.1, sicherheit: sicher, grund: "Name, Amt und Unterschrift; vier Jahre Abstand"}
+    notiz: "Nicht der Prior von 1729: 1767 unterschreibt neben ihm ein „gisbert anc prieur“. Vielleicht dessen Neffe."
+  dominique-espanel:
+    name: "Dominique Espanel, Pfarrer von Sainte-Catherine"
+    kreis: Geistliche
+    leben: "1767–1771 in Réalville"
+    erwaehnungen:
+      - {id: R1771-4.11, sicherheit: sicher}
+      - {id: R1767-4.7, sicherheit: sicher, grund: "Name und Amt"}
+      - {id: R1767-8.4, sicherheit: sicher, grund: "Name und Amt"}
+    notiz: "Zeuge beim Begräbnis der kleinen Marie Larrieu 1767 und vier Jahre später bei der Hochzeit ihrer Tante Anne Cabos."
   decurton:
     name: "Decurton, Vikar"
     kreis: Geistliche
@@ -8915,6 +8951,9 @@ personen:
       - {id: C1739-3.2, sicherheit: sicher, grund: "dasselbe Kind, einen Tag später"}
 
 vermutet:
+  - {von: R1804-2.1, art: "Schwester", zu: C1737-6.1, grund: "dieselben Eltern, mit Namen genannt"}
+  - {von: R1767-2.5, art: "wohl Mutter", zu: R1767-2.2, grund: "Witwe eines Pierre Larrieu und Patin bei seinem Sohn"}
+  - {von: R1767-2.7, art: "vielleicht Bruder", zu: R1767-2.2, grund: "gleicher Familienname, unterschreibt bei der Taufe des Sohnes"}
   - {von: C1737a-21.3, art: "wohl Schwester", zu: C1737-6.2, grund: "Jean Teulières ist 1760 leiblicher Vetter des Jean Cabos (S1760-1)"}
   - {von: C1737a-21.2, art: "vielleicht Vater", zu: S1760-1.11, grund: "gleicher Name; der Advokat war mit einer Cabos verheiratet"}
   - {von: C1737b-29.3, art: "wohl Tante", zu: S1760-1.2, grund: "Antoine Thuet, Mann dieser Jeanne Fournier, ist 1760 Onkel der Braut gleichen Namens"}
@@ -8955,6 +8994,10 @@ vermutet:
   - {von: EV1750-13.2, art: "vielleicht dieselbe wie", zu: C1747-7.6, grund: "gleicher Name, fünf Jahre Abstand; der Name ist häufig"}
   - {von: EV1750-7.1, art: "vielleicht derselbe wie", zu: MS1755-7.10, grund: "gleicher Name und Beruf, fünf Jahre Abstand"}
 nicht_identisch:
+  - {a: MZ1843-2.6, b: R1804-2.1, grund: "Die eine lebt 1843 in Montalzat und hat eine 21-jährige Tochter; Etiennes Schwester starb 1804 mit 74 Jahren."}
+  - {a: MZ1843-3.6, b: R1804-2.1, grund: "Wie MZ1843-2."}
+  - {a: R1767-0.1, b: R1767-2.8, grund: "Zwei Hände auf derselben Seite: der amtierende und der frühere Prior."}
+  - {a: R1771-4.8, b: R1729-1.7, grund: "Der Prior von 1729 heißt 1767 schon „ancien prieur“, Antoine Gisbert ist sein Nachfolger."}
   - {a: EV1750-25.1, b: C1737-6.1, grund: "Unser Etienne war seit 1772 mit Justine Siercken verheiratet und lebte 1780 in Rotterdam."}
   - {a: EV1750-21.1, b: C1747-7.1, grund: "Etiennes Bruder Pierre war im Mai 1763 fünfzehn Jahre alt; der andere ist Tagelöhner."}
   - {a: EV1750-19.1, b: S1760-1.1, grund: "Der eine ist Weber und heiratet 1757 Anne Miramont, Etiennes Bruder ist Kaufmann."}

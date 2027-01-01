@@ -1,0 +1,98 @@
+seite:
+  id: R1804
+  titel: "Réalville, ziviles Sterberegister, Mai 1804 (Floréal–Prairial an XII)"
+  ort: Réalville
+  quellenart: Zivilstandsregister (kein Kirchenbuch)
+  jahr: 1804
+  sprache: Französisch
+  schreiber: "Kanzlei der Gemeinde, unterzeichnet Antoine-François Valada, Bürgermeister"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen", original: "IMG_0573.jpeg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Réalville, über Ancestry"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, Eintrag 2 zweimal"
+  bemerkungen:
+    - "Umrechnung: 24 floréal an XII = 14. Mai 1804; 9 und 10 prairial an XII = 29. und 30. Mai 1804."
+    - "Der Eintrag zu Marthe Cabos geht auf der nächsten Seite weiter. Dort stehen die Zeugen und die Unterschriften."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1804-05-14
+    titel: "Beamter der Seite"
+    personen:
+      - {nr: 1, name: "antoine francois valada maire", vn: "Antoine François", nn: Valada, rolle: beamter, g: m, beruf: "maire, membre du collège électoral (Bürgermeister)", ort: Réalville, unterschrift: ja}
+  - nr: 1
+    art: tod
+    datum: 1804-05-14
+    bild: [1]
+    rand: "N.o 47. francoise momeja ferat a Rival S.t m.n"
+    titel: "Françoise Momeja, genannt Ferat"
+    original: |-
+      Mairie de Realville
+      arrondissement Communal de montauban
+      Du vingt quatre {prairial} floreal an Douze de la Republique francaise a deux heures du soir dans
+      L'hôtel de la mairie de Realville
+      acte de deces de francoise momeja ferat decedee le present jour vingt quatre floreal
+      a dix heures du matin au lieu de Rival quartier saint martin Commune de Realville
+      susdit arrondissement. departement du lot agée de quarante ans fille a feus
+      francois momeja ferat. & a marie gal mariés née a la Commune de mirabel, mariée
+      avec francois soulié journalier habitant dudit lieu de Rival. sur la declaration a moy
+      faite par ledit francois soulié assisté de jean verdié journalier habitant dudit
+      lieu de Rival non parent de la defunte, premier temoin honnoré Rousseau
+      secretaire de ladite commune de Realville agé de soixante cinq ans second temoin
+      jean Rousseau Ecrivain agé de vingt cinq ans habitans de ladite Commune de Realville
+      section la ville non parens de ladite momeja fait & ont lesdits honnoré & jean Rousseau
+      temoins signé les declarans Requis de signer ont dit ne savoir
+      Constaté suivant la loi & fait lecture aux declarans & temoins Par moy antoine
+      francois valada maire dudit Realville membre du College Electoral faisant les
+      fonctions d'officier Public de l'etat Civil,   h: Rousseau   j.n Rousseau
+      valada maire
+    uebersetzung: |-
+      Bürgermeisteramt Réalville, Arrondissement Montauban. Am 24. Floréal des Jahres XII der Französischen Republik [14. Mai 1804], um zwei Uhr nachmittags, im Rathaus von Réalville. Sterbeurkunde der Françoise Momeja, genannt Ferat, verstorben am heutigen 24. Floréal um zehn Uhr morgens in Rival, Viertel Saint-Martin, Gemeinde Réalville, im genannten Arrondissement, Département Lot, vierzig Jahre alt, Tochter der verstorbenen Eheleute François Momeja, genannt Ferat, und Marie Gal, geboren in der Gemeinde Mirabel, verheiratet mit dem Tagelöhner François Soulié, wohnhaft im genannten Rival. Auf die Anzeige, die mir der genannte François Soulié gemacht hat, begleitet von Jean Verdié, Tagelöhner aus demselben Rival, nicht verwandt mit der Verstorbenen. Erster Zeuge: Honoré Rousseau, Sekretär der Gemeinde Réalville, fünfundsechzig Jahre alt; zweiter Zeuge: Jean Rousseau, Schreiber, fünfundzwanzig Jahre alt, beide aus der Gemeinde Réalville, Sektion Stadt, nicht verwandt mit der Momeja. Die Zeugen Honoré und Jean Rousseau haben unterschrieben, die Anzeigenden erklärten auf Aufforderung, es nicht zu können. Festgestellt nach dem Gesetz und den Anzeigenden und Zeugen vorgelesen von mir, Antoine-François Valada, Bürgermeister von Réalville, Mitglied des Wahlkollegiums, als Standesbeamter. H. Rousseau – Jean Rousseau – Valada, Bürgermeister.
+    personen:
+      - {nr: 1, name: "francoise momeja ferat", vn: Françoise, nn: Momeja, rolle: verstorben, g: w, alter: 40, ort: "Rival (Réalville)", bemerkung: "geboren in Mirabel; „ferat“ ist wohl ein Beiname"}
+      - {nr: 2, name: "francois momeja ferat", vn: François, nn: Momeja, rolle: vater, g: m, lebt: nein}
+      - {nr: 3, name: "marie gal", vn: Marie, nn: Gal, rolle: mutter, g: w, lebt: nein}
+      - {nr: 4, name: "francois soulié", vn: François, nn: Soulié, rolle: ehemann, g: m, beruf: "journalier (Tagelöhner)", ort: "Rival (Réalville)", unterschrift: nein, lebt: ja}
+      - {nr: 5, name: "jean verdié", vn: Jean, nn: Verdié, rolle: anzeigender, g: m, beruf: "journalier (Tagelöhner)", ort: "Rival (Réalville)", unterschrift: nein}
+      - {nr: 6, name: "honnoré Rousseau", vn: Honoré, nn: Rousseau, rolle: zeuge, g: m, alter: 65, beruf: "secrétaire de la commune (Gemeindesekretär)", ort: Réalville, unterschrift: ja}
+      - {nr: 7, name: "jean Rousseau", vn: Jean, nn: Rousseau, rolle: zeuge, g: m, alter: 25, beruf: "écrivain (Schreiber)", ort: Réalville, unterschrift: ja}
+  - nr: 2
+    art: tod
+    datum: 1804-05-30
+    ereignis: 1804-05-29
+    bild: [1]
+    rand: "N.o 48. madame marthe Cabos. a Realville"
+    titel: "Marthe Cabos, Tochter von Laurens Cabos und Marie Rey"
+    unvollstaendig: true
+    original: |-
+      Mairie de Realville
+      arrondissement Communal de montauban
+      Du dix Prairial an Douze de la Republique francaise a dix heures du
+      matin dans L'hotel, de la mairie de Realville
+      acte de deces de Dame marthe Cabos Epouze du sieur Pierre Larrieu notaire
+      Public de Realville, decedée a la Commune de Realville, section la ville, susdit
+      arrondissement. departement du lot, le neuf. Prairial Courant a quatre
+      heures du soir, agée de soixante quatorze ans, née a la Commune de
+      Caussade, susdit arrondissement, fille a feu Laurans Cabos Bourgeois
+      & a demoizelle marie Rey. mariés, mariée avec le sieur Pierre Larrieu
+      Notaire Public, habitant dudit Realville, sur la declaration a moy
+      faite Par le sieur Joseph Duchemin, Larrieu, ancien directeur de service
+      militaire, habitant de montauban gendre de ladite fue marthe Cabos
+      [Fortsetzung auf der folgenden Seite, nicht vorhanden]
+    uebersetzung: |-
+      Bürgermeisteramt Réalville, Arrondissement Montauban. Am 10. Prairial des Jahres XII der Französischen Republik [30. Mai 1804], um zehn Uhr morgens, im Rathaus von Réalville. Sterbeurkunde der Dame Marthe Cabos, Ehefrau des Sieur Pierre Larrieu, öffentlicher Notar in Réalville, verstorben in der Gemeinde Réalville, Sektion Stadt, im genannten Arrondissement, Département Lot, am 9. des laufenden Prairial [29. Mai] um vier Uhr nachmittags, vierundsiebzig Jahre alt, geboren in der Gemeinde Caussade im genannten Arrondissement, Tochter des verstorbenen Laurens Cabos, Bürger, und der Demoiselle Marie Rey, Eheleute, verheiratet mit dem Sieur Pierre Larrieu, öffentlicher Notar, wohnhaft im genannten Réalville. Auf die Anzeige, die mir der Sieur Joseph Duchemin Larrieu gemacht hat, ehemaliger Direktor im Militärdienst, wohnhaft in Montauban, Schwiegersohn der genannten verstorbenen Marthe Cabos [Fortsetzung fehlt].
+    anmerkungen:
+      - "**Der Beleg, dass Marthe Etiennes Schwester war:** Beide Eltern sind mit Namen genannt, dazu der Stand des Vaters („Bourgeois“, wie 1771 in R1771-4) und der Geburtsort Caussade."
+      - "Mit 74 Jahren wäre Marthe zwischen Ende Mai 1729 und Ende Mai 1730 geboren. Die Eltern heirateten am 14. Juli 1729. Stimmt das Alter, war sie das **erste Kind** und kam im Frühjahr 1730 zur Welt. Altersangaben in Sterbeeinträgen sind aber oft gerundet."
+      - "Der Schwiegersohn Joseph Duchemin Larrieu zeigt den Tod an. Marthe hatte also mindestens noch eine Tochter. Den Namen Larrieu führt er wohl nach seiner Frau."
+      - "Pierre Larrieu war schon 1758 Notar in Réalville (EV1750, Tabelle). Marthe heißt „Epouze“, nicht Witwe, er lebte 1804 also wohl noch."
+    personen:
+      - {nr: 1, name: "Dame marthe Cabos", vn: Marthe, nn: Cabos, nn_alt: [Larrieu], rolle: verstorben, g: w, alter: 74, stand: Dame, ort: Réalville, bemerkung: "geboren in Caussade"}
+      - {nr: 2, name: "sieur Pierre Larrieu", vn: Pierre, nn: Larrieu, rolle: ehemann, g: m, beruf: "notaire public (Notar)", stand: Sieur, ort: Réalville, lebt: ja}
+      - {nr: 3, name: "feu Laurans Cabos", vn: Laurens, nn: Cabos, rolle: vater, g: m, beruf: "bourgeois (Bürger)", ort: Caussade, lebt: nein}
+      - {nr: 4, name: "demoizelle marie Rey", vn: Marie, nn: Rey, rolle: mutter, g: w, stand: Demoiselle, ort: Caussade, lebt: vermutlich nein}
+      - {nr: 5, name: "sieur Joseph Duchemin Larrieu", vn: Joseph, nn: Duchemin, nn_alt: [Larrieu], rolle: anzeigender, g: m, beruf: "ancien directeur de service militaire (ehemaliger Direktor im Militärdienst)", stand: Sieur, ort: Montauban}
+    beziehungen:
+      - {von: 5, art: Schwiegersohn, zu: 1}

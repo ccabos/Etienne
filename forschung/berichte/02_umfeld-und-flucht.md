@@ -133,7 +133,7 @@ Diagramm und Belege: [netzwerk.md](../personen/netzwerk.md)
 | Familie | Verbindung zu den Cabos | Warum wichtig |
 |---|---|---|
 | **Lacombe** | Vettern (1760), Notar des Ehevertrags, 1771 Heirat mit Anne trotz Blutsverwandtschaft; der Notar Antoine und Marthe Lafon, Annes spätere Schwiegereltern, lassen 1738 eine Tochter taufen | Notariatsakten; gemeinsame Urgroßeltern von Anne und Pierre |
-| **Larrieu** | „Larieu de cabos“ unterschreibt 1730 in Réalville und 1739 in Caussade, „Cabos de Larrieu“ 1771 | wohl zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
+| **Larrieu** | Etiennes Schwester **Marthe** war die Frau des Notars Pierre Larrieu in Réalville und unterschreibt 1771 als „Cabos de Larrieu“ ([Bericht 15](15_ancestry-stammbaum.md)); „Larieu de cabos“ unterschreibt 1730 in Réalville und 1739 in Caussade | zweimal verbunden; Mariannes Mann ist noch unbekannt; Notariatsakten Réalville |
 | **Laëns, Alauzet, Rochin** | Trauzeugen 1729; Laëns ist 1730 Pate neben Marianne Larrieu | führende Schicht von Réalville; Alauzets Akten könnten den Ehevertrag enthalten |
 | **Teulières** | Jeanne Cabos ist 1737 die Frau des Advokaten Jean; Vettern (1760); Antoine, Perückenmacher, meldet 1797 den Tod von Jeans Witwe | engste Verwandte über 60 Jahre; 1717 als „Neubekehrte“ aus dem Rat geworfen, 1743 Begräbnis ohne Kirche; Jeannes Sohn Pierre stirbt 1738, im Juli 1741 kommt die Tochter Jeanne zur Welt |
 | **Bribes** | Marie Cabos ist 1737 die Frau des Färbers Hugues | vielleicht eine weitere Schwester; ein Bribes lebt 1730 in Réalville |

@@ -91,8 +91,8 @@ C1737-7.7,Françoise Berbié,Patin in Vertretung,guillaume-henry-bernadou-kind,G
 C1737-8.3,Jean Périé,verheiratet,C1737-8.4,Jeanne Mieu,ehe,C1737-8
 C1737-8.3,Jean Périé,Vater,hugues-perie,"Hugues Périé, Schuhmachergeselle",familie,C1737-8
 C1737-8.4,Jeanne Mieu,Mutter,hugues-perie,"Hugues Périé, Schuhmachergeselle",familie,C1737-8
-C1737-8.5,Antoine Marciel,verheiratet,C1737-8.6,Marguerite Sales,ehe,C1737-8
-C1737-8.5,Antoine Marciel,Vater,marie-marciel,"Marie Marciel, verh. Périé",familie,C1737-8
+C1737-8.5,Antoine Marciel [Caussade],verheiratet,C1737-8.6,Marguerite Sales,ehe,C1737-8
+C1737-8.5,Antoine Marciel [Caussade],Vater,marie-marciel,"Marie Marciel, verh. Périé",familie,C1737-8
 C1737-8.6,Marguerite Sales,Mutter,marie-marciel,"Marie Marciel, verh. Périé",familie,C1737-8
 C1737-8.7,Martial Guibert,Zeuge,hugues-perie,"Hugues Périé, Schuhmachergeselle",zeugnis,C1737-8
 C1737-8.8,Jean,Zeuge,hugues-perie,"Hugues Périé, Schuhmachergeselle",zeugnis,C1737-8
@@ -126,7 +126,7 @@ C1737a-18.2,Georges Martin,verheiratet,C1737a-18.3,Antoinette Barrières,ehe,C17
 C1737a-18.3,Antoinette Barrières,Mutter,C1737a-18.1,Pierre Martin,familie,C1737a-18
 C1737a-18.4,Pierre Bergines,Pate,C1737a-18.1,Pierre Martin,patenschaft,C1737a-18
 C1737a-18.5,Françoise Daix,Patin,C1737a-18.1,Pierre Martin,patenschaft,C1737a-18
-C1737a-19.3,Pierre Guibert,Zeuge,C1737a-19.1,Antoine Marciel,zeugnis,C1737a-19
+C1737a-19.3,Pierre Guibert,Zeuge,C1737a-19.1,Antoine Marciel [Janicou (Caussade)],zeugnis,C1737a-19
 C1737a-2.4,Gabert Cayrou,Pate,gabert-bouyssou-kind,Jean Gabert Bouyssou (Kind),patenschaft,C1737a-2
 C1737a-2.5,Jean Vigourdoux,Pate in Vertretung,gabert-bouyssou-kind,Jean Gabert Bouyssou (Kind),patenschaft,C1737a-2
 C1737a-2.6,Françoise Cassan,Patin,gabert-bouyssou-kind,Jean Gabert Bouyssou (Kind),patenschaft,C1737a-2
@@ -203,8 +203,8 @@ C1737a-39.10,Jean Bedé,Zeuge,C1737a-39.1,Jean Martin,zeugnis,C1737a-39
 C1737a-39.3,Pierre Martin,Vater,C1737a-39.1,Jean Martin,familie,C1737a-39
 C1737a-39.3,Pierre Martin,verheiratet,C1737a-39.4,Marie Dejean,ehe,C1737a-39
 C1737a-39.4,Marie Dejean,Mutter,C1737a-39.1,Jean Martin,familie,C1737a-39
-C1737a-39.5,Antoine Marciel,Vater,C1737a-39.2,Philippe Marciel,familie,C1737a-39
-C1737a-39.5,Antoine Marciel,verheiratet,C1737a-39.6,Magdelaine Bousquet,ehe,C1737a-39
+C1737a-39.5,Antoine Marciel [Janicou (Caussade)],Vater,C1737a-39.2,Philippe Marciel,familie,C1737a-39
+C1737a-39.5,Antoine Marciel [Janicou (Caussade)],verheiratet,C1737a-39.6,Magdelaine Bousquet,ehe,C1737a-39
 C1737a-39.6,Magdelaine Bousquet,Mutter,C1737a-39.2,Philippe Marciel,familie,C1737a-39
 C1737a-39.7,Michel Saint-Jean,Zeuge,C1737a-39.1,Jean Martin,zeugnis,C1737a-39
 C1737a-39.8,Jean Martin,Zeuge,C1737a-39.1,Jean Martin,zeugnis,C1737a-39
@@ -516,8 +516,8 @@ C1738-120.8,Géraud Malmari,Zeuge,C1738-120.1,Jean Grimal,zeugnis,C1738-120
 C1738-120.9,Etienne Malmari,Zeuge,C1738-120.1,Jean Grimal,zeugnis,C1738-120
 C1738-121.4,Jean Fontalba,Pate,C1738-121.1,Jean Fontalba,patenschaft,C1738-121
 C1738-121.5,Jeanne Barthes,Patin,C1738-121.1,Jean Fontalba,patenschaft,C1738-121
-C1738-122.4,Antoine Vialard,Pate,C1738-122.1,Antoine Marciel,patenschaft,C1738-122
-C1738-122.5,Marie Guibert,Patin,C1738-122.1,Antoine Marciel,patenschaft,C1738-122
+C1738-122.4,Antoine Vialard,Pate,C1738-122.1,Antoine Marciel [Janicou (Caussade)],patenschaft,C1738-122
+C1738-122.5,Marie Guibert,Patin,C1738-122.1,Antoine Marciel [Janicou (Caussade)],patenschaft,C1738-122
 C1738-124.4,Pierre Bergines,Zeuge,marguerite-bergines-kind,Marguerite Bergines (Kind),zeugnis,C1738-124
 C1738-124.5,Jean Bergines,Zeuge,marguerite-bergines-kind,Marguerite Bergines (Kind),zeugnis,C1738-124
 C1738-128.4,Charles Pichou,Zeuge,C1738-128.1,Elisabeth Pichou,zeugnis,C1738-128
@@ -748,7 +748,7 @@ C1738-77.5,Elisabeth Prunes,Patin,C1738-77.1,Pierre Vigourdan,patenschaft,C1738-
 C1738-78.4,François Delpech,Pate,C1738-78.1,Anne Cros,patenschaft,C1738-78
 C1738-78.5,Antoine Delpech,Pate in Vertretung,C1738-78.1,Anne Cros,patenschaft,C1738-78
 C1738-78.6,Anne Cros,Patin,C1738-78.1,Anne Cros,patenschaft,C1738-78
-C1738-79.4,Antoine Marciel,Pate,C1738-79.1,Charlotte Periés,patenschaft,C1738-79
+C1738-79.4,Antoine Marciel [Caussade],Pate,C1738-79.1,Charlotte Periés,patenschaft,C1738-79
 C1738-79.5,Charlotte Gibert,Patin,C1738-79.1,Charlotte Periés,patenschaft,C1738-79
 C1738-8.4,Jean Bonet,Zeuge,C1738-8.1,Marguerite Bonet,zeugnis,C1738-8
 C1738-8.5,Jean Fontalba,Zeuge,C1738-8.1,Marguerite Bonet,zeugnis,C1738-8
@@ -3260,6 +3260,27 @@ MS1787-9.6,Marguerite Nelles,Mutter,marie-lacoste,"Marie Lacoste, verh. Descousi
 MS1787-9.7,Jean Rival,Zeuge,jean-descousis,Jean Descousis,zeugnis,MS1787-9
 MS1787-9.8,Pierre Bonnet,Zeuge,jean-descousis,Jean Descousis,zeugnis,MS1787-9
 MS1787-9.9,François Bourrés,Zeuge,jean-descousis,Jean Descousis,zeugnis,MS1787-9
+MZ1843-1.1,Charles Périé,verheiratet,MZ1843-1.2,Marie Tournou,ehe,MZ1843-1
+MZ1843-1.3,Jean Pierre Périé,Vater,MZ1843-1.1,Charles Périé,familie,MZ1843-1
+MZ1843-1.3,Jean Pierre Périé,verheiratet,MZ1843-1.4,Marguerite Roux,ehe,MZ1843-1
+MZ1843-1.4,Marguerite Roux,Mutter,MZ1843-1.1,Charles Périé,familie,MZ1843-1
+MZ1843-1.5,Guillaume Tournou,Vater,MZ1843-1.2,Marie Tournou,familie,MZ1843-1
+MZ1843-1.5,Guillaume Tournou,verheiratet,MZ1843-1.6,Marie Estampes,ehe,MZ1843-1
+MZ1843-1.6,Marie Estampes,Mutter,MZ1843-1.2,Marie Tournou,familie,MZ1843-1
+MZ1843-2.1,Pierre Souliac,verheiratet,MZ1843-2.2,Marie Marciel [Las Cavalières (Montalzat)],ehe,MZ1843-2
+MZ1843-2.3,Pons Souliac,Vater,MZ1843-2.1,Pierre Souliac,familie,MZ1843-2
+MZ1843-2.3,Pons Souliac,verheiratet,MZ1843-2.4,Marthe Courrejou,ehe,MZ1843-2
+MZ1843-2.4,Marthe Courrejou,Mutter,MZ1843-2.1,Pierre Souliac,familie,MZ1843-2
+MZ1843-2.5,Antoine Marciel [Las Cavalières (Montalzat)],Vater,MZ1843-2.2,Marie Marciel [Las Cavalières (Montalzat)],familie,MZ1843-2
+MZ1843-2.5,Antoine Marciel [Las Cavalières (Montalzat)],verheiratet,MZ1843-2.6,Marthe Cabos [Las Cavalières (Montalzat)],ehe,MZ1843-2
+MZ1843-2.6,Marthe Cabos [Las Cavalières (Montalzat)],Mutter,MZ1843-2.2,Marie Marciel [Las Cavalières (Montalzat)],familie,MZ1843-2
+MZ1843-3.1,Pierre Souliac,verheiratet,MZ1843-3.2,Marie Marciel [Las Cavalières (Montalzat)],ehe,MZ1843-3
+MZ1843-3.3,Pons Souliac,Vater,MZ1843-3.1,Pierre Souliac,familie,MZ1843-3
+MZ1843-3.3,Pons Souliac,verheiratet,MZ1843-3.4,Marthe Courrejou,ehe,MZ1843-3
+MZ1843-3.4,Marthe Courrejou,Mutter,MZ1843-3.1,Pierre Souliac,familie,MZ1843-3
+MZ1843-3.5,Antoine Marciel [Las Cavalières (Montalzat)],Vater,MZ1843-3.2,Marie Marciel [Las Cavalières (Montalzat)],familie,MZ1843-3
+MZ1843-3.5,Antoine Marciel [Las Cavalières (Montalzat)],verheiratet,MZ1843-3.6,Marthe Cabos [Las Cavalières (Montalzat)],ehe,MZ1843-3
+MZ1843-3.6,Marthe Cabos [Las Cavalières (Montalzat)],Mutter,MZ1843-3.2,Marie Marciel [Las Cavalières (Montalzat)],familie,MZ1843-3
 R1729-1.6,Pierre Soulié,Zeuge,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 R1729-2.4,Antoine Cayla,Pate,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
 R1729-2.5,Catherine Mercadié,Patin,R1729-2.1,Catherine Cayla,patenschaft,R1729-2
@@ -3640,6 +3661,31 @@ R1731-8.2,Jean Boissy,verheiratet,R1731-8.3,Jeanne Augé,ehe,R1731-8
 R1731-8.3,Jeanne Augé,Mutter,R1731-8.1,Jean Boissy,familie,R1731-8
 R1731-8.4,Jean Loubradou,Pate,R1731-8.1,Jean Boissy,patenschaft,R1731-8
 R1731-8.5,Anne Viala,Patin,R1731-8.1,Jean Boissy,patenschaft,R1731-8
+R1767-10.2,Guillaumette Souloumiac,verheiratet,R1767-10.1,Pierre Andrieu,ehe,R1767-10
+R1767-10.3,Bernard Cuquel,Zeuge,R1767-10.1,Pierre Andrieu,zeugnis,R1767-10
+R1767-10.4,Bertrand Querci,Zeuge,R1767-10.1,Pierre Andrieu,zeugnis,R1767-10
+R1767-2.7,Honoré Larrieu,vielleicht Bruder,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1767-2
+R1767-2.7,Honoré Larrieu,wohl Verwandter,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1767-2
+R1767-3.2,Raymond Portal,Vater,R1767-3.1,Marie Portal,familie,R1767-3
+R1767-3.2,Raymond Portal,verheiratet,R1767-3.3,Raymonde Crabié,ehe,R1767-3
+R1767-3.3,Raymonde Crabié,Mutter,R1767-3.1,Marie Portal,familie,R1767-3
+R1767-3.4,Jean Loubradou,Pate,R1767-3.1,Marie Portal,patenschaft,R1767-3
+R1767-3.5,Marie Lafargue,Patin,R1767-3.1,Marie Portal,patenschaft,R1767-3
+R1767-4.2,Pierre Corbié,Vater,R1767-4.1,Pierre Corbié,familie,R1767-4
+R1767-4.2,Pierre Corbié,verheiratet,R1767-4.3,Antoinette Marciel,ehe,R1767-4
+R1767-4.3,Antoinette Marciel,Mutter,R1767-4.1,Pierre Corbié,familie,R1767-4
+R1767-4.4,Jean Rouère,verheiratet,R1767-4.3,Antoinette Marciel,beruf,R1767-4
+R1767-5.2,Raymond Verbier,verheiratet,R1767-5.1,Marie Savy,ehe,R1767-5
+R1767-5.3,Jean Verbier,Zeuge,R1767-5.1,Marie Savy,zeugnis,R1767-5
+R1767-6.2,Jean Lafon,Vater,R1767-6.1,Jean Lafon,familie,R1767-6
+R1767-6.2,Jean Lafon,verheiratet,R1767-6.3,Marie Sahuc,ehe,R1767-6
+R1767-6.3,Marie Sahuc,Mutter,R1767-6.1,Jean Lafon,familie,R1767-6
+R1767-6.4,Jean Vignes,Zeuge,R1767-6.1,Jean Lafon,zeugnis,R1767-6
+R1767-7.2,Antoine Fort,Vater,R1767-7.1,Antoine Fort,familie,R1767-7
+R1767-7.2,Antoine Fort,verheiratet,R1767-7.3,Guillaumette Gardés,ehe,R1767-7
+R1767-7.3,Guillaumette Gardés,Mutter,R1767-7.1,Antoine Fort,familie,R1767-7
+R1767-9.2,Marie Lengou,verheiratet,R1767-9.1,Antoine Souloumiac,ehe,R1767-9
+R1767-9.3,Bernard Mieulet,Zeuge,R1767-9.1,Antoine Souloumiac,zeugnis,R1767-9
 R1771-2.2,Jean Souillé,Vater,R1771-2.1,Suzanne Souillé,familie,R1771-2
 R1771-2.2,Jean Souillé,verheiratet,R1771-2.3,Jeanne Loubradou,ehe,R1771-2
 R1771-2.3,Jeanne Loubradou,Mutter,R1771-2.1,Suzanne Souillé,familie,R1771-2
@@ -3647,7 +3693,6 @@ R1771-2.5,Jean Couffignal,Zeuge,R1771-2.1,Suzanne Souillé,zeugnis,R1771-2
 R1771-3.2,Jean Marcou,Vater,R1771-3.1,Raymond Marcou,familie,R1771-3
 R1771-3.2,Jean Marcou,verheiratet,R1771-3.3,Marie Catherines,ehe,R1771-3
 R1771-3.3,Marie Catherines,Mutter,R1771-3.1,Raymond Marcou,familie,R1771-3
-R1771-4.11,Dominique Espanel,Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.13,Jacquette Lacombe,wohl Verwandte,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 R1771-4.15,Marquise Delmas,unterschreibt mit,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 R1771-4.7,Jean Pierre Lacombe,Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
@@ -3662,6 +3707,14 @@ R1771-6.4,Jean Carrel,Pate,R1771-6.1,Jean Petillan,patenschaft,R1771-6
 R1771-6.4,Jean Carrel,angeheirateter Onkel,R1771-6.1,Jean Petillan,familie,R1771-6
 R1771-6.5,Marie Doulet,Patin,R1771-6.1,Jean Petillan,patenschaft,R1771-6
 R1771-6.5,Marie Doulet,angeheiratete Tante,R1771-6.1,Jean Petillan,familie,R1771-6
+R1804-1.2,François Momeja,Vater,R1804-1.1,Françoise Momeja,familie,R1804-1
+R1804-1.2,François Momeja,verheiratet,R1804-1.3,Marie Gal,ehe,R1804-1
+R1804-1.3,Marie Gal,Mutter,R1804-1.1,Françoise Momeja,familie,R1804-1
+R1804-1.4,François Soulié,verheiratet,R1804-1.1,Françoise Momeja,ehe,R1804-1
+R1804-1.5,Jean Verdié,zeigt den Tod an,R1804-1.1,Françoise Momeja,zeugnis,R1804-1
+R1804-1.6,Honoré Rousseau,Zeuge,R1804-1.1,Françoise Momeja,zeugnis,R1804-1
+R1804-1.7,Jean Rousseau,Zeuge,R1804-1.1,Françoise Momeja,zeugnis,R1804-1
+R1804-2.5,Joseph Duchemin,Schwiegersohn,marthe-cabos,"Marthe Cabos, verh. Larrieu",familie,R1804-2
 S1760-1.10,Pierre Fournier,leiblicher Vetter,jeanne-fournier,Jeanne Fournier,familie,S1760-1
 S1760-1.11,Jean Teulières [Caussade],leiblicher Vetter,jean-cabos,Jean Cabos,familie,S1760-1
 S1760-1.4,Jeanne Fregevise,Mutter,jeanne-fournier,Jeanne Fournier,familie,S1760-1
@@ -3891,6 +3944,7 @@ antoine-fonsagrive,"Antoine Fonsagrive, Kaufmann für Nadeln und Kurzwaren",Zeug
 antoine-fonsagrive,"Antoine Fonsagrive, Kaufmann für Nadeln und Kurzwaren",Zeuge,pierre-crays,"Pierre Crays, Tagelöhner",zeugnis,C1739-168
 antoine-fournie-lauconnie,"Antoine Fournié, Arbeiter",Vater,C1742-25.1,Marie-Anne Fournié,familie,C1742-25
 antoine-fournie-lauconnie,"Antoine Fournié, Arbeiter",verheiratet,marguerite-moles-fournie,"Marguerite Molès, verh. Fournié",ehe,C1741-24 C1742-25
+antoine-gisbert,"Antoine Gisbert, Prior von Réalville (der Jüngere)",Geistlicher,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 antoine-gouzes,"Antoine Gouzes, Weber",Vater,C1737a-71.1,Françoise Gouzes,familie,C1737a-71
 antoine-gouzes,"Antoine Gouzes, Weber",Vater,C1738-115.1,Jeanne Gouses,familie,C1738-115
 antoine-gouzes,"Antoine Gouzes, Weber",Vater,C1740-138.1,Marguerite Gouzes,familie,C1740-138
@@ -4042,7 +4096,7 @@ antoinette-verliach,"Antoinette Verliach, verh. Bergines",Mutter,pierre-bergines
 antoinette-veyres,"Antoinette Veyrès, verh. Delpech",Mutter,C1738-96.1,Jean Delpech,familie,C1738-96
 antoinette-veyres,"Antoinette Veyrès, verh. Delpech",Mutter,C1741-81.1,Pierre Delpech,familie,C1741-81
 antoinette-veyres,"Antoinette Veyrès, verh. Delpech",Mutter,C1742-156.1,Jacques Delpech,familie,C1742-156
-antoinette-vialard,"Antoinette Vialard, verh. Marciel",Mutter,C1738-122.1,Antoine Marciel,familie,C1738-122
+antoinette-vialard,"Antoinette Vialard, verh. Marciel",Mutter,C1738-122.1,Antoine Marciel [Janicou (Caussade)],familie,C1738-122
 antoinette-vialard,"Antoinette Vialard, verh. Marciel",Mutter,C1741-72.1,Marciel,familie,C1741-72
 antoinette-vinel,"Antoinette Vinel, verh. Crays",Mutter,C1741-51.1,Pétronille Cray,familie,C1741-51
 arnaud-condi,"Arnaud Condi, Tagelöhner",verlobt,francoise-bouniol,"Françoise Bouniol, verh. Condi",ehe,C1738-5 C1739-170
@@ -4142,8 +4196,6 @@ bertrand-cavalie,"Bertrand Cavalié, Kaufmann",verheiratet,marguerite-maurel,"Ma
 bertrand-pradal,"Bertrand Pradal, Kartäuser „Dom Brune“",Pate,C1742-160.1,Bertrand-Bruno-Joseph Lacombe,patenschaft,C1742-160
 bruder-cap,"[Vorname unbekannt] Cabos, † Cap-Français",Bruder,etienne-cabos,Etienne Cabos [Caussade],familie,S1908-9
 bruder-effigie,älterer Bruder Cabos („effigié“),älterer Bruder,etienne-cabos,Etienne Cabos [Caussade],familie,S1907-1 S1908-11
-cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl nahe Verwandte,anne-cabos,Anne Cabos,familie,R1771-4
-cabos-de-larrieu,"[Vorname unbekannt] Cabos, verh. Larrieu",wohl Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
 catherine-alies,"Catherine Aliès, verh. Rey",Mutter,C1737a-41.1,Marie Rey,familie,C1737a-41
 catherine-alies,"Catherine Aliès, verh. Rey",Mutter,C1740-112.1,Elisabeth Rey,familie,C1740-112
 catherine-andrieu,"Catherine Andrieu, verh. Grieumard",Mutter,jean-grieumard-kind,Jean Grieumard (Kind),familie,C1738-43 C1741-150
@@ -4266,6 +4318,9 @@ delphine-seguy,"Delphine Seguy, verh. Prévôt",Mutter,C1740-53.1,Louise Prevot,
 delphine-seguy,"Delphine Seguy, verh. Prévôt",Mutter,MS1732-24.1,Jean Prévôt,familie,MS1732-24
 denis-gallot,Denis Gallot,Pate,denis-rebellet-kind,Denis Rebellet (Kind),patenschaft,C1740-87
 denis-gallot,Denis Gallot,Zeuge,jean-moulet,"Jean Moulet, Großhändler",zeugnis,C1738-88
+dominique-espanel,"Dominique Espanel, Pfarrer von Sainte-Catherine",Geistlicher,R1767-4.1,Pierre Corbié,zeugnis,R1767-4
+dominique-espanel,"Dominique Espanel, Pfarrer von Sainte-Catherine",Zeuge,R1767-8.1,Marie Larrieu,zeugnis,R1767-8
+dominique-espanel,"Dominique Espanel, Pfarrer von Sainte-Catherine",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 elisabeth-armus,"Elisabeth Armus, verh. Soulinhac",Mutter,C1742-66.1,Antoinette Soulinhac,familie,C1742-66
 elisabeth-armus,"Elisabeth Armus, verh. Soulinhac",Mutter,jean-pierre-soulinhac-kind,Jean-Pierre Soulinhac (Kind),familie,C1738b-43 C1738b-44
 elisabeth-armus,"Elisabeth Armus, verh. Soulinhac",Mutter,pierre-soulinhac-kind,Pierre Soulinhac (Kind),familie,C1740-2 C1741-152
@@ -4497,9 +4552,9 @@ gerlie-francois,"François Gerlié, der jüngere Pfarrer von Saint-Sernin",Geist
 gilles-lugan,"Gilles Lugan, Weber",Vater,C1738-10.1,Marguerite Lugan,familie,C1738-10
 gilles-lugan,"Gilles Lugan, Weber",Vater,C1738-80.1,Gabrielle Lugan,familie,C1738-80
 gilles-lugan,"Gilles Lugan, Weber",verheiratet,marie-gardes,"Marie Gardes, verh. Lugan",ehe,C1738-10 C1738-80
-gisbert,"Gisbert, Prior von Réalville",Geistlicher,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
-gisbert,"Gisbert, Prior von Réalville",Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
-gisbert,"Gisbert, Prior von Réalville",Geistlicher (Person unsicher),pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
+gisbert,"Gisbert, Prior von Réalville (der Ältere)",Geistlicher,R1730-29.1,Pierre Anglas,zeugnis,R1730-29
+gisbert,"Gisbert, Prior von Réalville (der Ältere)",Geistlicher,R1767-2.1,Pierre Laurens Larrieu,zeugnis,R1767-2
+gisbert,"Gisbert, Prior von Réalville (der Ältere)",Geistlicher,laurens-cabos,Laurens Cabos,zeugnis,R1729-1
 guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,B1771-2.1,Charlotte Laparra,zeugnis,B1771-2
 guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,B1771-4.1,Raymond Fachélange,zeugnis,B1771-4
 guillaume-barre-balso,"Guillaume Barré, genannt Balso, Glöckner",Zeuge,B1771-9.1,Pierre Roulre,zeugnis,B1771-9
@@ -5614,6 +5669,12 @@ jean-saleles,"Jean Salèles, Gerber und Händler",verheiratet,renee-molinie,"Ren
 jean-salvi,"Jean Salvi, Bäcker",Vater,C1739-111.1,Jean-Pierre Salvi,familie,C1739-111
 jean-salvi,"Jean Salvi, Bäcker",Vater,jeanne-salvi-kind,Jeanne Salvi (Kind),familie,C1737a-11 C1738-125
 jean-salvi,"Jean Salvi, Bäcker",verlobt,marthe-viguier,"Marthe Viguier, Partnerin von Jean Salvi",ehe,C1737a-11 C1738-125 C1739-111
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-4.1,Pierre Corbié,zeugnis,R1767-4
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-5.1,Marie Savy,zeugnis,R1767-5
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-6.1,Jean Lafon,zeugnis,R1767-6
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-7.1,Antoine Fort,zeugnis,R1767-7
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-8.1,Marie Larrieu,zeugnis,R1767-8
+jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1767-9.1,Antoine Souloumiac,zeugnis,R1767-9
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-2.1,Suzanne Souillé,zeugnis,R1771-2
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-3.1,Raymond Marcou,zeugnis,R1771-3
 jean-serrieres,"Jean Serrières, Glöckner",Zeuge,R1771-5.1,Marie Lacoste,zeugnis,R1771-5
@@ -5918,7 +5979,8 @@ joseph-vigourdan,"Joseph Vigourdan, Kaufmann",verheiratet,jeanne-rulie,"Jeanne R
 laurens-cabos,Laurens Cabos,Vater,anne-cabos,Anne Cabos,familie,C1742-125 R1771-4
 laurens-cabos,Laurens Cabos,Vater,etienne-cabos,Etienne Cabos [Caussade],familie,C1737-6
 laurens-cabos,Laurens Cabos,Vater,jean-cabos,Jean Cabos,familie,S1760-1
-laurens-cabos,Laurens Cabos,verheiratet,marie-rey,Marie Rey,ehe,C1737-6 C1742-125 C1747-7 R1729-1 R1771-4
+laurens-cabos,Laurens Cabos,verheiratet,marie-rey,Marie Rey,ehe,C1737-6 C1742-125 C1747-7 R1729-1 R1771-4 R1804-2
+laurens-cabos,Laurens Cabos,Vater,marthe-cabos,"Marthe Cabos, verh. Larrieu",familie,R1804-2
 laurens-cabos,Laurens Cabos,Vater,pierre-cabos,Pierre Cabos [Caussade],familie,C1747-7
 laurens-grand,"Laurens Grand, Tagelöhner",Zeuge,C1738-135.1,Jean Moulet,zeugnis,C1738-135
 laurens-grand,"Laurens Grand, Tagelöhner",Pate,C1740-88.1,Laurens Miquel,patenschaft,C1740-88
@@ -6001,6 +6063,10 @@ marguerite-cournut,"Marguerite Cournut, verh. Anglars",Mutter,C1741-36.1,Hélèn
 marguerite-cournut,"Marguerite Cournut, verh. Anglars",Mutter,C1742-107.1,Hugues Anglars,familie,C1742-107
 marguerite-de-cure,Marguerite de Cure,Patin,R1730-55.1,Jean Joseph Rousseau,patenschaft,R1730-55
 marguerite-de-cure,Marguerite de Cure,Patin,R1730-6.1,Marguerite Guy,patenschaft,R1730-6
+marguerite-de-cure,Marguerite de Cure,Patin,R1767-2.1,Pierre Laurens Larrieu,patenschaft,R1767-2
+marguerite-de-cure,Marguerite de Cure,wohl Großmutter,R1767-2.1,Pierre Laurens Larrieu,familie,R1767-2
+marguerite-de-cure,Marguerite de Cure,verheiratet,R1767-2.6,Pierre Larrieu,beruf,R1767-2
+marguerite-de-cure,Marguerite de Cure,wohl Mutter,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1767-2
 marguerite-delpech,"Marguerite Delpech, verh. Richard",Mutter,C1741-179.1,Richard,familie,C1741-179
 marguerite-desquines,"Marguerite Desquines, verh. Pau",Mutter,C1739-105.1,Antoine Pau,familie,C1739-105
 marguerite-desquines,"Marguerite Desquines, verh. Pau",Mutter,C1741-202.1,Marguerite Pau,familie,C1741-202
@@ -6200,6 +6266,7 @@ marie-rafi,"Marie Rafi, verh. Pichou",Mutter,C1739-55.1,Antoine Pichou,familie,C
 marie-rafi,"Marie Rafi, verh. Pichou",Mutter,C1740-152.1,Marguerite Pichon,familie,C1740-152
 marie-rey,Marie Rey,Mutter,anne-cabos,Anne Cabos,familie,C1742-125 R1771-4
 marie-rey,Marie Rey,Mutter,etienne-cabos,Etienne Cabos [Caussade],familie,C1737-6
+marie-rey,Marie Rey,Mutter,marthe-cabos,"Marthe Cabos, verh. Larrieu",familie,R1804-2
 marie-rey,Marie Rey,Mutter,pierre-cabos,Pierre Cabos [Caussade],familie,C1747-7
 marie-roques,"Marie Roques, verh. Pau",Mutter,C1740-43.1,Jean Pau,familie,C1740-43
 marie-roques,"Marie Roques, verh. Pau",Mutter,pierre-pau-kind,Pierre Pau (Kind),familie,C1741-161 C1741-5
@@ -6230,6 +6297,11 @@ marie-vigourdan,"Marie Vigourdan, verh. Bovar",Mutter,C1737-24.1,Antoine Bovar,f
 marie-vigourdan,"Marie Vigourdan, verh. Bovar",Mutter,C1738b-18.1,Marie-Magdelaine Bovar,familie,C1738b-18
 marie-vigourdan,"Marie Vigourdan, verh. Bovar",Patin,C1740-79.1,Jérôme Vigourdan,patenschaft,C1740-79
 marthe-boye,"Marthe Boyé, verh. Lafargue",Mutter,C1741-56.1,Marthe Lafargue,familie,C1741-56
+marthe-cabos,"Marthe Cabos, verh. Larrieu",Mutter,R1767-2.1,Pierre Laurens Larrieu,familie,R1767-2
+marthe-cabos,"Marthe Cabos, verh. Larrieu",Mutter,R1767-8.1,Marie Larrieu,familie,R1767-8
+marthe-cabos,"Marthe Cabos, verh. Larrieu",Schwester,anne-cabos,Anne Cabos,familie,R1771-4
+marthe-cabos,"Marthe Cabos, verh. Larrieu",Schwester,etienne-cabos,Etienne Cabos [Caussade],familie,R1804-2
+marthe-cabos,"Marthe Cabos, verh. Larrieu",Ehefrau,pierre-larrieu,"Pierre Larrieu, Notar",familie,R1771-4
 marthe-cros,"Marthe Cros, verh. Roujol",Mutter,C1739-171.1,Jeanne Roujol,familie,C1739-171
 marthe-cros,"Marthe Cros, verh. Roujol",Mutter,C1742-17.1,Jean-Pierre Roujol,familie,C1742-17
 marthe-cros,"Marthe Cros, verh. Roujol",Mutter,catherine-roujol-kind,Catherine Roujol (Kind),familie,C1737b-53 C1739-132
@@ -6474,6 +6546,9 @@ pierre-lacombe,Pierre Lacombe,verheiratet,anne-cabos,Anne Cabos,ehe,R1771-4
 pierre-lacombe,Pierre Lacombe,Vetter (Person unsicher),jean-cabos,Jean Cabos,familie,S1760-1
 pierre-lafite-bourrut,"Pierre Lafite, genannt Bourrut",Vater,MS1737-18.1,Pierre Lafite,familie,MS1737-18
 pierre-lafite-bourrut,"Pierre Lafite, genannt Bourrut",verheiratet,jeanne-savi-lafite,"Jeanne Savi, verh. Lafite",ehe,MS1731-15 MS1737-18
+pierre-larrieu,"Pierre Larrieu, Notar",Vater,R1767-2.1,Pierre Laurens Larrieu,familie,R1767-2
+pierre-larrieu,"Pierre Larrieu, Notar",Vater,R1767-8.1,Marie Larrieu,familie,R1767-8
+pierre-larrieu,"Pierre Larrieu, Notar",verheiratet,marthe-cabos,"Marthe Cabos, verh. Larrieu",ehe,R1767-2 R1767-8 R1804-2
 pierre-larrieu,"Pierre Larrieu, Notar",Zeuge,pierre-lacombe,Pierre Lacombe,zeugnis,R1771-4
 pierre-lavernhe-hutmacher,"Pierre Lavernhe, Hutmacher",Zeuge,antoine-courcieres,"Antoine Courcières, Maurer",zeugnis,C1738b-23
 pierre-lavernhe-hutmacher,"Pierre Lavernhe, Hutmacher",Zeuge,maffre-prevot,"Maffre Prévôt, Wollkämmer",zeugnis,C1738b-25
@@ -6569,6 +6644,7 @@ pierre-roques,"Pierre Roques, Bauer mit eigenem Gespann",verheiratet,jeanne-rich
 pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1729b-10.1,Honoré Rousseau,familie,R1729b-10
 pierre-rousseau,"Pierre Rousseau, Anwalt",Pate,R1730-16.1,Pierre Cuquel,patenschaft,R1730-16
 pierre-rousseau,"Pierre Rousseau, Anwalt",Vater,R1730-55.1,Jean Joseph Rousseau,familie,R1730-55
+pierre-rousseau,"Pierre Rousseau, Anwalt",Pate (Person unsicher),R1767-2.1,Pierre Laurens Larrieu,patenschaft,R1767-2
 pierre-rousseau,"Pierre Rousseau, Anwalt",verheiratet,francoise-de-cure,Françoise de Cure,ehe,R1729b-10 R1730-55
 pierre-ruamps,Pierre Ruamps,Vater,MS1735-2.1,Jean Ruamps,familie,MS1735-2
 pierre-ruamps,Pierre Ruamps,Pate (Person unsicher),MS1735-24.1,Jeanne Carbonnel,patenschaft,MS1735-24
@@ -6670,10 +6746,10 @@ raymond-liausu,"Raymond Liausu, Richter von Caussade",Zeuge,etienne-luc-vidal,"E
 raymond-liausu,"Raymond Liausu, Richter von Caussade",Pate in Vertretung,jean-de-meric-kind,Jean de Méric de Bellefon,patenschaft,C1742-55
 raymond-liausu,"Raymond Liausu, Richter von Caussade",Vater,marguerite-liausu,"Marguerite Liausu, verh. de Bellefon",familie,C1741-90
 raymond-liausu,"Raymond Liausu, Richter von Caussade",Zeuge,pierre-pages,"Pierre Pagès, Ölpresser",zeugnis,C1737a-72
-raymond-marciel,Raymond Marciel,Sohn,C1737a-19.1,Antoine Marciel,familie,C1737a-19
+raymond-marciel,Raymond Marciel,Sohn,C1737a-19.1,Antoine Marciel [Janicou (Caussade)],familie,C1737a-19
 raymond-marciel,Raymond Marciel,Zeuge,C1737a-37.1,Jean Cayrou,zeugnis,C1737a-37
 raymond-marciel,Raymond Marciel,Zeuge,C1737a-39.1,Jean Martin,zeugnis,C1737a-39
-raymond-marciel,Raymond Marciel,Vater,C1738-122.1,Antoine Marciel,familie,C1738-122
+raymond-marciel,Raymond Marciel,Vater,C1738-122.1,Antoine Marciel [Janicou (Caussade)],familie,C1738-122
 raymond-marciel,Raymond Marciel,Vater,C1741-72.1,Marciel,familie,C1741-72
 raymond-marciel,Raymond Marciel,verheiratet,antoinette-vialard,"Antoinette Vialard, verh. Marciel",ehe,C1738-122 C1741-72
 raymond-marciel,Raymond Marciel,Zeuge,raymond-reille,"Raymond Reillé, Müller",zeugnis,C1737a-38

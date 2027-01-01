@@ -12,8 +12,10 @@
 | Kirchenbuch Caussade | Taufeintrag Pierre Cabos | 1. November 1747 |
 | Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier (Wortlaut nur als moderner Auszug; in der Liste der Eheverträge belegt) | 3. oder 11. Februar 1760 |
 | Protestantisches Register Montauban (1757-1764) | Trauung Jean Cabos durch Pastor Lafond ("au Désert") | 8. Februar 1760 |
+| Kirchenbuch Saint-Jean de Réalville | Taufe des Pierre Laurens Larrieu (1. September) und Begräbnis der Marie Larrieu (21. September), Kinder der Marthe Cabos | September 1767 |
 | Kirchenregister Saint-Jean de Réalville | Heiratseintrag Anne Cabos und Pierre Lacombe (Eltern als "feus"/verstorben genannt) | 2. Oktober 1771 |
 | Zivilstandsregister Commune de Caussade | Sterbeeintrag Jeanne Fournier, Witwe von Jean Cabos (30 Frimaire An VI) | 20. Dezember 1797 |
+| Zivilstandsregister Commune de Réalville | Sterbeeintrag Marthe Cabos, Frau des Notars Pierre Larrieu (10 Prairial An XII) | 30. Mai 1804 |
 
 **Kirchenbücher für das Umfeld.** Diese Seiten wurden vollständig abgeschrieben und übersetzt. Aus ihnen stammen die Zahlen und das Netzwerk in den Kapiteln [Caussade im 18. Jahrhundert](caussade.md) und [Das Netzwerk](netzwerk.md).
 

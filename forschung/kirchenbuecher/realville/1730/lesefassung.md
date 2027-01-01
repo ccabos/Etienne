@@ -73,7 +73,7 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| R1730-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
+| R1730-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville (der Ältere) |
 | R1730-0.2 | Decurton | Geistlicher | vicaire (Vikar); Réalville; unterschreibt | Decurton, Vikar |
 | R1730-0.3 | Caors | Geistlicher | prêtre et vicaire (Priester und Vikar); Réalville; unterschreibt | Caors, Vikar |
 
@@ -950,7 +950,7 @@ Gisbert p‹res›tre Prieur de Real‹ville›
 | R1730-29.4 | Jean Cabos | Zeuge/Zeugin | kann nicht unterschreiben | Jean Cabos, Sergeweber |
 | R1730-29.5 | Raymond delgal | Zeuge/Zeugin | kann nicht unterschreiben | Raymond Delgal |
 | R1730-29.6 | pierre anglas | Zeuge/Zeugin | wohl ein Verwandter gleichen Namens; kann nicht unterschreiben |  |
-| R1730-29.7 | Gisbert | Geistlicher | prieur de Réalville (Prior); unterschreibt | Gisbert, Prior von Réalville |
+| R1730-29.7 | Gisbert | Geistlicher | prieur de Réalville (Prior); unterschreibt | Gisbert, Prior von Réalville (der Ältere) |
 | R1730-29.8 | Monsieur aurussés | erwähnt | vicaire général (Generalvikar); Monsieur |  |
 
 

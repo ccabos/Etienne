@@ -142,6 +142,14 @@ Rochette + 3 Grenier brothers executed.<br>
 </div>
 
 <div class="timeline-item left" style="margin-top: 3px;">
+<div class="timeline-year">1767</div>
+<div class="timeline-event">👶 <a href="../dokumente/sterbeeintrag-marthe-1804/#the-grandson-laurens">Baptism of a nephew</a></div>
+<div class="timeline-location">September 1 - Réalville near Caussade</div>
+Pierre Laurens, son of his sister Marthe and the notary Larrieu.<br>
+<em>Three weeks later his little sister Marie dies</em>
+</div>
+
+<div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1769</div>
 <div class="timeline-event">✝️ Death of a brother</div>
 <div class="timeline-location">December 11 - Cap-Français, Caribbean</div>
@@ -149,7 +157,7 @@ The source does not give his first name.<br>
 <em>Galabert and Boscus 1908, p. 258</em>
 </div>
 
-<div class="timeline-item right" style="margin-top: 3px;">
+<div class="timeline-item left" style="margin-top: 3px;">
 <div class="timeline-year">1771</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-anne-1771/">Wedding Anne Cabos</a></div>
 <div class="timeline-location">October 2 - Réalville near Caussade</div>
@@ -157,12 +165,19 @@ Sister Anne marries Pierre Lacombe.<br>
 <em>Father Laurens is dead (he died between 1760 and 1771), probably mother Marie Rey too</em>
 </div>
 
-<div class="timeline-item left" style="margin-top: 3px;">
+<div class="timeline-item right" style="margin-top: 3px;">
 <div class="timeline-year">1796</div>
 <div class="timeline-event">✝️ Death Jean Cabos (?)</div>
 <div class="timeline-location">November 4 - Caussade</div>
 The date is not documented.<br>
 <em>What is certain: in December 1797 Jean's wife was a widow</em>
+</div>
+
+<div class="timeline-item left" style="margin-top: 3px;">
+<div class="timeline-year">1804</div>
+<div class="timeline-event">✝️ <a href="../dokumente/sterbeeintrag-marthe-1804/">Death Marthe Cabos</a></div>
+<div class="timeline-location">May 29 - Réalville near Caussade</div>
+Etienne's eldest sister dies aged 74
 </div>
 
 <div class="timeline-section" style="margin-top: 50px;">🇩🇪 PRUSSIA - STETTIN (1772-1780)</div>
@@ -340,6 +355,7 @@ Burial on December 24, 1866
 | 1747 | 10 | Brother Pierre born | Caussade |
 | 1760 | 23 | Brother Jean marries Jeanne Fournier | Caussade |
 | 1761-62 | 24-25 | Rochette Affair - Executions | Caussade/Toulouse |
+| 1767 | 30 | Nephew Pierre Laurens baptised, son of his sister Marthe | Réalville near Caussade |
 | 1769 | 32 | A brother dies in the Caribbean | Cap-Français |
 | 1771 | 34 | Sister Anne marries Pierre Lacombe; father Laurens and probably mother Marie already deceased | Réalville near Caussade |
 | 1772 | 35 | Marriage to Maria Justine Siercken | Stettin, Prussia |
@@ -354,6 +370,7 @@ Burial on December 24, 1866
 | 1794-1798 | 57-61 | Dentist in Halle | Berlin/Halle |
 | 1796 | 59 | Brother Jean dies (date not documented, certainly before December 1797) | Caussade |
 | 1802 | 65 | Family in hospital? (Bulletin 1907) | Berlin |
+| 1804 | 66 | Sister Marthe dies | Réalville near Caussade |
 | 1807 | 70 | Daughter Elisabeth marries Pohle | Charlottenburg |
 | 1808 | 71 | Death Etienne Cabos | Charlottenburg |
 

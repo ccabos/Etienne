@@ -72,7 +72,7 @@ Realville
 | R1729-1.4 | Joseph Laëns | Zeuge/Zeugin | chirurgien (Wundarzt); unterschreibt | Joseph Laëns, Wundarzt |
 | R1729-1.5 | Pierre Alauzet | Zeuge/Zeugin | notaire royal (königlicher Notar); Lesung durch R1731-6 gesichert | Pierre Alauzet, Notar |
 | R1729-1.6 | Pierre Soulié | Zeuge/Zeugin | marchand (Kaufmann) |  |
-| R1729-1.7 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
+| R1729-1.7 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville (der Ältere) |
 | R1729-1.8 | R. P. Maisonneuve | erwähnt | jésuite (Jesuit) |  |
 | R1729-1.9 | l'abbé de la Luzerne | erwähnt | official et vicaire général (Offizial und Generalvikar) |  |
 

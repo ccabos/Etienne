@@ -68,6 +68,16 @@ Diese Seite bietet eine Übersicht über alle historischen Originaldokumente, di
 
     [→ Details](hochzeit-anne-1771.md)
 
+-   **Sterbeeintrag Marthe Cabos 1804**
+
+    ---
+
+    ![Sterbeeintrag Marthe 1804](../images/sterbeeintrag-marthe-1804.jpg){ .card-image style="height:120px; object-fit:cover; width:100%;" }
+
+    Etiennes älteste Schwester, Frau des Notars Larrieu in Réalville
+
+    [→ Details](sterbeeintrag-marthe-1804.md)
+
 </div>
 
 ---

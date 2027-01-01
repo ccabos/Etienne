@@ -197,7 +197,7 @@ Lacombe p.tre deputé   gisbert prieur
 **Anmerkungen**
 
 - „feus“ steht im Plural vor beiden Elternnamen, und Anne handelt als „vollkommen freie Person“ ohne elterliche Einwilligung. Vermutlich waren also beide Eltern tot.
-- Unterschrift „Cabos de larrieu“: eine bisher unbekannte Frau namens Cabos, wohl Ehefrau des Notars Larrieu. Anne wohnte seit über einem Jahr in Réalville, möglicherweise bei ihr.
+- Unterschrift „Cabos de larrieu“: Das ist Annes Schwester **Marthe Cabos**, die Frau des Notars Pierre Larrieu (R1767-2, R1804-2). Anne wohnte seit über einem Jahr in Réalville, vermutlich bei ihr.
 - Dritter zu drittem Grad nach kirchlicher Zählung: gemeinsame Urgroßeltern.
 - Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Ob es die Mutter Marie Rey ist, bleibt offen. Dagegen spricht der Text: „feus“ steht im Plural, und nur der Bräutigam heiratet mit Einwilligung der Eltern, Anne nicht. Dann wäre es jemand aus der Familie Rey in Réalville. Entscheiden würde der Begräbniseintrag der Mutter oder eine sichere Unterschrift von ihr.
 
@@ -210,11 +210,11 @@ Lacombe p.tre deputé   gisbert prieur
 | R1771-4.5 | feus S.r Laurent Cabos | Vater der Braut | bourgeois (Bürger); Sieur | Laurens Cabos |
 | R1771-4.6 | Dem.lle marie Rey | Mutter der Braut | Demoiselle | Marie Rey |
 | R1771-4.7 | jean pierre Lacombe | Geistlicher | prêtre obituaire (Obituarpriester); Caussade; unterschreibt |  |
-| R1771-4.8 | M.e antoine gisbert | Geistlicher | prieur curé de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
+| R1771-4.8 | M.e antoine gisbert | Geistlicher | prieur curé de Réalville (Prior); Réalville; unterschreibt | Antoine Gisbert, Prior von Réalville (der Jüngere) |
 | R1771-4.9 | M.e geraud Lacombe | Zeuge/Zeugin | avocat en parlement (Advokat); Maître; Caussade; unterschreibt | Géraud Lacombe |
 | R1771-4.10 | pierre Larrieu | Zeuge/Zeugin | notaire (Notar); Réalville; unterschreibt | Pierre Larrieu, Notar |
-| R1771-4.11 | m.e Dominique espanel | Zeuge/Zeugin | curé de Sainte-Catherine (Pfarrer); Réalville; unterschreibt |  |
-| R1771-4.12 | Cabos de larrieu | unterschreibt mit | Réalville; unterschreibt | [Vorname unbekannt] Cabos, verh. Larrieu |
+| R1771-4.11 | m.e Dominique espanel | Zeuge/Zeugin | curé de Sainte-Catherine (Pfarrer); Réalville; unterschreibt | Dominique Espanel, Pfarrer von Sainte-Catherine |
+| R1771-4.12 | Cabos de larrieu | unterschreibt mit | Réalville; unterschreibt | Marthe Cabos, verh. Larrieu |
 | R1771-4.13 | Jacquette Lacombe | unterschreibt mit | unterschreibt |  |
 | R1771-4.14 | M Rey | unterschreibt mit | unterschreibt; Lesung unsicher | M. oder A. Rey, unterschreibt 1771 |
 | R1771-4.15 | Marquise Delmas | unterschreibt mit | „Marquise“ ist hier wohl Vorname, nicht Titel; unterschreibt |  |

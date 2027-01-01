@@ -70,7 +70,7 @@ T = {
         "dead": ["ein Bruder Cabos", "† 11. Dezember 1769", "im Hospital von", "Cap-Français"],
         "same": "derselbe?",
         "anne": ["in Réalville; er ist Sohn", "des Notars Antoine Lacombe.", "Anne: * 1742, Pate J. Darquier"],
-        "larrieu": ["„Cabos de Larrieu“", "unterschreibt 1771;", "Schwester oder Tante?"],
+        "larrieu": ["Marthe Cabos", "Frau des Notars Pierre Larrieu", "in Réalville; * um 1730, † 1804"],
         "stettin": ["Stettin; er ist preußischer Soldat"],
         "rotterdam": ["Rotterdam", "Etienne wird Bürger. Schon 1753", "leben hier Leute aus dem Raum",
                       "Caussade: Boudet, Dumas."],
@@ -81,7 +81,7 @@ T = {
         "pal3": ["Antoine-Thomas Palmié", "sein Sohn, † 1811"],
         "legend": ["Familie Cabos", "Verwandtschaft und Heirat", "Patenschaft, Trauzeugen",
                    "Handel, Briefe, Landbesitz", "gestrichelt: vermutet, nicht belegt"],
-        "source": ["Quellen: Kirchenbücher Caussade 1737 bis 1742 und 1747, Réalville 1729 und 1771, Saint-Sernin de Montevols 1734 und 1736;",
+        "source": ["Quellen: Kirchenbücher Caussade 1737 bis 1742 und 1747, Réalville 1729, 1767 und 1771, Saint-Sernin de Montevols 1734 und 1736; Sterberegister Réalville 1804;",
                    "Auszug Heirat 1760; Liste der Eheverträge 1764; Taufe Berlin 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Januar 2027."],
     },
     "en": {
@@ -116,7 +116,7 @@ T = {
         "dead": ["a Cabos brother", "† 11 December 1769", "in the hospital of", "Cap-Français"],
         "same": "the same?",
         "anne": ["in Réalville; he is the son", "of the notary Antoine Lacombe.", "Anne: * 1742, godfather J. Darquier"],
-        "larrieu": ["“Cabos de Larrieu”", "signs in 1771;", "sister or aunt?"],
+        "larrieu": ["Marthe Cabos", "wife of the notary Pierre Larrieu", "in Réalville; * c. 1730, † 1804"],
         "stettin": ["Stettin; he is a Prussian soldier"],
         "rotterdam": ["Rotterdam", "Etienne becomes a citizen.", "People from the Caussade area live",
                       "here by 1753: Boudet, Dumas."],
@@ -127,7 +127,7 @@ T = {
         "pal3": ["Antoine-Thomas Palmié", "his son, † 1811"],
         "legend": ["Cabos family", "kinship and marriage", "godparents, witnesses",
                    "trade, letters, land", "dashed: conjecture, not documented"],
-        "source": ["Sources: parish registers Caussade 1737 to 1742 and 1747, Réalville 1729 and 1771, Saint-Sernin de Montevols 1734 and 1736;",
+        "source": ["Sources: parish registers Caussade 1737 to 1742 and 1747, Réalville 1729, 1767 and 1771, Saint-Sernin de Montevols 1734 and 1736; death register Réalville 1804;",
                    "extract of the 1760 marriage; list of marriage contracts 1764; Berlin baptism 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of January 2027."],
     },
 }
@@ -270,10 +270,10 @@ def build(lang):
     c.link(f"M{jt_r + 10:.0f} {mid(1766)}H{x_th - 10}")
     c.text(620, Y[1766] - 15, t["brothers"], italic=True)
 
-    # 1771 Anne, and the unknown "Cabos de Larrieu"
+    # 1771 Anne, and Marthe, who signs her marriage entry as "Cabos de Larrieu"
     branch(1771, X_RIGHT - 6)
     c.couple(X_RIGHT, Y[1771], "Anne Cabos", "Pierre Lacombe", t["anne"])
-    c.link(f"M{X_SPINE - 2} {mid(1771)}H{X_LEFT + 4}", CABOS, 2, "5 4", halo=False)
+    branch(1771, X_LEFT + 6)
     c.person(X_LEFT, Y[1771], t["larrieu"], "end")
 
     # Etienne's way: Caussade - Stettin - Rotterdam - Berlin

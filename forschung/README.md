@@ -28,7 +28,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [berichte/12_caussade-1740-1741.md](berichte/12_caussade-1740-1741.md) | Etiennes Patin heiratet den Schulmeister, sein Pate Prunes stirbt 1741; die einfachen Paten der Häuser Teulières, Thuet und Boudet kannten sich; Kindersterben im Spätsommer 1741 |
 | [berichte/13_caussade-1741-1742.md](berichte/13_caussade-1741-1742.md) | Der Berliner Palmié 1741 als abwesender Pate in Caussade; der erste Sohn von Etiennes Patin und ihr späterer Sohn, der Abgeordnete von 1791 |
 | [berichte/14_caussade-1742.md](berichte/14_caussade-1742.md) | Etiennes Schwester Anne, geboren am 20. September 1742, und ihre Paten Darquier; der Hof Rossal in Roucou; ein zweiter Sohn des Arztes Palmié |
-| [berichte/15_ancestry-stammbaum.md](berichte/15_ancestry-stammbaum.md) | Was im Ancestry-Stammbaum zu ändern ist, und der Hinweis auf eine Schwester Marthe, Frau des Pierre Larrieu |
+| [berichte/15_ancestry-stammbaum.md](berichte/15_ancestry-stammbaum.md) | Was im Ancestry-Stammbaum zu ändern ist, und der Beleg für Etiennes Schwester Marthe, Frau des Notars Pierre Larrieu |
 | [INDEX.md](INDEX.md) | Alle Seiten und Einträge nach Datum |
 | [personen/register.md](personen/register.md) | Personenregister |
 | [personen/kandidaten.md](personen/kandidaten.md) | Vorschläge: Wer könnte dieselbe Person sein? |

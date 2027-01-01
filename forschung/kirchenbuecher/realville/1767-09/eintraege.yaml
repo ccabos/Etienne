@@ -1,0 +1,271 @@
+seite:
+  id: R1767
+  titel: "Réalville, Saint-Jean, September 1767"
+  ort: Réalville
+  quellenart: Kirchenbuch (katholisch)
+  jahr: 1767
+  datierung: "Sicher: „mil sept cens soixante sept“ in jedem Eintrag. Der Ort steht nicht auf den Seiten, folgt aber aus dem Prior Gisbert, dem Glöckner Jean Serrières und dem Pfarrer Espanel, die alle 1771 in Réalville wiederkehren (R1771)."
+  sprache: Französisch
+  schreiber: "Prior Antoine Gisbert; Vikar Caussil; Pfarrer Dominique Espanel"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen", original: "IMG_0575.jpeg"}
+    - {datei: seite-2.jpg, herkunft: "im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen", original: "IMG_0574.jpeg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Réalville, über Ancestry"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, Einträge 2 und 8 zweimal"
+  bemerkungen:
+    - "Die beiden Seiten folgen direkt aufeinander: Der Begräbniseintrag des Jean Lafon (Nr. 6) läuft von der ersten auf die zweite Seite."
+    - "Gegenseite von Bild 2, nur Randvermerke: „mort d'anne meric“, „Mort de françois mangue[...] epouse a j. guiber[t]“, „Bap. d[e] pierre Conti[...]“, „Mort d'Elizabe[th] Bories de pier[re] Loubrad[ou]“, „mor[t] jeanne mergu[...]“, „mort mari[e]“."
+eintraege:
+  - nr: 0
+    art: amtspersonen
+    datum: 1767-09-01
+    titel: "Geistliche der Seiten"
+    personen:
+      - {nr: 1, name: "gisbert prieur", vn: Antoine, nn: Gisbert, rolle: priester, g: m, beruf: "prieur (Prior)", ort: Réalville, unterschrift: ja, bemerkung: "Vorname aus R1771-4, gleiche Unterschrift"}
+      - {nr: 2, name: "Caussil ptre vic.", nn: Caussil, rolle: priester, g: m, beruf: "prêtre vicaire (Vikar)", ort: Réalville, unterschrift: ja, lesung: unsicher}
+  - nr: 1
+    art: begraebnis
+    datum: 1767-08-31
+    datum_unsicher: true
+    bild: [1]
+    titel: "Begräbnis, nur das Ende"
+    unvollstaendig: true
+    original: |-
+      [Anfang auf der vorhergehenden Seite, nicht vorhanden]
+      sepulture jean Servieres carrillonneur et antoine sabatier Brassier h<abitan>ts de cette ville
+      qui requis de signer ondit ne scavoir   gisbert prieur
+    uebersetzung: |-
+      […] Begräbnis [waren zugegen] der Glöckner Jean Servières und der Tagelöhner Antoine Sabatier, Einwohner dieser Stadt, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "jean Servieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+      - {nr: 2, name: "antoine sabatier", vn: Antoine, nn: Sabatier, rolle: zeuge, g: m, beruf: "brassier (Tagelöhner)", ort: Réalville, unterschrift: nein}
+  - nr: 2
+    art: taufe
+    datum: 1767-09-01
+    ereignis: 1767-08-24
+    bild: [1]
+    rand: "Bapt de pierre Laurens Larrieu"
+    titel: "Pierre-Laurens Larrieu, Sohn der Marthe Cabos"
+    original: |-
+      L'an mil sept cens soixante sept et le premier jour du mois de septemble [sic] a eté
+      Baptisé par moy soussigné pierre Laurens Larrieu ne le vingt quatrieme
+      jour du mois d'aoust de la susditte année du Legitime mariage de m<aîtr>e
+      pierre Larrieu notaire royal, et demoiselle marthe Cabos h<abita>nts de
+      cette ville. il a eu pour parrain m<aîtr>e pierre Rousseau avocat et pour
+      marraine demoiselle marguerite cure veuve de feu m<onsieu>r pierre Larrieu
+      h<abitan>te de mirabel. Le perre present avec m<onsieu>r honnoré Larrieu signés
+      avec moy   Larrieu pere   Rousseau   Larrieu
+      Marguerite Cure   gisbert anc<ien> prieur
+    uebersetzung: |-
+      Im Jahr 1767, am ersten Tag des Monats September, ist von mir, dem Unterzeichneten, Pierre Laurens Larrieu getauft worden, geboren am 24. August desselben Jahres aus der rechtmäßigen Ehe des Maître Pierre Larrieu, königlicher Notar, und der Demoiselle Marthe Cabos, Einwohner dieser Stadt. Sein Pate war Maître Pierre Rousseau, Advokat, seine Patin Demoiselle Marguerite Cure, Witwe des verstorbenen Herrn Pierre Larrieu, wohnhaft in Mirabel. Der Vater und Herr Honoré Larrieu waren zugegen und haben mit mir unterschrieben. Larrieu, Vater – Rousseau – Larrieu – Marguerite Cure – Gisbert, ehemaliger Prior.
+    anmerkungen:
+      - "**Marthe Cabos ist Etiennes Schwester.** Ihr Sterbeeintrag nennt die Eltern Laurens Cabos und Marie Rey (R1804-2)."
+      - "Der Junge heißt nach dem Vater und dem Paten Pierre. Laurens hieß sein Großvater Cabos."
+      - "Die Patin ist wohl die Großmutter väterlicherseits: Ihr verstorbener Mann heißt wie der Vater des Kindes. Eine „demoyselle margueritte de cure“ ist schon 1730 in Réalville zweimal Patin, einmal beim Advokaten Pierre Rousseau, dessen Frau Françoise de Cure hieß (R1730-6 und R1730-55)."
+      - "Unterschrieben hat ein „gisbert anc prieur“, also wohl „ancien prieur“, der frühere Prior. Die Hand ist eine andere als bei „gisbert prieur“ auf denselben Seiten. Wahrscheinlich ist es der Prior, der 1729 die Großeltern Laurens Cabos und Marie Rey getraut hatte (R1729-1)."
+      - "Zwischen Geburt und Taufe liegen acht Tage."
+    personen:
+      - {nr: 1, name: "pierre Laurens Larrieu", vn: "Pierre Laurens", nn: Larrieu, rolle: kind, g: m, ort: Réalville}
+      - {nr: 2, name: "m.e pierre Larrieu", vn: Pierre, nn: Larrieu, rolle: vater, g: m, beruf: "notaire royal (königlicher Notar)", stand: Maître, ort: Réalville, unterschrift: ja}
+      - {nr: 3, name: "demoiselle marthe Cabos", vn: Marthe, nn: Cabos, rolle: mutter, g: w, stand: Demoiselle, ort: Réalville, lebt: ja}
+      - {nr: 4, name: "m.e pierre Rousseau", vn: Pierre, nn: Rousseau, rolle: pate, g: m, beruf: "avocat (Advokat)", stand: Maître, unterschrift: ja}
+      - {nr: 5, name: "demoiselle marguerite cure", vn: Marguerite, nn: "de Cure", nn_alt: [Larrieu], rolle: patin, g: w, stand: Demoiselle, ort: Mirabel, unterschrift: ja, bemerkung: "unterschreibt „Marguerite Cure“"}
+      - {nr: 6, name: "feu m.r pierre Larrieu", vn: Pierre, nn: Larrieu, rolle: erwaehnt, g: m, stand: Monsieur, ort: Mirabel, lebt: nein}
+      - {nr: 7, name: "m.r honnoré Larrieu", vn: Honoré, nn: Larrieu, rolle: zeuge, g: m, stand: Monsieur, unterschrift: ja}
+      - {nr: 8, name: "gisbert anc prieur", nn: Gisbert, rolle: priester, g: m, beruf: "ancien prieur (früherer Prior)", ort: Réalville, unterschrift: ja}
+    beziehungen:
+      - {von: 5, art: verheiratet, zu: 6}
+      - {von: 5, art: "wohl Großmutter", zu: 1}
+      - {von: 7, art: "wohl Verwandter", zu: 2}
+  - nr: 3
+    art: taufe
+    datum: 1767-09-06
+    ereignis: 1767-09-01
+    bild: [1]
+    rand: "Bapt de marie {…} portal"
+    titel: "Marie Portal"
+    original: |-
+      L'an mil sept cens soixante sept et le sixieme jour du mois de septembre
+      a eté Baptisée par moy soussigné marie portal née le premier du susdit
+      mois du legitime mariage de Raymond {por} portal travailleur et de
+      Raymonde crabié h<abita>nts de cette ville, elle a eu pour parrain m<onsieu>r jean
+      Loubradou etudiant en quatrieme signé avec moy, et pour marraine marie
+      Lafargue h<abitan>te de la paroisse de S<ain>t vincents non signée pour ne sçavoir   Caussil p<res>tre vic<aire>
+      loubradou
+    uebersetzung: |-
+      Im Jahr 1767, am sechsten Tag des Monats September, ist von mir, dem Unterzeichneten, Marie Portal getauft worden, geboren am Ersten desselben Monats aus der rechtmäßigen Ehe des Raymond Portal, Arbeiter, und der Raymonde Crabié, Einwohner dieser Stadt. Ihr Pate war Herr Jean Loubradou, Schüler der vierten Klasse, der mit mir unterschrieben hat, ihre Patin Marie Lafargue aus der Pfarrei Saint-Vincent, die nicht unterschrieben hat, weil sie es nicht kann. Caussil, Priester, Vikar – Loubradou.
+    personen:
+      - {nr: 1, name: "marie portal", vn: Marie, nn: Portal, rolle: kind, g: w, ort: Réalville}
+      - {nr: 2, name: "Raymond portal", vn: Raymond, nn: Portal, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", ort: Réalville}
+      - {nr: 3, name: "Raymonde crabié", vn: Raymonde, nn: Crabié, rolle: mutter, g: w, ort: Réalville}
+      - {nr: 4, name: "m.r jean Loubradou", vn: Jean, nn: Loubradou, rolle: pate, g: m, beruf: "étudiant en quatrième (Schüler der vierten Klasse)", stand: Monsieur, unterschrift: ja}
+      - {nr: 5, name: "marie Lafargue", vn: Marie, nn: Lafargue, rolle: patin, g: w, ort: Saint-Vincent, unterschrift: nein}
+  - nr: 4
+    art: begraebnis
+    datum: 1767-09-16
+    ereignis: 1767-09-15
+    bild: [1]
+    rand: "mort de pierre Corbier"
+    titel: "Pierre Corbié, drei Jahre"
+    original: |-
+      L'an mil Sept Cent soixante Sept Et Le Seisieme Jour du mois de 7bre
+      Le corps de pierre corbié fils de fû pierre corbié travailleur, et
+      d'antoinette masciel [Marciel?] Epouse de Jean Rouere Bordier de m<onsieu>r Lhospital
+      decedé La veille du Susd<it> Jour agé d'environ trois ans a eté inhumé
+      par moi Soussigné dans Le cimetiere de cette par<ois>se En presence
+      du Susd<it> Rouere et de Jean Servieres carillonneur non Signés pour ne
+      sçavoir de ce Requis   espaniel curé S<ain>te cather<ine> de S<ain>t mariel
+    uebersetzung: |-
+      Im Jahr 1767, am sechzehnten Tag des Monats September, ist der Leichnam des Pierre Corbié, Sohn des verstorbenen Pierre Corbié, Arbeiter, und der Antoinette Masciel [Marciel?], jetzt Ehefrau des Jean Rouère, Pachtbauer des Herrn Lhospital, verstorben am Tag zuvor, etwa drei Jahre alt, von mir, dem Unterzeichneten, auf dem Friedhof dieser Pfarrei begraben worden, in Gegenwart des genannten Rouère und des Glöckners Jean Servières, die auf Aufforderung nicht unterschrieben haben, weil sie es nicht können. Espaniel, Pfarrer von Sainte-Catherine de Saint-Mariel.
+    personen:
+      - {nr: 1, name: "pierre corbié", vn: Pierre, nn: Corbié, rolle: verstorben, g: m, alter: 3, ort: Réalville}
+      - {nr: 2, name: "fû pierre corbié", vn: Pierre, nn: Corbié, rolle: vater, g: m, beruf: "travailleur (Arbeiter)", lebt: nein}
+      - {nr: 3, name: "antoinette masciel", vn: Antoinette, nn: Marciel, rolle: mutter, g: w, lesung: unsicher, varianten: [Masciel]}
+      - {nr: 4, name: "Jean Rouere", vn: Jean, nn: Rouère, rolle: zeuge, g: m, beruf: "bordier de M. Lhospital (Pachtbauer)", unterschrift: nein}
+      - {nr: 5, name: "m.r Lhospital", nn: Lhospital, rolle: erwaehnt, g: m, stand: Monsieur}
+      - {nr: 6, name: "Jean Servieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+      - {nr: 7, name: "espaniel curé", vn: Dominique, nn: Espanel, rolle: priester, g: m, beruf: "curé de Sainte-Catherine de Saint-Mariel (Pfarrer)", unterschrift: ja}
+    beziehungen:
+      - {von: 4, art: verheiratet, zu: 3}
+  - nr: 5
+    art: begraebnis
+    datum: 1767-09-17
+    ereignis: 1767-09-16
+    bild: [1]
+    rand: "mort de marie savy"
+    titel: "Marie Savy, Witwe des Raymond Verbier"
+    original: |-
+      L'an mil sept cens soizante sept et le dix sept du mois de septembre dans le
+      cimetiere de cette parroisse à eté enterrée marie savy veuve de
+      Raymond verbier Brassier decedé le jour d'hier au hameaux de grezel sur la
+      presante parroisse agée d'environ quatre vingt ans ont eté presents à sa
+      sepulture jean verbier Brassier habitant du dit grezel et jean Cervieres
+      Carrilioneur habitant de cette ville qui requis de signer ont dit ne
+      sçavoir.   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1767, am 17. des Monats September, ist auf dem Friedhof dieser Pfarrei Marie Savy begraben worden, Witwe des Tagelöhners Raymond Verbier, verstorben am gestrigen Tag im Weiler Grezel in dieser Pfarrei, etwa achtzig Jahre alt. Beim Begräbnis waren Jean Verbier, Tagelöhner, wohnhaft im genannten Grezel, und Jean Cervières, Glöckner, wohnhaft in dieser Stadt, zugegen, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "marie savy", vn: Marie, nn: Savy, rolle: verstorben, g: w, alter: 80, ort: "Grezel (Réalville)"}
+      - {nr: 2, name: "Raymond verbier", vn: Raymond, nn: Verbier, rolle: ehemann, g: m, beruf: "brassier (Tagelöhner)", lebt: nein}
+      - {nr: 3, name: "jean verbier", vn: Jean, nn: Verbier, rolle: zeuge, g: m, beruf: "brassier (Tagelöhner)", ort: "Grezel (Réalville)", unterschrift: nein}
+      - {nr: 4, name: "jean Cervieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 6
+    art: begraebnis
+    datum: 1767-09-17
+    ereignis: 1767-09-16
+    bild: [1, 2]
+    rand: "mort de jean Lafon"
+    titel: "Jean Lafon, in der Kirche begraben"
+    original: |-
+      L'an mil sept cens soizante sept et le dix sept du mois de septembre dans
+      dans [sic] l'eglise de cette parroisse à eté enterré jean Lafon fils de fû jean
+      Lafon laboureur habitant du hameau de belsoulel, et de marie sahuc
+      ||
+      mariez decedé le jour d'hier sur la presante parroisse agé d'environ douze
+      ans. ont eté presents à sa sepulture jean vignes laboureur habitant du
+      susdit hameau de Belsoulel, et jean Cervieres Carrilioneur habitant de
+      cette ville qui requis de signer ont dit ne scavoir   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1767, am 17. des Monats September, ist in der Kirche dieser Pfarrei Jean Lafon begraben worden, Sohn des verstorbenen Jean Lafon, Bauer, wohnhaft im Weiler Belsoulel, und der Marie Sahuc, Eheleute, verstorben am gestrigen Tag in dieser Pfarrei, etwa zwölf Jahre alt. Beim Begräbnis waren Jean Vignes, Bauer, wohnhaft im genannten Weiler Belsoulel, und Jean Cervières, Glöckner, wohnhaft in dieser Stadt, zugegen, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "jean Lafon", vn: Jean, nn: Lafon, rolle: verstorben, g: m, alter: 12, ort: "Belsoulel (Réalville)"}
+      - {nr: 2, name: "fû jean Lafon", vn: Jean, nn: Lafon, rolle: vater, g: m, beruf: "laboureur (Bauer)", ort: "Belsoulel (Réalville)", lebt: nein}
+      - {nr: 3, name: "marie sahuc", vn: Marie, nn: Sahuc, rolle: mutter, g: w, ort: "Belsoulel (Réalville)"}
+      - {nr: 4, name: "jean vignes", vn: Jean, nn: Vignes, rolle: zeuge, g: m, beruf: "laboureur (Bauer)", ort: "Belsoulel (Réalville)", unterschrift: nein}
+      - {nr: 5, name: "jean Cervieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 7
+    art: begraebnis
+    datum: 1767-09-18
+    ereignis: 1767-09-17
+    bild: [2]
+    rand: "mor. d'antoine fort"
+    titel: "Antoine Fort, anderthalb Jahre"
+    original: |-
+      L'an mil sept cens soizante sept et le dix huit du mois de septembre dans le
+      cimetiere de cette parroisse à eté enterré antoine fort fils d'antoine
+      fort laboureur, et de guilhaumette gardés mariez habitans du hameau de
+      grezel presante parroisse decedé le jour d'hier agé d'environ dix huit mois
+      ont eté presents à sa sepulture antoine fort son pere, et jean Cervieres
+      carrilioneur habitant de cette ville qui requis de signer ont dit ne
+      scavoir   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1767, am 18. des Monats September, ist auf dem Friedhof dieser Pfarrei Antoine Fort begraben worden, Sohn des Bauern Antoine Fort und der Guillaumette Gardés, Eheleute im Weiler Grezel in dieser Pfarrei, verstorben am gestrigen Tag, etwa achtzehn Monate alt. Beim Begräbnis waren sein Vater Antoine Fort und der Glöckner Jean Cervières, wohnhaft in dieser Stadt, zugegen, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "antoine fort", vn: Antoine, nn: Fort, rolle: verstorben, g: m, alter: 1.5, ort: "Grezel (Réalville)"}
+      - {nr: 2, name: "antoine fort", vn: Antoine, nn: Fort, rolle: vater, g: m, beruf: "laboureur (Bauer)", ort: "Grezel (Réalville)", unterschrift: nein, lebt: ja}
+      - {nr: 3, name: "guilhaumette gardés", vn: Guillaumette, nn: Gardés, rolle: mutter, g: w, ort: "Grezel (Réalville)"}
+      - {nr: 4, name: "jean Cervieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 8
+    art: begraebnis
+    datum: 1767-09-21
+    ereignis: 1767-09-20
+    bild: [2]
+    rand: "Mor. de dlle marie Larieu"
+    titel: "Marie Larrieu, Tochter der Marthe Cabos, in der Kirche begraben"
+    original: |-
+      L'an mil sept cens soizante sept et le vingt un septembre dans l'eglise de
+      cette parroisse à eté enterrée demoiselle marie [Lücke] Larrieu fille
+      de m<aîtr>e pierre Larrieu notaire royal habitant de cette ville, et de demoiselle
+      marthe Cabos mariez decedée le jour d'hier sur la presante parroisse
+      agée d'environ quinze mois. ont eté presents à sa sepulture m<aîtr>e dominique
+      espanel signé et jean Cervieres Carrilioneur habitans de cette ville qui requis
+      de signer ont dit ne sçavoir   gisbert prieur   espaniel curé
+    uebersetzung: |-
+      Im Jahr 1767, am 21. September, ist in der Kirche dieser Pfarrei Demoiselle Marie [Lücke] Larrieu begraben worden, Tochter des Maître Pierre Larrieu, königlicher Notar, wohnhaft in dieser Stadt, und der Demoiselle Marthe Cabos, Eheleute, verstorben am gestrigen Tag in dieser Pfarrei, etwa fünfzehn Monate alt. Beim Begräbnis waren Maître Dominique Espanel, der unterschrieben hat, und der Glöckner Jean Cervières, beide wohnhaft in dieser Stadt, zugegen. Cervières erklärte auf die Aufforderung zu unterschreiben, es nicht zu können. Gisbert, Prior – Espaniel, Pfarrer.
+    anmerkungen:
+      - "Marie starb zwanzig Tage nach der Taufe ihres Bruders (Nr. 2). Mit etwa fünfzehn Monaten ist sie um Juni 1766 geboren."
+      - "Hinter „marie“ ließ der Prior Platz für einen zweiten Vornamen und trug ihn nie nach."
+      - "Das Kind des Notars liegt in der Kirche. Von den sieben Toten, deren Einträge auf diesen beiden Seiten erhalten sind, gilt das sonst nur für den Bauernsohn Jean Lafon (Nr. 6)."
+    personen:
+      - {nr: 1, name: "demoiselle marie Larrieu", vn: Marie, nn: Larrieu, rolle: verstorben, g: w, alter: 1.25, stand: Demoiselle, ort: Réalville}
+      - {nr: 2, name: "m.e pierre Larrieu", vn: Pierre, nn: Larrieu, rolle: vater, g: m, beruf: "notaire royal (königlicher Notar)", stand: Maître, ort: Réalville, lebt: ja}
+      - {nr: 3, name: "demoiselle marthe Cabos", vn: Marthe, nn: Cabos, rolle: mutter, g: w, stand: Demoiselle, ort: Réalville, lebt: ja}
+      - {nr: 4, name: "m.e dominique espanel", vn: Dominique, nn: Espanel, rolle: zeuge, g: m, beruf: "curé (Pfarrer)", stand: Maître, ort: Réalville, unterschrift: ja}
+      - {nr: 5, name: "jean Cervieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 9
+    art: begraebnis
+    datum: 1767-09-22
+    ereignis: 1767-09-21
+    bild: [2]
+    rand: "mor. d'antoine souloun-iac"
+    titel: "Antoine Souloumiac, Bauer"
+    original: |-
+      L'an mil sept cens soizante sept, et le vingt deux du mois de septembre
+      à eté enterré dans le cimetiere de cette parroisse antoine souloumiac
+      laboureur epous de marie Lengou habitant de douairac presante
+      parroisse decedé le jour d'hier au dit douairac agé d'environ cinquante
+      ans. ont eté presents à sa sepulture Bernard Mieulet [?] laboureur
+      habitant du dit douairac, et jean Cervieres Carrilioneur habitant de cette
+      ville qui requis de signer ont dit ne sçavoir   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1767, am 22. des Monats September, ist auf dem Friedhof dieser Pfarrei Antoine Souloumiac begraben worden, Bauer, Ehemann der Marie Lengou, wohnhaft in Douairac in dieser Pfarrei, verstorben am gestrigen Tag im genannten Douairac, etwa fünfzig Jahre alt. Beim Begräbnis waren Bernard Mieulet [?], Bauer, wohnhaft im genannten Douairac, und der Glöckner Jean Cervières, wohnhaft in dieser Stadt, zugegen, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "antoine souloumiac", vn: Antoine, nn: Souloumiac, rolle: verstorben, g: m, alter: 50, beruf: "laboureur (Bauer)", ort: "Douairac (Réalville)", varianten: [Soulouniac]}
+      - {nr: 2, name: "marie Lengou", vn: Marie, nn: Lengou, rolle: ehefrau, g: w, ort: "Douairac (Réalville)", lesung: unsicher, varianten: [Hengou]}
+      - {nr: 3, name: "Bernard Mieulet", vn: Bernard, nn: Mieulet, rolle: zeuge, g: m, beruf: "laboureur (Bauer)", ort: "Douairac (Réalville)", unterschrift: nein, lesung: unsicher, varianten: [Mialet, Mrulet]}
+      - {nr: 4, name: "jean Cervieres", vn: Jean, nn: Serrières, rolle: zeuge, g: m, beruf: "carillonneur (Glöckner)", ort: Réalville, unterschrift: nein}
+  - nr: 10
+    art: begraebnis
+    datum: 1767-09-27
+    ereignis: 1767-09-26
+    bild: [2]
+    rand: "mort de pierre andrieu"
+    titel: "Pierre Andrieu, Tagelöhner"
+    original: |-
+      L'an mil sept cens soizante sept, et le vingt sept du mois de
+      septembre à eté enterré dans le cimetiere de cette parroisse pierre
+      andrieu Brassier epous de guilhaumete souloumiac mariez habitante
+      du hameau de douairac presante parroisse decedé le jour d'hier
+      sur la presante parroisse agé d'environ quarante cinq ans ont eté
+      presents à sa sepulture Bernard Cuquel laboureur, et Bertrand
+      querci aussi laboureurs habitants de la dite parroisse qui requis de
+      signer ont dit ne sçavoir   gisbert prieur
+    uebersetzung: |-
+      Im Jahr 1767, am 27. des Monats September, ist auf dem Friedhof dieser Pfarrei Pierre Andrieu begraben worden, Tagelöhner, Ehemann der Guillaumette Souloumiac, wohnhaft im Weiler Douairac in dieser Pfarrei, verstorben am gestrigen Tag in dieser Pfarrei, etwa fünfundvierzig Jahre alt. Beim Begräbnis waren Bernard Cuquel, Bauer, und Bertrand Querci, ebenfalls Bauer, beide aus dieser Pfarrei, zugegen, die auf die Aufforderung zu unterschreiben erklärten, es nicht zu können. Gisbert, Prior.
+    personen:
+      - {nr: 1, name: "pierre andrieu", vn: Pierre, nn: Andrieu, rolle: verstorben, g: m, alter: 45, beruf: "brassier (Tagelöhner)", ort: "Douairac (Réalville)"}
+      - {nr: 2, name: "guilhaumete souloumiac", vn: Guillaumette, nn: Souloumiac, rolle: ehefrau, g: w, ort: "Douairac (Réalville)"}
+      - {nr: 3, name: "Bernard Cuquel", vn: Bernard, nn: Cuquel, rolle: zeuge, g: m, beruf: "laboureur (Bauer)", ort: Réalville, unterschrift: nein}
+      - {nr: 4, name: "Bertrand querci", vn: Bertrand, nn: Querci, rolle: zeuge, g: m, beruf: "laboureur (Bauer)", ort: Réalville, unterschrift: nein}

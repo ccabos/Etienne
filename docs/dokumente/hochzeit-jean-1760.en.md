@@ -105,7 +105,7 @@ The tax administration kept a list of all marriage contracts. Jean's is in it:
 | Fact | Details |
 |------|---------|
 | **Father** | Laurent Cabos (identical to Etienne's father) |
-| **Birth** | unknown; presumably about 1730, because his wife was born about 1730 |
+| **Birth** | unknown; presumably between 1731 and 1736. His sister [Marthe](sterbeeintrag-marthe-1804.md) was probably born about 1730, and he is not among the baptisms in Caussade from January 1737 on |
 | **Marriage** | February 8, 1760, marriage contract February 3 or 11 |
 | **Wife** | Jeanne Fournier (about 1730 - 1797) |
 | **Occupation** | Merchant (marchand), according to the tax list of 1760 and his wife's death entry of 1797 |
@@ -116,7 +116,8 @@ The tax administration kept a list of all marriage contracts. Jean's is in it:
 
 ```
 1729    - Laurent Cabos marries Marie Rey
-c. 1730 - Jean Cabos born (estimated)
+c. 1730 - Marthe Cabos born
+1731/36 - Jean Cabos born (estimated)
 1737    - Etienne Cabos born (July 9)
 1760    - Jean Cabos marries Jeanne Fournier (February)
 1761    - Arrest of Pastor Rochette in Caussade (September)
@@ -154,7 +155,8 @@ This page used to rely on a death certificate of 1796. That evidence falls away,
 | **Laurent Cabos** | Father | ? - between 1760 and 1771 | Marriage 1729, Marriage contract Jean 1760, [Marriage Anne 1771](hochzeit-anne-1771.md) ("feus") |
 | **Marie Rey** | Mother | ? - probably before October 1771 | Marriage 1729, Marriage Anne 1771 |
 | **??? Cabos** | "Older brother" (condemned in effigy, fled?) | before 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Son | ca. 1730? - before December 1797 | Marriage 1760, death of his widow 1797 |
+| **[Marthe Cabos](sterbeeintrag-marthe-1804.md)** | Daughter | about 1730 - May 29, 1804 | Death 1804 |
+| **Jean Cabos** | Son | ca. 1731-1736? - before December 1797 | Marriage 1760, death of his widow 1797 |
 | **Etienne Cabos** | Son | 1737-1808 | Baptism 1737, Death Berlin 1808 |
 | **[Pierre Cabos](taufe-pierre-1740.md)** | Son | 1747 - ? | Baptism 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | 1742 - ? | Baptism 1742, marriage 1771 |

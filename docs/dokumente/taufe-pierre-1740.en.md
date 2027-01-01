@@ -44,7 +44,7 @@
 
 | Name | Birth Year | Age Relative to Etienne | Fate |
 |------|-------------|--------------------------|-----------|
-| **Jean Cabos** | about 1730? | probably older | † before December 1797, Caussade |
+| **Jean Cabos** | 1731-1736? | probably older | † before December 1797, Caussade |
 | **Etienne Cabos** | 1737 | - | †1808 Berlin |
 | **Pierre Cabos** | 1747 | 10 years younger | ? |
 
@@ -80,7 +80,8 @@ The chapter [The Network](../netzwerk.md) shows how the Delpechs fit into the fa
 | **Laurent/Laurens Cabos** | Father | ? - between 1760 and 1771 | Marriage 1729, Baptisms, [Marriage Anne 1771](hochzeit-anne-1771.md) ("feus") |
 | **Marie Rey** | Mother | ? - probably before October 1771 | Marriage 1729, Baptisms, Marriage Anne 1771 |
 | **??? Cabos** | Eldest son? | before 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Son | ca. 1730? - before 12/1797 | [Marriage 1760](hochzeit-jean-1760.md) |
+| **[Marthe Cabos](sterbeeintrag-marthe-1804.md)** | Daughter | about 1730 - 1804 | Death 1804 |
+| **Jean Cabos** | Son | ca. 1731-1736? - before 12/1797 | [Marriage 1760](hochzeit-jean-1760.md) |
 | **Etienne Cabos** | Son | 1737 - 1808 | Baptism 1737, Death Berlin |
 | **Pierre Cabos** | Son | 1747 - ? | Baptism 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Daughter | 1742 - ? | Baptism 1742, marriage 1771 |

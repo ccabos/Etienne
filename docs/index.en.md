@@ -82,7 +82,14 @@ The day after his birth, on July 10, 1737, little Etienne was baptized. His godf
 
 It could not be taken for granted that Etienne would grow up. Of the 99 children baptized in Caussade in 1737, at least 44 were dead by the end of 1742. One of them was Pierre, the son of Jeanne Cabos and the lawyer Jean Teulières, probably Etienne's cousin.
 
-Etienne had at least two brothers and one sister: **Jean Cabos**, who married **Jeanne Fournier** in Caussade in February 1760, and died before December 1797, **Pierre Cabos**, who was baptized on November 1, 1747 - ten years after Etienne -, and **Anne Cabos** ([born on September 20, 1742](dokumente/hochzeit-anne-1771.md#annes-baptism-1742)), who married **Pierre Lacombe** on October 2, 1771 in Saint-Jean de Réalville near Caussade. Jean's wedding was performed by Protestant pastor Lafond "in the Désert" (underground) - an act of religious resistance at a time when Protestantism was forbidden. Anne's marriage entry of 1771 also reveals an important detail: the father Laurens is recorded there as deceased - **he therefore died between 1760 and 1771**. The word *"feus"* is in the plural, so the mother was probably no longer alive either. One brother, whose first name is not recorded, died in the Caribbean on December 11, 1769, according to the [town history by Galabert and Boscus](caussade.md#two-brothers) (1908, p. 258). Whether this was Pierre or a further brother is not known.
+Etienne had at least four brothers and sisters:
+
+- **Marthe**, born about 1730 and probably the eldest. She was the wife of the notary Pierre Larrieu in Réalville and [died there in 1804](dokumente/sterbeeintrag-marthe-1804.md).
+- **Jean**, a merchant in Caussade. He [married Jeanne Fournier in February 1760](dokumente/hochzeit-jean-1760.md) and died before December 1797. They were married by the Protestant pastor Lafond "in the Désert", that is, underground - an act of religious resistance at a time when Protestantism was forbidden.
+- **Anne**, [born on September 20, 1742](dokumente/hochzeit-anne-1771.md#annes-baptism-1742). On October 2, 1771, in Saint-Jean de Réalville, she married Pierre Lacombe, a notary's son.
+- **Pierre**, [baptized on November 1, 1747](dokumente/taufe-pierre-1740.md), ten years after Etienne.
+
+Anne's marriage entry reveals an important detail: the father Laurens is recorded there as deceased - **he therefore died between 1760 and 1771**. The word *"feus"* is in the plural, so the mother was probably no longer alive either. One brother, whose first name is not recorded, died in the Caribbean on December 11, 1769, according to the [town history by Galabert and Boscus](caussade.md#two-brothers) (1908, p. 258). Whether this was Pierre or a further brother is not known.
 
 ### Where the Family Stood
 
@@ -106,7 +113,7 @@ Their living probably also rested on the work of others. In 1734 a "Sieur Cabos"
 
 ### A Network Reaching to Berlin
 
-Godparents, witnesses and families related by marriage show whom the Cabos could rely on. Nearby these were merchants, surgeons, notaries and a lawyer. Further away the connections ran in two directions:
+Godparents, witnesses and families related by marriage show whom the Cabos could rely on. Nearby these were merchants, surgeons, notaries and a lawyer. Both sisters married into notary families. Further away the connections ran in two directions:
 
 - **To the Caribbean:** Pierre's godfather was living on the island of Grenada in 1747. Etienne's brother died in 1769 in the hospital of Cap-Français in today's Haiti. The wealth of these islands rested on slave labour. There is no evidence that the Cabos took part in the slave trade.
 - **To the north:** Jean's wife Jeanne Fournier was the niece of the cloth manufacturer Antoine Thuet. Thomas Thuet probably came from the same family; in Caussade he bought wine for his uncle Palmié in Berlin. The Palmié, too, came from Caussade. The two families intermarried: in 1739 the wigmaker Jacques Thuet and his wife, a Demoiselle Palmié, had a daughter baptized there. Two years later the Berlin Palmié himself was very probably [godfather to a child in Caussade](caussade.md#wine-sugar-and-the-slave-trade).
@@ -165,6 +172,14 @@ That Etienne followed these connections is conjecture. But it would explain why 
     Marriage entry of Anne Cabos and Pierre Lacombe
 
     [→ To the document](dokumente/hochzeit-anne-1771.md)
+
+-   [![Death entry Marthe 1804](images/sterbeeintrag-marthe-1804.jpg){ width="200" }](dokumente/sterbeeintrag-marthe-1804.md)
+
+    **Death Entry Marthe 1804**
+
+    Marthe Cabos, Etienne's eldest sister, wife of the notary Larrieu
+
+    [→ To the document](dokumente/sterbeeintrag-marthe-1804.md)
 
 </div>
 

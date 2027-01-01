@@ -46,14 +46,14 @@ Der weitere Text vermerkt:
 - Ein **Ehehindernis der Blutsverwandtschaft im dritten Grad** ("empêchement dirimant du troisième au troisième degré de consanguinité"), das durch eine **Dispens des Bischofs von Cahors** ("Monseigneur l'Evêque de Cahors") aufgehoben wurde
 - Einen **Ehevertrag**, aufgenommen von Notar Larrieu in Réalville
 - Als Zeugen u.a. Géraud Lacombe, Cousin des Bräutigams
-- Unter den Unterschriften eine **"Cabos de Larrieu"**, vermutlich eine Verwandte Annes und Frau des Notars Larrieu. Schon 1730 unterschrieb in Réalville umgekehrt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos"), 1739 noch einmal in Caussade
+- Unter den Unterschriften eine **"Cabos de Larrieu"**. Das ist Annes Schwester [Marthe](sterbeeintrag-marthe-1804.md), die Frau des Notars Larrieu. Schon 1730 unterschrieb in Réalville umgekehrt Marianne Larrieu als Frau eines Cabos ("Larieu de cabos"), 1739 noch einmal in Caussade
 
 ---
 
 ## Bedeutung: Anne Cabos - Etiennes Schwester
 
 !!! warning "Wichtige Entdeckung"
-    Dieses Dokument beweist, dass Etienne Cabos auch eine **Schwester namens Anne** hatte - und es liefert nebenbei die einzige bekannte Eingrenzung des Todesdatums der Eltern!
+    Dieses Dokument beweist, dass Etienne Cabos eine jüngere **Schwester namens Anne** hatte - und es liefert nebenbei die einzige bekannte Eingrenzung des Todesdatums der Eltern!
 
 ### Was wir über Anne wissen
 
@@ -112,7 +112,8 @@ Anders als Bruder Jean, der 1760 "im Désert" (im Untergrund) protestantisch get
 | **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag 1760, Heirat Anne 1771 ("feus") |
 | **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Taufen, Heirat Anne 1771 ("feus") |
 | **??? Cabos** | Ältester Sohn? (in effigie verurteilt, geflohen?) | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
+| **[Marthe Cabos](sterbeeintrag-marthe-1804.md)** | Tochter | um 1730 - 29. Mai 1804 | Taufe und Begräbnis ihrer Kinder 1767, Tod 1804 |
+| **Jean Cabos** | Sohn | ca. 1731-1736? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin 1808 |
 | **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
 | **Anne Cabos** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |

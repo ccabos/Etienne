@@ -1,0 +1,112 @@
+seite:
+  id: MZ1843
+  titel: "Montalzat, Heiratsaufgebote, Juni 1843"
+  ort: Montalzat
+  quellenart: Zivilstandsregister (kein Kirchenbuch)
+  jahr: 1843
+  sprache: Französisch
+  schreiber: "Jean-Baptiste Raynal, Bürgermeister"
+  bilder:
+    - {datei: seite-1.jpg, herkunft: "im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen", original: "IMG_0572.jpeg"}
+  archiv: "vermutlich Archives départementales de Tarn-et-Garonne, Montalzat, über Ancestry"
+  signatur: null
+  link: null
+  status: "vollständig gelesen, zweite Lesung offen"
+  bemerkungen:
+    - "**Gehört nicht zur Familie.** Die Marthe Cabos dieser Seite lebte 1843 mit ihrem Mann Antoine Marciel in Montalzat. Etiennes Schwester Marthe war 1804 in Réalville gestorben (R1804-2)."
+    - "Stempelpapier, „Timbre royal“ zu 1 Franc 25."
+eintraege:
+  - nr: 1
+    art: aufgebot
+    datum: 1843-06-04
+    bild: [1]
+    rand: "N.o 24 2.e entre Perié Charles et Marie Tournou"
+    titel: "Charles Périé und Marie Tournou, zweites Aufgebot"
+    original: |-
+      L'an mil huit cent quarante trois, le quatre juin, jour de dimanche nous
+      Jean Baptiste Raynal, Maire officier de l'etat civil de la commune
+      de Montalzat, canton de Montpezat département de Tarn et Garonne
+      après nous être transporté devant la principale porte d'entrée de notre
+      maison commune, à l'heure de midi avons annoncé et publié pour la seconde
+      fois qu'il y a promesse de mariage entre charles Perié cultivateur agé de
+      [Lücke] ans domicilié avec ses parents, au lieu de Clop sur cette commune
+      majeur fils de Jean Pierre Perié cultivateur et de Margueritte Roux sans
+      profession d'une part; et Marie Tournou, sans profession agée de trente huit
+      ans, domiciliée au lieu des Escaliés commune d'auty, fille majeure de Guillaume
+      Tournou cultivateur domicilié au lieu de la figuayrade [?] commune de Montpezat,
+      et de feue Marie Estampes mariés d'autre part; laquelle publication lue à haute
+      et intelligible voix, a été de suite affichée à la porte de la maison commune;
+      de quoi avons dressé acte.   Raynal maire
+    uebersetzung: |-
+      Im Jahr 1843, am 4. Juni, einem Sonntag, haben wir, Jean-Baptiste Raynal, Bürgermeister und Standesbeamter der Gemeinde Montalzat, Kanton Montpezat, Département Tarn-et-Garonne, uns um zwölf Uhr mittags vor das Haupttor unseres Gemeindehauses begeben und zum zweiten Mal bekannt gemacht, dass ein Eheversprechen besteht zwischen Charles Périé, Bauer, [Lücke] Jahre alt, wohnhaft bei seinen Eltern in Clop in dieser Gemeinde, volljähriger Sohn des Bauern Jean-Pierre Périé und der Marguerite Roux, ohne Beruf, einerseits, und Marie Tournou, ohne Beruf, achtunddreißig Jahre alt, wohnhaft in Les Escaliés, Gemeinde Auty, volljährige Tochter des Bauern Guillaume Tournou, wohnhaft in La Figuayrade [?], Gemeinde Montpezat, und der verstorbenen Marie Estampes, Eheleute, andererseits. Die Bekanntmachung wurde laut und verständlich verlesen und sogleich an der Tür des Gemeindehauses angeschlagen. Darüber haben wir diese Urkunde aufgesetzt. Raynal, Bürgermeister.
+    personen:
+      - {nr: 1, name: "charles Perié", vn: Charles, nn: Périé, rolle: braeutigam, g: m, beruf: "cultivateur (Bauer)", ort: "Clop (Montalzat)"}
+      - {nr: 2, name: "Marie Tournou", vn: Marie, nn: Tournou, rolle: braut, g: w, alter: 38, ort: "Les Escaliés (Auty)"}
+      - {nr: 3, name: "Jean Pierre Perié", vn: "Jean Pierre", nn: Périé, rolle: vater_braeutigam, g: m, beruf: "cultivateur (Bauer)", ort: "Clop (Montalzat)", lebt: ja}
+      - {nr: 4, name: "Margueritte Roux", vn: Marguerite, nn: Roux, rolle: mutter_braeutigam, g: w, ort: "Clop (Montalzat)", lebt: ja}
+      - {nr: 5, name: "Guillaume Tournou", vn: Guillaume, nn: Tournou, rolle: vater_braut, g: m, beruf: "cultivateur (Bauer)", ort: Montpezat, lebt: ja}
+      - {nr: 6, name: "feue Marie Estampes", vn: Marie, nn: Estampes, rolle: mutter_braut, g: w, lebt: nein}
+      - {nr: 7, name: "Jean Baptiste Raynal", vn: "Jean Baptiste", nn: Raynal, rolle: beamter, g: m, beruf: "maire (Bürgermeister)", ort: Montalzat, unterschrift: ja}
+  - nr: 2
+    art: aufgebot
+    datum: 1843-06-18
+    bild: [1]
+    rand: "N.o 25 1ere entre Souliac Pierre et Marie Marciel"
+    titel: "Pierre Souliac und Marie Marciel, erstes Aufgebot"
+    original: |-
+      L'an mil huit cent quarante trois, le dix huit juin, jour de dimanche, nous
+      Jean Baptiste Raynal, Maire officier de l'état civil de la commune de Montalzat
+      canton de Montpezat, département de Tarn et Garonne, après nous être transporté
+      devant la principale porte d'entrée de notre maison commune, à l'heure de midi avons
+      annoncé et publié pour la première fois, qu'il y a promesse de mariage entre
+      Pierre Souliac cultivateur, agé de vingt six ans domicilié avec son père au lieu de
+      Barthou sur cette commune, majeur fils de Pons Souliac aussi cultivateur et
+      de feue Marthe Courrejou mariés d'une part; et Marie Marciel, sans profession
+      agée de vingt un ans, domiciliée avec ses parents au lieu de las Cavalières sur
+      cette commune, fille majeure d'Antoine Marciel cultivateur et de Marthe Cabos
+      sans profession mariés d'autre part; laquelle publication lue à haute et intelligible
+      voix, a été de suite affichée à la porte de la maison commune. De quoi avons dressé
+      acte.   Raynal maire
+    uebersetzung: |-
+      Im Jahr 1843, am 18. Juni, einem Sonntag, haben wir, Jean-Baptiste Raynal, Bürgermeister und Standesbeamter der Gemeinde Montalzat, Kanton Montpezat, Département Tarn-et-Garonne, uns um zwölf Uhr mittags vor das Haupttor unseres Gemeindehauses begeben und zum ersten Mal bekannt gemacht, dass ein Eheversprechen besteht zwischen Pierre Souliac, Bauer, sechsundzwanzig Jahre alt, wohnhaft bei seinem Vater in Barthou in dieser Gemeinde, volljähriger Sohn des Pons Souliac, ebenfalls Bauer, und der verstorbenen Marthe Courrejou, Eheleute, einerseits, und Marie Marciel, ohne Beruf, einundzwanzig Jahre alt, wohnhaft bei ihren Eltern in Las Cavalières in dieser Gemeinde, volljährige Tochter des Bauern Antoine Marciel und der Marthe Cabos, ohne Beruf, Eheleute, andererseits. Die Bekanntmachung wurde laut und verständlich verlesen und sogleich an der Tür des Gemeindehauses angeschlagen. Darüber haben wir diese Urkunde aufgesetzt. Raynal, Bürgermeister.
+    anmerkungen:
+      - "Diese Marthe Cabos hatte 1843 eine 21-jährige Tochter und lebte noch. Sie ist eine **andere Frau** als Etiennes Schwester, die 1804 mit 74 Jahren starb."
+    personen:
+      - {nr: 1, name: "Pierre Souliac", vn: Pierre, nn: Souliac, rolle: braeutigam, g: m, alter: 26, beruf: "cultivateur (Bauer)", ort: "Barthou (Montalzat)"}
+      - {nr: 2, name: "Marie Marciel", vn: Marie, nn: Marciel, rolle: braut, g: w, alter: 21, ort: "Las Cavalières (Montalzat)"}
+      - {nr: 3, name: "Pons Souliac", vn: Pons, nn: Souliac, rolle: vater_braeutigam, g: m, beruf: "cultivateur (Bauer)", ort: "Barthou (Montalzat)", lebt: ja}
+      - {nr: 4, name: "feue Marthe Courrejou", vn: Marthe, nn: Courrejou, rolle: mutter_braeutigam, g: w, lebt: nein}
+      - {nr: 5, name: "Antoine Marciel", vn: Antoine, nn: Marciel, rolle: vater_braut, g: m, beruf: "cultivateur (Bauer)", ort: "Las Cavalières (Montalzat)", lebt: ja}
+      - {nr: 6, name: "Marthe Cabos", vn: Marthe, nn: Cabos, rolle: mutter_braut, g: w, ort: "Las Cavalières (Montalzat)", lebt: ja}
+      - {nr: 7, name: "Jean Baptiste Raynal", vn: "Jean Baptiste", nn: Raynal, rolle: beamter, g: m, beruf: "maire (Bürgermeister)", ort: Montalzat, unterschrift: ja}
+  - nr: 3
+    art: aufgebot
+    datum: 1843-06-25
+    bild: [1]
+    rand: "N.o 26 2.e entre Souliac Pierre et Marie Marciel"
+    titel: "Pierre Souliac und Marie Marciel, zweites Aufgebot"
+    original: |-
+      L'an mil huit cent quarante trois, le vingt cinq juin, jour de dimanche, nous
+      Jean Baptiste Raynal, Maire officier de l'état-civil de la commune de Montalzat,
+      Canton de Montpezat, département de Tarn et Garonne, après nous être transporté
+      devant la principale porte d'entrée de notre maison commune, à l'heure de midi,
+      avons publié et annoncé pour la seconde fois qu'il y a promesse de mariage
+      entre Pierre souliac cultivateur agé de vingt six ans, domicilié avec son père
+      au lieu de Barthou sur cette commune, majeur fils de Pons Souliac aussi
+      cultivateur et de feue Marthe Courrejou mariés d'une part et Marie Marciel
+      sans profession, agée de vingt un an, domiciliée avec ses parents au lieu de
+      las cavallières sur cette commune; fille majeure d'Antoine Marciel
+      cultivateur et de Marthe Cabos sans profession mariés d'autre part;
+      laquelle publication lue à haute et intelligible voix, a été
+      de suite affichée a la porte de la maison commune. De quoi
+      avons dressé acte.   Raynal maire
+    uebersetzung: |-
+      Im Jahr 1843, am 25. Juni, einem Sonntag: dieselbe Bekanntmachung zum zweiten Mal. Pierre Souliac, Bauer, sechsundzwanzig Jahre alt, wohnhaft bei seinem Vater in Barthou, Sohn des Bauern Pons Souliac und der verstorbenen Marthe Courrejou, und Marie Marciel, ohne Beruf, einundzwanzig Jahre alt, wohnhaft bei ihren Eltern in Las Cavalières, Tochter des Bauern Antoine Marciel und der Marthe Cabos, ohne Beruf, Eheleute. Laut und verständlich verlesen und an der Tür des Gemeindehauses angeschlagen. Raynal, Bürgermeister.
+    personen:
+      - {nr: 1, name: "Pierre souliac", vn: Pierre, nn: Souliac, rolle: braeutigam, g: m, alter: 26, beruf: "cultivateur (Bauer)", ort: "Barthou (Montalzat)"}
+      - {nr: 2, name: "Marie Marciel", vn: Marie, nn: Marciel, rolle: braut, g: w, alter: 21, ort: "Las Cavalières (Montalzat)"}
+      - {nr: 3, name: "Pons Souliac", vn: Pons, nn: Souliac, rolle: vater_braeutigam, g: m, beruf: "cultivateur (Bauer)", ort: "Barthou (Montalzat)", lebt: ja}
+      - {nr: 4, name: "feue Marthe Courrejou", vn: Marthe, nn: Courrejou, rolle: mutter_braeutigam, g: w, lebt: nein}
+      - {nr: 5, name: "Antoine Marciel", vn: Antoine, nn: Marciel, rolle: vater_braut, g: m, beruf: "cultivateur (Bauer)", ort: "Las Cavalières (Montalzat)", lebt: ja}
+      - {nr: 6, name: "Marthe Cabos", vn: Marthe, nn: Cabos, rolle: mutter_braut, g: w, ort: "Las Cavalières (Montalzat)", lebt: ja}
+      - {nr: 7, name: "Jean Baptiste Raynal", vn: "Jean Baptiste", nn: Raynal, rolle: beamter, g: m, beruf: "maire (Bürgermeister)", ort: Montalzat, unterschrift: ja}

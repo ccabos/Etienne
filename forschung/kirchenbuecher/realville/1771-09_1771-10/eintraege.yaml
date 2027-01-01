@@ -155,7 +155,7 @@ eintraege:
       [Unterschriften:] Anne Cabos – P. Lacombe – Lacombe – Espanel, Pfarrer – Hebray – Larrieu – Cabos de Larrieu – Jacquette Lacombe – M. Rey – Marquise Delmas – Lacombe, deputierter Priester – Gisbert, Prior.
     anmerkungen:
       - "„feus“ steht im Plural vor beiden Elternnamen, und Anne handelt als „vollkommen freie Person“ ohne elterliche Einwilligung. Vermutlich waren also beide Eltern tot."
-      - "Unterschrift „Cabos de larrieu“: eine bisher unbekannte Frau namens Cabos, wohl Ehefrau des Notars Larrieu. Anne wohnte seit über einem Jahr in Réalville, möglicherweise bei ihr."
+      - "Unterschrift „Cabos de larrieu“: Das ist Annes Schwester **Marthe Cabos**, die Frau des Notars Pierre Larrieu (R1767-2, R1804-2). Anne wohnte seit über einem Jahr in Réalville, vermutlich bei ihr."
       - "Dritter zu drittem Grad nach kirchlicher Zählung: gemeinsame Urgroßeltern."
       - "Die Unterschrift „M Rey“ kann auch „A Rey“ gelesen werden. Ob es die Mutter Marie Rey ist, bleibt offen. Dagegen spricht der Text: „feus“ steht im Plural, und nur der Bräutigam heiratet mit Einwilligung der Eltern, Anne nicht. Dann wäre es jemand aus der Familie Rey in Réalville. Entscheiden würde der Begräbniseintrag der Mutter oder eine sichere Unterschrift von ihr."
     personen:
@@ -180,8 +180,8 @@ eintraege:
     beziehungen:
       - {von: 9, art: leiblicher Vetter, zu: 1}
       - {von: 1, art: "blutsverwandt im 3. zum 3. Grad", zu: 2}
-      - {von: 12, art: "wohl Ehefrau", zu: 10}
-      - {von: 12, art: "wohl nahe Verwandte", zu: 2}
+      - {von: 12, art: "Ehefrau", zu: 10}
+      - {von: 12, art: "Schwester", zu: 2}
       - {von: 13, art: "wohl Verwandte", zu: 1}
       - {von: 14, art: "wohl Verwandte", zu: 2}
       - {von: 14, art: "dieselbe? eher nicht", zu: 6}

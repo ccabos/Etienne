@@ -37,7 +37,7 @@ Four things stand out:
 | Saint-Geniès | Claire, daughter of the merchant Antoine, is Etienne's godmother in 1737 | Claire marries the schoolmaster Lacoste-Monlausur in 1740, their son Jean is a deputy in Paris in 1791; in 1761 a surgeon on the council |
 | Prunes | Etienne Prunes is Etienne's godfather in 1737 | surgeon; dies in April 1741 and is buried in the parish church, like his daughter. So Etienne Cabos, later a barber and dentist, cannot have learned from him |
 | Rey | family of the mother Marie; "M." or "A. Rey" signs in 1771 | Reys live in Berlin in 1771, uncles of a Palmié; kinship open |
-| Larrieu | in 1730 in Réalville and in 1739 in Caussade Marianne Larrieu signs as the wife of a Cabos ("Larieu de cabos"), in 1771 a "Cabos de Larrieu" signs at Anne's wedding | notary in Réalville; probably related to the Cabos by two marriages |
+| Larrieu | Etienne's sister [Marthe](dokumente/sterbeeintrag-marthe-1804.md) is the wife of the notary Pierre Larrieu and signs at Anne's wedding in 1771 as "Cabos de Larrieu". Conversely, in 1730 in Réalville and in 1739 in Caussade Marianne Larrieu signs as the wife of a Cabos ("Larieu de cabos") | notary in Réalville; related to the Cabos by two marriages |
 | Bribes | Marie Cabos is the wife of the dyer Hugues in 1737 | perhaps another sister of Laurens |
 | Olieu | sharecroppers of Sieur Cabos in Saint-Sernin, 1734 | peasant family with at least six children |
 
@@ -51,7 +51,7 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. The hanging in effigy comes from the letters of the Thuet and Palmié families. For the death the town history of 1908 gives no reference (p. 258); it probably comes from the same letters. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
-**Conjecture** applies to eleven links:
+**Conjecture** applies to ten links:
 
 - The condemned elder brother and the man who died in Cap-Français may be the same person.
 - Antoine Thuet and Thomas Thuet were probably related.
@@ -59,7 +59,6 @@ The same name does not always mean the same family. In the right-hand column, ki
 - Jeanne Thuet, who married Jacques Boudet in 1764, probably belonged to this family too. The list of marriage contracts does not name her parents.
 - Antoine Thuet's wife Jeanne Fournier was probably the aunt of Jean's wife of the same name. This would explain why Antoine is called her uncle in 1760.
 - Agnes Palmié probably belonged to the wine merchant family from Caussade.
-- "Cabos de Larrieu" was probably a sister or aunt of Etienne.
 - Jeanne Cabos, wife of the lawyer Teulières, was probably a sister of Laurens. This would explain why the Teulières are called cousins of the family in 1760.
 - The "Sieur Cabos" with the farm in Saint-Sernin was most likely Laurens. The first name is missing.
 - The doctor Thomas Palmié probably belonged to the same family as the Berlin wine merchants. The exact degree is unknown.

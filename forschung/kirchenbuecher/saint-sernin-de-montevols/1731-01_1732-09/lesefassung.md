@@ -302,7 +302,7 @@ Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1731-8.1 | Jeanne Jourde | verstorben | Gamarre (Réalville); 70 Jahre alt |  |
-| MS1731-8.2 | Mr gisbért prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1731-8.2 | Mr gisbért prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |
 
 
 ## MS1731-9 · Begräbnis · Antoine Lagarde, genannt Gamarre
@@ -327,7 +327,7 @@ de la p‹resen›te par‹ois›se par Moy.   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1731-9.1 | antoine lagarde dit gammarré | verstorben | Gamarre (Réalville); Anfang des Nachnamens undeutlich; Beiname wie der Weiler; 80 Jahre alt |  |
-| MS1731-9.2 | Mr gisbert priéur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1731-9.2 | Mr gisbert priéur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |
 
 
 ## MS1731-10 · Heirat · Pierre Cagnac und Catherine Gary
@@ -364,7 +364,7 @@ Gerlié Curé
 | MS1731-10.3 | bernard gary pere à l'Epouse | Vater der Braut |  | Bernard Gary |
 | MS1731-10.4 | pierre besio | Zeuge/Zeugin |  | Pierre Besio |
 | MS1731-10.5 | pierre longayrou | Zeuge/Zeugin |  |  |
-| MS1731-10.6 | Mr gisbert pr dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1731-10.6 | Mr gisbert pr dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |
 
 
 ## MS1731-11 · Begräbnis · Jeanne Cagnac
@@ -553,7 +553,7 @@ de M‹onsieu›r gisbért priéur de realville par Moy.   Gerlié Curé
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
 | MS1731-16.1 | Jeanne puyol | verstorben | Grésel (Réalville); 43 Jahre alt |  |
-| MS1731-16.2 | Mr gisbért priéur de realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1731-16.2 | Mr gisbért priéur de realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |
 
 
 ## MS1731-17 · Taufe · Marie Miramond

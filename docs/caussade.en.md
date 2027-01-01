@@ -158,7 +158,7 @@ The vicar general also had to give special authorisation.
 | 1760 | Jean Cabos and Jeanne Fournier | contract before a notary and the blessing of a Protestant pastor |
 | 1771 | Anne Cabos and Pierre Lacombe | Catholic, with a dispensation from the bishop |
 
-The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienne's brother Jean no longer did. Their sister Anne married in church again in [1771](dokumente/hochzeit-anne-1771.md).
+The father complied outwardly. In [1760](dokumente/hochzeit-jean-1760.md) Etienne's brother Jean no longer did. The sisters stayed with the Church: Marthe had her son baptised there in [1767](dokumente/sterbeeintrag-marthe-1804.md#the-grandson-laurens), and Anne married there in [1771](dokumente/hochzeit-anne-1771.md).
 
 ### Respected and Well Connected
 
@@ -378,7 +378,7 @@ Thomas Thuet visited his uncle in Berlin in 1766 and returned to Caussade in Dec
 
 So far these are only matching names, and both are common in France. If one of the leads is confirmed, then more than fellow countrymen awaited Etienne in the north. In Stettin they would have been relatives of his godmother, in Berlin relatives of his mother.
 
-Around 1770 there was less to keep him in Caussade than before. One brother had died in the Caribbean, his father was dead and his mother probably too, and his sister married in Réalville in October 1771. In July 1772 Etienne stood at the altar in Stettin.
+Around 1770 there was less to keep him in Caussade than before. One brother had died in the Caribbean, his father was dead and his mother probably too, and both sisters were married, Anne since October 1771. In July 1772 Etienne stood at the altar in Stettin.
 
 !!! warning "Evidence and conjecture"
     The places, the dates and the trade routes are documented. That the merchants brought Etienne to Stettin is conjecture. The authors of 1908 hint at "less honourable motives" for his departure but do not name any.

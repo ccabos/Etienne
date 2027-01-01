@@ -158,7 +158,7 @@ Dazu kam ein Sonderauftrag des Generalvikars.
 | 1760 | Jean Cabos und Jeanne Fournier | Vertrag beim Notar und Segen eines protestantischen Pastors |
 | 1771 | Anne Cabos und Pierre Lacombe | katholisch, mit Dispens des Bischofs |
 
-Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/hochzeit-jean-1760.md) nicht mehr. Die Schwester Anne heiratete [1771](dokumente/hochzeit-anne-1771.md) wieder in der Kirche.
+Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/hochzeit-jean-1760.md) nicht mehr. Die Schwestern blieben bei der Kirche: Marthe ließ dort [1767](dokumente/sterbeeintrag-marthe-1804.md#der-enkel-laurens) ihren Sohn taufen, Anne heiratete dort [1771](dokumente/hochzeit-anne-1771.md).
 
 ### Angesehen und gut vernetzt
 
@@ -378,7 +378,7 @@ Thomas Thuet besuchte 1766 seinen Onkel in Berlin und kam im Dezember nach Causs
 
 Bisher sind das nur gleiche Namen, und beide sind in Frankreich häufig. Sollte sich eine der Spuren bestätigen, dann erwarteten Etienne im Norden nicht nur Landsleute. In Stettin wären es Verwandte seiner Patin gewesen, in Berlin Verwandte seiner Mutter.
 
-Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik gestorben, der Vater war tot, die Mutter vermutlich auch, die Schwester heiratete im Oktober 1771 nach Réalville. Im Juli 1772 stand Etienne in Stettin vor dem Traualtar.
+Um 1770 hielt ihn in Caussade weniger als früher. Ein Bruder war in der Karibik gestorben, der Vater war tot, die Mutter vermutlich auch, und beide Schwestern waren verheiratet, Anne seit Oktober 1771. Im Juli 1772 stand Etienne in Stettin vor dem Traualtar.
 
 !!! warning "Beleg und Vermutung"
     Belegt sind die Orte, die Daten und die Handelswege. Dass Etienne durch die Kaufleute nach Stettin kam, ist eine Vermutung. Die Verfasser von 1908 deuten "weniger rühmliche Gründe" für seinen Weggang an, nennen aber keine.

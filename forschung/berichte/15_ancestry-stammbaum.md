@@ -2,7 +2,7 @@
 
 Stand: 1. Januar 2027. Verglichen ist der Stammbaum bei Ancestry, wie er vor ungefähr einem Jahr war, mit dem, was inzwischen durch Quellen belegt ist. Gemeint sind Laurens Cabos, Marie Rey, ihre Kinder und Etiennes Kinder.
 
-**Kurzfassung.** Sieben Angaben sind falsch oder unbelegt, mehrere fehlen. Eine ist neu für uns und wertvoll: **Marthe Cabos, Frau des Pierre Larrieu.** Sie könnte die „Cabos de Larrieu“ sein, die 1771 bei Annes Hochzeit unterschrieb. Dafür brauchen wir die Quelle aus Ancestry.
+**Kurzfassung.** Sieben Angaben sind falsch oder unbelegt, mehrere fehlen. Eine war neu für uns und hat sich bestätigt: **Marthe Cabos, Frau des Notars Pierre Larrieu, war Etiennes Schwester.** Ihr Sterbeeintrag von 1804 nennt beide Eltern mit Namen.
 
 ## 1. Falsch oder unbelegt
 
@@ -10,7 +10,7 @@ Stand: 1. Januar 2027. Verglichen ist der Stammbaum bei Ancestry, wie er vor ung
 |---|---|---|---|
 | **Marie Cabos**, Frau des Pierre Lacombe | eigene Person neben Anne | **Pierre Lacombes Frau war Anne.** Den Ehemann zu Anne verschieben, Marie löschen. Eine Schwester Marie ist nirgends belegt | Heirat am 2. Oktober 1771 in Saint-Jean de Réalville, mit Annes Unterschrift ([R1771-4](../kirchenbuecher/realville/1771-09_1771-10/lesefassung.md)) |
 | **Pierre Cabos** | 1740 | **geboren und getauft am 1. November 1747** in Caussade | Im Eintrag steht „Mil sept cent quarante sept“ ([C1747-7](../kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md)) |
-| **Jean Cabos**, Geburt | 1735 | **unbekannt, geschätzt um 1730** | Kein Taufeintrag gefunden. Die Eltern heirateten im Juli 1729, die Taufen in Caussade von Mitte 1729 bis Ende 1736 fehlen uns |
+| **Jean Cabos**, Geburt | 1735 | **unbekannt, wahrscheinlich zwischen 1731 und 1736** | Kein Taufeintrag gefunden. Seine Schwester Marthe ist nach ihrem Alter um 1730 geboren, und unter den Taufen in Caussade von 1737 bis 1742 steht er nicht. 1735 ist möglich, aber unbelegt |
 | **Jean Cabos**, Tod | 1796 | **vor dem 19. Dezember 1797** | Da starb seine Frau als Witwe ([C1797-4](../kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md)). Für den 4. November 1796 fehlt ein Beleg |
 | **Justine Siercken**, Tod | 1811 | **10. September 1810** in Charlottenburg | Kirchenbuch der Luisenkirche, Nr. 90 |
 | **Justine Cabos**, Tochter | 1780, „verstorben“ | **4. September 1780 bis 12. September 1782**, Rotterdam | Tauf- und Begräbnisregister Rotterdam |
@@ -20,7 +20,7 @@ Stand: 1. Januar 2027. Verglichen ist der Stammbaum bei Ancestry, wie er vor ung
 
 | Person | Zu ergänzen |
 |---|---|
-| **Laurens Cabos** | Kaufmann in Caussade, 1771 „bourgeois“ genannt. Heirat am 14. Juli 1729 in **Réalville**. Gestorben zwischen Februar 1760 und Oktober 1771 |
+| **Laurens Cabos** | Kaufmann in Caussade, 1771 und 1804 „bourgeois“ genannt. Heirat am 14. Juli 1729 in **Réalville**. Gestorben zwischen Februar 1760 und Oktober 1771 |
 | **Marie Rey** | aus Réalville, vermutlich vor Oktober 1771 gestorben |
 | **Anne Cabos** | geboren am 20. September 1742, getauft am 21. September in Caussade ([C1742-125](../kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md)) |
 | **Jeanne Fournier** | gestorben am 19. Dezember 1797 in Caussade, etwa 67 Jahre alt |
@@ -39,13 +39,56 @@ Stand: 1. Januar 2027. Verglichen ist der Stammbaum bei Ancestry, wie er vor ung
 
 **Ein Bruder ohne Vornamen**, gestorben am 11. Dezember 1769 im Hospital von Cap-Français, heute Haiti ([S1908-9](../sekundaerquellen/1908_galabert-boscus/lesefassung.md)). Vielleicht ist er der ältere Bruder, der in Caussade im Bildnis gehängt wurde, vielleicht Pierre. Er sollte mit einem Fragezeichen in den Stammbaum und nicht mit Pierre zusammengelegt werden.
 
-## 4. Marthe Cabos und Pierre Larrieu
+## 4. Marthe Cabos war Etiennes Schwester
 
-Bei Ancestry steht: Marthe Cabos, gestorben 1804, Frau des Pierre Larrieu. Kinder: Marie (1766–1767) und Pierre L. (geboren 1767).
+Am 1. Januar 2027 kamen die Seiten, die dem Stammbaum zugrunde liegen. Im Sterberegister von Réalville steht unter Nr. 48, am 10. Prairial des Jahres XII:
 
-- **In unseren Quellen kommt Marthe nicht vor.** Der Name taucht im Kirchenbuch von Caussade bis 1742 bei keiner Cabos auf. Von Mitte 1729 bis Ende 1736 und von Januar 1743 bis Oktober 1747 fehlen uns die Taufen, in diesen Jahren kann sie geboren sein.
-- **Sie passt aber genau auf eine offene Stelle.** Bei Annes Hochzeit 1771 in Réalville war der Notar Pierre Larrieu Zeuge, und eine „Cabos de larrieu“ unterschrieb. Wer sie war, wussten wir nicht.
-- Stimmt die Angabe, dann hatte Etienne **eine zweite Schwester**, verheiratet mit dem Notar von Réalville. [Hypothese]
-- **Gebraucht wird der Beleg:** die Taufen von 1766 und 1767, der Tod von 1804 oder die Heirat. Steht dort „fille de Laurens Cabos“, ist die Sache entschieden. Bis dahin bleibt Marthe im Stammbaum stehen, aber das Buch wird nicht geändert.
+![Sterbeeintrag der Marthe Cabos](belege/1804-05-30_marthe-cabos.jpg)
 
-Auch der **Buchstabe L** in der Liste der Eheverträge (AD 82, 2 C 545) könnte helfen. Dort müssten Pierre Larrieu mit Marthe Cabos (vor 1766) und Pierre Lacombe mit Anne Cabos (Herbst 1771) stehen. Die Eltern nennt die Liste allerdings nicht.
+> „acte de deces de Dame marthe Cabos Epouze du sieur Pierre Larrieu notaire Public de Realville [...] agée de soixante quatorze ans, née a la Commune de Caussade, susdit arrondissement, **fille a feu Laurans Cabos Bourgeois & a demoizelle marie Rey. mariés**“
+
+*Sterbeurkunde der Dame Marthe Cabos, Ehefrau des Sieur Pierre Larrieu, öffentlicher Notar in Réalville [...] vierundsiebzig Jahre alt, geboren in der Gemeinde Caussade im genannten Arrondissement, Tochter des verstorbenen Laurens Cabos, Bürger, und der Demoiselle Marie Rey, Eheleute.*
+
+Beide Eltern, der Ort und der Stand des Vaters stimmen. [Beleg: [R1804-2](../kirchenbuecher/realville/1804-05_sterberegister/lesefassung.md)]
+
+### Was damit feststeht
+
+- **Gestorben ist sie am 29. Mai 1804** um vier Uhr nachmittags in Réalville, 74 Jahre alt. Ihr Mann lebte wohl noch, sie heißt „Epouze“ und nicht Witwe. [Beleg]
+- **Sie war wahrscheinlich das älteste Kind.** Mit 74 Jahren wäre sie zwischen Ende Mai 1729 und Ende Mai 1730 geboren. Die Eltern heirateten am 14. Juli 1729, das passt auf das Frühjahr 1730. Altersangaben in Sterbeeinträgen sind aber oft gerundet. [Schluss]
+- **Jean war dann jünger.** Sein Geburtsjahr haben wir bisher auf „um 1730“ geschätzt. Jetzt sind 1731 bis 1736 wahrscheinlicher, denn ab Januar 1737 kennen wir die Taufen in Caussade bis Ende 1742, und er ist nicht darunter. Das Jahr 1735 im Stammbaum ist also möglich, aber weiter unbelegt. [Schluss]
+- **Die „Cabos de larrieu“ von 1771 war Marthe.** Ihr Mann, der Notar Pierre Larrieu, schrieb den Ehevertrag und war Trauzeuge. Der Priester traute Anne also in Gegenwart ihrer Schwester und ihres Schwagers. Anne wohnte damals seit über einem Jahr in Réalville, vermutlich bei ihnen. [Beleg für Marthe, Hypothese für die Wohnung]
+
+### Drei Wochen im September 1767
+
+Die beiden Kirchenbuchseiten von 1767 ([R1767](../kirchenbuecher/realville/1767-09/lesefassung.md)) gehören zu derselben Familie:
+
+| Tag | Was geschah |
+|---|---|
+| 24. August | **Pierre-Laurens** Larrieu wird geboren, mit dem Vornamen seines Großvaters Cabos |
+| 1. September | Taufe. Pate ist der Advokat Pierre Rousseau, Patin Marguerite Cure, Witwe eines Pierre Larrieu in Mirabel, wohl die Großmutter |
+| 20. September | seine Schwester **Marie** stirbt mit etwa fünfzehn Monaten, geboren also um Juni 1766 |
+| 21. September | Marie wird in der Kirche begraben |
+
+- **Wahrscheinlich taufte ihn derselbe Priester, der 1729 seine Großeltern getraut hatte.** Den Eintrag unterschreibt mit zittriger Hand ein „gisbert anc prieur“, ein früherer Prior. Der amtierende Prior heißt ebenfalls Gisbert und zeichnet auf derselben Seite mit kräftiger Hand. [Schluss]
+- **Damit ist eine alte Frage gelöst.** Der Prior Antoine Gisbert von 1771 ist nicht der von 1729, sondern sein Nachfolger.
+- **Die Patin kennen wir schon.** Eine „demoyselle margueritte de cure“ war 1730 in Réalville zweimal Patin, einmal beim Advokaten Pierre Rousseau (R1730-6 und R1730-55).
+
+### Im Stammbaum zu ergänzen
+
+| Person | Angabe |
+|---|---|
+| **Marthe Cabos** | geboren um 1730 in Caussade, gestorben am 29. Mai 1804 in Réalville. Eltern Laurens Cabos und Marie Rey |
+| **Pierre Larrieu** | königlicher Notar in Réalville, belegt von 1758 bis 1804. Nach dem 29. Mai 1804 gestorben |
+| **Marie Larrieu** | geboren um Juni 1766, gestorben am 20. September 1767, begraben am 21. September in Réalville |
+| **Pierre-Laurens Larrieu** | geboren am 24. August 1767, getauft am 1. September in Réalville |
+| **Eine Tochter Larrieu** | Vorname unbekannt, verheiratet mit Joseph Duchemin, genannt Larrieu, 1804 in Montauban, früher „directeur de service militaire“ |
+
+### Nicht dazu gehört die Seite aus Montalzat
+
+Auf dem vierten Bild, Heiratsaufgebote vom Juni 1843, ist eine **andere Marthe Cabos** genannt: Frau des Bauern Antoine Marciel in Las Cavalières, Mutter der 21-jährigen Marie. Sie lebte 1843 noch, Etiennes Schwester war seit 39 Jahren tot ([MZ1843](../kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md)). Hängt diese Quelle bei Ancestry an unserer Marthe, sollte sie dort entfernt werden.
+
+### Was noch fehlt
+
+- **Die Seite nach Nr. 48** im Sterberegister von 1804. Dort stehen die Zeugen und vielleicht die Unterschrift des Schwiegersohns.
+- **Die Heirat** von Marthe und Pierre Larrieu, vor Herbst 1765, in Caussade oder Réalville. Ihr Ehevertrag müsste in der Liste AD 82, 2 C 545 unter dem Buchstaben **L** stehen.
+- **Weitere Kinder** in Réalville, vor 1766 und ab 1768. Marthe war 1767 schon etwa 37.

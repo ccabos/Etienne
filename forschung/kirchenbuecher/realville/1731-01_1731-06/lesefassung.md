@@ -52,7 +52,7 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| R1731-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
+| R1731-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville (der Ältere) |
 | R1731-0.2 | Caors | Geistlicher | prêtre et vicaire (Priester und Vikar); Réalville; unterschreibt | Caors, Vikar |
 | R1731-0.3 | Alard juge | Beamter | juge (Richter von Réalville); Réalville; unterschreibt | Honoré Alard, Richter |
 

@@ -43,6 +43,7 @@ NAV = [
     ("Taufe Pierre 1747", "dokumente/taufe-pierre-1740.de.md"),
     ("Hochzeit Jean Cabos 1760", "dokumente/hochzeit-jean-1760.de.md"),
     ("Hochzeit Anne Cabos 1771", "dokumente/hochzeit-anne-1771.de.md"),
+    ("Sterbeeintrag Marthe Cabos 1804", "dokumente/sterbeeintrag-marthe-1804.de.md"),
     ("Hochzeit Stettin 1772", "dokumente/hochzeit-stettin-1772.de.md"),
     ("Geburten Stettin 1772-1777", "dokumente/geburten-stettin.de.md"),
     ("Kirchenbuch Kriegsende 1779", "dokumente/kriegsende-1779.de.md"),
@@ -104,7 +105,7 @@ def clean_markdown(text, file_dir):
         parts = re.split(r'</div>', content)
         extra_parts = []
         for p in parts[3:]:
-            cleaned = re.sub(r'<[^>]+>', '', p).strip()
+            cleaned = " ".join(re.sub(r'<[^>]+>', '', p).split())
             if cleaned:
                 extra_parts.append(cleaned)
         extra = " ".join(extra_parts)
@@ -116,7 +117,7 @@ def clean_markdown(text, file_dir):
         return line + "\n"
 
     text = re.sub(
-        r'<div class="timeline-item[^"]*"[^>]*>.*?</div>\s*</div>',
+        r'<div class="timeline-item[^>]*>(?:(?!</?div).|<div[^>]*>(?:(?!</?div).)*</div>)*</div>',
         timeline_item_replacer, text, flags=re.DOTALL
     )
     text = re.sub(r'<div class="timeline">\s*', '', text)

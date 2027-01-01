@@ -11,12 +11,16 @@ graph TD
     A["👨 Laurens Cabos<br/>Kaufmann<br/>Caussade"] --> H1["💒 Hochzeit<br/>14. Juli 1729<br/>Réalville"]
     B["👩 Marie Rey<br/>Réalville"] --> H1
 
+    H1 --> S5["👧 Marthe Cabos<br/>~1730-1804<br/>⭐ Caussade 🪦 Réalville"]
     H1 --> S0["👤 ??? Cabos<br/>vor 1737-?<br/>älterer Bruder?"]
     H1 --> C["👤 Etienne Cabos<br/>1737-1808<br/>⭐ Caussade 🪦 Berlin"]
-    H1 --> S1["👦 Jean Cabos<br/>~1730 - before Dec. 1797<br/>⭐🪦 Caussade"]
+    H1 --> S1["👦 Jean Cabos<br/>~1731/36 - before Dec. 1797<br/>⭐🪦 Caussade"]
     H1 --> S2["👦 Pierre Cabos<br/>1747-?<br/>⭐ Caussade"]
     H1 --> S3["👧 Anne Cabos<br/>1742-?<br/>⭐ Caussade"]
     H1 --> S4["👤 ??? Cabos<br/>?-1769<br/>🪦 Cap-Français"]
+
+    S5 --> H5["💒 Marriage<br/>before 1766"]
+    L["👨 Pierre Larrieu<br/>Notary in Réalville"] --> H5
 
     S3 --> H4["💒 Marriage<br/>Oct 2, 1771<br/>Réalville"]
     G["👨 Pierre Lacombe<br/>~1736-?<br/>Caussade"] --> H4
@@ -43,12 +47,14 @@ graph TD
     style S1 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
     style S2 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
     style S3 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
+    style S5 fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
     style E5 fill:#ef5350,stroke:#c62828,stroke-width:2px,color:#fff
     style E6 fill:#ef5350,stroke:#c62828,stroke-width:2px,color:#fff
     style H1 fill:#ffd54f,stroke:#f9a825,stroke-width:2px
     style H2 fill:#ffd54f,stroke:#f9a825,stroke-width:2px
     style H3 fill:#ffd54f,stroke:#f9a825,stroke-width:2px
     style H4 fill:#ffd54f,stroke:#f9a825,stroke-width:2px
+    style H5 fill:#ffd54f,stroke:#f9a825,stroke-width:2px
 
     classDef mainPerson fill:#8d6e63,stroke:#5d4037,stroke-width:3px,color:#fff
     classDef sibling fill:#7986cb,stroke:#3f51b5,stroke-width:2px,color:#fff
@@ -80,7 +86,7 @@ graph TD
 ### Generation I: The Parents of Etienne
 
 #### 👨 Laurens Cabos
-- **Occupation:** Merchant, called "bourgeois" in 1771
+- **Occupation:** Merchant, called "bourgeois" in 1771 and 1804
 - **Residence:** Caussade, France (Quercy)
 - **Land:** probably owner of a sharecropped farm in Saint-Sernin de Montevols in 1734 (the source only says "Sieur Cabos")
 - **Siblings:** probably Jeanne Cabos, wife of the lawyer Jean Teulières in 1737; perhaps also Marie Cabos, wife of the dyer Hugues Bribes in 1737
@@ -100,6 +106,15 @@ graph TD
 ---
 
 ### Generation II: The Children of Laurens and Marie
+
+#### 👧 Marthe Cabos (~1730-1804)
+- **Birth:** about 1730 in Caussade, probably the eldest child
+- **Husband:** Pierre Larrieu, royal notary in Réalville (marriage before 1766)
+- **Children:** Marie (about June 1766 - September 20, 1767), Pierre Laurens (born August 24, 1767) and at least one daughter who married Joseph Duchemin in Montauban
+- **Death:** May 29, 1804 in Réalville, aged 74
+- **Special Note:** She is the "Cabos de Larrieu" who signed Anne's marriage entry in 1771. Her husband drew up Anne's marriage contract
+
+[→ Death entry 1804](dokumente/sterbeeintrag-marthe-1804.md)
 
 #### 👤 ??? Cabos (before 1737 - ?)
 - **Birth:** before 1737 (presumably)
@@ -129,8 +144,8 @@ graph TD
 
 [→ Baptism certificate 1737](dokumente/taufe-etienne-1737.md) | [→ Death certificate 1808](dokumente/sterbeurkunde-1808.md)
 
-#### 👦 Jean Cabos (~1730 - before December 1797)
-- **Birth:** ca. 1730 (estimated)
+#### 👦 Jean Cabos (~1731/36 - before December 1797)
+- **Birth:** presumably between 1731 and 1736 (no baptism entry known)
 - **Death:** before December 19, 1797, when his wife was a widow (November 4, 1796 is given, without evidence)
 - **Marriage:** February 8, 1760 (marriage contract February 3 or 11) with Jeanne Fournier
 - **Religion:** Protestant (wedding "au Désert" by Pastor Lafond)

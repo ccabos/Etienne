@@ -9,7 +9,8 @@ Stand: 27. Dezember 2026. Grundlage sind die acht Aufnahmen aus Frankreich, die 
 | Pierre 1747 statt 1740 | berichtigt |
 | Bilder zu Jean Cabos | neu beschriftet, Schlussfolgerung abgeschwächt |
 | Heirat der Eltern in Réalville | berichtigt |
-| „feus“, „Cabos de larrieu“ | auf der Seite zu Anne ergänzt |
+| „feus“, „Cabos de larrieu“ | auf der Seite zu Anne ergänzt; seit Januar 2027 steht fest, dass es Etiennes Schwester Marthe war |
+| Geschwister | Am 1. Januar 2027 ergänzt: Etienne hatte mindestens zwei Schwestern, Marthe und Anne. Jeans geschätztes Geburtsjahr „um 1730“ ist in „zwischen 1731 und 1736“ geändert, weil Marthe um 1730 geboren ist ([Bericht 15](15_ancestry-stammbaum.md)) |
 | Lesungen Juli 1737 | berichtigt, Abschnitt über den Schulmeister entfernt |
 | Bruder in Cap-Français, Galabert/Boscus | in den Kapiteln Caussade und Netzwerk, im Stammbaum und in der Zeitleiste |
 | Seitenzahl „Cabos, marchand“ 1795 | von S. 323 auf S. 321 berichtigt |
@@ -58,7 +59,7 @@ Quelle: [R1729-1](../kirchenbuecher/realville/1729-07_1729-08/lesefassung.md)
 
 ### 4. Eine unbekannte Cabos und zwei tote Eltern im Jahr 1771
 
-- Bei Annes Hochzeit unterschreibt eine **„Cabos de larrieu“**, vermutlich die Frau des Notars Pierre Larrieu. Sie fehlt im Stammbaum. Schon 1730 unterschreibt in Réalville umgekehrt eine „Larieu de cabos“ ([Bericht 04](04_realville-1729-1731.md)).
+- Bei Annes Hochzeit unterschreibt eine **„Cabos de larrieu“**. Seit Januar 2027 wissen wir, wer sie war: **Marthe Cabos**, Etiennes Schwester und Frau des Notars Pierre Larrieu. Ihr Sterbeeintrag von 1804 nennt Laurens Cabos und Marie Rey als Eltern ([Bericht 15](15_ancestry-stammbaum.md)). Schon 1730 unterschreibt in Réalville umgekehrt eine „Larieu de cabos“ ([Bericht 04](04_realville-1729-1731.md)).
 - Vor den Namen der Eltern steht „**feus**“ im Plural. Das Buch liest „feu“ und bezieht es nur auf den Vater. Anne handelt außerdem als „vollkommen freie Person“. Vermutlich war also auch **Marie Rey vor Oktober 1771 tot**.
 
 ![feus](belege/1771-10-02_feus-laurent-cabos.jpg)

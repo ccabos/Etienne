@@ -105,7 +105,7 @@ Die Steuerverwaltung führte über alle Eheverträge eine Liste. Dort steht auch
 | Fakt | Details |
 |------|---------|
 | **Vater** | Laurent Cabos (identisch mit Etiennes Vater) |
-| **Geburt** | unbekannt; vermutlich um 1730, weil seine Frau um 1730 geboren wurde |
+| **Geburt** | unbekannt; vermutlich zwischen 1731 und 1736. Seine Schwester [Marthe](sterbeeintrag-marthe-1804.md) kam wohl um 1730 zur Welt, und in den Taufen von Caussade ab Januar 1737 steht er nicht |
 | **Hochzeit** | 8. Februar 1760, Ehevertrag am 3. oder 11. Februar |
 | **Ehefrau** | Jeanne Fournier (um 1730 - 1797) |
 | **Beruf** | Kaufmann (marchand), so 1760 in der Steuerliste und 1797 im Sterbeeintrag seiner Frau |
@@ -116,7 +116,8 @@ Die Steuerverwaltung führte über alle Eheverträge eine Liste. Dort steht auch
 
 ```
 1729    - Laurent Cabos heiratet Marie Rey
-um 1730 - Jean Cabos geboren (geschätzt)
+um 1730 - Marthe Cabos geboren
+1731/36 - Jean Cabos geboren (geschätzt)
 1737    - Etienne Cabos geboren (9. Juli)
 1760    - Jean Cabos heiratet Jeanne Fournier (Februar)
 1761    - Verhaftung Pastor Rochette in Caussade (September)
@@ -154,7 +155,8 @@ Früher stützte sich diese Seite auf eine Sterbeurkunde von 1796. Dieser Beleg 
 | **Laurent Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Ehevertrag Jean 1760, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feus") |
 | **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Heirat Anne 1771 |
 | **??? Cabos** | "Älterer Bruder" (in effigie verurteilt, geflohen?) | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
+| **[Marthe Cabos](sterbeeintrag-marthe-1804.md)** | Tochter | um 1730 - 29. Mai 1804 | Tod 1804 |
+| **Jean Cabos** | Sohn | ca. 1731-1736? - vor Dezember 1797 | Hochzeit 1760, Tod der Witwe 1797 |
 | **Etienne Cabos** | Sohn | 1737-1808 | Taufe 1737, Tod Berlin 1808 |
 | **[Pierre Cabos](taufe-pierre-1740.md)** | Sohn | 1747 - ? | Taufe 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |

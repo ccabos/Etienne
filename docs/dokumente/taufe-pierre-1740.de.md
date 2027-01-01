@@ -44,7 +44,7 @@
 
 | Name | Geburtsjahr | Alter relativ zu Etienne | Schicksal |
 |------|-------------|--------------------------|-----------|
-| **Jean Cabos** | um 1730? | wohl älter | † vor Dezember 1797, Caussade |
+| **Jean Cabos** | 1731-1736? | wohl älter | † vor Dezember 1797, Caussade |
 | **Etienne Cabos** | 1737 | - | †1808 Berlin |
 | **Pierre Cabos** | 1747 | 10 Jahre jünger | ? |
 
@@ -80,7 +80,8 @@ Wie die Delpech in das Umfeld der Familie passen, zeigt das Kapitel [Das Netzwer
 | **Laurent/Laurens Cabos** | Vater | ? - zwischen 1760 und 1771 | Hochzeit 1729, Taufen, [Heirat Anne 1771](hochzeit-anne-1771.md) ("feus") |
 | **Marie Rey** | Mutter | ? - wohl vor Oktober 1771 | Hochzeit 1729, Taufen, Heirat Anne 1771 |
 | **??? Cabos** | Ältester Sohn? | vor 1737 - ? | Bulletin 1907 |
-| **Jean Cabos** | Sohn | ca. 1730? - vor 12/1797 | [Hochzeit 1760](hochzeit-jean-1760.md) |
+| **[Marthe Cabos](sterbeeintrag-marthe-1804.md)** | Tochter | um 1730 - 1804 | Tod 1804 |
+| **Jean Cabos** | Sohn | ca. 1731-1736? - vor 12/1797 | [Hochzeit 1760](hochzeit-jean-1760.md) |
 | **Etienne Cabos** | Sohn | 1737 - 1808 | Taufe 1737, Tod Berlin |
 | **Pierre Cabos** | Sohn | 1747 - ? | Taufe 1747 |
 | **[Anne Cabos](hochzeit-anne-1771.md)** | Tochter | 1742 - ? | Taufe 1742, Heirat 1771 |

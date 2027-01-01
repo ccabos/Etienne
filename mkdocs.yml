@@ -44,6 +44,7 @@ nav:
     - Taufe Pierre 1747: dokumente/taufe-pierre-1740.md
     - Hochzeit Jean Cabos 1760: dokumente/hochzeit-jean-1760.md
     - Hochzeit Anne Cabos 1771: dokumente/hochzeit-anne-1771.md
+    - Sterbeeintrag Marthe Cabos 1804: dokumente/sterbeeintrag-marthe-1804.md
     - Hochzeit Stettin 1772: dokumente/hochzeit-stettin-1772.md
     - Geburten Stettin 1772-1777: dokumente/geburten-stettin.md
     - Kirchenbuch Kriegsende 1779: dokumente/kriegsende-1779.md
@@ -114,6 +115,7 @@ plugins:
             Taufe Pierre 1747: Baptism Pierre 1747
             Hochzeit Jean Cabos 1760: Marriage Jean Cabos 1760
             Hochzeit Anne Cabos 1771: Marriage Anne Cabos 1771
+            Sterbeeintrag Marthe Cabos 1804: Death Entry Marthe Cabos 1804
             Hochzeit Stettin 1772: Marriage Stettin 1772
             Geburten Stettin 1772-1777: Births Stettin 1772-1777
             Kirchenbuch Kriegsende 1779: Church Record End of War 1779

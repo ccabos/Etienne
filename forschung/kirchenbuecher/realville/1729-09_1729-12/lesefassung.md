@@ -44,7 +44,7 @@
 
 | Erwähnung | wie geschrieben | Rolle | Angaben | Person |
 |---|---|---|---|---|
-| R1729b-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville |
+| R1729b-0.1 | Gisbert | Geistlicher | prêtre, prieur de Réalville (Prior); Réalville; unterschreibt | Gisbert, Prior von Réalville (der Ältere) |
 | R1729b-0.2 | Decurton | Geistlicher | vicaire (Vikar); Réalville; unterschreibt | Decurton, Vikar |
 | R1729b-0.3 | Alard juge | Beamter | juge (Richter von Réalville); Réalville; unterschreibt | Honoré Alard, Richter |
 

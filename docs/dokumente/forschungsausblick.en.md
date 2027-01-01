@@ -63,6 +63,7 @@ The [death entry of the mother (1810)](sterbeurkunde-justine-1810.md) names a **
 - **A possible further brother**, born before 1737 or after 1742: Caussade church registers, [AD Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/).
 - **Burial of the father Laurens Cabos** (died [between 1760 and 1771](hochzeit-anne-1771.md)): likewise Caussade.
 - **The Lacombe-Cabos degree of kinship**: the [dispensation of 1771](hochzeit-anne-1771.md) proves consanguinity in the third degree - through whom? The answer could open up further branches of the family.
+- **Marriage and children of [Marthe Cabos](sterbeeintrag-marthe-1804.md) and the notary Pierre Larrieu**: Réalville church registers, about 1750 to 1785. Her brothers and sister might appear among the godparents, perhaps even Etienne himself.
 - **Descendants of Anne and Pierre Lacombe**: notarial and church registers of Réalville/Caussade.
 
 ---

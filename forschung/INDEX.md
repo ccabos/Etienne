@@ -30,6 +30,7 @@
 | [EV1750](notariatsakten/caussade_ehevertraege_1750-1782/lesefassung.md) | Eheverträge im Bezirk Caussade, 1750 bis 1782: Familien, die wir kennen | Verzeichnis der Eheverträge, geführt von der Steuerverwaltung (Contrôle des actes) | 0 | 28 | gelesen, nur die Mitte von Bild 24 fehlt; hier 28 ausgewählte Verträge, alle 822 Zeilen stehen in tabelle.md |
 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Saint-Sernin de Montevols, Januar bis September 1755 | Kirchenbuch (katholisch) | 3 | 9 | vollständig gelesen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
+| [R1767](kirchenbuecher/realville/1767-09/lesefassung.md) | Réalville, Saint-Jean, September 1767 | Kirchenbuch (katholisch) | 2 | 10 | vollständig gelesen, Einträge 2 und 8 zweimal |
 | [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 37 | 33 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
 | [B1771](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) | Bioule, November und Dezember 1771 | Kirchenbuch (katholisch) | 1 | 12 | vollständig gelesen, unsichere Namen am vergrößerten Bild geprüft |
 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | Réalville, Saint-Jean, September–Oktober 1771 | Kirchenbuch (katholisch) | 3 | 6 | vollständig gelesen, zweite Lesung offen |
@@ -37,6 +38,8 @@
 | [MS1787](kirchenbuecher/saint-sernin-de-montevols/1787-09_1789-12/lesefassung.md) | Saint-Sernin de Montevols, September 1787 bis Dezember 1789 | Kirchenbuch (katholisch) | 10 | 43 | vollständig gelesen, zweite Lesung offen |
 | [S2019](sekundaerquellen/2019_lenglet-caussade/lesefassung.md) | Catherine Lenglet: Protestanten und Katholiken in Caussade (2019) | Sekundärquelle (Fachaufsatz) | 0 | 3 | vollständig gelesen; hier nur kurze Zitate, weil der Text geschützt ist |
 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | Caussade, ziviles Sterberegister, Dezember 1797 (Frimaire–Nivôse an VI) | Zivilstandsregister (kein Kirchenbuch) | 2 | 6 | vollständig gelesen, zweite Lesung offen |
+| [R1804](kirchenbuecher/realville/1804-05_sterberegister/lesefassung.md) | Réalville, ziviles Sterberegister, Mai 1804 (Floréal–Prairial an XII) | Zivilstandsregister (kein Kirchenbuch) | 1 | 2 | vollständig gelesen, Eintrag 2 zweimal |
+| [MZ1843](kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md) | Montalzat, Heiratsaufgebote, Juni 1843 | Zivilstandsregister (kein Kirchenbuch) | 1 | 3 | vollständig gelesen, zweite Lesung offen |
 
 ## Einträge nach Datum
 
@@ -1485,6 +1488,16 @@
 | 1765-03-15 | Caussade | Vertrag | Pierre Bougrain, Dragoner, und Elisabeth Teulières, 388 Livres | [EV1750-9](notariatsakten/caussade_ehevertraege_1750-1782/lesefassung.md) |
 | 1765-09-16 | Caussade | Vertrag | Jean-Baptiste Bellefon und Jeanne Brandouy, 5.000 Livres | [EV1750-6](notariatsakten/caussade_ehevertraege_1750-1782/lesefassung.md) |
 | um 1766 | Caussade | Nachricht | Thomas Thuet war 1766 beim Onkel in Berlin (S. 254) | [S1908-8](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| um 1767 | Réalville | Begräbnis | Begräbnis, nur das Ende | [R1767-1](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-01 | Réalville | Taufe | Pierre-Laurens Larrieu, Sohn der Marthe Cabos | [R1767-2](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-06 | Réalville | Taufe | Marie Portal | [R1767-3](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-16 | Réalville | Begräbnis | Pierre Corbié, drei Jahre | [R1767-4](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-17 | Réalville | Begräbnis | Marie Savy, Witwe des Raymond Verbier | [R1767-5](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-17 | Réalville | Begräbnis | Jean Lafon, in der Kirche begraben | [R1767-6](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-18 | Réalville | Begräbnis | Antoine Fort, anderthalb Jahre | [R1767-7](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-21 | Réalville | Begräbnis | Marie Larrieu, Tochter der Marthe Cabos, in der Kirche begraben | [R1767-8](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-22 | Réalville | Begräbnis | Antoine Souloumiac, Bauer | [R1767-9](kirchenbuecher/realville/1767-09/lesefassung.md) |
+| 1767-09-27 | Réalville | Begräbnis | Pierre Andrieu, Tagelöhner | [R1767-10](kirchenbuecher/realville/1767-09/lesefassung.md) |
 | 1769-02-05 | Caussade | Vertrag | Pierre Cibiel, Kaufmann, und Jeanne Gerlié, 1.690 Livres | [EV1750-15](notariatsakten/caussade_ehevertraege_1750-1782/lesefassung.md) |
 | 1769-12-11 | Caussade | Nachricht | Ein Bruder Etiennes stirbt im Hospital von Cap-Français (S. 258) | [S1908-9](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1771 | Caussade | Nachricht | Rey in Berlin, Onkel des Antoine-Thomas Palmié (S. 184) | [S1908-10](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -1577,3 +1590,8 @@
 | 1797-12-23 | Caussade | Sterbefall (zivil) | Jean Baptiste Conte | [C1797-5](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | 1797-12-29 | Caussade | Sterbefall (zivil) | Jean Alguié | [C1797-6](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) |
 | um 1802 | Berlin / Caussade | Nachricht | Etienne Cabos und sein „effigierter“ älterer Bruder | [S1907-1](sekundaerquellen/1907_bulletin/lesefassung.md) |
+| 1804-05-14 | Réalville | Sterbefall (zivil) | Françoise Momeja, genannt Ferat | [R1804-1](kirchenbuecher/realville/1804-05_sterberegister/lesefassung.md) |
+| 1804-05-30 | Réalville | Sterbefall (zivil) | Marthe Cabos, Tochter von Laurens Cabos und Marie Rey | [R1804-2](kirchenbuecher/realville/1804-05_sterberegister/lesefassung.md) |
+| 1843-06-04 | Montalzat | Aufgebot (zivil) | Charles Périé und Marie Tournou, zweites Aufgebot | [MZ1843-1](kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md) |
+| 1843-06-18 | Montalzat | Aufgebot (zivil) | Pierre Souliac und Marie Marciel, erstes Aufgebot | [MZ1843-2](kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md) |
+| 1843-06-25 | Montalzat | Aufgebot (zivil) | Pierre Souliac und Marie Marciel, zweites Aufgebot | [MZ1843-3](kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md) |

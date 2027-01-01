@@ -2,7 +2,7 @@
 
 # Welche Scans sind schon da?
 
-245 Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, 238 davon aus Ancestry-Filmen der Sammlung 62342.
+249 Seiten aus Kirchenbüchern und dem Sterberegister sind erfasst, 238 davon aus Ancestry-Filmen der Sammlung 62342.
 
 **So prüfst du ein Bild:** Ancestry nennt eine Datei beim Herunterladen zum Beispiel `i1686357-00419.jpg`. Vorn steht der Film, hinten das Bild. Beides steht auch in der Adresszeile. Der Betrachter selbst zählt um eins höher: „Bild 420 von 500“ ist `00419`.
 
@@ -330,11 +330,15 @@ Diese Seiten stammen aus dem Buch. Welcher Film es war, ist nicht vermerkt.
 |---|---|---|---|
 | Réalville | 14.7.1729 – 25.8.1729 | [R1729](kirchenbuecher/realville/1729-07_1729-08/lesefassung.md) | docs/images/hochzeit-laurens-1729.jpg; vermutlich Bild 32 desselben Films wie R1729b, denn es ist die Seite davor |
 | Caussade | 1.10.1747 – 1.11.1747 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | docs/images/1740-11-01-Geburt Pierre.jpg (Dateiname nennt irrtümlich 1740) |
+| Réalville | 31.8.1767 – 17.9.1767 | [R1767](kirchenbuecher/realville/1767-09/lesefassung.md) | im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen |
+| Réalville | 17.9.1767 – 27.9.1767 | [R1767](kirchenbuecher/realville/1767-09/lesefassung.md) | im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen |
 | Réalville | 29.9.1771 – 2.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-1.jpg |
 | Réalville | 2.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-2.jpg |
 | Réalville | 2.10.1771 – 7.10.1771 | [R1771](kirchenbuecher/realville/1771-09_1771-10/lesefassung.md) | docs/images/hochzeit-anne-1771-3.jpg |
 | Caussade | 5.12.1797 – 20.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier.jpg; bytegleich mit docs/images/1796-11-04-Tod Jean.jpg |
 | Caussade | 20.12.1797 – 29.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier2.jpg |
+| Réalville | 14.5.1804 – 30.5.1804 | [R1804](kirchenbuecher/realville/1804-05_sterberegister/lesefassung.md) | im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen |
+| Montalzat | 4.6.1843 – 25.6.1843 | [MZ1843](kirchenbuecher/montalzat/1843-06_aufgebote/lesefassung.md) | im Chat geschickt am 1. Januar 2027; Film und Bildnummer noch offen |
 
 ## Notariatsakten
 

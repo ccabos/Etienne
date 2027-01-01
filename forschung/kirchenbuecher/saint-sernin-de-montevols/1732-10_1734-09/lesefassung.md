@@ -92,7 +92,7 @@ Jeanne Soulié. par Moy   Gerlié Curé
 |---|---|---|---|---|
 | MS1732-1.1 | thoine Mathely dit Vergines | Pate | genannt „Vergines“ |  |
 | MS1732-1.2 | Jeanne Soulié | Patin |  |  |
-| MS1732-1.3 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1732-1.3 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |
 | MS1732-1.4 | Jeanne Delpéch | Kind | Réalville |  |
 | MS1732-1.5 | Jean [Delpéch] | Vater | Réalville |  |
 | MS1732-1.6 | thoinette bergines | Mutter | Réalville |  |
@@ -896,4 +896,4 @@ fin de 1734
 | MS1732-26.3 | Jean rousse soulié pere à l'Epoux | Vater des Bräutigams | Gouzes (Saint-Sernin); Beiname „rousse“; kann nicht unterschreiben | Jean Soulié, genannt Rousse |
 | MS1732-26.4 | Jean Massipou oncle à l'Epouse | Zeuge/Zeugin | Onkel der Braut; kann nicht unterschreiben |  |
 | MS1732-26.5 | Jean Combettes Nostre parroissien | Zeuge/Zeugin | Saint-Sernin; kann nicht unterschreiben | Jean Combettes in Montevols |
-| MS1732-26.6 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville |
+| MS1732-26.6 | Mr gisbert prieur dud realville | erwähnt | prieur de Réalville (Prior); Réalville | Gisbert, Prior von Réalville (der Ältere) |

@@ -28,7 +28,7 @@ ERZEUGT = "<!-- Automatisch erzeugt von werkzeuge/personendb.py – nicht von Ha
 
 ARTEN = {
     "taufe": "Taufe", "begraebnis": "Begräbnis", "heirat": "Heirat", "tod": "Sterbefall (zivil)",
-    "vertrag": "Vertrag", "nachricht": "Nachricht", "amtspersonen": "Amtspersonen",
+    "vertrag": "Vertrag", "aufgebot": "Aufgebot (zivil)", "nachricht": "Nachricht", "amtspersonen": "Amtspersonen",
 }
 PAARE_OHNE_TRAUUNG = ("verlobt", "unverheiratet")        # „fiancés“, „non mariés“
 ROLLEN = {

@@ -7536,6 +7536,56 @@ S1760-1.12,1760-02-03,vertrag,Caussade,Sieur Fraysse,,Fraysse,erwaehnt,m,,,Sieur
 S1760-2.1,1760-02-08,heirat,Caussade,[Jean Cabos],Jean,Cabos,braeutigam,m,,,,,,ja,sicher,,1690,1745,jean-cabos
 S1760-2.2,1760-02-08,heirat,Caussade,[Jeanne Fournier],Jeanne,Fournier,braut,w,,,,,,ja,sicher,,1700,1747,jeanne-fournier
 S1760-2.3,1760-02-08,heirat,Caussade,pasteur Lafond,,Lafond,priester,m,,pasteur (reformierter Pastor),,Montauban,,,sicher,,1672,1736,
+R1767-0.1,1767-09-01,amtspersonen,Réalville,gisbert prieur,Antoine,Gisbert,priester,m,,prieur (Prior),,Réalville,ja,,sicher,,1679,1743,antoine-gisbert
+R1767-0.2,1767-09-01,amtspersonen,Réalville,Caussil ptre vic.,,Caussil,priester,m,,prêtre vicaire (Vikar),,Réalville,ja,,unsicher,,1679,1743,
+R1767-1.1,1767-08-31,begraebnis,Réalville,jean Servieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-1.2,1767-08-31,begraebnis,Réalville,antoine sabatier,Antoine,Sabatier,zeuge,m,,brassier (Tagelöhner),,Réalville,nein,,sicher,,1677,1753,
+R1767-2.1,1767-09-01,taufe,Réalville,pierre Laurens Larrieu,Pierre Laurens,Larrieu,kind,m,,,,Réalville,,,sicher,,1767,1767,
+R1767-2.2,1767-09-01,taufe,Réalville,m.e pierre Larrieu,Pierre,Larrieu,vater,m,,notaire royal (königlicher Notar),Maître,Réalville,ja,,sicher,,1692,1751,pierre-larrieu
+R1767-2.3,1767-09-01,taufe,Réalville,demoiselle marthe Cabos,Marthe,Cabos,mutter,w,,,Demoiselle,Réalville,,ja,sicher,,1717,1752,marthe-cabos
+R1767-2.4,1767-09-01,taufe,Réalville,m.e pierre Rousseau,Pierre,Rousseau,pate,m,,avocat (Advokat),Maître,,ja,,sicher,,1682,1760,pierre-rousseau
+R1767-2.5,1767-09-01,taufe,Réalville,demoiselle marguerite cure,Marguerite,de Cure,patin,w,,,Demoiselle,Mirabel,ja,,sicher,,1682,1760,marguerite-de-cure
+R1767-2.6,1767-09-01,taufe,Réalville,feu m.r pierre Larrieu,Pierre,Larrieu,erwaehnt,m,,,Monsieur,Mirabel,,nein,sicher,,1637,1753,
+R1767-2.7,1767-09-01,taufe,Réalville,m.r honnoré Larrieu,Honoré,Larrieu,zeuge,m,,,Monsieur,,ja,,sicher,,1677,1753,
+R1767-2.8,1767-09-01,taufe,Réalville,gisbert anc prieur,,Gisbert,priester,m,,ancien prieur (früherer Prior),,Réalville,ja,,sicher,,1679,1743,gisbert
+R1767-3.1,1767-09-06,taufe,Réalville,marie portal,Marie,Portal,kind,w,,,,Réalville,,,sicher,,1767,1767,
+R1767-3.2,1767-09-06,taufe,Réalville,Raymond portal,Raymond,Portal,vater,m,,travailleur (Arbeiter),,Réalville,,,sicher,,1692,1751,
+R1767-3.3,1767-09-06,taufe,Réalville,Raymonde crabié,Raymonde,Crabié,mutter,w,,,,Réalville,,,sicher,,1717,1752,
+R1767-3.4,1767-09-06,taufe,Réalville,m.r jean Loubradou,Jean,Loubradou,pate,m,,étudiant en quatrième (Schüler der vierten Klasse),Monsieur,,ja,,sicher,,1682,1760,
+R1767-3.5,1767-09-06,taufe,Réalville,marie Lafargue,Marie,Lafargue,patin,w,,,,Saint-Vincent,nein,,sicher,,1682,1760,
+R1767-4.1,1767-09-16,begraebnis,Réalville,pierre corbié,Pierre,Corbié,verstorben,m,3,,,Réalville,,,sicher,,1763,1765,
+R1767-4.2,1767-09-16,begraebnis,Réalville,fû pierre corbié,Pierre,Corbié,vater,m,,travailleur (Arbeiter),,,,nein,sicher,,1637,1751,
+R1767-4.3,1767-09-16,begraebnis,Réalville,antoinette masciel,Antoinette,Marciel,mutter,w,,,,,,,unsicher,Masciel,1717,1752,
+R1767-4.4,1767-09-16,begraebnis,Réalville,Jean Rouere,Jean,Rouère,zeuge,m,,bordier de M. Lhospital (Pachtbauer),,,nein,,sicher,,1677,1753,
+R1767-4.5,1767-09-16,begraebnis,Réalville,m.r Lhospital,,Lhospital,erwaehnt,m,,,Monsieur,,,,sicher,,1677,1753,
+R1767-4.6,1767-09-16,begraebnis,Réalville,Jean Servieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-4.7,1767-09-16,begraebnis,Réalville,espaniel curé,Dominique,Espanel,priester,m,,curé de Sainte-Catherine de Saint-Mariel (Pfarrer),,,ja,,sicher,,1679,1743,dominique-espanel
+R1767-5.1,1767-09-17,begraebnis,Réalville,marie savy,Marie,Savy,verstorben,w,80,,,Grezel (Réalville),,,sicher,,1677,1697,
+R1767-5.2,1767-09-17,begraebnis,Réalville,Raymond verbier,Raymond,Verbier,ehemann,m,,brassier (Tagelöhner),,,,nein,sicher,,1637,1749,
+R1767-5.3,1767-09-17,begraebnis,Réalville,jean verbier,Jean,Verbier,zeuge,m,,brassier (Tagelöhner),,Grezel (Réalville),nein,,sicher,,1677,1753,
+R1767-5.4,1767-09-17,begraebnis,Réalville,jean Cervieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-6.1,1767-09-17,begraebnis,Réalville,jean Lafon,Jean,Lafon,verstorben,m,12,,,Belsoulel (Réalville),,,sicher,,1753,1757,
+R1767-6.2,1767-09-17,begraebnis,Réalville,fû jean Lafon,Jean,Lafon,vater,m,,laboureur (Bauer),,Belsoulel (Réalville),,nein,sicher,,1637,1751,
+R1767-6.3,1767-09-17,begraebnis,Réalville,marie sahuc,Marie,Sahuc,mutter,w,,,,Belsoulel (Réalville),,,sicher,,1717,1752,
+R1767-6.4,1767-09-17,begraebnis,Réalville,jean vignes,Jean,Vignes,zeuge,m,,laboureur (Bauer),,Belsoulel (Réalville),nein,,sicher,,1677,1753,
+R1767-6.5,1767-09-17,begraebnis,Réalville,jean Cervieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-7.1,1767-09-18,begraebnis,Réalville,antoine fort,Antoine,Fort,verstorben,m,1.5,,,Grezel (Réalville),,,sicher,,1764,1767,
+R1767-7.2,1767-09-18,begraebnis,Réalville,antoine fort,Antoine,Fort,vater,m,,laboureur (Bauer),,Grezel (Réalville),nein,ja,sicher,,1692,1751,
+R1767-7.3,1767-09-18,begraebnis,Réalville,guilhaumette gardés,Guillaumette,Gardés,mutter,w,,,,Grezel (Réalville),,,sicher,,1717,1752,
+R1767-7.4,1767-09-18,begraebnis,Réalville,jean Cervieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-8.1,1767-09-21,begraebnis,Réalville,demoiselle marie Larrieu,Marie,Larrieu,verstorben,w,1.25,,Demoiselle,Réalville,,,sicher,,1764,1767,
+R1767-8.2,1767-09-21,begraebnis,Réalville,m.e pierre Larrieu,Pierre,Larrieu,vater,m,,notaire royal (königlicher Notar),Maître,Réalville,,ja,sicher,,1692,1751,pierre-larrieu
+R1767-8.3,1767-09-21,begraebnis,Réalville,demoiselle marthe Cabos,Marthe,Cabos,mutter,w,,,Demoiselle,Réalville,,ja,sicher,,1717,1752,marthe-cabos
+R1767-8.4,1767-09-21,begraebnis,Réalville,m.e dominique espanel,Dominique,Espanel,zeuge,m,,curé (Pfarrer),Maître,Réalville,ja,,sicher,,1677,1753,dominique-espanel
+R1767-8.5,1767-09-21,begraebnis,Réalville,jean Cervieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-9.1,1767-09-22,begraebnis,Réalville,antoine souloumiac,Antoine,Souloumiac,verstorben,m,50,laboureur (Bauer),,Douairac (Réalville),,,sicher,Soulouniac,1711,1723,
+R1767-9.2,1767-09-22,begraebnis,Réalville,marie Lengou,Marie,Lengou,ehefrau,w,,,,Douairac (Réalville),,,unsicher,Hengou,1657,1752,
+R1767-9.3,1767-09-22,begraebnis,Réalville,Bernard Mieulet,Bernard,Mieulet,zeuge,m,,laboureur (Bauer),,Douairac (Réalville),nein,,unsicher,Mialet Mrulet,1677,1753,
+R1767-9.4,1767-09-22,begraebnis,Réalville,jean Cervieres,Jean,Serrières,zeuge,m,,carillonneur (Glöckner),,Réalville,nein,,sicher,,1677,1753,jean-serrieres
+R1767-10.1,1767-09-27,begraebnis,Réalville,pierre andrieu,Pierre,Andrieu,verstorben,m,45,brassier (Tagelöhner),,Douairac (Réalville),,,sicher,,1716,1728,
+R1767-10.2,1767-09-27,begraebnis,Réalville,guilhaumete souloumiac,Guillaumette,Souloumiac,ehefrau,w,,,,Douairac (Réalville),,,sicher,,1657,1752,
+R1767-10.3,1767-09-27,begraebnis,Réalville,Bernard Cuquel,Bernard,Cuquel,zeuge,m,,laboureur (Bauer),,Réalville,nein,,sicher,,1677,1753,
+R1767-10.4,1767-09-27,begraebnis,Réalville,Bertrand querci,Bertrand,Querci,zeuge,m,,laboureur (Bauer),,Réalville,nein,,sicher,,1677,1753,
 S1908-1.1,1658-12-08,nachricht,Caussade,Isaac Cabos,Isaac,Cabos,erwaehnt,m,,"avocat? (Advokat, Wort beschädigt)",,Raum Caussade,,ja,sicher,,1568,1644,
 S1908-2.1,1685-02-11,nachricht,Caussade,Antoine Palmié,Antoine,Palmié,erwaehnt,m,,apothicaire (Apotheker),,Berlin,,ja,sicher,,1640,1668,antoine-palmie
 S1908-2.2,1685-02-11,nachricht,Caussade,Jean-Michel Palmié,Jean-Michel,Palmié,erwaehnt,m,,négociant en vin (Weinhändler),,Berlin,,,sicher,,1690,1712,jean-michel-palmie
@@ -7693,11 +7743,11 @@ R1771-4.4,1771-10-02,heirat,Réalville,Dem.lle marthe Lafon,Marthe,Lafon,mutter_
 R1771-4.5,1771-10-02,heirat,Réalville,feus S.r Laurent Cabos,Laurens,Cabos,vater_braut,m,,bourgeois (Bürger),Sieur,,,nein,sicher,,1641,1739,laurens-cabos
 R1771-4.6,1771-10-02,heirat,Réalville,Dem.lle marie Rey,Marie,Rey,mutter_braut,w,,,Demoiselle,,,vermutlich nein,sicher,,1641,1741,marie-rey
 R1771-4.7,1771-10-02,heirat,Réalville,jean pierre Lacombe,Jean Pierre,Lacombe,priester,m,,prêtre obituaire (Obituarpriester),,Caussade,ja,,sicher,,1683,1747,
-R1771-4.8,1771-10-02,heirat,Réalville,M.e antoine gisbert,Antoine,Gisbert,priester,m,,prieur curé de Réalville (Prior),,Réalville,ja,,sicher,,1683,1747,gisbert
+R1771-4.8,1771-10-02,heirat,Réalville,M.e antoine gisbert,Antoine,Gisbert,priester,m,,prieur curé de Réalville (Prior),,Réalville,ja,,sicher,,1683,1747,antoine-gisbert
 R1771-4.9,1771-10-02,heirat,Réalville,M.e geraud Lacombe,Géraud,Lacombe,zeuge,m,,avocat en parlement (Advokat),Maître,Caussade,ja,,sicher,,1681,1757,geraud-lacombe
 R1771-4.10,1771-10-02,heirat,Réalville,pierre Larrieu,Pierre,Larrieu,zeuge,m,,notaire (Notar),,Réalville,ja,,sicher,,1681,1757,pierre-larrieu
-R1771-4.11,1771-10-02,heirat,Réalville,m.e Dominique espanel,Dominique,Espanel,zeuge,m,,curé de Sainte-Catherine (Pfarrer),,Réalville,ja,,sicher,,1681,1757,
-R1771-4.12,1771-10-02,heirat,Réalville,Cabos de larrieu,,Cabos,unterzeichner,w,,,,Réalville,ja,,sicher,,1681,1757,cabos-de-larrieu
+R1771-4.11,1771-10-02,heirat,Réalville,m.e Dominique espanel,Dominique,Espanel,zeuge,m,,curé de Sainte-Catherine (Pfarrer),,Réalville,ja,,sicher,,1681,1757,dominique-espanel
+R1771-4.12,1771-10-02,heirat,Réalville,Cabos de larrieu,,Cabos,unterzeichner,w,,,,Réalville,ja,,sicher,,1681,1757,marthe-cabos
 R1771-4.13,1771-10-02,heirat,Réalville,Jacquette Lacombe,Jacquette,Lacombe,unterzeichner,w,,,,,ja,,sicher,,1681,1757,
 R1771-4.14,1771-10-02,heirat,Réalville,M Rey,M.,Rey,unterzeichner,,,,,,ja,,unsicher,,1681,1757,rey-unterschrift-1771
 R1771-4.15,1771-10-02,heirat,Réalville,Marquise Delmas,Marquise,Delmas,unterzeichner,w,,,,,ja,,sicher,,1681,1757,
@@ -7969,3 +8019,37 @@ C1797-5.1,1797-12-23,tod,Caussade,jean Baptiste Conte,Jean Baptiste,Conte,versto
 C1797-5.2,1797-12-23,tod,Caussade,antoine guibert,Antoine,Guibert,anzeigender,m,,travailleur (Tagelöhner),,Hugau / Colombier (Caussade),nein,,sicher,,1707,1783,
 C1797-6.1,1797-12-29,tod,Caussade,jean alguié,Jean,Alguié,verstorben,m,42,laboureur (Bauer),,Poujoula (Caussade),,,sicher,,1749,1761,
 C1797-6.2,1797-12-29,tod,Caussade,jean hugues Lonjou,Jean Hugues,Lonjou,anzeigender,m,,laboureur (Bauer),,Poujole (Caussade),ja,,sicher,Lonjous,1707,1783,
+R1804-0.1,1804-05-14,amtspersonen,Réalville,antoine francois valada maire,Antoine François,Valada,beamter,m,,"maire, membre du collège électoral (Bürgermeister)",,Réalville,ja,,sicher,,1719,1780,
+R1804-1.1,1804-05-14,tod,Réalville,francoise momeja ferat,Françoise,Momeja,verstorben,w,40,,,Rival (Réalville),,,sicher,,1759,1769,
+R1804-1.2,1804-05-14,tod,Réalville,francois momeja ferat,François,Momeja,vater,m,,,,,,nein,sicher,,1674,1788,
+R1804-1.3,1804-05-14,tod,Réalville,marie gal,Marie,Gal,mutter,w,,,,,,nein,sicher,,1674,1789,
+R1804-1.4,1804-05-14,tod,Réalville,francois soulié,François,Soulié,ehemann,m,,journalier (Tagelöhner),,Rival (Réalville),nein,ja,sicher,,1694,1786,
+R1804-1.5,1804-05-14,tod,Réalville,jean verdié,Jean,Verdié,anzeigender,m,,journalier (Tagelöhner),,Rival (Réalville),nein,,sicher,,1714,1790,
+R1804-1.6,1804-05-14,tod,Réalville,honnoré Rousseau,Honoré,Rousseau,zeuge,m,65,secrétaire de la commune (Gemeindesekretär),,Réalville,ja,,sicher,,1731,1747,
+R1804-1.7,1804-05-14,tod,Réalville,jean Rousseau,Jean,Rousseau,zeuge,m,25,écrivain (Schreiber),,Réalville,ja,,sicher,,1776,1782,
+R1804-2.1,1804-05-30,tod,Réalville,Dame marthe Cabos,Marthe,Cabos,verstorben,w,74,,Dame,Réalville,,,sicher,,1721,1739,marthe-cabos
+R1804-2.2,1804-05-30,tod,Réalville,sieur Pierre Larrieu,Pierre,Larrieu,ehemann,m,,notaire public (Notar),Sieur,Réalville,,ja,sicher,,1694,1786,pierre-larrieu
+R1804-2.3,1804-05-30,tod,Réalville,feu Laurans Cabos,Laurens,Cabos,vater,m,,bourgeois (Bürger),,Caussade,,nein,sicher,,1674,1788,laurens-cabos
+R1804-2.4,1804-05-30,tod,Réalville,demoizelle marie Rey,Marie,Rey,mutter,w,,,Demoiselle,Caussade,,vermutlich nein,sicher,,1674,1789,marie-rey
+R1804-2.5,1804-05-30,tod,Réalville,sieur Joseph Duchemin Larrieu,Joseph,Duchemin,anzeigender,m,,ancien directeur de service militaire (ehemaliger Direktor im Militärdienst),Sieur,Montauban,,,sicher,,1714,1790,
+MZ1843-1.1,1843-06-04,aufgebot,Montalzat,charles Perié,Charles,Périé,braeutigam,m,,cultivateur (Bauer),,Clop (Montalzat),,,sicher,,1773,1828,
+MZ1843-1.2,1843-06-04,aufgebot,Montalzat,Marie Tournou,Marie,Tournou,braut,w,38,,,Les Escaliés (Auty),,,sicher,,1800,1810,
+MZ1843-1.3,1843-06-04,aufgebot,Montalzat,Jean Pierre Perié,Jean Pierre,Périé,vater_braeutigam,m,,cultivateur (Bauer),,Clop (Montalzat),,ja,sicher,,1733,1811,
+MZ1843-1.4,1843-06-04,aufgebot,Montalzat,Margueritte Roux,Marguerite,Roux,mutter_braeutigam,w,,,,Clop (Montalzat),,ja,sicher,,1733,1813,
+MZ1843-1.5,1843-06-04,aufgebot,Montalzat,Guillaume Tournou,Guillaume,Tournou,vater_braut,m,,cultivateur (Bauer),,Montpezat,,ja,sicher,,1733,1811,
+MZ1843-1.6,1843-06-04,aufgebot,Montalzat,feue Marie Estampes,Marie,Estampes,mutter_braut,w,,,,,,nein,sicher,,1713,1813,
+MZ1843-1.7,1843-06-04,aufgebot,Montalzat,Jean Baptiste Raynal,Jean Baptiste,Raynal,beamter,m,,maire (Bürgermeister),,Montalzat,ja,,sicher,,1758,1819,
+MZ1843-2.1,1843-06-18,aufgebot,Montalzat,Pierre Souliac,Pierre,Souliac,braeutigam,m,26,cultivateur (Bauer),,Barthou (Montalzat),,,sicher,,1813,1821,
+MZ1843-2.2,1843-06-18,aufgebot,Montalzat,Marie Marciel,Marie,Marciel,braut,w,21,,,Las Cavalières (Montalzat),,,sicher,,1819,1825,
+MZ1843-2.3,1843-06-18,aufgebot,Montalzat,Pons Souliac,Pons,Souliac,vater_braeutigam,m,,cultivateur (Bauer),,Barthou (Montalzat),,ja,sicher,,1733,1811,
+MZ1843-2.4,1843-06-18,aufgebot,Montalzat,feue Marthe Courrejou,Marthe,Courrejou,mutter_braeutigam,w,,,,,,nein,sicher,,1713,1813,
+MZ1843-2.5,1843-06-18,aufgebot,Montalzat,Antoine Marciel,Antoine,Marciel,vater_braut,m,,cultivateur (Bauer),,Las Cavalières (Montalzat),,ja,sicher,,1733,1811,
+MZ1843-2.6,1843-06-18,aufgebot,Montalzat,Marthe Cabos,Marthe,Cabos,mutter_braut,w,,,,Las Cavalières (Montalzat),,ja,sicher,,1733,1813,
+MZ1843-2.7,1843-06-18,aufgebot,Montalzat,Jean Baptiste Raynal,Jean Baptiste,Raynal,beamter,m,,maire (Bürgermeister),,Montalzat,ja,,sicher,,1758,1819,
+MZ1843-3.1,1843-06-25,aufgebot,Montalzat,Pierre souliac,Pierre,Souliac,braeutigam,m,26,cultivateur (Bauer),,Barthou (Montalzat),,,sicher,,1813,1821,
+MZ1843-3.2,1843-06-25,aufgebot,Montalzat,Marie Marciel,Marie,Marciel,braut,w,21,,,Las Cavalières (Montalzat),,,sicher,,1819,1825,
+MZ1843-3.3,1843-06-25,aufgebot,Montalzat,Pons Souliac,Pons,Souliac,vater_braeutigam,m,,cultivateur (Bauer),,Barthou (Montalzat),,ja,sicher,,1733,1811,
+MZ1843-3.4,1843-06-25,aufgebot,Montalzat,feue Marthe Courrejou,Marthe,Courrejou,mutter_braeutigam,w,,,,,,nein,sicher,,1713,1813,
+MZ1843-3.5,1843-06-25,aufgebot,Montalzat,Antoine Marciel,Antoine,Marciel,vater_braut,m,,cultivateur (Bauer),,Las Cavalières (Montalzat),,ja,sicher,,1733,1811,
+MZ1843-3.6,1843-06-25,aufgebot,Montalzat,Marthe Cabos,Marthe,Cabos,mutter_braut,w,,,,Las Cavalières (Montalzat),,ja,sicher,,1733,1813,
+MZ1843-3.7,1843-06-25,aufgebot,Montalzat,Jean Baptiste Raynal,Jean Baptiste,Raynal,beamter,m,,maire (Bürgermeister),,Montalzat,ja,,sicher,,1758,1819,

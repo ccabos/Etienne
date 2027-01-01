@@ -115,6 +115,9 @@ personen:
       - {id: C1742-146.2, sicherheit: sicher, grund: "Name und Ehefrau"}
       - {id: C1742-44.10, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
       - {id: C1742-95.7, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
+      - {id: EV1750-3.3, sicherheit: sicher, grund: "Name, Amt und Zeit; seine Bände reichen von 1745 bis 1772"}
+      - {id: EV1750-4.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-8.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
   thomas-thuet:
     name: "Thomas Thuet der Jüngere, Kaufmann"
     kreis: Thuet und Palmié
@@ -6285,6 +6288,7 @@ personen:
     erwaehnungen:
       - {id: C1740-39.5, sicherheit: sicher}
       - {id: C1740-117.5, sicherheit: wahrscheinlich, grund: "Name und Unterschrift"}
+      - {id: EV1750-3.2, sicherheit: möglich, grund: "Name; dreizehn Jahre Abstand, Eltern nicht genannt"}
     notiz: "Unterschreibt selbst."
   joseph-lasserre-baecker:
     name: "Joseph Lasserre, Bäcker"
@@ -7853,6 +7857,27 @@ personen:
     erwaehnungen:
       - {id: C1741-197.1, sicherheit: sicher}
     notiz: "Trägt den Namen des Bruders, der im August 1741 gestorben war."
+  jeanne-thuet-boudet:
+    name: "Jeanne Thuet, verh. Boudet"
+    kreis: Thuet und Palmié
+    leben: "Ehevertrag 1764 mit dem Kaufmann Jacques Boudet"
+    erwaehnungen:
+      - {id: EV1750-1.2, sicherheit: sicher}
+    notiz: "Bringt 16.000 Livres mit, die höchste Mitgift unter 354 Verträgen. Ihre Eltern sind nicht genannt; welche der bekannten Jeanne Thuet sie ist, bleibt offen."
+  jacques-boudet-kaufmann:
+    name: "Jacques Boudet, Kaufmann"
+    kreis: Kaufleute in Caussade
+    leben: "Ehevertrag 1764 mit Jeanne Thuet"
+    erwaehnungen:
+      - {id: EV1750-1.1, sicherheit: sicher}
+    notiz: "Vielleicht einer der vier Brüder, deren Mehl in Cap-Français verkauft wurde (Galabert/Boscus, S. 255)."
+  marie-cabos-andrieu:
+    name: "Marie Cabos, verh. Andrieu"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1771 mit einem Arbeiter aus Saint-Vincent"
+    erwaehnungen:
+      - {id: EV1750-2.2, sicherheit: sicher}
+    notiz: "Mitgift 380 Livres. Eine Verwandtschaft mit Laurens Cabos ist nicht belegt."
   marie-cabos-boyse:
     name: "Marie Cabos aus Boyse"
     kreis: Cabos in Caussade
@@ -8826,6 +8851,9 @@ vermutet:
   - {von: C1742-158.6, art: "wohl Verwandter", zu: S1908-23.2, grund: "Familienname Rossal; der Hof liegt in Roucou, wo der Brief von 1756 den Treffpunkt nennt"}
   - {von: C1742-104.3, art: "vielleicht Verwandte", zu: C1739-176.2, grund: "Familienname Thuet; der Verlobte ist Geselle eines Perückenmachers, und Jacques Thuet ist Perückenmacher"}
 
+  - {von: EV1750-1.1, art: "vielleicht derselbe wie", zu: C1742-92.1, grund: "gleicher Name, Kaufmannssohn in derselben Stadt; 1764 wäre er 21 gewesen"}
+  - {von: EV1750-2.2, art: "vielleicht dieselbe wie", zu: C1741-197.5, grund: "gleicher Name, beide Male Landarbeiter; 1771 wäre sie etwa vierzig gewesen"}
+  - {von: EV1750-7.1, art: "vielleicht derselbe wie", zu: MS1755-7.10, grund: "gleicher Name und Beruf, fünf Jahre Abstand"}
 nicht_identisch:
   - {a: B1771-3.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
   - {a: B1771-5.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}

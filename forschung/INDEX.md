@@ -27,6 +27,7 @@
 | [C1741](kirchenbuecher/caussade/1741-01_1741-12/lesefassung.md) | Caussade, 1. Januar bis 31. Dezember 1741 (ganzes Jahr) | Kirchenbuch (katholisch) | 33 | 205 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
 | [C1742](kirchenbuecher/caussade/1742-01_1742-12/lesefassung.md) | Caussade, 3. Januar bis 29. Dezember 1742 (ganzes Jahr) | Kirchenbuch (katholisch) | 29 | 170 | vollständig gelesen; unsichere Namen am vergrößerten Bild geprüft |
 | [C1747](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) | Caussade, Oktober–November 1747 | Kirchenbuch (katholisch) | 1 | 7 | vollständig gelesen, zweite Lesung offen |
+| [EV1750](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) | Eheverträge im Bezirk Caussade, 1750 bis 1774: Familien, die wir kennen | Verzeichnis der Eheverträge, geführt von der Steuerverwaltung (Contrôle des actes) | 0 | 9 | ganz gelesen; hier nur neun ausgewählte Verträge, alle 356 Zeilen stehen in tabelle.md |
 | [MS1755](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) | Saint-Sernin de Montevols, Januar bis September 1755 | Kirchenbuch (katholisch) | 3 | 9 | vollständig gelesen |
 | [S1760](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) | Heirat Jean Cabos und Jeanne Fournier, Februar 1760 (nur als Auszug überliefert) | Sekundärquelle (moderner Auszug) | 0 | 2 | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
 | [S1908](sekundaerquellen/1908_galabert-boscus/lesefassung.md) | Galabert und Boscus: La Ville de Caussade (1908) | Sekundärquelle (Stadtgeschichte) | 37 | 33 | 464 PDF-Seiten im Volltext durchsucht; die Seiten zu Cabos, Handel, Flucht und Affäre Rochette gelesen; alle Zitate am Bild geprüft |
@@ -1447,6 +1448,7 @@
 | 1747-10-29 | Caussade | Begräbnis | Jeanne Prunes, Müllerin | [C1747-5](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1747-11-01 | Caussade | Taufe | Pierre Cabos | [C1747-7](kirchenbuecher/caussade/1747-10_1747-11/lesefassung.md) |
 | 1753-04-10 | Caussade | Nachricht | Leute aus dem Raum Caussade in Rotterdam (S. 263) | [S1908-4](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1753-11-10 | Caussade | Vertrag | Antoine Besse und Jeanne Bayol, 1.650 Livres | [EV1750-3](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | 1755-01-22 | Saint-Sernin de Montevols (bei Caussade) | Begräbnis | Marie Périès, „im Grab ihrer Vorfahren“ | [MS1755-1](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | 1755-01-29 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Antoine Lafargue und Antoinette Galan | [MS1755-2](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | 1755-02-26 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Jean Cavaillou | [MS1755-3](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
@@ -1456,15 +1458,22 @@
 | 1755-06-18 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Guillaume Ailet, Müllerknecht, und Jeanne Teulières | [MS1755-7](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | 1755-07-13 | Saint-Sernin de Montevols (bei Caussade) | Taufe | Pierre Brouliounesque aus Grézel, Réalville | [MS1755-8](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
 | 1755-09-11 | Saint-Sernin de Montevols (bei Caussade) | Heirat | Pierre Lafite aus Bourrut und Marguerite Magrescaux (bricht ab) | [MS1755-9](kirchenbuecher/saint-sernin-de-montevols/1755-01_1755-09/lesefassung.md) |
+| 1755-09-20 | Caussade | Vertrag | Jean Benech, Schuhmacher, und Marie Teulières, 640 Livres | [EV1750-8](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | 1756-02-18 | Caussade | Nachricht | Ein Brief aus Cap-Français an Jean Palmié (S. 236) | [S1908-23](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1757-12-20 | Caussade | Vertrag | Jean Bayol und Marie Prévôt, 1.440 Livres | [EV1750-4](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | 1760-02-03 | Caussade | Vertrag | Ehevertrag vor Maître Lacombe | [S1760-1](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
 | 1760-02-08 | Caussade | Heirat | Protestantische Trauung | [S1760-2](sekundaerquellen/1760-02_heirat-jean-cabos/lesefassung.md) |
+| 1760-06-12 | Caussade | Vertrag | Jean Barrau, Müller in Campieu, und Perrette Aurieu | [EV1750-7](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | 1761-09-14 | Caussade | Nachricht | Wer Pastor Rochette verhaftete und wer verurteilt wurde (S. 228–233) | [S1908-5](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1761-09-14 | Caussade | Nachricht | Rochette in Gouzes, und zwei Pfarrer gießen Kugeln (S. 228, 230) | [S1908-28](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1763 | Caussade | Nachricht | Eigene Register der Protestanten ab 1763 (S. 238) | [S1908-6](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1763-03-16 | Caussade | Vertrag | Ein Kaufmann Jean B… und Anne Pouchet, 6.000 Livres | [EV1750-5](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | um 1764 | Caussade | Nachricht | Die Kolonie aus Caussade in La Rochelle (S. 259–260) | [S1908-24](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1764-02-10 | Caussade | Vertrag | Jacques Boudet und Jeanne Thuet, 16.000 Livres | [EV1750-1](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | um 1765 | Caussade | Nachricht | Witwe Delpech kehrt aus Grenada zurück (S. 268) | [S1908-7](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1765 | Caussade | Nachricht | Jean Thuets Laden in Cap-Français als Anlaufstelle (S. 261–262) | [S1908-25](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
+| 1765-03-15 | Caussade | Vertrag | Pierre Bougrain, Dragoner, und Elisabeth Teulières, 388 Livres | [EV1750-9](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
+| 1765-09-16 | Caussade | Vertrag | Jean-Baptiste Bellefon und Jeanne Brandouy, 5.000 Livres | [EV1750-6](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | um 1766 | Caussade | Nachricht | Thomas Thuet war 1766 beim Onkel in Berlin (S. 254) | [S1908-8](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | 1769-12-11 | Caussade | Nachricht | Ein Bruder Etiennes stirbt im Hospital von Cap-Français (S. 258) | [S1908-9](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
 | um 1771 | Caussade | Nachricht | Rey in Berlin, Onkel des Antoine-Thomas Palmié (S. 184) | [S1908-10](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |
@@ -1484,6 +1493,7 @@
 | 1771-11-20 | Bioule | Taufe | François Souloumiac | [B1771-8](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | 1771-11-21 | Bioule | Begräbnis | Pierre Roulre [?], zwanzig Tage | [B1771-9](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | 1771-11-23 | Bioule | Begräbnis | Dominique, ein armer Durchreisender, zwanzig Jahre | [B1771-10](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
+| 1771-11-24 | Caussade | Vertrag | Jean-Pierre Andrieu und Marie Cabos, 380 Livres | [EV1750-2](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) |
 | 1771-12-01 | Bioule | Begräbnis | Antoine Nouailles, vierzig Jahre | [B1771-11](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | 1771-12-08 | Bioule | Begräbnis | Thomase Auguié, fünf Wochen | [B1771-12](kirchenbuecher/bioule/1771-11_1771-12/lesefassung.md) |
 | um 1775 | Caussade | Nachricht | Etienne Cabos in Stettin, sein Bruder „pendu en effigie“ (S. 263) | [S1908-11](sekundaerquellen/1908_galabert-boscus/lesefassung.md) |

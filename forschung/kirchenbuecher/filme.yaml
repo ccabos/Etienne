@@ -1,8 +1,10 @@
 # Ancestry-Filme, aus denen Seiten erfasst sind. Daraus und aus den eintraege.yaml entsteht SCANS.md.
 # „gesucht“: Bilder, die weiterhelfen. Was davon schon erfasst ist, verschwindet in SCANS.md von selbst.
-# „notariat“: Urkundenbände. Sie stehen nur in SCANS.md, nicht in der Personendatenbank.
+# „notariat“: Notariatsakten und Verzeichnisse von Eheverträgen. Sie zählen in SCANS.md getrennt von den Kirchenbüchern.
 notariat:
   - {signatur: "AD 82, 5 E 7515", bilder: "143 bis 150", anzahl: 8, was: "Notar Demestre, Moissac, Mai 1661 (nicht Caussade, kein Cabos)", ordner: "notariatsakten/moissac_1661_demestre", original: "ad82_5_e_7515_143.jpg bis ad82_5_e_7515_150.jpg"}
+  - {signatur: "AD 82, 2 C 545", bilder: "2 bis 12", anzahl: 11, was: "Liste aller Eheverträge im Bezirk Caussade 1750–1774, Ehemänner mit A und B (bis Februar 1772)", ordner: "notariatsakten/caussade_ehevertraege_1750-1774", original: "ad82_2_c_545_2.jpg bis ad82_2_c_545_12.jpg"}
+  - {signatur: "Archives nationales, ZZ/1/59", bilder: "3", anzahl: 1, was: "Lateinischer Kaufvertrag über ein Haus, wahrscheinlich in Cayriech bei Caussade, um 1480 (kein Cabos)", ordner: "notariatsakten/caussade_1479-1483_notar-unbekannt", original: "an_zz_1_59_3.jpg"}
 sammlung: 62342
 adresse: "https://www.ancestry.de/imageviewer/collections/62342/images/"
 filme:

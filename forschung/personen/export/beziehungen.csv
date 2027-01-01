@@ -2637,6 +2637,20 @@ C1797-3.3,Catherine Lescot,Mutter,C1797-3.1,Jacques Souloumiac,familie,C1797-3
 C1797-4.2,Antoine Teulières,Verwandter,jeanne-fournier,Jeanne Fournier,familie,C1797-4
 C1797-5.2,Antoine Guibert,Schwiegersohn,C1797-5.1,Jean Baptiste Conte,familie,C1797-5
 C1797-6.2,Jean Hugues Lonjou,Schwager,C1797-6.1,Jean Alguié,familie,C1797-6
+EV1750-2.1,Jean Pierre Andrieu,verheiratet,marie-cabos-andrieu,"Marie Cabos, verh. Andrieu",ehe,EV1750-2
+EV1750-2.3,Larrieu,Notar,EV1750-2.1,Jean Pierre Andrieu,zeugnis,EV1750-2
+EV1750-3.1,Antoine Besse,verheiratet (Person unsicher),jeanne-bayol,Jeanne Bayol,ehe,EV1750-3
+EV1750-4.1,Jean Bayol,verheiratet,EV1750-4.2,Marie Prévôt,ehe,EV1750-4
+EV1750-5.1,Jean,verheiratet,EV1750-5.2,Anne Pouchet,ehe,EV1750-5
+EV1750-5.3,Gailhard,Notar,EV1750-5.1,Jean,zeugnis,EV1750-5
+EV1750-6.1,Jean Baptiste Bellefon,verheiratet,EV1750-6.2,Jeanne Brandouy,ehe,EV1750-6
+EV1750-6.3,Gailhard,Notar,EV1750-6.1,Jean Baptiste Bellefon,zeugnis,EV1750-6
+EV1750-7.1,Jean Barrau,verheiratet,EV1750-7.2,Perrette Aurieu,ehe,EV1750-7
+EV1750-7.1,Jean Barrau,vielleicht derselbe wie,MS1755-7.10,Jean Barreau,beruf,EV1750-7
+EV1750-7.3,Delpech,Notar,EV1750-7.1,Jean Barrau,zeugnis,EV1750-7
+EV1750-8.1,Jean Benech,verheiratet,EV1750-8.2,Marie Teulières,ehe,EV1750-8
+EV1750-9.1,Pierre Bougrain,verheiratet,EV1750-9.2,Elisabeth Teulières,ehe,EV1750-9
+EV1750-9.3,Delpech,Notar,EV1750-9.1,Pierre Bougrain,zeugnis,EV1750-9
 LC1730-1.2,Pierre Miquel,Zeuge,LC1730-1.1,Jean Terrieu,zeugnis,LC1730-1
 LC1730-1.3,Jean Amiel,Zeuge,LC1730-1.1,Jean Terrieu,zeugnis,LC1730-1
 LC1730-11.2,Guillaume Courtés,Vater,LC1730-11.1,Raymonde Courtés,familie,LC1730-11
@@ -3868,6 +3882,9 @@ antoine-lacombe,"Antoine Lacombe, königlicher Notar",Pate in Vertretung,C1739-9
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Pate,C1741-169.1,Antoine Lacombe,patenschaft,C1741-169
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,C1741-74.1,Jean-Pierre Lacombe,familie,C1741-74
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,C1742-44.1,Pierre Aboulène,zeugnis,C1742-44
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-3.1,Antoine Besse,zeugnis,EV1750-3
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-4.1,Jean Bayol,zeugnis,EV1750-4
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-8.1,Jean Benech,zeugnis,EV1750-8
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,arnaud-richard,"Arnaud Richard, Tagelöhner",zeugnis,C1739-82
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,geraud-lacombe-sohn,"Géraud Lacombe, Sohn des Notars",familie,C1742-146
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,jacques-lonjou,"Jacques Lonjou, Hufschmied",zeugnis,C1742-95
@@ -4593,6 +4610,8 @@ isaac-fouissac,Isaac Fouissac,Vater,R1729b-14.1,Jean Fouissac,familie,R1729b-14
 isaac-fouissac,Isaac Fouissac,Vater,R1731-35.1,Marie Fouissac,familie,R1731-35
 isaac-fouissac,Isaac Fouissac,verheiratet,jeanne-burgeres,"Jeanne Burgères, verh. Fouissac",ehe,R1729b-14 R1731-35
 isabeau-lombral,"Isabeau oder Elisabeth Lombral, verh. Cavaillou",Mutter,MS1755-3.1,Jean Cavaillou,familie,MS1755-3
+jacques-boudet-kaufmann,"Jacques Boudet, Kaufmann",vielleicht derselbe wie,C1742-92.1,Jacques Boudet,beruf,EV1750-1
+jacques-boudet-kaufmann,"Jacques Boudet, Kaufmann",verheiratet,jeanne-thuet-boudet,"Jeanne Thuet, verh. Boudet",ehe,EV1750-1
 jacques-boye,"Jacques Boyé, Hutmacher",verheiratet,C1742-118.4,Marie Hermène,ehe,C1742-118
 jacques-boye,"Jacques Boyé, Hutmacher",Pate,C1742-92.1,Jacques Boudet,patenschaft,C1742-92
 jacques-carbonel-schneider,"Jacques Carbonel, Schneider",vielleicht verwandt,thomas-dubroy,"Thomas Dubroy, Küfer",familie,C1740-18
@@ -6039,6 +6058,7 @@ marie-bessede,"Marie Bessede, verh. Bouys",Mutter,C1739-63.1,Pierre-Maffré Bouy
 marie-bessede,"Marie Bessede, verh. Bouys",Mutter,C1742-152.1,Jeanne Bouys,familie,C1742-152
 marie-bories,"Marie Bories, verh. Laserre",Mutter,C1740-119.1,Jean Lasserre,familie,C1740-119
 marie-bories,"Marie Bories, verh. Laserre",Mutter,C1742-26.1,Marguerite Laserre,familie,C1742-26
+marie-cabos-andrieu,"Marie Cabos, verh. Andrieu",vielleicht dieselbe wie,marie-cabos-boyse,Marie Cabos aus Boyse,beruf,EV1750-2
 marie-cabos-boyse,Marie Cabos aus Boyse,Patin,jean-pierre-cabos-1741,"Jean-Pierre Cabos, Sohn des Landarbeiters",patenschaft,C1741-197
 marie-cabos-bribes,"Marie Cabos, verh. Bribes",Mutter,C1737a-35.1,Jean Bribes,familie,C1737a-35
 marie-catusse,"Marie Catusse, verh. Longairou",Mutter,raymond-longairou-kind,Raymond Longairou (Kind),familie,C1738b-20 C1739-71

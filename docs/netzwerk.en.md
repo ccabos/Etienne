@@ -16,7 +16,7 @@ Who belonged to the circle of the Cabos family? Parish registers and letters kee
 Four things stand out:
 
 1. **The family had connections in both directions.** One godfather lived on Grenada, one brother died in Cap-Français, and Etienne went to Stettin.
-2. **The Thuet family links both sides.** One brother traded in the Caribbean, the other with Berlin. One Thuet was the uncle of Jean's wife, another was married to a Palmié in 1739.
+2. **The Thuet family links both sides.** One brother traded in the Caribbean, the other with Berlin. One Thuet was the uncle of Jean's wife, another was married to a Palmié in 1739. In 1764 a Jeanne Thuet married the merchant Jacques Boudet and brought [16,000 livres](caussade.md#wine-sugar-and-the-slave-trade) with her.
 3. **Cabos and Palmié already had land in the same small parish in 1734.** This was three years before Etienne's birth. The lawyer Teulières owned a farm there too.
 4. **In the end the circle closes.** The Palmié wine merchants came from Caussade. In 1741 the Berlin Palmié was very probably godfather to a child in Etienne's home town, and in 1793 a Palmié from Berlin was godmother to his youngest son.
 
@@ -30,6 +30,7 @@ Four things stand out:
 | Teulières | Jeanne Cabos is the wife of the lawyer Jean in 1737, their son Pierre dies in 1738, a son Jean is baptised in 1739, a daughter Jeanne in 1741; cousins, witnesses in 1760; Antoine reports the death of Jean's widow in 1797 | a Teulières expelled from the council in 1717 as a "new convert"; the lawyer is probably buried without church honours in 1743 |
 | Fournier | Jeanne marries Jean Cabos in 1760 | off the council in 1682 and 1717 |
 | Thuet | Antoine is the uncle of Jean's wife; in 1737 his own wife is also called Jeanne Fournier | cloth manufacturer and merchants, letters about Etienne; the same godmother as the Teulières; a witness at her wedding in 1741 is the godfather of two Thuet children; the wigmaker Jacques is married to a Palmié in 1739 |
+| Boudet | through the Thuet: the merchant Jacques marries Jeanne Thuet in 1764 | Protestant merchants; in 1753 a Boudet lives in Rotterdam, where Etienne becomes a citizen in 1780; in 1761 a Boudet leads the town guard of Caussade |
 | Palmié | land in the same parish as the Cabos (1731-1736); Agnes is godmother to Etienne's youngest son in 1793 | one branch stayed in Caussade, among them the doctor Thomas; another went to Berlin as wine merchants; in 1741 the Berlin merchant Jean-Michel is very probably godfather to the doctor's son; probably related to the Thuet by two marriages |
 | Darquier | the merchant Jacques and his wife Anne Barthoumieu are Anne's godparents in 1742 | Marie Darquier was the wife of the Berlin apothecary Antoine Palmié, Isabeau that of a Michel Palmié in Caussade in 1706 |
 | Delpech | godparents of Pierre in 1747: Jeanne and two men called Pierre | a Delpech arrests Pastor Rochette in 1761 |
@@ -40,7 +41,7 @@ Four things stand out:
 | Bribes | Marie Cabos is the wife of the dyer Hugues in 1737 | perhaps another sister of Laurens |
 | Olieu | sharecroppers of Sieur Cabos in Saint-Sernin, 1734 | peasant family with at least six children |
 
-The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Darquier, Delpech, Saint-Geniès and Rey.
+The same name does not always mean the same family. In the right-hand column, kinship is not documented for Teulières, Fournier, Boudet, Darquier, Delpech, Saint-Geniès and Rey.
 
 ---
 
@@ -50,11 +51,12 @@ The same name does not always mean the same family. In the right-hand column, ki
 
 **Known from one source only** are the brother's death in Cap-Français and the hanging in effigy. The hanging in effigy comes from the letters of the Thuet and Palmié families. For the death the town history of 1908 gives no reference (p. 258); it probably comes from the same letters. The texts of 1907 and 1908 used the same letters and therefore count as a single witness.
 
-**Conjecture** applies to ten links:
+**Conjecture** applies to eleven links:
 
 - The condemned elder brother and the man who died in Cap-Français may be the same person.
 - Antoine Thuet and Thomas Thuet were probably related.
 - Jacques Thuet probably belonged to the family of Antoine and Thomas, and his wife to the Palmié who went to Berlin. The baptism entry gives only the names, no kinship.
+- Jeanne Thuet, who married Jacques Boudet in 1764, probably belonged to this family too. The list of marriage contracts does not name her parents.
 - Antoine Thuet's wife Jeanne Fournier was probably the aunt of Jean's wife of the same name. This would explain why Antoine is called her uncle in 1760.
 - Agnes Palmié probably belonged to the wine merchant family from Caussade.
 - "Cabos de Larrieu" was probably a sister or aunt of Etienne.

@@ -30,6 +30,8 @@
 
 *The originals are held by the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). The images of these registers come from the Ancestry collection listed in German as "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (no. 62342). The booklet with Etienne's baptism bears the shelfmark 6 E 037-5 on its last page. For most of the other volumes the shelfmark has not been established yet.*
 
+**List of marriage contracts.** In the Caussade district the tax administration recorded what husband and wife were given under their contract. The list includes the contract of Jacques Boudet and Jeanne Thuet of 10 February 1764. Archives départementales de Tarn-et-Garonne, 2 C 545, January 1750 to October 1779. So far the husbands with A and B and part of C have been read.
+
 ### Prussia (Stettin)
 
 | Source | Description | Date |

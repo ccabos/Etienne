@@ -28,21 +28,21 @@ HAIR = "#d9cdb4"
 CABOS = "#a32424"   # the Cabos family
 TRADE = "#c07a1a"   # trade and letters
 
-W, H = 1280, 1546
+W, H = 1280, 1626
 NAME, SMALL = 21, 16.5
 LINE = 20           # line height of the small text
 
 X_CARIB, X_SPINE, X_LIFE, X_PALMIE = 95, 520, 930, 1252
 X_LEFT, X_RIGHT = X_SPINE - 24, X_SPINE + 24   # text edges beside the family line
-Y = {1686: 178, 1729: 262, 1734: 412, 1737: 532, 1739: 640, 1747: 716, 1760: 822, 1766: 992,
-     1769: 1082, 1771: 1182, 1780: 1288, 1793: 1400}
+Y = {1686: 178, 1729: 262, 1734: 412, 1737: 532, 1739: 640, 1747: 716, 1760: 822, 1764: 990,
+     1766: 1072, 1769: 1162, 1771: 1262, 1780: 1368, 1793: 1480}
 
 T = {
     "de": {
         "file": "netzwerk-caussade.png",
         "title": "Von der Karibik bis Berlin: das Netz der Familie Cabos",
         "cols": ["Karibik", "Caussade und Réalville", "Holland und Preußen"],
-        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1739: "1739", 1747: "1747", 1760: "1760",
+        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1739: "1739", 1747: "1747", 1760: "1760", 1764: "1764",
                   1766: "1766", 1769: "1769", 1771: "1771/72", 1780: "1780", 1793: "1793"},
         "parents": ["Kaufmann, 1771 „bourgeois“; sie aus Réalville"],
         "wit_head": "Trauzeugen",
@@ -62,6 +62,7 @@ T = {
         "pierre": ["Pierre Cabos", "getauft am 1. November", "Patin: Jeanne Delpech"],
         "delpech": ["Pierre Delpech", "lebt auf Grenada; Pate"],
         "jean": ["Kaufmann; protestantisch getraut", "Vettern: Laurens und Jean Teulières, P. Lacombe"],
+        "boudet": ["Kaufmann; sie bringt 16.000 Livres mit"],
         "antoine": ["Antoine Thuet", "Onkel der Braut; auch", "seine Frau: J. Fournier"],
         "thomas": ["Thomas Thuet", "Weinhändler; 1766", "beim Onkel in Berlin"],
         "brothers": "Brüder", "letters": "Briefe",
@@ -81,13 +82,13 @@ T = {
         "legend": ["Familie Cabos", "Verwandtschaft und Heirat", "Patenschaft, Trauzeugen",
                    "Handel, Briefe, Landbesitz", "gestrichelt: vermutet, nicht belegt"],
         "source": ["Quellen: Kirchenbücher Caussade 1737 bis 1742 und 1747, Réalville 1729 und 1771, Saint-Sernin de Montevols 1734 und 1736;",
-                   "Auszug Heirat 1760; Taufe Berlin 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Dezember 2026."],
+                   "Auszug Heirat 1760; Liste der Eheverträge 1764; Taufe Berlin 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. Stand: Januar 2027."],
     },
     "en": {
         "file": "netzwerk-caussade-en.png",
         "title": "From the Caribbean to Berlin: the network of the Cabos family",
         "cols": ["Caribbean", "Caussade and Réalville", "Holland and Prussia"],
-        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1739: "1739", 1747: "1747", 1760: "1760",
+        "years": {1686: "1686", 1729: "1729", 1734: "1734", 1737: "1737", 1739: "1739", 1747: "1747", 1760: "1760", 1764: "1764",
                   1766: "1766", 1769: "1769", 1771: "1771/72", 1780: "1780", 1793: "1793"},
         "parents": ["merchant, “bourgeois” by 1771; she from Réalville"],
         "wit_head": "Marriage witnesses",
@@ -107,6 +108,7 @@ T = {
         "pierre": ["Pierre Cabos", "baptised on 1 November", "godmother: J. Delpech"],
         "delpech": ["Pierre Delpech", "lives on Grenada; godfather"],
         "jean": ["merchant; Protestant wedding", "cousins: Laurens and Jean Teulières, P. Lacombe"],
+        "boudet": ["merchant; she brings 16,000 livres"],
         "antoine": ["Antoine Thuet", "the bride's uncle; his", "wife: also J. Fournier"],
         "thomas": ["Thomas Thuet", "wine merchant; 1766", "with his uncle in Berlin"],
         "brothers": "brothers", "letters": "letters",
@@ -126,7 +128,7 @@ T = {
         "legend": ["Cabos family", "kinship and marriage", "godparents, witnesses",
                    "trade, letters, land", "dashed: conjecture, not documented"],
         "source": ["Sources: parish registers Caussade 1737 to 1742 and 1747, Réalville 1729 and 1771, Saint-Sernin de Montevols 1734 and 1736;",
-                   "extract of the 1760 marriage; Berlin baptism 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of December 2026."],
+                   "extract of the 1760 marriage; list of marriage contracts 1764; Berlin baptism 1793; Bulletin archéologique 1907; Galabert/Boscus, La Ville de Caussade, 1908. As of January 2027."],
     },
 }
 
@@ -246,7 +248,12 @@ def build(lang):
     x_th = 748
     c.link(f"M{jf_r + 10:.0f} {mid(1760)}H{x_th + 150}V{Y[1760] + 65}H{x_th + width(t['antoine'][0], NAME) + 10:.0f}")
     c.person(x_th, Y[1760] + 72, t["antoine"])
-    c.link(f"M{x_th + 30} {Y[1760] + 121}V{Y[1766] - 24}", SOFT, 1.5, DASH)
+
+    # 1764 Jeanne Thuet, probably of the same family, marries a Boudet
+    for y1, y2 in ((Y[1760] + 121, Y[1764] - 22), (Y[1764] + LINE + 9, Y[1766] - 22)):
+        c.link(f"M{x_th + 30} {y1}V{y2}", SOFT, 1.5, "7 5")
+    a, b = "Jacques Boudet", "Jeanne Thuet"
+    c.couple(x_th - 40 - width(a, NAME), Y[1764], a, b, t["boudet"])
 
     # 1766 the Thuet brothers and the Palmié firm
     _, tt_r = c.person(x_th, Y[1766], t["thomas"])

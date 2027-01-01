@@ -264,6 +264,16 @@ Nach 1685 flohen Leute aus Caussade nach Preußen und Holland. Die Verwandten zu
 
 Nach der Stadtgeschichte von 1908 heiratete auch eine Schwester des Berliner Weinhändlers Jean-Michel einen Thuet, mit Vornamen Thomas. Vermutlich gab es also zwei Ehen zwischen den beiden Familien.
 
+**16.000 Livres für eine Braut.** Mit den Boudet kam eine dritte Kaufmannsfamilie dazu. Am 10. Februar 1764 schloss der Kaufmann **Jacques Boudet** einen Ehevertrag mit **Jeanne Thuet**. Die Steuerverwaltung führte über solche Verträge eine Liste und schrieb auf, was Mann und Frau mitbekamen:
+
+![Ehevertrag Jacques Boudet und Jeanne Thuet 1764](images/ehevertrag-boudet-thuet-1764.jpg)
+
+*Die mittlere Zeile: "Jeanne Thuet", vom Mann 600 Livres, von ihr 16.000. Die Braut darüber hat 699 Livres, die darunter 260. Rechts steht "S. S. P.", "articles sous signature privée": ein privat unterschriebener Vertrag, ohne Notar.*
+
+Es ist der höchste Betrag unter den 553 Verträgen, die wir bisher gelesen haben, und doppelt so viel wie der zweithöchste. Bekam die Frau eines Tagelöhners etwas mit, waren es im Mittel 300 Livres, bei der Frau eines Bauern mit eigenem Gespann 1300. Für 16.000 Livres hätte man 1733 das Gut Campieu mit seiner Mühle zweimal kaufen können. Die beiden Schulmeister der Stadt hätten zusammen gut 53 Jahre dafür gearbeitet.
+
+Woher das Geld kam und wer Jeannes Eltern waren, steht nicht in der Liste. Wahrscheinlich gehörte sie zu den Thuet, die mit Berlin und der Karibik handelten. Auch was Jeanne Fournier 1760 in die Ehe mit Etiennes Bruder Jean brachte, wissen wir noch nicht. Bei drei anderen Bräuten von Kaufleuten, deren Vertrag derselbe Notar Lacombe schrieb, waren es 1440 bis 1690 Livres.
+
 **Ein Pate in Berlin.** Am 1. November 1741 ließ der Arzt Thomas Palmié seinen Sohn Michel-Barthélemy taufen. Pate war ein Jean-Michel Palmié. Er war nicht da, ein anderer vertrat ihn:
 
 ![Taufe des Michel-Barthélemy Palmié 1741](images/taufe-palmie-1741.jpg)
@@ -406,6 +416,7 @@ Etienne lebte seit mindestens siebzehn Jahren im Ausland, als die Revolution sei
 | 1760 | | Jean lässt sich protestantisch trauen |
 | 1761 | Pastor Rochette wird verhaftet | |
 | 1763 | Protestanten führen eigene Register | |
+| 1764 | Jeanne Thuet bringt dem Kaufmann Jacques Boudet 16.000 Livres in die Ehe | |
 | 1766 | Thomas Thuet aus Berlin zurück | |
 | 1767 | Thomas Thuet bringt einen Jungen aus Saint-Domingue mit | |
 | 1769 | | Ein Bruder stirbt in Cap-Français |
@@ -423,6 +434,7 @@ Etienne lebte seit mindestens siebzehn Jahren im Ausland, als die Revolution sei
 ## Quellen und offene Fragen
 
 - **Kirchenbücher:** Caussade Januar 1737 bis Dezember 1742 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
+- **Liste der Eheverträge** im Bezirk Caussade, 1750-1779, geführt von der Steuerverwaltung: Archives départementales de Tarn-et-Garonne, 2 C 545. Gelesen sind bisher die Männer mit A und B und ein Teil von C. Das Mittel ist jeweils der Median, gerechnet ohne die Verträge, in denen bei der Frau "rien" (nichts) oder kein Betrag steht
 - **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-188, 195-198, 204-206, 216-219, 225, 227-274, 282, 297-303, 311 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Die Kapitel zum 17. und 18. Jahrhundert gibt es jetzt auch [auf Deutsch](https://github.com/ccabos/etienne/tree/main/forschung/sekundaerquellen/1908_galabert-boscus/uebersetzung). Beim Jahr 1744 ist die letzte Ziffer im Druck beschädigt; es passt, weil der 13. Dezember in diesem Jahrzehnt nur 1744 auf einen Sonntag fiel
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue, Revolutionsjahre)

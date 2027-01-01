@@ -30,6 +30,8 @@
 
 *Die Originale liegen in den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). Die Bilder dieser Register stammen aus der Ancestry-Sammlung "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (Nr. 62342). Das Heft mit Etiennes Taufe trägt auf seiner letzten Seite die Signatur 6 E 037-5. Für die meisten anderen Bände ist die Signatur noch nicht festgestellt.*
 
+**Liste der Eheverträge.** Die Steuerverwaltung hielt im Bezirk Caussade fest, was Mann und Frau laut Vertrag mitbekamen. Dort steht auch der Vertrag von Jacques Boudet und Jeanne Thuet vom 10. Februar 1764. Archives départementales de Tarn-et-Garonne, 2 C 545, Januar 1750 bis Oktober 1779. Gelesen sind bisher die Männer mit A und B und ein Teil von C.
+
 ### Preußen (Stettin)
 
 | Quelle | Beschreibung | Datum |

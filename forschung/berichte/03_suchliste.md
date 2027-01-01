@@ -83,7 +83,7 @@ Entwurf für eine Anfrage beim Verein in Caussade, noch nicht verschickt:
 
 | Was | Wo |
 |---|---|
-| **Aufzeichnungen der Notare Lacombe** („Mémoires des Lacombe“): Stadtereignisse zwischen den Urkunden, 1755–1775. Eine Hinrichtung im Bildnis könnte dort vermerkt sein | Notariatsakten Caussade, 1908 im Notariat Granié; heute vermutlich Archives départementales de Tarn-et-Garonne, Serie 5 E. Geprüft und nicht der richtige Band: [5 E 7515](../notariatsakten/moissac_1661_demestre/lesefassung.md) (Notar Demestre, Moissac, 1661) |
+| **Aufzeichnungen der Notare Lacombe** („Mémoires des Lacombe“): Stadtereignisse zwischen den Urkunden, 1755–1775. Eine Hinrichtung im Bildnis könnte dort vermerkt sein | **Gefunden:** Archives départementales de Tarn-et-Garonne, 5 E 15513 bis 15538, [Liste der Bände](#die-bände-des-notars-antoine-lacombe). Geprüft und nicht der richtige Band: [5 E 7515](../notariatsakten/moissac_1661_demestre/lesefassung.md) (Notar Demestre, Moissac, 1661) |
 | **Grundsteuerbuch („compoix“, „cadastre“) von Caussade, 18. Jahrhundert**: Besitz der Cabos, Lage des Pachthofs von 1734 | Stadtarchiv Caussade oder Archives départementales de Tarn-et-Garonne |
 | Aufsatz im [Bulletin 1907](https://gallica.bnf.fr/ark:/12148/bpt6k5663511j), Seiten vor 142 und nach 144 | Gallica |
 | O. de Grenier-Fajal, François Rochette et les trois frères de Grenier (1886): Dokumente zu den Verfolgten von 1761 | Gallica oder Bibliothek |
@@ -91,11 +91,41 @@ Entwurf für eine Anfrage beim Verein in Caussade, noch nicht verschickt:
 | Verfügungen des Richters von Caussade über unkirchliche Begräbnisse, 1737–1760; eine von 1749 lag 1908 bei Maître Valmary | Archives départementales de Tarn-et-Garonne, Gericht Caussade; Nachlass Valmary-Thuet |
 | Urteile in Abwesenheit, 1755–1770, Name Cabos | Parlement de Toulouse, Série B, Archives départementales de la Haute-Garonne |
 | Protestantisches Register Montauban 1757–1764, Trauung vom 8. Februar 1760 | Archives départementales de Tarn-et-Garonne |
-| Ehevertrag vom 3. Februar 1760, Notar Lacombe in Caussade | Archives départementales de Tarn-et-Garonne, Notariat |
+| Ehevertrag vom 3. Februar 1760, Notar Lacombe in Caussade | Archives départementales de Tarn-et-Garonne, **5 E 15527** |
 | Ehevertrag Lacombe × Cabos 1771, Notar Larrieu in Réalville | Archives départementales de Tarn-et-Garonne, Notariat |
 | Delpech auf Grenada, Register vor 1763 | Archives nationales d'outre-mer |
 | Catherine Lenglet, ausführliche Fassung mit Bevölkerungszahlen | Bulletin de la SMERP Nr. 25 (2019) |
 | Henry de France, Les Montalbanais et le Refuge (1887): Flüchtlinge aus Caussade in Berlin und Stettin, vielleicht Rey | Bibliothek oder Gallica |
+
+### Die Bände des Notars Antoine Lacombe
+
+Aus dem [Online-Verzeichnis des Archivs in Montauban](https://recherche.archives82.fr/document/FRAD082_IR_01056) (Caussade, Lacombe), abgelesen von einem Bildschirmfoto vom 1. Januar 2027. Jeder Band umfasst ungefähr ein Jahr. Abgegeben hat ihn laut Eintrag zu 5 E 15527 das Notariat Andrieu und Canet.
+
+| Signatur | Zeitraum | Wozu |
+|---|---|---|
+| **5 E 15527** | 15. Dezember 1759 bis 20. Dezember 1760 | **Ehevertrag von Jean Cabos und Jeanne Fournier, 3. Februar 1760.** Er müsste im vorderen Teil stehen, weil der Band erst im Dezember beginnt. |
+| **nicht in der Liste** | 21. Dezember 1760 bis 17. Dezember 1762 | Der Bericht über Pastor Rochette stand 1908 im „Reg. de 1762, f° 73“. Vielleicht liegt der Band unter einer anderen Signatur, vielleicht ist er verloren. |
+| 5 E 15522 | 12. Januar 1755 bis 3. Januar 1756 | Stadtereignisse, Hinrichtung im Bildnis, Verträge der Cabos |
+| 5 E 15523 | 7. Januar bis 29. Dezember 1756 | ebenso |
+| 5 E 15524 | 3. Januar 1757 bis 5. Januar 1758 | ebenso |
+| 5 E 15525 | 5. Januar bis 31. Dezember 1758 | ebenso |
+| 5 E 15526 | 1. Januar bis 14. Dezember 1759 | ebenso |
+| 5 E 15528 | 18. Dezember 1762 bis 30. Dezember 1763 | ebenso |
+| 5 E 15529 | 2. Januar bis 31. Dezember 1764 | ebenso |
+| 5 E 15530 | 30. Dezember 1764 bis 28. Dezember 1765 | ebenso |
+| 5 E 15531 | 29. Dezember 1765 bis 14. Januar 1767 | ebenso |
+| 5 E 15532 | 15. Januar bis 16. Dezember 1767 | ebenso |
+| 5 E 15533 | 16. Dezember 1767 bis 12. Dezember 1768 | ebenso |
+| 5 E 15534 | 12. Dezember 1768 bis 27. Dezember 1769 | ebenso |
+| 5 E 15535 | 28. Dezember 1769 bis 15. Dezember 1770 | ebenso; die Nachricht vom Tod des Bruders in der Karibik (Dezember 1769) käme hierher |
+| 5 E 15536 | 15. Dezember 1770 bis 24. November 1771 | ebenso |
+| 5 E 15537 | 24. Dezember 1771 bis 13. Dezember 1772 | ebenso |
+| 5 E 15538 | ab Dezember 1772, Zeile im Bild angeschnitten | ebenso |
+| 5 E 15513 bis 15521 | 6. Dezember 1745 bis 9. Januar 1755 | Verträge der Cabos in Etiennes Kindheit |
+
+Am Ende von 5 E 15527 stehen laut Verzeichnis die Getreidepreise der Markttage von 1781. Solche Preislisten erwähnen auch Galabert und Boscus bei den Aufzeichnungen der Lacombe (S. 175, Fußnote 3). Das spricht dafür, dass es dieselben Bände sind. Ob ein Band weitere Notizen enthält, könnte unter „Présentation du contenu“ stehen, wenn man ihn im Verzeichnis anklickt.
+
+Ältere Bände: 5 E 15495 enthält einen Ehevertrag vom 22. Januar 1720 ([gendep82](https://gendep82.eklablog.com/petronille-cantecor-a157432144), nur aus einem Suchauszug bekannt).
 
 ## D. Bereits im Buch, noch nicht vollständig erfasst
 

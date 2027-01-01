@@ -9,7 +9,7 @@
 | Quellenart | Sekundärquelle (moderner Auszug) |
 | Jahr | 1760 |
 | Schreiber | unbekannt; moderner genealogischer Auszug, zitiert auf der Buchseite hochzeit-jean-1760 |
-| Archiv | Original gesucht: Notariat Lacombe (Caussade), 3. Februar 1760; protestantisches Register Montauban 1757–1764 |
+| Archiv | Original gesucht: Notar Antoine Lacombe (Caussade), 3. Februar 1760, AD 82, 5 E 15527; protestantisches Register Montauban 1757–1764 |
 | Signatur | fehlt noch |
 | Stand | Original liegt nicht vor, Text aus docs/dokumente/hochzeit-jean-1760.de.md übernommen |
 

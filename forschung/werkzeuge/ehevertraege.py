@@ -4,7 +4,7 @@
     python3 forschung/werkzeuge/ehevertraege.py
 
 Von Hand gepflegt werden tabelle.csv und einleitung.md. Beträge in Livres, „999:19“ heißt 999 Livres 19 Sous,
-„rien“ steht so in der Quelle, „nd“ heißt dort „non désigné“, leer heißt: Spalte leer oder nur ein Strich.
+„rien“ steht so in der Quelle, „nd“ heißt dort „non désigné“, „ne“ „non évalué“, leer heißt: Spalte leer oder nur ein Strich.
 """
 import csv
 import re
@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 from statistics import median
 
-ORDNER = Path(__file__).resolve().parents[1] / "notariatsakten/caussade_ehevertraege_1750-1774"
+ORDNER = Path(__file__).resolve().parents[1] / "notariatsakten/caussade_ehevertraege_1750-1779"
 FELDER = ["bild", "zeile", "name", "vorname", "beruf", "ort", "frau", "er", "sie", "summe", "datum", "notar", "bemerkung"]
 GRUPPEN = ("Herren und Kaufleute", "Bauern und Pächter", "Handwerker, Müller, Wirte, kleine Händler",
            "Tagelöhner, Arbeiter, Knechte", "Übrige")
@@ -34,8 +34,8 @@ def livres(text):
 
 
 def gruppe(z):
-    """Stand des Mannes. Wer „Sieur“ oder „Maître“ heißt, zählt zur ersten Gruppe, auch als Handwerker."""
-    if re.match(r"(Sr|Me) ", z["vorname"]) or re.match(r"bourgeois|marchand", z["beruf"]):
+    """Stand des Mannes. Wer „Sieur“, „Maître“ oder „noble“ heißt, zählt zur ersten Gruppe, auch als Handwerker."""
+    if re.match(r"(Sr|Me|noble) ", z["vorname"]) or re.match(r"bourgeois|marchand|praticien", z["beruf"]):
         return GRUPPEN[0]
     if re.match(r"laboureur|métayer", z["beruf"]):
         return GRUPPEN[1]
@@ -45,8 +45,8 @@ def gruppe(z):
 
 
 def zaehlt(z):
-    """Die gestrichene und die leere Zeile sind keine Verträge."""
-    return bool(z["frau"] or z["er"] or z["sie"] or z["summe"])
+    """Die gestrichene und die leere Zeile sind keine Verträge, doppelt eingetragene zählen einmal."""
+    return any(z[f] for f in ("frau", "er", "sie", "summe", "notar")) and not z["bemerkung"].startswith("Wiederholung von")
 
 
 def pruefe(zeilen):
@@ -55,7 +55,7 @@ def pruefe(zeilen):
         wo = f"Bild {z['bild']}, Zeile {z['zeile']}"
         je_bild[int(z["bild"])].append(int(z["zeile"]))
         for f in ("er", "sie", "summe"):
-            if z[f] and z[f] not in ("rien", "nd") and livres(z[f]) is None:
+            if z[f] and z[f] not in ("rien", "nd", "ne") and livres(z[f]) is None:
                 fehler.append(f"{wo}: Betrag „{z[f]}“ ist nicht zu lesen")
         er, sie, summe = (livres(z[f]) for f in ("er", "sie", "summe"))
         if None not in (er, sie, summe) and er + sie != summe:
@@ -70,7 +70,9 @@ def tag(iso):
     teile = [int(t) for t in iso.split("-")] if iso else []
     if len(teile) == 3:
         return f"{teile[2]}.{teile[1]}.{teile[0]}"
-    return f"{MONATE[teile[1] - 1]} {teile[0]}" if teile else ""
+    if len(teile) == 2:
+        return f"{MONATE[teile[1] - 1]} {teile[0]}"
+    return str(teile[0]) if teile else ""
 
 
 def betrag(text):
@@ -103,7 +105,8 @@ def schreibe(ordner=ORDNER):
     vertraege = [z for z in zeilen if zaehlt(z)]
     groesste = sorted((z for z in vertraege if livres(z["sie"])), key=lambda z: -livres(z["sie"]))[:10]
     notare = Counter(re.sub(r" (à|fils|père|de|Lavaurette|Caussade|Cayriech|et) ?.*", "", z["notar"]).lower()
-                     .replace("gaillard", "gailhard") for z in vertraege if z["notar"] and z["notar"] != "[...]")
+                     .replace("gaillard", "gailhard").replace("vaysse", "vaisse")
+                     .replace("aboulene", "aboulenc") for z in vertraege if z["notar"] and z["notar"] != "[...]")
     teile = [(ordner / "einleitung.md").read_text("utf-8").rstrip(),
              "\n\n## Wie viel brachte eine Braut mit?\n",
              tabelle(["Stand des Mannes", "Verträge", "davon mit Betrag für die Frau", "Mitte (Median) in Livres",

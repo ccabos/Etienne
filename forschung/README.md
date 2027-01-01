@@ -36,7 +36,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [personen/berufe.md](personen/berufe.md) | Berufsstatistik für Caussade ab Januar 1737, entsteht bei jedem `bauen` neu |
 | [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
 | `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
-| `notariatsakten/<ort>_<jahr>_<notar>/` | Urkunden von Notaren: Bilder, Abschrift und Übersetzung in `lesefassung.md`; bisher [Moissac 1661](notariatsakten/moissac_1661_demestre/lesefassung.md), ohne Bezug zur Familie, [alle Eheverträge im Bezirk Caussade 1750–1774, Buchstaben A und B](notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md) mit [ganzer Tabelle](notariatsakten/caussade_ehevertraege_1750-1774/tabelle.md) und ein [lateinischer Hausverkauf um 1480](notariatsakten/caussade_1479-1483_notar-unbekannt/lesefassung.md) |
+| `notariatsakten/<ort>_<jahr>_<notar>/` | Urkunden von Notaren: Bilder, Abschrift und Übersetzung in `lesefassung.md`; bisher [Moissac 1661](notariatsakten/moissac_1661_demestre/lesefassung.md), ohne Bezug zur Familie, [Eheverträge im Bezirk Caussade 1750–1779, Buchstaben A, B und Teile von C](notariatsakten/caussade_ehevertraege_1750-1779/lesefassung.md) mit [ganzer Tabelle](notariatsakten/caussade_ehevertraege_1750-1779/tabelle.md) und ein [lateinischer Hausverkauf um 1480](notariatsakten/caussade_1479-1483_notar-unbekannt/lesefassung.md) |
 | `sekundaerquellen/` | Ausgewertete Aufsätze und Bücher; Auszüge, deren Original fehlt |
 | `eingang/` | Ablage für neue, noch unbearbeitete Bilder |
 

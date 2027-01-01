@@ -1,22 +1,24 @@
 <!-- Erzeugt von werkzeuge/ehevertraege.py, nicht von Hand ändern -->
 
-# Alle Eheverträge mit A und B, Bezirk Caussade, 1750 bis 1774
+# Eheverträge im Bezirk Caussade, 1750 bis 1779: Buchstaben A, B und Teile von C
 
 Das Ergebnis für die Familien, die wir kennen, steht in der [Lesefassung](lesefassung.md). Hier folgt die ganze Liste. Dieselben Daten zum Sortieren und Rechnen: [tabelle.csv](tabelle.csv).
 
 | Feld | Wert |
 |---|---|
-| Quelle | Archives départementales de Tarn-et-Garonne, **2 C 545**, Bilder 2 bis 12 |
+| Quelle | Archives départementales de Tarn-et-Garonne, **2 C 545**, Bilder 2 bis 17 und 21 |
 | Was das ist | Vordruck der Steuerverwaltung (Contrôle des actes), bei der die Notare ihre Verträge melden mussten: Ehemänner nach dem ersten Buchstaben, darin nach der Zeit |
 | Bezirk | steht nicht auf den Bildern; nach den Notaren Caussade [Schluss] |
-| Umfang | Buchstabe A von Januar 1750 bis September 1774 (Bilder 2 bis 4), Buchstabe B von Januar 1750 bis Februar 1772 (Bilder 5 bis 12, geht danach weiter) |
+| Umfang | Buchstabe A von Januar 1750 bis September 1774 (Bilder 2 bis 4), Buchstabe B von Januar 1750 bis Oktober 1779 (Bilder 5 bis 15), Buchstabe C von Januar 1750 bis Januar 1754 (Bilder 16 und 17) und von Mai 1767 bis September 1771 (Bild 21) |
+| Was fehlt | **Buchstabe C von Februar 1754 bis Mai 1767** (Bilder 18 bis 20) und alles ab Bild 22 |
 | Stand | alle Zeilen gelesen, Beträge und Daten maschinell auf Unstimmigkeiten geprüft, unsichere Stellen vergrößert nachgesehen |
 
 ## So liest man die Liste
 
-- **„er“ und „sie“:** Wert der Güter, die Mann und Frau laut Vertrag mitbekommen, in Livres. „rien“ heißt nichts, „nd“ heißt „non désigné“ (nicht beziffert). Eine leere Stelle ist auch in der Quelle leer oder ein Strich.
+- **„er“ und „sie“:** Wert der Güter, die Mann und Frau laut Vertrag mitbekommen, in Livres. „rien“ heißt nichts, „nd“ heißt „non désigné“ (nicht benannt), „ne“ heißt „non évalué“ (nicht geschätzt). Eine leere Stelle ist auch in der Quelle leer oder ein Strich.
 - **„rien“ heißt nicht arm.** Die Liste nennt nur, was im Vertrag ausdrücklich übertragen und beziffert wurde. Wer als Erbe auf dem Hof der Eltern blieb, musste nichts mitbringen. [Hypothese]
 - **Steuerwerte sind keine Vermögen.** Ein Vertrag konnte mehr oder weniger enthalten, als hier angegeben ist.
+- **Doppelt Eingetragenes zählt einmal.** Die ersten zwei Zeilen von Bild 13 wiederholen die letzten zwei von Bild 12.
 - **Zeichen:** `[...]` unleserlich oder abgerissen, `[?]` unsicher. Der linke Rand der Seiten ist beschädigt, deshalb fehlen unten oft die Familiennamen. Abgekürzte Berufe sind aufgelöst („B.er“ zu brassier, „Trav.“ zu travailleur, „Lab.r“ zu laboureur).
 
 | Französisch | Deutsch |
@@ -25,11 +27,12 @@ Das Ergebnis für die Familien, die wir kennen, steht in der [Lesefassung](lesef
 | laboureur, métayer | Bauer mit eigenem Gespann, Halbpächter |
 | valet, domestique | Knecht, Diener |
 | tisserand, sarger oder serger, peigneur de laine | Weber, Sergeweber, Wollkämmer |
-| meunier, valet meunier | Müller, Müllerknecht |
+| meunier, valet oder garçon meunier | Müller, Müllerknecht |
 | tailleur, tailleur de pierre | Schneider, Steinmetz |
+| cordonnier, sabotier, tonnelier, charpentier, charron | Schuhmacher, Holzschuhmacher, Böttcher, Zimmermann, Wagner |
 | maréchal, chaudronnier, cordier, teulier[?] | Hufschmied, Kupferschmied, Seiler, Ziegler |
 | aubergiste, perruquier, teinturier, trafiquant | Gastwirt, Perückenmacher, Färber, kleiner Händler |
-| marchand, bourgeois | Kaufmann, Bürger |
+| marchand, bourgeois, praticien | Kaufmann, Bürger, Rechtskundiger ohne Studium |
 | contenant donation | enthält eine Schenkung |
 | S. S. P., articles sous signature privée | privat unterschriebener Vertrag ohne Notar |
 
@@ -39,10 +42,10 @@ Das Ergebnis für die Familien, die wir kennen, steht in der [Lesefassung](lesef
 
 | Stand des Mannes | Verträge | davon mit Betrag für die Frau | Mitte (Median) in Livres | Spanne |
 |---|---|---|---|---|
-| Herren und Kaufleute | 13 | 13 | 1.650 | 600 bis 16.000 |
-| Bauern und Pächter | 39 | 35 | 1.145 | 100 bis 2.850 |
-| Handwerker, Müller, Wirte, kleine Händler | 104 | 98 | 245 | 45 bis 1.900 |
-| Tagelöhner, Arbeiter, Knechte | 192 | 155 | 295 | 20 bis 2.500 |
+| Herren und Kaufleute | 20 | 19 | 1.690 | 600 bis 16.000 |
+| Bauern und Pächter | 69 | 56 | 1.298 | 100 bis 2.850 |
+| Handwerker, Müller, Wirte, kleine Händler | 160 | 149 | 250 | 10 bis 1.900 |
+| Tagelöhner, Arbeiter, Knechte | 296 | 240 | 300 | 3 bis 2.500 |
 
 
 Median heißt: Die eine Hälfte lag darunter, die andere darüber. Verträge, in denen bei der Frau „rien“ oder kein Betrag steht, sind nicht mitgerechnet.
@@ -57,14 +60,14 @@ Median heißt: Die eine Hälfte lag darunter, die andere darüber. Verträge, in
 | 6.000 | Sr Jean [...]l, marchand, Caussade | anne pouchet | 1763 | 9-33 |
 | 5.000 | Sr Jn Baptiste Bellefon, bourgeois, Caussade | D.lle Jeanne Brandouy | 1765 | 10-29 |
 | 3.200 | Sr antoine [r]attié, bourgeois, caussade | marie calvet | 1750 | 2-6 |
+| 3.000 | Sr Joseph Cavalié, marchand, Caussade | Jeanne gombeaud | 1752 | 17-16 |
 | 2.850 | Pierre Besse, laboureur, mouilhac | marie sol | 1755 | 7-5 |
+| 2.810 | jean pierre Blanchou, laboureur, St George | Marie Lacassagne | 1776 | 14-19 |
+| 2.690 | jean Burgeres, laboureur | Cath.e Carcuat | 1777 | 14-31 |
 | 2.500 | françois Badet, laboureur, Bezio | jeanne baudou | 1754 | 6-23 |
-| 2.500 | Louis Bou, brassier, labat | marie maudirac | 1755 | 7-6 |
-| 2.500 | Jean Bede doumarc, laboureur, Sausset | marie martin | 1763 | 10-3 |
-| 2.489 | Sr antoine Barthe, bourgeois, belfort | dem.lle Jeanne Fraisse | 1753 | 6-10 |
 
 
-**Verträge je Notar:** Lacombe 89, Delpech 47, Vaisse 42, Miquel 38, Sol 31, Batut 31, Gailhard 29, Larrieu 22, Souliagou 10, Aboulenc 7, Alauzet 5, ohne Notar 1.
+**Verträge je Notar:** Lacombe 137, Vaisse 66, Delpech 61, Miquel 61, Gailhard 49, Batut 44, Sol 43, Larrieu 41, Alauzet 16, Souliagou 15, Aboulenc 12, Poujade 3, Pujol 2, ohne Notar 1.
 
 
 ## Alle Zeilen
@@ -511,4 +514,253 @@ Median heißt: Die eine Hälfte lag darunter, die andere darüber. Verträge, in
 | 12-34 | Bouissou antoine | laboureur | bosc | Elizabeth Roux | 2120 | 1000 | 8.2.1772 | Sol |  |
 | 12-35 | Barthe hugues | brassier | Barthe Bas | marie moisset | rien | 2330 | 4.2.1772 | aboulenc |  |
 | 12-36 | Bargeres Pierre | brassier | Réalville | marie Bousquet | 300 | 320 | 25.2.1772 | Larrieu |  |
-| 12-37 | [...]combes Jean Baptiste | laboureur | Cayriech | Catherine Descousse[?] | rien | 400 | 20.2.1772 | aboulenc |  |
+| 12-37 | [Bes]ombes Jean Baptiste | laboureur | Cayriech | Catherine Descousse[?] | rien | 400 | 20.2.1772 | aboulenc |  |
+
+
+### Bild 13
+
+[Bild öffnen](bild-13.jpg), Originaldatei `ad82_2_c_545_13.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 13-1 | Burgeres Pierre | brassier | Réalville | marie Bousquet | 320 | 300 | 25.2.1772 | Larrieu | Wiederholung von 12-36, dort sind die beiden Beträge vertauscht |
+| 13-2 | Besombes Jn Baptiste | laboureur | Cayriech | Catherine Descousse[?] | rien | 400 | 20.2.1772 | aboulenc | Wiederholung von 12-37 |
+| 13-3 | Boucheu Geraud | travailleur | Caussade | Jeanne Golse | rien | 28 | 9.3.1772 | Delpech |  |
+| 13-4 | Bely[?] françois | brassier | Bosc | Jeanne proués[?] | 150 | rien | 17.5.1772 | Vaisse |  |
+| 13-5 | Bourres Pierre | travailleur | aliguieres | Jeanne Miquel | rien | 520 | 31.7.1772 | Vaisse |  |
+| 13-6 | Bec antoine | brassier | Caussade | Jeanne Soulignac | rien | rien | 3.9.1772 | Lacombe |  |
+| 13-7 | Brouilhonesque Barthelemy | travailleur | St Julien | françoise Raffaille[?] | rien | 668 | 14.11.1772 | Batut |  |
+| 13-8 | Brouilhonesques Pierre | brassier | Granés | Jeanne andurand | 380 | rien | 28.12.1772 | Larrieu |  |
+| 13-9 | Bessede Jean | brassier | St Cirq | marie Lapeyre | rien | 230 | 31.12.1772 | Vaisse |  |
+| 13-10 | Bonhome Jean | brassier | Septfons | françoise Bergoux | rien | rien | 30.1.1773 | Vaisse |  |
+| 13-11 | Benech Jean | brassier | St Cirq | antoinette Benech | 850 | rien | 6.2.1773 | gailhard |  |
+| 13-12 | Bedene antoine | tonnelier | Caussade | marie Coutoujou | rien | 462 | 13.4.1773 | Lacombe |  |
+| 13-13 | Bonneville antoine | tailleur | Septfons | Cecille Baudou | rien | 330 | 24.4.1773 | gailhard |  |
+| 13-14 | Baudou françois | tailleur | Septfons | Jeanne Peyrieres | rien | 220 | 4.6.1773 | Gailhard | Betrag überschrieben, vielleicht 210 |
+| 13-15 | Bourrel Pierre | sabotier | St Cernin | marie Sicard | 1016 | rien | 6.6.1773 | Lacombe |  |
+| 13-16 | Bosc Jean | brassier | Roché | antoinette Lagarde | rien | 200 | 21.6.1773 | Gailhard |  |
+| 13-17 | Bertrand Pierre | meunier | monteils | anne montet | rien | 139 | 17.10.1773 | Gailhard |  |
+| 13-18 | Bessede Jean | brassier | Bosc | marie Tabarly | 660 | rien | 28.10.1773 | Gailhard |  |
+| 13-19 | Bergines françois | brassier | Lassaig[...] | françoise Miquel | rien | 203 | 21.3.1774 | Batut |  |
+| 13-20 | Bourdoncle Jean | travailleur | montricoux | Jeanne Rodolosse | rien | 3 | 6.4.1774 | Batut | die Zahl steht so da |
+| 13-21 | Bessieres Joseph | boulanger | Caussade | Jeanne aurel | rien | 1524 | 1.5.1774 | Lacombe |  |
+| 13-22 | Bessieres Joseph | boulanger | Caussade | Dem.lle anne Calmettes | rien | 1548 | 7.6.1774 | Lacombe | derselbe Mann wie in 13-21 („Idem“), fünf Wochen später |
+| 13-23 | Bonnefé[?] Jean | brassier | Cayrac | antoinette Lamolinairie | rien | 138 | 2.6.1774 | alauzet |  |
+| 13-24 | B[au]dou antoine | travailleur | vieuche[?] | marie foissac | rien | 1380 | 29.5.1774 | Larrieu |  |
+| 13-25 | Bert[ra]nd Jean | meunier | Couston[?] | marie Plegebou[?] | rien | 140 | 19.6.1774 | alauzet |  |
+| 13-26 | Bez Jean | brassier | aliguieres | Jeanne Sabattié | rien | 800 | 18.12.1774 | Vaisse |  |
+| 13-27 | Benech Guillaume | brassier | St Cirq | marie Prevost | 270 | rien | 6.1.1775 | Lacombe |  |
+| 13-28 | Bezio Bernard | travailleur | les Couderc | anne Courtes | rien | 336 | 14.1.1775 | Lacombe | Contenant Donnation |
+| 13-29 | Bede antoine | valet meunier |  | antoinette merle | rien | 550 | 25.2.1775 | Miquel |  |
+| 13-30 | Bourres antoine | tisserand | Contense[?] | marie Bourdaries | rien | 480 | 1775 | Vaisse | statt des Monats steht „avaisse“, der Tag ist der 16. |
+| 13-31 | Benech pierre | travailleur | St pierre | Jeanne Lapeyre | rien | 440 | 27.8.1775 | Lacombe |  |
+| 13-32 | Bayol jean | brassier | Cayriech | Marie Bessieres | 150 | 210 | 1.10.1775 | Miquel |  |
+| 13-33 | Bo[...] Pierre | travailleur | aliguieres | jeanne alauzet | rien | 420 | 23.10.1775 | Delpech |  |
+
+
+### Bild 14
+
+[Bild öffnen](bild-14.jpg), Originaldatei `ad82_2_c_545_14.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 14-1 | Burgines Guill.e | laboureur | St martin | Guill.e Bedé | rien | 620 | 12.11.1775 | Lacombe |  |
+| 14-2 | Bourrés p.re | brassier | Servanac | Cath.e Viguié | 800 | 824 | 12.11.1775 | Sol | C.t Donation |
+| 14-3 | Bezio jean | travailleur | St Sernin | Ant.ette Noailles | rien | 330 | 11.11.1775 | Larrieu |  |
+| 14-4 | Bouyssy ant.e | laboureur | Puilaroque | jeanne Roux | rien | 1240 | 3.1.1776 | Sol |  |
+| 14-5 | Bec Raym.d | travailleur | Saliac[?] | Marie Rascoussié | rien | 300 | 24.1.1776 | Lacombe | Tag überschrieben |
+| 14-6 | Bessieres jean | brassier | St hugues | Margte Parayre | 120 | 120 | 4.2.1776 | miquel |  |
+| 14-7 | Barrau ant.e | tailleur d'habits | aliguieres | Guil.ette Mazuc | rien | 160 | 24.1.1776 | Gaillard |  |
+| 14-8 | Bro arnaud | brassier | Réalville | Perrette Girbaud | rien | 115 | 8.2.1776 | alauzet |  |
+| 14-9 | Bouyssy jean | brassier | Cayriech | jeanne Bezombes | 80 | 50 | 18.2.1776 | Miquel |  |
+| 14-10 | Bourrés ant.e | brassier | Servanac | Anne dejan | rien | 699 | 9.4.1776 | Sol |  |
+| 14-11 | Bournet jean | serger | Réalville | françoise Marthe fargues | rien | 145 | 7.5.1776 | alauzet |  |
+| 14-12 | Bournet jean | serger | Réalville | Marie Vignes | rien | rien | 27.5.1776 | alauzet | sans des.on de bien |
+| 14-13 | Bedé Pierre | meunier | Caussade | jeanne Pagés | 190 | 120 | 30.6.1776 | Lacombe |  |
+| 14-14 | Bezombes ant.e | tailleur | Monteils | Anne Golse | 38 | 10 | 7.7.1776 | Lacombe |  |
+| 14-15 | Bedé Geraud | meunier | Lapenche | jeanne Lacassagne | 20 | 40 | 28.7.1776 | Miquel |  |
+| 14-16 | Borios jean | laboureur | albias | Marie Montet[?] | rien | 1500 | 21.7.1776 | Larrieu |  |
+| 14-17 | Bourrel jean | brassier | St hugues | jeanne Rascoussié | 600 | 112 | 18.8.1776 | Miquel |  |
+| 14-18 | Bessede Louis | travailleur | Monteils | Marie Daradés | 1500 | 645 | 24.10.1776 | Delpech |  |
+| 14-19 | Blanchou jean pierre | laboureur | St George | Marie Lacassagne | rien | 2810 | 3.11.1776 | Miquel |  |
+| 14-20 | Blanchou p.re | laboureur | St George | Marie Sol Calvet | 3024 | rien | 14.12.1776 | Sol |  |
+| 14-21 | Baudou Geraud | tailleur[...] | Septfons | françoise Bosc[?] | rien | 218 | 31.12.1776 | Gaillard |  |
+| 14-22 | Becays Blaise | travailleur | Lapenche | Perrette Bedé | 400 | 400 | 19.1.1777 | Poujade | Con.t Donation |
+| 14-23 | Boutet p.re | brassier | St martin | Marie Terrisse[?] | rien | 42 | 13.1.1777 | Aboulene |  |
+| 14-24 | Baudou jean | tailleur | Septfons | anne Cadene | 240 | rien | 16.1.1777 | Vaysse |  |
+| 14-25 | Biargues jean Louis | laboureur | Septfons | jeanne Sabatier | 2240 | rien | 18.1.1777 | Vaysse |  |
+| 14-26 | Bribes jean | travailleur | St Nazaire | jeanne Coupet | rien | 545 | 24.1.1777 | Lacombe |  |
+| 14-27 | Boyer Raym.d | travailleur | Monteils | Marianne Gibert | rien | 199 | 25.1.1777 | Poujade |  |
+| 14-28 | Bourrel Pierre | journalier | Caussade | Louise Barrau | rien | 85 | 14.3.1777 | Delpech |  |
+| 14-29 | Bouyssou jean | laboureur | Lavaurette | Margte Teullieres | 1640 | rien | 31.3.1777 | Sol |  |
+| 14-30 | Bouyssy Pierre | laboureur | Servanac | françoise Tabarly | rien | 1600 | 24.4.1777 | Gaillard |  |
+| 14-31 | Burgeres jean | laboureur |  | Cath.e Carcuat | rien | 2690 | 24.4.1777 | Larrieu |  |
+
+
+### Bild 15
+
+[Bild öffnen](bild-15.jpg), Originaldatei `ad82_2_c_545_15.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 15-1 | Barthe jean | travailleur | St julien | Marie Sourbayrol | 158 | 592 | 3.6.1777 | Batut |  |
+| 15-2 | Benech Pechbas Pierre | cordonnier | Caussade | Elizabeth fournier | rien | 460 | 29.6.1777 | Lacombe |  |
+| 15-3 | Bergon antoine | laboureur | Ste victoire | Antoinette Bouyssou | 1322 | 1370 | 24.6.1777 | Batut |  |
+| 15-4 | Bez antoine | travailleur | St Cirq | Elizabeth Segondat | rien | 263 | 24.6.1777 | Vaysse |  |
+| 15-5 | Bismes Bernard | tisserand | Clapas | Marie Bose | rien | 1240 | 4.9.1777 | Aboulene |  |
+| 15-6 | Bouzenau[?] Mathieu | laboureur | Gandoules | Antoinette Marty | 150 | 600 | 7.10.1777 | Lacombe |  |
+| 15-7 | Bosc Marre[?] Jean | travailleur | Daliguères | Elizabeth Tuffal | rien | rien | 19.10.1777 | Vaysse | Sans designation de Biens |
+| 15-8 | Bouys Maffre | tisserand | Caussade | Margte Saux | rien | 75 | 17.11.1777 | Delpech |  |
+| 15-9 | Barthe Pierre | praticien | Caussade | Gasparde Chaubard | rien | 1000 | 5.1.1778 | Delpech |  |
+| 15-10 | Biargues joseph | laboureur | St Cirq | Marie jeanne Laffon | 2320 | rien | 28.1.1778 | Vaysse |  |
+| 15-11 | Beaudou jean | charron | Septfonds | Antoinette angely | 1200 | 980 | 29.1.1778 | Vaysse |  |
+| 15-12 | Bonais Guillaume | cordonnier | Auty | Marie pichon | rien | 299 | 28.1.1778 | Poujade |  |
+| 15-13 | Baduel jean | travailleur | St julien | Marie Pern | rien | rien | 5.2.1778 | Pujol | sans designation de Biens |
+| 15-14 | Bedé françois | meunier | St marcel | Catherine ambayrac | 600 | 445 | 29.1.1778 | Larrieu |  |
+| 15-15 | Bistour pierre | travailleur | Auty | jeanne Rigal | rien | 515 | 21.2.1778 | Aboulene |  |
+| 15-16 | Benech Bichel antoine | travailleur | St martin | jeanne miquel | rien | 845 | 13.2.1778 | Larrieu |  |
+| 15-17 | Benech bolhomme pierre | travailleur | la beneche | françoise hermene | rien | 1445 | 25.4.1778 | lacombe | les biens du mari non evalués |
+| 15-18 | Boissy jean jean | brassier | castanede | jeanne cabos | 615 | rien | 22.8.1778 | aboulenc |  |
+| 15-19 | Barrau françois | brassier | puilaroque | margte lajunie[?] | 400 | rien | 22.8.1778 | vaisse | Tag vielleicht 27 |
+| 15-20 | Bernadou jean | tisserand | Septfonds | anne besse | 100 | 300 | 4.10.1778 | vaisse |  |
+| 15-21 | Bourdoncle jean | brassier | St laurents | rose alric | 180 | ne | 8.10.1778 | vaisse |  |
+| 15-22 | Bourbon[?] guillaume | serger | Septfonds | marie henriette bedé | rien | 106 l 10 s | 22.10.1778 | vaisse | Betrag überschrieben, vielleicht 105 Livres 10 Sous |
+| 15-23 | Bosc jean pierre | travailleur | cairiech | margte vert | 199 l 18 s | ne | 29.12.1778 | lacombe |  |
+| 15-24 | Bouissy pierre | valet | St fleurien | antoinette taillade | 210 | ne | 13.1.1779 | aboulenc |  |
+| 15-25 | Boisset Barthelemy |  |  | jeanne cavaillé | 428 | ne | 21.1.1779 | Sol | letzte Ziffer verkleckst |
+| 15-26 | Boudou jacques | laboureur | St Martin | marie lamontaye[?] | ne | 1500 | 30.1.1779 | larrieu |  |
+| 15-27 | Bergines jean | brassier | St vincents | antoinette debernard | ne | 449 | 1.2.1779 | lacombe |  |
+| 15-28 | Bezio bernard | travailleur | St pierre de lherm | marie caminel | ne | 426 | 3.2.1779 | lacombe | Betrag überschrieben, vielleicht 428 |
+| 15-29 | Bessede antoine | travailleur | alieres | jeanne coustillieres | ne | 1436 | 2.2.1779 | gaillard |  |
+| 15-30 | Bec antoine | laboureur | moulets[?] | marie longaigne | 511 l 6 s | 103 l 10 s | 31.1.1779 | pujol |  |
+| 15-31 | Benech jean | brassier | lalande | antoinette valés[?] | ne | 340 | 13.3.1779 | Sol |  |
+| 15-32 | Berger antoine | journalier | cairac | marianne bessieres | ne | 200 | 6.5.1779 | alauzet |  |
+| 15-33 | Bonnefoy jean | garçon tisserand | montalzat | quitterie miquel | 260 | 624 | 9.5.1779 | Batut |  |
+| 15-34 | Borrel antoine | laboureur | perrelle[?] | anne solomiac | rien | rien | 2.6.1779 | Larrieu |  |
+| 15-35 | Bedé pierre | garçon meunier |  | elizabeth augé | 100 | 140 | 19.6.1779 | lacombe | Betrag überschrieben, vielleicht 150 |
+| 15-36 | Benech pierre | brassier | d'homené[?], St martin | jeanne riviere | rien | 145 | 26.6.1779 | lacombe | in der Spalte „Mobilier“ 25 |
+| 15-37 | [...] pierre | brassier | Servanac | marianne nouorgues | rien | 200 | 8.10.1779 | Sol | in der Spalte „Mobilier“ 40 |
+
+
+### Bild 16
+
+[Bild öffnen](bild-16.jpg), Originaldatei `ad82_2_c_545_16.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 16-1 | Cassagnes caubin Joseph[?] | trafiquant | Caussade | antoinette gautier | 2000 | 1030 | 6.1.1750 | lacombe de Caussade | emancipé par guill[...], in der Spalte „Mobilier“: argent |
+| 16-2 | Catusse Guill.me | [...] | Claux, paroisse de Septfons | [nicht genannt] | 600 | 600 | 12.1.1750 | miquel Cayriech | er: les Biens a luy donnés par perrette Catusse sa tante, sie: ceux a elle donnés par Etienne Bouissy son oncle, Mobilier 170, Renvoyé à la senechaussée a montauban |
+| 16-3 | Coulenson francois | brassier | Servanac |  |  |  | 4.1.1750 | Sol Lavaurette | se prennent avec leurs droits, non evalués ni designés |
+| 16-4 | Cavalié bessard Jean | valet meunier | Caussade | catherine cassan | 299 | 499 | 7.1.1750 | Souliagou Caussade | en mobilier |
+| 16-5 | Cavalié Jean | brassier | lentarenque | marie Caila | 200 | 240 | 14.1.1750 | gaillard à Septfons | zusammen 440 |
+| 16-6 | Courpet Jean | brassier | Ramié[?] de Caussade | jeanne Bec | 120 | 280 | 11.1.1750 | lacombe Caussade | zusammen 400 |
+| 16-7 | Crabié pierre | charpentier | Balze[?] | antoinette verchai[?] | 250 | 315 | 14.1.1750 | Lacombe | zusammen 565 |
+| 16-8 | Cautecor[?] Blaize | brassier | Roubert | marie Delmas | 450 | nd | 17.1.1750 | miquel Cayriech |  |
+| 16-9 | Caissac Mathieu | peigneur de laine | puilaroque | Jeanne Boudou | nd | 250 | 21.1.1750 | miquel |  |
+| 16-10 | Calvet antoine | brassier | Belfort | marie valdigué | nd | 740 | 21.1.1750 | miquel |  |
+| 16-11 | Carbonel thomas | tonnelier | Caussade | margte villeneuve | 150 | 840 | 1.2.1750 | delpech Caussade | zusammen 990 |
+| 16-12 | Caors Jean pierre | peigneur de laine | Septfons | margte Cubaines | 260 | 100 | 4.4.1750 | gaillard | zusammen 360 |
+| 16-13 | Claris Jean | cordonnier | Caussade | marie querte[?] | 115 | 255 | 10.5.1750 | delpech Caussade | zusammen 370 |
+| 16-14 | Couderc antoine | brassier | Beneche | antoinette couderc | nd | 740 | 7.6.1750 | lacombe |  |
+| 16-15 | Cavalié antoine | laboureur | mouilhac | antoinette bessiere |  |  | 14.7.1750 | miquel | avec leurs droits, non evalués, avec augt reciproque de 200 l |
+| 16-16 | Couvrejou antoine | brassier | pages | marie couronnet | ne | 600 | 12.9.1750 | miquel | zusammen 600 |
+| 16-17 | Conducé francois | brassier | Caussade | margte vidal | 180 | 180 | 13.12.1750 | lacombe | zusammen 360 |
+| 16-18 | Caissac antoine | brassier | puilaroque | jeanne orsinal[?] | nd | 220 | 30.12.1750 | miquel | beim Mann stand erst 220 |
+| 16-19 | Cavalié soulage[?] Jean | laboureur | St martin | anne Riviere | 1230 | nd | 3.1.1751 | gaillard | Jeanne Riviere donne a la future sa niece la moitié de ses Biens evalués 400 l |
+| 16-20 | Couderc antoine | brassier | lapenche | margte molas | nd | 460 | 12.1.1751 | miquel |  |
+| 16-21 | Couronnes[?] Jean | laboureur | la barthe | catherine baile | nd | 1880 | 16.1.1751 | miquel |  |
+| 16-22 | Cabos Jean | brassier | St Jullien | antoinette Lafargu[e] | nd | 670 | 24.1.1751 | lacombe | Name der Frau verkleckst |
+| 16-23 | [C]oustilleres Jean pierre | laboureur | montpalach | marie Saux | 2000 | 2000 | 23.1.1751 | gaillard | zusammen 4000 |
+| 16-24 | [Co]uderc louis | brassier | doumere | Jeanne gairal | 50 | 82 | 6.2.1751 | gaillard | zusammen 132 |
+| 16-25 | [Cas]telnau pierre | brassier | Septfons | anne Montagne | 280 | 300 | 5.2.1751 | gaillard | zusammen 580 |
+| 16-26 | [C]atusse guillaume | laboureur | St martin | marie Robert | nd | 1305 | 6.2.1751 | lacombe |  |
+| 16-27 | [C]arbonel pierre | valet de bo[...] | conal[...] | marie grezel | 1100 | 840 | 24.5.1751 | delpech | zusammen 1940 |
+| 16-28 | [C]atusse bernard | brassier | St martin | jeanne couderc | nd | 456 | 4.7.1751 | lacombe |  |
+| 16-29 | [Car]bonel pierre | brassier | Rattié | Jeanne Roumeguié | 36 | 60 | 6.12.1751 | lacombe | zusammen 96 |
+| 16-30 | [C]ouderc pierre | brassier | Labeneche | cath. L[...]gueirne[?] | 90 | 120 | 6.12.1751 | lacombe | zusammen 210 |
+
+
+### Bild 17
+
+[Bild öffnen](bild-17.jpg), Originaldatei `ad82_2_c_545_17.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 17-1 | Crantelle pierre | cordonnier | Caussade | françoise chaubin | 50 | 220 | 9.12.1751 | Delpech | zusammen 270 |
+| 17-2 | Courtés guillaume | laboureur | moutech[?] | françoise badet | ne | 800 | 25.1.1752 | lacombe |  |
+| 17-3 | Clemens Raymond | brassier | labiasse | Elizabet poux | nd | 380 | 28.1.1752 | lacombe |  |
+| 17-4 | Calmettes Sr pierre | marchand | Caussade | Jeanne Delpech | 2050 | 600 | 4.5.1752 | Delpech |  |
+| 17-5 | Citan Jean | brassier | Caussade | Jeanne Boulet | 90 | 100 | 13.5.1752 | Souliagou | zusammen 190 |
+| 17-6 | Cassagnes caubin Joseph[?] | trafiquant | Caussade | margte gerlié | nd | 529 | 7.5.1752 | lacombe | wohl die zweite Ehe des Mannes von 16-1 |
+| 17-7 | Carcuat bernard | brassier | St martin | Jeanne Soulié | 250 | nd | 4.6.1752 | lacombe |  |
+| 17-8 | Courcieres pierre | travailleur | alieres | françoise lacam | nd | 1100 | 24.6.1752 | Vaisse |  |
+| 17-9 | Cavalié gregoire | brassier | fourx[?] | jeanne loupiac | nd | 165 | 2.8.1752 | Sol |  |
+| 17-10 | Cavalié antoine | tailleur d'habits | Caussade | anne cabaroque | nd | 212 | 22.8.1752 | miquel |  |
+| 17-11 | Couaray[?] Jean | brassier | Vaissof[...] | marie moulet | nd | 168 | 24.8.1752 | Vaisse |  |
+| 17-12 | Cabos pierre | charpentier | St Cirq | catherine laporte | 90 | 40 | 17.9.1752 | lacombe | zusammen 130 |
+| 17-13 | Cavalié Jean pierre | brassier | St martin | anne verdié | 300 | 200 | 23.9.1752 | Vaisse | zusammen 500 |
+| 17-14 | Catusse Jean | laboureur | St martin | marie coustilleres | nd | 1930 | 15.10.1752 | lacombe |  |
+| 17-15 | Cairac antoine | brassier | vidal | margte linon | nd | 390 | 11.10.1752 | miquel |  |
+| 17-16 | Cavalié Sr Joseph | marchand | Caussade | Jeanne gombeaud | 1500 | 3000 | 18.10.1752 | delpech | zusammen 4500; bei der Frau steht „300“, nach der Summe sind es 3000 |
+| 17-17 | Cavailhé antoine | brassier | Septfons | Jeanne pages | 100 | 400 | 27.11.1752 | gailhard |  |
+| 17-18 | Cabanes Samuel | tisserand | negrepelisse | Elizabeth Rey | 80 | 200 | 1.12.1752 | Souliagou | geschrieben steht das Jahr 1776, der Platz in der Liste verlangt 1752 |
+| 17-19 | Couderc Louis | brassier | doumere | marie Segondat | 100 | 250 | 19.1.1753 | gailhard |  |
+| 17-20 | Calvet geraud | brassier | puilaroque | marie gauzelle | rien | 600 | 24.2.1753 | miquel |  |
+| 17-21 | Catusse Raymond | laboureur | moureous | Jeanne Turies | 1015 | rien | 17.5.1753 | Lacombe |  |
+| 17-22 | Calvet Raymond | bourgeois | Caussade | Dem.lle françoise rigal | rien | 2000 | 29.5.1753 | Delpech | beim Mann stand erst 2000 |
+| 17-23 | Cavaillié Pierre | brassier | St martin | antoinette delmas | 360 | 630 | 23.9.1753 | Lacombe | geschrieben steht 1752, der Platz in der Liste verlangt 1753 |
+| 17-24 | Caors pierre Pierre | peigneur | Septfons | antoinette Laroque | rien | rien | 23.9.1753 | Vaisse |  |
+| 17-25 | Couderc Pierre | brassier | les couderc | marie moureous | 40 | 345 | 4.10.1753 | Lacombe |  |
+| 17-26 | Caors Pierre | peigneur | Septfons | Louise miquel | rien | 515 | 8.10.1753 | Batut |  |
+| 17-27 | Crantelle Jean | brassier | russac | margte Burguieres | 209 | 110 | 29.10.1753 | Batut |  |
+| 17-28 | Crais Jean[?] Jean | brassier | larenga[...] | marie vaissieres | 100 | 46 | 10.11.1753 | Batut |  |
+| 17-29 | Crabié antoine | brassier | St martin | Jeanne Sauely[?] | rien | 330 | 30.12.1753 | Lacombe |  |
+| 17-30 | Coustel antoine | meunier | richard | Jeanne Seubes[?] | 508 | 408 | 19.1.1754 | Batut |  |
+| 17-31 | Crosat antoine | tisserand | lavaurette | jeanne Nouorgues | 140 | rien | 19.1.1754 | miquel |  |
+| 17-32 | [...]bere Louis | brassier | St Projet | marguerite valdiguié | 860 | rien | 24.1.1754 | miquel | Tag unsicher |
+
+
+### Bild 21
+
+[Bild öffnen](bild-21.jpg), Originaldatei `ad82_2_c_545_21.jpg`
+
+| Nr. | Mann | Beruf | Ort | Frau | er | sie | Datum | Notar | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| 21-1 | Courdesses Guillaume | travailleur | St nazayre | marie pauliet[?] | rien | 160 | 16.5.1767 | Larrieu | Contenant donnation, Tag vielleicht 6 |
+| 21-2 | Couderc Pierre | brassier | la parre, St martin | françoise vaissieres | rien | 620 | 10.5.1767 | Lacombe |  |
+| 21-3 | Caussy Etienne | boulanger | Sardos en gascongne | Catherine David | rien | 420 | 9.6.1767 | Souliagou |  |
+| 21-4 | Calvet noble Louis |  | montalzat | Dem.lle ursule de villeneuve | rien | 2500 | 14.9.1767 | Larrieu |  |
+| 21-5 | Cousteil Jean | serger | St nazaire | Catherine Campmas | rien | 150 | 20.9.1767 | alauzet |  |
+| 21-6 | Capsal michel | travailleur | St pierre de milhac | anne vernhes | rien | 220 | 3.10.1767 | Souliagou |  |
+| 21-7 | Cattusse françois | laboureur | St Cirq | marie Latguié[?] | 2300 | rien | 28.1.1768 | gailhard |  |
+| 21-8 | Cavaillié Jean | travailleur | les granges | antoinette vinel[?] | rien | 850 | 9.4.1768 | Lacombe |  |
+| 21-9 | Carcuat antoine | travailleur | Cayrac | anne deystal[?] | rien | 550 | 21.4.1768 | Larrieu |  |
+| 21-10 | Carbonnel Pierre | brassier | puilaroque | marie Bonnal | rien | 350 | 9.5.1768 | miquel |  |
+| 21-11 | Couronnet Pierre | travailleur | St alauzi | marie Jeanne miquel | rien | 800 | 14.5.1768 | miquel |  |
+| 21-12 | Coudy Pierre | travailleur | montauban | anne Rouiou[?] | rien | 130 | 15.5.1768 | Larrieu |  |
+| 21-13 | Constans Jean | cordonnier | Réalville | Catherine veyres | 95 | 164 | 4.6.1768 | alauzet |  |
+| 21-14 | Carrieou[?] Pierre | tisserand | Réalville | antoinette Carbonnel | 40 | 110 | 12.12.1768 | Lacombe |  |
+| 21-15 | Cattusse Jean | laboureur | lmespoulie[?] | marie Costes | rien | 1296 | 21.1.1769 | Batut |  |
+| 21-16 | Cibiel Sr Pierre | marchand | Caussade | Dem.lle Jeanne gerlié[?] | rien | 1690 | 5.2.1769 | Lacombe |  |
+| 21-17 | Crais Pierre | tisserand | Caussade | anne Tabarly | 390 | 399 | 25.2.1769 | Lacombe |  |
+| 21-18 | Cailliot Jean | tisserand | Cayrac | françoise delpeyrou | rien | 130 | 19.6.1769 | alauzet |  |
+| 21-19 | Chabrielle Bertrand | serger | St nazaire | margte gardes | rien | 130 | 24.6.1769 | alauzet | Betrag vielleicht 230 |
+| 21-20 | Contrasty Jean | serrurier | albias | Elizabeth Coufinial | 1000 | 1600 | 6.8.1769 | Larrieu |  |
+| 21-21 | Clare St quintel[?] Pierre | maréchal ferrant | Caussade | anne Reval | 200 | 530 | 26.8.1769 | Delpech |  |
+| 21-22 | Cavaillié Jean [L...] | laboureur | St Jean de mazerac | Jeanne Cavaillié | rien | 1400 | 29.1.1770 | Sol |  |
+| 21-23 | Cadenne Jean Louis | brassier | garlesque | Raymonde Bec | rien | 1200 | 3.2.1770 | Vaisse |  |
+| 21-24 | Caussanel Pierre | tonnelier | St antonin | guillaumette Tabarly | rien | 49 | 4.2.1770 | Vaisse |  |
+| 21-25 | Coufinial françois | charron | Réalville | Jeanne vernhes | rien | 400 | 2.2.1770 | Larrieu |  |
+| 21-26 | Cattusse françois | serger | la beneche | Jeanne Soulié | 1100 | 1110 | 6.2.1770 | Batut | Contenant Donnation, Tag vielleicht 16 |
+| 21-27 | Cousteil Jean | serger | St nazaire | antoinette Lafon | rien | 300 | 11.2.1770 | alauzet | Betrag überschrieben |
+| 21-28 | Cayrac Pierre | laboureur | Cattusse | marie Bede | rien | 299 | 4.6.1770 | Lacombe |  |
+| 21-29 | Costes antoine | laboureur | faumeu[?] | Cecille Lavernhe | rien | 700 | 10.6.1770 | Larrieu |  |
+| 21-30 | Courrejou Jean | travailleur | St martin | anne Cattusse | rien | 430 | 30.6.1770 | Larrieu |  |
+| 21-31 | Corn Jean | brassier | monteils | Jeanne massip | 199 | 199 | 9.12.1770 | Lacombe |  |
+| 21-32 | Carles Jean | valet | pouzelgues | margte Soulié | rien | 275 | 16.1.1771 | Batut |  |
+| 21-33 | Carcuat [...] Jean | laboureur | Réalville | marie vela[?] | rien | 1365 | 17.1.1771 | Larrieu |  |
+| 21-34 | Cayla Jean | laboureur | combettes | marguerite Lacoste | rien | 1598 | 24.1.1771 | Vaisse |  |
+| 21-35 | Coste hugues | travailleur | Cere | Catherine Barthe | rien | rien | 2.2.1771 | Larrieu |  |
+| 21-36 | Costes Sr françois | chirurgien | Septfons | Dem.lle Therese de villeneuve | 999 | rien | 17.3.1771 | gailhard |  |
+| 21-37 | Catusse antoine | travailleur | guillemy | marie Prunes | rien | 998 | 29.5.1771 | Vaisse | Betrag überschrieben, vielleicht 996 oder 968, Tag vielleicht 27 |
+| 21-38 | Cavaillié françois | tailleur de pierre | lavaurette | Elizabeth azam | rien | 140 | 8.9.1771 | Sol | Betrag vielleicht 110 |

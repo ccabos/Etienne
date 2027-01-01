@@ -32,233 +32,246 @@ graph LR
   n21["Pierre Lafitte"]
   n22["Marie Delpech"]
   n23["Jeanne Delpech"]
-  n24["Jean Pierre Andrieu<br/><i>Arbeiter</i>"]
-  n25["Pierre Soulié<br/><i>Kaufmann</i>"]
-  n26["Claire Bourrel"]
-  n27["Pierre Loubradou"]
-  n28["Jean Constans"]
-  n29["Pierre Cuquel"]
-  n30["Marguerite Périé"]
-  n31["Jean Périé"]
-  n32["Françoise Cabos"]:::cabos
-  n33["Jean Loubradou"]
-  n34["Pierre Anglas<br/><i>Arbeiter</i>"]
-  n35["Marie Cabos"]:::cabos
-  n36["Catherine Cabos"]:::cabos
-  n37["Thomas Loubradou"]
-  n38["Catherine Soulié"]
-  n39["Jean Teulières [Caussade]<br/><i>Großkaufmann</i>"]
-  n40["Laurens Teulières"]
-  n41["Lafond<br/><i>reformierter Pastor</i>"]
-  n42["Anne Barthoumieu, verh. Darquier"]
-  n43["Anne Cabos"]:::cabos
-  n44["Anne Cabos aus Boyse"]:::cabos
-  n45["Anne Loubradou"]
-  n46["Antoine Lacombe, königlicher Notar"]
-  n47["Antoinette Chastain (Kind)"]
-  n48["Antoinette Massip, verh. Cabos"]
-  n49["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
-  n50["älterer Bruder Cabos („effigié“)"]:::cabos
-  n51["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
-  n52["Claire Saint-Geniès, verh. Lacoste-Monlausur"]
-  n53["Decurton, Vikar"]
-  n54["Elisabeth Pagès, Witwe Leris"]
-  n55["Etienne Cabos [Caussade]<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
-  n56["Etienne Cabos, Landarbeiter in Boyse"]:::cabos
-  n57["Etienne Cabos, Bauer"]:::cabos
-  n58["Etienne Prunes, Wundarzt"]
-  n59["Françoise Crantelle (Kind)"]
-  n60["Gabriel Veyrès, Schuhmacher"]
-  n61["Gisbert, Prior von Réalville"]
-  n62["Guillaume Barré, genannt Balso, Glöckner"]
-  n63["Hugues Bribes, Färber"]
-  n64["Jacques Darquier, Kaufmann"]
-  n65["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n66["Jean Cabos, Pächter bei Bioule"]:::cabos
-  n67["Jean Cabos, Sergeweber"]:::cabos
-  n68["Jean Cassaignes"]
-  n69["Jean Olieu, Halbpächter des Sieur Cabos"]
-  n70["Jean-Pierre Bosq, Begräbniszeuge"]
-  n71["Jean-Pierre Cabos, Sohn des Landarbeiters"]:::cabos
-  n72["Jean Teulières, Advokat"]
-  n73["Jean Veyrès (Kind)"]
-  n74["Jean Veyrès, Schuhmacher"]
-  n75["Jeanne Cabos, verh. Teulières"]:::cabos
-  n76["Jeanne Fournier"]
-  n77["Jeanne Segond, verh. Cabos"]
-  n78["Jeanne Sudré, verh. Cabos"]
-  n79["Jeanne Teulières, Tochter der Jeanne Cabos"]
-  n80["Joseph Cabos, Gerichtsdiener"]:::cabos
-  n81["Joseph Laëns, Wundarzt"]
-  n82["Joseph Lasserre, Bäcker"]
-  n83["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
-  n84["Marguerite Cabos, Tochter des Webers"]:::cabos
-  n85["Marguerite Cabos, jüngere Tochter des Webers"]:::cabos
-  n86["Marguerite Cabos, verh. Marciel"]:::cabos
-  n87["Marguerite Cabos, verh. Veyrès"]:::cabos
-  n88["Marianne Larrieu, verh. Cabos"]
-  n89["Marie-Anne Cabos, Tochter des Webers"]:::cabos
-  n90["Marie Cabos, verh. Andrieu"]:::cabos
-  n91["Marie Cabos aus Boyse"]:::cabos
-  n92["Marie Cabos, verh. Bribes"]:::cabos
-  n93["Marie Combes, verh. Cabos"]
-  n94["Marie Rey"]
-  n95["Pierre Alauzet, Notar"]
-  n96["Pierre Bouyssi, Bauer mit eigenem Gespann"]
-  n97["Pierre Cabos [Caussade]"]:::cabos
-  n98["Pierre Cabos, Sohn des Webers"]:::cabos
-  n99["Pierre Cabos, Sohn des Pächters"]:::cabos
-  n100["Pierre Cabos, Schuhmacher"]:::cabos
-  n101["Pierre Cabos, Weber"]:::cabos
-  n102["Pierre Delpech in Caussade<br/><i>Kaufmann</i>"]
-  n103["Pierre Delpech auf Grenada"]
-  n104["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
-  n105["Pierre Larrieu, Notar"]
-  n106["Pierre Soulinhac (Kind)"]
-  n107["Pierre Teulières, Sohn des Advokaten"]
-  n108["Raymond Delpech in Boyse"]
-  n109["Raymond Rochin, Vertreter des königlichen Prokurators"]
-  n110["M. oder A. Rey, unterschreibt 1771"]
-  n111["Thomas Dubroy, Küfer"]
-  n0 -.->|"Pate"| n99
-  n2 -.-|"Zeuge"| n99
-  n4 -.-|"Zeuge"| n98
-  n5 -.-|"Zeuge"| n98
-  n8 -.-|"Zeuge"| n80
-  n11 -.-|"Zeuge"| n84
+  n24["Antoinette Lafargue"]
+  n25["Catherine Laporte"]
+  n26["Jean Boissy<br/><i>Tagelöhner</i>"]
+  n27["Jean Pierre Andrieu<br/><i>Arbeiter</i>"]
+  n28["Pierre Soulié<br/><i>Kaufmann</i>"]
+  n29["Claire Bourrel"]
+  n30["Pierre Loubradou"]
+  n31["Jean Constans"]
+  n32["Pierre Cuquel"]
+  n33["Marguerite Périé"]
+  n34["Jean Périé"]
+  n35["Françoise Cabos"]:::cabos
+  n36["Jean Loubradou"]
+  n37["Pierre Anglas<br/><i>Arbeiter</i>"]
+  n38["Marie Cabos"]:::cabos
+  n39["Catherine Cabos"]:::cabos
+  n40["Thomas Loubradou"]
+  n41["Catherine Soulié"]
+  n42["Jean Teulières [Caussade]<br/><i>Großkaufmann</i>"]
+  n43["Laurens Teulières"]
+  n44["Lafond<br/><i>reformierter Pastor</i>"]
+  n45["Anne Barthoumieu, verh. Darquier"]
+  n46["Anne Cabos"]:::cabos
+  n47["Anne Cabos aus Boyse"]:::cabos
+  n48["Anne Loubradou"]
+  n49["Antoine Lacombe, königlicher Notar"]
+  n50["Antoinette Chastain (Kind)"]
+  n51["Antoinette Massip, verh. Cabos"]
+  n52["[Vorname unbekannt] Cabos, † Cap-Français"]:::cabos
+  n53["älterer Bruder Cabos („effigié“)"]:::cabos
+  n54["[Vorname unbekannt] Cabos, verh. Larrieu"]:::cabos
+  n55["Claire Saint-Geniès, verh. Lacoste-Monlausur"]
+  n56["Decurton, Vikar"]
+  n57["Elisabeth Pagès, Witwe Leris"]
+  n58["Etienne Cabos [Caussade]<br/><i>Barbier, Zahnarzt, Parfümeur</i>"]:::cabos
+  n59["Etienne Cabos, Landarbeiter in Boyse"]:::cabos
+  n60["Etienne Cabos, Bauer"]:::cabos
+  n61["Etienne Prunes, Wundarzt"]
+  n62["Françoise Crantelle (Kind)"]
+  n63["Gabriel Veyrès, Schuhmacher"]
+  n64["Gisbert, Prior von Réalville"]
+  n65["Guillaume Barré, genannt Balso, Glöckner"]
+  n66["Hugues Bribes, Färber"]
+  n67["Jacques Darquier, Kaufmann"]
+  n68["Jean Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n69["Jean Cabos aus Boyse"]:::cabos
+  n70["Jean Cabos, Pächter bei Bioule"]:::cabos
+  n71["Jean Cabos, Sergeweber"]:::cabos
+  n72["Jean Cabos, Tagelöhner in Saint-Julien"]:::cabos
+  n73["Jean Cassaignes"]
+  n74["Jean Olieu, Halbpächter des Sieur Cabos"]
+  n75["Jean-Pierre Bosq, Begräbniszeuge"]
+  n76["Jean-Pierre Cabos, Sohn des Landarbeiters"]:::cabos
+  n77["Jean Teulières, Advokat"]
+  n78["Jean Veyrès (Kind)"]
+  n79["Jean Veyrès, Schuhmacher"]
+  n80["Jeanne Cabos, verh. Boissy"]:::cabos
+  n81["Jeanne Cabos, verh. Teulières"]:::cabos
+  n82["Jeanne Fournier"]
+  n83["Jeanne Segond, verh. Cabos"]
+  n84["Jeanne Sudré, verh. Cabos"]
+  n85["Jeanne Teulières, Tochter der Jeanne Cabos"]
+  n86["Joseph Cabos, Gerichtsdiener"]:::cabos
+  n87["Joseph Laëns, Wundarzt"]
+  n88["Joseph Lasserre, Bäcker"]
+  n89["Laurens Cabos<br/><i>Kaufmann</i>"]:::cabos
+  n90["Marguerite Cabos, Tochter des Webers"]:::cabos
+  n91["Marguerite Cabos, jüngere Tochter des Webers"]:::cabos
+  n92["Marguerite Cabos, verh. Marciel"]:::cabos
+  n93["Marguerite Cabos, verh. Veyrès"]:::cabos
+  n94["Marianne Larrieu, verh. Cabos"]
+  n95["Marie-Anne Cabos, Tochter des Webers"]:::cabos
+  n96["Marie Cabos, verh. Andrieu"]:::cabos
+  n97["Marie Cabos aus Boyse"]:::cabos
+  n98["Marie Cabos, verh. Bribes"]:::cabos
+  n99["Marie Combes, verh. Cabos"]
+  n100["Marie Rey"]
+  n101["Pierre Alauzet, Notar"]
+  n102["Pierre Bouyssi, Bauer mit eigenem Gespann"]
+  n103["Pierre Cabos [Caussade]"]:::cabos
+  n104["Pierre Cabos, Sohn des Webers"]:::cabos
+  n105["Pierre Cabos, Sohn des Pächters"]:::cabos
+  n106["Pierre Cabos, Schuhmacher"]:::cabos
+  n107["Pierre Cabos, Weber"]:::cabos
+  n108["Pierre Cabos, Zimmermann in Saint-Cirq"]:::cabos
+  n109["Pierre Delpech in Caussade<br/><i>Kaufmann</i>"]
+  n110["Pierre Delpech auf Grenada"]
+  n111["Pierre Lacombe<br/><i>Rechtskundiger</i>"]
+  n112["Pierre Larrieu, Notar"]
+  n113["Pierre Soulinhac (Kind)"]
+  n114["Pierre Teulières, Sohn des Advokaten"]
+  n115["Raymond Delpech in Boyse"]
+  n116["Raymond Rochin, Vertreter des königlichen Prokurators"]
+  n117["M. oder A. Rey, unterschreibt 1771"]
+  n118["Thomas Dubroy, Küfer"]
+  n0 -.->|"Pate"| n105
+  n2 -.-|"Zeuge"| n105
+  n4 -.-|"Zeuge"| n104
+  n5 -.-|"Zeuge"| n104
+  n8 -.-|"Zeuge"| n86
+  n11 -.-|"Zeuge"| n90
   n17 -.-|"Zeuge"| n16
-  n20 -.->|"Pate"| n71
-  n22 -.->|"Patin"| n89
-  n23 -.->|"Patin"| n97
-  n24 ===|"verheiratet"| n90
-  n25 -.-|"Zeuge"| n83
-  n27 -.-|"Zeuge"| n67
-  n28 -.-|"Zeuge"| n67
-  n31 -->|"Vater"| n30
-  n31 ===|"verheiratet"| n32
-  n32 -->|"Mutter"| n30
-  n34 -->|"blutsverwandt im 3. Grad"| n35
+  n20 -.->|"Pate"| n76
+  n22 -.->|"Patin"| n95
+  n23 -.->|"Patin"| n103
+  n26 ===|"verheiratet"| n80
+  n27 ===|"verheiratet"| n96
+  n28 -.-|"Zeuge"| n89
+  n30 -.-|"Zeuge"| n71
+  n31 -.-|"Zeuge"| n71
+  n34 -->|"Vater"| n33
   n34 ===|"verheiratet"| n35
-  n37 -.->|"Pate"| n36
-  n38 -.->|"Patin"| n36
-  n39 -->|"leiblicher Vetter"| n65
-  n40 -->|"Vetter"| n65
-  n41 -.-|"Geistlicher"| n65
-  n42 -.->|"Patin"| n43
-  n45 -->|"Mutter"| n36
-  n46 -.-|"Notar"| n65
-  n46 -->|"Vater"| n104
-  n48 -->|"Mutter"| n16
-  n48 -->|"Mutter"| n71
-  n49 -->|"Bruder"| n55
-  n50 -->|"älterer Bruder"| n55
-  n51 -->|"wohl nahe Verwandte"| n43
-  n51 -->|"wohl Ehefrau"| n105
-  n52 -.->|"Patin"| n55
-  n53 -.-|"Geistlicher"| n67
-  n56 -->|"Vater"| n16
-  n56 -.-|"Zeuge"| n18
-  n56 -.-|"Zeuge"| n44
-  n56 ===|"verheiratet"| n48
-  n56 -->|"Vater"| n71
-  n57 -.->|"Pate"| n7
-  n57 -.-|"Zeuge"| n9
-  n58 -.->|"Pate"| n55
-  n60 -->|"Vater"| n73
-  n60 -.->|"Pate"| n85
-  n60 ===|"verheiratet"| n87
-  n61 -.-|"Geistlicher"| n83
-  n62 -.-|"Zeuge"| n99
-  n63 -->|"Vater"| n6
-  n63 ===|"verheiratet"| n92
-  n64 ===|"verheiratet"| n42
-  n64 -.->|"Pate"| n43
-  n65 ===|"verheiratet"| n76
-  n66 ===|"verheiratet"| n78
-  n66 -->|"Vater"| n99
-  n67 -.->|"Pate"| n33
-  n67 -.-|"Zeuge (Person unsicher)"| n34
-  n67 -->|"Vater"| n36
+  n35 -->|"Mutter"| n33
+  n37 -->|"blutsverwandt im 3. Grad"| n38
+  n37 ===|"verheiratet"| n38
+  n40 -.->|"Pate"| n39
+  n41 -.->|"Patin"| n39
+  n42 -->|"leiblicher Vetter"| n68
+  n43 -->|"Vetter"| n68
+  n44 -.-|"Geistlicher"| n68
+  n45 -.->|"Patin"| n46
+  n48 -->|"Mutter"| n39
+  n49 -.-|"Notar"| n68
+  n49 -.-|"Notar"| n72
+  n49 -.-|"Notar"| n108
+  n49 -->|"Vater"| n111
+  n51 -->|"Mutter"| n16
+  n51 -->|"Mutter"| n76
+  n52 -->|"Bruder"| n58
+  n53 -->|"älterer Bruder"| n58
+  n54 -->|"wohl nahe Verwandte"| n46
+  n54 -->|"wohl Ehefrau"| n112
+  n55 -.->|"Patin"| n58
+  n56 -.-|"Geistlicher"| n71
+  n59 -->|"Vater"| n16
+  n59 -.-|"Zeuge"| n18
+  n59 -.-|"Zeuge"| n47
+  n59 ===|"verheiratet"| n51
+  n59 -->|"Vater"| n76
+  n60 -.->|"Pate"| n7
+  n60 -.-|"Zeuge"| n9
+  n61 -.->|"Pate"| n58
+  n63 -->|"Vater"| n78
+  n63 -.->|"Pate"| n91
+  n63 ===|"verheiratet"| n93
+  n64 -.-|"Geistlicher"| n89
+  n65 -.-|"Zeuge"| n105
+  n66 -->|"Vater"| n6
+  n66 ===|"verheiratet"| n98
   n67 ===|"verheiratet"| n45
-  n68 -.->|"Pate"| n89
-  n69 -.-|"Halbpächter (Person unsicher)"| n83
-  n70 -.-|"Zeuge"| n84
-  n72 -->|"Vater"| n12
-  n72 -->|"vielleicht Vater"| n39
-  n72 ===|"verheiratet"| n75
-  n72 -->|"Vater"| n79
-  n72 -->|"Vater"| n107
-  n74 -->|"Vater"| n14
-  n74 ===|"verheiratet"| n87
-  n75 -->|"Mutter"| n12
-  n75 -->|"Mutter"| n79
-  n75 -->|"wohl Schwester"| n83
-  n75 -->|"Mutter"| n107
-  n77 -->|"Mutter"| n84
-  n77 -->|"Mutter"| n85
-  n77 -->|"Mutter"| n89
-  n77 -->|"Mutter"| n98
-  n78 -->|"Mutter"| n99
-  n80 -->|"Vater"| n87
-  n80 ===|"verheiratet"| n93
-  n81 -.-|"Zeuge"| n83
-  n82 -.->|"Pate"| n84
-  n83 -->|"Vater"| n43
-  n83 -->|"Vater"| n55
-  n83 -->|"Vater"| n65
-  n83 ===|"verheiratet"| n94
-  n83 -->|"Vater"| n97
-  n86 -->|"Ehefrau"| n1
-  n86 -->|"Schwester"| n66
-  n86 -.->|"Patin"| n99
-  n86 -->|"Tante"| n99
-  n87 -->|"Mutter"| n14
-  n87 -->|"Mutter"| n73
-  n87 -.->|"Patin"| n84
-  n87 -.->|"Patin"| n85
-  n88 -.->|"Patin"| n10
-  n88 -.->|"Patin"| n26
-  n88 -.->|"Patin"| n29
-  n90 -.-|"vielleicht dieselbe wie"| n91
-  n91 -.->|"Patin"| n71
-  n92 -->|"Mutter"| n6
-  n93 -->|"Mutter"| n87
-  n94 -->|"Mutter"| n43
-  n94 -->|"Mutter"| n55
-  n94 -->|"Mutter"| n97
-  n95 -.-|"Zeuge"| n83
-  n100 -.-|"Zeuge"| n3
-  n100 -.->|"Pate"| n13
-  n100 -.->|"Pate"| n14
-  n100 -.->|"Pate"| n15
-  n100 -.-|"Zeuge"| n19
-  n100 -.->|"Pate"| n21
-  n100 -.->|"Pate in Vertretung"| n47
-  n100 -.-|"Zeuge"| n74
-  n100 -.->|"Pate"| n106
-  n100 -.-|"Zeuge"| n111
-  n101 -.-|"Zeuge (Person unsicher)"| n54
-  n101 -.-|"Zeuge"| n59
-  n101 -.-|"Zeuge"| n73
-  n101 -.-|"Zeuge"| n74
-  n101 ===|"verheiratet"| n77
-  n101 -->|"Vater"| n84
-  n101 -->|"Vater"| n85
-  n101 -->|"Vater"| n89
-  n101 -.-|"Zeuge"| n96
-  n101 -->|"Vater"| n98
-  n102 -.->|"Pate in Vertretung"| n97
-  n102 -.-|"vertritt bei der Taufe"| n103
-  n103 -.->|"Pate"| n97
-  n104 -->|"blutsverwandt im 3. zum 3. Grad"| n43
-  n104 ===|"verheiratet"| n43
-  n104 -->|"Vetter (Person unsicher)"| n65
-  n108 -.-|"Zeuge"| n16
-  n108 -.-|"Zeuge"| n44
-  n109 -.-|"Zeuge"| n83
-  n110 -->|"wohl Verwandte"| n43
-  n110 -.-|"dieselbe? eher nicht"| n94
-  n111 -.-|"Zeuge"| n80
+  n67 -.->|"Pate"| n46
+  n68 ===|"verheiratet"| n82
+  n70 ===|"verheiratet"| n84
+  n70 -->|"Vater"| n105
+  n71 -.->|"Pate"| n36
+  n71 -.-|"Zeuge (Person unsicher)"| n37
+  n71 -->|"Vater"| n39
+  n71 ===|"verheiratet"| n48
+  n72 ===|"verheiratet"| n24
+  n72 -.-|"vielleicht derselbe wie"| n69
+  n73 -.->|"Pate"| n95
+  n74 -.-|"Halbpächter (Person unsicher)"| n89
+  n75 -.-|"Zeuge"| n90
+  n77 -->|"Vater"| n12
+  n77 -->|"vielleicht Vater"| n42
+  n77 ===|"verheiratet"| n81
+  n77 -->|"Vater"| n85
+  n77 -->|"Vater"| n114
+  n79 -->|"Vater"| n14
+  n79 ===|"verheiratet"| n93
+  n81 -->|"Mutter"| n12
+  n81 -->|"Mutter"| n85
+  n81 -->|"wohl Schwester"| n89
+  n81 -->|"Mutter"| n114
+  n83 -->|"Mutter"| n90
+  n83 -->|"Mutter"| n91
+  n83 -->|"Mutter"| n95
+  n83 -->|"Mutter"| n104
+  n84 -->|"Mutter"| n105
+  n86 -->|"Vater"| n93
+  n86 ===|"verheiratet"| n99
+  n87 -.-|"Zeuge"| n89
+  n88 -.->|"Pate"| n90
+  n89 -->|"Vater"| n46
+  n89 -->|"Vater"| n58
+  n89 -->|"Vater"| n68
+  n89 ===|"verheiratet"| n100
+  n89 -->|"Vater"| n103
+  n92 -->|"Ehefrau"| n1
+  n92 -->|"Schwester"| n70
+  n92 -.->|"Patin"| n105
+  n92 -->|"Tante"| n105
+  n93 -->|"Mutter"| n14
+  n93 -->|"Mutter"| n78
+  n93 -.->|"Patin"| n90
+  n93 -.->|"Patin"| n91
+  n94 -.->|"Patin"| n10
+  n94 -.->|"Patin"| n29
+  n94 -.->|"Patin"| n32
+  n96 -.-|"vielleicht dieselbe wie"| n97
+  n97 -.->|"Patin"| n76
+  n98 -->|"Mutter"| n6
+  n99 -->|"Mutter"| n93
+  n100 -->|"Mutter"| n46
+  n100 -->|"Mutter"| n58
+  n100 -->|"Mutter"| n103
+  n101 -.-|"Zeuge"| n89
+  n106 -.-|"Zeuge"| n3
+  n106 -.->|"Pate"| n13
+  n106 -.->|"Pate"| n14
+  n106 -.->|"Pate"| n15
+  n106 -.-|"Zeuge"| n19
+  n106 -.->|"Pate"| n21
+  n106 -.->|"Pate in Vertretung"| n50
+  n106 -.-|"Zeuge"| n79
+  n106 -.->|"Pate"| n113
+  n106 -.-|"Zeuge"| n118
+  n107 -.-|"Zeuge (Person unsicher)"| n57
+  n107 -.-|"Zeuge"| n62
+  n107 -.-|"Zeuge"| n78
+  n107 -.-|"Zeuge"| n79
+  n107 ===|"verheiratet"| n83
+  n107 -->|"Vater"| n90
+  n107 -->|"Vater"| n91
+  n107 -->|"Vater"| n95
+  n107 -.-|"Zeuge"| n102
+  n107 -->|"Vater"| n104
+  n108 ===|"verheiratet"| n25
+  n109 -.->|"Pate in Vertretung"| n103
+  n109 -.-|"vertritt bei der Taufe"| n110
+  n110 -.->|"Pate"| n103
+  n111 -->|"blutsverwandt im 3. zum 3. Grad"| n46
+  n111 ===|"verheiratet"| n46
+  n111 -->|"Vetter (Person unsicher)"| n68
+  n115 -.-|"Zeuge"| n16
+  n115 -.-|"Zeuge"| n47
+  n116 -.-|"Zeuge"| n89
+  n117 -->|"wohl Verwandte"| n46
+  n117 -.-|"dieselbe? eher nicht"| n100
+  n118 -.-|"Zeuge"| n86
   classDef cabos fill:#7a1f1f,color:#fff,stroke:#4a0f0f
 ```
 
@@ -269,6 +282,8 @@ graph LR
 | Anne Barthoumieu, verh. Darquier | Patin | Anne Cabos | C1742-125 |
 | Anne Loubradou | Mutter | Catherine Cabos | R1730-54 |
 | Antoine Lacombe, königlicher Notar | Notar | Jean Cabos | S1760-1 |
+| Antoine Lacombe, königlicher Notar | Notar | Jean Cabos, Tagelöhner in Saint-Julien | EV1750-10 |
+| Antoine Lacombe, königlicher Notar | Notar | Pierre Cabos, Zimmermann in Saint-Cirq | EV1750-11 |
 | Antoine Lacombe, königlicher Notar | Vater | Pierre Lacombe | R1771-4 |
 | Antoinette Massip, verh. Cabos | Mutter | Jean-Pierre Cabos | C1741-126 |
 | Antoinette Massip, verh. Cabos | Mutter | Jean-Pierre Cabos, Sohn des Landarbeiters | C1741-197 |
@@ -295,6 +310,7 @@ graph LR
 | Hugues Bribes, Färber | verheiratet | Marie Cabos, verh. Bribes | C1737a-35 |
 | Jacques Darquier, Kaufmann | verheiratet | Anne Barthoumieu, verh. Darquier | C1737a-69, C1738-142, C1740-45, C1742-34 |
 | Jacques Darquier, Kaufmann | Pate | Anne Cabos | C1742-125 |
+| Jean Boissy | verheiratet | Jeanne Cabos, verh. Boissy | EV1750-12 |
 | Jean Cabos | verheiratet | Jeanne Fournier | C1797-4, S1760-1, S1760-2 |
 | Jean Cabos, Pächter bei Bioule | verheiratet | Jeanne Sudré, verh. Cabos | B1771-3, B1771-5 |
 | Jean Cabos, Pächter bei Bioule | Vater | Pierre Cabos, Sohn des Pächters | B1771-3, B1771-5 |
@@ -302,6 +318,8 @@ graph LR
 | Jean Cabos, Sergeweber | Vater | Catherine Cabos | R1730-54 |
 | Jean Cabos, Sergeweber | Pate | Jean Loubradou | R1730-22 |
 | Jean Cabos, Sergeweber | Zeuge (Person unsicher) | Pierre Anglas | R1730-29 |
+| Jean Cabos, Tagelöhner in Saint-Julien | verheiratet | Antoinette Lafargue | EV1750-10 |
+| Jean Cabos, Tagelöhner in Saint-Julien | vielleicht derselbe wie | Jean Cabos aus Boyse | EV1750-10 |
 | Jean Cassaignes | Pate | Marie-Anne Cabos, Tochter des Webers | C1742-120 |
 | Jean Constans | Zeuge | Jean Cabos, Sergeweber | R1730-13 |
 | Jean Massip | Pate | Jean-Pierre Cabos, Sohn des Landarbeiters | C1741-197 |
@@ -387,6 +405,7 @@ graph LR
 | Pierre Cabos, Weber | Vater | Marie-Anne Cabos, Tochter des Webers | C1742-120 |
 | Pierre Cabos, Weber | Zeuge | Pierre Bouyssi, Bauer mit eigenem Gespann | C1740-69 |
 | Pierre Cabos, Weber | Vater | Pierre Cabos, Sohn des Webers | C1737-22 |
+| Pierre Cabos, Zimmermann in Saint-Cirq | verheiratet | Catherine Laporte | EV1750-11 |
 | Pierre Delpech auf Grenada | Pate | Pierre Cabos [Caussade] | C1747-7 |
 | Pierre Delpech in Caussade | Pate in Vertretung | Pierre Cabos [Caussade] | C1747-7 |
 | Pierre Delpech in Caussade | vertritt bei der Taufe | Pierre Delpech auf Grenada | C1747-7 |
@@ -415,6 +434,7 @@ graph LR
 | Anglas | Cabos | Ehe, Verwandtschaft, Zeuge oder Amt | R1730-29 |
 | Barthe / Barthes / Barré / Barte / Barrés | Cabos | Zeuge oder Amt | B1771-5 |
 | Barthoumieu | Cabos | Patenschaft | C1742-125 |
+| Boissy / Boyssi / de Boyssi | Cabos | Ehe | EV1750-12 |
 | Bosq | Cabos | Zeuge oder Amt | C1737-22, C1739-70 |
 | Bouyssi | Cabos | Zeuge oder Amt | C1740-69 |
 | Bribes / Brives | Cabos | Ehe, Verwandtschaft | C1737a-35 |
@@ -432,9 +452,11 @@ graph LR
 | Cabos | Gisbert | Zeuge oder Amt | R1729-1 |
 | Cabos | Grieumard | Zeuge oder Amt | C1741-192 |
 | Cabos | Homme / Hommé | Zeuge oder Amt | C1738b-45 |
-| Cabos | Lacombe | Ehe, Verwandtschaft, Zeuge oder Amt | R1771-4, S1760-1 |
+| Cabos | Lacombe | Ehe, Verwandtschaft, Zeuge oder Amt | EV1750-10, EV1750-11, R1771-4, S1760-1 |
+| Cabos | Lafargue | Ehe | EV1750-10 |
 | Cabos | Laffite / Lafite / Lafitte | Patenschaft | C1741-34 |
 | Cabos | Lafon / Lafond / Lafont | Zeuge oder Amt | S1760-2 |
+| Cabos | Laporte | Ehe | EV1750-11 |
 | Cabos | Larrieu | Verwandtschaft | R1771-4 |
 | Cabos | Laserre / Lasserre | Patenschaft | C1737b-20 |
 | Cabos | Laëns | Zeuge oder Amt | R1729-1 |
@@ -461,11 +483,12 @@ graph LR
 | Cabos | Veyrès / Vayrès | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1740-179, C1740-29, C1740-5, C1742-134, C1742-157 |
 | Abert | Prunes / Prunet / Prunès | Ehe, Verwandtschaft | C1738-26 |
 | Aboulenq | Delmas | Patenschaft | C1737b-13 |
-| Aboulène | Bajol | Ehe, Zeuge oder Amt | C1742-44 |
-| Aboulène | Lacombe | Zeuge oder Amt | C1742-44 |
-| Aboulène | Lonjou / Loniou / Lonjon | Zeuge oder Amt | C1742-95 |
-| Aboulène | Saleles / Salèles | Ehe, Verwandtschaft, Zeuge oder Amt | C1742-44 |
-| Aboulène | de Vielcastel | Ehe, Zeuge oder Amt | C1740-93 |
+| Aboulène / Aboulenc | Bajol | Ehe, Zeuge oder Amt | C1742-44 |
+| Aboulène / Aboulenc | Boissy / Boyssi / de Boyssi | Zeuge oder Amt | EV1750-12 |
+| Aboulène / Aboulenc | Lacombe | Zeuge oder Amt | C1742-44 |
+| Aboulène / Aboulenc | Lonjou / Loniou / Lonjon | Zeuge oder Amt | C1742-95 |
+| Aboulène / Aboulenc | Saleles / Salèles | Ehe, Verwandtschaft, Zeuge oder Amt | C1742-44 |
+| Aboulène / Aboulenc | de Vielcastel | Ehe, Zeuge oder Amt | C1740-93 |
 | Abrie | Bories / Boriès | Ehe, Verwandtschaft | C1738-22 |
 | Aché | Pomiès / Pomiés | Ehe, Verwandtschaft | C1741-4 |
 | Adamard | Campion | Ehe, Verwandtschaft | C1737b-30 |
@@ -1368,6 +1391,7 @@ graph LR
 | Cagnac / Canhac | Ruamps / Ruans | Patenschaft | MS1737-13 |
 | Cagnac / Canhac | Savi / Savimurguet | Zeuge oder Amt | MS1737-13 |
 | Calmettes | Danduran | Ehe, Verwandtschaft, Patenschaft | C1740-131, C1742-54 |
+| Calmettes | Delpech | Ehe, Zeuge oder Amt | EV1750-13 |
 | Calmettes | Laffite / Lafite / Lafitte | Patenschaft | C1737b-61 |
 | Calmettes | Massieye | Ehe, Verwandtschaft, Zeuge oder Amt | C1740-131, C1741-146, C1742-97 |
 | Calmettes | Picou / Pichou | Patenschaft | C1739-55 |
@@ -1536,11 +1560,12 @@ graph LR
 | Cavalié | Courpetis | Zeuge oder Amt | C1738-9 |
 | Cavalié | Cros | Patenschaft | C1740-158 |
 | Cavalié | Delart | Ehe, Zeuge oder Amt | C1738-9 |
-| Cavalié | Delpech | Ehe, Verwandtschaft, Patenschaft | C1738-97, C1740-157, C1740-158, C1740-160, C1741-142, C1741-200, C1742-62 |
+| Cavalié | Delpech | Ehe, Verwandtschaft, Patenschaft, Zeuge oder Amt | C1738-97, C1740-157, C1740-158, C1740-160, C1741-142, C1741-200, C1742-62, EV1750-14 |
 | Cavalié | Delteil | Zeuge oder Amt | C1740-160, C1741-142 |
 | Cavalié | Durou | Patenschaft | LC1730-17 |
 | Cavalié | Fabre / Fabré | Patenschaft | C1738-97 |
 | Cavalié | Gautier | Zeuge oder Amt | MS1787-36 |
+| Cavalié | Gombeaud | Ehe | EV1750-14 |
 | Cavalié | Guilhau | Patenschaft | C1738-40 |
 | Cavalié | Lacan / Lacam | Ehe, Verwandtschaft, Patenschaft | C1740-111, C1742-62 |
 | Cavalié | Largentie / Largentié | Ehe, Verwandtschaft, Patenschaft | C1737-26, C1738-81, C1739-28, C1741-200 |
@@ -1617,6 +1642,8 @@ graph LR
 | Chatar | Loche | Ehe | C1742-142 |
 | Chaubard | Combettes / Combes | Verwandtschaft | MS1787-3 |
 | Chaubard | Laussagrives | Ehe, Verwandtschaft | MS1787-3 |
+| Cibiel | Gerlié | Ehe | EV1750-15 |
+| Cibiel | Lacombe | Zeuge oder Amt | EV1750-15 |
 | Clamans | Linon / Limon | Ehe | C1737a-36 |
 | Clamans | Sicard / de Sicard / Ricard | Ehe, Verwandtschaft | C1737a-36 |
 | Claret | Courtés / Courdesse / Court | Ehe, Verwandtschaft | C1747-3 |

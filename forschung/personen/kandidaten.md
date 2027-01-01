@@ -6,7 +6,7 @@ Das Programm schlägt nur vor. Gleichgesetzt wird erst, was von Hand in `persone
 
 Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Beruf und gleiche Verwandte zählen viel, ein gemeinsames „Jean“ zählt wenig. Paare mit unvereinbaren Lebensdaten, Eltern oder Geschlechtern erscheinen nicht.
 
-## Stark (1658)
+## Stark (1662)
 
 | Punkte | A | B | Gründe |
 |---|---|---|---|
@@ -20,8 +20,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 25.5 | Arnaud Lacoste, Vater 1739 (C1739-11.2) | arnaud Lacoste, Vater 1789 (MS1787-40.2) | Nachname Lacoste = Lacoste; Vorname Arnaud; Geburt möglich 1714–1723; anderer Ort; Ehepartner Suzanne Laporte gleich |
 | 25.5 | Marie jeanne calvet, Kind 1738 (C1738-72.1) | d'une fille, verstorben 1739 (C1739-188.1) | Nachname Calvet = Calvet; Vorname fehlt bei einem Eintrag; Geburt 1738; gleicher Ort; Vater Pierre Calvet gleich; Mutter Anne Boudet gleich |
 | 24.4 | jean bedenes, Kind 1737 (C1737a-66.1) | d'un garçon, verstorben 1739 (C1739-191.1) | Nachname Bedenes = Bedenes; Vorname fehlt bei einem Eintrag; Geburt 1737; gleicher Ort; Vater Jean Bedenes gleich; Mutter Elisabeth Massip gleich |
-| 24.4 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette Alric, Mutter 1741 (C1741-88.3) | Nachname Alric = Alric; Vorname Antoinette; Geburt möglich 1691–1723; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1738-22.3) |
 | 24.4 | marie Lafargue, Mutter 1738 (C1738-21.3) | marie Lafargue, Mutter 1741 (C1741-73.3) | Nachname Lafargue = Lafargue; Vorname Marie; Geburt möglich 1691–1723; gleicher Ort; Ehepartner André Rouzau gleich |
+| 24.4 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette Alric, Mutter 1741 (C1741-88.3) | Nachname Alric = Alric; Vorname Antoinette; Geburt möglich 1691–1723; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1738-22.3) |
 | 24.0 | Michel pradines, Kind 1742 (C1742-166.1) | Michel pradines, verstorben 1742 (C1742-168.1) | Nachname Pradines = Pradines; Vorname Michel; Geburt 1742; gleicher Ort; Vater Jean Pradines gleich |
 | 23.1 | pierre vidalet, Vater 1740 (C1740-17.2) | pierre vidalet, Vater 1741 (C1741-113.2) | Nachname Vidalet = Vidalet; Vorname Pierre; Geburt möglich 1666–1724; gleicher Beruf; gleicher Ort; Ehepartner Jeanne Marnières gleich |
 | 22.0 | Jean bedé, Kind 1742 (C1742-24.1) | deux garçons, verstorben 1742 (C1742-163.1) | Nachname Bedé = Bedé; Vorname fehlt bei einem Eintrag; Geburt 1742; gleicher Ort; Vater Jean Bedé gleich; Mutter Françoise Miquel gleich |
@@ -30,8 +30,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 21.6 | florette de quercy, Mutter 1737 (C1737b-61.3) | fleurette quercy, Mutter 1741 (C1741-34.3) | Nachname Quercy = Quercy; Vorname Florette ~ Fleurette; Geburt möglich 1691–1722; gleicher Ort; Ehepartner Jean Lafite gleich |
 | 21.2 | Jean valade, Kind 1739 (C1739-2.1) | jean valade, verstorben 1739 (C1739-3.1) | Nachname Valade = Valade; Vorname Jean; Geburt 1739; gleicher Ort; Vater François Valade gleich |
 | 21.2 | susanne Estaries, Mutter 1737 (C1737b-9.3) | susanne — Estarios, Mutter 1741 (C1741-64.3) | Nachname Estaries ~ Estarios (88%); Vorname Suzanne; Geburt möglich 1691–1722; gleicher Ort; Ehepartner Jean Lavernhe gleich |
-| 21.0 | toinette Alvie, Mutter 1740 (C1740-177.3) | toinette Alric, Mutter 1741 (C1741-88.3) | Nachname Alvie ~ Alric (82%); Vorname Antoinette; Geburt möglich 1691–1725; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1740-177.3) |
-| 20.5 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette Alvie, Mutter 1740 (C1740-177.3) | Nachname Abrie ~ Alvie (82%); Vorname Antoinette; Geburt möglich 1690–1723; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1738-22.3); Lesung unsicher (C1740-177.3) |
+| 20.9 | toinette Alvie, Mutter 1740 (C1740-177.3) | toinette Alric, Mutter 1741 (C1741-88.3) | Nachname Alvie ~ Alric (82%); Vorname Antoinette; Geburt möglich 1691–1725; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1740-177.3) |
+| 20.4 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette Alvie, Mutter 1740 (C1740-177.3) | Nachname Abrie ~ Alvie (82%); Vorname Antoinette; Geburt möglich 1690–1723; gleicher Ort; Ehepartner Joseph Bories gleich; Lesung unsicher (C1738-22.3); Lesung unsicher (C1740-177.3) |
 | 19.8 | matthieu anduran, Zeuge/Zeugin 1737 (C1737b-5.10) | matthieu anduran, Zeuge/Zeugin 1737 (C1737b-6.10) | Nachname Anduran = Anduran; Vorname Matthieu; Geburt möglich 1647–1723; gleicher Beruf; gleicher Ort; beide Male Zeuge |
 | 19.6 | jeanne roques, Mutter 1736 (MS1735-26.3) | jeanne roques, Mutter 1736 (MS1735-27.3) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1721; gleicher Ort; Ehepartner Jean Castagné gleich |
 | 19.4 | jean castagné, Vater 1736 (MS1735-26.2) | jean [castagné], Vater 1736 (MS1735-27.2) | Nachname Castagné = Castagné; Vorname Jean; Geburt möglich 1661–1720; gleicher Ort; Ehepartner Jeanne Roques gleich |
@@ -52,10 +52,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 17.8 | gabert rau, Zeuge/Zeugin 1739 (C1739-7.5) | gabert rau, Pate 1740 (C1740-121.4) | Nachname Rau = Rau; Vorname Gabert; Geburt möglich 1655–1725; gleicher Beruf |
 | 17.8 | André Marnieres, Pate 1740 (C1740-35.4) | d'André Marnieres, Ehemann 1742 (C1742-148.2) | Nachname Marnières = Marnières; Vorname André; Geburt möglich 1655–1724; gleicher Beruf |
 | 17.8 | Michel Bosc, Vater des Bräutigams 1742 (C1742-53.2) | Michel bosc, Pate 1742 (C1742-166.5) | Nachname Bosc = Bosc; Vorname Michel; Geburt möglich 1657–1710; gleicher Beruf |
-| 17.6 | sieur joseph massieye marchand, Zeuge/Zeugin 1737 (C1737a-81.7) | Joseph Massieye, Pate 1742 (C1742-97.4) | Nachname Massieye = Massieye; Vorname Joseph; Geburt möglich 1657–1723; gleicher Beruf; gleicher Ort |
 | 17.6 | le munier de negrepelisse, erwähnt 1771 (B1771-3.7) | bernard audouy, erwähnt 1771 (B1771-5.4) | Nachname Audouy = Audouy; Vorname Bernard; Geburt möglich 1681–1757; gleicher Beruf; gleicher Ort |
 | 17.6 | françois pouselgues, Zeuge/Zeugin 1737 (C1737b-5.8) | françois pouselgues, Zeuge/Zeugin 1737 (C1737b-6.8) | Nachname Pouselgues = Pouselgues; Vorname François; Geburt möglich 1647–1723; gleicher Beruf; gleicher Ort; beide Male Zeuge |
 | 17.6 | bernard sol, Zeuge/Zeugin 1737 (C1737b-37.3) | bernard sol, Bräutigam 1739 (C1739-103.1) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1669–1723; gleicher Beruf; gleicher Ort |
+| 17.6 | sieur joseph massieye marchand, Zeuge/Zeugin 1737 (C1737a-81.7) | Joseph Massieye, Pate 1742 (C1742-97.4) | Nachname Massieye = Massieye; Vorname Joseph; Geburt möglich 1657–1723; gleicher Beruf; gleicher Ort |
 | 17.4 | Loüis Lacan, Zeuge/Zeugin 1737 (C1737b-19.3) | Louis Lacan, Vertreter des Paten 1739 (C1739-179.5) | Nachname Lacan = Lacan; Vorname Louis; Geburt möglich 1654–1723; gleicher Beruf |
 | 17.4 | Louis Lacan, Bräutigam 1738 (C1738-14.1) | Louis Lacan, Vertreter des Paten 1739 (C1739-179.5) | Nachname Lacan = Lacan; Vorname Louis; Geburt möglich 1668–1723; gleicher Beruf |
 | 17.4 | Louis Lacan, Bräutigam 1738 (C1738-14.1) | Loüis Lacan, Pate 1742 (C1742-62.4) | Nachname Lacan = Lacan; Vorname Louis; Geburt möglich 1668–1723; gleicher Beruf |
@@ -77,13 +77,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 16.7 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | Loüis Lacam, Zeuge/Zeugin 1738 (C1738-29.5) | Nachname Lacau ~ Lacan (91%); Vorname Louis; Geburt möglich 1648–1723; gleicher Beruf; beide Male Zeuge |
 | 16.7 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | Loüis Lacam, Zeuge/Zeugin 1738 (C1738-30.5) | Nachname Lacau ~ Lacan (91%); Vorname Louis; Geburt möglich 1648–1723; gleicher Beruf; beide Male Zeuge |
 | 16.6 | Etiene poujade, Vater 1739 (C1739-85.2) | Etienne poujade, Zeuge/Zeugin 1741 (C1741-63.9) | Nachname Poujade = Poujade; Vorname Etienne; Geburt möglich 1664–1723; gleicher Beruf |
-| 16.6 | joseph bories, Vater 1738 (C1738-22.2) | joseph bories, Vertreter des Paten 1740 (C1740-94.5) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1663–1722; gleicher Beruf |
-| 16.6 | joseph molas, Pate 1738 (C1738-140.4) | joseph molas, Ehemann 1738 (C1738b-5.2) | Nachname Molas = Molas; Vorname Joseph; Geburt möglich 1653–1720; gleicher Beruf |
 | 16.6 | Bernard Audouy, Pate 1739 (C1739-194.4) | le munier de negrepelisse, erwähnt 1771 (B1771-3.7) | Nachname Audouy = Audouy; Vorname Bernard; Geburt möglich 1681–1732; gleicher Beruf |
 | 16.6 | Bernard Audouy, Pate 1739 (C1739-194.4) | bernard audouy, erwähnt 1771 (B1771-5.4) | Nachname Audouy = Audouy; Vorname Bernard; Geburt möglich 1681–1732; gleicher Beruf |
 | 16.6 | françois guilhau, Zeuge/Zeugin 1741 (C1741-15.9) | françois guilhau, Zeuge/Zeugin 1742 (C1742-123.10) | Nachname Guilhau = Guilhau; Vorname François; Geburt möglich 1652–1727; gleicher Beruf; beide Male Zeuge |
 | 16.6 | bernard sol, Zeuge/Zeugin 1737 (C1737b-37.3) | bernard sol, Pate 1741 (C1741-114.4) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1656–1723; gleicher Beruf |
 | 16.6 | bernard sol, Pate 1739 (C1739-64.4) | bernard sol, Pate 1741 (C1741-114.4) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1656–1732; gleicher Beruf |
+| 16.6 | joseph bories, Vater 1738 (C1738-22.2) | joseph bories, Vertreter des Paten 1740 (C1740-94.5) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1663–1722; gleicher Beruf |
+| 16.6 | joseph molas, Pate 1738 (C1738-140.4) | joseph molas, Ehemann 1738 (C1738b-5.2) | Nachname Molas = Molas; Vorname Joseph; Geburt möglich 1653–1720; gleicher Beruf |
 | 16.3 | Louis saleles, Pate 1737 (C1737b-40.4) | Loüis françois saleles, Pate 1738 (C1738-157.4) | Nachname Saleles = Salèles; Vorname Louis ~ Louis-François; Geburt möglich 1653–1730; gleicher Beruf |
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-2.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-3.7) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 16.3 | maffre laporte, Zeuge/Zeugin 1730 (U1730-2.4) | maffre laporte, Zeuge/Zeugin 1730 (U1730-5.4) | Nachname Laporte = Laporte; Vorname Maffre; Geburt möglich 1640–1716; beide Male Zeuge |
@@ -222,7 +222,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.8 | magdelaine dalcoffe, Patin 1738 (C1738-45.5) | Magdeleine d'alcoffe, verstorben 1741 (C1741-10.1) | Nachname Dalcoffe = Dalcoffe; Vorname Madeleine; Geburt möglich 1657–1675; Lesung unsicher (C1738-45.5) |
 | 14.8 | susanne viala, Patin 1730 (R1730-14.5) | suzanne viala, Patin 1730 (R1730-40.5) | Nachname Viala = Viala; Vorname Suzanne; Geburt möglich 1645–1723 |
 | 14.8 | susanne pomiés, Patin 1739 (C1739-1.5) | susanne pomiés de molinié, Patin 1741 (C1741-196.5) | Nachname Pomiés = Pomiés; Vorname Suzanne; Geburt möglich 1656–1732 |
-| 14.8 | Raymond cavalié, Vater 1737 (C1737b-31.2) | raymond cavalié, Zeuge/Zeugin 1742 (C1742-115.9) | Nachname Cavalié = Cavalié; Vorname Raymond; Geburt möglich 1662–1721; gleicher Beruf |
+| 14.7 | Raymond cavalié, Vater 1737 (C1737b-31.2) | raymond cavalié, Zeuge/Zeugin 1742 (C1742-115.9) | Nachname Cavalié = Cavalié; Vorname Raymond; Geburt möglich 1662–1721; gleicher Beruf |
 | 14.7 | Elizabeth cayrou, Hebamme 1737 (C1737-5.6) | Elizabeth cayrou, Mutter des Bräutigams 1741 (C1741-116.3) | Nachname Cayrou = Cayrou; Vorname Elisabeth; Geburt möglich 1647–1711; gleicher Ort |
 | 14.7 | Elizabeth prunes, Patin 1738 (C1738-77.5) | d'Elizabeth prunes, Mutter 1742 (C1742-71.3) | Nachname Prunes = Prunes; Vorname Elisabeth; Geburt möglich 1692–1727; gleicher Ort |
 | 14.7 | arnaud delmas, Ehemann 1730 (LC1730-2.8) | arnaud delmas, Zeuge/Zeugin 1730 (LC1730-6.2) | Nachname Delmas = Delmas; Vorname Arnaud; Geburt möglich 1640–1712 |
@@ -231,10 +231,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.7 | guilhaumete de burgeres, Patin 1731 (R1731-19.5) | guillaumette burgeres, Mutter 1741 (C1741-3.3) | Nachname Burgères = Burgères; Vorname Guillaumette; Geburt möglich 1691–1724 |
 | 14.7 | guillaumete roujol, Mutter 1737 (C1737a-71.3) | guillaumette roujol, Patin 1742 (C1742-90.5) | Nachname Roujol = Roujol; Vorname Guillaumette; Geburt möglich 1687–1722 |
 | 14.7 | autre antoine Ailet charpantier, Vater 1737 (C1737a-3.2) | antoine ailhet Charpentier, Zeuge/Zeugin 1755 (MS1755-7.7) | Nachname Ailet = Ailet; Vorname Antoine; Geburt möglich 1665–1721; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737a-3.2) |
-| 14.7 | joseph berbié, Zeuge/Zeugin 1739 (C1739-163.5) | joseph berbié, Zeuge/Zeugin 1739 (C1739-164.5) | Nachname Berbié = Berbié; Vorname Joseph; Geburt möglich 1649–1725; beide Male Zeuge |
 | 14.7 | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | guillaume deilhes, Vater 1739 (C1739-196.2) | Nachname Deilles ~ Deilhes (96%); Vorname Guillaume; Geburt möglich 1664–1723; gleicher Beruf |
-| 14.7 | étienne cabos, Zeuge/Zeugin 1738 (C1738b-45.5) | d'etienne cabos, Zeuge/Zeugin 1741 (C1741-136.2) | Nachname Cabos = Cabos; Vorname Etienne; Geburt möglich 1651–1724; beide Male Zeuge |
-| 14.7 | étienne cabos, Zeuge/Zeugin 1738 (C1738b-45.5) | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Nachname Cabos = Cabos; Vorname Etienne; Geburt möglich 1651–1724; beide Male Zeuge |
+| 14.7 | joseph berbié, Zeuge/Zeugin 1739 (C1739-163.5) | joseph berbié, Zeuge/Zeugin 1739 (C1739-164.5) | Nachname Berbié = Berbié; Vorname Joseph; Geburt möglich 1649–1725; beide Male Zeuge |
 | 14.6 | hugues alauset, Pate 1729 (R1729b-15.4) | hugues Alauzet, Zeuge/Zeugin 1731 (R1731-29.6) | Nachname Alauzet = Alauzet; Vorname Hugues; Geburt möglich 1644–1717 |
 | 14.6 | Hugues Perié, Pate 1730 (R1730-20.4) | hugues perié garçon cordonier, Bräutigam 1737 (C1737-8.1) | Nachname Périé = Périé; Vorname Hugues; Geburt möglich 1667–1722 |
 | 14.6 | Hugues Perié, Pate 1730 (R1730-20.4) | hugues — periés, Zeuge/Zeugin 1739 (C1739-123.4) | Nachname Périé = Périé; Vorname Hugues; Geburt möglich 1649–1723 |
@@ -252,6 +250,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.6 | hugues bardou, Pate 1740 (C1740-178.4) | d'hugues bardou, Zeuge/Zeugin 1741 (C1741-109.4) | Nachname Bardou = Bardou; Vorname Hugues; Geburt möglich 1655–1727 |
 | 14.6 | matthieu bosc, Zeuge/Zeugin 1741 (C1741-175.4) | matthieu bosc, Zeuge/Zeugin 1742 (C1742-53.8) | Nachname Bosc = Bosc; Vorname Mathieu ~ Matthieu; Geburt möglich 1652–1727; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 14.6 | bernard Alard, Ehemann 1742 (C1742-1.2) | bernard Alard, Vater der Braut 1742 (C1742-53.5) | Nachname Alard = Alard; Vorname Bernard; Geburt möglich 1612–1710; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 14.5 | étienne cabos, Zeuge/Zeugin 1738 (C1738b-45.5) | d'etienne cabos, Zeuge/Zeugin 1741 (C1741-136.2) | Nachname Cabos = Cabos; Vorname Etienne; Geburt möglich 1651–1724; beide Male Zeuge |
+| 14.5 | étienne cabos, Zeuge/Zeugin 1738 (C1738b-45.5) | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Nachname Cabos = Cabos; Vorname Etienne; Geburt möglich 1651–1724; beide Male Zeuge |
 | 14.5 | gabert rau, Pate 1738 (C1738-115.4) | gabert ro, Bräutigam 1741 (C1741-107.1) | Nachname Rau ~ Ro (96%); Vorname Gabert; Geburt möglich 1671–1726 |
 | 14.5 | gabert rau, Pate 1738 (C1738-115.4) | gabert ro, Zeuge/Zeugin 1741 (C1741-107.8) | Nachname Rau ~ Ro (96%); Vorname Gabert; Geburt möglich 1653–1727 |
 | 14.5 | gabert rau, Zeuge/Zeugin 1739 (C1739-7.5) | gabert ro, Zeuge/Zeugin 1741 (C1741-107.8) | Nachname Rau ~ Ro (96%); Vorname Gabert; Geburt möglich 1651–1725; anderer Beruf; beide Male Zeuge |
@@ -276,6 +276,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.3 | Marthe cros, Mutter 1737 (C1737b-53.3) | marthe cros, Patin 1742 (C1742-38.5) | Nachname Cros = Cros; Vorname Marthe; Geburt möglich 1687–1722 |
 | 14.3 | jacques miquel, Vater des Bräutigams 1739 (C1739-141.2) | jacques miquel, Pate 1740 (C1740-150.4) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1655–1707; gleicher Beruf |
 | 14.3 | françois andrieu, Pate 1737 (C1737b-42.4) | françois Andrieu, Bräutigam 1739 (C1739-79.1) | Nachname Andrieu = Andrieu; Vorname François; Geburt möglich 1669–1724; gleicher Beruf |
+| 14.3 | bertrand lafitte, Pate 1737 (MS1737-5.4) | bertrand lafitte, Zeuge/Zeugin 1738 (MS1737-21.6) | Nachname Lafite = Lafite; Vorname Bertrand; Geburt möglich 1652–1724 |
 | 14.3 | raymond Relié, Zeuge/Zeugin 1737 (C1737a-8.4) | Raymon relié, Zeuge/Zeugin 1737 (C1737a-36.10) | Nachname Relié = Relié; Vorname Raymond; Geburt möglich 1647–1723; beide Male Zeuge |
 | 14.3 | Raymon Marciel, Zeuge/Zeugin 1737 (C1737a-19.2) | raymond marciel, Zeuge/Zeugin 1742 (C1742-30.3) | Nachname Marciel = Marciel; Vorname Raymond; Geburt möglich 1652–1723; beide Male Zeuge |
 | 14.3 | raymond daunac, Zeuge/Zeugin 1740 (C1740-40.4) | raymond daunac, Zeuge/Zeugin 1740 (C1740-50.4) | Nachname Daunac = Daunac; Vorname Raymond; Geburt möglich 1650–1726; beide Male Zeuge |
@@ -287,15 +288,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.3 | raymond marciel, Zeuge/Zeugin 1741 (C1741-72.4) | raymond marciel, Zeuge/Zeugin 1742 (C1742-30.3) | Nachname Marciel = Marciel; Vorname Raymond; Geburt möglich 1652–1727; beide Male Zeuge |
 | 14.3 | raymond clemens, Vater 1741 (C1741-132.2) | raymond clemens de la biasse, Zeuge/Zeugin 1742 (C1742-103.2) | Nachname Clémens = Clémens; Vorname Raymond; Geburt möglich 1666–1725; gleicher Ort |
 | 14.3 | raymond clemens, Zeuge/Zeugin 1741 (C1741-132.4) | raymond clemens de la biasse, Zeuge/Zeugin 1742 (C1742-103.2) | Nachname Clémens = Clémens; Vorname Raymond; Geburt möglich 1652–1727; beide Male Zeuge |
-| 14.3 | bertrand lafitte, Pate 1737 (MS1737-5.4) | bertrand lafitte, Zeuge/Zeugin 1738 (MS1737-21.6) | Nachname Lafite = Lafite; Vorname Bertrand; Geburt möglich 1652–1724 |
 | 14.3 | jean prunieres, Zeuge/Zeugin 1737 (C1737b-5.9) | jean prunieres, Zeuge/Zeugin 1737 (C1737b-6.9) | Nachname Prunières = Prunières; Vorname Jean; Geburt möglich 1647–1723; gleicher Beruf; gleicher Ort; beide Male Zeuge |
 | 14.3 | demoiselle susanne delluc, Patin 1737 (C1737-16.5) | suzanne delluc, Patin 1738 (C1738b-12.5) | Nachname Delluc = Delluc; Vorname Suzanne; Geburt möglich 1653–1730; Lesung unsicher (C1737-16.5) |
 | 14.2 | Arnaud Lacoste Laboureur, Pate 1737 (C1737-13.4) | arnaud Lacoste, Vater 1789 (MS1787-40.2) | Nachname Lacoste = Lacoste; Vorname Arnaud; Geburt möglich 1714–1730 |
 | 14.2 | Michel Neuville, Pate 1741 (C1741-145.4) | michel nauville, Vertreter des Paten 1741 (C1741-178.5) | Nachname Neuville ~ Nauville (94%); Vorname Michel; Geburt möglich 1656–1729 |
+| 14.2 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | Loüis Lacan, Pate 1742 (C1742-62.4) | Nachname Lacau ~ Lacan (91%); Vorname Louis; Geburt möglich 1657–1723; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 14.2 | pierre bergine laboureur, Vater 1737 (C1737a-10.2) | pierre bergines, Pate 1738 (C1738b-37.4) | Nachname Bergines = Bergines; Vorname Pierre; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort |
 | 14.2 | pierre guibert, Bräutigam 1739 (C1739-87.1) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Gibert = Gibert; Vorname Pierre; Geburt möglich 1701–1711; gleicher Beruf; gleicher Ort |
 | 14.2 | pierre sabatié, verstorben 1742 (C1742-61.1) | pierre sabatié, Bräutigam 1742 (C1742-117.1) | Nachname Sabatié = Sabatié; Vorname Pierre; Geburt möglich 1699–1709; gleicher Beruf; gleicher Ort |
-| 14.2 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | Loüis Lacan, Pate 1742 (C1742-62.4) | Nachname Lacau ~ Lacan (91%); Vorname Louis; Geburt möglich 1657–1723; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 14.2 | sr arnaud gerlié Marchant, Zeuge/Zeugin 1731 (MS1731-2.3) | A Gerlié, unterschreibt mit 1741 (C1741-89.12) | Nachname Gerlié = Gerlié; Vorname Arnaud; Geburt möglich 1651–1717; Lesung unsicher (C1741-89.12) |
 | 14.2 | Arnaud gerlié, Vater 1737 (C1737b-1.2) | A Gerlié, unterschreibt mit 1741 (C1741-89.12) | Nachname Gerlié = Gerlié; Vorname Arnaud; Geburt möglich 1662–1721; Lesung unsicher (C1741-89.12) |
 | 14.2 | Arnaud gerlié, Zeuge/Zeugin 1740 (C1740-133.7) | A Gerlié, unterschreibt mit 1741 (C1741-89.12) | Nachname Gerlié = Gerlié; Vorname Arnaud; Geburt möglich 1651–1726; Lesung unsicher (C1741-89.12) |
@@ -310,7 +310,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.2 | Antoine pau, Vater 1739 (C1739-105.2) | Antoine pau, Zeuge/Zeugin 1742 (C1742-8.10) | Nachname Pau = Pau; Vorname Antoine; Geburt möglich 1664–1723; gleicher Beruf |
 | 14.2 | Antoine bosc, Bräutigam 1742 (C1742-53.1) | d'Antoine bosc, Zeuge/Zeugin 1742 (C1742-73.5) | Nachname Bosc = Bosc; Vorname Antoine; Geburt möglich 1672–1727; gleicher Beruf |
 | 14.2 | magdelaine ratié, Mutter der Braut 1737 (C1737a-82.6) | magdelaine ratié, Patin 1738 (C1738-56.5) | Nachname Ratié = Ratié; Vorname Magdelaine ~ Madeleine; Geburt möglich 1653–1707 |
-| 14.1 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1723; gleicher Beruf; gleicher Ort |
+| 14.2 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1723; gleicher Beruf; gleicher Ort |
 | 14.1 | baptiste gerlié, Pate 1739 (C1739-116.4) | jean baptiste gerlié, Vertreter des Paten 1740 (C1740-147.5) | Nachname Gerlié = Gerlié; Vorname Baptiste ~ Jean-Baptiste; Geburt möglich 1655–1728 |
 | 14.1 | baptiste gerlié, Pate 1739 (C1739-116.4) | J. baptiste gerlié, Geistlicher 1741 (C1741-62.7) | Nachname Gerlié = Gerlié; Vorname Baptiste ~ Jean-Baptiste; Geburt möglich 1654–1717 |
 | 14.1 | martiale besse, Patin 1741 (C1741-37.5) | marie Martiale besse, Patin 1742 (C1742-124.6) | Nachname Besse = Besse; Vorname Martiale ~ Marie-Martiale; Geburt möglich 1657–1734 |
@@ -321,17 +321,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.1 | Etienne poujade, Zeuge/Zeugin 1741 (C1741-63.9) | Etienne poujade, Pate 1742 (C1742-93.4) | Nachname Poujade = Poujade; Vorname Etienne; Geburt möglich 1657–1727 |
 | 14.1 | geraud malmari, Vater der Braut 1738 (C1738-120.5) | geraud Malmari, Pate 1740 (C1740-115.4) | Nachname Malmari ~ Malmary (96%); Vorname Géraud; Geburt möglich 1655–1706 |
 | 14.1 | geraud malmari, Zeuge/Zeugin 1738 (C1738-120.8) | geraud Malmari, Pate 1740 (C1740-115.4) | Nachname Malmari ~ Malmary (96%); Vorname Géraud; Geburt möglich 1655–1724 |
-| 14.1 | Joseph bories, Pate 1733 (MS1732-4.4) | joseph bories, Vater 1738 (C1738-22.2) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1663–1722 |
-| 14.1 | Joseph bories, Pate 1733 (MS1732-4.4) | joseph bories, Vertreter des Paten 1740 (C1740-94.5) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1655–1726 |
-| 14.1 | joseph cournut, Pate 1738 (C1738-3.4) | joseph cournut, Pate 1742 (C1742-77.4) | Nachname Cournut = Cournut; Vorname Joseph; Geburt möglich 1657–1731 |
 | 14.1 | bernard cassan, Vertreter des Paten 1738 (C1738-67.5) | bernard cassan, Zeuge/Zeugin 1741 (C1741-87.8) | Nachname Cassan = Cassan; Vorname Bernard; Geburt möglich 1653–1726 |
 | 14.1 | bernard cassan, Vertreter des Paten 1738 (C1738-67.5) | bernard cassan, Pate 1742 (C1742-31.4) | Nachname Cassan = Cassan; Vorname Bernard; Geburt möglich 1657–1726 |
-| 14.1 | joseph cournut, Zeuge/Zeugin 1738 (C1738-88.8) | joseph cournut, Pate 1742 (C1742-77.4) | Nachname Cournut = Cournut; Vorname Joseph; Geburt möglich 1657–1724 |
-| 14.1 | joseph molas, Pate 1738 (C1738-140.4) | joseph molas, Zeuge/Zeugin 1738 (C1738b-5.3) | Nachname Molas = Molas; Vorname Joseph; Geburt möglich 1653–1724 |
 | 14.1 | bernard panissard, Ehemann 1739 (C1739-67.2) | bernard panissart, verstorben 1741 (C1741-2.1) | Nachname Panissart = Panissart; Vorname Bernard; Geburt möglich 1651–1671; anderer Beruf; gleicher Ort |
 | 14.1 | bernard cassan, Zeuge/Zeugin 1741 (C1741-84.9) | bernard cassan, Pate 1742 (C1742-31.4) | Nachname Cassan = Cassan; Vorname Bernard; Geburt möglich 1657–1727 |
 | 14.1 | bernard cassan, Zeuge/Zeugin 1741 (C1741-87.8) | bernard cassan, Pate 1742 (C1742-31.4) | Nachname Cassan = Cassan; Vorname Bernard; Geburt möglich 1657–1727 |
-| 14.1 | joseph gautier, Zeuge/Zeugin 1788 (MS1787-16.3) | joseph gautier brassier, Vater der Braut 1789 (MS1787-34.5) | Nachname Gautier = Gautier; Vorname Joseph; Geburt möglich 1698–1757 |
 | 14.1 | françois Bourrel, verstorben 1737 (C1737b-23.1) | françois bourrel, Vater der Braut 1742 (C1742-14.5) | Nachname Bourrel = Bourrel; Vorname François; Geburt möglich 1641–1663; gleicher Ort |
 | 14.1 | françois courtés, Zeuge/Zeugin 1737 (C1737b-24.3) | françois courtés, Zeuge/Zeugin 1740 (C1740-48.5) | Nachname Courtés = Courtés; Vorname François; Geburt möglich 1650–1723; beide Male Zeuge |
 | 14.1 | françois courtés, Zeuge/Zeugin 1737 (C1737b-24.3) | françois courtés, Zeuge/Zeugin 1741 (C1741-68.5) | Nachname Courtés = Courtés; Vorname François; Geburt möglich 1651–1723; beide Male Zeuge |
@@ -347,22 +341,28 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 14.1 | françois courtés, Zeuge/Zeugin 1741 (C1741-68.5) | françois courtés, Zeuge/Zeugin 1742 (C1742-37.4) | Nachname Courtés = Courtés; Vorname François; Geburt möglich 1652–1727; beide Male Zeuge |
 | 14.1 | francois bourrel, Zeuge/Zeugin 1742 (C1742-46.3) | françois bourrel, Zeuge/Zeugin 1742 (C1742-69.4) | Nachname Bourrel = Bourrel; Vorname François; Geburt möglich 1652–1728; beide Male Zeuge |
 | 14.1 | françois borrel, Vater 1788 (MS1787-20.2) | françois borrel, Zeuge/Zeugin 1789 (MS1787-34.7) | Nachname Borrel = Borrel; Vorname François; Geburt möglich 1713–1772; gleicher Ort |
-| 14.0 | joseph pradines, Pate 1738 (C1738-25.4) | joseph pradine, Pate 1739 (C1739-149.4) | Nachname Pradines = Pradines; Vorname Joseph; Geburt möglich 1654–1731 |
+| 14.1 | Joseph bories, Pate 1733 (MS1732-4.4) | joseph bories, Vater 1738 (C1738-22.2) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1663–1722 |
+| 14.1 | Joseph bories, Pate 1733 (MS1732-4.4) | joseph bories, Vertreter des Paten 1740 (C1740-94.5) | Nachname Bories = Bories; Vorname Joseph; Geburt möglich 1655–1726 |
+| 14.1 | joseph cournut, Pate 1738 (C1738-3.4) | joseph cournut, Pate 1742 (C1742-77.4) | Nachname Cournut = Cournut; Vorname Joseph; Geburt möglich 1657–1731 |
+| 14.1 | joseph cournut, Zeuge/Zeugin 1738 (C1738-88.8) | joseph cournut, Pate 1742 (C1742-77.4) | Nachname Cournut = Cournut; Vorname Joseph; Geburt möglich 1657–1724 |
+| 14.1 | joseph molas, Pate 1738 (C1738-140.4) | joseph molas, Zeuge/Zeugin 1738 (C1738b-5.3) | Nachname Molas = Molas; Vorname Joseph; Geburt möglich 1653–1724 |
+| 14.1 | joseph gautier, Zeuge/Zeugin 1788 (MS1787-16.3) | joseph gautier brassier, Vater der Braut 1789 (MS1787-34.5) | Nachname Gautier = Gautier; Vorname Joseph; Geburt möglich 1698–1757 |
 | 14.0 | sieur Geraud Lacombe, Pate 1737 (C1737a-4.4) | geraud Lacombe, Pate 1740 (C1740-47.4) | Nachname Lacombe = Lacombe; Vorname Géraud; Geburt möglich 1655–1730 |
 | 14.0 | sieur Geraud Lacombe, Pate 1737 (C1737a-4.4) | geraud Lacombe, Pate 1740 (C1740-49.4) | Nachname Lacombe = Lacombe; Vorname Géraud; Geburt möglich 1655–1730 |
+| 14.0 | joseph pradines, Pate 1738 (C1738-25.4) | joseph pradine, Pate 1739 (C1739-149.4) | Nachname Pradines = Pradines; Vorname Joseph; Geburt möglich 1654–1731 |
 | 14.0 | noble hanry de lolmie segnieur du columbie, Ehemann 1730 (LC1730-10.2) | henry de Lolmie, Pate 1739 (C1739-31.4) | Nachname de Lolmie = de Lolmie; Vorname Henry ~ Henri; Geburt möglich 1654–1712; anderer Beruf |
 | 13.9 | guillaume cassaignes, Zeuge/Zeugin 1738 (C1738-26.4) | guillaume cassaignes, Zeuge/Zeugin 1738 (C1738-117.4) | Nachname Cassaignes = Cassaignes; Vorname Guillaume; Geburt möglich 1648–1724; beide Male Zeuge |
 | 13.9 | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-8.4) | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-199.4) | Nachname Deilhes = Deilhes; Vorname Guillaume; Geburt möglich 1651–1727; beide Male Zeuge |
 | 13.9 | son pere, Zeuge/Zeugin 1741 (C1741-164.4) | guillaume fites, Zeuge/Zeugin 1741 (C1741-190.3) | Nachname Fites = Fites; Vorname Guillaume; Geburt möglich 1651–1727; beide Male Zeuge |
 | 13.9 | pierre cros, Vater 1738 (C1738-78.2) | pierre cros, verstorben 1739 (C1739-166.1) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1663–1673; gleicher Beruf; gleicher Ort |
 | 13.9 | Etiene massip, Zeuge/Zeugin 1738 (C1738-120.10) | Etienne Massip, Zeuge/Zeugin 1740 (C1740-31.7) | Nachname Massip = Massip; Vorname Etienne; Geburt möglich 1650–1724; beide Male Zeuge |
-| 13.9 | petronille cavalié de pradines, Patin 1740 (C1740-176.6) | petronille cavalié, Mutter des Bräutigams 1742 (C1742-115.3) | Nachname Cavalié = Cavalié; Vorname Pétronille; Geburt möglich 1655–1712 |
 | 13.9 | Marthe Liausu, Mutter des Bräutigams 1739 (C1739-101.3) | Marie Liaussu, Ehefrau 1791 (S1908-33.4) | Nachname Liausu = Liausu; Vorname Marthe ~ Marie; Geburt möglich 1681–1709; gleicher Ort |
-| 13.8 | Loüis françois saleles, Pate 1738 (C1738-157.4) | françois saleles, Pate 1739 (C1739-1.4) | Nachname Salèles = Salèles; Vorname Louis-François ~ François; Geburt möglich 1654–1731 |
+| 13.9 | petronille cavalié de pradines, Patin 1740 (C1740-176.6) | petronille cavalié, Mutter des Bräutigams 1742 (C1742-115.3) | Nachname Cavalié = Cavalié; Vorname Pétronille; Geburt möglich 1655–1712 |
 | 13.8 | hugues teulieres, Zeuge/Zeugin 1737 (C1737b-51.7) | hugues Teulieres, Zeuge/Zeugin 1738 (C1738-29.6) | Nachname Teulières = Teulières; Vorname Hugues; Geburt möglich 1648–1723; anderer Beruf; beide Male Zeuge |
 | 13.8 | hugues teulieres cordonier, Pate 1737 (C1737a-22.4) | hugues teulieres, Pate 1740 (C1740-144.4) | Nachname Teulières = Teulières; Vorname Hugues; Geburt möglich 1655–1730 |
 | 13.8 | hugues teulieres, Vater der Braut 1737 (C1737b-51.5) | hugues teulieres, Pate 1740 (C1740-144.4) | Nachname Teulières = Teulières; Vorname Hugues; Geburt möglich 1655–1705 |
 | 13.8 | hugues teulieres, Zeuge/Zeugin 1737 (C1737b-51.7) | hugues teulieres, Pate 1740 (C1740-144.4) | Nachname Teulières = Teulières; Vorname Hugues; Geburt möglich 1655–1723 |
+| 13.8 | Loüis françois saleles, Pate 1738 (C1738-157.4) | françois saleles, Pate 1739 (C1739-1.4) | Nachname Salèles = Salèles; Vorname Louis-François ~ François; Geburt möglich 1654–1731 |
 | 13.8 | André marnieres, Pate 1738 (C1738-112.4) | d'André marnieres, Zeuge/Zeugin 1738 (C1738b-5.4) | Nachname Marnières = Marnières; Vorname André; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
 | 13.8 | d'André marnieres, Zeuge/Zeugin 1738 (C1738b-5.4) | André Marnieres, Pate 1740 (C1740-35.4) | Nachname Marnières = Marnières; Vorname André; Geburt möglich 1655–1724; einer unterschreibt, der andere kann es nicht |
 | 13.7 | pierre souillé hôte, Zeuge/Zeugin 1737 (C1737a-81.10) | pierre souillé hote, Zeuge/Zeugin 1737 (C1737a-82.9) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1647–1723; gleicher Beruf; beide Male Zeuge |
@@ -376,10 +376,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.7 | antoine Linon, Zeuge/Zeugin 1737 (C1737a-36.8) | antoine Linon, Zeuge/Zeugin 1737 (C1737a-37.4) | Nachname Linon = Linon; Vorname Antoine; Geburt möglich 1647–1723; gleicher Ort; beide Male Zeuge |
 | 13.6 | thomas palmié, Vater 1741 (C1741-178.2) | son cousin de Berlin [Antoine-Thomas Palmié], erwähnt 1782 (S1908-26.3) | Nachname Palmié = Palmié; Vorname Thomas ~ Antoine-Thomas; Geburt möglich 1692–1725; anderer Ort |
 | 13.6 | Elizabeth gardes, Patin 1738 (C1738b-48.5) | d'Elizabeth gardes, Mutter des Bräutigams 1739 (C1739-79.3) | Nachname Gardes = Gardes; Vorname Elisabeth; Geburt möglich 1653–1709 |
-| 13.6 | josep Lasserre, Zeuge/Zeugin 1738 (C1738-15.8) | joseph Laserre, Bräutigam 1741 (C1741-15.1) | Nachname Lasserre ~ Laserre (98%); Vorname Joseph; Geburt möglich 1671–1724 |
 | 13.6 | raymond moles, Zeuge/Zeugin 1738 (C1738b-8.4) | raymond moles, Zeuge/Zeugin 1741 (C1741-125.4) | Nachname Molès = Molès; Vorname Raymond; Geburt möglich 1651–1724; beide Male Zeuge |
 | 13.6 | Bernard Audouy, Kind 1739 (C1739-194.1) | le munier de negrepelisse, erwähnt 1771 (B1771-3.7) | Nachname Audouy = Audouy; Vorname Bernard; Geburt 1739; anderer Ort |
 | 13.6 | Bernard Audouy, Kind 1739 (C1739-194.1) | bernard audouy, erwähnt 1771 (B1771-5.4) | Nachname Audouy = Audouy; Vorname Bernard; Geburt 1739; anderer Ort |
+| 13.6 | josep Lasserre, Zeuge/Zeugin 1738 (C1738-15.8) | joseph Laserre, Bräutigam 1741 (C1741-15.1) | Nachname Lasserre ~ Laserre (98%); Vorname Joseph; Geburt möglich 1671–1724 |
 | 13.5 | guillaume berbié, Pate 1738 (C1738-5.4) | guillaume berbié, Pate 1741 (C1741-121.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1656–1731; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 13.5 | guillaume berbié, Pate 1738 (C1738-5.4) | guillaume berbié, Pate 1741 (C1741-187.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1656–1731; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 13.5 | guillaume berbié, Zeuge/Zeugin 1738 (C1738-86.4) | guillaume berbié, Zeuge/Zeugin 1738 (C1738-95.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1648–1724; beide Male Zeuge |
@@ -407,6 +407,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.4 | bernard moles, Zeuge/Zeugin 1738 (C1738-70.5) | Bernard moles, Pate 1739 (C1739-126.4) | Nachname Molès = Molès; Vorname Bernard; Geburt möglich 1654–1724 |
 | 13.4 | Bernard moles, Pate 1739 (C1739-126.4) | bernard moles, Zeuge/Zeugin 1741 (C1741-134.5) | Nachname Molès = Molès; Vorname Bernard; Geburt möglich 1654–1727 |
 | 13.3 | perrete miquel, Mutter 1738 (C1738-85.3) | petronille miquel, Patin 1741 (C1741-9.5) | Nachname Miquel = Miquel; Vorname Pierrette ~ Pétronille; Geburt möglich 1688–1723 |
+| 13.3 | marthe grieumard, Vertreterin der Patin 1740 (C1740-144.6) | Marthe grieumard, Braut 1741 (C1741-194.4) | Nachname Grieumard = Grieumard; Vorname Marthe; Geburt möglich 1681–1728 |
 | 13.3 | françoise cassan, Patin 1737 (C1737a-2.6) | françoise cassan, Mutter 1737 (C1737b-15.3) | Nachname Cassan = Cassan; Vorname Françoise; Geburt möglich 1687–1722 |
 | 13.3 | françoise cassan, Patin 1737 (C1737a-2.6) | françoise cassan, Patin 1738 (C1738-7.5) | Nachname Cassan = Cassan; Vorname Françoise; Geburt möglich 1653–1730 |
 | 13.3 | françoise cassan, Patin 1737 (C1737a-2.6) | françoise cassan, Patin 1740 (C1740-73.5) | Nachname Cassan = Cassan; Vorname Françoise; Geburt möglich 1655–1730 |
@@ -440,13 +441,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.3 | raymond clemens, Vater 1741 (C1741-132.2) | raymond — clemans, Pate 1742 (C1742-11.4) | Nachname Clémens = Clémens; Vorname Raymond; Geburt möglich 1666–1725 |
 | 13.3 | raymond clemens, Zeuge/Zeugin 1741 (C1741-132.4) | raymond — clemans, Pate 1742 (C1742-11.4) | Nachname Clémens = Clémens; Vorname Raymond; Geburt möglich 1657–1727 |
 | 13.3 | raymond — clemans, Pate 1742 (C1742-11.4) | raymond clemens de la biasse, Zeuge/Zeugin 1742 (C1742-103.2) | Nachname Clémens = Clémens; Vorname Raymond; Geburt möglich 1657–1728 |
-| 13.3 | marthe grieumard, Vertreterin der Patin 1740 (C1740-144.6) | Marthe grieumard, Braut 1741 (C1741-194.4) | Nachname Grieumard = Grieumard; Vorname Marthe; Geburt möglich 1681–1728 |
 | 13.3 | bernard soulié, Pate 1732 (MS1731-20.4) | bernard rousse soulié, Bräutigam 1734 (MS1732-26.1) | Nachname Soulié = Soulié; Vorname Bernard; Geburt möglich 1664–1719 |
 | 13.3 | marianne delpech, Vertreterin der Patin 1737 (C1737a-33.6) | marieanne delpech, Patin 1737 (C1737b-13.5) | Nachname Delpech = Delpech; Vorname Marianne ~ Marie-Anne; Geburt möglich 1652–1725 |
 | 13.3 | marianne delpech, Vertreterin der Patin 1737 (C1737a-33.6) | Marie Anne delpech, Patin 1738 (C1738-11.5) | Nachname Delpech = Delpech; Vorname Marianne ~ Marie-Anne; Geburt möglich 1653–1725 |
 | 13.3 | marianne delpech, Vertreterin der Patin 1737 (C1737a-33.6) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Marianne ~ Marie-Anne; Geburt möglich 1690–1725 |
 | 13.3 | marianne delpech, Vertreterin der Patin 1737 (C1737a-33.6) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Marianne ~ Marie-Anne; Geburt möglich 1682–1725 |
 | 13.3 | Raymonde guibert, verstorben 1737 (C1737a-77.1) | raymonde gibert, Mutter 1739 (C1739-34.3) | Nachname Guibert = Guibert; Vorname Raymonde; Geburt möglich 1647–1723; gleicher Ort; anderer Ehepartner |
+| 13.3 | françoise sol, Mutter 1737 (C1737a-56.3) | françoise sol, Patin 1739 (C1739-106.5) | Nachname Sol = Sol; Vorname Françoise; Geburt möglich 1687–1722 |
 | 13.3 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Zeuge/Zeugin 1738 (C1738-20.9) | Nachname Donadieu = Donadieu; Vorname Jean; Geburt möglich 1648–1723; gleicher Beruf; beide Male Zeuge |
 | 13.3 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Zeuge/Zeugin 1738 (C1738-27.7) | Nachname Donadieu = Donadieu; Vorname Jean; Geburt möglich 1648–1723; gleicher Beruf; beide Male Zeuge |
 | 13.3 | jean Laserre boulanger, Zeuge/Zeugin 1737 (C1737a-7.6) | jean Laserre boulanger, Zeuge/Zeugin 1737 (C1737a-8.5) | Nachname Laserre = Laserre; Vorname Jean; Geburt möglich 1647–1723; gleicher Beruf; beide Male Zeuge |
@@ -479,13 +480,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.3 | jean Alard, Zeuge/Zeugin 1742 (C1742-1.3) | jean Alard, Zeuge/Zeugin 1742 (C1742-53.10) | Nachname Alard = Alard; Vorname Jean; Geburt möglich 1652–1728; gleicher Beruf; beide Male Zeuge |
 | 13.3 | jean fontalba, Zeuge/Zeugin 1742 (C1742-78.9) | jean fontalba, Zeuge/Zeugin 1742 (C1742-79.10) | Nachname Fontalba = Fontalba; Vorname Jean; Geburt möglich 1652–1728; gleicher Beruf; beide Male Zeuge |
 | 13.3 | jean goutier bordier, Ehemann 1788 (MS1787-16.2) | jean gautier bordier, Zeuge/Zeugin 1788 (MS1787-19.4) | Nachname Gautier = Gautier; Vorname Jean; Geburt möglich 1698–1770; gleicher Beruf; gleicher Ort |
-| 13.3 | françoise sol, Mutter 1737 (C1737a-56.3) | françoise sol, Patin 1739 (C1739-106.5) | Nachname Sol = Sol; Vorname Françoise; Geburt möglich 1687–1722 |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1739 (C1739-43.4) | raymond fournié, Zeuge/Zeugin 1739 (C1739-48.4) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1649–1725; beide Male Zeuge |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1739 (C1739-43.4) | raymond fournié, Zeuge/Zeugin 1740 (C1740-124.5) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1650–1725; beide Male Zeuge |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1739 (C1739-43.4) | Raymond fournié, Zeuge/Zeugin 1740 (C1740-127.3) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1650–1725; beide Male Zeuge |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1739 (C1739-48.4) | raymond fournié, Zeuge/Zeugin 1740 (C1740-124.5) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1650–1725; beide Male Zeuge |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1739 (C1739-48.4) | Raymond fournié, Zeuge/Zeugin 1740 (C1740-127.3) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1650–1725; beide Male Zeuge |
 | 13.3 | raymond fournié, Zeuge/Zeugin 1740 (C1740-124.5) | Raymond fournié, Zeuge/Zeugin 1740 (C1740-127.3) | Nachname Fournié = Fournié; Vorname Raymond; Geburt möglich 1650–1726; beide Male Zeuge |
+| 13.2 | Louise gardes, Mutter des Bräutigams 1739 (C1739-82.3) | Louise gardes, Braut 1740 (C1740-132.2) | Nachname Gardes = Gardes; Vorname Louise; Geburt möglich 1680–1709; gleicher Ort; anderer Ehepartner |
 | 13.2 | pierre guibert Laboureur, Zeuge/Zeugin 1737 (C1737-17.4) | pierre gibert, Vater 1739 (C1739-34.2) | Nachname Guibert = Guibert; Vorname Pierre; Geburt möglich 1664–1723; gleicher Beruf |
 | 13.2 | pierre guibert Laboureur, Zeuge/Zeugin 1737 (C1737-17.4) | pierre guibert, Bräutigam 1739 (C1739-87.1) | Nachname Guibert = Guibert; Vorname Pierre; Geburt möglich 1669–1723; gleicher Beruf |
 | 13.2 | pierre mourliou marchand verrié, Pate 1737 (C1737-19.4) | pierre Mourliou, Vater 1738 (C1738-38.2) | Nachname Mourliou = Mourliou; Vorname Pierre; Geburt möglich 1663–1722; gleicher Beruf |
@@ -505,30 +506,29 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.2 | pierre bories, Vater der Braut 1739 (C1739-165.5) | pierre bories, Pate 1742 (C1742-26.4) | Nachname Bories = Bories; Vorname Pierre; Geburt möglich 1657–1707; gleicher Beruf |
 | 13.2 | pierre bouyssi, Bräutigam 1740 (C1740-69.1) | pierre bouyssi, Zeuge/Zeugin 1741 (C1741-185.3) | Nachname Bouyssi = Bouyssi; Vorname Pierre; Geburt möglich 1670–1725; gleicher Beruf |
 | 13.2 | pierre Bories, Pate 1740 (C1740-136.5) | pierre bories, Pate 1742 (C1742-26.4) | Nachname Bories = Bories; Vorname Pierre; Geburt möglich 1657–1733; gleicher Beruf |
-| 13.2 | Louise gardes, Mutter des Bräutigams 1739 (C1739-82.3) | Louise gardes, Braut 1740 (C1740-132.2) | Nachname Gardes = Gardes; Vorname Louise; Geburt möglich 1680–1709; gleicher Ort; anderer Ehepartner |
 | 13.2 | jean pradines, Zeuge/Zeugin 1738 (C1738b-7.10) | jean pradine, Zeuge/Zeugin 1739 (C1739-161.5) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1649–1724; gleicher Beruf; beide Male Zeuge |
 | 13.2 | susanne miquel, Mutter 1738 (C1738-45.3) | Suzanne miquel, Patin 1739 (C1739-127.5) | Nachname Miquel = Miquel; Vorname Suzanne; Geburt möglich 1688–1723 |
 | 13.2 | Suzanne miquel, Patin 1739 (C1739-127.5) | Suzanne Miquel, verstorben 1742 (C1742-148.1) | Nachname Miquel = Miquel; Vorname Suzanne; Geburt möglich 1702–1712 |
 | 13.2 | sieur etienne brives, Pate 1730 (R1730-6.4) | sieur estienne bribes, Vater 1730 (R1730-25.2) | Nachname Brives ~ Bribes (95%); Vorname Etienne; Geburt möglich 1655–1714 |
-| 13.2 | catherine pouselgues, Patin 1737 (C1737-2.5) | catherine pouselgues, Mutter des Bräutigams 1737 (C1737a-32.4) | Nachname Pouselgues ~ Pouzelgues (96%); Vorname Catherine; Geburt möglich 1652–1707; gleicher Ort |
+| 13.2 | Antoine fournié, Bräutigam 1741 (C1741-24.1) | antoine fournié, Pate 1742 (C1742-98.4) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1671–1726; gleicher Beruf |
 | 13.2 | jean dumas, Zeuge/Zeugin 1738 (C1738-29.4) | jean Dumas, Zeuge/Zeugin 1738 (C1738-30.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1648–1724; gleicher Beruf; beide Male Zeuge |
 | 13.2 | jean dumas, Zeuge/Zeugin 1738 (C1738-29.4) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1651–1724; gleicher Beruf; beide Male Zeuge |
 | 13.2 | jean Dumas, Zeuge/Zeugin 1738 (C1738-30.4) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1651–1724; gleicher Beruf; beide Male Zeuge |
+| 13.2 | jacques Andrieu, Zeuge/Zeugin 1737 (C1737a-82.8) | jacques Andrieu, Zeuge/Zeugin 1740 (C1740-108.5) | Nachname Andrieu = Andrieu; Vorname Jacques; Geburt möglich 1650–1723; beide Male Zeuge |
+| 13.2 | catherine pouselgues, Patin 1737 (C1737-2.5) | catherine pouselgues, Mutter des Bräutigams 1737 (C1737a-32.4) | Nachname Pouselgues ~ Pouzelgues (96%); Vorname Catherine; Geburt möglich 1652–1707; gleicher Ort |
+| 13.1 | marguerite sales, Mutter der Braut 1737 (C1737-8.6) | Margueritte Sales, verstorben 1740 (C1740-13.1) | Nachname Sales = Salès; Vorname Marguerite; Geburt möglich 1650–1670; gleicher Ort |
+| 13.1 | pierre molinié hote, Vater 1737 (C1737a-33.2) | pierre molinié, Zeuge/Zeugin 1742 (C1742-68.3) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1662–1721; gleicher Beruf |
+| 13.1 | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1724; gleicher Beruf |
+| 13.1 | pierre pradine, Pate 1740 (C1740-73.4) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1727; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Pate 1738 (C1738-40.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1730; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1730; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1727; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1731; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1727; gleicher Beruf |
 | 13.1 | Antoine cavalié, Pate 1739 (C1739-55.4) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1727; gleicher Beruf |
-| 13.1 | Antoine fournié, Bräutigam 1741 (C1741-24.1) | antoine fournié, Pate 1742 (C1742-98.4) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1671–1726; gleicher Beruf |
-| 13.1 | jacques Andrieu, Zeuge/Zeugin 1737 (C1737a-82.8) | jacques Andrieu, Zeuge/Zeugin 1740 (C1740-108.5) | Nachname Andrieu = Andrieu; Vorname Jacques; Geburt möglich 1650–1723; beide Male Zeuge |
-| 13.1 | marguerite sales, Mutter der Braut 1737 (C1737-8.6) | Margueritte Sales, verstorben 1740 (C1740-13.1) | Nachname Sales = Salès; Vorname Marguerite; Geburt möglich 1650–1670; gleicher Ort |
-| 13.1 | pierre molinié hote, Vater 1737 (C1737a-33.2) | pierre molinié, Zeuge/Zeugin 1742 (C1742-68.3) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1662–1721; gleicher Beruf |
-| 13.1 | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1724; gleicher Beruf |
-| 13.1 | pierre pradine, Pate 1740 (C1740-73.4) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1727; gleicher Beruf |
 | 13.1 | Etienne frayssé, Vater der Braut 1741 (C1741-193.5) | Êtienne frayssé, Pate 1742 (C1742-111.4) | Nachname Frayssé = Frayssé; Vorname Etienne; Geburt möglich 1657–1709; anderer Beruf |
-| 13.1 | josep Lasserre, Zeuge/Zeugin 1738 (C1738-15.8) | joseph Laserre, Zeuge/Zeugin 1739 (C1739-165.8) | Nachname Lasserre ~ Laserre (98%); Vorname Joseph; Geburt möglich 1649–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 13.1 | bernard cassan, Vertreter des Paten 1738 (C1738-67.5) | bernard cassan, Zeuge/Zeugin 1741 (C1741-84.9) | Nachname Cassan = Cassan; Vorname Bernard; Geburt möglich 1653–1726; anderer Beruf |
+| 13.1 | josep Lasserre, Zeuge/Zeugin 1738 (C1738-15.8) | joseph Laserre, Zeuge/Zeugin 1739 (C1739-165.8) | Nachname Lasserre ~ Laserre (98%); Vorname Joseph; Geburt möglich 1649–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 13.1 | françois guibert laboureur, Ehemann 1737 (C1737a-77.2) | françois guibert, Pate 1740 (C1740-145.4) | Nachname Guibert = Guibert; Vorname François; Geburt möglich 1655–1719 |
 | 13.1 | françois saleles, Zeuge/Zeugin 1737 (C1737b-3.4) | françois saleles, Vater 1737 (C1737b-40.2) | Nachname Saleles = Saleles; Vorname François; Geburt möglich 1662–1721 |
 | 13.1 | françois saleles, Zeuge/Zeugin 1737 (C1737b-3.4) | françois saleles, Pate 1738 (C1738-83.4) | Nachname Saleles = Salèles; Vorname François; Geburt möglich 1653–1723 |
@@ -561,13 +561,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.1 | bernard sol, Zeuge/Zeugin 1737 (C1737b-37.3) | bernard sol, Pate 1742 (C1742-133.4) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1657–1723; anderer Beruf |
 | 13.1 | bernard sol, Pate 1739 (C1739-64.4) | bernard sol, Pate 1742 (C1742-133.4) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1657–1732; anderer Beruf |
 | 13.1 | bernard sol, Pate 1741 (C1741-114.4) | bernard sol, Pate 1742 (C1742-133.4) | Nachname Sol = Sol; Vorname Bernard; Geburt möglich 1657–1734; anderer Beruf |
-| 13.0 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723; beide Male Zeuge |
-| 13.0 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1650–1724; beide Male Zeuge |
-| 13.0 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1724; beide Male Zeuge |
-| 13.0 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1724; beide Male Zeuge |
-| 13.0 | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1726; beide Male Zeuge |
-| 13.0 | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1726; beide Male Zeuge |
-| 13.0 | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1727; beide Male Zeuge |
+| 13.1 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723; beide Male Zeuge |
+| 13.1 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1650–1724; beide Male Zeuge |
+| 13.1 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1724; beide Male Zeuge |
+| 13.1 | raigmon grimal, Zeuge/Zeugin 1738 (C1738-102.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1724; beide Male Zeuge |
+| 13.1 | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1726; beide Male Zeuge |
+| 13.1 | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1726; beide Male Zeuge |
+| 13.1 | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1651–1727; beide Male Zeuge |
 | 13.0 | guillaume Lacombe, Zeuge/Zeugin 1738 (C1738-98.4) | guillaume Lacombe, Zeuge/Zeugin 1739 (C1739-14.4) | Nachname Lacombe = Lacombe; Vorname Guillaume; Geburt möglich 1649–1724; beide Male Zeuge |
 | 13.0 | guillaume Lacombe, Zeuge/Zeugin 1738 (C1738-98.4) | guillaume Lacombe, Zeuge/Zeugin 1739 (C1739-32.3) | Nachname Lacombe = Lacombe; Vorname Guillaume; Geburt möglich 1649–1724; beide Male Zeuge |
 | 13.0 | guillaume Lacombe, Zeuge/Zeugin 1738 (C1738-98.4) | guillaume Lacombe, Zeuge/Zeugin 1739 (C1739-91.4) | Nachname Lacombe = Lacombe; Vorname Guillaume; Geburt möglich 1649–1724; beide Male Zeuge |
@@ -577,6 +577,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 13.0 | geraud Lacombe, Pate 1740 (C1740-47.4) | geraud Lacombe, Pate 1740 (C1740-49.4) | Nachname Lacombe = Lacombe; Vorname Géraud; Geburt möglich 1655–1733; anderer Beruf |
 | 13.0 | pierre massip, Zeuge/Zeugin 1737 (C1737b-10.7) | pierre massip, Zeuge/Zeugin 1737 (C1737b-51.10) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1647–1723; gleicher Beruf; beide Male Zeuge |
 | 13.0 | pierre massip, Zeuge/Zeugin 1737 (C1737b-51.10) | pierre massip, Vater 1738 (C1738-101.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1663–1722; gleicher Beruf; gleicher Ort |
+| 12.9 | d'Antoine grimal, Zeuge/Zeugin 1738 (C1738-60.5) | d'Antoine grimal, Ehemann 1741 (C1741-172.2) | Nachname Grimal = Grimal; Vorname Antoine; Geburt möglich 1648–1723; gleicher Beruf |
 | 12.9 | Elizabeth courtés, Patin 1737 (C1737b-59.5) | d'Elizabeth court, Mutter des Bräutigams 1742 (C1742-76.3) | Nachname Courtés ~ Court (96%); Vorname Elisabeth; Geburt möglich 1652–1712 |
 | 12.9 | guillaume delpon, Pate 1730 (LC1730-7.4) | guillaume delpon, Zeuge/Zeugin 1730 (LC1730-17.6) | Nachname Delpon = Delpon; Vorname Guillaume; Geburt möglich 1645–1716 |
 | 12.9 | guillaume [coffinial], Vater 1730 (R1730-8.2) | guilhaume coffinal, Pate 1731 (R1731-2.4) | Nachname Couffinhal = Couffinhal; Vorname Guillaume; Geburt möglich 1655–1714 |
@@ -586,7 +587,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.9 | guillaume Couronne, Pate 1737 (C1737b-27.4) | guillaume couronne, Vertreter des Paten 1742 (C1742-124.5) | Nachname Couronne = Couronne; Vorname Guillaume; Geburt möglich 1657–1730 |
 | 12.9 | guillaume miniau, Zeuge/Zeugin 1739 (C1739-44.4) | guillaume maniau, Pate 1742 (C1742-27.4) | Nachname Maniau = Maniau; Vorname Guillaume; Geburt möglich 1657–1725 |
 | 12.9 | guillaume fites, Vater 1739 (C1739-104.2) | guillaume fites, Zeuge/Zeugin 1741 (C1741-190.3) | Nachname Fites = Fites; Vorname Guillaume; Geburt möglich 1664–1723 |
-| 12.9 | d'Antoine grimal, Zeuge/Zeugin 1738 (C1738-60.5) | d'Antoine grimal, Ehemann 1741 (C1741-172.2) | Nachname Grimal = Grimal; Vorname Antoine; Geburt möglich 1648–1723; gleicher Beruf |
 | 12.9 | Catherine de cayla, Kind 1729 (R1729-2.1) | catherine cayla, Patin 1738 (C1738-107.5) | Nachname Cayla = Cayla; Vorname Catherine; Geburt 1729 |
 | 12.9 | Catherine bec, Braut 1732 (MS1731-21.2) | catherine bec, Patin 1740 (C1740-119.5) | Nachname Bec = Bec; Vorname Catherine; Geburt möglich 1672–1719 |
 | 12.9 | Catherine Cassan, Patin 1735 (MS1735-15.5) | catherine cassan, Patin 1737 (C1737b-53.5) | Nachname Cassan = Cassan; Vorname Catherine; Geburt möglich 1652–1728 |
@@ -611,12 +611,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.9 | catherine estarios, Braut 1741 (C1741-28.4) | catherine estarios, Patin 1742 (C1742-104.5) | Nachname Estarios = Estarios; Vorname Catherine; Geburt möglich 1681–1728 |
 | 12.9 | françoise berbié, Vertreterin der Patin 1737 (C1737-7.7) | françoise berbié, Patin 1737 (C1737a-6.5) | Nachname Berbié = Berbié; Vorname Françoise; Geburt möglich 1652–1725 |
 | 12.9 | jacques thuet, Vater 1739 (C1739-176.2) | Jacques Thuet, de la Placette, erwähnt 1795 (S1908-13.3) | Nachname Thuet = Thuet; Vorname Jacques; Geburt möglich 1705–1723; wäre 1795 mindestens 72 Jahre alt; gleicher Ort |
+| 12.9 | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | guillaume fournié, verstorben 1741 (C1741-58.1) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1667–1683; gleicher Ort |
+| 12.9 | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | guillaume fournié, Zeuge/Zeugin 1742 (C1742-114.8) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1652–1727; beide Male Zeuge |
 | 12.9 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Vater 1738 (C1738-78.2) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1663–1722; gleicher Beruf |
 | 12.9 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Pate 1739 (C1739-162.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1654–1730; gleicher Beruf |
 | 12.9 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, verstorben 1739 (C1739-166.1) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1655–1673; gleicher Beruf |
 | 12.9 | pierre cros, Vater 1738 (C1738-78.2) | pierre cros, Pate 1739 (C1739-162.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1663–1722; gleicher Beruf |
-| 12.9 | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | guillaume fournié, verstorben 1741 (C1741-58.1) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1667–1683; gleicher Ort |
-| 12.9 | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | guillaume fournié, Zeuge/Zeugin 1742 (C1742-114.8) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1652–1727; beide Male Zeuge |
 | 12.9 | Etiene massip, Zeuge/Zeugin 1738 (C1738-120.10) | Etienne Massip Charpentier, Pate 1755 (MS1755-5.4) | Nachname Massip = Massip; Vorname Etienne; Geburt möglich 1670–1724 |
 | 12.9 | Etienne Massip, Zeuge/Zeugin 1740 (C1740-31.7) | Etienne Massip Charpentier, Pate 1755 (MS1755-5.4) | Nachname Massip = Massip; Vorname Etienne; Geburt möglich 1670–1726 |
 | 12.9 | jean roques, Vater der Braut 1738 (C1738b-24.5) | Jean roques, Pate 1739 (C1739-49.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1706; gleicher Beruf; gleicher Ort |
@@ -650,8 +650,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.9 | Antoine grieumard, Pate 1738 (C1738-16.4) | Antoine grieumard, Pate 1739 (C1739-97.4) | Nachname Grieumard = Grieumard; Vorname Antoine; Geburt möglich 1654–1731; gleicher Beruf |
 | 12.9 | Elizabeth gardes, Patin 1738 (C1738b-48.5) | Elizabet garde, Patin 1741 (C1741-7.4) | Nachname Gardes ~ Garde (96%); Vorname Elisabeth; Geburt möglich 1656–1731 |
 | 12.9 | d'Elizabeth gardes, Mutter des Bräutigams 1739 (C1739-79.3) | Elizabet garde, Patin 1741 (C1741-7.4) | Nachname Gardes ~ Garde (96%); Vorname Elisabeth; Geburt möglich 1656–1709 |
-| 12.8 | Loüis françois saleles, Pate 1738 (C1738-157.4) | françois salelles, Vater 1741 (C1741-6.2) | Nachname Salèles = Salèles; Vorname Louis-François ~ François; Geburt möglich 1666–1725; anderer Beruf |
 | 12.8 | hugues teulieres cordonier, Pate 1737 (C1737a-22.4) | hugues teulieres, Vater der Braut 1737 (C1737b-51.5) | Nachname Teulières = Teulières; Vorname Hugues; Geburt möglich 1652–1705; anderer Beruf |
+| 12.8 | Loüis françois saleles, Pate 1738 (C1738-157.4) | françois salelles, Vater 1741 (C1741-6.2) | Nachname Salèles = Salèles; Vorname Louis-François ~ François; Geburt möglich 1666–1725; anderer Beruf |
 | 12.8 | françois bourrel, Pate 1742 (C1742-25.4) | françois borrel travailleur, Vater 1789 (MS1787-37.4) | Nachname Bourrel ~ Borrel (86%); Vorname François; Geburt möglich 1714–1735; gleicher Beruf |
 | 12.8 | Jacques miquel, verstorben 1738 (C1738-126.1) | jacques miquel, Vater der Braut 1738 (C1738b-19.5) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1648–1668; gleicher Ort |
 | 12.8 | jacques miquel, Zeuge/Zeugin 1738 (C1738b-19.7) | jacques miquel, Zeuge/Zeugin 1739 (C1739-141.7) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1649–1724; beide Male Zeuge |
@@ -683,15 +683,15 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.8 | françois veyrés, Vater 1738 (C1738-18.2) | françois veyres, Zeuge/Zeugin 1741 (C1741-149.4) | Nachname Veyrès = Veyrès; Vorname François; Geburt möglich 1663–1722 |
 | 12.8 | raymonde martin, Braut 1738 (C1738-27.4) | raymonde martin, Mutter 1741 (C1741-108.3) | Nachname Martin = Martin; Vorname Raymonde; Geburt möglich 1691–1725; gleicher Ort; anderer Ehepartner |
 | 12.8 | magdelaine dalcosse, Patin 1740 (C1740-15.5) | Magdeleine d'alcoffe, verstorben 1741 (C1741-10.1) | Nachname Dalcosse ~ Dalcoffe (89%); Vorname Madeleine; Geburt möglich 1657–1675; Lesung unsicher (C1740-15.5) |
+| 12.7 | françois grieumard, Zeuge/Zeugin 1739 (C1739-107.3) | francois grieumard, Zeuge/Zeugin 1740 (C1740-14.5) | Nachname Grieumard = Grieumard; Vorname François; Geburt möglich 1650–1725; beide Male Zeuge |
 | 12.7 | pierre souillé hôte, Zeuge/Zeugin 1737 (C1737a-81.10) | pierre souillé, verstorben 1742 (C1742-143.1) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1674–1690; gleicher Beruf |
 | 12.7 | pierre souillé hote, Zeuge/Zeugin 1737 (C1737a-82.9) | pierre souillé, verstorben 1742 (C1742-143.1) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1674–1690; gleicher Beruf |
-| 12.7 | françois grieumard, Zeuge/Zeugin 1739 (C1739-107.3) | francois grieumard, Zeuge/Zeugin 1740 (C1740-14.5) | Nachname Grieumard = Grieumard; Vorname François; Geburt möglich 1650–1725; beide Male Zeuge |
 | 12.7 | Elizabeth souillé, Patin 1737 (C1737b-32.5) | elizabeth souillé, Braut 1738 (C1738-139.4) | Nachname Souillé = Souillé; Vorname Elisabeth; Geburt möglich 1678–1725; anderer Ort |
 | 12.7 | hugues pouzergues, Zeuge/Zeugin 1730 (R1730-7.4) | huges pouselgues, Pate 1734 (MS1732-21.4) | Nachname Pouzergues ~ Pouzelgues (90%); Vorname Hugues; Geburt möglich 1649–1716 |
 | 12.7 | Jeannete lafon, Patin 1731 (R1731-18.5) | perrette Lafon, Mutter des Bräutigams 1742 (C1742-8.3) | Nachname Lafon = Lafon; Vorname Jeannette ~ Perrette; Geburt möglich 1646–1712 |
+| 12.7 | guillaumette bonhommé, verstorben 1740 (C1740-78.1) | guillaumette bonhommé, Mutter der Braut 1742 (C1742-100.6) | Nachname Bonhommé = Bonhomme; Vorname Guillaumette; Geburt möglich 1661–1679; gleicher Ort; anderer Ehepartner |
 | 12.7 | André sicard, Zeuge/Zeugin 1737 (C1737b-10.10) | André richard, Bräutigam 1739 (C1739-102.1) | Nachname Sicard ~ Richard (86%); Vorname André; Geburt möglich 1669–1723 |
 | 12.7 | d'André sicard, Vater 1740 (C1740-44.2) | d'André richard, Zeuge/Zeugin 1741 (C1741-179.5) | Nachname Sicard ~ Richard (86%); Vorname André; Geburt möglich 1665–1724 |
-| 12.7 | guillaumette bonhommé, verstorben 1740 (C1740-78.1) | guillaumette bonhommé, Mutter der Braut 1742 (C1742-100.6) | Nachname Bonhommé = Bonhomme; Vorname Guillaumette; Geburt möglich 1661–1679; gleicher Ort; anderer Ehepartner |
 | 12.7 | antoine Carbonnél pere à l'épous, Vater des Bräutigams 1732 (MS1731-21.3) | antoine carbounel, verstorben 1737 (MS1737-11.1) | Nachname Carbonnel = Carbonnel; Vorname Antoine; Geburt möglich 1647–1700; gleicher Ort |
 | 12.7 | antoine griumard dit Magréscaux, verstorben 1735 (MS1735-8.1) | susd griumard, Ehemann 1735 (MS1735-9.2) | Nachname Griumard = Griumard; Vorname Antoine; Geburt möglich 1645–1665; gleicher Ort |
 | 12.7 | Antoine Lugan Laboureur, Bräutigam 1737 (C1737-11.1) | Antoine Lugan, Pate 1742 (C1742-158.4) | Nachname Lugan = Lugan; Vorname Antoine; Geburt möglich 1667–1722; gleicher Ort |
@@ -720,6 +720,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.6 | toinete Portal, Patin 1730 (R1730-50.5) | toinette portal de reillé, Patin 1739 (C1739-184.5) | Nachname Portal = Portal; Vorname Antoinette; Geburt möglich 1654–1723 |
 | 12.6 | toinette bernadou, Mutter 1738 (C1738b-21.3) | toinette bernadou, Vertreterin der Patin 1742 (C1742-135.6) | Nachname Bernadou = Bernadou; Vorname Antoinette; Geburt möglich 1688–1723 |
 | 12.6 | toinete portal, Mutter des Bräutigams 1737 (C1737a-38.4) | toinette portal de reillé, Patin 1739 (C1739-184.5) | Nachname Portal = Portal; Vorname Antoinette; Geburt möglich 1654–1707 |
+| 12.6 | antoinette fargues sa soeur, Patin 1737 (MS1737-1.5) | antoinette Lafargu[e], Braut 1751 (EV1750-10.2) | Nachname Lafargue = Lafargue; Vorname Antoinette; Geburt möglich 1691–1730 |
 | 12.6 | toinette Lapile, Patin 1739 (C1739-19.5) | toinette Lapile, Mutter der Braut 1740 (C1740-130.6) | Nachname Lapeile = Lapeile; Vorname Antoinette; Geburt möglich 1654–1710 |
 | 12.6 | toinette bernadou, Mutter 1739 (C1739-69.3) | toinette bernadou, Vertreterin der Patin 1742 (C1742-135.6) | Nachname Bernadou = Bernadou; Vorname Antoinette; Geburt möglich 1689–1724 |
 | 12.6 | toinette marnieres, Patin 1741 (C1741-11.5) | toinette marnieres, Mutter des Bräutigams 1741 (C1741-84.3) | Nachname Marnières = Marnières; Vorname Antoinette; Geburt möglich 1656–1711 |
@@ -781,12 +782,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.4 | jean prevot, Vater 1738 (C1738-41.2) | jean prevot, verstorben 1742 (C1742-144.1) | Nachname Prevot = Prévôt; Vorname Jean; Geburt möglich 1677–1691; gleicher Beruf; gleicher Ort |
 | 12.4 | d'étiene Lonjoun, Ehemann 1737 (C1737b-38.3) | êtienne Lonjou, Vater des Bräutigams 1742 (C1742-95.2) | Nachname Lonjoun ~ Lonjou (86%); Vorname Etienne; Geburt möglich 1612–1710; gleicher Ort |
 | 12.4 | d'Anne [?] Estarios, Mutter 1742 (C1742-6.3) | anne Estarios d'hermene, Patin 1742 (C1742-131.5) | Nachname Estarios = Estarios; Vorname Anne; Geburt möglich 1692–1727; Lesung unsicher (C1742-6.3) |
+| 12.4 | Jean Lacombe, Zeuge/Zeugin 1739 (C1739-14.5) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1652–1725; gleicher Beruf; beide Male Zeuge |
 | 12.4 | Marthe Linon, Kind 1740 (C1740-38.1) | demoiselle marie linon, Mutter 1787 (MS1787-6.3) | Nachname Linon = Linon; Vorname Marthe ~ Marie; Geburt 1740; anderer Ort |
 | 12.4 | Marthe sicard, Kind 1742 (C1742-139.1) | marie sicard, verstorben 1788 (MS1787-17.1) | Nachname Sicard = Sicard; Vorname Marthe ~ Marie; Geburt 1742; anderer Ort |
-| 12.4 | Jean Lacombe, Zeuge/Zeugin 1739 (C1739-14.5) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1652–1725; gleicher Beruf; beide Male Zeuge |
 | 12.4 | marguerite perri, Patin 1737 (C1737b-2.5) | Margueritte perry, verstorben 1740 (C1740-171.1) | Nachname Perri ~ Perry (96%); Vorname Marguerite; Geburt möglich 1664–1682; gleicher Ort |
-| 12.4 | joseph molas, Pate 1738 (C1738-140.4) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1726 |
-| 12.4 | joseph molas, Zeuge/Zeugin 1738 (C1738b-5.3) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1724 |
+| 12.3 | joseph molas, Pate 1738 (C1738-140.4) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1726 |
+| 12.3 | joseph molas, Zeuge/Zeugin 1738 (C1738b-5.3) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1724 |
 | 12.3 | Marthe cros, Mutter 1737 (C1737b-53.3) | fuë Marthe cros, Mutter der Braut 1739 (C1739-165.6) | Nachname Cros = Cros; Vorname Marthe; Geburt möglich 1687–1709; gleicher Ort; anderer Ehepartner |
 | 12.3 | Arnaud aboulenq, Pate 1737 (C1737b-13.4) | Arnaud Aboulene, Zeuge/Zeugin 1742 (C1742-95.8) | Nachname Aboulenq ~ Aboulène (88%); Vorname Arnaud; Geburt möglich 1652–1728 |
 | 12.3 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1649–1723; beide Male Zeuge |
@@ -905,35 +906,33 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.3 | jean jzaac cournut, Pate 1741 (C1741-36.4) | jean jsaac cournut, Vater 1742 (C1742-77.2) | Nachname Cournut = Cournut; Vorname Jean-Isaac; Geburt möglich 1667–1726; gleicher Beruf |
 | 12.3 | jean donnedieu, Pate 1741 (C1741-40.4) | jean donnedieu, Pate 1741 (C1741-108.4) | Nachname Donnedieu = Donnedieu; Vorname Jean; Geburt möglich 1656–1734; gleicher Beruf |
 | 12.3 | jean Laserre, Pate 1741 (C1741-177.4) | jean Laserre, Zeuge/Zeugin 1742 (C1742-19.4) | Nachname Laserre = Laserre; Vorname Jean; Geburt möglich 1656–1728; gleicher Beruf |
-| 12.3 | fransoise de caualie, Patin 1730 (LC1730-17.5) | françoise cavalié, Patin 1737 (C1737b-35.6) | Nachname Cavalié = Cavalié; Vorname Françoise; Geburt möglich 1652–1723 |
 | 12.3 | magdelaine dalcoffe, Patin 1738 (C1738-45.5) | magdelaine dalcosse, Patin 1740 (C1740-15.5) | Nachname Dalcoffe ~ Dalcosse (89%); Vorname Madeleine; Geburt möglich 1655–1731; Lesung unsicher (C1738-45.5); Lesung unsicher (C1740-15.5) |
-| 12.3 | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | pierre Longuayrou, Vater 1742 (C1742-138.2) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1667–1726; gleicher Beruf |
 | 12.3 | jean sol, Vater 1737 (C1737b-32.2) | jean sol, Pate 1738 (C1738-108.4) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
+| 12.3 | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | pierre Longuayrou, Vater 1742 (C1742-138.2) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1667–1726; gleicher Beruf |
 | 12.2 | françois saleles, Zeuge/Zeugin 1737 (C1737b-3.4) | Loüis françois saleles, Pate 1738 (C1738-157.4) | Nachname Saleles = Salèles; Vorname François ~ Louis-François; Geburt möglich 1653–1723 |
-| 12.2 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort |
+| 12.2 | françois grieumard, Ehemann 1739 (C1739-107.2) | françois grieumard, Bräutigam 1742 (C1742-81.1) | Nachname Grieumard = Grieumard; Vorname François; Geburt möglich 1672–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 12.2 | fransoise de caualie, Patin 1730 (LC1730-17.5) | françoise cavalié, Patin 1737 (C1737b-35.6) | Nachname Cavalié = Cavalié; Vorname Françoise; Geburt möglich 1652–1723 |
 | 12.2 | jean fournié, Zeuge/Zeugin 1739 (C1739-7.4) | jean fournié, Zeuge/Zeugin 1741 (C1741-10.3) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1651–1725; gleicher Beruf; beide Male Zeuge |
 | 12.2 | jean fournié, Pate 1737 (C1737b-32.4) | jean fournié, Vater des Bräutigams 1741 (C1741-23.2) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1652–1709; gleicher Beruf; gleicher Ort |
-| 12.2 | françois grieumard, Ehemann 1739 (C1739-107.2) | françois grieumard, Bräutigam 1742 (C1742-81.1) | Nachname Grieumard = Grieumard; Vorname François; Geburt möglich 1672–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 12.2 | guillaumete souillé, Mutter 1737 (C1737-25.3) | guillaumette souillé, verstorben 1739 (C1739-107.1) | Nachname Souillé = Souillé; Vorname Guillaumette; Geburt möglich 1690–1702; gleicher Ort; anderer Ehepartner |
+| 12.2 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort |
 | 12.2 | thomas [molinié], Vater 1734 (MS1732-25.2) | Thomas Molinié, Vater 1737 (C1737b-33.2) | Nachname Molinié = Molinié; Vorname Thomas; Geburt möglich 1662–1718; anderer Ehepartner |
-| 12.2 | Elizabeth bovar, Patin 1738 (C1738b-18.5) | Elizabeth bovar, Patin 1742 (C1742-83.5) | Nachname Bovar = Bovar; Vorname Elisabeth; Geburt möglich 1657–1731; einer unterschreibt, der andere kann es nicht |
 | 12.2 | jean pradines, Vater 1738 (C1738-25.2) | jean pradines, Zeuge/Zeugin 1738 (C1738b-7.10) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1663–1722; gleicher Beruf |
 | 12.2 | jean pradines, Vater 1738 (C1738-25.2) | jean pradine, Zeuge/Zeugin 1739 (C1739-161.5) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1663–1722; gleicher Beruf |
+| 12.2 | Elizabeth bovar, Patin 1738 (C1738b-18.5) | Elizabeth bovar, Patin 1742 (C1742-83.5) | Nachname Bovar = Bovar; Vorname Elisabeth; Geburt möglich 1657–1731; einer unterschreibt, der andere kann es nicht |
 | 12.2 | André sicard, Zeuge/Zeugin 1737 (C1737b-10.10) | d'André richard, Zeuge/Zeugin 1741 (C1741-179.5) | Nachname Sicard ~ Richard (86%); Vorname André; Geburt möglich 1651–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 12.2 | Antoine Ailet, Kind 1737 (C1737a-3.1) | antoine ailhet Charpentier, Zeuge/Zeugin 1755 (MS1755-7.7) | Nachname Ailet = Ailet; Vorname Antoine; Geburt 1737; gleicher Ort; Lesung unsicher (C1737a-3.1) |
 | 12.2 | Antoine courtés brassier, Vater 1737 (C1737a-15.2) | d'Antoine courtés, Ehemann 1737 (C1737b-24.2) | Nachname Courtés = Courtés; Vorname Antoine; Geburt möglich 1662–1719; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 12.2 | Antoine bonet, Bräutigam 1737 (C1737b-38.1) | Antoine bonet, Vater der Braut 1738 (C1738-20.5) | Nachname Bonet = Bonet; Vorname Antoine; Geburt möglich 1667–1706; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 12.2 | Antoine Audouy, Vater 1738 (C1738-146.2) | d'Antoine Audouy, Vater 1741 (C1741-133.2) | Nachname Audouy = Audouy; Vorname Antoine; Geburt möglich 1666–1722; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 12.2 | d'antoine vitrac, Zeuge/Zeugin 1738 (C1738-81.5) | Antoine vitrat, Zeuge/Zeugin 1738 (C1738-104.5) | Nachname Vitrac = Vitrac; Vorname Antoine; Geburt möglich 1648–1724; beide Male Zeuge; Lesung unsicher (C1738-81.5) |
+| 12.2 | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-199.4) | Nachname Deilles ~ Deilhes (96%); Vorname Guillaume; Geburt möglich 1653–1726 |
 | 12.2 | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | pierre fournié, Vater 1742 (C1742-90.2) | Nachname Fournié = Fournié; Vorname Pierre; Geburt möglich 1667–1723; gleicher Beruf |
 | 12.2 | jeanne Rousset / jeanne de rousset, Patin 1737 (C1737-4.5) | jeanne rousset, Braut 1738 (C1738b-23.4) | Nachname Rousset = Rousset; Vorname Jeanne; Geburt möglich 1678–1725; gleicher Ort |
 | 12.2 | jeanne cantarel, Patin 1738 (C1738-28.6) | jeanne cantarel, Mutter 1741 (C1741-59.3) | Nachname Cantarel = Cantarel; Vorname Jeanne; Geburt möglich 1691–1726; gleicher Ort |
 | 12.2 | jeanne cantarel, Patin 1738 (C1738-28.6) | Jeanne cantarel, verstorben 1741 (C1741-181.1) | Nachname Cantarel = Cantarel; Vorname Jeanne; Geburt möglich 1657–1675; gleicher Ort |
 | 12.2 | jeanne sabatié, Patin 1738 (C1738-72.5) | jeanne sabatié, Mutter der Braut 1741 (C1741-28.6) | Nachname Sabatié = Sabatié; Vorname Jeanne; Geburt möglich 1653–1711; gleicher Ort |
 | 12.2 | jeanne bourrel, verstorben 1741 (C1741-190.1) | jeanne bourrel, Mutter der Braut 1742 (C1742-78.6) | Nachname Bourrel = Bourrel; Vorname Jeanne; Geburt möglich 1651–1671; gleicher Ort |
-| 12.2 | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-199.4) | Nachname Deilles ~ Deilhes (96%); Vorname Guillaume; Geburt möglich 1653–1726 |
-| 12.2 | Catherine Pouselgues, Kind 1730 (R1730-44.1) | catherine pouselgues, Patin 1738 (C1738-34.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt 1730 |
-| 12.2 | catherine pouselgues, Mutter des Bräutigams 1737 (C1737a-32.4) | catherine pouselgues, Patin 1738 (C1738-34.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt möglich 1653–1707 |
 | 12.2 | guilhaume Soulié, Vertreter des Paten 1735 (MS1735-1.5) | guillaume soullié, Pate 1736 (MS1735-26.4) | Nachname Soulié = Soulié; Vorname Guillaume; Geburt möglich 1651–1723 |
 | 12.2 | jean dumas, Zeuge/Zeugin 1738 (C1738-29.4) | jean dumas, Vater 1738 (C1738b-3.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1722; gleicher Beruf |
 | 12.2 | jean dumas, Zeuge/Zeugin 1738 (C1738-29.4) | jean dumas, Pate 1739 (C1739-2.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1654–1724; gleicher Beruf |
@@ -942,9 +941,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.2 | jean dumas, Vater 1738 (C1738b-3.2) | jean dumas, Pate 1739 (C1739-2.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1722; gleicher Beruf |
 | 12.2 | jean dumas, Vater 1738 (C1738b-3.2) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1722; gleicher Beruf |
 | 12.2 | jean dumas, Pate 1739 (C1739-2.4) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1654–1727; gleicher Beruf |
+| 12.2 | Catherine Pouselgues, Kind 1730 (R1730-44.1) | catherine pouselgues, Patin 1738 (C1738-34.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt 1730 |
+| 12.2 | catherine pouselgues, Mutter des Bräutigams 1737 (C1737a-32.4) | catherine pouselgues, Patin 1738 (C1738-34.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt möglich 1653–1707 |
 | 12.1 | Marie duran, Patin 1738 (MS1737-21.5) | marie durand, Mutter der Braut 1738 (C1738b-23.6) | Nachname Durand = Durand; Vorname Marie; Geburt möglich 1653–1708; gleicher Ort |
 | 12.1 | marie perbosc, Mutter 1787 (MS1787-2.3) | marie perbosc, Patin 1787 (MS1787-4.5) | Nachname Perbosc = Perbosc; Vorname Marie; Geburt möglich 1737–1772; gleicher Ort |
-| 12.1 | catherine de soulié, Patin 1730 (R1730-54.5) | catherine soulié, Mutter 1731 (R1731-34.3) | Nachname Soulié = Soulié; Vorname Catherine; Geburt möglich 1681–1716 |
 | 12.1 | Margueritte béc, Patin 1736 (MS1735-20.5) | Marguerite Bec, Patin 1736 (MS1735-23.5) | Nachname Bec = Bec; Vorname Marguerite; Geburt möglich 1651–1729 |
 | 12.1 | Margueritte béc, Patin 1736 (MS1735-20.5) | margueritte bec, Mutter 1738 (C1738b-38.3) | Nachname Bec = Bec; Vorname Marguerite; Geburt möglich 1688–1723 |
 | 12.1 | Marguerite Bec, Patin 1736 (MS1735-23.5) | margueritte bec, Mutter 1738 (C1738b-38.3) | Nachname Bec = Bec; Vorname Marguerite; Geburt möglich 1688–1723 |
@@ -977,33 +977,34 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.1 | Margueritte bassac, Patin 1742 (C1742-3.5) | Margueritte bassac, Braut 1742 (C1742-123.4) | Nachname Bassac = Bassac; Vorname Marguerite; Geburt möglich 1682–1729 |
 | 12.1 | margueritte fort, Mutter der Braut 1742 (C1742-10.6) | margueritte fort, Patin 1742 (C1742-153.5) | Nachname Fort = Fort; Vorname Marguerite; Geburt möglich 1657–1712 |
 | 12.1 | Margueritte bassac, Patin 1742 (C1742-105.6) | Margueritte bassac, Braut 1742 (C1742-123.4) | Nachname Bassac = Bassac; Vorname Marguerite; Geburt möglich 1682–1729 |
+| 12.1 | catherine de soulié, Patin 1730 (R1730-54.5) | catherine soulié, Mutter 1731 (R1731-34.3) | Nachname Soulié = Soulié; Vorname Catherine; Geburt möglich 1681–1716 |
 | 12.1 | Martiale Linon, Kind 1741 (C1741-37.1) | demoiselle marie linon, Mutter 1787 (MS1787-6.3) | Nachname Linon = Linon; Vorname Martiale ~ Marie; Geburt 1741; anderer Ort |
 | 12.1 | bernard souillé, Pate 1738 (C1738b-26.4) | bernard souillé, Vater 1741 (C1741-76.2) | Nachname Souillé = Souillé; Vorname Bernard; Geburt möglich 1666–1725; anderer Beruf; anderer Ort |
 | 12.1 | Anne d'archetes, Mutter der Braut 1741 (C1741-24.6) | Anne jeanne d'Archetes de gerlié, Patin 1741 (C1741-106.6) | Nachname Archetes = Archetes; Vorname Anne ~ Anne-Jeanne; Geburt möglich 1656–1711 |
-| 12.1 | marguerite cavalié, Vertreterin der Patin 1737 (C1737b-18.7) | Margueritte cavalié, Mutter 1740 (C1740-111.3) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1690–1725; gleicher Ort |
 | 12.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | marie Teulieres, Patin 1739 (C1739-144.5) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1689–1724 |
 | 12.1 | antoine fargues, Kind 1737 (MS1737-1.1) | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | Nachname Lafargue = Lafargue; Vorname Antoine ~ Jean Antoine; Geburt 1737; gleicher Ort |
 | 12.1 | Anne cros, Mutter 1737 (C1737a-78.3) | anne Cros, Patin 1737 (C1737b-60.6) | Nachname Cros = Cros; Vorname Anne; Geburt möglich 1687–1722; anderer Ort |
+| 12.1 | marguerite cavalié, Vertreterin der Patin 1737 (C1737b-18.7) | Margueritte cavalié, Mutter 1740 (C1740-111.3) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1690–1725; gleicher Ort |
 | 12.1 | françois — delpech, Zeuge/Zeugin 1741 (C1741-63.8) | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Nachname Delpech = Delpech; Vorname François; Geburt möglich 1652–1727; beide Male Zeuge |
+| 12.1 | hugues soulié oncle à l'Epoux, Zeuge/Zeugin 1733 (MS1732-7.3) | hugues roulre, Vater 1771 (B1771-9.2) | Nachname Soulié ~ Roulié (92%); Vorname Hugues; Geburt möglich 1696–1719; Lesung unsicher (B1771-9.2) |
 | 12.1 | d'Antoine Aillet, Zeuge/Zeugin 1741 (C1741-160.4) | antoine ailhet Charpentier, Zeuge/Zeugin 1755 (MS1755-7.7) | Nachname Aillet ~ Ailet (97%); Vorname Antoine; Geburt möglich 1665–1727; beide Male Zeuge |
 | 12.1 | d'Antoinne Aillet, Zeuge/Zeugin 1741 (C1741-161.5) | antoine ailhet Charpentier, Zeuge/Zeugin 1755 (MS1755-7.7) | Nachname Aillet ~ Ailet (97%); Vorname Antoine; Geburt möglich 1665–1727; beide Male Zeuge |
-| 12.0 | hugues soulié oncle à l'Epoux, Zeuge/Zeugin 1733 (MS1732-7.3) | hugues roulre, Vater 1771 (B1771-9.2) | Nachname Soulié ~ Roulié (92%); Vorname Hugues; Geburt möglich 1696–1719; Lesung unsicher (B1771-9.2) |
-| 12.0 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723 |
-| 12.0 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1646–1705 |
-| 12.0 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723 |
-| 12.0 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1724 |
-| 12.0 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1724 |
-| 12.0 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1705 |
-| 12.0 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1723 |
-| 12.0 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1723 |
-| 12.0 | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1705 |
-| 12.0 | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1705 |
-| 12.0 | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1723 |
-| 12.0 | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1723 |
-| 12.0 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
-| 12.0 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
-| 12.0 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
-| 12.0 | Raymond Andrieu, Pate 1741 (C1741-98.4) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1734 |
+| 12.1 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723 |
+| 12.1 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1646–1705 |
+| 12.1 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1723 |
+| 12.1 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1724 |
+| 12.1 | Raymond andrieu, Pate 1731 (R1731-27.4) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1724 |
+| 12.1 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1647–1705 |
+| 12.1 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1723 |
+| 12.1 | Raymond andrieu, Zeuge/Zeugin 1737 (C1737a-77.3) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1723 |
+| 12.1 | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1705 |
+| 12.1 | Raymond andrieu laboureur, Vater des Bräutigams 1737 (C1737a-82.3) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1705 |
+| 12.1 | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Raymond Andrieu, Pate 1741 (C1741-98.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1656–1723 |
+| 12.1 | Raymon Andrieu, Zeuge/Zeugin 1737 (C1737a-82.7) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1723 |
+| 12.1 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1740 (C1740-116.2) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
+| 12.1 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-42.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
+| 12.1 | Raymond Grimal, Vater 1738 (C1738-102.2) | raymond grimal, Zeuge/Zeugin 1741 (C1741-172.4) | Nachname Grimal = Grimal; Vorname Raymond; Geburt möglich 1663–1722 |
+| 12.1 | Raymond Andrieu, Pate 1741 (C1741-98.4) | Raymond Andrieu, Pate 1742 (C1742-132.4) | Nachname Andrieu = Andrieu; Vorname Raymond; Geburt möglich 1657–1734 |
 | 12.0 | jean massip, Zeuge/Zeugin 1737 (C1737b-10.8) | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1649–1723; gleicher Beruf; beide Male Zeuge |
 | 12.0 | françoise Rousset, Mutter 1739 (C1739-118.3) | dame Françoise du Rouget, du Colombier, Ehefrau 1717 (S1908-32.2) | Nachname Rousset ~ de Rouzet (96%); Vorname Françoise; Geburt möglich 1689–1702; anderer Ort |
 | 12.0 | guilhaume [lacombe], Vater 1734 (MS1732-22.2) | guillaume Lacombe, Zeuge/Zeugin 1739 (C1739-32.3) | Nachname Lacombe = Lacombe; Vorname Guillaume; Geburt möglich 1659–1718 |
@@ -1049,9 +1050,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.0 | jean cros cordonier, Zeuge/Zeugin 1737 (C1737a-78.4) | jean Cros, Vater 1737 (C1737b-60.2) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 12.0 | jean cros cordonier, Zeuge/Zeugin 1737 (C1737a-78.4) | jean cros, Vater der Braut 1742 (C1742-82.5) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1647–1710; gleicher Beruf |
 | 12.0 | jean cros, Pate 1741 (C1741-112.4) | jean cros, Vater der Braut 1742 (C1742-82.5) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1656–1710; gleicher Beruf |
-| 12.0 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | d'Antoine vidal, Vater 1741 (C1741-32.2) | Nachname Vidal = Vidal; Vorname Jean Antoine ~ Antoine; Geburt möglich 1666–1723; gleicher Beruf |
-| 12.0 | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Jean Benech, Bräutigam 1755 (EV1750-8.1) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1685–1725; gleicher Beruf |
-| 12.0 | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Jean Benech, Bräutigam 1755 (EV1750-8.1) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1685–1730; gleicher Beruf |
 | 12.0 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, verstorben 1737 (C1737b-8.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1692–1702; gleicher Beruf; gleicher Ort |
 | 12.0 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1668; gleicher Beruf; gleicher Ort |
 | 12.0 | jean grieumard, Zeuge/Zeugin 1739 (C1739-102.11) | jean grieumard, Zeuge/Zeugin 1740 (C1740-131.9) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1650–1725; gleicher Beruf; beide Male Zeuge |
@@ -1061,14 +1059,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 12.0 | Jean grieumard, Vater 1739 (C1739-77.2) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1648–1668; gleicher Beruf; gleicher Ort |
 | 12.0 | jean grieumard, Zeuge/Zeugin 1739 (C1739-102.11) | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1649–1725; gleicher Beruf; beide Male Zeuge |
 | 12.0 | Jean grieumard, verstorben 1740 (C1740-107.1) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1648–1668; gleicher Beruf; gleicher Ort |
+| 12.0 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | d'Antoine vidal, Vater 1741 (C1741-32.2) | Nachname Vidal = Vidal; Vorname Jean Antoine ~ Antoine; Geburt möglich 1666–1723; gleicher Beruf |
+| 12.0 | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Jean Benech, Bräutigam 1755 (EV1750-8.1) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1685–1725; gleicher Beruf |
+| 12.0 | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Jean Benech, Bräutigam 1755 (EV1750-8.1) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1685–1730; gleicher Beruf |
 | 11.9 | guillaume maniau, Bräutigam 1738 (C1738-27.1) | guillaume maniau, Pate 1742 (C1742-27.4) | Nachname Maniau = Maniau; Vorname Guillaume; Geburt möglich 1668–1723; anderer Beruf |
 | 11.9 | anne mercadié, Braut 1731 (R1731-10.2) | Anne Mercadié, Patin 1739 (C1739-183.6) | Nachname Mercadier ~ Mercadié (95%); Vorname Anne; Geburt möglich 1671–1718 |
 | 11.9 | d'Antoine baysse, Zeuge/Zeugin 1740 (C1740-33.3) | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | Nachname Baysse ~ Bessède (96%); Vorname Antoine; Geburt möglich 1651–1726; beide Male Zeuge |
 | 11.9 | Anne Lacoste, Kind 1737 (C1737a-16.1) | anne lacoste, Mutter 1771 (B1771-2.3) | Nachname Lacoste = Lacoste; Vorname Anne; Geburt 1737; anderer Ort |
 | 11.9 | Antoine Teulieres, Kind 1738 (C1738-113.1) | Citoyen antoine Teulieres, zeigt den Tod an 1797 (C1797-4.2) | Nachname Teulières = Teulières; Vorname Antoine; Geburt 1738; gleicher Ort |
-| 11.9 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1723; gleicher Beruf; beide Male Zeuge |
-| 11.9 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-20.9) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1724; gleicher Beruf; beide Male Zeuge |
-| 11.9 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-27.7) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1724; gleicher Beruf; beide Male Zeuge |
 | 11.9 | guillaume fournié, Zeuge/Zeugin 1737 (C1737b-38.6) | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1647–1709 |
 | 11.9 | guillaume fournié, Bräutigam 1741 (C1741-23.1) | guillaume fournié, verstorben 1741 (C1741-58.1) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1671–1683; anderer Beruf; gleicher Ort |
 | 11.9 | guillaume fournié, Bräutigam 1741 (C1741-23.1) | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1671–1726 |
@@ -1077,6 +1075,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.9 | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1651–1709 |
 | 11.9 | guillaume fournié, verstorben 1741 (C1741-58.1) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1667–1683; anderer Beruf; gleicher Ort |
 | 11.9 | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1651–1710 |
+| 11.9 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1723; gleicher Beruf; beide Male Zeuge |
+| 11.9 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-20.9) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1724; gleicher Beruf; beide Male Zeuge |
+| 11.9 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-27.7) | jean donnedieu, Zeuge/Zeugin 1739 (C1739-44.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1649–1724; gleicher Beruf; beide Male Zeuge |
 | 11.9 | Etiene Lonjou, Vater des Bräutigams 1738 (C1738-20.2) | êtienne Lonjou, Vater des Bräutigams 1742 (C1742-95.2) | Nachname Lonjoun ~ Lonjou (86%); Vorname Etienne; Geburt möglich 1612–1706; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.9 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Bräutigam 1738 (C1738-119.1) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1668–1723; gleicher Beruf |
 | 11.9 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Zeuge/Zeugin 1739 (C1739-13.8) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1652–1725; gleicher Beruf |
@@ -1153,6 +1154,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.7 | Antoine cagnach, Zeuge/Zeugin 1739 (C1738b-49.2) | d'Antoine canhac, Zeuge/Zeugin 1742 (C1742-48.5) | Nachname Cagnac ~ Canhac (95%); Vorname Antoine; Geburt möglich 1652–1725; beide Male Zeuge |
 | 11.7 | Antoine cagnhac, Zeuge/Zeugin 1740 (C1740-148.4) | d'Antoine canhac, Zeuge/Zeugin 1742 (C1742-48.5) | Nachname Cagnac ~ Canhac (95%); Vorname Antoine; Geburt möglich 1652–1726; beide Male Zeuge |
 | 11.7 | Michel barthelemi palmié, Kind 1741 (C1741-178.1) | J.-M. Palmié, erwähnt 1784 (S1907-2.2) | Nachname Palmié = Palmié; Vorname Michel-Barthélemy ~ Jean-M.; Geburt 1741; anderer Ort |
+| 11.7 | françoise Miquel, Patin 1739 (C1739-146.5) | françoise miquel, Braut 1741 (C1741-18.4) | Nachname Miquel = Miquel; Vorname Françoise; Geburt möglich 1681–1728 |
+| 11.7 | claude vignarda[r?], Pate 1737 (C1737b-30.4) | claude vignardou, Vater 1739 (C1739-53.2) | Nachname Vignardar ~ Vignardou (84%); Vorname Claude; Geburt möglich 1664–1723; Lesung unsicher (C1737b-30.4) |
+| 11.7 | claude vignarda[r?], Pate 1737 (C1737b-30.4) | claude vignardou, Zeuge/Zeugin 1739 (C1739-59.4) | Nachname Vignardar ~ Vignardou (84%); Vorname Claude; Geburt möglich 1652–1725; Lesung unsicher (C1737b-30.4) |
+| 11.7 | Guillaume [massip], Vater 1736 (MS1735-25.2) | guillaume massip, Vertreter des Paten 1737 (C1737a-62.5) | Nachname Massip = Massip; Vorname Guillaume; Geburt möglich 1661–1720 |
 | 11.7 | pierre delmas, Zeuge/Zeugin 1730 (LC1730-14.4) | pierre delmas, Zeuge/Zeugin 1730 (LC1730-18.3) | Nachname Delmas = Delmas; Vorname Pierre; Geburt möglich 1640–1716; beide Male Zeuge |
 | 11.7 | pierre delmas, Zeuge/Zeugin 1730 (LC1730-14.4) | pierre delmas, Zeuge/Zeugin 1731 (LC1730-24.2) | Nachname Delmas = Delmas; Vorname Pierre; Geburt möglich 1641–1716; beide Male Zeuge |
 | 11.7 | pierre delmas, Zeuge/Zeugin 1730 (LC1730-14.4) | pierre delmas, Zeuge/Zeugin 1731 (LC1730-26.4) | Nachname Delmas = Delmas; Vorname Pierre; Geburt möglich 1641–1716; beide Male Zeuge |
@@ -1233,10 +1238,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.7 | pierre chastain, Zeuge/Zeugin 1742 (C1742-112.3) | pierre chastain, Zeuge/Zeugin 1742 (C1742-169.4) | Nachname Chastain = Chastain; Vorname Pierre; Geburt möglich 1652–1728; beide Male Zeuge |
 | 11.7 | pierre chastain, Zeuge/Zeugin 1742 (C1742-148.4) | pierre chastain, Zeuge/Zeugin 1742 (C1742-169.4) | Nachname Chastain = Chastain; Vorname Pierre; Geburt möglich 1652–1728; beide Male Zeuge |
 | 11.7 | pierre combettes, Zeuge/Zeugin 1787 (MS1787-3.4) | pierre combettes, Vater 1788 (MS1787-14.2) | Nachname Combettes = Combettes; Vorname Pierre; Geburt möglich 1713–1772; gleicher Ort |
-| 11.7 | claude vignarda[r?], Pate 1737 (C1737b-30.4) | claude vignardou, Vater 1739 (C1739-53.2) | Nachname Vignardar ~ Vignardou (84%); Vorname Claude; Geburt möglich 1664–1723; Lesung unsicher (C1737b-30.4) |
-| 11.7 | claude vignarda[r?], Pate 1737 (C1737b-30.4) | claude vignardou, Zeuge/Zeugin 1739 (C1739-59.4) | Nachname Vignardar ~ Vignardou (84%); Vorname Claude; Geburt möglich 1652–1725; Lesung unsicher (C1737b-30.4) |
-| 11.7 | françoise Miquel, Patin 1739 (C1739-146.5) | françoise miquel, Braut 1741 (C1741-18.4) | Nachname Miquel = Miquel; Vorname Françoise; Geburt möglich 1681–1728 |
-| 11.7 | Guillaume [massip], Vater 1736 (MS1735-25.2) | guillaume massip, Vertreter des Paten 1737 (C1737a-62.5) | Nachname Massip = Massip; Vorname Guillaume; Geburt möglich 1661–1720 |
 | 11.7 | Elizabeth delpech, Patin 1740 (C1740-112.5) | Elizabeth delpech, Patin 1740 (C1740-157.5) | Nachname Delpech = Delpech; Vorname Elisabeth; Geburt möglich 1655–1733 |
 | 11.7 | Elizabeth delpech, Patin 1740 (C1740-112.5) | Elizabeth delpech, Braut 1742 (C1742-113.4) | Nachname Delpech = Delpech; Vorname Elisabeth; Geburt möglich 1682–1729 |
 | 11.7 | Elizabeth delpech, Patin 1740 (C1740-157.5) | Elizabeth delpech, Braut 1742 (C1742-113.4) | Nachname Delpech = Delpech; Vorname Elisabeth; Geburt möglich 1682–1729 |
@@ -1300,29 +1301,25 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.7 | d'Antoine sabatié, Vater 1742 (C1742-23.2) | Antoine sabatié, Zeuge/Zeugin 1742 (C1742-117.7) | Nachname Sabatié = Sabatié; Vorname Antoine; Geburt möglich 1667–1726 |
 | 11.7 | Antoine bosc, Bräutigam 1742 (C1742-53.1) | antoine bosc, Zeuge/Zeugin 1747 (C1747-4.4) | Nachname Bosc = Bosc; Vorname Antoine; Geburt möglich 1672–1727 |
 | 11.7 | Antoine besse, Pate 1742 (C1742-124.4) | Sr antoine Besse, Bräutigam 1753 (EV1750-3.1) | Nachname Besse = Besse; Vorname Antoine; Geburt möglich 1683–1735 |
-| 11.7 | jeanne de prunes, Mutter der Braut 1738 (C1738-139.6) | jeanne prunes, verstorben 1747 (C1747-5.1) | Nachname Prunes = Prunes; Vorname Jeanne; Geburt möglich 1674–1690; gleicher Ort; Lesung unsicher (C1747-5.1) |
 | 11.7 | guillaume saiset dit courbau, verstorben 1730 (LC1730-18.1) | guillaume cesse, Vater 1741 (C1741-57.2) | Nachname Saiset ~ Cesse (96%); Vorname Guillaume; Geburt möglich 1666–1673; anderer Ort |
-| 11.7 | catherine grimal, Mutter 1737 (C1737-19.3) | Catherine grimal, Patin 1740 (C1740-109.5) | Nachname Grimal = Grimal; Vorname Catherine; Geburt möglich 1687–1722 |
-| 11.7 | catherine grimal, Patin 1738 (C1738-38.6) | Catherine grimal, Patin 1740 (C1740-109.5) | Nachname Grimal = Grimal; Vorname Catherine; Geburt möglich 1655–1731 |
-| 11.7 | Marguerite cabos, Patin 1737 (C1737b-20.5) | marguerite cabos, Patin 1771 (B1771-3.5) | Nachname Cabos = Cabos; Vorname Marguerite; Geburt möglich 1686–1730 |
 | 11.7 | marguerite souillé, Mutter 1737 (C1737b-32.3) | margueritte souillé, Patin 1739 (C1739-182.5) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1687–1722 |
 | 11.7 | marguerite souillé, Mutter 1737 (C1737b-32.3) | Margueritte souillé, Patin 1740 (C1740-122.6) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1687–1722 |
 | 11.7 | marguerite souillé, Mutter 1737 (C1737b-32.3) | margueritte souillé de jean sol, Patin 1742 (C1742-137.5) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1687–1722 |
 | 11.7 | margueritte souillé, Patin 1739 (C1739-182.5) | Margueritte souillé, Patin 1740 (C1740-122.6) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1655–1732 |
 | 11.7 | margueritte souillé, Patin 1739 (C1739-182.5) | margueritte souillé de jean sol, Patin 1742 (C1742-137.5) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1657–1732 |
 | 11.7 | Margueritte souillé, Patin 1740 (C1740-122.6) | margueritte souillé de jean sol, Patin 1742 (C1742-137.5) | Nachname Souillé = Souillé; Vorname Marguerite; Geburt möglich 1657–1733 |
-| 11.7 | Catherine Pouselgues, Kind 1730 (R1730-44.1) | catherine pouselgues, Patin 1737 (C1737-2.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt 1730; anderer Ort |
-| 11.7 | Catherine touseri, Patin 1736 (MS1735-25.5) | catherine tousseri, Mutter 1739 (C1739-175.3) | Nachname Touzéry ~ Tousseri (96%); Vorname Catherine; Geburt möglich 1689–1724; anderer Ort |
+| 11.7 | catherine grimal, Mutter 1737 (C1737-19.3) | Catherine grimal, Patin 1740 (C1740-109.5) | Nachname Grimal = Grimal; Vorname Catherine; Geburt möglich 1687–1722 |
+| 11.7 | catherine grimal, Patin 1738 (C1738-38.6) | Catherine grimal, Patin 1740 (C1740-109.5) | Nachname Grimal = Grimal; Vorname Catherine; Geburt möglich 1655–1731 |
+| 11.7 | jeanne de prunes, Mutter der Braut 1738 (C1738-139.6) | jeanne prunes, verstorben 1747 (C1747-5.1) | Nachname Prunes = Prunes; Vorname Jeanne; Geburt möglich 1674–1690; gleicher Ort; Lesung unsicher (C1747-5.1) |
+| 11.7 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, verstorben 1730 (LC1730-9.1) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713; gleicher Ort |
+| 11.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1640–1716; beide Male Zeuge |
+| 11.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1716; beide Male Zeuge |
+| 11.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1716; beide Male Zeuge |
+| 11.7 | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1741; beide Male Zeuge |
 | 11.7 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | Nachname Rouilhé ~ Rouille (96%); Vorname Jérôme ~ Jean; Geburt möglich 1655–1728 |
 | 11.7 | G. molinié, unterschreibt mit 1737 (C1737a-72.11) | guillaume Molinié, Pate 1738 (C1738-142.4) | Nachname Molinié = Molinié; Vorname G. ~ Guillaume; Geburt möglich 1653–1723; Lesung unsicher (C1737a-72.11) |
-| 11.6 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, verstorben 1730 (LC1730-9.1) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713; gleicher Ort |
-| 11.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1640–1716; beide Male Zeuge |
-| 11.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1716; beide Male Zeuge |
-| 11.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1716; beide Male Zeuge |
-| 11.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1650–1724; beide Male Zeuge |
-| 11.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1724; beide Male Zeuge |
-| 11.6 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1726; beide Male Zeuge |
-| 11.6 | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1741; beide Male Zeuge |
+| 11.7 | Catherine Pouselgues, Kind 1730 (R1730-44.1) | catherine pouselgues, Patin 1737 (C1737-2.5) | Nachname Pouzelgues ~ Pouselgues (96%); Vorname Catherine; Geburt 1730; anderer Ort |
+| 11.7 | Catherine touseri, Patin 1736 (MS1735-25.5) | catherine tousseri, Mutter 1739 (C1739-175.3) | Nachname Touzéry ~ Tousseri (96%); Vorname Catherine; Geburt möglich 1689–1724; anderer Ort |
 | 11.6 | Marthe Massip, Mutter 1733 (MS1732-6.3) | marie massip, Patin 1742 (C1742-36.5) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1683–1718 |
 | 11.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1651–1723; gleicher Beruf; beide Male Zeuge |
 | 11.6 | Marguerite Maynard, Patin 1738 (MS1737-20.5) | margueritte maynard, Mutter 1742 (C1742-109.3) | Nachname Maynard = Maynard; Vorname Marguerite; Geburt möglich 1692–1727; anderer Ort |
@@ -1347,6 +1344,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.6 | pierre guardes, Zeuge/Zeugin 1740 (C1740-69.10) | pierre gardes, Zeuge/Zeugin 1742 (C1742-78.8) | Nachname Gardes = Gardes; Vorname Pierre; Geburt möglich 1652–1726; beide Male Zeuge |
 | 11.6 | pierre Molinié, Zeuge/Zeugin 1741 (C1741-12.4) | pierre molinié, Zeuge/Zeugin 1742 (C1742-68.3) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 11.6 | Anne andrieu, Patin 1738 (C1738-43.6) | Anne Andrieu, Mutter 1739 (C1739-54.3) | Nachname Andrieu = Andrieu; Vorname Anne; Geburt möglich 1689–1724 |
+| 11.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1650–1724; beide Male Zeuge |
+| 11.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1724; beide Male Zeuge |
+| 11.6 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1726; beide Male Zeuge |
 | 11.6 | margueritte martin, Patin 1738 (C1738-116.5) | margueritte martin, Patin 1739 (C1739-49.5) | Nachname Martin = Martin; Vorname Marguerite; Geburt möglich 1654–1731 |
 | 11.6 | margueritte martin, Patin 1739 (C1739-49.5) | margueritte martin, Braut 1739 (C1739-79.4) | Nachname Martin = Martin; Vorname Marguerite; Geburt möglich 1679–1726 |
 | 11.6 | guillaume grieumard, Zeuge/Zeugin 1737 (C1737a-25.4) | guillaume grieumard, Vater 1738 (C1738-43.2) | Nachname Grieumard = Grieumard; Vorname Guillaume; Geburt möglich 1663–1722 |
@@ -1365,7 +1365,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.6 | pierre bosq, Zeuge/Zeugin 1738 (C1738-41.4) | pierre bosq, Zeuge/Zeugin 1740 (C1740-166.5) | Nachname Bosq = Bosq; Vorname Pierre; Geburt möglich 1650–1724; beide Male Zeuge |
 | 11.6 | pierre bosq, Zeuge/Zeugin 1738 (C1738-114.4) | pierre bosq, Zeuge/Zeugin 1740 (C1740-166.5) | Nachname Bosq = Bosq; Vorname Pierre; Geburt möglich 1650–1724; beide Male Zeuge |
 | 11.6 | pierre ruans, Zeuge/Zeugin 1739 (C1739-92.4) | pierre ruans, Zeuge/Zeugin 1741 (C1741-174.2) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1651–1725; beide Male Zeuge |
-| 11.5 | bénard pradal, Pate 1740 (C1740-71.4) | bertrand pradal dom brune, Pate 1742 (C1742-160.4) | Nachname Pradal = Pradal; Vorname Bernard ~ Bertrand; Geburt möglich 1657–1733; anderer Beruf |
+| 11.6 | Marguerite cabos, Patin 1737 (C1737b-20.5) | marguerite cabos, Patin 1771 (B1771-3.5) | Nachname Cabos = Cabos; Vorname Marguerite; Geburt möglich 1686–1730 |
+| 11.6 | bénard pradal, Pate 1740 (C1740-71.4) | bertrand pradal dom brune, Pate 1742 (C1742-160.4) | Nachname Pradal = Pradal; Vorname Bernard ~ Bertrand; Geburt möglich 1657–1733; anderer Beruf |
 | 11.5 | guillaume berbié, Vater 1737 (C1737b-14.2) | guillaume berbié, Pate 1738 (C1738-5.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1662–1721; anderer Beruf |
 | 11.5 | guillaume berbié, Vater 1737 (C1737b-14.2) | guillaume berbié, Pate 1741 (C1741-121.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1662–1721; anderer Beruf |
 | 11.5 | guillaume berbié, Vater 1737 (C1737b-14.2) | guillaume berbié, Pate 1741 (C1741-187.4) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1662–1721; anderer Beruf |
@@ -1373,8 +1374,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.5 | jean marcilhac tailleur, Pate 1737 (C1737a-57.4) | jean marcilhac, Pate 1747 (C1747-2.4) | Nachname Marcillac ~ Marcilhac (96%); Vorname Jean; Geburt möglich 1662–1730; gleicher Beruf |
 | 11.5 | jean Ermein, Pate 1739 (C1739-106.4) | jean hermene, Zeuge/Zeugin 1742 (C1742-118.8) | Nachname Ermein ~ Hermène (96%); Vorname Jean; Geburt möglich 1654–1728; gleicher Beruf |
 | 11.5 | pierre gibert, Vater 1739 (C1739-34.2) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711; gleicher Beruf; gleicher Ort |
-| 11.5 | Catherine dolét, Kind 1735 (MS1735-11.1) | Catherine doulet, Mutter 1771 (R1771-6.3) | Nachname Dolet ~ Doulet (95%); Vorname Catherine; Geburt 1735; anderer Ort |
 | 11.5 | heleine payon de rigal, Patin 1739 (C1739-173.5) | heleine payen, verstorben 1740 (C1740-41.1) | Nachname Payon ~ Payen (80%); Vorname Hélène; Geburt möglich 1668–1684 |
+| 11.5 | Catherine dolét, Kind 1735 (MS1735-11.1) | Catherine doulet, Mutter 1771 (R1771-6.3) | Nachname Dolet ~ Doulet (95%); Vorname Catherine; Geburt 1735; anderer Ort |
 | 11.4 | d'Antoine grimal, Zeuge/Zeugin 1738 (C1738-60.5) | d'Antoine grimal, Zeuge/Zeugin 1741 (C1741-172.3) | Nachname Grimal = Grimal; Vorname Antoine; Geburt möglich 1651–1724; beide Male Zeuge |
 | 11.4 | d'Antoine grimal, Zeuge/Zeugin 1738 (C1738-60.5) | d'Antoine grimal, Zeuge/Zeugin 1742 (C1742-147.3) | Nachname Grimal = Grimal; Vorname Antoine; Geburt möglich 1652–1724; beide Male Zeuge |
 | 11.4 | d'Antoine grimal, Zeuge/Zeugin 1741 (C1741-172.3) | d'Antoine grimal, Zeuge/Zeugin 1742 (C1742-147.3) | Nachname Grimal = Grimal; Vorname Antoine; Geburt möglich 1652–1727; beide Male Zeuge |
@@ -1383,21 +1384,21 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.4 | margueritte moles, Braut 1741 (C1741-24.4) | margueritte moles, Patin 1741 (C1741-108.5) | Nachname Molès = Molès; Vorname Marguerite; Geburt möglich 1681–1728 |
 | 11.4 | margueritte moles, Braut 1741 (C1741-24.4) | Margueritte moles de fournie, Patin 1741 (C1741-121.5) | Nachname Molès = Molès; Vorname Marguerite; Geburt möglich 1681–1728 |
 | 11.4 | margueritte moles, Patin 1741 (C1741-108.5) | Margueritte moles de fournie, Patin 1741 (C1741-121.5) | Nachname Molès = Molès; Vorname Marguerite; Geburt möglich 1656–1734 |
-| 11.4 | Jeanne vidalet, verstorben 1738 (C1738-150.1) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidalet ~ Vidal (96%); Vorname Jeanne; Geburt möglich 1724–1726; gleicher Ort |
 | 11.4 | pierre cros, Pate 1739 (C1739-162.4) | pierre cros, verstorben 1739 (C1739-166.1) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1655–1673; wäre 1739 mindestens 66 Jahre alt; gleicher Beruf |
 | 11.4 | toinete Massip, Braut 1737 (C1737b-10.4) | toinette massip, Patin 1740 (C1740-86.5) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1677–1724 |
 | 11.4 | toinette massip, Patin 1740 (C1740-86.5) | toinette massip, Mutter 1741 (C1741-126.3) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1691–1726 |
+| 11.4 | Jeanne vidalet, verstorben 1738 (C1738-150.1) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidalet ~ Vidal (96%); Vorname Jeanne; Geburt möglich 1724–1726; gleicher Ort |
 | 11.4 | jeanne teulieres, Braut 1755 (MS1755-7.2) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1742; gleicher Ort |
 | 11.4 | Jean Lacombe, Zeuge/Zeugin 1739 (C1739-14.5) | Jean Lacombe, Vater 1740 (C1740-30.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1665–1724; gleicher Beruf |
 | 11.4 | Jean Lacombe, Vater 1740 (C1740-30.2) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1665–1724; gleicher Beruf |
+| 11.4 | bernard prevot, Zeuge/Zeugin 1738 (C1738b-33.4) | Leonard prevot, Zeuge/Zeugin 1742 (C1742-86.8) | Nachname Prévôt = Prévôt; Vorname Bernard ~ Léonard; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 11.4 | marguerite Perié, Patin 1730 (R1730-20.5) | marguerite perri, Patin 1737 (C1737b-2.5) | Nachname Périé ~ Perri (96%); Vorname Marguerite; Geburt möglich 1652–1723 |
 | 11.4 | marguerite Perié, Patin 1730 (R1730-20.5) | Margueritte perry, verstorben 1740 (C1740-171.1) | Nachname Périé ~ Perry (96%); Vorname Marguerite; Geburt möglich 1664–1682 |
 | 11.4 | marguerite Reinal, Patin 1736 (MS1735-24.5) | margueritte raynal, Patin 1739 (C1739-94.5) | Nachname Raynal ~ Reynal (96%); Vorname Marguerite; Geburt möglich 1654–1729 |
-| 11.4 | bernard prevot, Zeuge/Zeugin 1738 (C1738b-33.4) | Leonard prevot, Zeuge/Zeugin 1742 (C1742-86.8) | Nachname Prévôt = Prévôt; Vorname Bernard ~ Léonard; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 11.3 | marguerite soulié, Mutter 1730 (R1730-49.3) | marguerite de soulié, Patin 1731 (R1731-17.5) | Nachname Soulié = Soulié; Vorname Marguerite; Geburt möglich 1680–1715 |
-| 11.3 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguot teulieres, Patin 1735 (MS1735-1.6) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
-| 11.3 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
-| 11.3 | Marguot teulieres, Patin 1735 (MS1735-1.6) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1670–1728 |
+| 11.4 | marguerite soulié, Mutter 1730 (R1730-49.3) | marguerite de soulié, Patin 1731 (R1731-17.5) | Nachname Soulié = Soulié; Vorname Marguerite; Geburt möglich 1680–1715 |
+| 11.4 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguot teulieres, Patin 1735 (MS1735-1.6) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
+| 11.4 | Margueritte teulieres, Mutter 1733 (MS1732-10.3) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1683–1718 |
+| 11.4 | Marguot teulieres, Patin 1735 (MS1735-1.6) | Marguerite teulieres Epouse de florens bru, Patin 1755 (MS1755-8.5) | Nachname Teulières = Teulières; Vorname Marguerite; Geburt möglich 1670–1728 |
 | 11.3 | guillaume Miquel, Vater 1738 (C1738b-47.2) | guillaume Miquel, Pate 1740 (C1740-110.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1663–1722 |
 | 11.3 | guillaume Miquel, Vater 1738 (C1738b-47.2) | guillaume miquel, Zeuge/Zeugin 1741 (C1741-46.3) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1663–1722 |
 | 11.3 | guillaume Miquel, Pate 1740 (C1740-110.4) | guillaume miquel, Zeuge/Zeugin 1741 (C1741-46.3) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1655–1727 |
@@ -1405,16 +1406,16 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.3 | francois bourrel, Zeuge/Zeugin 1742 (C1742-46.3) | françois bourrés, Zeuge/Zeugin 1788 (MS1787-9.9) | Nachname Bourrel ~ Bourrés (94%); Vorname François; Geburt möglich 1698–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 11.3 | françois bourrel, Vater 1742 (C1742-69.2) | françois bourrés, Zeuge/Zeugin 1788 (MS1787-9.9) | Nachname Bourrel ~ Bourrés (94%); Vorname François; Geburt möglich 1698–1726; anderer Ort |
 | 11.3 | françois bourrel, Zeuge/Zeugin 1742 (C1742-69.4) | françois bourrés, Zeuge/Zeugin 1788 (MS1787-9.9) | Nachname Bourrel ~ Bourrés (94%); Vorname François; Geburt möglich 1698–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 11.3 | Elizabeth Laguarde, Mutter 1737 (C1737b-46.3) | Elizabeth Lagarde, Patin 1742 (C1742-89.5) | Nachname Laguarde ~ Lagarde (88%); Vorname Elisabeth; Geburt möglich 1687–1722 |
 | 11.3 | jacques miquel, Vater der Braut 1738 (C1738b-19.5) | jacques miquel, Pate 1738 (C1738b-28.4) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1653–1706; anderer Ort |
 | 11.3 | jacques miquel, Vater der Braut 1738 (C1738b-19.5) | jacques Miquel, Pate 1740 (C1740-118.4) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1655–1706; anderer Ort |
+| 11.3 | Elizabeth Laguarde, Mutter 1737 (C1737b-46.3) | Elizabeth Lagarde, Patin 1742 (C1742-89.5) | Nachname Laguarde ~ Lagarde (88%); Vorname Elisabeth; Geburt möglich 1687–1722 |
 | 11.3 | raymond béc, Ehemann 1735 (MS1735-10.2) | raymond bec, Vater 1737 (MS1737-9.2) | Nachname Bec = Bec; Vorname Raymond; Geburt möglich 1662–1717; gleicher Ort; anderer Ehepartner |
 | 11.3 | françoise cassan, Mutter 1737 (C1737b-15.3) | françoise cassan, Braut 1741 (C1741-87.4) | Nachname Cassan = Cassan; Vorname Françoise; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
-| 11.3 | françoise Rousset, Braut 1738 (C1738-14.4) | françoise Rousset, Mutter 1739 (C1739-118.3) | Nachname Rousset = Rousset; Vorname Françoise; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
 | 11.3 | raymond [delpech], Vater 1737 (MS1737-2.2) | raymond delpech, Pate 1742 (C1742-41.4) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1662–1721 |
 | 11.3 | raymond [delpech], Vater 1737 (MS1737-2.2) | raymond delpech, Pate 1742 (C1742-116.4) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1662–1721 |
 | 11.3 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1676–1723 |
 | 11.3 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1676–1723 |
+| 11.3 | françoise Rousset, Braut 1738 (C1738-14.4) | françoise Rousset, Mutter 1739 (C1739-118.3) | Nachname Rousset = Rousset; Vorname Françoise; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
 | 11.3 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | raymond delpech, Pate 1742 (C1742-116.4) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1657–1725 |
 | 11.3 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1676–1725 |
 | 11.3 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname Raymond; Geburt möglich 1676–1725 |
@@ -1434,20 +1435,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.3 | Jacques breilliac, Vertreter des Paten 1734 (MS1732-19.6) | jaques brillac, Vater 1738 (C1738-39.2) | Nachname Breilhac ~ Brillac (89%); Vorname Jacques; Geburt möglich 1663–1722 |
 | 11.3 | étine courputis, Zeuge/Zeugin 1738 (C1738-9.10) | Etienne courpét, Pate 1741 (C1741-48.4) | Nachname Courpetis ~ Courpet (85%); Vorname Etienne; Geburt möglich 1656–1724 |
 | 11.3 | Etienne courpét, Pate 1741 (C1741-48.4) | d'êtienne courpetis, Zeuge/Zeugin 1742 (C1742-13.5) | Nachname Courpet ~ Courpetis (85%); Vorname Etienne; Geburt möglich 1656–1728 |
-| 11.3 | Pierre Combettes, Kind 1735 (MS1735-15.1) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt 1735; gleicher Ort |
-| 11.3 | pierre combettes, Zeuge/Zeugin 1787 (MS1787-3.4) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt möglich 1714–1773; gleicher Ort |
 | 11.2 | françois saleles, Pate 1738 (C1738-83.4) | Loüis françois saleles, Pate 1738 (C1738-157.4) | Nachname Salèles = Salèles; Vorname François ~ Louis-François; Geburt möglich 1653–1731; anderer Beruf |
+| 11.2 | Pierre Combettes, Kind 1735 (MS1735-15.1) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt 1735; gleicher Ort |
+| 11.2 | pierre combettes, Zeuge/Zeugin 1787 (MS1787-3.4) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt möglich 1714–1773; gleicher Ort |
 | 11.2 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé, Pate 1740 (C1740-75.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1655–1721; gleicher Beruf |
-| 11.2 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 11.2 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Pate 1740 (C1740-75.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1722; gleicher Beruf |
-| 11.2 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725; gleicher Beruf |
 | 11.2 | jean bedé, Pate 1740 (C1740-75.4) | jean bedé, Bräutigam 1741 (C1741-18.1) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1671–1726; gleicher Beruf |
 | 11.2 | jean bedé, Pate 1740 (C1740-75.4) | jean bedé, Vater des Bräutigams 1741 (C1741-18.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1655–1709; gleicher Beruf |
-| 11.2 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; gleicher Beruf |
-| 11.2 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728; gleicher Beruf |
 | 11.2 | jean fournié, Zeuge/Zeugin 1741 (C1741-10.3) | jean fournié, Vater des Bräutigams 1741 (C1741-23.2) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1651–1709; gleicher Beruf |
-| 11.2 | jean cavalié, Pate 1742 (C1742-17.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; gleicher Beruf |
-| 11.2 | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1649–1723; beide Male Zeuge |
 | 11.2 | pierre souillé hôte, Zeuge/Zeugin 1737 (C1737a-81.10) | pierre souillé, Zeuge/Zeugin 1740 (C1740-165.4) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1650–1723; beide Male Zeuge |
 | 11.2 | pierre souillé hôte, Zeuge/Zeugin 1737 (C1737a-81.10) | pierre souillé, Zeuge/Zeugin 1741 (C1741-23.9) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1651–1723; beide Male Zeuge |
 | 11.2 | pierre souillé hote, Zeuge/Zeugin 1737 (C1737a-82.9) | pierre souillé, Zeuge/Zeugin 1740 (C1740-165.4) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1650–1723; beide Male Zeuge |
@@ -1457,11 +1452,17 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.2 | Antoine souillé, Pate 1737 (C1737a-54.4) | d'Antoine souillé, Vater 1740 (C1740-24.2) | Nachname Souillé = Souillé; Vorname Antoine; Geburt möglich 1665–1724 |
 | 11.2 | Antoine Lacoste, Pate 1739 (C1739-23.4) | antoine Lacoste, verstorben 1789 (MS1787-40.1) | Nachname Lacoste = Lacoste; Vorname Antoine; Geburt möglich 1721–1732 |
 | 11.2 | Antoine souillé, Pate 1740 (C1740-12.4) | d'Antoine souillé, Vater 1740 (C1740-24.2) | Nachname Souillé = Souillé; Vorname Antoine; Geburt möglich 1665–1724 |
+| 11.2 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
+| 11.2 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725; gleicher Beruf |
+| 11.2 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; gleicher Beruf |
+| 11.2 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728; gleicher Beruf |
+| 11.2 | jean cavalié, Pate 1742 (C1742-17.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; gleicher Beruf |
 | 11.2 | pierre quercy brassier, Bräutigam 1730 (R1730-7.1) | pierre quercy, Ehemann 1738 (C1738b-39.2) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1660–1715; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre quercy brassier, Bräutigam 1730 (R1730-7.1) | pierre quercy, Bräutigam 1739 (C1739-61.1) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1669–1715; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre Longairou laboureur, Vater 1737 (C1737a-28.2) | pierre Longairou laboureur, Vater 1737 (C1737a-51.2) | Nachname Longairou = Longairou; Vorname Pierre; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre Longairou laboureur, Vater 1737 (C1737a-28.2) | pierre Longayrou, Vater 1738 (C1738b-20.2) | Nachname Longairou = Longairou; Vorname Pierre; Geburt möglich 1663–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre Longairou laboureur, Vater 1737 (C1737a-51.2) | pierre Longayrou, Vater 1738 (C1738b-20.2) | Nachname Longairou = Longairou; Vorname Pierre; Geburt möglich 1663–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 11.2 | pierre calmettes, Vater 1740 (C1740-74.2) | Sr pierre Calmettes, Bräutigam 1752 (EV1750-13.1) | Nachname Calmettes = Calmettes; Vorname Pierre; Geburt möglich 1682–1724; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre quercy, Ehemann 1738 (C1738b-39.2) | pierre quercy, Bräutigam 1739 (C1739-61.1) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1669–1720; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | pierre gibert, Vater 1739 (C1739-34.2) | pierre guibert, Bräutigam 1739 (C1739-87.1) | Nachname Guibert = Guibert; Vorname Pierre; Geburt möglich 1669–1723; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 11.2 | antoine Calvet, Vater 1737 (C1737-15.2) | antoine Calvet, zeigt den Tod an 1797 (C1797-2.2) | Nachname Calvet = Calvet; Vorname Antoine; Geburt möglich 1707–1721; wäre 1797 mindestens 76 Jahre alt; gleicher Ort |
@@ -1469,8 +1470,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.2 | sieur Antoine delluc, Pate 1737 (C1737-16.4) | Antoine delluc, Pate 1739 (C1739-42.4) | Nachname Delluc = Delluc; Vorname Antoine; Geburt möglich 1654–1730; Lesung unsicher (C1737-16.4) |
 | 11.2 | sieur Antoine delluc, Pate 1737 (C1737-16.4) | Antoine delluc, Pate 1740 (C1740-10.4) | Nachname Delluc = Delluc; Vorname Antoine; Geburt möglich 1655–1730; Lesung unsicher (C1737-16.4) |
 | 11.2 | antoine terral, Pate 1788 (MS1787-22.4) | antoine terral garçon serrurier, Zeuge/Zeugin 1789 (MS1787-34.9) | Nachname Terral = Terral; Vorname Antoine; Geburt möglich 1703–1775; gleicher Ort; einer unterschreibt, der andere kann es nicht |
-| 11.2 | pierre pradine, Pate 1740 (C1740-73.4) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1733; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 11.2 | susanne miquel, Mutter 1738 (C1738-45.3) | Suzanne Miquel, verstorben 1742 (C1742-148.1) | Nachname Miquel = Miquel; Vorname Suzanne; Geburt möglich 1702–1712; gleicher Ort; anderer Ehepartner |
+| 11.2 | pierre pradine, Pate 1740 (C1740-73.4) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1733; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 11.2 | ianetoun de quari, Patin 1730 (LC1730-7.5) | jeanne gary, Mutter 1730 (R1730-4.4) | Nachname Gary = Gary; Vorname Jeanne; Geburt möglich 1680–1715 |
 | 11.2 | jeanne girbau, Mutter 1730 (R1730-19.3) | Jeanne girbau, Patin 1730 (R1730-39.5) | Nachname Girbau = Girbau; Vorname Jeanne; Geburt möglich 1680–1715 |
 | 11.2 | Jeanne Picou, Patin 1730 (R1730-23.5) | jeanne picou, Mutter 1739 (C1739-137.3) | Nachname Picou = Picou; Vorname Jeanne; Geburt möglich 1689–1723 |
@@ -1518,7 +1519,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.2 | Jeanne pouselgues, Patin 1739 (C1739-29.5) | jeanne pouselgues, Patin 1739 (C1739-110.5) | Nachname Pouselgues = Pouselgues; Vorname Jeanne; Geburt möglich 1654–1732 |
 | 11.2 | jeanne paris, Mutter 1739 (C1739-85.3) | jeanne paris, Patin 1742 (C1742-93.5) | Nachname Paris = Paris; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 11.2 | jeanne gerlié, Patin 1739 (C1739-111.5) | jeanne gerlié, Vertreterin der Patin 1739 (C1739-147.7) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1654–1727 |
+| 11.2 | jeanne gerlié, Patin 1739 (C1739-111.5) | Dem.lle Jeanne gerlié[?], Braut 1769 (EV1750-15.2) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1709–1732 |
 | 11.2 | jeanne courdesse, Patin 1739 (C1739-114.5) | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | Nachname Courdesse = Courdesse; Vorname Jeanne; Geburt möglich 1654–1712 |
+| 11.2 | jeanne gerlié, Vertreterin der Patin 1739 (C1739-147.7) | Dem.lle Jeanne gerlié[?], Braut 1769 (EV1750-15.2) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1709–1727 |
 | 11.2 | jeanne boyé, Vertreterin der Patin 1739 (C1739-158.7) | jeanne boyé, Mutter der Braut 1742 (C1742-8.6) | Nachname Boyé = Boyé; Vorname Jeanne; Geburt möglich 1654–1712 |
 | 11.2 | Jeanne thuet, Kind 1739 (C1739-176.1) | Jeanne Thuet, Braut 1764 (EV1750-1.2) | Nachname Thuet = Thuet; Vorname Jeanne; Geburt 1739 |
 | 11.2 | jeanne Lieutard, Patin 1740 (C1740-12.5) | jeanne Lieutard, Mutter 1742 (C1742-36.3) | Nachname Lieutard = Lieutard; Vorname Jeanne; Geburt möglich 1692–1727 |
@@ -1545,7 +1548,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.2 | jeanne rodés de laserre, Vertreterin der Patin 1741 (C1741-177.6) | jeanne rodés, Patin 1742 (C1742-127.5) | Nachname Rodès = Rodès; Vorname Jeanne; Geburt möglich 1657–1729 |
 | 11.2 | jeanne bayol, Braut 1742 (C1742-44.4) | jeanne bayol d'aboulene, Patin 1742 (C1742-77.5) | Nachname Bajol = Bajol; Vorname Jeanne; Geburt möglich 1682–1729 |
 | 11.2 | jeanne danduran, Patin 1742 (C1742-54.5) | jeanne danduran de calmette, Patin 1742 (C1742-97.5) | Nachname Danduran = Danduran; Vorname Jeanne; Geburt möglich 1657–1735 |
-| 11.2 | Margueritte cabos, Kind 1740 (C1740-29.1) | marguerite cabos, Patin 1771 (B1771-3.5) | Nachname Cabos = Cabos; Vorname Marguerite; Geburt 1740; anderer Ort |
 | 11.1 | marie de clemens, Patin 1729 (R1729b-5.5) | Marie clemens, verstorben 1742 (C1742-103.1) | Nachname Clemens = Clémens; Vorname Marie; Geburt möglich 1669–1685 |
 | 11.1 | marie de petit, Patin 1730 (LC1730-19.5) | Marie petit, verstorben 1741 (C1741-16.1) | Nachname Petit = Petit; Vorname Marie; Geburt möglich 1645–1667 |
 | 11.1 | marie de david, Patin 1730 (R1730-26.5) | Marie de david, Patin 1732 (MS1732-2.5) | Nachname David = David; Vorname Marie; Geburt möglich 1647–1723 |
@@ -1614,28 +1616,27 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.1 | Marie sicard tante Maternelle, Patin 1755 (MS1755-6.5) | marie sicard, verstorben 1788 (MS1787-17.1) | Nachname Sicard = Sicard; Vorname Marie; Geburt möglich 1698–1748 |
 | 11.1 | marie borrel, Patin 1788 (MS1787-20.5) | marie borrel, verstorben 1789 (MS1787-37.1) | Nachname Borrel = Borrel; Vorname Marie; Geburt möglich 1779–1781 |
 | 11.1 | antoine becais, Pate 1730 (R1730-52.4) | d'Antoine beccays, Zeuge/Zeugin 1742 (C1742-28.2) | Nachname Bécays ~ Beccays (97%); Vorname Antoine; Geburt möglich 1652–1723 |
-| 11.1 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1738 (C1738-18.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1707; gleicher Ort |
+| 11.1 | margueritte martin, Patin 1738 (C1738-116.5) | margueritte martin, Braut 1739 (C1739-79.4) | Nachname Martin = Martin; Vorname Marguerite; Geburt möglich 1679–1726; anderer Ort |
+| 11.1 | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1649–1723; beide Male Zeuge |
 | 11.1 | pierre bosq, Zeuge/Zeugin 1738 (C1738-41.4) | jean pierre bosq, Zeuge/Zeugin 1738 (C1738-53.5) | Nachname Bosq = Bosq; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1648–1724; beide Male Zeuge |
 | 11.1 | pierre bosq, Zeuge/Zeugin 1738 (C1738-114.4) | jean pierre bosq, Zeuge/Zeugin 1738 (C1738-118.4) | Nachname Bosq = Bosq; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1648–1724; beide Male Zeuge |
 | 11.1 | pierre bosq, Zeuge/Zeugin 1740 (C1740-166.5) | jean pierre bosq, Zeuge/Zeugin 1741 (C1741-12.5) | Nachname Bosq = Bosq; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1651–1726; beide Male Zeuge |
-| 11.1 | margueritte martin, Patin 1738 (C1738-116.5) | margueritte martin, Braut 1739 (C1739-79.4) | Nachname Martin = Martin; Vorname Marguerite; Geburt möglich 1679–1726; anderer Ort |
 | 11.1 | anthoine [de gardes], Vater 1730 (R1730-51.2) | Antoine gardes, verstorben 1738 (C1738-155.1) | Nachname Gardes = Gardes; Vorname Antoine; Geburt möglich 1687–1699; anderer Ort |
 | 11.1 | anthoine [de gardes], Vater 1730 (R1730-51.2) | antoine gardes, erwähnt 1787 (MS1787-1.5) | Nachname Gardes = Gardes; Vorname Antoine; Geburt möglich 1697–1714; anderer Ort |
 | 11.1 | Antoine gardes, Kind 1737 (C1737a-54.1) | antoine gardes, erwähnt 1787 (MS1787-1.5) | Nachname Gardes = Gardes; Vorname Antoine; Geburt 1737; anderer Ort |
 | 11.1 | Antoine gardes, verstorben 1738 (C1738-155.1) | antoine gardes, erwähnt 1787 (MS1787-1.5) | Nachname Gardes = Gardes; Vorname Antoine; Geburt möglich 1697–1699; anderer Ort |
 | 11.1 | Antoine gardes, Vater der Braut 1742 (C1742-78.5) | antoine gardes, erwähnt 1787 (MS1787-1.5) | Nachname Gardes = Gardes; Vorname Antoine; Geburt möglich 1697–1710; anderer Ort |
-| 11.1 | marie cavaillé / marie de cavalie, Patin 1737 (C1737-26.6) | Marie cavalié, Braut 1741 (C1741-89.4) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1681–1728; gleicher Ort |
 | 11.1 | françois bourrés, Zeuge/Zeugin 1788 (MS1787-9.9) | françois borrel, Zeuge/Zeugin 1789 (MS1787-34.7) | Nachname Bourrés ~ Borrel (79%); Vorname François; Geburt möglich 1699–1774; gleicher Ort; beide Male Zeuge |
-| 11.1 | marguerite cavalié, Vertreterin der Patin 1737 (C1737b-18.7) | Margueritte cavalié, Vertreterin der Patin 1739 (C1739-179.7) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1654–1725 |
-| 11.1 | Margueritte cavalié, Vertreterin der Patin 1739 (C1739-179.7) | Margueritte cavalié, Mutter 1740 (C1740-111.3) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1690–1725 |
+| 11.1 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1738 (C1738-18.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1707; gleicher Ort |
+| 11.1 | marie cavaillé / marie de cavalie, Patin 1737 (C1737-26.6) | Marie cavalié, Braut 1741 (C1741-89.4) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1681–1728; gleicher Ort |
 | 11.1 | Jeanne de gardes, Patin 1730 (R1730-51.5) | Jeanne gardes, Patin 1733 (MS1732-12.5) | Nachname Gardes = Gardes; Vorname Jeanne; Geburt möglich 1648–1723 |
 | 11.1 | jeanne Molinié, Mutter 1737 (C1737b-40.3) | jeanne Molinié de salele, Patin 1742 (C1742-159.5) | Nachname Molinié = Molinié; Vorname Jeanne; Geburt möglich 1687–1722 |
 | 11.1 | jeanne pradines, Mutter der Braut 1739 (C1739-13.6) | jeanne pradines, Patin 1740 (C1740-169.5) | Nachname Pradines = Pradines; Vorname Jeanne; Geburt möglich 1655–1709 |
+| 11.1 | Antoine Lafargue, Pate 1738 (C1738-134.4) | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | Nachname Lafargue = Lafargue; Vorname Antoine ~ Jean Antoine; Geburt möglich 1712–1731 |
 | 11.1 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre ruans, Vater 1739 (C1739-92.2) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1664–1723; gleicher Ort; Lesung unsicher (C1737a-16.4) |
 | 11.1 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1679–1693; gleicher Ort; Lesung unsicher (C1737a-16.4) |
-| 11.1 | Antoine Lafargue, Pate 1738 (C1738-134.4) | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | Nachname Lafargue = Lafargue; Vorname Antoine ~ Jean Antoine; Geburt möglich 1712–1731 |
-| 11.1 | joseph delpech, Zeuge/Zeugin 1739 (C1739-82.9) | Joseph delpech, verstorben 1741 (C1741-96.1) | Nachname Delpech = Delpech; Vorname Joseph; Geburt möglich 1676–1690; anderer Beruf |
-| 11.1 | joseph delpech, Zeuge/Zeugin 1739 (C1739-82.9) | joseph delpech, Bräutigam 1742 (C1742-155.1) | Nachname Delpech = Delpech; Vorname Joseph; Geburt möglich 1672–1725; anderer Beruf |
+| 11.1 | marguerite cavalié, Vertreterin der Patin 1737 (C1737b-18.7) | Margueritte cavalié, Vertreterin der Patin 1739 (C1739-179.7) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1654–1725 |
+| 11.1 | Margueritte cavalié, Vertreterin der Patin 1739 (C1739-179.7) | Margueritte cavalié, Mutter 1740 (C1740-111.3) | Nachname Cavalié = Cavalié; Vorname Marguerite; Geburt möglich 1690–1725 |
 | 11.1 | françois bourrel, Vater der Braut 1742 (C1742-14.5) | françois bourrel, Vater 1742 (C1742-69.2) | Nachname Bourrel = Bourrel; Vorname François; Geburt möglich 1667–1710; gleicher Ort; anderer Ehepartner |
 | 11.1 | françois delpech sarger, Pate 1737 (C1737a-33.4) | françois delpech, Pate 1738 (C1738-11.4) | Nachname Delpech = Delpech; Vorname François; Geburt möglich 1653–1730 |
 | 11.1 | françois delpech sarger, Pate 1737 (C1737a-33.4) | françois delpech, Pate 1738 (C1738-78.4) | Nachname Delpech = Delpech; Vorname François; Geburt möglich 1653–1730 |
@@ -1647,6 +1648,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.1 | françois delpech, Pate 1738 (C1738-78.4) | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Nachname Delpech = Delpech; Vorname François; Geburt möglich 1653–1728 |
 | 11.1 | françois delpech, Vater 1738 (C1738-96.2) | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Nachname Delpech = Delpech; Vorname François; Geburt möglich 1663–1722 |
 | 11.1 | jean sicue dit lambert, Pate 1738 (MS1737-21.4) | jean secue, Vater 1739 (C1739-41.2) | Nachname Sicue ~ Secue (91%); Vorname Jean; Geburt möglich 1664–1723; gleicher Beruf; gleicher Ort; Lesung unsicher (MS1737-21.4) |
+| 11.1 | Margueritte cabos, Kind 1740 (C1740-29.1) | marguerite cabos, Patin 1771 (B1771-3.5) | Nachname Cabos = Cabos; Vorname Marguerite; Geburt 1740; anderer Ort |
+| 11.1 | joseph delpech, Zeuge/Zeugin 1739 (C1739-82.9) | Joseph delpech, verstorben 1741 (C1741-96.1) | Nachname Delpech = Delpech; Vorname Joseph; Geburt möglich 1676–1690; anderer Beruf |
+| 11.1 | joseph delpech, Zeuge/Zeugin 1739 (C1739-82.9) | joseph delpech, Bräutigam 1742 (C1742-155.1) | Nachname Delpech = Delpech; Vorname Joseph; Geburt möglich 1672–1725; anderer Beruf |
 | 11.0 | Jean massis / jean massip, Vater 1737 (C1737-1.2) | jean massip, Zeuge/Zeugin 1737 (C1737b-10.8) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 11.0 | Jean massis / jean massip, Vater 1737 (C1737-1.2) | jean massip, Pate 1738 (C1738-72.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 11.0 | Jean massis / jean massip, Vater 1737 (C1737-1.2) | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
@@ -1669,7 +1673,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 11.0 | jean grimal, Zeuge/Zeugin 1740 (C1740-34.2) | Jean grimal, Vater 1740 (C1740-109.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1665–1724; gleicher Beruf |
 | 11.0 | Jean grimal, Vater 1740 (C1740-109.2) | jean grimal, Zeuge/Zeugin 1742 (C1742-72.7) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1665–1724; gleicher Beruf |
 
-## Prüfenswert (4153)
+## Prüfenswert (4173)
 
 | Punkte | A | B | Gründe |
 |---|---|---|---|
@@ -1730,16 +1734,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.9 | pierre eché, Zeuge/Zeugin 1739 (C1739-73.4) | pierre Eché, Zeuge/Zeugin 1740 (C1740-56.3) | Nachname Echés ~ Eché (96%); Vorname Pierre; Geburt möglich 1650–1725; beide Male Zeuge |
 | 10.9 | pierre eché, Zeuge/Zeugin 1739 (C1739-73.4) | pierre Eché, Pate 1742 (C1742-71.4) | Nachname Echés ~ Eché (96%); Vorname Pierre; Geburt möglich 1657–1725; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 10.9 | jacques rebieres, Zeuge/Zeugin 1737 (C1737a-12.6) | jacques sevieres, Zeuge/Zeugin 1737 (C1737b-23.2) | Nachname Rebières ~ Sevières (82%); Vorname Jacques; Geburt möglich 1647–1723; beide Male Zeuge |
-| 10.9 | jeanne Massip, verstorben 1738 (C1738-101.1) | jeanne massip, Mutter 1738 (C1738-141.3) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1722–1723; gleicher Ort |
 | 10.9 | guillaume delpech, Zeuge/Zeugin 1737 (C1737b-8.3) | guillaume delpech, Pate 1740 (C1740-97.4) | Nachname Delpech = Delpech; Vorname Guillaume; Geburt möglich 1655–1723 |
-| 10.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1641–1715; beide Male Zeuge |
-| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort |
-| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort |
-| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
-| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1656–1715; gleicher Ort |
-| 10.9 | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
-| 10.9 | Pierre [soulié], Vater 1730 (R1730-36.2) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
-| 10.9 | Pierre soulié, verstorben 1731 (R1731-1.1) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
+| 10.9 | jeanne Massip, verstorben 1738 (C1738-101.1) | jeanne massip, Mutter 1738 (C1738-141.3) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1722–1723; gleicher Ort |
 | 10.9 | antoine becais, Pate 1730 (R1730-52.4) | d'Antoine bessede, Vater 1738 (C1738-42.2) | Nachname Bécays ~ Bessede (96%); Vorname Antoine; Geburt möglich 1663–1722 |
 | 10.9 | antoine becais, Pate 1730 (R1730-52.4) | d'Antoine baysse, Zeuge/Zeugin 1740 (C1740-33.3) | Nachname Bécays ~ Baysse (96%); Vorname Antoine; Geburt möglich 1650–1723 |
 | 10.9 | antoine becais, Pate 1730 (R1730-52.4) | d'Antoine beçais, Vater 1741 (C1741-1.2) | Nachname Bécays ~ Beçais (96%); Vorname Antoine; Geburt möglich 1666–1723 |
@@ -1764,10 +1760,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.9 | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | Antoine besse, Pate 1742 (C1742-124.4) | Nachname Bessède ~ Besse (96%); Vorname Antoine; Geburt möglich 1657–1727 |
 | 10.9 | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | Sr antoine Besse, Bräutigam 1753 (EV1750-3.1) | Nachname Bessède ~ Besse (96%); Vorname Antoine; Geburt möglich 1683–1727 |
 | 10.9 | Antoine bessede, Vater des Bräutigams 1741 (C1741-86.2) | antoine besse, Zeuge/Zeugin 1741 (C1741-176.10) | Nachname Bessède ~ Besse (96%); Vorname Antoine; Geburt möglich 1651–1709 |
+| 10.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1641–1715; beide Male Zeuge |
+| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort |
+| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort |
+| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
+| 10.9 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1656–1715; gleicher Ort |
+| 10.9 | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
+| 10.9 | Pierre [soulié], Vater 1730 (R1730-36.2) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
+| 10.9 | Pierre soulié, verstorben 1731 (R1731-1.1) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; gleicher Ort |
 | 10.9 | Marie Claméns, Patin 1731 (MS1731-4.5) | Marie clemens, verstorben 1742 (C1742-103.1) | Nachname Clamens ~ Clémens (94%); Vorname Marie; Geburt möglich 1669–1685; gleicher Ort |
 | 10.9 | Jeanne dandrieu, Braut 1731 (R1731-11.6) | jeanne andrieu, Patin 1738 (C1738-19.5) | Nachname Andrieu = Andrieu; Vorname Jeanne; Geburt möglich 1671–1718; gleicher Ort |
 | 10.9 | Jeanne d'andrieu, Kind 1731 (R1731-27.1) | jeanne andrieu, Patin 1738 (C1738-19.5) | Nachname Andrieu = Andrieu; Vorname Jeanne; Geburt 1731; gleicher Ort |
 | 10.9 | jeanne andrieu, Mutter der Braut 1737 (C1737a-38.6) | jeanne andrieu, Patin 1738 (C1738-19.5) | Nachname Andrieu = Andrieu; Vorname Jeanne; Geburt möglich 1653–1707; gleicher Ort |
+| 10.9 | guillaume fournié, Pate 1742 (C1742-104.4) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1710; anderer Beruf |
 | 10.9 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Pate 1739 (C1739-195.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1654–1723; gleicher Beruf |
 | 10.9 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Pate 1741 (C1741-40.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1723; gleicher Beruf |
 | 10.9 | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | jean donnedieu, Pate 1741 (C1741-108.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1723; gleicher Beruf |
@@ -1785,14 +1790,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.9 | jean donnedieu, Vertreter des Paten 1738 (C1738-38.5) | jean donnedieu, Pate 1739 (C1739-195.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1654–1726; gleicher Beruf |
 | 10.9 | jean donnedieu, Vertreter des Paten 1738 (C1738-38.5) | jean donnedieu, Pate 1741 (C1741-40.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1726; gleicher Beruf |
 | 10.9 | jean donnedieu, Vertreter des Paten 1738 (C1738-38.5) | jean donnedieu, Pate 1741 (C1741-108.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1726; gleicher Beruf |
-| 10.9 | guillaume fournié, Pate 1742 (C1742-104.4) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1710; anderer Beruf |
+| 10.9 | marie veyrés, Patin 1738 (C1738-51.5) | Marie veyrés, Patin 1740 (C1740-179.5) | Nachname Veyrès = Veyrès; Vorname Marie; Geburt möglich 1655–1731 |
 | 10.9 | anne delpech, Mutter 1738 (C1738-78.3) | Anne delpech, Patin 1739 (C1739-97.5) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1688–1723 |
 | 10.9 | anne delpech, Mutter 1738 (C1738-78.3) | Anne delpech, Patin 1740 (C1740-158.5) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1688–1723 |
 | 10.9 | anne delpech, Mutter 1738 (C1738-78.3) | anne delpech de massip, Patin 1740 (C1740-167.6) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1688–1723 |
 | 10.9 | Anne delpech, Patin 1739 (C1739-97.5) | Anne delpech, Patin 1740 (C1740-158.5) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1655–1732 |
 | 10.9 | Anne delpech, Patin 1739 (C1739-97.5) | anne delpech de massip, Patin 1740 (C1740-167.6) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1655–1732 |
 | 10.9 | Anne delpech, Patin 1740 (C1740-158.5) | anne delpech de massip, Patin 1740 (C1740-167.6) | Nachname Delpech = Delpech; Vorname Anne; Geburt möglich 1655–1733 |
-| 10.9 | marie veyrés, Patin 1738 (C1738-51.5) | Marie veyrés, Patin 1740 (C1740-179.5) | Nachname Veyrès = Veyrès; Vorname Marie; Geburt möglich 1655–1731 |
 | 10.9 | marthe de sicard, Mutter der Braut 1737 (C1737a-36.6) | marie sicard, Mutter 1739 (C1739-88.3) | Nachname Sicard = Sicard; Vorname Marthe ~ Marie; Geburt möglich 1689–1707; gleicher Ort; anderer Ehepartner |
 | 10.9 | Marthe delpech, Patin 1737 (C1737b-44.6) | marie delpech son epouse, Patin 1737 (MS1737-2.5) | Nachname Delpech = Delpech; Vorname Marthe ~ Marie; Geburt möglich 1652–1730 |
 | 10.9 | Marthe delpech, Patin 1737 (C1737b-44.6) | Marie Anne delpech, Patin 1738 (C1738-11.5) | Nachname Delpech = Delpech; Vorname Marthe ~ Marie-Anne; Geburt möglich 1653–1730 |
@@ -1805,19 +1809,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.9 | Marthe delpech, Patin 1737 (C1737b-44.6) | marie delpech, Patin 1741 (C1741-60.5) | Nachname Delpech = Delpech; Vorname Marthe ~ Marie; Geburt möglich 1656–1730 |
 | 10.9 | Marthe delpech, Patin 1737 (C1737b-44.6) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Marthe ~ Marie-Anne; Geburt möglich 1682–1729 |
 | 10.9 | Marthe delpech, Patin 1737 (C1737b-44.6) | marie delpech, Patin 1742 (C1742-120.5) | Nachname Delpech = Delpech; Vorname Marthe ~ Marie; Geburt möglich 1657–1730 |
-| 10.9 | marguerite Perié, Kind 1730 (R1730-20.1) | marguerite perri, Patin 1737 (C1737b-2.5) | Nachname Périé ~ Perri (96%); Vorname Marguerite; Geburt 1730; anderer Ort |
-| 10.9 | Margueritte periés, Kind 1742 (C1742-35.1) | marguerite peries, Mutter 1788 (MS1787-8.3) | Nachname Périès ~ Périé (96%); Vorname Marguerite; Geburt 1742; anderer Ort |
 | 10.9 | bernard prevot, Vater 1738 (C1738-76.2) | Leonard prevot, Pate 1740 (C1740-105.4) | Nachname Prevot = Prevot; Vorname Bernard ~ Léonard; Geburt möglich 1663–1722; anderer Beruf |
 | 10.9 | bernard prevot, Vater 1738 (C1738-76.2) | Leonard prevot, Zeuge/Zeugin 1742 (C1742-86.8) | Nachname Prevot = Prévôt; Vorname Bernard ~ Léonard; Geburt möglich 1663–1722; anderer Beruf |
+| 10.9 | marguerite Perié, Kind 1730 (R1730-20.1) | marguerite perri, Patin 1737 (C1737b-2.5) | Nachname Périé ~ Perri (96%); Vorname Marguerite; Geburt 1730; anderer Ort |
+| 10.9 | Margueritte periés, Kind 1742 (C1742-35.1) | marguerite peries, Mutter 1788 (MS1787-8.3) | Nachname Périès ~ Périé (96%); Vorname Marguerite; Geburt 1742; anderer Ort |
 | 10.8 | denis galaut, Zeuge/Zeugin 1738 (C1738-88.9) | jean louis galan, Zeuge/Zeugin 1755 (MS1755-2.7) | Nachname Galaut ~ Galan (87%); Vorname Denis ~ Jean Louis; Geburt möglich 1665–1724; beide Male Zeuge |
 | 10.8 | anne de lafon, Patin 1730 (R1730-45.5) | Jeannete lafon, Patin 1731 (R1731-18.5) | Nachname Lafon = Lafon; Vorname Anne ~ Jeannette; Geburt möglich 1646–1723 |
 | 10.8 | jacques miquel, Pate 1738 (C1738b-28.4) | jacques miquel, Pate 1740 (C1740-150.4) | Nachname Miquel = Miquel; Vorname Jacques; Geburt möglich 1655–1731; anderer Beruf |
-| 10.8 | pierre Lacombe, Kind 1739 (C1739-9.1) | Pierre Lacombe praticien, Zeuge/Zeugin 1760 (S1760-1.7) | Nachname Lacombe = Lacombe; Vorname Pierre; Geburt 1739; gleicher Ort |
 | 10.8 | françois grimal tailleur, Zeuge/Zeugin 1737 (C1737a-55.2) | françois grimal, Vater des Bräutigams 1742 (C1742-72.2) | Nachname Grimal = Grimal; Vorname François; Geburt möglich 1647–1710; anderer Beruf |
 | 10.8 | françois grimal, Zeuge/Zeugin 1737 (C1737b-12.3) | françois grimal, Vater des Bräutigams 1742 (C1742-72.2) | Nachname Grimal = Grimal; Vorname François; Geburt möglich 1647–1710; anderer Beruf |
 | 10.8 | françois grimal, Zeuge/Zeugin 1737 (C1737b-52.2) | françois grimal, Vater des Bräutigams 1742 (C1742-72.2) | Nachname Grimal = Grimal; Vorname François; Geburt möglich 1647–1710; anderer Beruf |
 | 10.8 | françois grimal, Zeuge/Zeugin 1738 (C1738-33.10) | françois grimal, Vater des Bräutigams 1742 (C1742-72.2) | Nachname Grimal = Grimal; Vorname François; Geburt möglich 1648–1710; anderer Beruf |
 | 10.8 | françois grimal, Zeuge/Zeugin 1738 (C1738-91.2) | françois grimal, Vater des Bräutigams 1742 (C1742-72.2) | Nachname Grimal = Grimal; Vorname François; Geburt möglich 1648–1710; anderer Beruf |
+| 10.8 | pierre Lacombe, Kind 1739 (C1739-9.1) | Pierre Lacombe praticien, Zeuge/Zeugin 1760 (S1760-1.7) | Nachname Lacombe = Lacombe; Vorname Pierre; Geburt 1739; gleicher Ort |
 | 10.8 | iean amiel, Zeuge/Zeugin 1730 (LC1730-1.3) | iean amiel, Zeuge/Zeugin 1730 (LC1730-5.5) | Nachname Amiel = Amiel; Vorname Jean; Geburt möglich 1640–1716; beide Male Zeuge |
 | 10.8 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | iean lagarde, Zeuge/Zeugin 1730 (LC1730-4.6) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1640–1716; beide Male Zeuge |
 | 10.8 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | iean lagarde, Zeuge/Zeugin 1730 (LC1730-11.6) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1640–1716; beide Male Zeuge |
@@ -2039,18 +2043,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.8 | jeanne roques, Mutter 1736 (MS1735-26.3) | jeanne roques, Patin 1737 (C1737a-48.5) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1721 |
 | 10.8 | jeanne roques, Mutter 1736 (MS1735-27.3) | jeanne roques, Patin 1737 (C1737a-48.5) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1721 |
 | 10.8 | jeanne roques, Patin 1737 (C1737a-48.5) | Jeanne Roques, verstorben 1742 (C1742-42.1) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1698 |
-| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuairou, Zeuge/Zeugin 1740 (C1740-42.3) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1650–1717; beide Male Zeuge |
-| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1649–1717; beide Male Zeuge |
-| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1650–1717; beide Male Zeuge |
-| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1651–1717; beide Male Zeuge |
-| 10.8 | pierre Longuairou, Zeuge/Zeugin 1740 (C1740-42.3) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1726; beide Male Zeuge |
-| 10.8 | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1725; beide Male Zeuge |
-| 10.8 | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1725; beide Male Zeuge |
-| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1726; beide Male Zeuge |
-| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1726; beide Male Zeuge |
-| 10.8 | pierre bonet, Kind 1740 (C1740-86.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonet ~ Bonnet (95%); Vorname Pierre; Geburt 1740; gleicher Ort |
-| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1727; beide Male Zeuge |
-| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 10.8 | Marie Verbié, Kind 1731 (MS1731-3.1) | marie berbié, Patin 1741 (C1741-145.5) | Nachname Berbié = Berbié; Vorname Marie; Geburt 1731 |
 | 10.8 | Marie Verbie, Patin 1731 (MS1731-3.5) | Marie berbié, Patin 1734 (MS1732-20.5) | Nachname Berbié = Berbié; Vorname Marie; Geburt möglich 1649–1724 |
 | 10.8 | Marie Verbie, Patin 1731 (MS1731-3.5) | marie berbié, Braut 1738 (MS1737-23.2) | Nachname Berbié = Berbié; Vorname Marie; Geburt möglich 1678–1724 |
@@ -2063,6 +2055,18 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.8 | marie roques, Mutter 1740 (C1740-19.3) | marie roques, Patin 1740 (C1740-151.5) | Nachname Roques = Roques; Vorname Marie; Geburt möglich 1690–1725 |
 | 10.8 | marie roques, Mutter 1740 (C1740-43.3) | marie roques, Patin 1740 (C1740-151.5) | Nachname Roques = Roques; Vorname Marie; Geburt möglich 1690–1725 |
 | 10.8 | marie berbié, Patin 1741 (C1741-145.5) | marie berbié, Mutter 1741 (C1741-148.3) | Nachname Berbié = Berbié; Vorname Marie; Geburt möglich 1691–1726 |
+| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuairou, Zeuge/Zeugin 1740 (C1740-42.3) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1650–1717; beide Male Zeuge |
+| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1649–1717; beide Male Zeuge |
+| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1650–1717; beide Male Zeuge |
+| 10.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1651–1717; beide Male Zeuge |
+| 10.8 | pierre Longuairou, Zeuge/Zeugin 1740 (C1740-42.3) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1726; beide Male Zeuge |
+| 10.8 | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1725; beide Male Zeuge |
+| 10.8 | pierre Longairou, Zeuge/Zeugin 1739 (C1739-71.4) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1725; beide Male Zeuge |
+| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1726; beide Male Zeuge |
+| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1740 (C1740-55.3) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1726; beide Male Zeuge |
+| 10.8 | pierre bonet, Kind 1740 (C1740-86.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonet ~ Bonnet (95%); Vorname Pierre; Geburt 1740; gleicher Ort |
+| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1651–1727; beide Male Zeuge |
+| 10.8 | pierre Longuayrou, Zeuge/Zeugin 1741 (C1741-89.9) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 10.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1721; gleicher Beruf; anderer Ort |
 | 10.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé, Bräutigam 1741 (C1741-18.1) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1671–1721; gleicher Beruf; anderer Ort |
 | 10.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé, Vater des Bräutigams 1741 (C1741-18.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1645–1709; gleicher Beruf; anderer Ort |
@@ -2235,21 +2239,24 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.7 | jean miquel, Vater 1737 (C1737b-43.2) | jean miquel, Vertreter des Paten 1738 (C1738-156.5) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.7 | jean miquel, Vater 1737 (C1737b-43.2) | jean miquel, Pate 1739 (C1739-84.4) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.7 | jean miquel, Vertreter des Paten 1738 (C1738-156.5) | jean miquel, Pate 1739 (C1739-84.4) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1654–1726; gleicher Beruf |
-| 10.7 | marie de cabos, Braut 1730 (R1730-29.2) | marie cabos, Patin 1741 (C1741-197.5) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1670–1717 |
-| 10.7 | marie cabos, Mutter 1737 (C1737a-35.3) | marie cabos, Patin 1741 (C1741-197.5) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1687–1722 |
 | 10.7 | marie souillé de gleye, Patin 1740 (C1740-145.5) | marie souillé, Mutter der Braut 1742 (C1742-118.6) | Nachname Souillé = Souillé; Vorname Marie; Geburt möglich 1655–1712 |
-| 10.7 | marie cabos, Patin 1741 (C1741-197.5) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1734 |
+| 10.7 | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-8.4) | Nachname Deilles ~ Deilhes (96%); Vorname Guillaume; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 10.7 | Jeanne Carbounél dit beletou, verstorben 1731 (MS1731-6.1) | jeanne carbonel, Mutter des Bräutigams 1737 (C1737-12.4) | Nachname Carbonnel = Carbonnel; Vorname Jeanne; Geburt möglich 1680–1692; anderer Ort |
 | 10.7 | Jeanne benech, Kind 1731 (R1731-5.1) | jeanne benech, Patin 1787 (MS1787-7.5) | Nachname Benech = Benech; Vorname Jeanne; Geburt 1731; anderer Ort |
 | 10.7 | demoiselle jeanne de descousis, Patin 1737 (C1737a-14.5) | jeanne descousis de sables, Patin 1740 (C1740-26.5) | Nachname Descousis = Descousis; Vorname Jeanne; Geburt möglich 1655–1730; Lesung unsicher (C1740-26.5) |
 | 10.7 | jeanne sabatié, Patin 1738 (C1738-72.5) | jeanne sabatié, Mutter der Braut 1741 (C1741-29.6) | Nachname Sabatié = Sabatié; Vorname Jeanne; Geburt möglich 1653–1711; anderer Ort |
 | 10.7 | jeanne benech, Braut 1741 (C1741-176.4) | jeanne benech, Patin 1787 (MS1787-7.5) | Nachname Benech = Benech; Vorname Jeanne; Geburt möglich 1702–1728; anderer Ort |
-| 10.7 | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | guillaume deilhes, Zeuge/Zeugin 1741 (C1741-8.4) | Nachname Deilles ~ Deilhes (96%); Vorname Guillaume; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
-| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne Martin, Patin 1739 (C1739-192.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1654–1730 |
-| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne martin, Mutter 1747 (C1747-2.3) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1697–1730 |
-| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1662–1730 |
-| 10.7 | jeanne Martin, Patin 1739 (C1739-192.5) | jeanne martin, Mutter 1747 (C1747-2.3) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1697–1732 |
-| 10.7 | jeanne Martin, Patin 1739 (C1739-192.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1662–1732 |
+| 10.7 | antoine bede, Kind 1730 (LC1730-2.1) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730 |
+| 10.7 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1655–1714 |
+| 10.7 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1655–1714 |
+| 10.7 | antoine bede, verstorben 1730 (LC1730-9.1) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713 |
+| 10.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1716 |
+| 10.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1716 |
+| 10.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1716 |
+| 10.7 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1716 |
+| 10.7 | d'Antoine fournié, Zeuge/Zeugin 1737 (C1737b-37.2) | Antoine fournié, Bräutigam 1741 (C1741-24.1) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1671–1723; anderer Beruf; gleicher Ort |
+| 10.7 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1723 |
+| 10.7 | antoine Bédé, Vater 1787 (MS1787-4.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1771 |
 | 10.7 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean bosq, Zeuge/Zeugin 1737 (C1737a-24.4) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.7 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean bosq, Zeuge/Zeugin 1737 (C1737a-82.10) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.7 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean bosq, Zeuge/Zeugin 1737 (C1737b-22.4) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1647–1723; beide Male Zeuge |
@@ -2301,56 +2308,28 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.7 | jean dumas, Zeuge/Zeugin 1740 (C1740-161.2) | jean dumas, Zeuge/Zeugin 1741 (C1741-77.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1651–1726; beide Male Zeuge |
 | 10.7 | jean dumas, Zeuge/Zeugin 1740 (C1740-161.2) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1651–1726; beide Male Zeuge |
 | 10.7 | jean dumas, Zeuge/Zeugin 1741 (C1741-77.4) | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1651–1727; beide Male Zeuge |
-| 10.6 | antoine bede, Kind 1730 (LC1730-2.1) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730 |
-| 10.6 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1655–1714 |
-| 10.6 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1655–1714 |
-| 10.6 | antoine bede, verstorben 1730 (LC1730-9.1) | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713 |
-| 10.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1716 |
-| 10.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1716 |
-| 10.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1716 |
-| 10.6 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1716 |
-| 10.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1727 |
-| 10.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
-| 10.6 | d'Antoine fournié, Zeuge/Zeugin 1737 (C1737b-37.2) | Antoine fournié, Bräutigam 1741 (C1741-24.1) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1671–1723; anderer Beruf; gleicher Ort |
-| 10.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1650–1706 |
-| 10.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1651–1706 |
-| 10.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1727 |
-| 10.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
-| 10.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722 |
-| 10.6 | d'Antoine cavalié, Vater 1740 (C1740-157.2) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1724 |
-| 10.6 | Antoine cavalié, Pate 1739 (C1739-55.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1727 |
-| 10.6 | Antoine cavalié, Pate 1739 (C1739-55.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
-| 10.6 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1723 |
-| 10.6 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1726 |
-| 10.6 | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1727 |
-| 10.6 | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1727 |
-| 10.6 | antoine Bédé, Vater 1787 (MS1787-4.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1771 |
+| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne Martin, Patin 1739 (C1739-192.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1654–1730 |
+| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne martin, Mutter 1747 (C1747-2.3) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1697–1730 |
+| 10.7 | jeanne martin, Patin 1737 (C1737b-30.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1662–1730 |
+| 10.7 | jeanne Martin, Patin 1739 (C1739-192.5) | jeanne martin, Mutter 1747 (C1747-2.3) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1697–1732 |
+| 10.7 | jeanne Martin, Patin 1739 (C1739-192.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Martin = Martin; Vorname Jeanne; Geburt möglich 1662–1732 |
 | 10.6 | marie benech, Kind 1729 (R1729b-15.1) | marie benech, Patin 1788 (MS1787-22.5) | Nachname Benech = Benech; Vorname Marie; Geburt 1729; anderer Ort |
 | 10.6 | marie sabes, Patin 1730 (R1730-15.5) | marie de saby, Mutter 1730 (R1730-46.3) | Nachname Saby = Saby; Vorname Marie; Geburt möglich 1680–1715; Lesung unsicher (R1730-15.5) |
 | 10.6 | marie quilhau, Patin 1737 (C1737-19.5) | marie guilhau, Patin 1741 (C1741-95.5) | Nachname Guilhau = Guilhau; Vorname Marie; Geburt möglich 1656–1730; Lesung unsicher (C1737-19.5) |
 | 10.6 | Marie vignes, Patin 1740 (C1740-22.5) | Marie vignes, Mutter 1740 (C1740-49.3) | Nachname Vignes = Vignes; Vorname Marie; Geburt möglich 1690–1725; anderer Ort |
 | 10.6 | Marie Sicard, Kind 1740 (C1740-105.1) | marie sicard, verstorben 1788 (MS1787-17.1) | Nachname Sicard = Sicard; Vorname Marie; Geburt 1740; anderer Ort |
 | 10.6 | Marie Linon, Kind 1747 (C1747-1.1) | demoiselle marie linon, Mutter 1787 (MS1787-6.3) | Nachname Linon = Linon; Vorname Marie; Geburt 1747; anderer Ort |
-| 10.6 | jeanne archetes, Mutter 1737 (C1737b-1.3) | Anne jeanne d'Archetes de gerlié, Patin 1741 (C1741-106.6) | Nachname Archetes = Archetes; Vorname Jeanne ~ Anne-Jeanne; Geburt möglich 1687–1722 |
-| 10.6 | jeanne marie roumegous, Patin 1740 (C1740-123.5) | marie jeanne roumegous, Vertreterin der Patin 1740 (C1740-147.7) | Nachname Roumégous = Roumégous; Vorname Jeanne-Marie ~ Marie-Jeanne; Geburt möglich 1655–1728 |
-| 10.6 | jeanne Marie linon / marie linon, Patin 1747 (C1747-1.5) | demoiselle marie linon, Mutter 1787 (MS1787-6.3) | Nachname Linon = Linon; Vorname Jeanne Marie ~ Marie; Geburt möglich 1737–1740 |
-| 10.6 | jeanne catherine lafargue, Patin 1787 (MS1787-2.5) | jeanne lafargue, Mutter 1789 (MS1787-42.3) | Nachname Lafargue = Lafargue; Vorname Jeanne Catherine ~ Jeanne; Geburt möglich 1739–1774 |
 | 10.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1652–1723; gleicher Beruf |
 | 10.6 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean pierre grieumard, Vater 1738 (C1738-45.2) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722; gleicher Beruf |
 | 10.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Pate 1739 (C1739-4.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1654–1723; gleicher Beruf |
 | 10.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Pate 1740 (C1740-15.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1655–1723; gleicher Beruf |
 | 10.6 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1647–1723; gleicher Beruf |
-| 10.6 | margueritte sales, Patin 1739 (C1739-86.5) | Margueritte Sales, verstorben 1740 (C1740-13.1) | Nachname Sales = Salès; Vorname Marguerite; Geburt möglich 1654–1670; wäre 1739 mindestens 69 Jahre alt |
 | 10.6 | demoiselle marie Martin de brandoui, Patin 1737 (C1737a-20.5) | marie Martin, Patin 1738 (C1738-84.5) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1653–1730 |
 | 10.6 | demoiselle marie Martin de brandoui, Patin 1737 (C1737a-20.5) | marie Martin, Mutter des Bräutigams 1741 (C1741-193.3) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1652–1711 |
 | 10.6 | marie Martin, Patin 1738 (C1738-84.5) | marie Martin, Mutter des Bräutigams 1741 (C1741-193.3) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1653–1711 |
 | 10.6 | marie martin, Patin 1741 (C1741-76.5) | marie Martin, Mutter des Bräutigams 1741 (C1741-193.3) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1656–1711 |
-| 10.6 | toinette delpech, Patin 1730 (R1730-11.5) | Toinete de Delpech vefve, verstorben 1731 (R1731-12.1) | Nachname Delpech = Delpech; Vorname Antoinette; Geburt möglich 1663–1679 |
-| 10.6 | toinette bernadou, Mutter 1738 (C1738b-21.3) | toinette bernadou, Mutter 1739 (C1739-69.3) | Nachname Bernadou = Bernadou; Vorname Antoinette; Geburt möglich 1689–1723; gleicher Ort; anderer Ehepartner |
-| 10.6 | toinete Laserre, Mutter 1737 (C1737b-14.3) | toinette Laserre, Mutter 1739 (C1739-139.3) | Nachname Laserre = Laserre; Vorname Antoinette; Geburt möglich 1689–1722; gleicher Ort; anderer Ehepartner |
-| 10.6 | toinete dalmus, Braut 1737 (C1737b-38.2) | toinete d'Almus, Mutter des Bräutigams 1738 (C1738-20.3) | Nachname Dalmus = Dalmus; Vorname Antoinette; Geburt möglich 1677–1708; gleicher Ort; anderer Ehepartner |
-| 10.6 | toinete vaysset, Mutter 1738 (C1738-1.3) | toinette vaysset, Mutter 1739 (C1739-194.3) | Nachname Vaysset = Vaysset; Vorname Antoinette; Geburt möglich 1689–1723; gleicher Ort; anderer Ehepartner |
+| 10.6 | margueritte sales, Patin 1739 (C1739-86.5) | Margueritte Sales, verstorben 1740 (C1740-13.1) | Nachname Sales = Salès; Vorname Marguerite; Geburt möglich 1654–1670; wäre 1739 mindestens 69 Jahre alt |
 | 10.6 | pierre molinié hote, Vater 1737 (C1737a-33.2) | pierre molinié, Zeuge/Zeugin 1739 (C1739-7.7) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1662–1721 |
 | 10.6 | pierre pradines, Zeuge/Zeugin 1737 (C1737b-4.3) | pierre pradine, Pate 1740 (C1740-73.4) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1655–1723 |
 | 10.6 | pierre pradines, Zeuge/Zeugin 1737 (C1737b-4.3) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1723 |
@@ -2365,6 +2344,28 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.6 | pierre molinié, Vater der Braut 1739 (C1739-13.5) | pierre Molinié, Zeuge/Zeugin 1741 (C1741-12.4) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1651–1707 |
 | 10.6 | pierre pradines, Zeuge/Zeugin 1739 (C1739-13.9) | pierre pradine, Zeuge/Zeugin 1739 (C1739-172.5) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1649–1725; anderer Beruf; beide Male Zeuge |
 | 10.6 | pierre pradines, Zeuge/Zeugin 1739 (C1739-13.9) | pierre pradines, Zeuge/Zeugin 1740 (C1740-18.3) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1650–1725; anderer Beruf; beide Male Zeuge |
+| 10.6 | jeanne archetes, Mutter 1737 (C1737b-1.3) | Anne jeanne d'Archetes de gerlié, Patin 1741 (C1741-106.6) | Nachname Archetes = Archetes; Vorname Jeanne ~ Anne-Jeanne; Geburt möglich 1687–1722 |
+| 10.6 | jeanne marie roumegous, Patin 1740 (C1740-123.5) | marie jeanne roumegous, Vertreterin der Patin 1740 (C1740-147.7) | Nachname Roumégous = Roumégous; Vorname Jeanne-Marie ~ Marie-Jeanne; Geburt möglich 1655–1728 |
+| 10.6 | jeanne Marie linon / marie linon, Patin 1747 (C1747-1.5) | demoiselle marie linon, Mutter 1787 (MS1787-6.3) | Nachname Linon = Linon; Vorname Jeanne Marie ~ Marie; Geburt möglich 1737–1740 |
+| 10.6 | jeanne catherine lafargue, Patin 1787 (MS1787-2.5) | jeanne lafargue, Mutter 1789 (MS1787-42.3) | Nachname Lafargue = Lafargue; Vorname Jeanne Catherine ~ Jeanne; Geburt möglich 1739–1774 |
+| 10.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1727 |
+| 10.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
+| 10.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1650–1706 |
+| 10.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1651–1706 |
+| 10.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1727 |
+| 10.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
+| 10.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722 |
+| 10.6 | d'Antoine cavalié, Vater 1740 (C1740-157.2) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1724 |
+| 10.6 | Antoine cavalié, Pate 1739 (C1739-55.4) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1727 |
+| 10.6 | Antoine cavalié, Pate 1739 (C1739-55.4) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1728 |
+| 10.6 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1726 |
+| 10.6 | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1727 |
+| 10.6 | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1727 |
+| 10.6 | toinette delpech, Patin 1730 (R1730-11.5) | Toinete de Delpech vefve, verstorben 1731 (R1731-12.1) | Nachname Delpech = Delpech; Vorname Antoinette; Geburt möglich 1663–1679 |
+| 10.6 | toinette bernadou, Mutter 1738 (C1738b-21.3) | toinette bernadou, Mutter 1739 (C1739-69.3) | Nachname Bernadou = Bernadou; Vorname Antoinette; Geburt möglich 1689–1723; gleicher Ort; anderer Ehepartner |
+| 10.6 | toinete Laserre, Mutter 1737 (C1737b-14.3) | toinette Laserre, Mutter 1739 (C1739-139.3) | Nachname Laserre = Laserre; Vorname Antoinette; Geburt möglich 1689–1722; gleicher Ort; anderer Ehepartner |
+| 10.6 | toinete dalmus, Braut 1737 (C1737b-38.2) | toinete d'Almus, Mutter des Bräutigams 1738 (C1738-20.3) | Nachname Dalmus = Dalmus; Vorname Antoinette; Geburt möglich 1677–1708; gleicher Ort; anderer Ehepartner |
+| 10.6 | toinete vaysset, Mutter 1738 (C1738-1.3) | toinette vaysset, Mutter 1739 (C1739-194.3) | Nachname Vaysset = Vaysset; Vorname Antoinette; Geburt möglich 1689–1723; gleicher Ort; anderer Ehepartner |
 | 10.6 | Marie roumegous, Patin 1739 (C1739-88.5) | Marie jeanne roumegous, Patin 1740 (C1740-24.5) | Nachname Roumégous = Roumégous; Vorname Marie ~ Marie-Jeanne; Geburt möglich 1655–1732 |
 | 10.6 | Marie roumegous, Patin 1739 (C1739-88.5) | jeanne marie roumegous, Patin 1740 (C1740-123.5) | Nachname Roumégous = Roumégous; Vorname Marie ~ Jeanne-Marie; Geburt möglich 1655–1732 |
 | 10.6 | Marie roumegous, Patin 1739 (C1739-88.5) | marie jeanne roumegous, Vertreterin der Patin 1740 (C1740-147.7) | Nachname Roumégous = Roumégous; Vorname Marie ~ Marie-Jeanne; Geburt möglich 1655–1728 |
@@ -2403,12 +2404,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.6 | pierre ruans, Pate 1739 (C1739-96.4) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1679–1693 |
 | 10.6 | pierre ruans, Pate 1739 (C1739-96.4) | pierre ruans, Zeuge/Zeugin 1741 (C1741-174.2) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1654–1727 |
 | 10.6 | d'hugues Lonjou, Vater 1742 (C1742-36.2) | jean hugues Lonjou, zeigt den Tod an 1797 (C1797-6.2) | Nachname Lonjou = Lonjou; Vorname Hugues ~ Jean Hugues; Geburt möglich 1707–1726; wäre 1797 mindestens 71 Jahre alt; anderer Beruf; anderer Ort |
+| 10.6 | marie de cabos, Braut 1730 (R1730-29.2) | marie cabos, Patin 1741 (C1741-197.5) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1670–1717 |
+| 10.6 | marie cabos, Mutter 1737 (C1737a-35.3) | marie cabos, Patin 1741 (C1741-197.5) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1687–1722 |
+| 10.6 | marie cabos, Patin 1741 (C1741-197.5) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1734 |
 | 10.6 | bernard rols, Bräutigam 1742 (C1742-14.1) | bernard sol, Pate 1742 (C1742-133.4) | Nachname Rols ~ Sol (82%); Vorname Bernard; Geburt möglich 1672–1727 |
-| 10.5 | bernard sol, Pate 1739 (C1739-64.4) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1727 |
-| 10.5 | bernard sol, Pate 1741 (C1741-114.4) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1727 |
-| 10.5 | thoinette Miquel, Patin 1734 (MS1732-22.5) | toinette miquel, Mutter 1738 (C1738-138.3) | Nachname Miquel = Miquel; Vorname Antoinette; Geburt möglich 1688–1723; anderer Ort |
+| 10.6 | bernard sol, Pate 1739 (C1739-64.4) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1727 |
+| 10.6 | bernard sol, Pate 1741 (C1741-114.4) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1727 |
 | 10.5 | françoise besse, verstorben 1738 (C1738b-22.1) | françoise bessede, verstorben 1740 (C1740-46.1) | Nachname Besse ~ Bessède (96%); Vorname Françoise; Geburt möglich 1648–1666; gleicher Ort; anderer Ehepartner |
-| 10.5 | demoiselle jeanne Rullié de vigourdan, Patin 1737 (C1737-24.6) | jeanne rulié, Mutter 1738 (C1738-77.3) | Nachname Rullié ~ Rulié (97%); Vorname Jeanne; Geburt möglich 1688–1723 |
+| 10.5 | thoinette Miquel, Patin 1734 (MS1732-22.5) | toinette miquel, Mutter 1738 (C1738-138.3) | Nachname Miquel = Miquel; Vorname Antoinette; Geburt möglich 1688–1723; anderer Ort |
 | 10.5 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-67.4) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1649–1725; beide Male Zeuge |
 | 10.5 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-107.4) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1649–1725; beide Male Zeuge |
 | 10.5 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-64.3) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1650–1725; beide Male Zeuge |
@@ -2428,6 +2431,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.5 | pierre moles, Zeuge/Zeugin 1741 (C1741-22.8) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 10.5 | pierre moles, Zeuge/Zeugin 1741 (C1741-29.8) | jean pierre Moles, Zeuge/Zeugin 1742 (C1742-47.5) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 10.5 | pierre moles, Zeuge/Zeugin 1741 (C1741-29.8) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
+| 10.5 | demoiselle jeanne Rullié de vigourdan, Patin 1737 (C1737-24.6) | jeanne rulié, Mutter 1738 (C1738-77.3) | Nachname Rullié ~ Rulié (97%); Vorname Jeanne; Geburt möglich 1688–1723 |
 | 10.5 | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | jean veyrés, Zeuge/Zeugin 1741 (C1741-133.5) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
 | 10.5 | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | jean veyrés, Zeuge/Zeugin 1741 (C1741-134.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
 | 10.5 | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | jean veyrés, Zeuge/Zeugin 1741 (C1741-149.3) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
@@ -2436,9 +2440,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.5 | jean veyrés, Zeuge/Zeugin 1741 (C1741-134.4) | jean veyrés, Zeuge/Zeugin 1741 (C1741-149.3) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1727; beide Male Zeuge |
 | 10.5 | suzanne delbrel, Mutter 1730 (R1730-36.3) | susanne delbreil, Mutter 1742 (C1742-159.3) | Nachname Delbrel ~ Delbreil (96%); Vorname Suzanne; Geburt möglich 1692–1715; anderer Ort; anderer Ehepartner |
 | 10.5 | pierre Aldoua [?] tisseran, Zeuge/Zeugin 1737 (C1737-8.9) | pierre Aldouart, Ehemann 1738 (C1738-48.2) | Nachname Aldoua ~ Aldouart (83%); Vorname Pierre; Geburt möglich 1647–1720; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737-8.9) |
-| 10.5 | pierre guibert Laboureur, Zeuge/Zeugin 1737 (C1737-17.4) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711; gleicher Beruf |
-| 10.5 | pierre bouyssi, Bräutigam 1740 (C1740-69.1) | pierre boussi, Pate 1741 (C1741-5.4) | Nachname Bouyssi ~ Boussi (86%); Vorname Pierre; Geburt möglich 1670–1725; gleicher Beruf |
-| 10.5 | pierre boussi, Pate 1741 (C1741-5.4) | pierre bouyssi, Zeuge/Zeugin 1741 (C1741-185.3) | Nachname Boussi ~ Bouyssi (86%); Vorname Pierre; Geburt möglich 1656–1727; gleicher Beruf |
 | 10.5 | pierre massip, Zeuge/Zeugin 1737 (C1737-1.4) | pierre massip, Zeuge/Zeugin 1737 (C1737b-10.7) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.5 | pierre massip, Zeuge/Zeugin 1737 (C1737-1.4) | pierre massip, Zeuge/Zeugin 1737 (C1737b-51.10) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.5 | pierre massip, Zeuge/Zeugin 1737 (C1737-1.4) | pierre massip, Zeuge/Zeugin 1738 (C1738-101.4) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1648–1723; beide Male Zeuge |
@@ -2451,6 +2452,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.5 | pierre massip, Zeuge/Zeugin 1738 (C1738-101.4) | pierre massip, Zeuge/Zeugin 1739 (C1739-62.10) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1649–1724; beide Male Zeuge |
 | 10.5 | pierre massip, Zeuge/Zeugin 1738 (C1738-101.4) | pierre massip, Zeuge/Zeugin 1741 (C1741-128.5) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1651–1724; beide Male Zeuge |
 | 10.5 | pierre massip, Zeuge/Zeugin 1739 (C1739-62.10) | pierre massip, Zeuge/Zeugin 1741 (C1741-128.5) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1651–1725; beide Male Zeuge |
+| 10.5 | pierre guibert Laboureur, Zeuge/Zeugin 1737 (C1737-17.4) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711; gleicher Beruf |
+| 10.5 | pierre bouyssi, Bräutigam 1740 (C1740-69.1) | pierre boussi, Pate 1741 (C1741-5.4) | Nachname Bouyssi ~ Boussi (86%); Vorname Pierre; Geburt möglich 1670–1725; gleicher Beruf |
+| 10.5 | pierre boussi, Pate 1741 (C1741-5.4) | pierre bouyssi, Zeuge/Zeugin 1741 (C1741-185.3) | Nachname Boussi ~ Bouyssi (86%); Vorname Pierre; Geburt möglich 1656–1727; gleicher Beruf |
 | 10.5 | françoise periés, Mutter 1738 (C1738-102.3) | françoise paris, Vertreterin der Patin 1739 (C1739-10.6) | Nachname Periés ~ Paris (85%); Vorname Françoise; Geburt möglich 1688–1723 |
 | 10.5 | françoise periés, Mutter 1738 (C1738-102.3) | françoise paris, Patin 1739 (C1739-85.6) | Nachname Periés ~ Paris (85%); Vorname Françoise; Geburt möglich 1688–1723 |
 | 10.5 | françoise periés, Mutter 1738 (C1738-102.3) | françoise paris, Patin 1739 (C1739-108.5) | Nachname Periés ~ Paris (85%); Vorname Françoise; Geburt möglich 1688–1723 |
@@ -2476,6 +2480,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.4 | d'Antoine baysse, Zeuge/Zeugin 1740 (C1740-33.3) | antoine besse, Zeuge/Zeugin 1741 (C1741-176.10) | Nachname Baysse ~ Besse (96%); Vorname Antoine; Geburt möglich 1651–1726; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.4 | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | antoine besse, Zeuge/Zeugin 1741 (C1741-176.10) | Nachname Bessède ~ Besse (96%); Vorname Antoine; Geburt möglich 1651–1727; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.4 | d'Antoine beccays, Zeuge/Zeugin 1742 (C1742-28.2) | antoine bec, Zeuge/Zeugin 1788 (MS1787-9.10) | Nachname Beccays ~ Bec (96%); Vorname Antoine; Geburt möglich 1698–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 10.4 | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | guillaume fournié, Pate 1742 (C1742-104.4) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
+| 10.4 | guillaume fournié, Pate 1742 (C1742-104.4) | guillaume fournié, Zeuge/Zeugin 1742 (C1742-114.8) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1728; einer unterschreibt, der andere kann es nicht |
+| 10.4 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Zeuge/Zeugin 1739 (C1739-72.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1652–1725 |
+| 10.4 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1657–1730 |
+| 10.4 | pierre cros, Vater 1738 (C1738-78.2) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1663–1722 |
+| 10.4 | pierre cros, Pate 1739 (C1739-162.4) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1657–1732 |
 | 10.4 | ieanne de barte, Patin 1730 (LC1730-15.5) | jeanne barte, Mutter der Braut 1737 (C1737b-10.6) | Nachname Barthe ~ Barte (96%); Vorname Jeanne; Geburt möglich 1645–1707 |
 | 10.4 | ieanne de barte, Patin 1730 (LC1730-15.5) | jeanne barthes, Patin 1738 (C1738-121.5) | Nachname Barthe ~ Barthes (96%); Vorname Jeanne; Geburt möglich 1653–1723 |
 | 10.4 | jeanne courdesse, Braut 1737 (C1737a-32.2) | jeanne bayol de courtés, Patin 1747 (C1747-3.5) | Nachname Courdesse ~ Courtés (96%); Vorname Jeanne; Geburt möglich 1706–1714 |
@@ -2493,25 +2503,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.4 | jeanne bec, Patin 1740 (C1740-177.5) | Jeanne beccays, verstorben 1742 (C1742-28.1) | Nachname Bec ~ Beccays (96%); Vorname Jeanne; Geburt möglich 1669–1685 |
 | 10.4 | jeanne béc de berbié, Patin 1741 (C1741-187.5) | Jeanne beccays, verstorben 1742 (C1742-28.1) | Nachname Bec ~ Beccays (96%); Vorname Jeanne; Geburt möglich 1669–1685 |
 | 10.4 | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | jeanne bayol de courtés, Patin 1747 (C1747-3.5) | Nachname Courdesse ~ Courtés (96%); Vorname Jeanne; Geburt möglich 1662–1712 |
-| 10.4 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Zeuge/Zeugin 1739 (C1739-72.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1652–1725 |
-| 10.4 | Pierre cros, Pate 1737 (C1737b-60.4) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1657–1730 |
-| 10.4 | pierre cros, Vater 1738 (C1738-78.2) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1663–1722 |
-| 10.4 | pierre cros, Pate 1739 (C1739-162.4) | pierre cros, Pate 1742 (C1742-108.4) | Nachname Cros = Cros; Vorname Pierre; Geburt möglich 1657–1732 |
-| 10.4 | guillaume fournié, Zeuge/Zeugin 1741 (C1741-58.2) | guillaume fournié, Pate 1742 (C1742-104.4) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
-| 10.4 | guillaume fournié, Pate 1742 (C1742-104.4) | guillaume fournié, Zeuge/Zeugin 1742 (C1742-114.8) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1657–1728; einer unterschreibt, der andere kann es nicht |
 | 10.4 | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1652–1723; beide Male Zeuge |
 | 10.4 | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-82.10) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1652–1723; beide Male Zeuge |
 | 10.4 | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-82.10) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1652–1728; beide Male Zeuge |
-| 10.4 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1679–1714 |
-| 10.4 | Jeanne soulié, Mutter 1730 (R1730-40.3) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1715 |
-| 10.4 | Jeanne de soulié, Braut 1731 (R1731-11.4) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1671–1718 |
-| 10.4 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741 |
-| 10.4 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741 |
-| 10.4 | jeanne teulieres, Braut 1755 (MS1755-7.2) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1742 |
-| 10.4 | jeanne teulieres, Braut 1755 (MS1755-7.2) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1742 |
-| 10.4 | jeanne teulieres, Patin 1788 (MS1787-12.6) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
-| 10.4 | jeanne teulieres, Patin 1788 (MS1787-12.6) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
-| 10.4 | jeanne teulieres, Patin 1788 (MS1787-23.5) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
 | 10.4 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean verbier, Pate 1737 (MS1737-14.4) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715; gleicher Ort |
 | 10.4 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean berbié, Zeuge/Zeugin 1738 (MS1737-23.8) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715; gleicher Ort |
 | 10.4 | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | jean berbié, Zeuge/Zeugin 1738 (MS1737-23.8) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
@@ -2546,6 +2540,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.4 | jean Roques, Zeuge/Zeugin 1739 (C1739-172.4) | Jean roques, Zeuge/Zeugin 1741 (C1741-158.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1651–1725; beide Male Zeuge |
 | 10.4 | jean Roques, Zeuge/Zeugin 1739 (C1739-172.4) | Jean roques, Zeuge/Zeugin 1741 (C1741-158.5) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1651–1725; beide Male Zeuge |
 | 10.4 | jean berbié, Zeuge/Zeugin 1742 (C1742-22.4) | jean berbié, Zeuge/Zeugin 1742 (C1742-161.10) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
+| 10.4 | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1710; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
 | 10.4 | marie de valés, Mutter 1729 (R1729b-5.3) | marie valete, Patin 1731 (R1731-28.5) | Nachname Valès ~ Valette (96%); Vorname Marie; Geburt möglich 1679–1714 |
 | 10.4 | marie miramon, Patin 1730 (R1730-41.5) | marie miramond, Mutter der Braut 1739 (C1739-87.6) | Nachname Miramon ~ Miramond (96%); Vorname Marie; Geburt möglich 1645–1709 |
 | 10.4 | marie de miramon, Patin 1731 (R1731-21.5) | marie miramond, Mutter der Braut 1739 (C1739-87.6) | Nachname Miramon ~ Miramond (96%); Vorname Marie; Geburt möglich 1646–1709 |
@@ -2569,15 +2564,24 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.4 | Marie rousset, Patin 1739 (C1739-147.6) | marie rouzet, Mutter 1741 (C1741-124.3) | Nachname Rousset ~ Rouzet (96%); Vorname Marie; Geburt möglich 1654–1726 |
 | 10.4 | marie Delbreil, Patin 1740 (C1740-99.5) | marie delbrel, Mutter 1771 (R1771-5.3) | Nachname Delbreil ~ Delbrel (96%); Vorname Marie; Geburt möglich 1721–1733 |
 | 10.4 | marie rouzet, Mutter 1741 (C1741-124.3) | Marie rousset, Patin 1741 (C1741-203.5) | Nachname Rouzet ~ Rousset (96%); Vorname Marie; Geburt möglich 1656–1726 |
-| 10.4 | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1710; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 10.4 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1679–1714 |
+| 10.4 | Jeanne soulié, Mutter 1730 (R1730-40.3) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1715 |
+| 10.4 | Jeanne de soulié, Braut 1731 (R1731-11.4) | Jeanne Soulié, Patin 1732 (MS1732-1.2) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1671–1718 |
+| 10.4 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741 |
+| 10.4 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741 |
+| 10.4 | jeanne teulieres, Braut 1755 (MS1755-7.2) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1742 |
+| 10.4 | jeanne teulieres, Braut 1755 (MS1755-7.2) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1742 |
+| 10.4 | jeanne teulieres, Patin 1788 (MS1787-12.6) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
+| 10.4 | jeanne teulieres, Patin 1788 (MS1787-12.6) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
+| 10.4 | jeanne teulieres, Patin 1788 (MS1787-23.5) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt möglich 1703–1781 |
 | 10.4 | Marie tuillieres, Patin 1737 (MS1737-14.5) | marie Teulieres, Patin 1739 (C1739-144.5) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1654–1730 |
 | 10.4 | Marie tuillieres, Patin 1737 (MS1737-14.5) | marie teulieres, Braut 1755 (EV1750-8.2) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1695–1730 |
 | 10.4 | marie teulieres, Mutter 1738 (C1738-17.3) | marie Teulieres, Patin 1739 (C1739-144.5) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1688–1723 |
 | 10.4 | marie Teulieres, Patin 1739 (C1739-144.5) | marie teulieres, Braut 1755 (EV1750-8.2) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1695–1732 |
-| 10.4 | joseph molas, Ehemann 1738 (C1738b-5.2) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1720; gleicher Ort; anderer Ehepartner |
 | 10.4 | jean crantele, Zeuge/Zeugin 1738 (C1738-49.4) | Jean Crantele, Zeuge/Zeugin 1742 (C1742-5.3) | Nachname Crantele ~ Crantelle (98%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 10.3 | pierre Lacombe, Kind 1739 (C1739-9.1) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Pierre ~ Jean Pierre; Geburt 1739; gleicher Ort |
 | 10.3 | guillaume Miquel, Vater 1738 (C1738b-47.2) | guillaume miquel, Pate 1742 (C1742-126.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1663–1722; anderer Beruf |
+| 10.3 | joseph molas, Ehemann 1738 (C1738b-5.2) | joseph moles, Bräutigam 1741 (C1741-26.1) | Nachname Molas ~ Molès (91%); Vorname Joseph; Geburt möglich 1671–1720; gleicher Ort; anderer Ehepartner |
 | 10.3 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | Nachname Bosq = Bosq; Vorname Jean ~ Jean Pierre; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.3 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean pierre bosq, Zeuge/Zeugin 1737 (C1737b-1.5) | Nachname Bosq = Bosq; Vorname Jean ~ Jean-Pierre; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.3 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | jean bosq, Zeuge/Zeugin 1737 (C1737a-24.4) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Jean; Geburt möglich 1647–1723; beide Male Zeuge |
@@ -2633,10 +2637,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.3 | jean Lapeile, Zeuge/Zeugin 1737 (C1737b-34.5) | jean Lapile, Zeuge/Zeugin 1738 (C1738b-47.4) | Nachname Lapeile = Lapeile; Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge; Lesung unsicher (C1737b-34.5) |
 | 10.3 | jean Lapeile, Zeuge/Zeugin 1737 (C1737b-34.5) | jean Lapile, Zeuge/Zeugin 1739 (C1739-24.5) | Nachname Lapeile = Lapeile; Vorname Jean; Geburt möglich 1649–1723; beide Male Zeuge; Lesung unsicher (C1737b-34.5) |
 | 10.3 | jean Lapeile, Zeuge/Zeugin 1737 (C1737b-34.5) | jean lapile, Zeuge/Zeugin 1741 (C1741-143.4) | Nachname Lapeile = Lapeile; Vorname Jean; Geburt möglich 1651–1723; beide Male Zeuge; Lesung unsicher (C1737b-34.5) |
-| 10.3 | jean delpech de La daunague, Vater 1737 (C1737b-44.2) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.3 | jean palot, Vater 1738 (C1738b-31.2) | jean palot, Bräutigam 1741 (C1741-83.1) | Nachname Palot = Palot; Vorname Jean; Geburt möglich 1671–1722; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 10.3 | jean hommé, Vater 1738 (C1738b-45.2) | jean hommé, Vater 1740 (C1740-83.2) | Nachname Hommé = Hommé; Vorname Jean; Geburt möglich 1665–1722; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 10.3 | jean bayol, Vater 1739 (C1739-125.2) | Sr Jean Bayol, Bräutigam 1757 (EV1750-4.1) | Nachname Bayol = Bayol; Vorname Jean; Geburt möglich 1687–1723; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 10.3 | jean delpech de La daunague, Vater 1737 (C1737b-44.2) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.3 | marie de preuot, Braut 1730 (LC1730-5.2) | marie prevot, Patin 1737 (C1737a-80.5) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1670–1717 |
 | 10.3 | marie de preuot, Braut 1730 (LC1730-5.2) | marie prevot, Patin 1737 (C1737b-9.5) | Nachname Prévôt = Prevot; Vorname Marie; Geburt möglich 1670–1717 |
 | 10.3 | marie de preuot, Braut 1730 (LC1730-5.2) | Marie prevot, Patin 1740 (C1740-6.6) | Nachname Prévôt = Prevot; Vorname Marie; Geburt möglich 1670–1717 |
@@ -2688,18 +2692,18 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.3 | Marie Sicard de roumegous, Patin 1740 (C1740-105.5) | Marthe sicard, Patin 1742 (C1742-139.5) | Nachname Sicard = Sicard; Vorname Marie ~ Marthe; Geburt möglich 1657–1733 |
 | 10.3 | jean martin laboureur, Zeuge/Zeugin 1737 (C1737a-7.3) | jean martin d'ardus, Zeuge/Zeugin 1737 (C1737a-39.8) | Nachname Martin = Martin; Vorname Jean; Geburt möglich 1647–1723; beide Male Zeuge |
 | 10.3 | bernard marty, Pate 1730 (R1730-42.6) | bernard martin, Zeuge/Zeugin 1739 (C1739-79.9) | Nachname Marty ~ Martin (80%); Vorname Bernard; Geburt möglich 1649–1723 |
-| 10.3 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1705 |
-| 10.3 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1723 |
-| 10.3 | pierre rival, Pate 1738 (C1738-42.4) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1731 |
-| 10.3 | pierre rival, Pate 1738 (C1738-42.4) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1731 |
-| 10.3 | pierre Rival, Pate 1738 (C1738-90.4) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1731 |
-| 10.3 | pierre Rival, erwähnt 1740 (C1740-138.6) | jean pierre rival, Pate 1741 (C1741-91.5) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1656–1726 |
-| 10.3 | pierre Rival, erwähnt 1740 (C1740-138.6) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1726 |
-| 10.3 | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1728 |
 | 10.3 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | Thomas Lacoste, verstorben 1743 (S1908-17.2) | Nachname Lacau ~ Lacoste (96%); Vorname Louis ~ Thomas; Geburt möglich 1653–1723; anderer Beruf |
 | 10.2 | marie Lacombe, Mutter 1737 (C1737b-35.3) | Marie Lacombe, Patin 1738 (C1738-47.5) | Nachname Lacombe = Lacombe; Vorname Marie; Geburt möglich 1687–1722 |
 | 10.2 | marie Lacombe, Mutter 1737 (C1737b-35.3) | Marie Lacombe de feyt, Patin 1742 (C1742-160.6) | Nachname Lacombe = Lacombe; Vorname Marie; Geburt möglich 1687–1722 |
 | 10.2 | Marie Lacombe, Patin 1738 (C1738-47.5) | Marie Lacombe de feyt, Patin 1742 (C1742-160.6) | Nachname Lacombe = Lacombe; Vorname Marie; Geburt möglich 1657–1731 |
+| 10.2 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1705 |
+| 10.2 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1723 |
+| 10.2 | pierre rival, Pate 1738 (C1738-42.4) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1731 |
+| 10.2 | pierre rival, Pate 1738 (C1738-42.4) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1731 |
+| 10.2 | pierre Rival, Pate 1738 (C1738-90.4) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1654–1731 |
+| 10.2 | pierre Rival, erwähnt 1740 (C1740-138.6) | jean pierre rival, Pate 1741 (C1741-91.5) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1656–1726 |
+| 10.2 | pierre Rival, erwähnt 1740 (C1740-138.6) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1726 |
+| 10.2 | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1728 |
 | 10.2 | pierre souille, Vater 1738 (C1738-7.2) | pierre souillé, Zeuge/Zeugin 1741 (C1741-23.9) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1663–1722 |
 | 10.2 | pierre souille, Vater 1738 (C1738-7.2) | pierre souillé, verstorben 1742 (C1742-143.1) | Nachname Souillé = Souillé; Vorname Pierre; Geburt möglich 1674–1690; anderer Beruf; gleicher Ort |
 | 10.2 | pierre Lacoste, Kind 1739 (C1739-11.1) | feu pierre lacoste brassier, Vater der Braut 1788 (MS1787-9.5) | Nachname Lacoste = Lacoste; Vorname Pierre; Geburt 1739 |
@@ -2719,25 +2723,29 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.2 | Antoine marciel tisseran, Vater der Braut 1737 (C1737-8.5) | Antoine Marciel brassier, verstorben 1737 (C1737a-19.1) | Nachname Marciel = Marciel; Vorname Antoine; Geburt möglich 1647–1667; wäre 1737 mindestens 70 Jahre alt; anderer Beruf; gleicher Ort |
 | 10.2 | d'antoine Calvet, erwähnt 1740 (C1740-137.6) | antoine Calvet, zeigt den Tod an 1797 (C1797-2.2) | Nachname Calvet = Calvet; Vorname Antoine; Geburt möglich 1707–1726; wäre 1797 mindestens 71 Jahre alt |
 | 10.2 | marie Lacoste, verstorben 1771 (R1771-5.1) | marie lacoste, Mutter 1788 (MS1787-10.3) | Nachname Lacoste = Lacoste; Vorname Marie; Geburt möglich 1768–1770; anderer Ort |
-| 10.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719; gleicher Ort |
-| 10.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | Jeanne delpech, verstorben 1739 (C1739-27.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort |
-| 10.2 | Jeanne delpech, verstorben 1739 (C1739-27.1) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort |
-| 10.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719; gleicher Ort |
-| 10.2 | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1711; gleicher Ort |
 | 10.2 | marie lafite, Patin 1729 (R1729b-14.5) | marie Lafite, Mutter 1730 (R1730-31.3) | Nachname Lafite = Lafite; Vorname Marie; Geburt möglich 1680–1715 |
 | 10.2 | marie lafite, Patin 1729 (R1729b-14.5) | Marie laffitte, Patin 1733 (MS1732-5.5) | Nachname Lafite = Lafite; Vorname Marie; Geburt möglich 1648–1722 |
 | 10.2 | marie lafite, Patin 1729 (R1729b-14.5) | marie lafite, Mutter des Bräutigams 1738 (MS1737-23.4) | Nachname Lafite = Lafite; Vorname Marie; Geburt möglich 1644–1708 |
 | 10.2 | marie Lafite, Mutter 1730 (R1730-31.3) | Marie laffitte, Patin 1733 (MS1732-5.5) | Nachname Lafite = Lafite; Vorname Marie; Geburt möglich 1680–1715 |
 | 10.2 | Marie laffitte, Patin 1733 (MS1732-5.5) | marie lafite, Mutter des Bräutigams 1738 (MS1737-23.4) | Nachname Lafite = Lafite; Vorname Marie; Geburt möglich 1648–1708 |
+| 10.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719; gleicher Ort |
+| 10.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | Jeanne delpech, verstorben 1739 (C1739-27.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort |
+| 10.2 | Jeanne delpech, verstorben 1739 (C1739-27.1) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort |
+| 10.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719; gleicher Ort |
+| 10.2 | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1711; gleicher Ort |
+| 10.2 | antoine bede, Kind 1730 (LC1730-2.1) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730; anderer Ort |
+| 10.2 | antoine bede, Kind 1730 (LC1730-2.1) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730; anderer Ort |
+| 10.2 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1714; anderer Ort |
+| 10.2 | antoine bede, verstorben 1730 (LC1730-9.1) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713; anderer Ort |
+| 10.2 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1716; wäre 1788 mindestens 72 Jahre alt; beide Male Zeuge |
+| 10.2 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1716; wäre 1788 mindestens 72 Jahre alt; beide Male Zeuge |
+| 10.2 | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1741; anderer Ort |
 | 10.2 | jean pelissié, Vater 1737 (C1737b-22.2) | jean pelissier, Zeuge/Zeugin 1740 (C1740-182.3) | Nachname Pelissié ~ Pélissier (89%); Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf |
 | 10.2 | Anne Dupeyré, Mutter 1737 (C1737a-40.3) | Anne depeyré, Patin 1742 (C1742-11.5) | Nachname Dupeyré ~ Depeyre (86%); Vorname Anne; Geburt möglich 1687–1722 |
 | 10.2 | d'Anne canhac, Mutter 1742 (C1742-15.3) | Anne canihac de fournié, Patin 1742 (C1742-154.5) | Nachname Canhac ~ Canihac (86%); Vorname Anne; Geburt möglich 1692–1727 |
-| 10.1 | antoine bede, Kind 1730 (LC1730-2.1) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730; anderer Ort |
-| 10.1 | antoine bede, Kind 1730 (LC1730-2.1) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt 1730; anderer Ort |
-| 10.1 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1665–1714; anderer Ort |
-| 10.1 | antoine bede, verstorben 1730 (LC1730-9.1) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1707–1713; anderer Ort |
-| 10.1 | antoine bede, Zeuge/Zeugin 1730 (LC1730-9.4) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1716; wäre 1788 mindestens 72 Jahre alt; beide Male Zeuge |
-| 10.1 | antoine bede, Zeuge/Zeugin 1730 (LC1730-12.6) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1716; wäre 1788 mindestens 72 Jahre alt; beide Male Zeuge |
+| 10.1 | Margueritte Alause, verstorben 1740 (C1740-162.1) | margueritte alause, Mutter der Braut 1742 (C1742-145.6) | Nachname Alause = Alause; Vorname Marguerite; Geburt möglich 1672–1688; gleicher Ort; anderer Ehepartner |
+| 10.1 | Margueritte fort, Mutter der Braut 1741 (C1741-184.6) | margueritte fort, Mutter der Braut 1742 (C1742-10.6) | Nachname Fort = Fort; Vorname Marguerite; Geburt möglich 1632–1711; gleicher Ort; anderer Ehepartner |
+| 10.1 | pierre pradines, Zeuge/Zeugin 1737 (C1737b-4.3) | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1648–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Ort |
 | 10.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1651–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1724; anderer Ort |
@@ -2745,17 +2753,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.1 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1651–1726; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.1 | Antoine cavalié, Zeuge/Zeugin 1741 (C1741-89.11) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1727; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 10.1 | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | antoine cavalié, verstorben 1789 (MS1787-36.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1710–1727; anderer Ort |
-| 10.1 | antoine bedé Meunier, Zeuge/Zeugin 1755 (MS1755-7.8) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1741; anderer Ort |
-| 10.1 | Marie Anne cabos, Kind 1742 (C1742-120.1) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie-Anne ~ Marie; Geburt 1742 |
-| 10.1 | Margueritte Alause, verstorben 1740 (C1740-162.1) | margueritte alause, Mutter der Braut 1742 (C1742-145.6) | Nachname Alause = Alause; Vorname Marguerite; Geburt möglich 1672–1688; gleicher Ort; anderer Ehepartner |
-| 10.1 | Margueritte fort, Mutter der Braut 1741 (C1741-184.6) | margueritte fort, Mutter der Braut 1742 (C1742-10.6) | Nachname Fort = Fort; Vorname Marguerite; Geburt möglich 1632–1711; gleicher Ort; anderer Ehepartner |
-| 10.1 | pierre pradines, Zeuge/Zeugin 1737 (C1737b-4.3) | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1648–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 10.1 | pierre Cabos, Zeuge/Zeugin 1741 (C1741-192.5) | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1682–1727 |
+| 10.1 | pierre cabos, Zeuge/Zeugin 1739 (C1739-143.3) | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1682–1725 |
+| 10.1 | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1682–1723 |
+| 10.1 | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1682–1725 |
 | 10.1 | Jeanne bedé, Patin 1733 (MS1732-14.5) | jeanne bedé, Vertreterin der Patin 1741 (C1741-122.7) | Nachname Bedé = Bedé; Vorname Jeanne; Geburt möglich 1656–1726 |
 | 10.1 | Jeanne bedé, Patin 1733 (MS1732-14.5) | jeanne bedé, Vertreterin der Patin 1742 (C1742-24.6) | Nachname Bedé = Bedé; Vorname Jeanne; Geburt möglich 1657–1726 |
-| 10.1 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1707 |
 | 10.1 | jeanne fournié, Mutter 1742 (C1742-75.3) | jeanne fournié, Patin 1742 (C1742-98.5) | Nachname Fournié = Fournié; Vorname Jeanne; Geburt möglich 1692–1727 |
-| 10.1 | jeanne cavalié, Patin 1737 (C1737b-31.5) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1730 |
-| 10.1 | jeanne cavalié, Patin 1738 (C1738-18.5) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1731 |
 | 10.1 | jeanne bedé, Mutter 1739 (C1739-92.3) | jeanne bedé, Vertreterin der Patin 1741 (C1741-122.7) | Nachname Bedé = Bedé; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 10.1 | jeanne bedé, Mutter 1739 (C1739-92.3) | jeanne bedé, Vertreterin der Patin 1742 (C1742-24.6) | Nachname Bedé = Bedé; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 10.1 | jeanne fournié, Mutter des Bräutigams 1739 (C1739-180.3) | jeanne fournié, Patin 1742 (C1742-98.5) | Nachname Fournié = Fournié; Vorname Jeanne; Geburt möglich 1657–1709 |
@@ -2775,21 +2779,24 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.1 | pierre miquel, Zeuge/Zeugin 1739 (C1739-141.8) | pierre miquel, Zeuge/Zeugin 1742 (C1742-130.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1652–1725; beide Male Zeuge |
 | 10.1 | marie de bedé, Patin 1730 (R1730-52.5) | Marie bédé, verstorben 1735 (MS1735-7.1) | Nachname Bedé = Bedé; Vorname Marie; Geburt möglich 1714–1720 |
 | 10.1 | marie de bedé, Patin 1730 (R1730-52.5) | marie bedé, Mutter 1737 (MS1737-12.3) | Nachname Bedé = Bedé; Vorname Marie; Geburt möglich 1687–1722 |
-| 10.1 | marie cavaillé / marie de cavalie, Patin 1737 (C1737-26.6) | Marie cavalié, Patin 1739 (C1739-159.5) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1654–1730 |
-| 10.1 | Marie cavalié, Patin 1739 (C1739-159.5) | Marie cavalié, Braut 1741 (C1741-89.4) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1681–1728 |
 | 10.1 | françois bourrés, Zeuge/Zeugin 1788 (MS1787-9.9) | françois borrel, Vater 1788 (MS1787-20.2) | Nachname Bourrés ~ Borrel (79%); Vorname François; Geburt möglich 1713–1772; gleicher Ort |
+| 10.1 | Antoine Miquel, Vater 1739 (C1739-175.2) | Antoine miquel, Zeuge/Zeugin 1741 (C1741-18.9) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1664–1723 |
+| 10.1 | Antoine Miquel, Pate 1739 (C1739-175.4) | Antoine miquel, Vater der Braut 1741 (C1741-18.5) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1654–1709 |
+| 10.1 | Antoine Miquel, Pate 1739 (C1739-175.4) | Antoine miquel, Zeuge/Zeugin 1741 (C1741-18.9) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1654–1727 |
+| 10.1 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1707 |
+| 10.1 | jeanne cavalié, Patin 1737 (C1737b-31.5) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1730 |
+| 10.1 | jeanne cavalié, Patin 1738 (C1738-18.5) | jeanne cavalié, Patin 1738 (C1738b-27.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1731 |
 | 10.1 | Anne delpech, Patin 1739 (C1739-97.5) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1690–1725 |
 | 10.1 | Anne delpech, Patin 1739 (C1739-97.5) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1682–1729 |
 | 10.1 | Anne delpech, Patin 1740 (C1740-158.5) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1682–1729 |
 | 10.1 | anne delpech de massip, Patin 1740 (C1740-167.6) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1682–1729 |
-| 10.1 | Antoine Miquel, Vater 1739 (C1739-175.2) | Antoine miquel, Zeuge/Zeugin 1741 (C1741-18.9) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1664–1723 |
-| 10.1 | Antoine Miquel, Pate 1739 (C1739-175.4) | Antoine miquel, Vater der Braut 1741 (C1741-18.5) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1654–1709 |
-| 10.1 | Antoine Miquel, Pate 1739 (C1739-175.4) | Antoine miquel, Zeuge/Zeugin 1741 (C1741-18.9) | Nachname Miquel = Miquel; Vorname Antoine; Geburt möglich 1654–1727 |
+| 10.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | Marie teulieres, Mutter 1740 (C1740-122.3) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1690–1724; gleicher Ort; anderer Ehepartner |
+| 10.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | marie teulieres, Mutter 1739 (C1739-130.3) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
 | 10.1 | jean hermin, Pate 1738 (C1738-36.4) | jean hermene, Bräutigam 1741 (C1741-28.1) | Nachname Hermin ~ Hermène (89%); Vorname Jean; Geburt möglich 1671–1726; gleicher Beruf |
 | 10.1 | jean hermin, Pate 1738 (C1738-36.4) | jean hermene, Zeuge/Zeugin 1742 (C1742-118.8) | Nachname Hermin ~ Hermène (89%); Vorname Jean; Geburt möglich 1653–1728; gleicher Beruf |
 | 10.1 | jean virrac charron, Zeuge/Zeugin 1737 (C1737-10.5) | jean vitrac, Zeuge/Zeugin 1740 (C1740-34.3) | Nachname Virac ~ Vitrac (83%); Vorname Jean; Geburt möglich 1650–1723; gleicher Beruf; beide Male Zeuge |
-| 10.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | Marie teulieres, Mutter 1740 (C1740-122.3) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1690–1724; gleicher Ort; anderer Ehepartner |
-| 10.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | marie teulieres, Mutter 1739 (C1739-130.3) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
+| 10.1 | marie cavaillé / marie de cavalie, Patin 1737 (C1737-26.6) | Marie cavalié, Patin 1739 (C1739-159.5) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1654–1730 |
+| 10.1 | Marie cavalié, Patin 1739 (C1739-159.5) | Marie cavalié, Braut 1741 (C1741-89.4) | Nachname Cavalié = Cavalié; Vorname Marie; Geburt möglich 1681–1728 |
 | 10.1 | pierre ruans, Vater 1737 (MS1737-17.2) | pierre ruans, Pate 1740 (C1740-54.4) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1662–1721; Lesung unsicher (C1740-54.4) |
 | 10.1 | pierre ruans, Vater 1737 (MS1737-17.2) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1679–1693; anderer Ort |
 | 10.1 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre ruans son pere, Pate 1737 (MS1737-17.4) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1652–1730; Lesung unsicher (C1737a-16.4) |
@@ -2811,7 +2818,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.1 | pierre ruans, Pate 1739 (C1739-96.4) | pierre ruans, Pate 1740 (C1740-54.4) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1655–1732; Lesung unsicher (C1740-54.4) |
 | 10.1 | pierre ruans, Pate 1740 (C1740-54.4) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1679–1693; Lesung unsicher (C1740-54.4) |
 | 10.1 | pierre ruans, Pate 1740 (C1740-54.4) | pierre ruans, Zeuge/Zeugin 1741 (C1741-174.2) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1655–1727; Lesung unsicher (C1740-54.4) |
-| 10.1 | françois panissart, Vater 1738 (C1738b-26.2) | françois panissard, Vater 1742 (C1742-150.2) | Nachname Panissart = Panissart; Vorname François; Geburt möglich 1667–1722; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 10.1 | Marguerite pradines, verstorben 1737 (C1737b-4.1) | margueritte pradines, Mutter der Braut 1738 (C1738b-7.6) | Nachname Pradines = Pradines; Vorname Marguerite; Geburt möglich 1687–1699; gleicher Ort; anderer Ehepartner |
 | 10.1 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean moles, Zeuge/Zeugin 1738 (C1738-75.5) | Nachname Moles = Molès; Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
 | 10.1 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean moles, Zeuge/Zeugin 1738 (C1738-158.3) | Nachname Moles = Molès; Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
 | 10.1 | jean moles, Zeuge/Zeugin 1738 (C1738-75.5) | jean moles, Zeuge/Zeugin 1738 (C1738-158.3) | Nachname Molès = Molès; Vorname Jean; Geburt möglich 1648–1724; beide Male Zeuge |
@@ -2830,31 +2837,32 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.1 | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-69.9) | jean pierre Moles, Zeuge/Zeugin 1742 (C1742-47.5) | Nachname Molès = Molès; Vorname Jean-Pierre; Geburt möglich 1652–1726; beide Male Zeuge |
 | 10.1 | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-69.9) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Jean-Pierre; Geburt möglich 1652–1726; beide Male Zeuge |
 | 10.1 | jean pierre Moles, Zeuge/Zeugin 1742 (C1742-47.5) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Jean-Pierre; Geburt möglich 1652–1728; beide Male Zeuge |
-| 10.1 | Marguerite pradines, verstorben 1737 (C1737b-4.1) | margueritte pradines, Mutter der Braut 1738 (C1738b-7.6) | Nachname Pradines = Pradines; Vorname Marguerite; Geburt möglich 1687–1699; gleicher Ort; anderer Ehepartner |
+| 10.1 | françois panissart, Vater 1738 (C1738b-26.2) | françois panissard, Vater 1742 (C1742-150.2) | Nachname Panissart = Panissart; Vorname François; Geburt möglich 1667–1722; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 10.1 | françoise Andrieu, Mutter 1737 (C1737-5.3) | françoise Andrieu, Mutter 1737 (C1737b-42.3) | Nachname Andrieu = Andrieu; Vorname Françoise; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
+| 10.1 | bernard sol, Zeuge/Zeugin 1737 (C1737b-37.3) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1723; anderer Ort |
 | 10.0 | jean sirech, Vater des Bräutigams 1738 (C1738-33.2) | Jean siriech, verstorben 1741 (C1741-166.1) | Nachname Sirech ~ Siriech (86%); Vorname Jean; Geburt möglich 1673–1689; gleicher Beruf; gleicher Ort; Lesung unsicher (C1738-33.2) |
-| 10.0 | bernard sol, Zeuge/Zeugin 1737 (C1737b-37.3) | bernard rols, Bräutigam 1742 (C1742-14.1) | Nachname Sol ~ Rols (82%); Vorname Bernard; Geburt möglich 1672–1723; anderer Ort |
-| 10.0 | françoise Andrieu, Mutter 1737 (C1737-5.3) | françoise Andrieu, Mutter 1737 (C1737b-42.3) | Nachname Andrieu = Andrieu; Vorname Françoise; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
+| 10.0 | Marie Anne cabos, Kind 1742 (C1742-120.1) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie-Anne ~ Marie; Geburt 1742 |
+| 10.0 | Bernard per, Vater 1737 (C1737a-34.2) | bertrand parré, verstorben 1742 (C1742-68.1) | Nachname Per ~ Parre (82%); Vorname Bernard ~ Bertrand; Geburt möglich 1662–1663; gleicher Ort |
+| 10.0 | de Prevôt, Vertreterin der Patin 1738 (C1738b-29.6) | therese prevot, verstorben 1740 (C1740-180.1) | Nachname de Prévôt = Prévôt; Vorname Catherine ~ Thérèse; Geburt möglich 1678–1692 |
 | 10.0 | Antoine cavalié, Pate 1737 (C1737-5.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Antoine ~ Jean-Antoine; Geburt 1730 |
 | 10.0 | Antoine cavalié, Pate 1738 (C1738-40.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Antoine ~ Jean-Antoine; Geburt möglich 1730–1731 |
 | 10.0 | Antoine cavalié, Pate 1739 (C1739-55.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Antoine ~ Jean-Antoine; Geburt möglich 1730–1732 |
-| 10.0 | Bernard per, Vater 1737 (C1737a-34.2) | bertrand parré, verstorben 1742 (C1742-68.1) | Nachname Per ~ Parre (82%); Vorname Bernard ~ Bertrand; Geburt möglich 1662–1663; gleicher Ort |
-| 10.0 | de Prevôt, Vertreterin der Patin 1738 (C1738b-29.6) | therese prevot, verstorben 1740 (C1740-180.1) | Nachname de Prévôt = Prévôt; Vorname Catherine ~ Thérèse; Geburt möglich 1678–1692 |
+| 10.0 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean veyrés, Vater 1740 (C1740-179.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1665–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 10.0 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
+| 10.0 | jean veyrés, Vater 1740 (C1740-179.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1665–1723; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 10.0 | jean rousset, verstorben 1737 (C1737b-19.1) | jean rouzet, Vater der Braut 1742 (C1742-79.5) | Nachname Rousset ~ Rouzet (96%); Vorname Jean; Geburt möglich 1641–1663; gleicher Ort |
 | 10.0 | jean goutieres, Pate 1738 (C1738-64.4) | jean gouttiere, Bräutigam 1741 (C1741-85.1) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1671–1726; gleicher Ort |
 | 10.0 | jean goutieres, Pate 1738 (C1738-64.4) | jean goüttieres, Vater des Bräutigams 1741 (C1741-85.2) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1653–1709; gleicher Ort |
 | 10.0 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1650–1725; beide Male Zeuge |
-| 10.0 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean veyrés, Vater 1740 (C1740-179.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1665–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
-| 10.0 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
-| 10.0 | jean veyrés, Vater 1740 (C1740-179.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1665–1723; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 10.0 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean souillé, Pate 1742 (C1742-134.4) | Nachname Rouilhé ~ Souillé (87%); Vorname Jérôme ~ Jean; Geburt möglich 1657–1733 |
 | 10.0 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean souillé, Vertreter des Paten 1742 (C1742-134.5) | Nachname Rouilhé ~ Souillé (87%); Vorname Jérôme ~ Jean; Geburt möglich 1657–1730 |
-| 10.0 | Jean pelleguarric, Zeuge/Zeugin 1739 (C1739-24.4) | jean pellegarrie, Zeuge/Zeugin 1741 (C1741-82.3) | Nachname Pellegarric ~ Pellegarrie (96%); Vorname Jean; Geburt möglich 1651–1725; beide Male Zeuge |
 | 10.0 | Jean [Soulié], Vater 1732 (MS1731-18.2) | Jean rousse soulié pere à l'Epoux, Vater des Bräutigams 1734 (MS1732-26.3) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1657–1702; gleicher Ort |
 | 10.0 | jean teullieres, Kind 1737 (MS1737-14.1) | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | Nachname Teulières = Teulières; Vorname Jean; Geburt 1737; gleicher Ort |
 | 10.0 | jean teullieres, Kind 1737 (MS1737-14.1) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt 1737; gleicher Ort |
 | 10.0 | jean teuillieres tuillier, Zeuge/Zeugin 1737 (MS1737-14.7) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1713–1723; gleicher Ort |
 | 10.0 | Jean Teulieres, Kind 1739 (C1739-78.1) | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | Nachname Teulières = Teulières; Vorname Jean; Geburt 1739; gleicher Ort |
 | 10.0 | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1713–1741; gleicher Ort |
+| 10.0 | Jean pelleguarric, Zeuge/Zeugin 1739 (C1739-24.4) | jean pellegarrie, Zeuge/Zeugin 1741 (C1741-82.3) | Nachname Pellegarric ~ Pellegarrie (96%); Vorname Jean; Geburt möglich 1651–1725; beide Male Zeuge |
 | 10.0 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | pierre Moles, Vater 1739 (C1739-76.2) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1664–1723 |
 | 10.0 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | pierre Moles, Pate 1740 (C1740-28.4) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1655–1725 |
 | 10.0 | pierre moles, Zeuge/Zeugin 1739 (C1739-46.3) | pierre Moles, Pate 1742 (C1742-35.4) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1657–1725 |
@@ -2875,11 +2883,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 10.0 | pierre moles, Zeuge/Zeugin 1741 (C1741-22.8) | pierre Moles, Pate 1742 (C1742-35.4) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1657–1727 |
 | 10.0 | pierre moles, Zeuge/Zeugin 1741 (C1741-29.8) | pierre Moles, Pate 1742 (C1742-35.4) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1657–1727 |
 | 10.0 | pierre Moles, Pate 1742 (C1742-35.4) | pierre Moles, Zeuge/Zeugin 1742 (C1742-78.10) | Nachname Molès = Molès; Vorname Pierre; Geburt möglich 1657–1728 |
-| 10.0 | Jean pierre cabos, Kind 1741 (C1741-197.1) | jean Cabos, Ehemann 1797 (C1797-4.3) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt 1741; gleicher Ort |
 | 10.0 | Raymond Grieumard, Bräutigam 1741 (C1741-192.1) | raymond grieumard, Vater des Bräutigams 1742 (C1742-81.2) | Nachname Grieumard = Grieumard; Vorname Raymond; Geburt möglich 1671–1710; gleicher Ort; anderer Ehepartner |
 | 10.0 | Raymond paris, Vater 1737 (C1737b-58.2) | raymond periés, Pate 1738 (C1738b-20.4) | Nachname Paris ~ Périé (85%); Vorname Raymond; Geburt möglich 1662–1721; anderer Ort |
 | 10.0 | Antoine canihac, Zeuge/Zeugin 1740 (C1740-130.9) | d'Antoine canhac, Zeuge/Zeugin 1742 (C1742-48.5) | Nachname Canihac ~ Canhac (86%); Vorname Antoine; Geburt möglich 1652–1726; beide Male Zeuge |
-| 9.9 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette cabrié, verstorben 1740 (C1740-19.1) | Nachname Abrie ~ Cabrié (83%); Vorname Antoinette; Geburt 1723; gleicher Ort; Lesung unsicher (C1738-22.3) |
 | 9.9 | pierre Rouset de st laurens, Pate 1730 (U1730-1.4) | pierre roux, Pate 1731 (MS1731-4.4) | Nachname Rouzet ~ Roux (96%); Vorname Pierre; Geburt möglich 1646–1723 |
 | 9.9 | Pierre touzéry, Kind 1731 (MS1731-7.1) | pierre tousseri, Pate 1741 (C1741-144.4) | Nachname Touzéry ~ Tousseri (96%); Vorname Pierre; Geburt 1731 |
 | 9.9 | pierre barreau, Zeuge/Zeugin 1737 (C1737a-17.5) | pierre barrau, Pate 1737 (C1737b-45.4) | Nachname Barreau ~ Barrau (96%); Vorname Pierre; Geburt möglich 1652–1723 |
@@ -2890,6 +2896,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.9 | pierre vidalet, Vater 1740 (C1740-17.2) | pierre vidal, Zeuge/Zeugin 1741 (C1741-85.7) | Nachname Vidalet ~ Vidal (96%); Vorname Pierre; Geburt möglich 1665–1724 |
 | 9.9 | pierre periés, Bräutigam 1741 (C1741-25.1) | pierre Periéz, Zeuge/Zeugin 1741 (C1741-192.4) | Nachname Périès ~ Périé (96%); Vorname Pierre; Geburt möglich 1671–1726 |
 | 9.9 | pierre vidal, Zeuge/Zeugin 1741 (C1741-85.7) | pierre vidalet, Vater 1741 (C1741-113.2) | Nachname Vidal ~ Vidalet (96%); Vorname Pierre; Geburt möglich 1666–1725 |
+| 9.9 | toinete Abrie, Mutter 1738 (C1738-22.3) | toinette cabrié, verstorben 1740 (C1740-19.1) | Nachname Abrie ~ Cabrié (83%); Vorname Antoinette; Geburt 1723; gleicher Ort; Lesung unsicher (C1738-22.3) |
 | 9.9 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip, Patin 1737 (C1737a-56.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1681–1716 |
 | 9.9 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip, Patin 1737 (C1737b-55.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1681–1716 |
 | 9.9 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip — de laurens, Patin 1741 (C1741-55.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1681–1716 |
@@ -2904,6 +2911,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.9 | jeanne massip, Patin 1737 (C1737b-55.5) | jeanne massip — de laurens, Patin 1741 (C1741-55.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1656–1730 |
 | 9.9 | jeanne massip, Patin 1738 (C1738-76.5) | jeanne massip — de laurens, Patin 1741 (C1741-55.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1656–1731 |
 | 9.9 | jeanne massip, Mutter 1738 (C1738-141.3) | jeanne massip — de laurens, Patin 1741 (C1741-55.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1688–1723 |
+| 9.9 | d'Antoine bessede, Vater 1738 (C1738-42.2) | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | Nachname Bessede ~ Besse (96%); Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
+| 9.9 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine beçais, Vater 1741 (C1741-1.2) | Nachname Besse ~ Beçais (96%); Vorname Antoine; Geburt möglich 1666–1725; anderer Beruf |
 | 9.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | pierre soulier, Pate 1729 (R1729b-4.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1644–1715 |
 | 9.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714 |
 | 9.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714 |
@@ -2948,29 +2957,27 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.9 | pierre Soulié, Pate 1736 (MS1735-20.4) | pierre Soulié, Pate 1736 (MS1735-23.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1651–1729 |
 | 9.9 | pierre Soulié, Pate 1736 (MS1735-20.4) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1651–1703 |
 | 9.9 | pierre Soulié, Pate 1736 (MS1735-23.4) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1651–1703 |
-| 9.9 | d'Antoine bessede, Vater 1738 (C1738-42.2) | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | Nachname Bessede ~ Besse (96%); Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
-| 9.9 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine beçais, Vater 1741 (C1741-1.2) | Nachname Besse ~ Beçais (96%); Vorname Antoine; Geburt möglich 1666–1725; anderer Beruf |
 | 9.9 | d'Antoine ginvilhac, Zeuge/Zeugin 1738 (C1738-50.3) | d'Antoine ginouilhac, Zeuge/Zeugin 1741 (C1741-160.5) | Nachname Ginvilhac ~ Ginouilhac (86%); Vorname Antoine; Geburt möglich 1651–1724; beide Male Zeuge |
 | 9.9 | marie de clemens, Patin 1729 (R1729b-5.5) | Marie Claméns, Patin 1731 (MS1731-4.5) | Nachname Clemens ~ Clamens (94%); Vorname Marie; Geburt möglich 1646–1722 |
-| 9.9 | d'Antoine beçais, Vater 1741 (C1741-1.2) | d'Antoine beccays, Zeuge/Zeugin 1742 (C1742-28.2) | Nachname Beçais ~ Beccays (91%); Vorname Antoine; Geburt möglich 1666–1725 |
-| 9.9 | Jeanne grimal, Patin 1731 (R1731-5.5) | jeanne grimal, Mutter 1738 (C1738-38.3) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1688–1723 |
-| 9.9 | Jeanne grimal, Patin 1731 (R1731-5.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1662–1724 |
-| 9.9 | jeanne grimal, Mutter 1738 (C1738-38.3) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1688–1723 |
 | 9.9 | Marie Massip, Braut 1736 (MS1735-17.2) | marie massip, Patin 1742 (C1742-36.5) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1676–1723 |
 | 9.9 | marie massip, Mutter des Bräutigams 1737 (C1737a-36.4) | marie massip, Patin 1742 (C1742-36.5) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1657–1707 |
 | 9.9 | marie massip, Mutter 1737 (C1737a-62.3) | marie massip, Patin 1742 (C1742-36.5) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1687–1722 |
+| 9.9 | d'Antoine beçais, Vater 1741 (C1741-1.2) | d'Antoine beccays, Zeuge/Zeugin 1742 (C1742-28.2) | Nachname Beçais ~ Beccays (91%); Vorname Antoine; Geburt möglich 1666–1725 |
 | 9.9 | Margueritte riviere epouse darnaud longagne, Patin 1737 (MS1737-5.5) | margueritte ribieres, Mutter der Braut 1738 (C1738-119.6) | Nachname Rivière ~ Ribières (83%); Vorname Marguerite; Geburt möglich 1652–1708; gleicher Ort |
+| 9.9 | Jeanne grimal, Patin 1731 (R1731-5.5) | jeanne grimal, Mutter 1738 (C1738-38.3) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1688–1723 |
+| 9.9 | Jeanne grimal, Patin 1731 (R1731-5.5) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1662–1724 |
+| 9.9 | jeanne grimal, Mutter 1738 (C1738-38.3) | jeanne grimal de martin, Patin 1747 (C1747-2.5) | Nachname Grimal = Grimal; Vorname Jeanne; Geburt möglich 1688–1723 |
+| 9.9 | toinette Massip, verstorben 1740 (C1740-82.1) | toinette massip, Patin 1740 (C1740-86.5) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1655–1661; wäre 1740 mindestens 79 Jahre alt |
 | 9.9 | Jeanne roux, Mutter 1731 (MS1731-4.3) | jeanne Rousset / jeanne de rousset, Patin 1737 (C1737-4.5) | Nachname Roux ~ Rousset (96%); Vorname Jeanne; Geburt möglich 1681–1716; anderer Ort |
 | 9.9 | Jeanne roux, Mutter 1731 (MS1731-4.3) | jeanne roudés, Patin 1740 (C1740-17.5) | Nachname Roux ~ Roudès (96%); Vorname Jeanne; Geburt möglich 1681–1716; Lesung unsicher (C1740-17.5) |
 | 9.9 | jeanne rousset, Braut 1738 (C1738b-23.4) | jeanne roudés, Patin 1740 (C1740-17.5) | Nachname Rousset ~ Roudès (96%); Vorname Jeanne; Geburt möglich 1678–1725; Lesung unsicher (C1740-17.5) |
-| 9.9 | toinette Massip, verstorben 1740 (C1740-82.1) | toinette massip, Patin 1740 (C1740-86.5) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1655–1661; wäre 1740 mindestens 79 Jahre alt |
 | 9.9 | jean Estaries, Pate 1740 (C1740-6.4) | jean Estarios, Pate 1741 (C1741-64.4) | Nachname Estariès ~ Estarios (88%); Vorname Jean; Geburt möglich 1656–1733; gleicher Beruf |
-| 9.9 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741; anderer Ort |
 | 9.9 | jean roques, Zeuge/Zeugin 1738 (C1738-119.7) | jean Roques, Zeuge/Zeugin 1739 (C1739-172.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1649–1724; beide Male Zeuge; Lesung unsicher (C1738-119.7) |
 | 9.9 | marie periés, Mutter 1737 (C1737a-28.3) | marie perry, Patin 1738 (C1738-58.5) | Nachname Périé ~ Perry (96%); Vorname Marie; Geburt möglich 1687–1722; anderer Ort |
 | 9.9 | Marie vidal combettes servante, Patin 1738 (MS1737-22.5) | Marie combes, Mutter der Braut 1740 (C1740-5.6) | Nachname Combettes ~ Combes (96%); Vorname Marie; Geburt möglich 1653–1710; anderer Ort |
 | 9.9 | marie perry, Patin 1738 (C1738-58.5) | Marie periés, Mutter 1738 (C1738b-27.3) | Nachname Perry ~ Périé (96%); Vorname Marie; Geburt möglich 1688–1723; anderer Ort |
 | 9.9 | marie perry, Patin 1738 (C1738-58.5) | Marie periès, verstorben 1755 (MS1755-1.1) | Nachname Perry ~ Périé (96%); Vorname Marie; Geburt möglich 1721–1729; anderer Ort |
+| 9.9 | Jeanne teulieres, Kind 1741 (C1741-102.1) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Teulières = Teulières; Vorname Jeanne; Geburt 1741; anderer Ort |
 | 9.9 | jean Lacombe, Vertreter des Paten 1737 (C1737b-35.5) | jean Lacombe, Vater 1739 (C1739-9.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1664–1723; gleicher Ort |
 | 9.9 | jean Lacombe, Vertreter des Paten 1737 (C1737b-35.5) | Jean Lacombe, Vater 1740 (C1740-30.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1665–1724; gleicher Ort |
 | 9.9 | jean Lacombe, Zeuge/Zeugin 1737 (C1737b-57.6) | jean Lacombe, Zeuge/Zeugin 1738 (C1738-98.5) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
@@ -3001,16 +3008,17 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.9 | jean Lacombe, Zeuge/Zeugin 1740 (C1740-50.5) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1652–1726; beide Male Zeuge |
 | 9.9 | Jean pierre Lacombe, Kind 1741 (C1741-74.1) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean-Pierre; Geburt 1741; gleicher Ort |
 | 9.9 | jean Lacombe, Zeuge/Zeugin 1742 (C1742-52.2) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
+| 9.9 | Jean pierre cabos, Kind 1741 (C1741-197.1) | jean Cabos, Ehemann 1797 (C1797-4.3) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt 1741; gleicher Ort |
 | 9.9 | jean hermin, Pate 1738 (C1738-36.4) | jean Ermein, Pate 1739 (C1739-106.4) | Nachname Hermin ~ Ermein (87%); Vorname Jean; Geburt möglich 1654–1731; gleicher Beruf |
 | 9.9 | marie bessede, Mutter 1738 (C1738-109.3) | marie Martiale besse, Patin 1742 (C1742-124.6) | Nachname Bessede ~ Besse (96%); Vorname Marie ~ Marie-Martiale; Geburt möglich 1688–1723 |
 | 9.9 | guillaume cassaignes, Zeuge/Zeugin 1738 (C1738-26.4) | guillaume Lacassaigne, Zeuge/Zeugin 1742 (C1742-72.10) | Nachname Cassaignes ~ Lacassaigne (79%); Vorname Guillaume; Geburt möglich 1652–1724; beide Male Zeuge |
 | 9.9 | guillaume cassaignes, Zeuge/Zeugin 1738 (C1738-117.4) | guillaume Lacassaigne, Zeuge/Zeugin 1742 (C1742-72.10) | Nachname Cassaignes ~ Lacassaigne (79%); Vorname Guillaume; Geburt möglich 1652–1724; beide Male Zeuge |
+| 9.8 | guillaume Miquel, Pate 1740 (C1740-110.4) | guillaume miquel, Pate 1742 (C1742-126.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1657–1733; einer unterschreibt, der andere kann es nicht |
+| 9.8 | guillaume miquel, Zeuge/Zeugin 1741 (C1741-46.3) | guillaume miquel, Pate 1742 (C1742-126.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
 | 9.8 | sieur pierre fournier grefier, Vater 1737 (C1737a-49.2) | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Nachname Fournié ~ Fournier (95%); Vorname Pierre; Geburt möglich 1670–1721; gleicher Ort |
 | 9.8 | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Nachname Fournié ~ Fournier (95%); Vorname Pierre; Geburt möglich 1670–1723; beide Male Zeuge |
 | 9.8 | pierre fournié, Kind 1740 (C1740-141.1) | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Nachname Fournié ~ Fournier (95%); Vorname Pierre; Geburt 1740; gleicher Ort |
 | 9.8 | pierre fournié, Vater 1742 (C1742-90.2) | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Nachname Fournié ~ Fournier (95%); Vorname Pierre; Geburt möglich 1670–1726; gleicher Ort |
-| 9.8 | guillaume Miquel, Pate 1740 (C1740-110.4) | guillaume miquel, Pate 1742 (C1742-126.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1657–1733; einer unterschreibt, der andere kann es nicht |
-| 9.8 | guillaume miquel, Zeuge/Zeugin 1741 (C1741-46.3) | guillaume miquel, Pate 1742 (C1742-126.4) | Nachname Miquel = Miquel; Vorname Guillaume; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
 | 9.8 | françois bourel, Zeuge/Zeugin 1740 (C1740-130.10) | françois borrel, Zeuge/Zeugin 1789 (MS1787-34.7) | Nachname Bourrel ~ Borrel (86%); Vorname François; Geburt möglich 1699–1726; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.8 | francois bourrel, Zeuge/Zeugin 1742 (C1742-46.3) | françois borrel, Zeuge/Zeugin 1789 (MS1787-34.7) | Nachname Bourrel ~ Borrel (86%); Vorname François; Geburt möglich 1699–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.8 | françois bourrel, Vater 1742 (C1742-69.2) | françois borrel, Zeuge/Zeugin 1789 (MS1787-34.7) | Nachname Bourrel ~ Borrel (86%); Vorname François; Geburt möglich 1699–1726; anderer Ort |
@@ -3046,6 +3054,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.8 | Jean Boissy, Pate 1729 (R1729b-11.4) | jean boissy, Vater 1738 (C1738-143.2) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1663–1722 |
 | 9.8 | Jean Boissy, Pate 1729 (R1729b-11.4) | jean boissy, Zeuge/Zeugin 1738 (C1738-143.4) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1648–1722 |
 | 9.8 | Jean Boissy, Pate 1729 (R1729b-11.4) | jean boissy, Zeuge/Zeugin 1742 (C1742-114.9) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1652–1722 |
+| 9.8 | Jean Boissy, Pate 1729 (R1729b-11.4) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1708–1722 |
 | 9.8 | iean amiel, Zeuge/Zeugin 1730 (LC1730-1.3) | iean amiel, Bräutigam 1730 (LC1730-5.1) | Nachname Amiel = Amiel; Vorname Jean; Geburt möglich 1660–1715 |
 | 9.8 | iean amiel, Zeuge/Zeugin 1730 (LC1730-1.3) | iean amiel pere, Vater des Bräutigams 1730 (LC1730-5.3) | Nachname Amiel = Amiel; Vorname Jean; Geburt möglich 1640–1698 |
 | 9.8 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | jean Lagarde, Bräutigam 1742 (C1742-79.1) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1672–1716 |
@@ -3204,6 +3213,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.8 | Jean fontalba, Pate 1738 (C1738-121.4) | jean fontalba, Zeuge/Zeugin 1741 (C1741-128.4) | Nachname Fontalba = Fontalba; Vorname Jean; Geburt möglich 1653–1727 |
 | 9.8 | Jean fontalba, Pate 1738 (C1738-121.4) | Jean fontalba, Zeuge/Zeugin 1742 (C1742-121.2) | Nachname Fontalba = Fontalba; Vorname Jean; Geburt möglich 1653–1728 |
 | 9.8 | Jean Moulet, verstorben 1738 (C1738-135.1) | jean moulet, Ehemann 1739 (C1739-7.3) | Nachname Moulet = Moulet; Vorname Jean; Geburt möglich 1648–1668 |
+| 9.8 | jean boissy, Zeuge/Zeugin 1738 (C1738-143.4) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1708–1724 |
 | 9.8 | jean marnieres, Zeuge/Zeugin 1738 (C1738-145.2) | jean marnieres, Zeuge/Zeugin 1742 (C1742-76.10) | Nachname Marnières = Marnières; Vorname Jean; Geburt möglich 1652–1724; anderer Beruf; beide Male Zeuge |
 | 9.8 | jean marnieres, Zeuge/Zeugin 1738 (C1738-155.2) | jean marnieres, Zeuge/Zeugin 1742 (C1742-76.10) | Nachname Marnières = Marnières; Vorname Jean; Geburt möglich 1652–1724; anderer Beruf; beide Male Zeuge |
 | 9.8 | jean treillou, Bräutigam 1738 (C1738b-7.1) | jean treillou dit passeron [?], Zeuge/Zeugin 1742 (C1742-168.4) | Nachname Treillou = Treillou; Vorname Jean; Geburt möglich 1668–1723 |
@@ -3305,6 +3315,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.8 | jean marnieres, Zeuge/Zeugin 1742 (C1742-68.2) | jean marnieres, Zeuge/Zeugin 1742 (C1742-76.10) | Nachname Marnières = Marnières; Vorname Jean; Geburt möglich 1652–1728; anderer Beruf; beide Male Zeuge |
 | 9.8 | jean Lagarde, Bräutigam 1742 (C1742-79.1) | jean Lagarde, Zeuge/Zeugin 1742 (C1742-100.8) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1672–1727 |
 | 9.8 | jean canihac, Vater des Bräutigams 1742 (C1742-82.2) | jean canhac, Zeuge/Zeugin 1742 (C1742-143.2) | Nachname Canihac = Canihac; Vorname Jean; Geburt möglich 1652–1710 |
+| 9.8 | jean boissy, Zeuge/Zeugin 1742 (C1742-114.9) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1708–1728 |
 | 9.8 | jean Loche, Zeuge/Zeugin 1742 (C1742-142.3) | jean Loche, Pate 1742 (C1742-154.4) | Nachname Loche = Loche; Vorname Jean; Geburt möglich 1657–1728 |
 | 9.8 | Jean Thuet, erwähnt 1766 (S1908-8.2) | Jean Thuet, erwähnt 1793 (S1908-27.1) | Nachname Thuet = Thuet; Vorname Jean; Geburt möglich 1703–1752 |
 | 9.8 | pierre joseph Lacoste, Kind 1741 (C1741-183.1) | feu pierre lacoste brassier, Vater der Braut 1788 (MS1787-9.5) | Nachname Lacoste = Lacoste; Vorname Pierre-Joseph ~ Pierre; Geburt 1741 |
@@ -3312,6 +3323,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.8 | marie prevot, Mutter 1737 (C1737b-36.3) | marie prevot, Patin 1738 (C1738-90.5) | Nachname Prevot = Prevot; Vorname Marie; Geburt möglich 1687–1722; anderer Ort |
 | 9.8 | marie prevot, Patin 1738 (C1738-90.5) | Marie prevot, verstorben 1741 (C1741-33.1) | Nachname Prevot = Prévôt; Vorname Marie; Geburt möglich 1676–1690; anderer Ort |
 | 9.8 | marie prevot, Patin 1738 (C1738-90.5) | marie prevôt, Braut 1742 (C1742-115.4) | Nachname Prevot = Prévôt; Vorname Marie; Geburt möglich 1682–1729; anderer Ort |
+| 9.8 | jean sol, Vater 1737 (C1737b-32.2) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1662–1721 |
+| 9.8 | jean sol, Pate 1738 (C1738-108.4) | jean sol, Vater 1739 (C1739-106.2) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1664–1723 |
+| 9.8 | jean sol, Vater 1737 (C1737b-55.2) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1662–1721 |
+| 9.8 | jean sol, Pate 1738 (C1738-108.4) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1656–1729 |
+| 9.8 | Marie jeanne prevot, Kind 1741 (C1741-39.1) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prévôt = Prévôt; Vorname Marie-Jeanne ~ Marie; Geburt 1741 |
 | 9.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longairou laboureur, Vater 1737 (C1737a-28.2) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1662–1717 |
 | 9.8 | pierre longayrou, Zeuge/Zeugin 1731 (MS1731-10.5) | pierre Longayrou, Vater 1738 (C1738b-20.2) | Nachname Longayrou ~ Longairou (95%); Vorname Pierre; Geburt möglich 1663–1717 |
 | 9.8 | pierre Longairou laboureur, Vater 1737 (C1737a-28.2) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1662–1721 |
@@ -3320,13 +3336,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.8 | pierre Longayrou, Vater 1738 (C1738b-20.2) | pierre Longayrou, Zeuge/Zeugin 1741 (C1741-192.3) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1663–1722 |
 | 9.8 | pierre Bonnet, Pate 1739 (C1739-135.4) | pierre bonet, Pate 1740 (C1740-86.4) | Nachname Bonnet ~ Bonet (95%); Vorname Pierre; Geburt möglich 1655–1732 |
 | 9.8 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | pierre bonet, Pate 1740 (C1740-86.4) | Nachname Bonnet ~ Bonet (95%); Vorname Pierre; Geburt möglich 1655–1727 |
-| 9.8 | jean sol, Vater 1737 (C1737b-32.2) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1662–1721 |
-| 9.8 | jean sol, Pate 1738 (C1738-108.4) | jean sol, Vater 1739 (C1739-106.2) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1664–1723 |
-| 9.8 | jean sol, Vater 1737 (C1737b-55.2) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1662–1721 |
-| 9.8 | jean sol, Pate 1738 (C1738-108.4) | jean sol, Vertreter des Paten 1741 (C1741-1.5) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1656–1729 |
-| 9.8 | pierre thomas palmié, Kind 1742 (C1742-164.1) | Antoine-Thomas Palmié, erwähnt 1771 (S1908-10.2) | Nachname Palmié = Palmié; Vorname Pierre-Thomas ~ Antoine-Thomas; Geburt 1742; anderer Ort |
-| 9.8 | pierre thomas palmié, Kind 1742 (C1742-164.1) | pierre palmié, Vater 1788 (MS1787-15.2) | Nachname Palmié = Palmié; Vorname Pierre-Thomas ~ Pierre; Geburt 1742; anderer Ort |
-| 9.7 | Marie jeanne prevot, Kind 1741 (C1741-39.1) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prévôt = Prévôt; Vorname Marie-Jeanne ~ Marie; Geburt 1741 |
+| 9.7 | pierre thomas palmié, Kind 1742 (C1742-164.1) | Antoine-Thomas Palmié, erwähnt 1771 (S1908-10.2) | Nachname Palmié = Palmié; Vorname Pierre-Thomas ~ Antoine-Thomas; Geburt 1742; anderer Ort |
+| 9.7 | pierre thomas palmié, Kind 1742 (C1742-164.1) | pierre palmié, Vater 1788 (MS1787-15.2) | Nachname Palmié = Palmié; Vorname Pierre-Thomas ~ Pierre; Geburt 1742; anderer Ort |
 | 9.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-36.9) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
 | 9.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-37.5) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
 | 9.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean bedé, Zeuge/Zeugin 1737 (C1737a-38.8) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
@@ -3415,7 +3426,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.7 | jean fournié, Zeuge/Zeugin 1741 (C1741-58.3) | jean fournié, Zeuge/Zeugin 1741 (C1741-99.9) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1651–1727; beide Male Zeuge |
 | 9.7 | jean fournié, Zeuge/Zeugin 1741 (C1741-58.3) | jean fournié, Zeuge/Zeugin 1742 (C1742-114.7) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1652–1727; beide Male Zeuge |
 | 9.7 | jean fournié, Zeuge/Zeugin 1741 (C1741-99.9) | jean fournié, Zeuge/Zeugin 1742 (C1742-114.7) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1652–1727; beide Male Zeuge |
-| 9.7 | pierre cabos cordonier, Zeuge/Zeugin 1737 (C1737-11.10) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1649–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.7 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-67.4) | Nachname Moles = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1649–1723; beide Male Zeuge |
 | 9.7 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-107.4) | Nachname Moles = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1649–1723; beide Male Zeuge |
 | 9.7 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-64.3) | Nachname Moles = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1650–1723; beide Male Zeuge |
@@ -3496,11 +3506,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.7 | pierre lafitte tailleur, Pate 1737 (MS1737-18.4) | autre pierre lafite, Zeuge/Zeugin 1738 (MS1737-23.10) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1652–1724 |
 | 9.7 | pierre lafitte tailleur, Pate 1737 (MS1737-18.4) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1652–1723 |
 | 9.7 | Marie gridon, Mutter 1738 (C1738-37.3) | marie gridou, Patin 1742 (C1742-27.5) | Nachname Gridon ~ Gridou (92%); Vorname Marie; Geburt möglich 1688–1723 |
+| 9.7 | guillaume Reille, Zeuge/Zeugin 1737 (C1737a-38.7) | guillaume treilles, Pate 1737 (C1737b-39.4) | Nachname Reillé ~ Treilles (83%); Vorname Guillaume; Geburt möglich 1652–1723 |
 | 9.7 | pierre bergines brassier, Pate 1737 (C1737a-18.4) | pierre bergines, Pate 1738 (C1738b-37.4) | Nachname Bergines = Bergines; Vorname Pierre; Geburt möglich 1653–1730; anderer Beruf |
+| 9.7 | pierre delpech, Zeuge/Zeugin 1741 (C1741-182.5) | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 9.7 | pierre guibert, Bräutigam 1739 (C1739-87.1) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Gibert = Gibert; Vorname Pierre; Geburt möglich 1669–1724; anderer Beruf |
 | 9.7 | pierre Lapeile, Pate 1741 (C1741-17.4) | pierre Lapile, Bräutigam 1742 (C1742-40.1) | Nachname Lapeile = Lapeile; Vorname Pierre; Geburt möglich 1672–1727; anderer Beruf |
-| 9.7 | pierre delpech, Zeuge/Zeugin 1741 (C1741-182.5) | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
-| 9.7 | guillaume Reille, Zeuge/Zeugin 1737 (C1737a-38.7) | guillaume treilles, Pate 1737 (C1737b-39.4) | Nachname Reillé ~ Treilles (83%); Vorname Guillaume; Geburt möglich 1652–1723 |
 | 9.7 | jean gardes laboureur, Vater 1737 (C1737a-54.2) | Jean gardes, verstorben 1741 (C1741-82.1) | Nachname Gardes = Gardes; Vorname Jean; Geburt möglich 1691–1703; anderer Beruf; gleicher Ort |
 | 9.7 | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | jean pradines, Vater 1742 (C1742-168.3) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1667–1710; anderer Beruf; gleicher Ort |
 | 9.7 | jean pradines, Vater 1738 (C1738-25.2) | jean pradines, Zeuge/Zeugin 1742 (C1742-115.7) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1663–1722 |
@@ -3516,12 +3526,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.7 | antoine delpech, Vertreter des Paten 1738 (C1738-78.5) | Antoine delpech, Vater der Braut 1742 (C1742-117.5) | Nachname Delpech = Delpech; Vorname Antoine; Geburt möglich 1653–1710 |
 | 9.7 | Antoine delpech, verstorben 1740 (C1740-89.1) | Antoine delpech, Vater der Braut 1742 (C1742-117.5) | Nachname Delpech = Delpech; Vorname Antoine; Geburt möglich 1675–1689; anderer Beruf; gleicher Ort |
 | 9.7 | Jean pierre teulieres, Kind 1741 (C1741-67.1) | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | Nachname Teulières = Teulières; Vorname Jean-Pierre ~ Jean; Geburt 1741; gleicher Ort |
-| 9.7 | pierre cavalié, Pate 1738 (C1738b-14.4) | pierre Cavalié, Vater 1738 (C1738b-27.2) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1663–1722 |
+| 9.7 | jean verbier, Pate 1737 (MS1737-14.4) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Verbier ~ Verbière (96%); Vorname Jean; Geburt möglich 1714–1730; gleicher Ort |
 | 9.7 | jeanne calvet, Patin 1737 (C1737a-3.5) | Jeanne calvet, verstorben 1740 (C1740-163.1) | Nachname Calvet = Calvet; Vorname Jeanne; Geburt möglich 1652–1657; wäre 1737 mindestens 80 Jahre alt |
 | 9.7 | jeanne gerlié, Patin 1739 (C1739-111.5) | jeanne gerlié, Braut 1741 (C1741-62.4) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1681–1728; einer unterschreibt, der andere kann es nicht |
 | 9.7 | jeanne gerlié, Vertreterin der Patin 1739 (C1739-147.7) | jeanne gerlié, Braut 1741 (C1741-62.4) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1681–1727; einer unterschreibt, der andere kann es nicht |
 | 9.7 | jeanne bourrel de gardes, Patin 1740 (C1740-118.5) | jeanne bourrel, verstorben 1741 (C1741-190.1) | Nachname Bourrel = Bourrel; Vorname Jeanne; Geburt möglich 1655–1671; wäre 1740 mindestens 69 Jahre alt |
-| 9.7 | jean verbier, Pate 1737 (MS1737-14.4) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Verbier ~ Verbière (96%); Vorname Jean; Geburt möglich 1714–1730; gleicher Ort |
+| 9.7 | d'Antoine fournié, Zeuge/Zeugin 1737 (C1737b-37.2) | antoine fournié, Pate 1742 (C1742-98.4) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1657–1723; anderer Beruf |
 | 9.7 | jean bosq, Zeuge/Zeugin 1737 (C1737-18.5) | jean bosq, Vater 1738 (C1738-156.2) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1663–1722 |
 | 9.7 | sieur jean dumas bourgeois et marchand, Vater 1737 (C1737a-24.2) | jean dumas, Zeuge/Zeugin 1739 (C1739-5.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1662–1721 |
 | 9.7 | sieur jean dumas bourgeois et marchand, Vater 1737 (C1737a-24.2) | jean dumas, Zeuge/Zeugin 1740 (C1740-76.3) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1662–1721 |
@@ -3542,25 +3552,18 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.7 | jean dumas, Zeuge/Zeugin 1739 (C1739-5.2) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1725 |
 | 9.7 | jean dumas, Zeuge/Zeugin 1740 (C1740-76.3) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1726 |
 | 9.7 | jean dumas, Zeuge/Zeugin 1740 (C1740-161.2) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1726 |
-| 9.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1706; anderer Beruf |
-| 9.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
-| 9.6 | d'Antoine fournié, Zeuge/Zeugin 1737 (C1737b-37.2) | antoine fournié, Pate 1742 (C1742-98.4) | Nachname Fournié = Fournié; Vorname Antoine; Geburt möglich 1657–1723; anderer Beruf |
-| 9.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Pate 1738 (C1738-40.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1706; anderer Beruf |
-| 9.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1706; anderer Beruf |
-| 9.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
-| 9.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
+| 9.6 | Marthe Massip, Mutter 1733 (MS1732-6.3) | Marie Massip, Braut 1736 (MS1735-17.2) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1683–1718; gleicher Ort; anderer Ehepartner |
 | 9.6 | demoiselle Marie Liausu, Patin 1737 (C1737a-23.5) | Marie Liausu, Patin 1740 (C1740-49.5) | Nachname Liausu = Liausu; Vorname Marie; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht |
 | 9.6 | marie perry, Patin 1738 (C1738b-26.5) | Marie perry, verstorben 1739 (C1739-67.1) | Nachname Perry = Perry; Vorname Marie; Geburt möglich 1653–1664; wäre 1738 mindestens 74 Jahre alt |
 | 9.6 | marie guilhau, Patin 1741 (C1741-95.5) | marie guilhau, Vertreterin der Patin 1742 (C1742-108.6) | Nachname Guilhau = Guilhau; Vorname Marie; Geburt möglich 1657–1730; einer unterschreibt, der andere kann es nicht |
+| 9.6 | pierre cavalié, Pate 1738 (C1738b-14.4) | pierre Cavalié, Vater 1738 (C1738b-27.2) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1663–1722 |
 | 9.6 | pierre Ruamps, verstorben 1730 (U1730-9.1) | pierre ruans, Vater 1739 (C1739-92.2) | Nachname Ruamps ~ Ruans (95%); Vorname Pierre; Geburt möglich 1664–1716 |
 | 9.6 | pierre Ruamps, verstorben 1730 (U1730-9.1) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruamps ~ Ruans (95%); Vorname Pierre; Geburt möglich 1679–1693 |
 | 9.6 | pierre ruans, Vater 1739 (C1739-92.2) | pierre ruans, Pate 1741 (C1741-54.4) | Nachname Ruans ~ Ruamps (95%); Vorname Pierre; Geburt möglich 1664–1723 |
 | 9.6 | pierre ruans, Pate 1741 (C1741-54.4) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruamps ~ Ruans (95%); Vorname Pierre; Geburt möglich 1679–1693 |
-| 9.6 | Marthe Massip, Mutter 1733 (MS1732-6.3) | Marie Massip, Braut 1736 (MS1735-17.2) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1683–1718; gleicher Ort; anderer Ehepartner |
 | 9.6 | marguerite de delpex, verstorben 1730 (LC1730-20.1) | margueritte delpech, Mutter des Bräutigams 1741 (C1741-85.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1703–1709; anderer Ort |
 | 9.6 | marguerite de delpex, verstorben 1730 (LC1730-20.1) | Margueritte delpech, Mutter 1742 (C1742-23.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1703–1709; anderer Ort |
 | 9.6 | marguerite de delpex, verstorben 1730 (LC1730-20.1) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1703–1709; anderer Ort |
-| 9.6 | toinete marnieres, Mutter 1730 (R1730-38.3) | toinette marnieres, Mutter des Bräutigams 1741 (C1741-84.3) | Nachname Marnières = Marnières; Vorname Antoinette; Geburt möglich 1680–1711; anderer Ehepartner |
 | 9.6 | pierre gardes, Vater der Braut 1738 (C1738b-25.5) | pierre gardes, Pate 1738 (C1738b-38.4) | Nachname Gardes = Gardes; Vorname Pierre; Geburt möglich 1653–1706; anderer Beruf |
 | 9.6 | pierre gardes, Pate 1738 (C1738b-38.4) | pierre gardes, Pate 1741 (C1741-102.4) | Nachname Gardes = Gardes; Vorname Pierre; Geburt möglich 1656–1731; anderer Beruf |
 | 9.6 | pierre molinié, Vater der Braut 1739 (C1739-13.5) | pierre molinié, Zeuge/Zeugin 1742 (C1742-68.3) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1652–1707; anderer Beruf |
@@ -3570,11 +3573,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.6 | pierre pradine, Zeuge/Zeugin 1739 (C1739-172.5) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1725; anderer Beruf |
 | 9.6 | pierre pradines, Zeuge/Zeugin 1740 (C1740-18.3) | pierre pradine, Pate 1740 (C1740-73.4) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1655–1726; anderer Beruf |
 | 9.6 | pierre pradines, Zeuge/Zeugin 1740 (C1740-18.3) | pierre pradines, Bräutigam 1742 (C1742-115.1) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1672–1726; anderer Beruf |
+| 9.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1706; anderer Beruf |
+| 9.6 | Antoine cavalié, Pate 1737 (C1737-5.4) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
+| 9.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Pate 1738 (C1738-40.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1706; anderer Beruf |
+| 9.6 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1706; anderer Beruf |
+| 9.6 | Antoine cavalié, Pate 1738 (C1738-40.4) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
+| 9.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1722; anderer Beruf |
+| 9.6 | toinete marnieres, Mutter 1730 (R1730-38.3) | toinette marnieres, Mutter des Bräutigams 1741 (C1741-84.3) | Nachname Marnières = Marnières; Vorname Antoinette; Geburt möglich 1680–1711; anderer Ehepartner |
+| 9.6 | pierre cabos cordonier, Zeuge/Zeugin 1737 (C1737-11.10) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname Pierre; Geburt möglich 1649–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.6 | ieanne de maffre bede, verstorben 1731 (LC1730-22.1) | Jeanne bedé, verstorben 1741 (C1741-53.1) | Nachname Bedé = Bedé; Vorname Jeanne; Geburt möglich 1640–1652; anderer Ort |
-| 9.6 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1737 (C1737b-31.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1652–1707; anderer Ort |
-| 9.6 | jeanne cavalié, Patin 1737 (C1737b-31.5) | jeanne cavalié, Patin 1738 (C1738-18.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1730; anderer Ort |
 | 9.6 | Elizabeth puecheharman, Patin 1738 (C1738-156.6) | Elizabeth pechcharnant, Patin 1742 (C1742-7.5) | Nachname Puecheharman ~ Pechcharnant (81%); Vorname Elisabeth; Geburt möglich 1657–1731; Lesung unsicher (C1738-156.6) |
 | 9.6 | Elizabeth puecheharman, Patin 1738 (C1738-156.6) | Elizabeth pechcharmant, Patin 1742 (C1742-102.5) | Nachname Puecheharman ~ Pechcharnant (81%); Vorname Elisabeth; Geburt möglich 1657–1731; Lesung unsicher (C1738-156.6) |
+| 9.6 | jeanne Cavalié, Mutter der Braut 1737 (C1737-12.6) | jeanne cavalié, Patin 1737 (C1737b-31.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1652–1707; anderer Ort |
+| 9.6 | jeanne cavalié, Patin 1737 (C1737b-31.5) | jeanne cavalié, Patin 1738 (C1738-18.5) | Nachname Cavalié = Cavalié; Vorname Jeanne; Geburt möglich 1653–1730; anderer Ort |
 | 9.6 | pierre bergines, Zeuge/Zeugin 1738 (C1738-124.4) | pierre berginies, Zeuge/Zeugin 1741 (C1741-204.4) | Nachname Bergines ~ Berginiès (89%); Vorname Pierre; Geburt möglich 1651–1724; beide Male Zeuge |
 | 9.6 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre ruans, Vater 1737 (MS1737-17.2) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1662–1721; anderer Ort; Lesung unsicher (C1737a-16.4) |
 | 9.6 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre ruans, Pate 1737 (MS1737-8.4) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1652–1730; anderer Ort; Lesung unsicher (C1737a-16.4) |
@@ -3599,14 +3610,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.6 | jeanne Miquel, Patin 1738 (C1738-113.5) | jeanne miquel, Patin 1742 (C1742-152.5) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1657–1731 |
 | 9.6 | jeanne Miquel, Braut 1738 (C1738b-19.4) | jeanne miquel, Patin 1742 (C1742-152.5) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1678–1725 |
 | 9.6 | jeanne miquel, Mutter des Bräutigams 1742 (C1742-114.3) | jeanne miquel, Patin 1742 (C1742-152.5) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1657–1712 |
-| 9.6 | jean sicue dit lambert, Pate 1738 (MS1737-21.4) | jean secue, Zeuge/Zeugin 1738 (C1738-62.10) | Nachname Sicue ~ Secue (91%); Vorname Jean; Geburt möglich 1653–1724; gleicher Beruf; Lesung unsicher (MS1737-21.4); Lesung unsicher (C1738-62.10) |
-| 9.6 | Catherine bec, Braut 1732 (MS1731-21.2) | catherine de Bee, Patin 1737 (C1737b-27.5) | Nachname Bec ~ Bee (85%); Vorname Catherine; Geburt möglich 1672–1719; Lesung unsicher (C1737b-27.5) |
 | 9.6 | Jean Lacombe, Kind 1740 (C1740-30.1) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt 1740; gleicher Ort |
+| 9.6 | jean sicue dit lambert, Pate 1738 (MS1737-21.4) | jean secue, Zeuge/Zeugin 1738 (C1738-62.10) | Nachname Sicue ~ Secue (91%); Vorname Jean; Geburt möglich 1653–1724; gleicher Beruf; Lesung unsicher (MS1737-21.4); Lesung unsicher (C1738-62.10) |
 | 9.6 | Marie miquel, Mutter 1739 (C1739-84.3) | Marie Miquel de denayrou, Patin 1740 (C1740-88.5) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1689–1724 |
 | 9.6 | Marie Miquel de denayrou, Patin 1740 (C1740-88.5) | Marie Miquel, Mutter 1740 (C1740-181.3) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1690–1725 |
 | 9.6 | Marie Miquel de denayrou, Patin 1740 (C1740-88.5) | marie miquel, Mutter des Bräutigams 1741 (C1741-23.3) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1655–1711 |
 | 9.6 | Marie Miquel de denayrou, Patin 1740 (C1740-88.5) | marie miquel de leris, Patin 1742 (C1742-59.5) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1657–1733 |
-| 9.5 | jean Siriech, Pate 1738 (C1738b-48.4) | Jean siriech, verstorben 1741 (C1741-166.1) | Nachname Sirech ~ Siriech (86%); Vorname Jean; Geburt möglich 1673–1689; gleicher Beruf |
+| 9.5 | Catherine bec, Braut 1732 (MS1731-21.2) | catherine de Bee, Patin 1737 (C1737b-27.5) | Nachname Bec ~ Bee (85%); Vorname Catherine; Geburt möglich 1672–1719; Lesung unsicher (C1737b-27.5) |
 | 9.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | iean massip, Zeuge/Zeugin 1731 (LC1730-25.6) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1641–1716; beide Male Zeuge |
 | 9.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | Jean Massip frere à l'epouse, Zeuge/Zeugin 1736 (MS1735-17.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1646–1716; beide Male Zeuge |
 | 9.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | jean massip, Zeuge/Zeugin 1737 (C1737b-10.8) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1647–1716; beide Male Zeuge |
@@ -3621,6 +3631,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.5 | Jean Massip frere à l'epouse, Zeuge/Zeugin 1736 (MS1735-17.4) | jean massip, Zeuge/Zeugin 1741 (C1741-130.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1651–1722; beide Male Zeuge |
 | 9.5 | jean massip, Zeuge/Zeugin 1737 (C1737b-10.8) | jean massip, Zeuge/Zeugin 1741 (C1741-130.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1651–1723; beide Male Zeuge |
 | 9.5 | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | jean massip, Zeuge/Zeugin 1741 (C1741-130.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1651–1725; beide Male Zeuge |
+| 9.5 | jean Siriech, Pate 1738 (C1738b-48.4) | Jean siriech, verstorben 1741 (C1741-166.1) | Nachname Sirech ~ Siriech (86%); Vorname Jean; Geburt möglich 1673–1689; gleicher Beruf |
 | 9.5 | pierre Moles, Vater 1739 (C1739-76.2) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-107.4) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1664–1723 |
 | 9.5 | pierre Moles, Vater 1739 (C1739-76.2) | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-64.3) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1664–1723 |
 | 9.5 | pierre Moles, Vater 1739 (C1739-76.2) | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-69.9) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1664–1723 |
@@ -3743,7 +3754,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.5 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-28.3) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-119.5) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
 | 9.5 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-28.3) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-143.3) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
 | 9.5 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-119.5) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-143.3) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
-| 9.5 | jean goutiere, Ehemann 1739 (C1739-47.2) | jean gouttiere, Bräutigam 1741 (C1741-85.1) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1671–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 9.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Zeuge/Zeugin 1741 (C1741-133.5) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721 |
 | 9.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Zeuge/Zeugin 1741 (C1741-149.3) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721 |
 | 9.5 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1652–1724 |
@@ -3766,6 +3776,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.5 | jean veyrés, Pate 1740 (C1740-176.4) | jean veyrés, Zeuge/Zeugin 1741 (C1741-149.3) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1655–1727 |
 | 9.5 | jean veyrés, Zeuge/Zeugin 1741 (C1741-133.5) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1723 |
 | 9.5 | jean veyrés, Zeuge/Zeugin 1741 (C1741-134.4) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1651–1723 |
+| 9.5 | jean goutiere, Ehemann 1739 (C1739-47.2) | jean gouttiere, Bräutigam 1741 (C1741-85.1) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1671–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 9.5 | pierre condi, Zeuge/Zeugin 1738 (C1738-70.4) | pierre coudi dit sansou, Zeuge/Zeugin 1771 (B1771-11.3) | Nachname Condi ~ Coudi (91%); Vorname Pierre; Geburt möglich 1681–1724; beide Male Zeuge; Lesung unsicher (B1771-11.3) |
 | 9.5 | pierre massip, Zeuge/Zeugin 1737 (C1737-1.4) | pierre massip hôte, Pate 1737 (C1737a-62.4) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1652–1723 |
 | 9.5 | pierre massip, Zeuge/Zeugin 1737 (C1737-1.4) | pierre massip, Pate 1738 (C1738-6.4) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1653–1723 |
@@ -3797,6 +3808,17 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.5 | marie faux, Patin 1739 (C1739-105.5) | marie fau, Patin 1742 (C1742-156.5) | Nachname Faux ~ Fau (91%); Vorname Marie; Geburt möglich 1657–1732 |
 | 9.5 | jean Cros, Vater 1737 (C1737b-60.2) | jean cros, Zeuge/Zeugin 1740 (C1740-23.4) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1662–1721 |
 | 9.5 | jean cros, Zeuge/Zeugin 1740 (C1740-23.4) | jean cros, Vater der Braut 1742 (C1742-82.5) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1650–1710 |
+| 9.5 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean Pierre; Geburt möglich 1652–1723; beide Male Zeuge |
+| 9.5 | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 9.5 | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1668; wäre 1737 mindestens 69 Jahre alt; gleicher Beruf |
+| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1739 (C1739-4.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1654–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1740 (C1740-15.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1668; wäre 1737 mindestens 69 Jahre alt; gleicher Beruf |
+| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1741 (C1741-9.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1656–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1727; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
+| 9.5 | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
+| 9.5 | jean grieumard, Pate 1739 (C1739-4.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1654–1668; wäre 1739 mindestens 71 Jahre alt; gleicher Beruf |
+| 9.5 | jean grieumard, Pate 1740 (C1740-15.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1668; wäre 1740 mindestens 72 Jahre alt; gleicher Beruf |
 | 9.5 | Jean seguy, Bräutigam 1730 (R1730-28.1) | jean joseph seguy, Pate 1742 (C1742-140.4) | Nachname Seguy = Séguy; Vorname Jean ~ Jean-Joseph; Geburt möglich 1660–1715 |
 | 9.5 | autre [Jean benech], Vater 1731 (R1731-5.2) | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1656–1715 |
 | 9.5 | autre [Jean benech], Vater 1731 (R1731-5.2) | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1715 |
@@ -3821,41 +3843,29 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.5 | jean pierre Bosc, Zeuge/Zeugin 1741 (C1741-192.6) | pierre bosc, Ehemann 1755 (MS1755-5.6) | Nachname Bosc = Bosc; Vorname Jean-Pierre ~ Pierre; Geburt möglich 1651–1727 |
 | 9.5 | Jean Lonjou, Pate 1742 (C1742-36.4) | jean hugues Lonjou, zeigt den Tod an 1797 (C1797-6.2) | Nachname Lonjou = Lonjou; Vorname Jean ~ Jean Hugues; Geburt möglich 1707–1735 |
 | 9.5 | jean conté, Zeuge/Zeugin 1742 (C1742-40.11) | jean Baptiste Conte, verstorben 1797 (C1797-5.1) | Nachname Conté = Conte; Vorname Jean ~ Jean Baptiste; Geburt möglich 1718–1728 |
-| 9.5 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean Pierre; Geburt möglich 1652–1723; beide Male Zeuge |
-| 9.5 | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
-| 9.5 | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1668; wäre 1737 mindestens 69 Jahre alt; gleicher Beruf |
-| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1739 (C1739-4.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1654–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
-| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1740 (C1740-15.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
-| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1668; wäre 1737 mindestens 69 Jahre alt; gleicher Beruf |
-| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Pate 1741 (C1741-9.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1656–1730; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
-| 9.5 | jean grieumard menuisier, Pate 1737 (C1737a-40.4) | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1727; gleicher Beruf; einer unterschreibt, der andere kann es nicht |
-| 9.5 | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
-| 9.5 | jean grieumard, Pate 1739 (C1739-4.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1654–1668; wäre 1739 mindestens 71 Jahre alt; gleicher Beruf |
-| 9.5 | jean grieumard, Pate 1740 (C1740-15.4) | Jean grieumard, verstorben 1740 (C1740-107.1) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1668; wäre 1740 mindestens 72 Jahre alt; gleicher Beruf |
 | 9.5 | pierre endrieu breu, Zeuge/Zeugin 1730 (LC1730-15.7) | pierre andrieu, Ehemann 1737 (C1737b-3.2) | Nachname Andrieu = Andrieu; Vorname Pierre; Geburt möglich 1640–1716 |
 | 9.5 | Pierre [grimal], Vater 1730 (R1730-21.2) | Pierre grimal, Pate 1731 (R1731-5.4) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1655–1714 |
 | 9.5 | Pierre [grimal], Vater 1730 (R1730-21.2) | pierre grimal, Zeuge/Zeugin 1742 (C1742-64.4) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1655–1714 |
 | 9.5 | Pierre [grimal], Vater 1730 (R1730-26.2) | Pierre grimal, Pate 1731 (R1731-5.4) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1655–1714 |
 | 9.5 | Pierre [grimal], Vater 1730 (R1730-26.2) | pierre grimal, Zeuge/Zeugin 1742 (C1742-64.4) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1655–1714 |
 | 9.5 | Pierre grimal, Pate 1731 (R1731-5.4) | pierre grimal, Zeuge/Zeugin 1742 (C1742-64.4) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1652–1724 |
-| 9.4 | toinette carrié, Patin 1738 (C1738b-40.5) | toinette cabrié, verstorben 1740 (C1740-19.1) | Nachname Carrié ~ Cabrié (83%); Vorname Antoinette; Geburt möglich 1723–1727 |
-| 9.4 | therese prevot, verstorben 1740 (C1740-180.1) | claire prevôt, Mutter der Braut 1742 (C1742-115.6) | Nachname Prévôt = Prévôt; Vorname Thérèse ~ Claire; Geburt möglich 1678–1692; gleicher Ort; anderer Ehepartner |
+| 9.5 | therese prevot, verstorben 1740 (C1740-180.1) | claire prevôt, Mutter der Braut 1742 (C1742-115.6) | Nachname Prévôt = Prévôt; Vorname Thérèse ~ Claire; Geburt möglich 1678–1692; gleicher Ort; anderer Ehepartner |
 | 9.4 | Pierre viales Boucher, Bräutigam 1731 (R1731-10.3) | Pierre viala, Zeuge/Zeugin 1731 (R1731-29.5) | Nachname Vialas ~ Viala (96%); Vorname Pierre; Geburt möglich 1661–1716; Lesung unsicher (R1731-10.3) |
+| 9.4 | toinette carrié, Patin 1738 (C1738b-40.5) | toinette cabrié, verstorben 1740 (C1740-19.1) | Nachname Carrié ~ Cabrié (83%); Vorname Antoinette; Geburt möglich 1723–1727 |
 | 9.4 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip, Patin 1738 (C1738-76.5) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1681–1716; anderer Ort |
 | 9.4 | jeanne massip, Patin 1738 (C1738-76.5) | jeanne Massip, verstorben 1738 (C1738-101.1) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1722–1726; anderer Ort |
 | 9.4 | jeanne massip, Patin 1738 (C1738-76.5) | jeanne massip, Mutter 1738 (C1738-141.3) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1688–1723; anderer Ort |
+| 9.4 | antoine becais, Pate 1730 (R1730-52.4) | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | Nachname Bécays ~ Besse (96%); Vorname Antoine; Geburt möglich 1654–1723; einer unterschreibt, der andere kann es nicht |
+| 9.4 | antoine becais, Pate 1730 (R1730-52.4) | antoine besse, Zeuge/Zeugin 1741 (C1741-176.10) | Nachname Bécays ~ Besse (96%); Vorname Antoine; Geburt möglich 1651–1723; einer unterschreibt, der andere kann es nicht |
+| 9.4 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine baysse, Zeuge/Zeugin 1740 (C1740-33.3) | Nachname Besse ~ Baysse (96%); Vorname Antoine; Geburt möglich 1654–1726; einer unterschreibt, der andere kann es nicht |
+| 9.4 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | Nachname Besse ~ Bessède (96%); Vorname Antoine; Geburt möglich 1654–1727; einer unterschreibt, der andere kann es nicht |
 | 9.4 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1644–1703; anderer Ort |
 | 9.4 | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1703; anderer Ort |
 | 9.4 | Pierre [soulié], Vater 1730 (R1730-36.2) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1703; anderer Ort |
 | 9.4 | Pierre soulié, verstorben 1731 (R1731-1.1) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1675–1687; anderer Ort |
 | 9.4 | Pierre [soulié], Vater 1731 (R1731-7.2) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1656–1703; anderer Ort |
-| 9.4 | antoine becais, Pate 1730 (R1730-52.4) | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | Nachname Bécays ~ Besse (96%); Vorname Antoine; Geburt möglich 1654–1723; einer unterschreibt, der andere kann es nicht |
-| 9.4 | antoine becais, Pate 1730 (R1730-52.4) | antoine besse, Zeuge/Zeugin 1741 (C1741-176.10) | Nachname Bécays ~ Besse (96%); Vorname Antoine; Geburt möglich 1651–1723; einer unterschreibt, der andere kann es nicht |
-| 9.4 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine baysse, Zeuge/Zeugin 1740 (C1740-33.3) | Nachname Besse ~ Baysse (96%); Vorname Antoine; Geburt möglich 1654–1726; einer unterschreibt, der andere kann es nicht |
-| 9.4 | Antoine besse, Vertreter des Paten 1739 (C1739-147.5) | d'Antoine bessede, Zeuge/Zeugin 1741 (C1741-42.3) | Nachname Besse ~ Bessède (96%); Vorname Antoine; Geburt möglich 1654–1727; einer unterschreibt, der andere kann es nicht |
 | 9.4 | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournier = Fournier; Vorname Jean Pierre ~ Jean; Geburt möglich 1670–1703; gleicher Ort |
 | 9.4 | marie grouset, verstorben 1729 (R1729b-2.1) | marie rouzet, Mutter 1741 (C1741-124.3) | Nachname Grouzet ~ Rouzet (86%); Vorname Marie; Geburt möglich 1639–1715; gleicher Ort |
-| 9.4 | toinete Massip, Braut 1737 (C1737b-10.4) | toinette massip, Mutter 1741 (C1741-126.3) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1691–1724; gleicher Ort; anderer Ehepartner |
 | 9.4 | jean donnedieu son grand pere, Zeuge/Zeugin 1737 (C1737-21.4) | jean donnedieu charpantier, Zeuge/Zeugin 1737 (C1737a-7.4) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1647–1723; beide Male Zeuge |
 | 9.4 | jean donnedieu son grand pere, Zeuge/Zeugin 1737 (C1737-21.4) | jean donnedieu, Zeuge/Zeugin 1738 (C1738-12.5) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
 | 9.4 | jean donnedieu son grand pere, Zeuge/Zeugin 1737 (C1737-21.4) | jean donnedieu, Zeuge/Zeugin 1738 (C1738-20.9) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
@@ -3865,6 +3875,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.4 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-12.5) | jean donnedieu, Zeuge/Zeugin 1742 (C1742-51.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 9.4 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-20.9) | jean donnedieu, Zeuge/Zeugin 1742 (C1742-51.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 9.4 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-27.7) | jean donnedieu, Zeuge/Zeugin 1742 (C1742-51.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
+| 9.4 | toinete Massip, Braut 1737 (C1737b-10.4) | toinette massip, Mutter 1741 (C1741-126.3) | Nachname Massip = Massip; Vorname Antoinette; Geburt möglich 1691–1724; gleicher Ort; anderer Ehepartner |
+| 9.4 | Marie grimal, Kind 1730 (R1730-26.1) | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | Nachname Grimal = Grimal; Vorname Marie; Geburt 1730; anderer Ort |
+| 9.4 | marie grimal, Mutter 1731 (R1731-5.3) | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1681–1716; anderer Ort |
+| 9.4 | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | marie grimal, Mutter 1738 (C1738-42.3) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1688–1723; anderer Ort |
 | 9.4 | pierre grieumard menuisier, Vater 1737 (C1737a-40.2) | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1662–1721 |
 | 9.4 | pierre grieumard, Pate 1739 (C1739-108.4) | pierre grieumard, Pate 1741 (C1741-205.4) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1656–1732 |
 | 9.4 | pierre grieumard menuisier, Vater 1737 (C1737a-40.2) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1662–1721 |
@@ -3872,13 +3886,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.4 | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | pierre grieumard, Pate 1741 (C1741-205.4) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1656–1723 |
 | 9.4 | pierre grieumard, Pate 1741 (C1741-205.4) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1656–1728 |
 | 9.4 | pierre grieumard, Pate 1741 (C1741-205.4) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-82.10) | Nachname Grieumard = Grieumard; Vorname Pierre; Geburt möglich 1656–1728 |
-| 9.4 | Marie grimal, Kind 1730 (R1730-26.1) | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | Nachname Grimal = Grimal; Vorname Marie; Geburt 1730; anderer Ort |
-| 9.4 | marie grimal, Mutter 1731 (R1731-5.3) | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1681–1716; anderer Ort |
-| 9.4 | marie grimal epouse de pierre carbounel, Patin 1737 (MS1737-13.5) | marie grimal, Mutter 1738 (C1738-42.3) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1688–1723; anderer Ort |
-| 9.4 | sieur pierre fournier grefier, Vater 1737 (C1737a-49.2) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1721; gleicher Ort |
-| 9.4 | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1723; beide Male Zeuge |
-| 9.4 | pierre fournié, Kind 1740 (C1740-141.1) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt 1740; gleicher Ort |
-| 9.4 | pierre fournié, Vater 1742 (C1742-90.2) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1726; gleicher Ort |
 | 9.4 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715 |
 | 9.4 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean berbié, Pate 1738 (C1738-22.4) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715 |
 | 9.4 | Jean [Verbié] dit boussut, Vater 1731 (MS1731-3.2) | jean berbié, Zeuge/Zeugin 1739 (C1739-140.2) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1656–1715 |
@@ -3931,6 +3938,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.4 | jean Roques, Zeuge/Zeugin 1739 (C1739-172.4) | Jean roques, Pate 1740 (C1740-169.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1655–1725 |
 | 9.4 | jean Roques, Zeuge/Zeugin 1739 (C1739-172.4) | jean roques, Pate 1741 (C1741-43.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1656–1725 |
 | 9.4 | Jean roques, Pate 1740 (C1740-169.4) | jean roques, Pate 1741 (C1741-43.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1656–1733 |
+| 9.4 | sieur pierre fournier grefier, Vater 1737 (C1737a-49.2) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1721; gleicher Ort |
+| 9.4 | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1723; beide Male Zeuge |
+| 9.4 | pierre fournié, Kind 1740 (C1740-141.1) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt 1740; gleicher Ort |
+| 9.4 | pierre fournié, Vater 1742 (C1742-90.2) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1726; gleicher Ort |
 | 9.4 | marthe de sicard, Mutter der Braut 1737 (C1737a-36.6) | marie sicard, verstorben 1788 (MS1787-17.1) | Nachname Sicard = Sicard; Vorname Marthe ~ Marie; Geburt möglich 1698–1707; anderer Ort; anderer Ehepartner |
 | 9.4 | margueritte faurés, Mutter der Braut 1738 (C1738-20.6) | Margueritte fort, Mutter der Braut 1741 (C1741-184.6) | Nachname Faurés ~ Fort (96%); Vorname Marguerite; Geburt möglich 1631–1708; gleicher Ort; anderer Ehepartner |
 | 9.4 | margueritte faurés, Mutter der Braut 1738 (C1738-20.6) | margueritte fort, Mutter der Braut 1742 (C1742-10.6) | Nachname Faurés ~ Fort (96%); Vorname Marguerite; Geburt möglich 1632–1708; gleicher Ort; anderer Ehepartner |
@@ -3941,10 +3952,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.3 | pierre prevot dambres, Zeuge/Zeugin 1738 (MS1737-19.3) | pierre prevot, Vater 1738 (C1738-61.2) | Nachname Prévôt = Prevot; Vorname Pierre; Geburt möglich 1663–1722; anderer Ort |
 | 9.3 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | pierre bosq, Vater 1737 (C1737b-59.2) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Pierre; Geburt möglich 1662–1721 |
 | 9.3 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | jean bosq, Vater 1738 (C1738-156.2) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Jean; Geburt möglich 1663–1722 |
-| 9.3 | jeanne fournié, Patin 1742 (C1742-98.5) | [Jeanne Fournier], Braut 1760 (S1760-1.2) | Nachname Fournié ~ Fournier (95%); Vorname Jeanne; Geburt möglich 1700–1735 |
-| 9.3 | Jean Cabos, Pate 1730 (R1730-22.4) | jean son frere, erwähnt 1741 (C1741-197.6) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1651–1723 |
-| 9.3 | Jean Cabos, Pate 1730 (R1730-22.4) | Jean [Cabos], Bräutigam 1760 (S1760-1.1) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1690–1723 |
-| 9.3 | Jean Cabos, Pate 1730 (R1730-22.4) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1723 |
 | 9.3 | jean Lacoste, Pate 1739 (C1739-178.4) | jean Lacoste, Vater 1742 (C1742-50.2) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1667–1726 |
 | 9.3 | jean Lacoste tonneillier, Vater 1737 (C1737-13.2) | jean Lacoste, Zeuge/Zeugin 1739 (C1739-57.5) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1662–1721 |
 | 9.3 | jean Lacoste tonneillier, Vater 1737 (C1737-13.2) | jean Lacoste, Zeuge/Zeugin 1739 (C1739-58.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1662–1721 |
@@ -3991,11 +3998,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.3 | jean Laserre, Pate 1740 (C1740-119.4) | jean Laserre, Zeuge/Zeugin 1741 (C1741-15.7) | Nachname Lasserre ~ Laserre (98%); Vorname Jean; Geburt möglich 1655–1727 |
 | 9.3 | jean Laserre, Pate 1740 (C1740-119.4) | jean Laserre, Pate 1741 (C1741-177.4) | Nachname Lasserre ~ Laserre (98%); Vorname Jean; Geburt möglich 1656–1733 |
 | 9.3 | jean Laserre, Pate 1740 (C1740-119.4) | jean Laserre, Zeuge/Zeugin 1742 (C1742-19.4) | Nachname Lasserre ~ Laserre (98%); Vorname Jean; Geburt möglich 1655–1728 |
+| 9.3 | jeanne fournié, Patin 1742 (C1742-98.5) | [Jeanne Fournier], Braut 1760 (S1760-1.2) | Nachname Fournié ~ Fournier (95%); Vorname Jeanne; Geburt möglich 1700–1735 |
 | 9.3 | jean durand marguilier, Zeuge/Zeugin 1729 (R1729b-15.6) | jean durand, Zeuge/Zeugin 1789 (MS1787-43.5) | Nachname Durand = Durand; Vorname Jean; Geburt möglich 1699–1715; wäre 1789 mindestens 74 Jahre alt; beide Male Zeuge |
 | 9.3 | Jean vales, Kind 1729 (R1729b-17.1) | jean valés charron, Zeuge/Zeugin 1789 (MS1787-34.8) | Nachname Valès = Valès; Vorname Jean; Geburt 1729; anderer Ort |
 | 9.3 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | sieur jean lagarde, Zeuge/Zeugin 1730 (R1730-37.8) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1640–1716; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.3 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-4.6) | sieur jean lagarde, Zeuge/Zeugin 1730 (R1730-37.8) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1640–1716; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.3 | sieur jean lagarde, Zeuge/Zeugin 1730 (R1730-37.8) | jean Lagarde, Zeuge/Zeugin 1742 (C1742-100.8) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1652–1716; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 9.3 | Jean boissy, Kind 1731 (R1731-8.1) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt 1731; anderer Ort |
 | 9.3 | Jean [Crabié], Vater 1732 (MS1732-2.2) | jean crabié, Pate 1738 (C1738-46.4) | Nachname Crabié = Crabié; Vorname Jean; Geburt möglich 1657–1716; anderer Ort |
 | 9.3 | autre Jean [rousset], Vater 1733 (MS1732-14.2) | jean rousset, verstorben 1737 (C1737b-19.1) | Nachname Rousset = Rousset; Vorname Jean; Geburt möglich 1658–1663; anderer Ort |
 | 9.3 | jean queilles, Pate 1737 (C1737-2.4) | Jean queilles, verstorben 1740 (C1740-52.1) | Nachname Queilles = Queilles; Vorname Jean; Geburt möglich 1661–1679; anderer Ort |
@@ -4018,7 +4027,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.3 | jean boyé, Zeuge/Zeugin 1742 (C1742-8.9) | jean boyé, Zeuge/Zeugin 1742 (C1742-118.7) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.3 | jean canhiac, Zeuge/Zeugin 1742 (C1742-82.8) | jean canhac, Zeuge/Zeugin 1742 (C1742-143.2) | Nachname Canihac = Canihac; Vorname Jean; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.3 | jean boyé, Zeuge/Zeugin 1742 (C1742-118.7) | jean boyé, Zeuge/Zeugin 1742 (C1742-170.4) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 9.3 | antoinette feullieres, Mutter 1771 (B1771-4.3) | antoinette teulieres, Patin 1788 (MS1787-14.5) | Nachname Feuillières ~ Teulières (85%); Vorname Antoinette; Geburt möglich 1721–1756; anderer Ort |
 | 9.3 | jean martin, Pate 1730 (R1730-45.4) | jean martin laboureur, Zeuge/Zeugin 1737 (C1737a-7.3) | Nachname Martin = Martin; Vorname Jean; Geburt möglich 1647–1723 |
 | 9.3 | jean martin, Pate 1730 (R1730-45.4) | jean martin laboureur, Bräutigam 1737 (C1737a-39.1) | Nachname Martin = Martin; Vorname Jean; Geburt möglich 1706–1714 |
 | 9.3 | jean martin, Pate 1730 (R1730-45.4) | jean martin d'ardus, Zeuge/Zeugin 1737 (C1737a-39.8) | Nachname Martin = Martin; Vorname Jean; Geburt möglich 1647–1723 |
@@ -4035,12 +4043,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.3 | pierre lafitte, Pate 1738 (MS1737-22.4) | jean pierre lafitte, Pate 1755 (MS1755-4.4) | Nachname Lafite = Lafite; Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1731 |
 | 9.3 | pierre lafite, Zeuge/Zeugin 1738 (MS1737-23.9) | jean pierre lafitte, Pate 1755 (MS1755-4.4) | Nachname Lafite = Lafite; Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1724 |
 | 9.3 | autre pierre lafite, Zeuge/Zeugin 1738 (MS1737-23.10) | jean pierre lafitte, Pate 1755 (MS1755-4.4) | Nachname Lafite = Lafite; Vorname Pierre ~ Jean Pierre; Geburt möglich 1670–1724 |
+| 9.3 | antoinette feullieres, Mutter 1771 (B1771-4.3) | antoinette teulieres, Patin 1788 (MS1787-14.5) | Nachname Feuillières ~ Teulières (85%); Vorname Antoinette; Geburt möglich 1721–1756; anderer Ort |
 | 9.3 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonet ~ Bonnet (95%); Vorname Pierre; Geburt möglich 1698–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 9.3 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1705; anderer Beruf |
-| 9.3 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1723; anderer Beruf |
-| 9.3 | pierre benech vidalet laboureur, Vater 1737 (C1737a-79.2) | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Nachname Benech = Benech; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
-| 9.3 | pierre benech vidalet laboureur, Vater 1737 (C1737a-79.2) | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Nachname Benech = Benech; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
-| 9.3 | pierre Rival, Pate 1738 (C1738-90.4) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1731; anderer Beruf |
+| 9.2 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1705; anderer Beruf |
+| 9.2 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1723; anderer Beruf |
+| 9.2 | pierre benech vidalet laboureur, Vater 1737 (C1737a-79.2) | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Nachname Benech = Benech; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
+| 9.2 | pierre benech vidalet laboureur, Vater 1737 (C1737a-79.2) | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Nachname Benech = Benech; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
+| 9.2 | pierre Rival, Pate 1738 (C1738-90.4) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1731; anderer Beruf |
 | 9.2 | marie rey, Braut 1741 (C1741-83.4) | M Rey, unterschreibt mit 1771 (R1771-4.14) | Nachname Rey = Rey; Vorname Marie ~ M.; Geburt möglich 1681–1728; Lesung unsicher (R1771-4.14) |
 | 9.2 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Bräutigam 1741 (C1741-18.1) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1671–1722; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 9.2 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Vater des Bräutigams 1741 (C1741-18.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1709; gleicher Beruf; gleicher Ort; anderer Ehepartner |
@@ -4054,6 +4063,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonnet = Bonnet; Vorname Pierre; Geburt möglich 1698–1727; einer unterschreibt, der andere kann es nicht |
 | 9.2 | pierre Eché, Zeuge/Zeugin 1740 (C1740-56.3) | pierre Eché, Pate 1742 (C1742-71.4) | Nachname Eché = Eché; Vorname Pierre; Geburt möglich 1657–1726; einer unterschreibt, der andere kann es nicht |
 | 9.2 | pierre Lavergnhe, Zeuge/Zeugin 1741 (C1741-33.4) | Pierre Lavergne, Pate 1742 (C1742-131.4) | Nachname Lavergne = Lavergne; Vorname Pierre; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
+| 9.2 | Jean Cabos, Pate 1730 (R1730-22.4) | jean son frere, erwähnt 1741 (C1741-197.6) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1651–1723 |
+| 9.2 | Jean Cabos, Pate 1730 (R1730-22.4) | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1681–1723 |
+| 9.2 | Jean Cabos, Pate 1730 (R1730-22.4) | Jean [Cabos], Bräutigam 1760 (S1760-1.1) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1690–1723 |
+| 9.2 | Jean Cabos, Pate 1730 (R1730-22.4) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1723 |
 | 9.2 | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | jean pierre veyrés, Vater 1739 (C1739-167.2) | Nachname Veyrès = Veyrès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1664–1723 |
 | 9.2 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Zeuge/Zeugin 1741 (C1741-133.5) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723 |
 | 9.2 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Zeuge/Zeugin 1741 (C1741-134.4) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723 |
@@ -4065,18 +4078,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | Jean Miquel, Zeuge/Zeugin 1742 (C1742-48.4) | jean miquel, Zeuge/Zeugin 1742 (C1742-49.5) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
 | 9.2 | pierre pradine, Zeuge/Zeugin 1739 (C1739-172.5) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1725; anderer Beruf |
 | 9.2 | pierre pradines, Zeuge/Zeugin 1740 (C1740-18.3) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1726; anderer Beruf |
-| 9.2 | pierre cavalié, Zeuge/Zeugin 1738 (C1738-9.8) | pierre Cavalié, Vater 1738 (C1738b-27.2) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1663–1722; anderer Ort |
-| 9.2 | jeanne picontal, Mutter 1738 (C1738-98.3) | jeanne pecontal, Mutter des Bräutigams 1738 (C1738b-24.3) | Nachname Picontal = Picontal; Vorname Jeanne; Geburt möglich 1688–1708; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne marnieres, Mutter 1737 (C1737-10.3) | jeanne marnieres, Mutter 1737 (C1737a-79.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne marnieres, Mutter 1737 (C1737-10.3) | jeanne marnieres, Mutter 1741 (C1741-113.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1691–1722; gleicher Ort; anderer Ehepartner |
-| 9.2 | demoiselle jeanne fayssé, Mutter 1737 (C1737a-13.3) | jeanne fraysse, Mutter 1737 (C1737a-33.3) | Nachname Frayssé = Fraysse; Vorname Jeanne; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne courdesse, Mutter 1738 (C1738-34.3) | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | Nachname Courdesse = Courdesse; Vorname Jeanne; Geburt möglich 1688–1712; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne marnieres, Mutter 1737 (C1737a-79.3) | jeanne marnieres, Mutter 1741 (C1741-113.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1691–1722; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne cassaignes, Mutter 1738 (C1738-156.3) | jeanne cassaignes, Mutter 1741 (C1741-186.3) | Nachname Cassaignes = Cassaignes; Vorname Jeanne; Geburt möglich 1691–1723; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne Bernadou, Mutter 1739 (C1739-135.3) | jeanne bernadou, Mutter der Braut 1741 (C1741-193.6) | Nachname Bernadou = Bernadou; Vorname Jeanne; Geburt möglich 1689–1711; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne vidal, Braut 1739 (C1739-168.4) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidal = Vidal; Vorname Jeanne; Geburt möglich 1679–1726; gleicher Ort; anderer Ehepartner |
-| 9.2 | Jeanne vidal, verstorben 1740 (C1740-173.1) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidal = Vidal; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort; anderer Ehepartner |
-| 9.2 | jeanne bourrel, Braut 1742 (C1742-14.4) | jeanne bourrel, Mutter der Braut 1742 (C1742-78.6) | Nachname Bourrel = Bourrel; Vorname Jeanne; Geburt möglich 1682–1712; gleicher Ort; anderer Ehepartner |
+| 9.2 | guillaume [courtes], Vater 1730 (LC1730-11.2) | feu guillaume courdesse, Vater der Braut 1737 (C1737a-32.5) | Nachname Courtés ~ Courdesse (96%); Vorname Guillaume; Geburt möglich 1655–1705; anderer Ehepartner |
 | 9.2 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | jeanne delpech, Patin 1738 (C1738-149.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1715 |
 | 9.2 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | jeanne delpech, Patin 1740 (C1740-54.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1715 |
 | 9.2 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1715 |
@@ -4095,6 +4097,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | Jeanne Delpéch, Kind 1732 (MS1732-1.4) | jeanne delpech, Patin 1740 (C1740-144.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1732 |
 | 9.2 | Jeanne Delpéch, Kind 1732 (MS1732-1.4) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1732 |
 | 9.2 | Jeanne Delpéch, Kind 1732 (MS1732-1.4) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1732 |
+| 9.2 | Jeanne Delpéch, Kind 1732 (MS1732-1.4) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt 1732 |
+| 9.2 | jeanne picontal, Mutter 1738 (C1738-98.3) | jeanne pecontal, Mutter des Bräutigams 1738 (C1738b-24.3) | Nachname Picontal = Picontal; Vorname Jeanne; Geburt möglich 1688–1708; gleicher Ort; anderer Ehepartner |
+| 9.2 | jeanne marnieres, Mutter 1737 (C1737-10.3) | jeanne marnieres, Mutter 1737 (C1737a-79.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
+| 9.2 | jeanne marnieres, Mutter 1737 (C1737-10.3) | jeanne marnieres, Mutter 1741 (C1741-113.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1691–1722; gleicher Ort; anderer Ehepartner |
+| 9.2 | demoiselle jeanne fayssé, Mutter 1737 (C1737a-13.3) | jeanne fraysse, Mutter 1737 (C1737a-33.3) | Nachname Frayssé = Fraysse; Vorname Jeanne; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Patin 1738 (C1738-149.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Patin 1740 (C1740-54.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
@@ -4102,6 +4109,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
 | 9.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1722 |
+| 9.2 | jeanne courdesse, Mutter 1738 (C1738-34.3) | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | Nachname Courdesse = Courdesse; Vorname Jeanne; Geburt möglich 1688–1712; gleicher Ort; anderer Ehepartner |
+| 9.2 | jeanne marnieres, Mutter 1737 (C1737a-79.3) | jeanne marnieres, Mutter 1741 (C1741-113.3) | Nachname Marnières = Marnières; Vorname Jeanne; Geburt möglich 1691–1722; gleicher Ort; anderer Ehepartner |
 | 9.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | jeanne delpech, Patin 1738 (C1738-149.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1653–1707 |
 | 9.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | jeanne delpech, Patin 1740 (C1740-54.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1707 |
 | 9.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1707 |
@@ -4118,32 +4127,44 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | jeanne delpech, Patin 1738 (C1738-149.5) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719 |
 | 9.2 | jeanne delpech, Patin 1738 (C1738-149.5) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1656–1731 |
 | 9.2 | jeanne delpech, Patin 1738 (C1738-149.5) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1657–1730 |
+| 9.2 | jeanne delpech, Patin 1738 (C1738-149.5) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1731 |
+| 9.2 | jeanne cassaignes, Mutter 1738 (C1738-156.3) | jeanne cassaignes, Mutter 1741 (C1741-186.3) | Nachname Cassaignes = Cassaignes; Vorname Jeanne; Geburt möglich 1691–1723; gleicher Ort; anderer Ehepartner |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Patin 1740 (C1740-54.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Patin 1740 (C1740-144.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
 | 9.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1724 |
+| 9.2 | jeanne Bernadou, Mutter 1739 (C1739-135.3) | jeanne bernadou, Mutter der Braut 1741 (C1741-193.6) | Nachname Bernadou = Bernadou; Vorname Jeanne; Geburt möglich 1689–1711; gleicher Ort; anderer Ehepartner |
+| 9.2 | jeanne vidal, Braut 1739 (C1739-168.4) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidal = Vidal; Vorname Jeanne; Geburt möglich 1679–1726; gleicher Ort; anderer Ehepartner |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1728 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | jeanne delpech, Patin 1740 (C1740-144.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1733 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1711 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1656–1733 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1657–1730 |
+| 9.2 | jeanne delpech, Patin 1740 (C1740-54.5) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1733 |
 | 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | jeanne delpech, Patin 1740 (C1740-144.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1728 |
 | 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1711 |
 | 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719 |
 | 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1656–1728 |
 | 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1657–1728 |
+| 9.2 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1728 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1655–1711 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1656–1733 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1657–1730 |
 | 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1733 |
+| 9.2 | jeanne delpech, Patin 1740 (C1740-144.5) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1733 |
+| 9.2 | Jeanne vidal, verstorben 1740 (C1740-173.1) | jeanne vidal, Mutter 1741 (C1741-79.3) | Nachname Vidal = Vidal; Vorname Jeanne; Geburt möglich 1671–1687; gleicher Ort; anderer Ehepartner |
 | 9.2 | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1656–1711 |
 | 9.2 | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | jeanne delpech, Patin 1741 (C1741-93.5) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1719 |
 | 9.2 | jeanne delpech, Patin 1741 (C1741-93.5) | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1657–1730 |
-| 9.2 | guillaume [courtes], Vater 1730 (LC1730-11.2) | feu guillaume courdesse, Vater der Braut 1737 (C1737a-32.5) | Nachname Courtés ~ Courdesse (96%); Vorname Guillaume; Geburt möglich 1655–1705; anderer Ehepartner |
+| 9.2 | jeanne delpech, Patin 1741 (C1741-93.5) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1734 |
+| 9.2 | jeanne bourrel, Braut 1742 (C1742-14.4) | jeanne bourrel, Mutter der Braut 1742 (C1742-78.6) | Nachname Bourrel = Bourrel; Vorname Jeanne; Geburt möglich 1682–1712; gleicher Ort; anderer Ehepartner |
+| 9.2 | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1730 |
+| 9.2 | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1739 |
+| 9.2 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1714; wäre 1788 mindestens 74 Jahre alt |
 | 9.2 | jean souillé, Zeuge/Zeugin 1738 (C1738-139.7) | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | Nachname Souillé ~ Rouille (94%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 9.2 | jean souillé, Zeuge/Zeugin 1741 (C1741-107.9) | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | Nachname Souillé ~ Rouille (94%); Vorname Jean; Geburt möglich 1652–1727; beide Male Zeuge |
 | 9.2 | jean bosq, Zeuge/Zeugin 1737 (C1737a-82.10) | jean bosq, Zeuge/Zeugin 1737 (C1737b-22.4) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1647–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
@@ -4162,19 +4183,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.2 | jean bosq, Zeuge/Zeugin 1738 (C1738-27.10) | jean bosq, Zeuge/Zeugin 1740 (C1740-146.4) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1650–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.2 | jean bosq, Zeuge/Zeugin 1738 (C1738-27.10) | jean bosq, Zeuge/Zeugin 1740 (C1740-166.4) | Nachname Bosq = Bosq; Vorname Jean; Geburt möglich 1650–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.2 | jean dumas, Zeuge/Zeugin 1741 (C1741-77.4) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1727; anderer Ort |
-| 9.1 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1698–1714; wäre 1788 mindestens 74 Jahre alt |
-| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1726; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1730; einer unterschreibt, der andere kann es nicht |
-| 9.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1706; wäre 1789 mindestens 83 Jahre alt |
-| 9.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Pate 1738 (C1738-40.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
-| 9.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1724; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1731; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1739 (C1739-55.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1726; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine cavalié, Pate 1739 (C1739-55.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1732; einer unterschreibt, der andere kann es nicht |
-| 9.1 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1726; einer unterschreibt, der andere kann es nicht |
-| 9.1 | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1727; einer unterschreibt, der andere kann es nicht |
 | 9.1 | marie de delpeh, Patin 1730 (LC1730-8.5) | marie delpech son epouse, Patin 1737 (MS1737-2.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1652–1723 |
 | 9.1 | marie de delpeh, Patin 1730 (LC1730-8.5) | Marie delpech, Vertreterin der Patin 1740 (C1740-77.7) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1655–1723 |
 | 9.1 | marie de delpeh, Patin 1730 (LC1730-8.5) | marie delpech, Braut 1739 (C1739-82.4) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1679–1723 |
@@ -4219,6 +4227,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.1 | marie Delpech, Mutter 1741 (C1741-48.3) | marie delpech, Patin 1741 (C1741-60.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1691–1726 |
 | 9.1 | marie Delpech, Mutter 1741 (C1741-48.3) | marie delpech, Patin 1742 (C1742-120.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1691–1726 |
 | 9.1 | marie delpech, Patin 1741 (C1741-60.5) | marie delpech, Patin 1742 (C1742-120.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1657–1734 |
+| 9.1 | pierre cavalié, Zeuge/Zeugin 1738 (C1738-9.8) | pierre Cavalié, Vater 1738 (C1738b-27.2) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1663–1722; anderer Ort |
 | 9.1 | Liausu commissaire, Beamter 1755 (MS1755-0.2) | jean Liausu juge, Beamter 1787 (MS1787-0.3) | Nachname Liausu = Liausu; Vorname fehlt bei einem Eintrag; Geburt möglich 1702–1731; gleicher Beruf; gleicher Ort |
 | 9.1 | mr desclauds curé, erwähnt 1737 (C1737b-5.11) | mr desclaus curé, erwähnt 1737 (C1737b-6.11) | Nachname Desclauds = Desclauds; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1723; gleicher Beruf; gleicher Ort |
 | 9.1 | mr La valette parisot doyen et curé, erwähnt 1738 (C1738-27.11) | de La valette de parisot, Geistlicher 1741 (C1741-89.7) | Nachname La Valette Parisot = de La Valette de Parisot; Vorname fehlt bei einem Eintrag; Geburt möglich 1653–1717; gleicher Beruf; gleicher Ort |
@@ -4231,10 +4240,22 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.1 | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1652–1727; beide Male Zeuge |
 | 9.1 | demoiselle marie Martin de brandoui, Patin 1737 (C1737a-20.5) | marie martin, Patin 1741 (C1741-76.5) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1656–1730; einer unterschreibt, der andere kann es nicht |
 | 9.1 | marie Martin, Patin 1738 (C1738-84.5) | marie martin, Patin 1741 (C1741-76.5) | Nachname Martin = Martin; Vorname Marie; Geburt möglich 1656–1731; einer unterschreibt, der andere kann es nicht |
+| 9.1 | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | pierre pradines, Zeuge/Zeugin 1739 (C1739-13.9) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1649–1724; anderer Beruf; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1652–1726; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1737 (C1737-5.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1730; einer unterschreibt, der andere kann es nicht |
+| 9.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1706; wäre 1789 mindestens 83 Jahre alt |
+| 9.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Pate 1738 (C1738-40.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
+| 9.1 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine cavalié, Pate 1739 (C1739-55.4) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1724; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1738 (C1738-40.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1731; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1739 (C1739-55.4) | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1654–1726; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine cavalié, Pate 1739 (C1739-55.4) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1732; einer unterschreibt, der andere kann es nicht |
+| 9.1 | d'Antoine cavalié, Zeuge/Zeugin 1740 (C1740-160.5) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1726; einer unterschreibt, der andere kann es nicht |
+| 9.1 | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | antoine cavalié, Zeuge/Zeugin 1789 (MS1787-36.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1699–1727; einer unterschreibt, der andere kann es nicht |
 | 9.1 | toinette delpech, Patin 1730 (R1730-11.5) | Toinette delpech, Patin 1741 (C1741-4.5) | Nachname Delpech = Delpech; Vorname Antoinette; Geburt möglich 1656–1723; einer unterschreibt, der andere kann es nicht |
 | 9.1 | toinete Portal, Mutter 1730 (R1730-33.3) | toinete portal, Mutter des Bräutigams 1737 (C1737a-38.4) | Nachname Portal = Portal; Vorname Antoinette; Geburt möglich 1680–1707; anderer Ort; anderer Ehepartner |
 | 9.1 | toinette vidal, Mutter der Braut 1738 (C1738b-25.6) | toinette vidal, Mutter 1741 (C1741-168.3) | Nachname Vidal = Vidal; Vorname Antoinette; Geburt möglich 1691–1708; anderer Ort; anderer Ehepartner |
-| 9.1 | pierre pradines, Zeuge/Zeugin 1738 (C1738b-7.7) | pierre pradines, Zeuge/Zeugin 1739 (C1739-13.9) | Nachname Pradines = Pradines; Vorname Pierre; Geburt möglich 1649–1724; anderer Beruf; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 9.1 | pierre miquel, Zeuge/Zeugin 1730 (LC1730-1.2) | pierre miquel, verstorben 1731 (LC1730-26.1) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1669–1683 |
 | 9.1 | pierre miquel, Zeuge/Zeugin 1730 (LC1730-1.2) | pierre miquel, Vater der Braut 1737 (C1737a-59.5) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1640–1705 |
 | 9.1 | pierre miquel, Zeuge/Zeugin 1730 (LC1730-1.2) | pierre Miquel, Pate 1739 (C1739-25.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1654–1716 |
@@ -4258,11 +4279,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.1 | pierre miquel, Zeuge/Zeugin 1739 (C1739-141.8) | pierre Miquel, Vertreter des Paten 1741 (C1741-104.5) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1725 |
 | 9.1 | pierre Miquel, Vertreter des Paten 1741 (C1741-104.5) | pierre miquel, Zeuge/Zeugin 1742 (C1742-130.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1728 |
 | 9.1 | francois laporte, Zeuge/Zeugin 1730 (U1730-1.7) | françois Lacoste, Pate 1741 (C1741-50.4) | Nachname Laporte ~ Lacoste (79%); Vorname François; Geburt möglich 1656–1716 |
-| 9.1 | jean virrac charron, Zeuge/Zeugin 1737 (C1737-10.5) | jean vitrat, Vater 1742 (C1742-60.2) | Nachname Virac ~ Vitrac (83%); Vorname Jean; Geburt möglich 1667–1723; gleicher Beruf |
 | 9.1 | Marthe teulieres, Mutter 1739 (C1739-120.3) | marie teulieres, Braut 1755 (EV1750-8.2) | Nachname Teulières = Teulières; Vorname Marthe ~ Marie; Geburt möglich 1695–1724; anderer Ehepartner |
+| 9.1 | jean virrac charron, Zeuge/Zeugin 1737 (C1737-10.5) | jean vitrat, Vater 1742 (C1742-60.2) | Nachname Virac ~ Vitrac (83%); Vorname Jean; Geburt möglich 1667–1723; gleicher Beruf |
+| 9.1 | antoine [fargues], Vater 1737 (MS1737-1.2) | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | Nachname Lafargue = Lafargue; Vorname Antoine ~ Jean Antoine; Geburt möglich 1712–1721; gleicher Ort; anderer Ehepartner |
 | 9.1 | pierre ruans, Pate 1737 (MS1737-13.4) | pierre ruans, Pate 1741 (C1741-54.4) | Nachname Ruamps = Ruamps; Vorname Pierre; Geburt möglich 1656–1730; einer unterschreibt, der andere kann es nicht |
 | 9.1 | pierre ruans, Vater 1739 (C1739-92.2) | pierre ruans, verstorben 1741 (C1741-174.1) | Nachname Ruans = Ruans; Vorname Pierre; Geburt möglich 1679–1693; anderer Beruf; anderer Ort |
-| 9.1 | antoine [fargues], Vater 1737 (MS1737-1.2) | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | Nachname Lafargue = Lafargue; Vorname Antoine ~ Jean Antoine; Geburt möglich 1712–1721; gleicher Ort; anderer Ehepartner |
 | 9.1 | marie gardes, Mutter 1738 (C1738-10.3) | marie gardes, Braut 1738 (C1738b-25.4) | Nachname Gardes = Gardes; Vorname Marie; Geburt möglich 1688–1723; gleicher Ort; anderer Ehepartner |
 | 9.1 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean Moles, Vater 1738 (C1738-36.2) | Nachname Moles = Molès; Vorname Jean; Geburt möglich 1663–1722 |
 | 9.1 | jean moles, Zeuge/Zeugin 1737 (C1737-9.3) | jean moles, Vater der Braut 1741 (C1741-24.5) | Nachname Moles = Molès; Vorname Jean; Geburt möglich 1647–1709 |
@@ -4279,7 +4300,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.0 | guillaume berbié, Vater 1737 (C1737b-14.2) | feu guillaume berbié, Vater der Braut 1738 (MS1737-23.5) | Nachname Berbié = Berbié; Vorname Guillaume; Geburt möglich 1662–1706; anderer Ort; anderer Ehepartner |
 | 9.0 | Bernard per, Vater 1737 (C1737a-34.2) | bertrand parre, Zeuge/Zeugin 1738 (C1738-62.9) | Nachname Per ~ Parre (82%); Vorname Bernard ~ Bertrand; Geburt möglich 1662–1721 |
 | 9.0 | jean grimal brassier, Vater der Braut 1737 (MS1737-3.5) | Jean grimal, Vater 1742 (C1742-64.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1627–1705; gleicher Beruf; gleicher Ort; anderer Ehepartner |
-| 9.0 | Jeanne de brugines, Patin 1729 (R1729b-1.5) | jeanne brugeres, Patin 1738 (C1738-64.5) | Nachname Brugines ~ Brugères (89%); Vorname Jeanne; Geburt möglich 1653–1722 |
 | 9.0 | iean bouie, Pate 1730 (LC1730-2.4) | jean bouys, Zeuge/Zeugin 1738 (C1738b-36.2) | Nachname Bouyé ~ Bouys (96%); Vorname Jean; Geburt möglich 1648–1723 |
 | 9.0 | Jean [Perié], Vater 1730 (R1730-20.2) | jean perry, Zeuge/Zeugin 1737 (C1737a-32.7) | Nachname Périé ~ Perry (96%); Vorname Jean; Geburt möglich 1655–1714 |
 | 9.0 | Jean [Perié], Vater 1730 (R1730-20.2) | jean perry, Pate 1738 (C1738-34.4) | Nachname Périé ~ Perry (96%); Vorname Jean; Geburt möglich 1655–1714 |
@@ -4304,8 +4324,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.0 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean gouttiere, Bräutigam 1741 (C1741-85.1) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1671–1725 |
 | 9.0 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean goüttieres, Vater des Bräutigams 1741 (C1741-85.2) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1649–1709 |
 | 9.0 | jean Ermein, Pate 1739 (C1739-106.4) | jean hermene, Vater der Braut 1742 (C1742-118.5) | Nachname Ermein ~ Hermène (96%); Vorname Jean; Geburt möglich 1654–1710 |
+| 9.0 | Jeanne de brugines, Patin 1729 (R1729b-1.5) | jeanne brugeres, Patin 1738 (C1738-64.5) | Nachname Brugines ~ Brugères (89%); Vorname Jeanne; Geburt möglich 1653–1722 |
 | 9.0 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean souillé, Zeuge/Zeugin 1741 (C1741-107.9) | Nachname Rouilhé ~ Souillé (87%); Vorname Jérôme ~ Jean; Geburt möglich 1655–1727; anderer Beruf |
-| 9.0 | pierre endrieu breu, Zeuge/Zeugin 1730 (LC1730-15.7) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Pierre ~ Jean Pierre; Geburt möglich 1701–1716 |
 | 9.0 | jean soulier, Zeuge/Zeugin 1729 (R1729b-4.6) | Jean [Soulié], Vater 1732 (MS1731-18.2) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1657–1715 |
 | 9.0 | jean soulier, Zeuge/Zeugin 1729 (R1729b-4.6) | Jean soulié, Pate 1731 (R1731-34.4) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1646–1715 |
 | 9.0 | jean soulier, Zeuge/Zeugin 1729 (R1729b-4.6) | Jean rousse soulié pere à l'Epoux, Vater des Bräutigams 1734 (MS1732-26.3) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1639–1702 |
@@ -4332,6 +4352,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.0 | Jean teulieres, Pate 1740 (C1740-122.4) | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1670–1733 |
 | 9.0 | Jean teulieres, Pate 1740 (C1740-122.4) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1713–1733 |
 | 9.0 | Jean teulieres, Pate 1740 (C1740-122.4) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1714–1733 |
+| 9.0 | pierre endrieu breu, Zeuge/Zeugin 1730 (LC1730-15.7) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Pierre ~ Jean Pierre; Geburt möglich 1701–1716 |
 | 9.0 | pierre guibert, Zeuge/Zeugin 1737 (C1737a-19.3) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1652–1723; beide Male Zeuge |
 | 9.0 | pierre gibert, Zeuge/Zeugin 1739 (C1739-34.4) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1652–1725; beide Male Zeuge |
 | 9.0 | pierre gibert, Zeuge/Zeugin 1739 (C1739-87.8) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1652–1725; beide Male Zeuge |
@@ -4341,20 +4362,20 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 9.0 | Raymond paris, Pate 1738 (C1738-23.4) | raymond periés, Pate 1738 (C1738b-20.4) | Nachname Paris ~ Périé (85%); Vorname Raymond; Geburt möglich 1653–1731; einer unterschreibt, der andere kann es nicht |
 | 9.0 | jacques mouysset, verstorben 1737 (C1737b-52.1) | jacques moulet, Vater des Bräutigams 1738 (C1738-88.2) | Nachname Mouysset ~ Moulet (79%); Vorname Jacques; Geburt möglich 1692–1702; anderer Ort |
 | 9.0 | Antoine canihac, Vater der Braut 1740 (C1740-130.5) | d'Antoine canhac, Zeuge/Zeugin 1742 (C1742-48.5) | Nachname Canihac ~ Canhac (86%); Vorname Antoine; Geburt möglich 1652–1708 |
-| 9.0 | iean bosc, Zeuge/Zeugin 1730 (LC1730-16.4) | jean pierre Bosc, Zeuge/Zeugin 1741 (C1741-192.6) | Nachname Bosc = Bosc; Vorname Jean ~ Jean-Pierre; Geburt möglich 1651–1716; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 9.0 | Jean Palmié, erwähnt 1756 (S1908-23.1) | J.-M. Palmié, erwähnt 1784 (S1907-2.2) | Nachname Palmié = Palmié; Vorname Jean ~ Jean-M.; Geburt möglich 1694–1742; anderer Ort |
-| 9.0 | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | jean Laffargue, Pate 1788 (MS1787-23.4) | Nachname Lafargue = Lafargue; Vorname Jean Antoine ~ Jean; Geburt möglich 1712–1771; anderer Ort |
 | 9.0 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | Jean grieumard, Vater 1739 (C1739-77.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 9.0 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 9.0 | Jean grieumard, Vater 1739 (C1739-77.2) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1611–1723; gleicher Beruf; gleicher Ort; anderer Ehepartner |
-| 8.9 | marguerite borios, Patin 1730 (R1730-22.5) | Margui[...] borios, Mutter 1732 (MS1731-17.3) | Nachname Borios ~ Bories (83%); Vorname Marguerite; Geburt möglich 1682–1717 |
+| 9.0 | iean bosc, Zeuge/Zeugin 1730 (LC1730-16.4) | jean pierre Bosc, Zeuge/Zeugin 1741 (C1741-192.6) | Nachname Bosc = Bosc; Vorname Jean ~ Jean-Pierre; Geburt möglich 1651–1716; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 9.0 | Jean Palmié, erwähnt 1756 (S1908-23.1) | J.-M. Palmié, erwähnt 1784 (S1907-2.2) | Nachname Palmié = Palmié; Vorname Jean ~ Jean-M.; Geburt möglich 1694–1742; anderer Ort |
+| 9.0 | jean antoine Lafargue, Vater 1787 (MS1787-6.2) | jean Laffargue, Pate 1788 (MS1787-23.4) | Nachname Lafargue = Lafargue; Vorname Jean Antoine ~ Jean; Geburt möglich 1712–1771; anderer Ort |
+| 9.0 | marguerite borios, Patin 1730 (R1730-22.5) | Margui[...] borios, Mutter 1732 (MS1731-17.3) | Nachname Borios ~ Bories (83%); Vorname Marguerite; Geburt möglich 1682–1717 |
 | 8.9 | marthe maurel, Mutter des Bräutigams 1741 (C1741-184.3) | Marie Mauret [?], verstorben 1742 (C1742-112.1) | Nachname Maurel ~ Mauret (92%); Vorname Marthe ~ Marie; Geburt möglich 1652–1672; gleicher Ort; anderer Ehepartner; Lesung unsicher (C1742-112.1) |
 | 8.9 | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | jean pierre grieumard, Vater 1738 (C1738-45.2) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1663–1722 |
 | 8.9 | pierre grieumard menuisier, Vater 1737 (C1737a-40.2) | jean pierre grieumard, Vertreter des Paten 1738 (C1738-43.5) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721 |
 | 8.9 | pierre grieumard menuisier, Vater 1737 (C1737a-40.2) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1662–1721 |
 | 8.9 | pierre grieumard, Pate 1741 (C1741-205.4) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1656–1728 |
-| 8.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1639–1703; anderer Beruf |
 | 8.9 | d'Antoine beçais, Vater 1741 (C1741-1.2) | Antoine bessede, Vater des Bräutigams 1741 (C1741-86.2) | Nachname Beçais ~ Bessède (96%); Vorname Antoine; Geburt möglich 1666–1709; gleicher Ort; anderer Ehepartner |
+| 8.9 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1639–1703; anderer Beruf |
 | 8.9 | Antoine ginouilhac, Pate 1737 (C1737a-3.4) | d'Antoine ginvilhac, Zeuge/Zeugin 1738 (C1738-50.3) | Nachname Ginouilhac ~ Ginvilhac (86%); Vorname Antoine; Geburt möglich 1652–1724 |
 | 8.9 | sieur Jean [prevost] bourgeois, Vater 1734 (MS1732-24.2) | noble jean de prevot de la bastide de st vincent, Pate 1737 (C1737a-13.4) | Nachname Prévôt = Prévôt; Vorname Jean; Geburt möglich 1659–1718 |
 | 8.9 | sieur Jean [prevost] bourgeois, Vater 1734 (MS1732-24.2) | jean prevot, Pate 1738 (C1738-61.4) | Nachname Prévôt = Prevot; Vorname Jean; Geburt möglich 1659–1718 |
@@ -4409,11 +4430,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.9 | Jean Lacombe, Pate 1740 (C1740-30.4) | jean Lacombe, Zeuge/Zeugin 1740 (C1740-50.5) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1655–1726 |
 | 8.9 | Jean Lacombe, Pate 1740 (C1740-30.4) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-52.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1655–1728 |
 | 8.9 | Jean Lacombe, Pate 1740 (C1740-30.4) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1655–1728 |
-| 8.9 | jeanne cros, Mutter der Braut 1741 (C1741-85.6) | jeanne cros, Braut 1742 (C1742-82.4) | Nachname Cros = Cros; Vorname Jeanne; Geburt möglich 1682–1711; gleicher Ort; anderer Ehepartner |
 | 8.9 | guillaume cassaignes charpantier, Vater 1737 (C1737a-78.2) | guillaume Lacassaigne, Zeuge/Zeugin 1742 (C1742-72.10) | Nachname Cassaignes ~ Lacassaigne (79%); Vorname Guillaume; Geburt möglich 1662–1721 |
-| 8.8 | pierre boyssi, Zeuge/Zeugin 1741 (C1741-70.4) | pierre baysse, Zeuge/Zeugin 1741 (C1741-143.3) | Nachname Boyssi ~ Baysse (85%); Vorname Pierre; Geburt möglich 1651–1727; beide Male Zeuge |
+| 8.9 | jeanne cros, Mutter der Braut 1741 (C1741-85.6) | jeanne cros, Braut 1742 (C1742-82.4) | Nachname Cros = Cros; Vorname Jeanne; Geburt möglich 1682–1711; gleicher Ort; anderer Ehepartner |
 | 8.8 | antoine michel, Pate 1736 (MS1735-25.4) | Antoine Miquel, Vater 1739 (C1739-175.2) | Nachname Michel ~ Miquel (95%); Vorname Antoine; Geburt möglich 1664–1723; anderer Ort |
 | 8.8 | antoine michel, Pate 1736 (MS1735-25.4) | Antoine miquel, Vater der Braut 1741 (C1741-18.5) | Nachname Michel ~ Miquel (95%); Vorname Antoine; Geburt möglich 1651–1709; anderer Ort |
+| 8.8 | pierre boyssi, Zeuge/Zeugin 1741 (C1741-70.4) | pierre baysse, Zeuge/Zeugin 1741 (C1741-143.3) | Nachname Boyssi ~ Baysse (85%); Vorname Pierre; Geburt möglich 1651–1727; beide Male Zeuge |
 | 8.8 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | jean bosq, Zeuge/Zeugin 1737 (C1737a-82.10) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Jean; Geburt möglich 1647–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.8 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | jean bosq, Zeuge/Zeugin 1737 (C1737b-38.7) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Jean; Geburt möglich 1647–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.8 | jean pierre bosq, Zeuge/Zeugin 1737 (C1737-22.5) | jean bosq, Zeuge/Zeugin 1738 (C1738-14.9) | Nachname Bosq = Bosq; Vorname Jean Pierre ~ Jean; Geburt möglich 1648–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
@@ -4426,16 +4447,15 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.8 | Jean dolét, Pate 1732 (MS1731-13.4) | jean doulet tailleur, verstorben 1737 (C1737a-55.1) | Nachname Dolet ~ Doulet (95%); Vorname Jean; Geburt möglich 1672–1686 |
 | 8.8 | iean dolet, Pate 1733 (MS1732-12.4) | jean doulet tailleur, verstorben 1737 (C1737a-55.1) | Nachname Dolet ~ Doulet (95%); Vorname Jean; Geburt möglich 1672–1686 |
 | 8.8 | Anne cayrou, Braut 1741 (C1741-116.4) | Anne theron, Patin 1742 (C1742-39.5) | Nachname Cayrou ~ Théron (79%); Vorname Anne; Geburt möglich 1681–1728 |
-| 8.8 | pierre Lacombe, Pate 1739 (C1739-9.4) | pierre Lacombe, Pate 1741 (C1741-74.4) | Nachname Lacombe = Lacombe; Vorname Pierre; Geburt möglich 1656–1732; anderer Beruf |
 | 8.8 | jean Lacoste, Vater 1742 (C1742-50.2) | jean lacoste tailleur, Pate 1787 (MS1787-2.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1702–1726; anderer Ort |
 | 8.8 | jean Lacoste, Vater 1739 (C1739-58.2) | jean lacoste, Pate 1788 (MS1787-10.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1703–1723; anderer Ort |
-| 8.8 | jean son frere, erwähnt 1741 (C1741-197.6) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1727; anderer Ort |
 | 8.8 | Jean souillé, Kind 1742 (C1742-57.1) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Souillé = Souillé; Vorname Jean; Geburt 1742; anderer Ort |
 | 8.8 | Jean Lacoste, Kind 1742 (C1742-109.1) | jean [Lacoste], Vater 1771 (R1771-5.2) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt 1742; anderer Ort |
 | 8.8 | Jean Lacoste, Kind 1742 (C1742-109.1) | jean lacoste tailleur, Pate 1787 (MS1787-2.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt 1742; anderer Ort |
 | 8.8 | Jean Lacoste, Kind 1742 (C1742-109.1) | jean lacoste, Pate 1788 (MS1787-10.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt 1742; anderer Ort |
 | 8.8 | jean [Lacoste], Vater 1771 (R1771-5.2) | jean lacoste tailleur, Pate 1787 (MS1787-2.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1702–1755; anderer Ort |
 | 8.8 | jean [Lacoste], Vater 1771 (R1771-5.2) | jean lacoste, Pate 1788 (MS1787-10.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1703–1755; anderer Ort |
+| 8.8 | pierre Lacombe, Pate 1739 (C1739-9.4) | pierre Lacombe, Pate 1741 (C1741-74.4) | Nachname Lacombe = Lacombe; Vorname Pierre; Geburt möglich 1656–1732; anderer Beruf |
 | 8.8 | Jean lafite, Kind 1730 (R1730-1.1) | jean lafitte grand oncle paternel, Pate 1755 (MS1755-6.4) | Nachname Lafite = Lafite; Vorname Jean; Geburt 1729 |
 | 8.8 | autre [Jean lafite], Vater 1730 (R1730-1.2) | Jean lafite, Zeuge/Zeugin 1731 (R1731-10.6) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1655–1714 |
 | 8.8 | autre [Jean lafite], Vater 1730 (R1730-1.2) | Jean laffite, Pate 1735 (MS1735-11.4) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1655–1714 |
@@ -4489,15 +4509,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.8 | jean Lafite, Zeuge/Zeugin 1740 (C1740-25.3) | autre jean lafitte laboureur, Vater 1755 (MS1755-6.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1680–1726 |
 | 8.8 | jean Lafite, Zeuge/Zeugin 1740 (C1740-25.3) | jean lafitte grand oncle paternel, Pate 1755 (MS1755-6.4) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1670–1726 |
 | 8.8 | pierre, et antoine frères jumaux, Kind 1740 (C1740-136.2) | antoine bedé dit rascalet, Zeuge/Zeugin 1788 (MS1787-17.3) | Nachname Bée ~ Bedé (85%); Vorname Antoine; Geburt 1740 |
-| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1640–1716; beide Male Zeuge |
-| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1716; beide Male Zeuge |
-| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1649–1716; beide Male Zeuge |
-| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
-| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
-| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1716; beide Male Zeuge |
-| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1649–1716; beide Male Zeuge |
-| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
-| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
 | 8.8 | jean Lavergnhe chapeillier, Zeuge/Zeugin 1737 (C1737-11.9) | jean Lavernhe, Pate 1737 (C1737b-18.4) | Nachname Lavernhe = Lavernhe; Vorname Jean; Geburt möglich 1652–1723; anderer Beruf |
 | 8.8 | jean perry travailleur, Vater des Bräutigams 1737 (C1737a-32.3) | jean perry, Pate 1738 (C1738-34.4) | Nachname Perry = Perry; Vorname Jean; Geburt möglich 1653–1705; anderer Beruf |
 | 8.8 | jean sirech cordonier, Zeuge/Zeugin 1737 (C1737a-45.2) | jean Siriech, Pate 1738 (C1738b-48.4) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1653–1723; anderer Beruf |
@@ -4508,9 +4519,31 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.8 | jean delrieu, Vater 1737 (C1737b-36.2) | jean delrieu, Zeuge/Zeugin 1738 (C1738-33.8) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 8.8 | jean delrieu, Vater 1737 (C1737b-36.2) | jean delrieu, Zeuge/Zeugin 1739 (C1739-166.2) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 8.8 | jean delrieu, Vater 1737 (C1737b-36.2) | jean delrieu, Zeuge/Zeugin 1740 (C1740-44.5) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
+| 8.8 | jean aurel, Pate 1737 (C1737b-55.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1652–1724; anderer Beruf |
+| 8.8 | jean sirech, Zeuge/Zeugin 1738 (C1738-4.2) | jean Siriech, Pate 1738 (C1738b-48.4) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1653–1724; anderer Beruf |
+| 8.8 | jean Aurel, Zeuge/Zeugin 1738 (C1738-62.8) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1648–1724; anderer Beruf |
+| 8.8 | jean Aurel, Pate 1738 (C1738-89.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1653–1724; anderer Beruf |
+| 8.8 | jean Siriech, Pate 1738 (C1738b-48.4) | jean siriech, Vertreter des Paten 1740 (C1740-90.5) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1655–1728; anderer Beruf |
+| 8.8 | jean delon, Zeuge/Zeugin 1739 (C1739-61.5) | jean delon, Vertreter des Paten 1742 (C1742-140.5) | Nachname Delon = Delon; Vorname Jean; Geburt möglich 1657–1725; anderer Beruf |
+| 8.8 | jean boyé, Vater der Braut 1739 (C1739-80.5) | jean boyé, Zeuge/Zeugin 1740 (C1740-85.4) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1650–1707; anderer Beruf |
+| 8.8 | jean boyé, Vater der Braut 1739 (C1739-80.5) | jean boyé, Zeuge/Zeugin 1741 (C1741-173.4) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1651–1707; anderer Beruf |
+| 8.8 | jean delrieu, Pate 1739 (C1739-100.4) | jean delrieu, Zeuge/Zeugin 1739 (C1739-166.2) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1654–1725; anderer Beruf |
+| 8.8 | jean delrieu, Pate 1739 (C1739-100.4) | jean delrieu, Zeuge/Zeugin 1740 (C1740-44.5) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1654–1726; anderer Beruf |
+| 8.8 | jean Aurel, Zeuge/Zeugin 1740 (C1740-5.10) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1650–1724; anderer Beruf |
+| 8.8 | jean Aurel, Zeuge/Zeugin 1740 (C1740-85.5) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1650–1724; anderer Beruf |
+| 8.8 | Jean Aurel, Pate 1740 (C1740-155.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1655–1724; anderer Beruf |
+| 8.8 | jean Lagarde, Bräutigam 1742 (C1742-79.1) | jean Lagarde, Vater des Bräutigams 1742 (C1742-100.2) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1672–1710; gleicher Beruf; anderer Ort; anderer Ehepartner |
+| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1640–1716; beide Male Zeuge |
+| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1716; beide Male Zeuge |
+| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1649–1716; beide Male Zeuge |
+| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
+| 8.8 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
+| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1716; beide Male Zeuge |
+| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1649–1716; beide Male Zeuge |
+| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
+| 8.8 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
 | 8.8 | jean delpech de La daunague, Vater 1737 (C1737b-44.2) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1662–1721; gleicher Ort |
 | 8.8 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1663–1703; gleicher Ort |
-| 8.8 | jean aurel, Pate 1737 (C1737b-55.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1652–1724; anderer Beruf |
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1649–1724; beide Male Zeuge |
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | jean delpech, Vater der Braut 1739 (C1739-180.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1707; gleicher Ort |
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | jean delpech, Ehemann 1740 (C1740-92.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1722; gleicher Ort |
@@ -4521,26 +4554,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
 | 8.8 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1648–1703; gleicher Ort |
-| 8.8 | jean sirech, Zeuge/Zeugin 1738 (C1738-4.2) | jean Siriech, Pate 1738 (C1738b-48.4) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1653–1724; anderer Beruf |
-| 8.8 | jean Aurel, Zeuge/Zeugin 1738 (C1738-62.8) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1648–1724; anderer Beruf |
-| 8.8 | jean Aurel, Pate 1738 (C1738-89.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1653–1724; anderer Beruf |
-| 8.8 | jean Siriech, Pate 1738 (C1738b-48.4) | jean siriech, Vertreter des Paten 1740 (C1740-90.5) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1655–1728; anderer Beruf |
-| 8.8 | jean delon, Zeuge/Zeugin 1739 (C1739-61.5) | jean delon, Vertreter des Paten 1742 (C1742-140.5) | Nachname Delon = Delon; Vorname Jean; Geburt möglich 1657–1725; anderer Beruf |
-| 8.8 | jean boyé, Vater der Braut 1739 (C1739-80.5) | jean boyé, Zeuge/Zeugin 1740 (C1740-85.4) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1650–1707; anderer Beruf |
-| 8.8 | jean boyé, Vater der Braut 1739 (C1739-80.5) | jean boyé, Zeuge/Zeugin 1741 (C1741-173.4) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1651–1707; anderer Beruf |
-| 8.8 | jean delrieu, Pate 1739 (C1739-100.4) | jean delrieu, Zeuge/Zeugin 1739 (C1739-166.2) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1654–1725; anderer Beruf |
-| 8.8 | jean delrieu, Pate 1739 (C1739-100.4) | jean delrieu, Zeuge/Zeugin 1740 (C1740-44.5) | Nachname Delrieu = Delrieu; Vorname Jean; Geburt möglich 1654–1726; anderer Beruf |
 | 8.8 | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1725; beide Male Zeuge |
 | 8.8 | jean delpech, Zeuge/Zeugin 1739 (C1739-101.10) | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1725; beide Male Zeuge |
-| 8.8 | jean Aurel, Zeuge/Zeugin 1740 (C1740-5.10) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1650–1724; anderer Beruf |
-| 8.8 | jean Aurel, Zeuge/Zeugin 1740 (C1740-85.5) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1650–1724; anderer Beruf |
-| 8.8 | Jean Aurel, Pate 1740 (C1740-155.4) | jean daurel, Ehemann 1742 (C1742-112.2) | Nachname Aurel = Aurel; Vorname Jean; Geburt möglich 1655–1724; anderer Beruf |
-| 8.8 | jean Lagarde, Bräutigam 1742 (C1742-79.1) | jean Lagarde, Vater des Bräutigams 1742 (C1742-100.2) | Nachname Lagarde = Lagarde; Vorname Jean; Geburt möglich 1672–1710; gleicher Beruf; anderer Ort; anderer Ehepartner |
 | 8.8 | jean martin d'ardus, Zeuge/Zeugin 1737 (C1737a-39.8) | jean martin, Vater der Braut 1738 (C1738-27.5) | Nachname Martin = Martin; Vorname Jean; Geburt möglich 1647–1706; anderer Ort |
+| 8.8 | marie roques, Mutter 1740 (C1740-19.3) | marie roques, Mutter 1740 (C1740-43.3) | Nachname Roques = Roques; Vorname Marie; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
+| 8.8 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | thomas Lacoste maitre cordonier, Vater 1737 (C1737a-22.2) | Nachname Lacau ~ Lacoste (96%); Vorname Louis ~ Thomas; Geburt möglich 1662–1721; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 8.8 | pierre Longairou laboureur, Vater 1737 (C1737a-28.2) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1662–1721; anderer Beruf |
 | 8.8 | pierre Longayrou, Vater 1738 (C1738b-20.2) | pierre Longuairou, Zeuge/Zeugin 1742 (C1742-8.11) | Nachname Longairou ~ Longayrou (95%); Vorname Pierre; Geburt möglich 1663–1722; anderer Beruf |
-| 8.8 | Louis Lacau forgeron, Zeuge/Zeugin 1737 (C1737-10.4) | thomas Lacoste maitre cordonier, Vater 1737 (C1737a-22.2) | Nachname Lacau ~ Lacoste (96%); Vorname Louis ~ Thomas; Geburt möglich 1662–1721; anderer Beruf; einer unterschreibt, der andere kann es nicht |
-| 8.8 | marie roques, Mutter 1740 (C1740-19.3) | marie roques, Mutter 1740 (C1740-43.3) | Nachname Roques = Roques; Vorname Marie; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
 | 8.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | iean bede, verstorben 1730 (LC1730-6.1) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1687–1697 |
 | 8.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | iean bede barbe, Vater 1730 (LC1730-9.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1655–1714 |
 | 8.7 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | Jean bédé, Pate 1735 (MS1735-2.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1650–1716 |
@@ -4595,9 +4615,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé, Zeuge/Zeugin 1741 (C1741-53.3) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1651–1721 |
 | 8.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | Jean bedé, Pate 1742 (C1742-24.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1657–1721 |
 | 8.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean bedé, Zeuge/Zeugin 1742 (C1742-163.6) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1652–1721 |
-| 8.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Pate 1737 (C1737b-31.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Pate 1741 (C1741-67.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Vater 1738 (C1738-81.2) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1663–1722 |
 | 8.7 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Zeuge/Zeugin 1737 (C1737a-36.9) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1722 |
 | 8.7 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Zeuge/Zeugin 1737 (C1737a-37.5) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1722 |
 | 8.7 | jean bedé munier, Bräutigam 1737 (C1737a-8.1) | jean bedé, Zeuge/Zeugin 1737 (C1737a-38.8) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1667–1722 |
@@ -4627,18 +4644,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean bedé, Zeuge/Zeugin 1737 (C1737a-39.10) | jean bedé, Vater des Bräutigams 1741 (C1741-18.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1647–1709 |
 | 8.7 | jean bedé, Zeuge/Zeugin 1737 (C1737a-39.10) | Jean bedé, Pate 1741 (C1741-45.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1656–1723 |
 | 8.7 | jean bedé, Zeuge/Zeugin 1737 (C1737a-39.10) | Jean bedé, Pate 1742 (C1742-24.4) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1657–1723 |
-| 8.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Pate 1737 (C1737b-31.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725 |
-| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Bräutigam 1738 (C1738-9.1) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728 |
-| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1730 |
-| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728 |
-| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728 |
 | 8.7 | jean fournié, Pate 1737 (C1737b-32.4) | Jean fournié, Pate 1742 (C1742-15.4) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1657–1730 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
-| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
 | 8.7 | jean fournié, Zeuge/Zeugin 1738 (C1738b-15.4) | jean fournié, Vater des Bräutigams 1741 (C1741-23.2) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1648–1709 |
 | 8.7 | jean fournié, Zeuge/Zeugin 1738 (C1738b-15.4) | Jean fournié, Pate 1742 (C1742-15.4) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1657–1724 |
 | 8.7 | jean fournié, Zeuge/Zeugin 1738 (C1738b-22.3) | jean fournié, Vater des Bräutigams 1741 (C1741-23.2) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1648–1709 |
@@ -4681,7 +4687,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean fournié, Zeuge/Zeugin 1741 (C1741-99.9) | Jean fournié, Pate 1742 (C1742-15.4) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1657–1727 |
 | 8.7 | Jean fournié, Pate 1742 (C1742-15.4) | jean fournié, Zeuge/Zeugin 1742 (C1742-114.7) | Nachname Fournié = Fournié; Vorname Jean; Geburt möglich 1657–1728 |
 | 8.7 | Jean bedé, Pate 1742 (C1742-24.4) | jean bedé, Zeuge/Zeugin 1742 (C1742-163.6) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1657–1728 |
-| 8.7 | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728; anderer Beruf; beide Male Zeuge |
 | 8.7 | jean Moles, Vater 1738 (C1738-36.2) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-67.4) | Nachname Molès = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
 | 8.7 | jean Moles, Vater 1738 (C1738-36.2) | jean pierre moles, Zeuge/Zeugin 1739 (C1739-107.4) | Nachname Molès = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
 | 8.7 | jean Moles, Vater 1738 (C1738-36.2) | jean pierre Moles, Zeuge/Zeugin 1740 (C1740-64.3) | Nachname Molès = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
@@ -4706,9 +4711,24 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean gibert travailleur, Pate 1737 (C1737a-64.4) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gibert ~ Gisbert (86%); Vorname Jean ~ Jean Pierre; Geburt möglich 1713–1730; gleicher Beruf; anderer Ort |
 | 8.7 | pierre lafitte tailleur, Pate 1737 (MS1737-18.4) | feu pierre lafite, Vater des Bräutigams 1738 (MS1737-23.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1652–1706; anderer Beruf |
 | 8.7 | pierre lafitte tailleur, Pate 1737 (MS1737-18.4) | pierre lafitte laboureur, Bräutigam 1755 (MS1755-9.1) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1685–1730; anderer Beruf |
+| 8.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Pate 1737 (C1737b-31.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Pate 1741 (C1741-67.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Vater 1738 (C1738-81.2) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1663–1722 |
+| 8.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Pate 1737 (C1737b-31.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725 |
+| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Bräutigam 1738 (C1738-9.1) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728 |
+| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1730 |
+| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728 |
+| 8.7 | jean cavalié, Pate 1737 (C1737b-31.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Bräutigam 1738 (C1738-9.1) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723 |
+| 8.7 | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1728; anderer Beruf; beide Male Zeuge |
+| 8.7 | guillaume treilles, Pate 1737 (C1737b-39.4) | guillaume Reillé, Pate 1738 (C1738-19.4) | Nachname Treilles ~ Reillé (83%); Vorname Guillaume; Geburt möglich 1653–1730; anderer Beruf |
+| 8.7 | guillaume treilles, Pate 1737 (C1737b-39.4) | guillaume reillé, Pate 1738 (C1738b-31.4) | Nachname Treilles ~ Reillé (83%); Vorname Guillaume; Geburt möglich 1653–1730; anderer Beruf |
 | 8.7 | pierre raynal, Vater 1740 (C1740-51.2) | pierre Raynal, Vater 1740 (C1740-80.2) | Nachname Raynal = Raynal; Vorname Pierre; Geburt möglich 1665–1724; gleicher Ort; anderer Ehepartner |
-| 8.7 | pierre quayla, Vater 1739 (C1739-137.2) | pierre cayla, Vater der Braut 1741 (C1741-184.5) | Nachname Cayla = Cayla; Vorname Pierre; Geburt möglich 1664–1709; gleicher Ort; anderer Ehepartner |
-| 8.7 | pierre borrel, Ehemann 1788 (MS1787-17.2) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Borrel = Borrel; Vorname Pierre; Geburt möglich 1714–1770; gleicher Ort; anderer Ehepartner |
 | 8.7 | pierre delpech, Pate 1737 (C1737b-58.4) | pierre delpech, Pate 1739 (C1739-51.4) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1654–1730 |
 | 8.7 | pierre delpech, Pate 1737 (C1737b-58.4) | pierre delpech, Vater der Braut 1739 (C1739-82.5) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1652–1707 |
 | 8.7 | pierre delpech, Pate 1737 (C1737b-58.4) | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1652–1728 |
@@ -4717,31 +4737,33 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | pierre delpech, Pate 1739 (C1739-51.4) | pierre delpech, Vater der Braut 1739 (C1739-82.5) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1654–1707 |
 | 8.7 | pierre delpech, Pate 1739 (C1739-51.4) | pierre delpech travailleur, Vater 1789 (MS1787-43.2) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1714–1732 |
 | 8.7 | pierre delpech, Vater der Braut 1739 (C1739-82.5) | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1652–1707 |
+| 8.7 | pierre quayla, Vater 1739 (C1739-137.2) | pierre cayla, Vater der Braut 1741 (C1741-184.5) | Nachname Cayla = Cayla; Vorname Pierre; Geburt möglich 1664–1709; gleicher Ort; anderer Ehepartner |
 | 8.7 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | sieur pierre Delpech, habitant de l'isle de la Grenade, Pate 1747 (C1747-7.4) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1662–1728 |
 | 8.7 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | pierre delpech travailleur, Vater 1789 (MS1787-43.2) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1714–1728 |
-| 8.7 | guillaume treilles, Pate 1737 (C1737b-39.4) | guillaume Reillé, Pate 1738 (C1738-19.4) | Nachname Treilles ~ Reillé (83%); Vorname Guillaume; Geburt möglich 1653–1730; anderer Beruf |
-| 8.7 | guillaume treilles, Pate 1737 (C1737b-39.4) | guillaume reillé, Pate 1738 (C1738b-31.4) | Nachname Treilles ~ Reillé (83%); Vorname Guillaume; Geburt möglich 1653–1730; anderer Beruf |
-| 8.7 | toinete barrieres, Mutter 1737 (C1737a-18.3) | toinette marnieres, Patin 1741 (C1741-11.5) | Nachname Barrières ~ Marnières (79%); Vorname Antoinette; Geburt möglich 1687–1722 |
-| 8.7 | Jean cassagne, Pate 1730 (R1730-40.4) | jean castagné, Vater 1736 (MS1735-26.2) | Nachname Cassagne ~ Castagné (94%); Vorname Jean; Geburt möglich 1661–1720 |
-| 8.7 | Jean cassagne, Pate 1730 (R1730-40.4) | jean [castagné], Vater 1736 (MS1735-27.2) | Nachname Cassagne ~ Castagné (94%); Vorname Jean; Geburt möglich 1661–1720 |
+| 8.7 | pierre borrel, Ehemann 1788 (MS1787-17.2) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Borrel = Borrel; Vorname Pierre; Geburt möglich 1714–1770; gleicher Ort; anderer Ehepartner |
 | 8.7 | jean pradines, Vater 1738 (C1738-25.2) | jean pradines, Zeuge/Zeugin 1739 (C1739-13.10) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1663–1722; anderer Beruf |
 | 8.7 | jean pradines, Zeuge/Zeugin 1738 (C1738b-7.10) | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1648–1710; anderer Beruf |
 | 8.7 | jean pradines, Zeuge/Zeugin 1739 (C1739-13.10) | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1649–1710; anderer Beruf |
 | 8.7 | jean pradine, Zeuge/Zeugin 1739 (C1739-161.5) | jean pradines, Vater des Bräutigams 1742 (C1742-115.2) | Nachname Pradines = Pradines; Vorname Jean; Geburt möglich 1649–1710; anderer Beruf |
+| 8.7 | Jean cassagne, Pate 1730 (R1730-40.4) | jean castagné, Vater 1736 (MS1735-26.2) | Nachname Cassagne ~ Castagné (94%); Vorname Jean; Geburt möglich 1661–1720 |
+| 8.7 | Jean cassagne, Pate 1730 (R1730-40.4) | jean [castagné], Vater 1736 (MS1735-27.2) | Nachname Cassagne ~ Castagné (94%); Vorname Jean; Geburt möglich 1661–1720 |
+| 8.7 | toinete barrieres, Mutter 1737 (C1737a-18.3) | toinette marnieres, Patin 1741 (C1741-11.5) | Nachname Barrières ~ Marnières (79%); Vorname Antoinette; Geburt möglich 1687–1722 |
+| 8.7 | jean son frere, erwähnt 1741 (C1741-197.6) | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1681–1727; anderer Ort |
+| 8.7 | jean son frere, erwähnt 1741 (C1741-197.6) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1727; anderer Ort |
 | 8.7 | jean pierre besse, Pate 1741 (C1741-37.4) | pierre baysse, Ehemann 1741 (C1741-143.2) | Nachname Besse ~ Baysse (96%); Vorname Jean-Pierre ~ Pierre; Geburt möglich 1656–1723 |
 | 8.7 | anthoine Pouselgues, Ehemann 1729 (R1729b-9.2) | anthoine [Pouselgues], Vater 1730 (R1730-44.2) | Nachname Pouzelgues = Pouzelgues; Vorname Antoine; Geburt möglich 1655–1711; anderer Ehepartner |
 | 8.7 | Antoine marciel tisseran, Vater der Braut 1737 (C1737-8.5) | d'Antoine Marciel, Vater 1738 (C1738-51.2) | Nachname Marciel = Marciel; Vorname Antoine; Geburt möglich 1663–1705; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 8.7 | marie lacoste, Braut 1788 (MS1787-9.2) | marie lacoste, Mutter 1788 (MS1787-10.3) | Nachname Lacoste = Lacoste; Vorname Marie; Geburt möglich 1738–1773; gleicher Ort; anderer Ehepartner |
 | 8.7 | Jean pierre teulieres, Kind 1741 (C1741-67.1) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean-Pierre ~ Jean; Geburt 1741 |
 | 8.7 | pierre pradines, Zeuge/Zeugin 1737 (C1737b-4.3) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1723; einer unterschreibt, der andere kann es nicht |
+| 8.7 | marie Lavassagne, Vertreterin der Patin 1737 (C1737b-44.7) | Marie Lacassaigne, Mutter des Bräutigams 1742 (C1742-113.3) | Nachname Lavassagne ~ Lacassaigne (82%); Vorname Marie; Geburt möglich 1652–1712; gleicher Ort |
 | 8.7 | sieur pierre fournier grefier, Vater 1737 (C1737a-49.2) | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | Nachname Fournié = Fournié; Vorname Pierre; Geburt möglich 1662–1721; anderer Beruf |
 | 8.7 | pierre fournié, Zeuge/Zeugin 1737 (C1737b-51.8) | pierre fournié, Bräutigam 1742 (C1742-114.1) | Nachname Fournié = Fournié; Vorname Pierre; Geburt möglich 1672–1723; anderer Beruf |
-| 8.7 | marie lacoste, Braut 1788 (MS1787-9.2) | marie lacoste, Mutter 1788 (MS1787-10.3) | Nachname Lacoste = Lacoste; Vorname Marie; Geburt möglich 1738–1773; gleicher Ort; anderer Ehepartner |
-| 8.7 | marie Lavassagne, Vertreterin der Patin 1737 (C1737b-44.7) | Marie Lacassaigne, Mutter des Bräutigams 1742 (C1742-113.3) | Nachname Lavassagne ~ Lacassaigne (82%); Vorname Marie; Geburt möglich 1652–1712; gleicher Ort |
-| 8.7 | jeanne mürquet, Mutter 1741 (C1741-50.3) | jeanne murguet, Mutter 1742 (C1742-50.3) | Nachname Murquet = Murquet; Vorname Jeanne; Geburt möglich 1692–1726; gleicher Ort; anderer Ehepartner; Lesung unsicher (C1741-50.3) |
 | 8.7 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | Jeanne delpech, verstorben 1739 (C1739-27.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1687; anderer Ort |
 | 8.7 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1715; anderer Ort |
 | 8.7 | ieanne de delpex, Mutter 1730 (LC1730-11.3) | Jeanne delpech, verstorben 1739 (C1739-27.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1687; anderer Ort |
 | 8.7 | ieanne de delpex, Mutter 1730 (LC1730-11.3) | Jeanne innocente delpech, verstorben 1741 (C1741-79.1) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1711–1715; anderer Ort |
+| 8.7 | jeanne mürquet, Mutter 1741 (C1741-50.3) | jeanne murguet, Mutter 1742 (C1742-50.3) | Nachname Murquet = Murquet; Vorname Jeanne; Geburt möglich 1692–1726; gleicher Ort; anderer Ehepartner; Lesung unsicher (C1741-50.3) |
 | 8.7 | jean bergines, Zeuge/Zeugin 1738 (C1738-124.5) | jean berginies, Zeuge/Zeugin 1741 (C1741-204.5) | Nachname Bergines ~ Berginiès (89%); Vorname Jean; Geburt möglich 1651–1724; beide Male Zeuge |
 | 8.7 | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | jean gautier carrilloneur, Zeuge/Zeugin 1789 (MS1787-32.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1699–1726; beide Male Zeuge |
 | 8.7 | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | jean gautier bordier, Zeuge/Zeugin 1788 (MS1787-19.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726; beide Male Zeuge |
@@ -4749,7 +4771,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | jean gautier, Zeuge/Zeugin 1788 (MS1787-24.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726; beide Male Zeuge |
 | 8.7 | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | jean gautier, Zeuge/Zeugin 1788 (MS1787-25.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726; beide Male Zeuge |
 | 8.7 | jean gouttiere, Zeuge/Zeugin 1740 (C1740-85.6) | jean gautier, Zeuge/Zeugin 1788 (MS1787-26.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726; beide Male Zeuge |
-| 8.7 | piere brandois, Pate 1737 (C1737b-16.4) | pierre brandouy, Bräutigam 1741 (C1741-193.1) | Nachname Brandois ~ Brandouy (84%); Vorname Pierre; Geburt möglich 1671–1726; gleicher Ort |
 | 8.7 | sieur jean dumas bourgeois et marchand, Vater 1737 (C1737a-24.2) | jean dumas, Zeuge/Zeugin 1738 (C1738-29.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 8.7 | sieur jean dumas bourgeois et marchand, Vater 1737 (C1737a-24.2) | jean Dumas, Zeuge/Zeugin 1738 (C1738-30.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 8.7 | sieur jean dumas bourgeois et marchand, Vater 1737 (C1737a-24.2) | jean dumas, Pate 1739 (C1739-2.4) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
@@ -4760,7 +4781,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.7 | jean Dumas, Zeuge/Zeugin 1738 (C1738-30.4) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1724; anderer Beruf |
 | 8.7 | jean dumas, Pate 1739 (C1739-2.4) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1732; anderer Beruf |
 | 8.7 | jean dumas, Zeuge/Zeugin 1741 (C1741-179.6) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1727; anderer Beruf |
-| 8.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1724; anderer Ort; einer unterschreibt, der andere kann es nicht |
+| 8.6 | piere brandois, Pate 1737 (C1737b-16.4) | pierre brandouy, Bräutigam 1741 (C1741-193.1) | Nachname Brandois ~ Brandouy (84%); Vorname Pierre; Geburt möglich 1671–1726; gleicher Ort |
 | 8.6 | sieur jean guebre vicaire de st martin d'autejac, Vertreter des Paten 1730 (R1730-37.5) | s.r guebre vicaire de st martin, erwähnt 1731 (R1731-3.6) | Nachname Guebre = Guebre; Vorname fehlt bei einem Eintrag; Geburt möglich 1645–1717; gleicher Beruf; gleicher Ort; Lesung unsicher (R1730-37.5) |
 | 8.6 | mr martin curé, erwähnt 1737 (C1737a-59.12) | mr martin curé, erwähnt 1738 (C1738-88.13) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1723; gleicher Beruf; gleicher Ort |
 | 8.6 | mr martin curé, erwähnt 1737 (C1737a-59.12) | mr martin, erwähnt 1739 (C1739-168.11) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1723; gleicher Beruf; gleicher Ort |
@@ -4783,6 +4804,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.6 | martin, Geistlicher 1741 (C1741-90.7) | Martin, Geistlicher 1742 (C1742-40.7) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1717; gleicher Beruf; gleicher Ort |
 | 8.6 | martin, Geistlicher 1741 (C1741-90.7) | martin, Geistlicher 1742 (C1742-145.9) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1717; gleicher Beruf; gleicher Ort |
 | 8.6 | Martin, Geistlicher 1742 (C1742-40.7) | martin, Geistlicher 1742 (C1742-145.9) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718; gleicher Beruf; gleicher Ort |
+| 8.6 | d'antoine cavalié, Zeuge/Zeugin 1738 (C1738-9.7) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1724; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 8.6 | marie de delpeh, Patin 1730 (LC1730-8.5) | marieanne delpech, Patin 1737 (C1737b-13.5) | Nachname Delpech = Delpech; Vorname Marie ~ Marie-Anne; Geburt möglich 1652–1723 |
 | 8.6 | marie de delpeh, Patin 1730 (LC1730-8.5) | Marie Anne delpech, Patin 1738 (C1738-11.5) | Nachname Delpech = Delpech; Vorname Marie ~ Marie-Anne; Geburt möglich 1653–1723 |
 | 8.6 | marie de delpeh, Patin 1730 (LC1730-8.5) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Marie ~ Marie-Anne; Geburt möglich 1690–1723 |
@@ -4812,6 +4834,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.6 | Marie Anne delpech, Patin 1738 (C1738-11.5) | marie delpech, Patin 1741 (C1741-60.5) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie; Geburt möglich 1656–1731 |
 | 8.6 | Marie Anne delpech, Patin 1738 (C1738-11.5) | marie delpech, Patin 1742 (C1742-120.5) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie; Geburt möglich 1657–1731 |
 | 8.6 | Marie jeanne delpech, Kind 1739 (C1739-30.1) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Marie-Jeanne ~ Jeanne; Geburt 1739 |
+| 8.6 | Marie jeanne delpech, Kind 1739 (C1739-30.1) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Marie-Jeanne ~ Jeanne; Geburt 1739 |
 | 8.6 | Marie petronille delpech, Vertreterin der Patin 1739 (C1739-30.7) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Marie-Pétronille ~ Marie-Anne; Geburt möglich 1690–1725 |
 | 8.6 | Marie petronille delpech, Vertreterin der Patin 1739 (C1739-30.7) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Marie-Pétronille ~ Marie-Anne; Geburt möglich 1682–1727 |
 | 8.6 | marie delpech, Patin 1739 (C1739-96.5) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Marie ~ Marie-Anne; Geburt möglich 1690–1725 |
@@ -4846,9 +4869,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.6 | jeanne de bartas, Mutter des Bräutigams 1737 (C1737b-10.3) | jeanne barthes, Patin 1738 (C1738-121.5) | Nachname Bartas ~ Barthes (86%); Vorname Jeanne; Geburt möglich 1653–1707 |
 | 8.6 | jean Lacombe, Vertreter des Paten 1737 (C1737b-44.5) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1725; anderer Beruf; gleicher Ort |
 | 8.6 | Jean Lacombe, Vater 1740 (C1740-30.2) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1724; anderer Beruf; gleicher Ort |
-| 8.5 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean souillé, Pate 1742 (C1742-134.4) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1657–1728 |
-| 8.5 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean souillé, Vertreter des Paten 1742 (C1742-134.5) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1657–1728 |
-| 8.5 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1696–1728 |
+| 8.6 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean souillé, Pate 1742 (C1742-134.4) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1657–1728 |
+| 8.6 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean souillé, Vertreter des Paten 1742 (C1742-134.5) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1657–1728 |
+| 8.6 | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Rouille ~ Souillé (94%); Vorname Jean; Geburt möglich 1696–1728 |
 | 8.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | iean massip, Pate 1731 (LC1730-25.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1646–1716 |
 | 8.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | Jean massis / jean massip, Vater 1737 (C1737-1.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1716 |
 | 8.5 | iean massip, Zeuge/Zeugin 1730 (LC1730-3.7) | jean Massip, Vater 1737 (C1737b-11.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1716 |
@@ -4919,7 +4942,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean massip, Zeuge/Zeugin 1741 (C1741-130.4) | jean massip, Pate 1741 (C1741-197.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1656–1727 |
 | 8.5 | fransois [basse], Vater 1731 (LC1730-25.2) | françois balés [?], verstorben 1742 (C1742-99.1) | Nachname Basse ~ Balés (82%); Vorname François; Geburt möglich 1697–1707; anderer Ort; Lesung unsicher (C1742-99.1) |
 | 8.5 | pierre Moles, Pate 1742 (C1742-35.4) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1728; anderer Beruf |
-| 8.5 | pierre poujol taneur, Pate 1737 (C1737a-58.4) | pierre pujol, Vater 1740 (C1740-91.2) | Nachname Poujol ~ Pujol (83%); Vorname Pierre; Geburt möglich 1652–1724; gleicher Ort |
 | 8.5 | Jean Andrieu, Kind 1729 (R1729b-11.1) | jean Andrieu, Pate 1738 (C1738-56.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt 1729 |
 | 8.5 | Jean Andrieu, Kind 1729 (R1729b-11.1) | jean Andrieu, Pate 1738 (C1738b-30.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt 1729 |
 | 8.5 | Jean Andrieu, Kind 1729 (R1729b-11.1) | jean Andrieu, Pate 1739 (C1739-158.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt 1729 |
@@ -5101,8 +5123,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean grimal, Zeuge/Zeugin 1741 (C1741-185.2) | Jean grimal, Vater 1742 (C1742-64.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1651–1726 |
 | 8.5 | jean grimal, Zeuge/Zeugin 1741 (C1741-185.2) | jean grimal, Bräutigam 1742 (C1742-72.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1672–1727 |
 | 8.5 | Jean grimal, verstorben 1742 (C1742-64.1) | jean grimal, Zeuge/Zeugin 1742 (C1742-72.7) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1714–1720 |
-| 8.5 | jean hermein garçon cordonier, Pate 1737 (C1737a-46.3) | jean hermene, Vater der Braut 1742 (C1742-118.5) | Nachname Hermein ~ Hermène (96%); Vorname Jean; Geburt möglich 1652–1710; anderer Ort |
-| 8.5 | jean fourés, Zeuge/Zeugin 1737 (C1737b-25.3) | jean fourtet travailleur, Vater 1788 (MS1787-21.2) | Nachname Fourés ~ Fourtet (96%); Vorname Jean; Geburt möglich 1713–1723; anderer Ort |
+| 8.5 | pierre poujol taneur, Pate 1737 (C1737a-58.4) | pierre pujol, Vater 1740 (C1740-91.2) | Nachname Poujol ~ Pujol (83%); Vorname Pierre; Geburt möglich 1652–1724; gleicher Ort |
 | 8.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 8.5 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean veyrés, Vater des Bräutigams 1740 (C1740-5.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1652–1708; anderer Beruf |
 | 8.5 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1655–1730; anderer Beruf |
@@ -5110,6 +5131,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean veyrés, Bräutigam 1740 (C1740-5.1) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1670–1725; anderer Beruf |
 | 8.5 | jean veyrés, Vater des Bräutigams 1740 (C1740-5.2) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1655–1708; anderer Beruf |
 | 8.5 | jean veyrés, Pate 1740 (C1740-176.4) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1655–1723; anderer Beruf |
+| 8.5 | jean hermein garçon cordonier, Pate 1737 (C1737a-46.3) | jean hermene, Vater der Braut 1742 (C1742-118.5) | Nachname Hermein ~ Hermène (96%); Vorname Jean; Geburt möglich 1652–1710; anderer Ort |
+| 8.5 | jean fourés, Zeuge/Zeugin 1737 (C1737b-25.3) | jean fourtet travailleur, Vater 1788 (MS1787-21.2) | Nachname Fourés ~ Fourtet (96%); Vorname Jean; Geburt möglich 1713–1723; anderer Ort |
 | 8.5 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Rouilhé ~ Souillé (87%); Vorname Jérôme ~ Jean; Geburt möglich 1696–1733; anderer Beruf; anderer Ort |
 | 8.5 | jean soulier, Zeuge/Zeugin 1729 (R1729b-4.6) | Jean soulié coutens brassier, Bräutigam 1731 (R1731-11.5) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1661–1715; Lesung unsicher (R1731-11.5) |
 | 8.5 | Jean soulié coutens brassier, Bräutigam 1731 (R1731-11.5) | Jean soulié, Pate 1731 (R1731-34.4) | Nachname Soulié = Soulié; Vorname Jean; Geburt möglich 1661–1716; Lesung unsicher (R1731-11.5) |
@@ -5126,8 +5149,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1670–1741; anderer Beruf; anderer Ort; beide Male Zeuge |
 | 8.5 | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1713–1746; anderer Ort |
 | 8.5 | pierre condi, Vater 1738 (C1738-70.2) | pierre coudi dit sansou, Zeuge/Zeugin 1771 (B1771-11.3) | Nachname Condi ~ Coudi (91%); Vorname Pierre; Geburt möglich 1681–1722; Lesung unsicher (B1771-11.3) |
-| 8.5 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt möglich 1735–1738; anderer Ort |
-| 8.5 | Jean pierre cabos, Kind 1741 (C1741-197.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt 1741; anderer Ort |
 | 8.5 | raymond grieumard, Vater der Braut 1741 (C1741-29.5) | Raymond Grieumard, Bräutigam 1741 (C1741-192.1) | Nachname Grieumard = Grieumard; Vorname Raymond; Geburt möglich 1671–1709; anderer Ort; anderer Ehepartner |
 | 8.5 | raymond grieumard, Vater der Braut 1741 (C1741-29.5) | raymond grieumard, Vater des Bräutigams 1742 (C1742-81.2) | Nachname Grieumard = Grieumard; Vorname Raymond; Geburt möglich 1612–1709; anderer Ort; anderer Ehepartner |
 | 8.5 | pierre massip hôte, Pate 1737 (C1737a-62.4) | pierre massip, Zeuge/Zeugin 1737 (C1737b-10.7) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1652–1723; anderer Beruf |
@@ -5182,12 +5203,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean pierre lafitte, Pate 1755 (MS1755-4.4) | jean lafitte grand oncle paternel, Pate 1755 (MS1755-6.4) | Nachname Lafite = Lafite; Vorname Jean Pierre ~ Jean; Geburt möglich 1670–1748 |
 | 8.5 | jean pierre lafitte, Pate 1755 (MS1755-4.4) | pierre lafitte laboureur, Bräutigam 1755 (MS1755-9.1) | Nachname Lafite = Lafite; Vorname Jean Pierre ~ Pierre; Geburt möglich 1685–1740 |
 | 8.5 | jean pierre lafitte, Pate 1755 (MS1755-4.4) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Jean Pierre ~ Pierre; Geburt möglich 1670–1723 |
-| 8.5 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean baptiste vidal, Vater des Bräutigams 1741 (C1741-62.2) | Nachname Vidal = Vidal; Vorname Jean Antoine ~ Jean-Baptiste; Geburt möglich 1647–1709; anderer Beruf |
-| 8.5 | jean benech vidalet laboureur, Vater 1737 (C1737a-83.2) | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
-| 8.5 | jean benech vidalet laboureur, Vater 1737 (C1737a-83.2) | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
-| 8.5 | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | jean benech, Vater der Braut 1741 (C1741-176.5) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1649–1709; anderer Beruf |
-| 8.5 | Jean Rival, Vater 1741 (C1741-75.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Jean ~ Jean-Pierre; Geburt möglich 1666–1725; anderer Beruf |
-| 8.5 | jean pierre rival, Pate 1742 (C1742-65.4) | me jean Rival [?] bourgois, Zeuge/Zeugin 1788 (MS1787-9.7) | Nachname Rival = Rival; Vorname Jean-Pierre ~ Jean; Geburt möglich 1698–1735; anderer Beruf |
 | 8.5 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean pierre grieumard, Vertreter des Paten 1738 (C1738-43.5) | Nachname Grieumard = Grieumard; Vorname Jean Pierre; Geburt möglich 1653–1723 |
 | 8.5 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, Pate 1738 (C1738-43.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721 |
 | 8.5 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721 |
@@ -5236,28 +5251,29 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.5 | jean grieumard, Vertreter des Paten 1740 (C1740-167.5) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1723 |
 | 8.5 | jean grieumard, Vertreter des Paten 1740 (C1740-167.5) | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1727 |
 | 8.5 | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1723 |
+| 8.5 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean baptiste vidal, Vater des Bräutigams 1741 (C1741-62.2) | Nachname Vidal = Vidal; Vorname Jean Antoine ~ Jean-Baptiste; Geburt möglich 1647–1709; anderer Beruf |
+| 8.5 | jean benech vidalet laboureur, Vater 1737 (C1737a-83.2) | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
+| 8.5 | jean benech vidalet laboureur, Vater 1737 (C1737a-83.2) | jean pierre benech, Vertreter des Paten 1742 (C1742-70.5) | Nachname Benech = Benech; Vorname Jean ~ Jean-Pierre; Geburt möglich 1662–1721; anderer Beruf |
+| 8.5 | jean pierre benech, Zeuge/Zeugin 1739 (C1739-155.3) | jean benech, Vater der Braut 1741 (C1741-176.5) | Nachname Benech = Benech; Vorname Jean-Pierre ~ Jean; Geburt möglich 1649–1709; anderer Beruf |
+| 8.5 | Jean Rival, Vater 1741 (C1741-75.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rival = Rival; Vorname Jean ~ Jean-Pierre; Geburt möglich 1666–1725; anderer Beruf |
+| 8.5 | jean pierre rival, Pate 1742 (C1742-65.4) | me jean Rival [?] bourgois, Zeuge/Zeugin 1788 (MS1787-9.7) | Nachname Rival = Rival; Vorname Jean-Pierre ~ Jean; Geburt möglich 1698–1735; anderer Beruf |
 | 8.5 | jean joseph segur, Pate 1740 (C1740-167.4) | jean joseph seguy, Pate 1742 (C1742-140.4) | Nachname Ségur ~ Séguy (80%); Vorname Jean-Joseph; Geburt möglich 1657–1733; gleicher Beruf |
 | 8.4 | pierre Echés, Pate 1738 (C1738-7.4) | pierre eché, Vertreter des Paten 1738 (C1738-73.5) | Nachname Echés ~ Eché (96%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 8.4 | pierre Echés, Pate 1738 (C1738-7.4) | pierre Eché, Zeuge/Zeugin 1738 (C1738-129.4) | Nachname Echés ~ Eché (96%); Vorname Pierre; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
 | 8.4 | pierre Echés, Pate 1738 (C1738-7.4) | pierre Eché, Zeuge/Zeugin 1740 (C1740-56.3) | Nachname Echés ~ Eché (96%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 8.4 | françoise moulet, Mutter 1739 (C1739-2.3) | françoise montet, Braut 1742 (C1742-12.4) | Nachname Moulet ~ Montet (85%); Vorname Françoise; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
+| 8.4 | pierre Lafitte, Kind 1741 (C1741-34.1) | jean pierre lafitte, Pate 1755 (MS1755-4.4) | Nachname Lafitte ~ Lafite (95%); Vorname Pierre ~ Jean Pierre; Geburt 1741 |
 | 8.4 | pierre bouys, Zeuge/Zeugin 1738 (C1738-109.4) | pierre bouyssi, Zeuge/Zeugin 1741 (C1741-185.3) | Nachname Bouys ~ Bouyssi (83%); Vorname Pierre; Geburt möglich 1651–1724; beide Male Zeuge |
 | 8.4 | pierre bouys, Zeuge/Zeugin 1738 (C1738-109.4) | pierre bouyssi, Zeuge/Zeugin 1742 (C1742-88.4) | Nachname Bouys ~ Bouyssi (83%); Vorname Pierre; Geburt möglich 1652–1724; beide Male Zeuge |
-| 8.4 | pierre Lafitte, Kind 1741 (C1741-34.1) | jean pierre lafitte, Pate 1755 (MS1755-4.4) | Nachname Lafitte ~ Lafite (95%); Vorname Pierre ~ Jean Pierre; Geburt 1741 |
 | 8.4 | pierre grieumard, Zeuge/Zeugin 1737 (C1737a-42.3) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.4 | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.4 | pierre grieumard, Zeuge/Zeugin 1742 (C1742-82.10) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
-| 8.4 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1644–1717; einer unterschreibt, der andere kann es nicht |
 | 8.4 | anne mercadié, Braut 1731 (R1731-10.2) | Anne Mercadié, Mutter 1739 (C1739-183.3) | Nachname Mercadier ~ Mercadié (95%); Vorname Anne; Geburt möglich 1689–1718; anderer Ort; anderer Ehepartner |
-| 8.4 | jean cavalié, Pate 1737 (C1737b-31.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Jean ~ Jean-Antoine; Geburt 1730 |
-| 8.4 | Jean Cavalié, Pate 1738 (C1738b-27.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Jean ~ Jean-Antoine; Geburt möglich 1730–1731 |
+| 8.4 | pierre soulier, Pate 1729 (R1729b-4.4) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1644–1717; einer unterschreibt, der andere kann es nicht |
 | 8.4 | Antoine ginouilhac, Pate 1737 (C1737a-3.4) | d'Antoine ginvilhac, Ehemann 1738 (C1738-50.2) | Nachname Ginouilhac ~ Ginvilhac (86%); Vorname Antoine; Geburt möglich 1652–1720; Lesung unsicher (C1738-50.2) |
 | 8.4 | d'Antoine ginvilhac, Ehemann 1738 (C1738-50.2) | d'Antoine ginouilhac, Zeuge/Zeugin 1741 (C1741-160.5) | Nachname Ginvilhac ~ Ginouilhac (86%); Vorname Antoine; Geburt möglich 1651–1720; Lesung unsicher (C1738-50.2) |
-| 8.4 | jeanne Rousset / jeanne de rousset, Patin 1737 (C1737-4.5) | jeanne roudés, Patin 1740 (C1740-17.5) | Nachname Rousset ~ Roudès (96%); Vorname Jeanne; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1740-17.5) |
-| 8.4 | jeanne courdesse, Mutter 1738 (C1738-34.3) | jeanne courtés, Mutter 1740 (C1740-117.3) | Nachname Courdesse ~ Courtés (96%); Vorname Jeanne; Geburt möglich 1690–1723; gleicher Ort; anderer Ehepartner |
-| 8.4 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne Periéz, Braut 1741 (C1741-192.2) | Nachname Periés ~ Périé (96%); Vorname Jeanne; Geburt möglich 1681–1725; gleicher Ort; anderer Ehepartner |
-| 8.4 | jeanne courtés, Mutter 1740 (C1740-117.3) | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | Nachname Courtés ~ Courdesse (96%); Vorname Jeanne; Geburt möglich 1690–1712; gleicher Ort; anderer Ehepartner |
 | 8.4 | jean prevot, Vater des Bräutigams 1738 (C1738b-25.2) | jean prevot, verstorben 1742 (C1742-144.1) | Nachname Prévôt = Prévôt; Vorname Jean; Geburt möglich 1677–1691; anderer Ort |
+| 8.4 | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1612–1709; anderer Ort; anderer Ehepartner |
 | 8.4 | jean donnedieu son grand pere, Zeuge/Zeugin 1737 (C1737-21.4) | jean donadieu, Pate 1737 (C1737b-28.4) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1652–1723 |
 | 8.4 | jean donnedieu son grand pere, Zeuge/Zeugin 1737 (C1737-21.4) | jean donnedieu, Vertreter des Paten 1738 (C1738-38.5) | Nachname Donnedieu ~ Donadieu (93%); Vorname Jean; Geburt möglich 1653–1723 |
 | 8.4 | jean donadieu, Pate 1737 (C1737b-28.4) | jean donnedieu, Zeuge/Zeugin 1742 (C1742-51.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1652–1728 |
@@ -5265,9 +5281,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.4 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-12.5) | jean donnedieu, Pate 1741 (C1741-40.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1724 |
 | 8.4 | jean donnedieu, Zeuge/Zeugin 1738 (C1738-12.5) | jean donnedieu, Pate 1741 (C1741-108.4) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1656–1724 |
 | 8.4 | jean donnedieu, Vertreter des Paten 1738 (C1738-38.5) | jean donnedieu, Zeuge/Zeugin 1742 (C1742-51.5) | Nachname Donadieu ~ Donnedieu (93%); Vorname Jean; Geburt möglich 1653–1726 |
-| 8.4 | guillaume fournié, Vater des Bräutigams 1741 (C1741-24.2) | guillaume fournié, Vater des Bräutigams 1742 (C1742-114.2) | Nachname Fournié = Fournié; Vorname Guillaume; Geburt möglich 1612–1709; anderer Ort; anderer Ehepartner |
-| 8.4 | dame jeanne de bucays [?], verstorben 1737 (C1737a-61.1) | Jeanne beccays, verstorben 1742 (C1742-28.1) | Nachname Bucays ~ Beccays (83%); Vorname Jeanne; Geburt möglich 1674–1685; gleicher Ort; Lesung unsicher (C1737a-61.1) |
-| 8.4 | Jeanne soulié, Mutter 1730 (R1730-40.3) | Jeanne de soulié, Braut 1731 (R1731-11.4) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1715; gleicher Ort; anderer Ehepartner |
+| 8.4 | jean cavalié, Pate 1737 (C1737b-31.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Jean ~ Jean-Antoine; Geburt 1730 |
+| 8.4 | Jean Cavalié, Pate 1738 (C1738b-27.4) | jean Antoine cavalié, verstorben 1741 (C1741-142.1) | Nachname Cavalié = Cavalié; Vorname Jean ~ Jean-Antoine; Geburt möglich 1730–1731 |
+| 8.4 | jeanne Rousset / jeanne de rousset, Patin 1737 (C1737-4.5) | jeanne roudés, Patin 1740 (C1740-17.5) | Nachname Rousset ~ Roudès (96%); Vorname Jeanne; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1740-17.5) |
+| 8.4 | jeanne courdesse, Mutter 1738 (C1738-34.3) | jeanne courtés, Mutter 1740 (C1740-117.3) | Nachname Courdesse ~ Courtés (96%); Vorname Jeanne; Geburt möglich 1690–1723; gleicher Ort; anderer Ehepartner |
+| 8.4 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne Periéz, Braut 1741 (C1741-192.2) | Nachname Periés ~ Périé (96%); Vorname Jeanne; Geburt möglich 1681–1725; gleicher Ort; anderer Ehepartner |
+| 8.4 | jeanne courtés, Mutter 1740 (C1740-117.3) | jeanne courdesse, Mutter der Braut 1742 (C1742-79.6) | Nachname Courtés ~ Courdesse (96%); Vorname Jeanne; Geburt möglich 1690–1712; gleicher Ort; anderer Ehepartner |
 | 8.4 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Bräutigam 1739 (C1739-13.1) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1669–1724; anderer Beruf |
 | 8.4 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Zeuge/Zeugin 1739 (C1739-13.7) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1652–1725; anderer Beruf |
 | 8.4 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Pate 1739 (C1739-28.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1730; anderer Beruf |
@@ -5287,32 +5306,29 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.4 | jean roques, Pate 1739 (C1739-28.4) | Jean roques, Pate 1739 (C1739-49.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1732; anderer Beruf |
 | 8.4 | jean roques, Pate 1739 (C1739-28.4) | jean roques, Pate 1739 (C1739-86.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1732; anderer Beruf |
 | 8.4 | Jean roques, Pate 1739 (C1739-49.4) | jean roques, Pate 1739 (C1739-86.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1732; anderer Beruf |
+| 8.4 | dame jeanne de bucays [?], verstorben 1737 (C1737a-61.1) | Jeanne beccays, verstorben 1742 (C1742-28.1) | Nachname Bucays ~ Beccays (83%); Vorname Jeanne; Geburt möglich 1674–1685; gleicher Ort; Lesung unsicher (C1737a-61.1) |
+| 8.4 | Jeanne soulié, Mutter 1730 (R1730-40.3) | Jeanne de soulié, Braut 1731 (R1731-11.4) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1715; gleicher Ort; anderer Ehepartner |
+| 8.4 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt möglich 1735–1738; anderer Ort |
+| 8.4 | Jean pierre cabos, Kind 1741 (C1741-197.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean-Pierre ~ Jean; Geburt 1741; anderer Ort |
 | 8.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
 | 8.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-4.6) | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
 | 8.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-11.6) | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1652–1716; beide Male Zeuge |
 | 8.4 | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | jean Lagarde, Zeuge/Zeugin 1742 (C1742-100.8) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1652–1728; beide Male Zeuge |
-| 8.3 | jeanne grieumard de delteil, Patin 1737 (C1737a-40.5) | Jeanne grieumard, verstorben 1740 (C1740-148.1) | Nachname Grieumard = Grieumard; Vorname Jeanne; Geburt möglich 1652–1657; wäre 1737 mindestens 80 Jahre alt |
 | 8.3 | pierre Lacombe, Pate 1739 (C1739-9.4) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Pierre ~ Jean Pierre; Geburt möglich 1683–1732; anderer Beruf |
 | 8.3 | pierre Lacombe, Pate 1741 (C1741-74.4) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Pierre ~ Jean Pierre; Geburt möglich 1683–1734; anderer Beruf |
 | 8.3 | pierre fournié, Bräutigam 1742 (C1742-114.1) | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Nachname Fournié ~ Fournier (95%); Vorname Pierre; Geburt möglich 1672–1727; anderer Ort |
+| 8.3 | jeanne grieumard de delteil, Patin 1737 (C1737a-40.5) | Jeanne grieumard, verstorben 1740 (C1740-148.1) | Nachname Grieumard = Grieumard; Vorname Jeanne; Geburt möglich 1652–1657; wäre 1737 mindestens 80 Jahre alt |
 | 8.3 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne paris, Patin 1742 (C1742-93.5) | Nachname Periés ~ Paris (85%); Vorname Jeanne; Geburt möglich 1678–1725 |
 | 8.3 | jeanne Periéz, Braut 1741 (C1741-192.2) | jeanne paris, Patin 1742 (C1742-93.5) | Nachname Périé ~ Paris (85%); Vorname Jeanne; Geburt möglich 1681–1728 |
+| 8.3 | jean bonet, Zeuge/Zeugin 1738 (C1738-8.4) | jean bonet, Zeuge/Zeugin 1742 (C1742-95.9) | Nachname Bonet ~ Bonnet (95%); Vorname Jean; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.3 | pierre Lavergnhe, Zeuge/Zeugin 1738 (C1738b-23.9) | pierre Lavergnhe, Zeuge/Zeugin 1741 (C1741-33.4) | Nachname Lavernhe ~ Lavergne (82%); Vorname Pierre; Geburt möglich 1651–1724; beide Male Zeuge |
 | 8.3 | pierre Lavergnhe, Zeuge/Zeugin 1739 (C1739-151.4) | pierre Lavergnhe, Zeuge/Zeugin 1741 (C1741-33.4) | Nachname Lavernhe ~ Lavergne (82%); Vorname Pierre; Geburt möglich 1651–1725; beide Male Zeuge |
-| 8.3 | jean bonet, Zeuge/Zeugin 1738 (C1738-8.4) | jean bonet, Zeuge/Zeugin 1742 (C1742-95.9) | Nachname Bonet ~ Bonnet (95%); Vorname Jean; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.3 | margueritte marty, Patin 1730 (R1730-42.8) | margueritte martin, Patin 1738 (C1738-116.5) | Nachname Marty ~ Martin (80%); Vorname Marguerite; Geburt möglich 1653–1723 |
 | 8.3 | margueritte marty, Patin 1730 (R1730-42.8) | margueritte martin, Patin 1739 (C1739-49.5) | Nachname Marty ~ Martin (80%); Vorname Marguerite; Geburt möglich 1654–1723 |
 | 8.3 | margueritte marty, Patin 1730 (R1730-42.8) | margueritte martin, Braut 1739 (C1739-79.4) | Nachname Marty ~ Martin (80%); Vorname Marguerite; Geburt möglich 1679–1723 |
 | 8.3 | marguerite rigal, Mutter 1737 (C1737-27.3) | Margueritte rival, Patin 1739 (C1739-109.6) | Nachname Rigal ~ Rival (80%); Vorname Marguerite; Geburt möglich 1687–1722 |
 | 8.3 | jean Lacoste, Pate 1739 (C1739-178.4) | jean lacoste tailleur, Pate 1787 (MS1787-2.4) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1702–1732; anderer Beruf |
 | 8.3 | jean souillé, Zeuge/Zeugin 1741 (C1741-107.9) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Souillé = Souillé; Vorname Jean; Geburt möglich 1696–1727; anderer Beruf |
-| 8.3 | Jeanne moulis, Patin 1730 (R1730-27.8) | jeanne moulet, Mutter 1742 (C1742-63.3) | Nachname Moulis ~ Moulet (85%); Vorname Jeanne; Geburt möglich 1692–1723 |
-| 8.3 | jeanne bec de berbié, Patin 1740 (C1740-63.5) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bec ~ Bée (85%); Vorname Jeanne; Geburt möglich 1655–1733 |
-| 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne bec, Patin 1740 (C1740-177.5) | Nachname Bée ~ Bec (85%); Vorname Jeanne; Geburt möglich 1655–1733 |
-| 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne béc de berbié, Patin 1741 (C1741-187.5) | Nachname Bée ~ Bec (85%); Vorname Jeanne; Geburt möglich 1656–1733 |
-| 8.3 | pierre lagarde, verstorben 1737 (MS1737-16.1) | pierre Lagane, Vater des Bräutigams 1739 (C1739-180.2) | Nachname Lagarde ~ Lagane (87%); Vorname Pierre; Geburt möglich 1669–1685 |
-| 8.3 | pierre Lagane, Zeuge/Zeugin 1739 (C1739-180.7) | pierre Lagarde, Vater des Bräutigams 1742 (C1742-79.2) | Nachname Lagane ~ Lagarde (87%); Vorname Pierre; Geburt möglich 1649–1710 |
-| 8.3 | pierre Lagane, Zeuge/Zeugin 1739 (C1739-180.8) | pierre Lagarde, Vater des Bräutigams 1742 (C1742-79.2) | Nachname Lagane ~ Lagarde (87%); Vorname Pierre; Geburt möglich 1649–1710 |
 | 8.3 | Jean lafite dit marcou, verstorben 1729 (R1729b-12.1) | jean lafite, Vater 1737 (C1737b-61.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1662–1677; anderer Ort |
 | 8.3 | Jean lafite dit marcou, verstorben 1729 (R1729b-12.1) | jean Lafite, Ehemann 1740 (C1740-25.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1661–1677; anderer Ort |
 | 8.3 | Jean lafite, Kind 1730 (R1730-1.1) | autre jean lafitte laboureur, Vater 1755 (MS1755-6.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt 1729; anderer Ort |
@@ -5321,6 +5337,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.3 | jean lafite brassier, Bräutigam 1738 (MS1737-23.1) | jean lafitte, Zeuge/Zeugin 1738 (MS1737-25.7) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1668–1723; anderer Ort |
 | 8.3 | jean lafitte, Zeuge/Zeugin 1738 (MS1737-25.7) | jean Lafite, Ehemann 1740 (C1740-25.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1648–1722; anderer Ort |
 | 8.3 | jean lafitte, Zeuge/Zeugin 1738 (MS1737-25.7) | autre jean lafitte laboureur, Vater 1755 (MS1755-6.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1680–1724; anderer Ort |
+| 8.3 | Jeanne moulis, Patin 1730 (R1730-27.8) | jeanne moulet, Mutter 1742 (C1742-63.3) | Nachname Moulis ~ Moulet (85%); Vorname Jeanne; Geburt möglich 1692–1723 |
+| 8.3 | jeanne bec de berbié, Patin 1740 (C1740-63.5) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bec ~ Bée (85%); Vorname Jeanne; Geburt möglich 1655–1733 |
+| 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne bec, Patin 1740 (C1740-177.5) | Nachname Bée ~ Bec (85%); Vorname Jeanne; Geburt möglich 1655–1733 |
+| 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne béc de berbié, Patin 1741 (C1741-187.5) | Nachname Bée ~ Bec (85%); Vorname Jeanne; Geburt möglich 1656–1733 |
+| 8.3 | pierre lagarde, verstorben 1737 (MS1737-16.1) | pierre Lagane, Vater des Bräutigams 1739 (C1739-180.2) | Nachname Lagarde ~ Lagane (87%); Vorname Pierre; Geburt möglich 1669–1685 |
+| 8.3 | pierre Lagane, Zeuge/Zeugin 1739 (C1739-180.7) | pierre Lagarde, Vater des Bräutigams 1742 (C1742-79.2) | Nachname Lagane ~ Lagarde (87%); Vorname Pierre; Geburt möglich 1649–1710 |
+| 8.3 | pierre Lagane, Zeuge/Zeugin 1739 (C1739-180.8) | pierre Lagarde, Vater des Bräutigams 1742 (C1742-79.2) | Nachname Lagane ~ Lagarde (87%); Vorname Pierre; Geburt möglich 1649–1710 |
 | 8.3 | pierre, et antoine frères jumaux, Kind 1740 (C1740-136.2) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bée ~ Bedé (85%); Vorname Antoine; Geburt 1740; anderer Ort |
 | 8.3 | Antoine bée, verstorben 1741 (C1741-105.1) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bée ~ Bedé (85%); Vorname Antoine; Geburt möglich 1739–1742; anderer Ort |
 | 8.3 | marie grelou, Kind 1730 (R1730-41.1) | marie gridou, Patin 1742 (C1742-27.5) | Nachname Grelou ~ Gridou (85%); Vorname Marie; Geburt 1730 |
@@ -5333,11 +5356,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.3 | jean savi, Zeuge/Zeugin 1737 (MS1737-13.7) | jean savi, Pate 1789 (MS1787-31.4) | Nachname Savi = Savi; Vorname Jean; Geburt möglich 1704–1723; wäre 1789 mindestens 66 Jahre alt |
 | 8.3 | jean sirech, Zeuge/Zeugin 1738 (C1738-4.2) | jean sirech, Vater des Bräutigams 1738 (C1738-33.2) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1648–1706; anderer Beruf; Lesung unsicher (C1738-33.2) |
 | 8.3 | jean sirech, Vater des Bräutigams 1738 (C1738-33.2) | jean siriech, Vertreter des Paten 1740 (C1740-90.5) | Nachname Sirech = Sirech; Vorname Jean; Geburt möglich 1655–1706; anderer Beruf; Lesung unsicher (C1738-33.2) |
-| 8.3 | jean delpech, Vater der Braut 1739 (C1739-180.5) | jean delpech, Ehemann 1742 (C1742-42.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1612–1707; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 8.3 | jean fontalba, Pate 1740 (C1740-7.4) | jean fontalba, Zeuge/Zeugin 1741 (C1741-128.4) | Nachname Fontalba = Fontalba; Vorname Jean; Geburt möglich 1655–1727; einer unterschreibt, der andere kann es nicht |
 | 8.3 | jean fontalba, Pate 1740 (C1740-7.4) | Jean fontalba, Zeuge/Zeugin 1742 (C1742-121.2) | Nachname Fontalba = Fontalba; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
 | 8.3 | jean Lagane, Pate 1740 (C1740-27.4) | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | Nachname Lagane = Lagane; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
 | 8.3 | jean boyé, Pate 1741 (C1741-7.3) | jean boyé, Zeuge/Zeugin 1742 (C1742-118.7) | Nachname Boyé = Boyé; Vorname Jean; Geburt möglich 1656–1728; einer unterschreibt, der andere kann es nicht |
+| 8.3 | jean delpech, Vater der Braut 1739 (C1739-180.5) | jean delpech, Ehemann 1742 (C1742-42.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1612–1707; gleicher Beruf; gleicher Ort; anderer Ehepartner |
 | 8.3 | marie prevot, Mutter 1737 (C1737b-36.3) | marie prevôt, Braut 1742 (C1742-115.4) | Nachname Prevot = Prévôt; Vorname Marie; Geburt möglich 1687–1722; gleicher Ort; anderer Ehepartner |
 | 8.3 | marie de delpeh, Patin 1730 (LC1730-8.5) | Marthe delpech, Patin 1737 (C1737b-44.6) | Nachname Delpech = Delpech; Vorname Marie ~ Marthe; Geburt möglich 1652–1723 |
 | 8.3 | marieanne delpech, Patin 1737 (C1737b-13.5) | Marthe delpech, Patin 1737 (C1737b-44.6) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marthe; Geburt möglich 1652–1730 |
@@ -5350,16 +5373,15 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne bedé, Mutter des Bräutigams 1741 (C1741-83.3) | Nachname Bée ~ Bedé (85%); Vorname Jeanne; Geburt möglich 1655–1711 |
 | 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne bedé, Vertreterin der Patin 1741 (C1741-122.7) | Nachname Bée ~ Bedé (85%); Vorname Jeanne; Geburt möglich 1656–1729 |
 | 8.3 | jeanne de Bée, Patin 1740 (C1740-136.8) | jeanne bedé, Vertreterin der Patin 1742 (C1742-24.6) | Nachname Bée ~ Bedé (85%); Vorname Jeanne; Geburt möglich 1657–1730 |
-| 8.3 | pierre combettes, Vater 1788 (MS1787-14.2) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt möglich 1714–1772; gleicher Ort; anderer Ehepartner |
-| 8.3 | pierre vital combettes, Vater 1789 (MS1787-39.2) | jean vital combettes, Vater 1789 (MS1787-41.2) | Nachname Combettes = Combettes; Vorname Pierre Vital ~ Jean Vital; Geburt möglich 1714–1773; gleicher Ort; anderer Ehepartner |
 | 8.2 | Marie sol, Mutter 1739 (C1739-173.3) | marthe sol, Mutter 1747 (C1747-6.3) | Nachname Sol = Sol; Vorname Marie ~ Marthe; Geburt möglich 1697–1724; gleicher Ort; anderer Ehepartner |
+| 8.2 | pierre combettes, Vater 1788 (MS1787-14.2) | pierre vital combettes, Vater 1789 (MS1787-39.2) | Nachname Combettes = Combettes; Vorname Pierre ~ Pierre Vital; Geburt möglich 1714–1772; gleicher Ort; anderer Ehepartner |
+| 8.2 | pierre vital combettes, Vater 1789 (MS1787-39.2) | jean vital combettes, Vater 1789 (MS1787-41.2) | Nachname Combettes = Combettes; Vorname Pierre Vital ~ Jean Vital; Geburt möglich 1714–1773; gleicher Ort; anderer Ehepartner |
 | 8.2 | iean bede, verstorben 1730 (LC1730-6.1) | jean bedé, Vater des Bräutigams 1741 (C1741-18.2) | Nachname Bedé = Bedé; Vorname Jean; Geburt möglich 1687–1697; anderer Ort |
 | 8.2 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Bräutigam 1738 (C1738-9.1) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1668–1723; anderer Ort |
+| 8.2 | guillaume reillé munier, Vater des Bräutigams 1737 (C1737a-38.3) | guillaume treilles, Pate 1737 (C1737b-39.4) | Nachname Reillé ~ Treilles (83%); Vorname Guillaume; Geburt möglich 1652–1705; anderer Beruf; anderer Ort |
 | 8.2 | pierre delpech, Vater der Braut 1739 (C1739-82.5) | sieur pierre Delpech, habitant de l'isle de la Grenade, Pate 1747 (C1747-7.4) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1662–1707; anderer Ort |
 | 8.2 | pierre delpech, Kind 1741 (C1741-81.1) | pierre delpech travailleur, Vater 1789 (MS1787-43.2) | Nachname Delpech = Delpech; Vorname Pierre; Geburt 1741; anderer Ort |
 | 8.2 | sieur pierre Delpech, habitant de l'isle de la Grenade, Pate 1747 (C1747-7.4) | pierre delpech travailleur, Vater 1789 (MS1787-43.2) | Nachname Delpech = Delpech; Vorname Pierre; Geburt möglich 1714–1740; anderer Ort |
-| 8.2 | guillaume reillé munier, Vater des Bräutigams 1737 (C1737a-38.3) | guillaume treilles, Pate 1737 (C1737b-39.4) | Nachname Reillé ~ Treilles (83%); Vorname Guillaume; Geburt möglich 1652–1705; anderer Beruf; anderer Ort |
-| 8.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1699–1724; beide Male Zeuge |
 | 8.2 | iean andrieu, Zeuge/Zeugin 1730 (LC1730-21.6) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1716 |
 | 8.2 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-3.3) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1723 |
 | 8.2 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-46.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1723 |
@@ -5376,13 +5398,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.2 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-28.3) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1728 |
 | 8.2 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-119.5) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1728 |
 | 8.2 | jean Andrieu, Zeuge/Zeugin 1742 (C1742-143.3) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1728 |
-| 8.2 | pierre boudet, Vater 1739 (C1739-51.2) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt möglich 1698–1723; gleicher Ort |
-| 8.2 | pierre Boudet, Kind 1740 (C1740-100.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt 1740; gleicher Ort |
+| 8.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1699–1724; beide Male Zeuge |
 | 8.2 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean pierre veyrés, Vater 1739 (C1739-167.2) | Nachname Veyrès = Veyrès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1664–1723; anderer Beruf |
 | 8.2 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723; anderer Beruf |
 | 8.2 | antoine cavaille, Vater 1737 (C1737a-26.2) | antoine cavaillé travailleur, Vater 1788 (MS1787-12.2) | Nachname Cavaillé = Cavaillé; Vorname Antoine; Geburt möglich 1713–1721; anderer Ort; anderer Ehepartner |
 | 8.2 | antoine [fargues], Vater 1737 (MS1737-1.2) | Antoine Lafargue, Bräutigam 1739 (C1739-80.1) | Nachname Lafargue = Lafargue; Vorname Antoine; Geburt möglich 1669–1721; anderer Ort; anderer Ehepartner |
 | 8.2 | antoine [fargues], Vater 1737 (MS1737-1.2) | Antoine Lafargue, Vater des Bräutigams 1739 (C1739-80.2) | Nachname Lafargue = Lafargue; Vorname Antoine; Geburt möglich 1662–1707; anderer Ort; anderer Ehepartner |
+| 8.2 | pierre boudet, Vater 1739 (C1739-51.2) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt möglich 1698–1723; gleicher Ort |
+| 8.2 | pierre Boudet, Kind 1740 (C1740-100.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt 1740; gleicher Ort |
 | 8.2 | jean miquel, Vater 1737 (C1737b-43.2) | jean miquel, Zeuge/Zeugin 1742 (C1742-45.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721 |
 | 8.2 | jean miquel, Vater 1737 (C1737a-60.2) | jean miquel, Vertreter des Paten 1738 (C1738-156.5) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721 |
 | 8.2 | jean miquel, Vater 1737 (C1737a-60.2) | jean miquel, Pate 1739 (C1739-84.4) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721 |
@@ -5402,12 +5425,15 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.2 | Margueritte cournut, Mutter 1738 (C1738-3.3) | margueritte cournil, Patin 1738 (C1738-140.5) | Nachname Cournut ~ Cournil (79%); Vorname Marguerite; Geburt möglich 1688–1723 |
 | 8.2 | Jean pierre teulieres, Kind 1741 (C1741-67.1) | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | Nachname Teulières = Teulières; Vorname Jean-Pierre ~ Jean; Geburt 1741; anderer Ort |
 | 8.2 | Jean pierre teulieres, Kind 1741 (C1741-67.1) | jean teulieres, Vater 1788 (MS1787-27.2) | Nachname Teulières = Teulières; Vorname Jean-Pierre ~ Jean; Geburt 1741; anderer Ort |
-| 8.2 | pierre cavalié, Zeuge/Zeugin 1738 (C1738-9.8) | pierre cavalié, Pate 1738 (C1738b-14.4) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
-| 8.2 | Jeane Moulis, Mutter 1736 (MS1735-25.3) | jeanne moulis, Mutter des Bräutigams 1737 (MS1737-4.4) | Nachname Moulis = Moulis; Vorname Jeanne; Geburt möglich 1686–1707; anderer Ehepartner |
-| 8.2 | jeanne thuet, Mutter 1742 (C1742-104.3) | Jeanne Thuet, Braut 1764 (EV1750-1.2) | Nachname Thuet = Thuet; Vorname Jeanne; Geburt möglich 1704–1727; anderer Ehepartner |
 | 8.2 | caterine dandrieu, Mutter 1730 (LC1730-15.3) | catherine andrieu, Mutter 1738 (C1738-43.3) | Nachname Andrieu = Andrieu; Vorname Catherine; Geburt möglich 1680–1715; anderer Ort; anderer Ehepartner |
+| 8.2 | Jeane Moulis, Mutter 1736 (MS1735-25.3) | jeanne moulis, Mutter des Bräutigams 1737 (MS1737-4.4) | Nachname Moulis = Moulis; Vorname Jeanne; Geburt möglich 1686–1707; anderer Ehepartner |
+| 8.2 | jeanne gerlié, Braut 1741 (C1741-62.4) | Dem.lle Jeanne gerlié[?], Braut 1769 (EV1750-15.2) | Nachname Gerlié = Gerlié; Vorname Jeanne; Geburt möglich 1709–1728; anderer Ehepartner |
+| 8.2 | jeanne thuet, Mutter 1742 (C1742-104.3) | Jeanne Thuet, Braut 1764 (EV1750-1.2) | Nachname Thuet = Thuet; Vorname Jeanne; Geburt möglich 1704–1727; anderer Ehepartner |
 | 8.2 | jean dumas, Vater 1738 (C1738b-3.2) | Jean Dumas, erwähnt 1753 (S1908-4.2) | Nachname Dumas = Dumas; Vorname Jean; Geburt möglich 1663–1722; anderer Beruf; anderer Ort |
+| 8.1 | Marthe Massip, Mutter 1733 (MS1732-6.3) | marie massip, Mutter des Bräutigams 1737 (C1737a-36.4) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1683–1707; anderer Ort; anderer Ehepartner |
+| 8.1 | Marthe Massip, Mutter 1733 (MS1732-6.3) | marie massip, Mutter 1737 (C1737a-62.3) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1687–1718; anderer Ort; anderer Ehepartner |
 | 8.1 | marie picou, Mutter 1739 (C1739-25.3) | marie picou, Mutter des Bräutigams 1739 (C1739-103.3) | Nachname Picou = Picou; Vorname Marie; Geburt möglich 1689–1709; anderer Ehepartner |
+| 8.1 | pierre cavalié, Zeuge/Zeugin 1738 (C1738-9.8) | pierre cavalié, Pate 1738 (C1738b-14.4) | Nachname Cavalié = Cavalié; Vorname Pierre; Geburt möglich 1653–1724; einer unterschreibt, der andere kann es nicht |
 | 8.1 | l'abbé de la Luzerne, erwähnt 1729 (R1729-1.9) | Monsieur l'abbé de laluserne premiér Vicaire général, erwähnt 1731 (MS1731-2.6) | Nachname de la Luzerne = de la Luzerne; Vorname fehlt bei einem Eintrag; Geburt möglich 1641–1715; gleicher Beruf |
 | 8.1 | Mr baudus V.g., erwähnt 1732 (MS1731-15.6) | baudus, Geistlicher 1741 (C1741-84.7) | Nachname Baudus = Baudus; Vorname fehlt bei einem Eintrag; Geburt möglich 1653–1717; gleicher Beruf |
 | 8.1 | Mr baudus V.g., erwähnt 1732 (MS1731-15.6) | baudus, Geistlicher 1742 (C1742-145.7) | Nachname Baudus = Baudus; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718; gleicher Beruf |
@@ -5416,8 +5442,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.1 | pierre ruans, Zeuge/Zeugin 1739 (C1739-92.4) | pierre ruans, Pate 1741 (C1741-54.4) | Nachname Ruans ~ Ruamps (95%); Vorname Pierre; Geburt möglich 1656–1725; einer unterschreibt, der andere kann es nicht |
 | 8.1 | pierre ruans, Pate 1739 (C1739-96.4) | pierre ruans, Pate 1741 (C1741-54.4) | Nachname Ruans ~ Ruamps (95%); Vorname Pierre; Geburt möglich 1656–1732; einer unterschreibt, der andere kann es nicht |
 | 8.1 | pierre ruans, Pate 1741 (C1741-54.4) | pierre ruans, Zeuge/Zeugin 1741 (C1741-174.2) | Nachname Ruamps ~ Ruans (95%); Vorname Pierre; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
-| 8.1 | Marthe Massip, Mutter 1733 (MS1732-6.3) | marie massip, Mutter des Bräutigams 1737 (C1737a-36.4) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1683–1707; anderer Ort; anderer Ehepartner |
-| 8.1 | Marthe Massip, Mutter 1733 (MS1732-6.3) | marie massip, Mutter 1737 (C1737a-62.3) | Nachname Massip = Massip; Vorname Marthe ~ Marie; Geburt möglich 1687–1718; anderer Ort; anderer Ehepartner |
 | 8.1 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Zeuge/Zeugin 1740 (C1740-131.9) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1650–1723; anderer Beruf; beide Male Zeuge |
 | 8.1 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Pate 1738 (C1738-43.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1653–1723 |
 | 8.1 | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | jean pierre grieumard, Vater 1738 (C1738-45.2) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
@@ -5453,13 +5477,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.1 | jean grieumard, Pate 1740 (C1740-15.4) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1655–1728 |
 | 8.1 | jean grieumard, Vertreter des Paten 1740 (C1740-167.5) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1655–1728 |
 | 8.1 | jean grieumard, Pate 1741 (C1741-9.4) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1656–1728 |
-| 8.1 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean vidau, Vater 1741 (C1741-38.2) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1666–1723; gleicher Beruf |
 | 8.1 | Marguerite delpech, verstorben 1737 (C1737b-48.1) | margueritte delpech, Mutter des Bräutigams 1741 (C1741-85.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1647–1667; gleicher Ort; anderer Ehepartner |
 | 8.1 | margueritte delpech, Braut 1739 (C1739-102.4) | margueritte delpech, Mutter des Bräutigams 1741 (C1741-85.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1679–1711; gleicher Ort; anderer Ehepartner |
 | 8.1 | margueritte delpech, Braut 1739 (C1739-102.4) | Margueritte delpech, Mutter 1742 (C1742-23.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1692–1726; gleicher Ort; anderer Ehepartner |
 | 8.1 | margueritte delpech, Mutter des Bräutigams 1741 (C1741-85.3) | Margueritte delpech, Mutter 1742 (C1742-23.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1692–1711; gleicher Ort; anderer Ehepartner |
-| 8.1 | pierre miquel laboureur, Zeuge/Zeugin 1737 (C1737a-59.9) | pierre miquel, Bräutigam 1739 (C1739-141.1) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1669–1723; anderer Beruf |
+| 8.1 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean vidau, Vater 1741 (C1741-38.2) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1666–1723; gleicher Beruf |
 | 8.1 | anthoine [de gardes], Vater 1730 (R1730-51.2) | Antoine gardes, Vater der Braut 1742 (C1742-78.5) | Nachname Gardes = Gardes; Vorname Antoine; Geburt möglich 1655–1710; anderer Ort; anderer Ehepartner |
+| 8.1 | pierre miquel laboureur, Zeuge/Zeugin 1737 (C1737a-59.9) | pierre miquel, Bräutigam 1739 (C1739-141.1) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1669–1723; anderer Beruf |
 | 8.1 | anne delpech, Mutter 1738 (C1738-78.3) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1690–1723; gleicher Ort; anderer Ehepartner |
 | 8.1 | anne delpech, Mutter 1738 (C1738-78.3) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Anne ~ Marie-Anne; Geburt möglich 1688–1723; gleicher Ort; anderer Ehepartner |
 | 8.1 | marie faux, Patin 1739 (C1739-105.5) | marie fauré, Mutter 1771 (B1771-7.3) | Nachname Faux ~ Fauré (84%); Vorname Marie; Geburt möglich 1721–1732 |
@@ -5469,11 +5493,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.1 | Marguerite reynal veuve de jean soulié, Patin 1737 (MS1737-10.5) | Margueritte rival, Patin 1739 (C1739-109.6) | Nachname Raynal ~ Rival (79%); Vorname Marguerite; Geburt möglich 1654–1730 |
 | 8.1 | margueritte de rival, Mutter der Braut 1738 (C1738-88.6) | margueritte raynal, Patin 1739 (C1739-94.5) | Nachname Rival ~ Reynal (79%); Vorname Marguerite; Geburt möglich 1654–1708 |
 | 8.1 | margueritte raynal, Patin 1739 (C1739-94.5) | Margueritte rival, Patin 1739 (C1739-109.6) | Nachname Reynal ~ Rival (79%); Vorname Marguerite; Geburt möglich 1654–1732 |
-| 8.1 | toinete masuc, Patin 1738 (C1738-61.5) | toinette mauruc, Mutter 1742 (C1742-94.3) | Nachname Masuc ~ Mauruc (79%); Vorname Antoinette; Geburt möglich 1692–1727; anderer Ort |
 | 8.1 | antoine griumard, Vater 1738 (MS1737-24.2) | Antoine grieumard, Pate 1738 (C1738-16.4) | Nachname Griumard ~ Grieumard (89%); Vorname Antoine; Geburt möglich 1663–1722; einer unterschreibt, der andere kann es nicht |
 | 8.1 | antoine griumard, Vater 1738 (MS1737-24.2) | Antoine grieumard, Pate 1739 (C1739-97.4) | Nachname Griumard ~ Grieumard (89%); Vorname Antoine; Geburt möglich 1663–1722; einer unterschreibt, der andere kann es nicht |
-| 8.1 | catherine de Bee, Patin 1737 (C1737b-27.5) | catherine bec, Patin 1740 (C1740-119.5) | Nachname Bee ~ Bec (85%); Vorname Catherine; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1737b-27.5) |
+| 8.1 | toinete masuc, Patin 1738 (C1738-61.5) | toinette mauruc, Mutter 1742 (C1742-94.3) | Nachname Masuc ~ Mauruc (79%); Vorname Antoinette; Geburt möglich 1692–1727; anderer Ort |
 | 8.1 | jean Lacombe, Vertreter des Paten 1737 (C1737b-35.5) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1725; gleicher Ort; einer unterschreibt, der andere kann es nicht |
+| 8.0 | catherine de Bee, Patin 1737 (C1737b-27.5) | catherine bec, Patin 1740 (C1740-119.5) | Nachname Bee ~ Bec (85%); Vorname Catherine; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1737b-27.5) |
 | 8.0 | Jean massis / jean massip, Vater 1737 (C1737-1.2) | jean Massip, Pate 1737 (MS1737-10.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1721; anderer Ort |
 | 8.0 | jean Massip, Vater 1737 (C1737b-11.2) | jean Massip, Pate 1737 (MS1737-10.4) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1721; anderer Ort |
 | 8.0 | jean Massip, Pate 1737 (MS1737-10.4) | jean Massip, Bräutigam 1739 (C1739-129.1) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1669–1724; anderer Ort |
@@ -5503,6 +5527,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.0 | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1714–1741; anderer Beruf |
 | 8.0 | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1714–1746; anderer Beruf |
 | 8.0 | pierre Aldoua [?] tisseran, Zeuge/Zeugin 1737 (C1737-8.9) | pierre Aldouart, Zeuge/Zeugin 1738 (C1738-48.3) | Nachname Aldoua ~ Aldouart (83%); Vorname Pierre; Geburt möglich 1648–1723; beide Male Zeuge; Lesung unsicher (C1737-8.9) |
+| 8.0 | pierre massip, Zeuge/Zeugin 1737 (C1737b-51.10) | pierre Massip laboureur, Vater 1755 (MS1755-5.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1680–1723; anderer Beruf; anderer Ort |
+| 8.0 | pierre Massip, verstorben 1739 (C1739-35.1) | pierre Massip laboureur, Vater 1755 (MS1755-5.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1680–1683; anderer Beruf; anderer Ort |
 | 8.0 | Pierre castel, Pate 1730 (R1730-31.4) | pierre castela, Pate 1737 (C1737b-54.3) | Nachname Castel ~ Castela (86%); Vorname Pierre; Geburt möglich 1652–1723 |
 | 8.0 | pierre guibert Laboureur, Zeuge/Zeugin 1737 (C1737-17.4) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1652–1723; anderer Beruf; beide Male Zeuge |
 | 8.0 | pierre guibert, Zeuge/Zeugin 1737 (C1737a-19.3) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711 |
@@ -5511,8 +5537,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.0 | pierre gibert, Zeuge/Zeugin 1739 (C1739-34.4) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711 |
 | 8.0 | pierre gibert, Zeuge/Zeugin 1739 (C1739-87.8) | Pierre gibert, verstorben 1741 (C1741-180.1) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1701–1711 |
 | 8.0 | pierre boussi, Pate 1741 (C1741-5.4) | pierre bouyssi, Zeuge/Zeugin 1742 (C1742-88.4) | Nachname Boussi ~ Bouyssi (86%); Vorname Pierre; Geburt möglich 1656–1728 |
-| 8.0 | pierre massip, Zeuge/Zeugin 1737 (C1737b-51.10) | pierre Massip laboureur, Vater 1755 (MS1755-5.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1680–1723; anderer Beruf; anderer Ort |
-| 8.0 | pierre Massip, verstorben 1739 (C1739-35.1) | pierre Massip laboureur, Vater 1755 (MS1755-5.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1680–1683; anderer Beruf; anderer Ort |
 | 8.0 | jean cros cordonier, Pate 1737 (C1737a-71.4) | jean cros, Zeuge/Zeugin 1740 (C1740-23.4) | Nachname Cros = Cros; Vorname Jean; Geburt möglich 1652–1726; einer unterschreibt, der andere kann es nicht |
 | 8.0 | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | jean grieumard, Zeuge/Zeugin 1739 (C1739-102.11) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1649–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.0 | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1649–1724; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
@@ -5520,11 +5544,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 8.0 | jean grieumard, Zeuge/Zeugin 1739 (C1739-102.11) | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1725; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.0 | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1725; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 8.0 | jean grieumard, Zeuge/Zeugin 1741 (C1741-2.3) | jean grieumard, Zeuge/Zeugin 1741 (C1741-193.8) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1651–1727; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 7.9 | d'Antoine beçais, Vater 1741 (C1741-1.2) | Sr antoine Besse, Bräutigam 1753 (EV1750-3.1) | Nachname Beçais ~ Besse (96%); Vorname Antoine; Geburt möglich 1683–1725; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 7.9 | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort; anderer Ehepartner |
 | 7.9 | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1656–1714; gleicher Ort; anderer Ehepartner |
 | 7.9 | Pierre [soulié], Vater 1730 (R1730-36.2) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Soulié = Soulié; Vorname Pierre; Geburt möglich 1656–1714; gleicher Ort; anderer Ehepartner |
-| 7.9 | d'Antoine beçais, Vater 1741 (C1741-1.2) | Sr antoine Besse, Bräutigam 1753 (EV1750-3.1) | Nachname Beçais ~ Besse (96%); Vorname Antoine; Geburt möglich 1683–1725; anderer Beruf; gleicher Ort; anderer Ehepartner |
-| 7.9 | Jeanne dandrieu, Braut 1731 (R1731-11.6) | jeanne andrieu, Mutter der Braut 1737 (C1737a-38.6) | Nachname Andrieu = Andrieu; Vorname Jeanne; Geburt möglich 1671–1707; gleicher Ort; anderer Ehepartner |
 | 7.9 | jean fournié, Pate 1737 (C1737b-32.4) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1652–1703; anderer Beruf; gleicher Ort |
 | 7.9 | jean fournié, Zeuge/Zeugin 1738 (C1738b-15.4) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1648–1703 |
 | 7.9 | jean fournié, Zeuge/Zeugin 1738 (C1738b-22.3) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1648–1703 |
@@ -5537,11 +5560,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.9 | Jean fournié, Pate 1742 (C1742-15.4) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1657–1703 |
 | 7.9 | jean fournié, Zeuge/Zeugin 1742 (C1742-114.7) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1652–1703 |
 | 7.9 | antoine teullieres tuillier, Vater 1737 (MS1737-14.2) | Citoyen antoine Teulieres, zeigt den Tod an 1797 (C1797-4.2) | Nachname Teulières = Teulières; Vorname Antoine; Geburt möglich 1707–1721; wäre 1797 mindestens 76 Jahre alt; anderer Beruf; anderer Ort |
+| 7.9 | Jeanne dandrieu, Braut 1731 (R1731-11.6) | jeanne andrieu, Mutter der Braut 1737 (C1737a-38.6) | Nachname Andrieu = Andrieu; Vorname Jeanne; Geburt möglich 1671–1707; gleicher Ort; anderer Ehepartner |
 | 7.9 | sieur jean prevot marchand, Ehemann 1737 (C1737a-76.2) | jean prevot, Pate 1738 (C1738-61.4) | Nachname Prévôt = Prevot; Vorname Jean; Geburt möglich 1653–1719; anderer Beruf |
 | 7.9 | jean prevot, Pate 1738 (C1738-61.4) | jean prevôt, Vater der Braut 1742 (C1742-115.5) | Nachname Prevot = Prévôt; Vorname Jean; Geburt möglich 1653–1710; anderer Beruf |
 | 7.9 | jean prevot, Pate 1738 (C1738-61.4) | jean prevot, verstorben 1742 (C1742-144.1) | Nachname Prevot = Prévôt; Vorname Jean; Geburt möglich 1677–1691; anderer Beruf |
 | 7.9 | noble guillaume de Lausieres, Pate 1739 (C1739-147.4) | guillaume teulieres Metayer, Vater der Braut 1755 (MS1755-7.5) | Nachname de Lauzières ~ Teulières (79%); Vorname Guillaume; Geburt möglich 1654–1723; anderer Beruf |
-| 7.9 | pierre fournié, Bräutigam 1742 (C1742-114.1) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1672–1727; anderer Ort |
 | 7.9 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | Jean roques, Pate 1740 (C1740-169.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1655–1730; einer unterschreibt, der andere kann es nicht |
 | 7.9 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Pate 1741 (C1741-43.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1656–1730; einer unterschreibt, der andere kann es nicht |
 | 7.9 | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | jean berbié, Pate 1738 (C1738-22.4) | Nachname Berbié = Berbié; Vorname Jean; Geburt möglich 1653–1723; einer unterschreibt, der andere kann es nicht |
@@ -5563,6 +5586,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.9 | Jean roques, Pate 1740 (C1740-169.4) | Jean roques, Zeuge/Zeugin 1741 (C1741-158.5) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1655–1727; einer unterschreibt, der andere kann es nicht |
 | 7.9 | jean roques, Pate 1741 (C1741-43.4) | Jean roques, Zeuge/Zeugin 1741 (C1741-158.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
 | 7.9 | jean roques, Pate 1741 (C1741-43.4) | Jean roques, Zeuge/Zeugin 1741 (C1741-158.5) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
+| 7.9 | pierre fournié, Bräutigam 1742 (C1742-114.1) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1672–1727; anderer Ort |
 | 7.9 | jean pradines, Zeuge/Zeugin 1742 (C1742-115.7) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1728; einer unterschreibt, der andere kann es nicht |
 | 7.9 | jean Lacombe, Vater 1739 (C1739-9.2) | Jean Lacombe, Zeuge/Zeugin 1739 (C1739-14.5) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1664–1723; anderer Beruf |
 | 7.9 | jean Lacombe, Vater 1739 (C1739-9.2) | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Nachname Lacombe = Lacombe; Vorname Jean; Geburt möglich 1664–1723; anderer Beruf |
@@ -5579,8 +5603,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.8 | marie de david, Patin 1730 (R1730-26.5) | Marie daris, Mutter 1737 (C1737a-23.3) | Nachname David ~ Daris (85%); Vorname Marie; Geburt möglich 1687–1722; Lesung unsicher (C1737a-23.3) |
 | 7.8 | Marie de david, Patin 1732 (MS1732-2.5) | Marie daris, Mutter 1737 (C1737a-23.3) | Nachname David ~ Daris (85%); Vorname Marie; Geburt möglich 1687–1722; Lesung unsicher (C1737a-23.3) |
 | 7.8 | marguerite salvi, Mutter 1737 (C1737a-63.3) | marguerite savi, Patin 1787 (MS1787-1.4) | Nachname Salvi ~ Savi (80%); Vorname Marguerite; Geburt möglich 1702–1722; anderer Ort |
-| 7.8 | pierre rodés, Vater der Braut 1741 (C1741-15.5) | pierre ro, Zeuge/Zeugin 1741 (C1741-107.7) | Nachname Rodès ~ Ro (85%); Vorname Pierre; Geburt möglich 1651–1709 |
 | 7.8 | jean souillé, Zeuge/Zeugin 1738 (C1738-139.7) | jean Souille, Vater 1771 (R1771-2.2) | Nachname Souillé = Souillé; Vorname Jean; Geburt möglich 1696–1724; anderer Beruf; anderer Ort |
+| 7.8 | pierre rodés, Vater der Braut 1741 (C1741-15.5) | pierre ro, Zeuge/Zeugin 1741 (C1741-107.7) | Nachname Rodès ~ Ro (85%); Vorname Pierre; Geburt möglich 1651–1709 |
 | 7.8 | jean berbié, Zeuge/Zeugin 1738 (MS1737-23.8) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Berbié ~ Berbier (86%); Vorname Jean; Geburt möglich 1714–1724; gleicher Ort |
 | 7.8 | jean [Couffinial], Vater 1729 (R1729b-7.2) | jean [coffinial], Vater 1730 (R1730-53.2) | Nachname Couffinhal = Couffinhal; Vorname Jean; Geburt möglich 1655–1713; gleicher Ort; anderer Ehepartner |
 | 7.8 | jean [lengou], Vater 1730 (R1730-15.2) | autre [Jean Lengou], Vater 1731 (R1731-24.2) | Nachname Lengou = Lengou; Vorname Jean; Geburt möglich 1656–1714; gleicher Ort; anderer Ehepartner |
@@ -5669,21 +5693,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.8 | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1632–1703; anderer Beruf; gleicher Ort |
 | 7.8 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1703 |
 | 7.8 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1652–1703 |
-| 7.8 | pierre bonet, Pate 1740 (C1740-86.4) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonet ~ Bonnet (95%); Vorname Pierre; Geburt möglich 1698–1733; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 7.8 | jean sol, Vater 1737 (C1737b-32.2) | jean sol, Vater 1739 (C1739-106.2) | Nachname Sol = Sol; Vorname Jean; Geburt möglich 1664–1721; gleicher Ort; anderer Ehepartner |
+| 7.8 | pierre bonet, Pate 1740 (C1740-86.4) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Bonet ~ Bonnet (95%); Vorname Pierre; Geburt möglich 1698–1733; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 7.7 | d'Elizabeth bourgés, Mutter 1739 (C1739-149.3) | Elizabeth de bournet, Mutter der Braut 1740 (C1740-69.6) | Nachname Bourgès ~ de Bournet (79%); Vorname Elisabeth; Geburt möglich 1689–1710; gleicher Ort; anderer Ehepartner |
-| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
-| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
-| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
-| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1725; anderer Beruf |
-| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1725; anderer Beruf |
-| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725; anderer Beruf |
-| 7.7 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728; anderer Beruf |
-| 7.7 | jean cavalié, Pate 1742 (C1742-17.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; anderer Beruf |
 | 7.7 | jean Moles, Vater 1738 (C1738-36.2) | jean pierre moles, Zeuge/Zeugin 1742 (C1742-64.5) | Nachname Molès = Molès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722; anderer Beruf |
 | 7.7 | guilhaumete Teulieres, Braut 1730 (R1730-28.2) | gaillarde teulieres, Mutter 1742 (C1742-90.3) | Nachname Teulières = Teulières; Vorname Guillaumette ~ Gaillarde; Geburt möglich 1692–1717; anderer Ort; anderer Ehepartner |
-| 7.7 | Pierre Paul boudet, Kind 1739 (C1739-51.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre-Paul ~ Pierre; Geburt 1739; gleicher Ort |
 | 7.7 | Antoine Laporte, Pate 1741 (C1741-51.4) | antoine Lacoste, verstorben 1789 (MS1787-40.1) | Nachname Laporte ~ Lacoste (79%); Vorname Antoine; Geburt möglich 1721–1734 |
+| 7.7 | Pierre Paul boudet, Kind 1739 (C1739-51.1) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre-Paul ~ Pierre; Geburt 1739; gleicher Ort |
 | 7.7 | pierre verbié, Ehemann 1755 (MS1755-4.6) | pierre berbier, Zeuge/Zeugin 1789 (MS1787-35.4) | Nachname Berbié ~ Berbier (86%); Vorname Pierre; Geburt möglich 1699–1737 |
 | 7.7 | pierre laffite bourrut, Bräutigam 1732 (MS1731-15.1) | pierre [laffitte] dit bourrut, Vater 1733 (MS1732-5.2) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1662–1717; gleicher Ort; anderer Ehepartner |
 | 7.7 | pierre laffite bourrut, Bräutigam 1732 (MS1731-15.1) | feu pierre lafite, Vater des Bräutigams 1738 (MS1737-23.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1662–1706; gleicher Ort; anderer Ehepartner |
@@ -5693,11 +5709,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.7 | pierre [laffitte] dit bourrut, Vater 1733 (MS1732-5.2) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1658–1717; gleicher Ort; anderer Ehepartner |
 | 7.7 | feu pierre lafite, Vater des Bräutigams 1738 (MS1737-23.3) | feu autre [pierre lafitte], Vater des Bräutigams 1755 (MS1755-9.3) | Nachname Lafite = Lafite; Vorname Pierre; Geburt möglich 1625–1706; gleicher Ort; anderer Ehepartner |
 | 7.7 | jean brandouois, Zeuge/Zeugin 1737 (C1737a-67.3) | jean brandois, Zeuge/Zeugin 1738 (C1738-92.4) | Nachname Brandoui ~ Brandois (84%); Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
+| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
+| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
+| 7.7 | jean Cavallier serrurier, Vater 1737 (C1737-26.2) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
+| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1725; anderer Beruf |
+| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1725; anderer Beruf |
+| 7.7 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1652–1725; anderer Beruf |
+| 7.7 | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728; anderer Beruf |
+| 7.7 | jean cavalié, Pate 1742 (C1742-17.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1728; anderer Beruf |
 | 7.7 | Marie gridon, Mutter 1738 (C1738-37.3) | Marie gridou, Mutter 1741 (C1741-175.3) | Nachname Gridon ~ Gridou (92%); Vorname Marie; Geburt möglich 1691–1723; gleicher Ort; anderer Ehepartner |
-| 7.7 | pierre pagés, Bräutigam 1738 (C1738-139.1) | pierre pages, Zeuge/Zeugin 1755 (MS1755-7.9) | Nachname Pagés = Pagès; Vorname Pierre; Geburt möglich 1668–1723; anderer Beruf; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 7.7 | antoine [durou], Vater 1730 (LC1730-17.2) | antoine durand fils, Zeuge/Zeugin 1737 (MS1737-3.13) | Nachname Durou ~ Durand (79%); Vorname Antoine; Geburt möglich 1655–1714 |
 | 7.7 | marie de condi, Mutter 1737 (MS1737-14.3) | Marie conté, Patin 1740 (C1740-100.5) | Nachname Condi ~ Conté (82%); Vorname Marie; Geburt möglich 1687–1722 |
 | 7.7 | Marie conté, Patin 1740 (C1740-100.5) | marie condi, Patin 1742 (C1742-17.5) | Nachname Conté ~ Condi (82%); Vorname Marie; Geburt möglich 1657–1733 |
+| 7.7 | pierre pagés, Bräutigam 1738 (C1738-139.1) | pierre pages, Zeuge/Zeugin 1755 (MS1755-7.9) | Nachname Pagés = Pagès; Vorname Pierre; Geburt möglich 1668–1723; anderer Beruf; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 7.7 | Jean Andrieu, Kind 1729 (R1729b-11.1) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt 1729; anderer Ort |
 | 7.7 | jean Andrieu, Kind 1738 (C1738-56.1) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt 1738; anderer Ort |
 | 7.7 | jean Andrieu, Kind 1739 (C1739-158.1) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt 1739; anderer Ort |
@@ -5705,8 +5729,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.7 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | jean vidalet, Vater 1738 (C1738-150.2) | Nachname Vidal ~ Vidalet (96%); Vorname Jean Antoine ~ Jean; Geburt möglich 1663–1722; anderer Beruf |
 | 7.7 | jean segui, Vater 1739 (C1739-69.2) | jean joseph seguy, Pate 1742 (C1742-140.4) | Nachname Segui ~ Séguy (96%); Vorname Jean ~ Jean-Joseph; Geburt möglich 1664–1723; anderer Beruf |
 | 7.7 | pierre pradines, Zeuge/Zeugin 1739 (C1739-13.9) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1725; anderer Beruf; einer unterschreibt, der andere kann es nicht |
-| 7.7 | marie de cabos, Braut 1730 (R1730-29.2) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1717; anderer Ehepartner |
-| 7.7 | marie cabos, Mutter 1737 (C1737a-35.3) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1722; anderer Ehepartner |
 | 7.7 | Jeanne Payés, Mutter 1730 (R1730-21.3) | jeanne pagés, Mutter 1737 (C1737a-22.3) | Nachname Pagès = Pagès; Vorname Jeanne; Geburt möglich 1687–1715; anderer Ort; anderer Ehepartner |
 | 7.7 | Jeanne Boyé, Mutter 1730 (R1730-35.3) | jeanne boyé, Mutter der Braut 1742 (C1742-8.6) | Nachname Boyé = Boyé; Vorname Jeanne; Geburt möglich 1680–1712; anderer Ort; anderer Ehepartner |
 | 7.7 | Jeanne delrieu, Mutter 1731 (MS1731-7.3) | jeanne delrieu, Braut 1737 (C1737a-12.2) | Nachname Delrieu = Delrieu; Vorname Jeanne; Geburt möglich 1681–1716; anderer Ort; anderer Ehepartner |
@@ -5714,12 +5736,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.7 | Jeanné gouses, Braut 1735 (MS1735-3.2) | feue jeanne gouzes, Mutter der Braut 1737 (C1737a-72.6) | Nachname Gouzes = Gouzes; Vorname Jeanne; Geburt möglich 1675–1707; anderer Ort; anderer Ehepartner |
 | 7.7 | jeanne conte, Braut 1737 (C1737a-38.2) | jeanne conte, Mutter des Bräutigams 1741 (C1741-87.3) | Nachname Conté = Conte; Vorname Jeanne; Geburt 1711; anderer Ort; anderer Ehepartner |
 | 7.7 | jeanne gleye, Mutter 1737 (MS1737-1.3) | jeanne gleye, Braut 1739 (C1739-87.4) | Nachname Gleye = Gleye; Vorname Jeanne; Geburt möglich 1687–1722; anderer Ort; anderer Ehepartner |
-| 7.7 | jeanne sabatié, Mutter der Braut 1741 (C1741-28.6) | jeanne sabatié, Mutter der Braut 1741 (C1741-29.6) | Nachname Sabatié = Sabatié; Vorname Jeanne; Geburt möglich 1631–1711; anderer Ort; anderer Ehepartner |
-| 7.7 | jeanne crantele, Mutter des Bräutigams 1742 (C1742-14.3) | jeanne crantelle, Braut 1742 (C1742-86.4) | Nachname Crantelle = Crantelle; Vorname Jeanne; Geburt möglich 1682–1712; anderer Ort; anderer Ehepartner |
 | 7.7 | jeanne delpech, Patin 1738 (C1738-149.5) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1731; einer unterschreibt, der andere kann es nicht |
 | 7.7 | jeanne delpech, Patin 1740 (C1740-54.5) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1733; einer unterschreibt, der andere kann es nicht |
 | 7.7 | jeanne delpech, Vertreterin der Patin 1740 (C1740-95.6) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1728; einer unterschreibt, der andere kann es nicht |
+| 7.7 | jeanne sabatié, Mutter der Braut 1741 (C1741-28.6) | jeanne sabatié, Mutter der Braut 1741 (C1741-29.6) | Nachname Sabatié = Sabatié; Vorname Jeanne; Geburt möglich 1631–1711; anderer Ort; anderer Ehepartner |
 | 7.7 | jeanne delpech, Patin 1741 (C1741-93.5) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1734; einer unterschreibt, der andere kann es nicht |
+| 7.7 | jeanne crantele, Mutter des Bräutigams 1742 (C1742-14.3) | jeanne crantelle, Braut 1742 (C1742-86.4) | Nachname Crantelle = Crantelle; Vorname Jeanne; Geburt möglich 1682–1712; anderer Ort; anderer Ehepartner |
 | 7.7 | jeanne delpech, Vertreterin der Patin 1742 (C1742-65.6) | demoiselle jeanne Delpech, Patin 1747 (C1747-7.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1662–1730; einer unterschreibt, der andere kann es nicht |
 | 7.7 | jean bergine tisseran, Pate 1737 (C1737a-10.4) | jean berginies, Zeuge/Zeugin 1741 (C1741-204.5) | Nachname Bergines ~ Berginiès (89%); Vorname Jean; Geburt möglich 1652–1727 |
 | 7.7 | jean bergines, Pate 1737 (C1737b-50.4) | jean berginies, Zeuge/Zeugin 1741 (C1741-204.5) | Nachname Bergines ~ Berginiès (89%); Vorname Jean; Geburt möglich 1652–1727 |
@@ -5727,15 +5749,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.7 | jean gouttiere, Bräutigam 1741 (C1741-85.1) | jean gautier, Zeuge/Zeugin 1788 (MS1787-24.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726 |
 | 7.7 | jean gouttiere, Bräutigam 1741 (C1741-85.1) | jean gautier, Zeuge/Zeugin 1788 (MS1787-25.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726 |
 | 7.7 | jean gouttiere, Bräutigam 1741 (C1741-85.1) | jean gautier, Zeuge/Zeugin 1788 (MS1787-26.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726 |
-| 7.7 | ieanne basse, Kind 1731 (LC1730-25.1) | jeanne barthes, Patin 1738 (C1738-121.5) | Nachname Basse ~ Barthes (82%); Vorname Jeanne; Geburt 1731 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Ehemann 1738 (C1738-31.2) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1645–1720 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1738 (C1738-31.3) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre souliniac, Bräutigam 1738 (C1738-62.1) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1668–1723 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1738 (C1738-65.2) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre souliniac, Zeuge/Zeugin 1738 (C1738b-44.4) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre solinhac, Vertreter des Paten 1741 (C1741-111.5) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1656–1723 |
-| 7.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1741 (C1741-152.4) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1651–1723 |
-| 7.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1722; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Ehemann 1738 (C1738-31.2) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1645–1720 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1738 (C1738-31.3) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre souliniac, Bräutigam 1738 (C1738-62.1) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1668–1723 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1738 (C1738-65.2) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre souliniac, Zeuge/Zeugin 1738 (C1738b-44.4) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1648–1723 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre solinhac, Vertreter des Paten 1741 (C1741-111.5) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1656–1723 |
+| 7.6 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulinhac, Zeuge/Zeugin 1741 (C1741-152.4) | Nachname Souliac ~ Soulinhac (84%); Vorname Pierre; Geburt möglich 1651–1723 |
 | 7.6 | marie de boissy, Mutter 1729 (R1729b-11.3) | marie boissy, Braut 1742 (C1742-114.4) | Nachname Boissy = Boissy; Vorname Marie; Geburt möglich 1682–1714; anderer Ort; anderer Ehepartner |
 | 7.6 | marie de catusse, verstorben 1730 (LC1730-14.1) | marie catusse, Mutter des Bräutigams 1738 (C1738b-7.3) | Nachname Catusse = Catusse; Vorname Marie; Geburt möglich 1662–1678; anderer Ort; anderer Ehepartner |
 | 7.6 | marie periés, Mutter 1737 (C1737a-28.3) | Marie periès, verstorben 1755 (MS1755-1.1) | Nachname Périé = Périé; Vorname Marie; Geburt möglich 1721–1722; anderer Ort; anderer Ehepartner |
@@ -5745,6 +5765,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.6 | Marie delpech, Vertreterin der Patin 1740 (C1740-77.7) | marie delpech, Patin 1741 (C1741-60.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1656–1728; einer unterschreibt, der andere kann es nicht |
 | 7.6 | Marie delpech, Vertreterin der Patin 1740 (C1740-77.7) | marie delpech, Patin 1742 (C1742-120.5) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1657–1728; einer unterschreibt, der andere kann es nicht |
 | 7.6 | marie sicard, Mutter 1739 (C1739-88.3) | marie sicard, verstorben 1788 (MS1787-17.1) | Nachname Sicard = Sicard; Vorname Marie; Geburt möglich 1698–1724; anderer Ort; anderer Ehepartner |
+| 7.6 | ieanne basse, Kind 1731 (LC1730-25.1) | jeanne barthes, Patin 1738 (C1738-121.5) | Nachname Basse ~ Barthes (82%); Vorname Jeanne; Geburt 1731 |
 | 7.6 | Caors, Geistlicher 1730 (R1730-0.3) | Mr Caors vicaire, erwähnt 1755 (MS1755-2.11) | Nachname Caors = Caors; Vorname fehlt bei einem Eintrag; Geburt möglich 1665–1706; gleicher Beruf; anderer Ort |
 | 7.6 | Gerlié Curé, Geistlicher 1731 (MS1731-0.1) | m.re gerlié curé, erwähnt 1738 (C1738-30.7) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1707; gleicher Beruf; anderer Ort |
 | 7.6 | Mr olié curé dud St Martin, erwähnt 1732 (MS1731-15.7) | mr olié, erwähnt 1739 (C1739-180.11) | Nachname Olié = Olié; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1718; gleicher Beruf; anderer Ort |
@@ -5761,9 +5782,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.6 | pierre molinié hote, Vater 1737 (C1737a-33.2) | pierre molinié, Vater der Braut 1739 (C1739-13.5) | Nachname Molinié = Molinié; Vorname Pierre; Geburt möglich 1662–1707; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 7.6 | marie paumech, Mutter 1737 (MS1737-5.3) | marie ponset, Patin 1739 (C1739-104.5) | Nachname Paumech ~ Ponset (82%); Vorname Marie; Geburt möglich 1687–1722 |
 | 7.6 | marie cordes, Mutter 1738 (C1738-105.3) | Marie conté, Patin 1740 (C1740-100.5) | Nachname Cordes ~ Conté (82%); Vorname Marie; Geburt möglich 1688–1723 |
+| 7.6 | Antoine cavalié, Vater 1738 (C1738-97.2) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1722; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 7.6 | sieur antoine rival, Zeuge/Zeugin 1730 (R1730-37.7) | Antoine Reynal, Pate 1738 (C1738-87.4) | Nachname Rival ~ Reynal (79%); Vorname Antoine; Geburt möglich 1653–1716 |
-| 7.6 | Jeanne bedé, Patin 1733 (MS1732-14.5) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bedé ~ Bée (85%); Vorname Jeanne; Geburt möglich 1655–1726 |
-| 7.6 | jeanne bedé, Mutter 1739 (C1739-92.3) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bedé ~ Bée (85%); Vorname Jeanne; Geburt möglich 1689–1724 |
 | 7.6 | mr de Sol curé, erwähnt 1737 (C1737b-51.11) | mr Sol curé, erwähnt 1738 (C1738-9.11) | Nachname de Sol = de Sol; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1723; gleicher Beruf; anderer Ort |
 | 7.6 | pierre miquel, Zeuge/Zeugin 1730 (LC1730-1.2) | pierre Miquel, Pate 1741 (C1741-20.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1716; einer unterschreibt, der andere kann es nicht |
 | 7.6 | pierre miquel laboureur, Zeuge/Zeugin 1737 (C1737a-59.9) | pierre Miquel, Pate 1739 (C1739-25.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1654–1723; einer unterschreibt, der andere kann es nicht |
@@ -5773,11 +5793,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.6 | pierre miquel, Zeuge/Zeugin 1739 (C1739-141.8) | pierre Miquel, Pate 1741 (C1741-20.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1725; einer unterschreibt, der andere kann es nicht |
 | 7.6 | pierre Miquel, Pate 1741 (C1741-20.4) | pierre Miquel, Vertreter des Paten 1741 (C1741-104.5) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1729; einer unterschreibt, der andere kann es nicht |
 | 7.6 | pierre Miquel, Pate 1741 (C1741-20.4) | pierre miquel, Zeuge/Zeugin 1742 (C1742-130.4) | Nachname Miquel = Miquel; Vorname Pierre; Geburt möglich 1656–1728; einer unterschreibt, der andere kann es nicht |
+| 7.6 | Antoine grieumard, Zeuge/Zeugin 1737 (C1737b-38.5) | antoine Magrescaux brassier, Vater der Braut 1755 (MS1755-9.5) | Nachname Grieumard ~ Griumard (89%); Vorname Antoine; Geburt möglich 1647–1723; anderer Beruf |
+| 7.6 | Jeanne bedé, Patin 1733 (MS1732-14.5) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bedé ~ Bée (85%); Vorname Jeanne; Geburt möglich 1655–1726 |
+| 7.6 | jeanne bedé, Mutter 1739 (C1739-92.3) | jeanne de Bée, Patin 1740 (C1740-136.8) | Nachname Bedé ~ Bée (85%); Vorname Jeanne; Geburt möglich 1689–1724 |
 | 7.6 | Jeanne de gardes, Patin 1730 (R1730-51.5) | Jeanne gavette, verstorben 1740 (C1740-92.1) | Nachname Gardes ~ Gavette (82%); Vorname Jeanne; Geburt möglich 1672–1688 |
 | 7.6 | Jeanne gardes, Patin 1733 (MS1732-12.5) | Jeanne gavette, verstorben 1740 (C1740-92.1) | Nachname Gardes ~ Gavette (82%); Vorname Jeanne; Geburt möglich 1672–1688 |
-| 7.6 | Antoine grieumard, Zeuge/Zeugin 1737 (C1737b-38.5) | antoine Magrescaux brassier, Vater der Braut 1755 (MS1755-9.5) | Nachname Grieumard ~ Griumard (89%); Vorname Antoine; Geburt möglich 1647–1723; anderer Beruf |
-| 7.6 | jean hermin, Pate 1738 (C1738-36.4) | jean hermene, Vater der Braut 1742 (C1742-118.5) | Nachname Hermin ~ Hermène (89%); Vorname Jean; Geburt möglich 1653–1710 |
 | 7.6 | Jean fournié, Pate 1742 (C1742-15.4) | Jean Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.8) | Nachname Fournié ~ Fournier (95%); Vorname Jean ~ Jean Pierre; Geburt möglich 1670–1735 |
+| 7.6 | jean hermin, Pate 1738 (C1738-36.4) | jean hermene, Vater der Braut 1742 (C1742-118.5) | Nachname Hermin ~ Hermène (89%); Vorname Jean; Geburt möglich 1653–1710 |
 | 7.6 | jean virrac charron, Zeuge/Zeugin 1737 (C1737-10.5) | jean vitrac, Zeuge/Zeugin 1739 (C1739-17.2) | Nachname Virac ~ Vitrac (83%); Vorname Jean; Geburt möglich 1649–1723; beide Male Zeuge |
 | 7.6 | jean pujol, Zeuge/Zeugin 1737 (C1737b-34.4) | jean pujol, Zeuge/Zeugin 1738 (C1738-148.5) | Nachname Pujol ~ Poujol (83%); Vorname Jean; Geburt möglich 1648–1723; beide Male Zeuge |
 | 7.6 | jean pujol, Zeuge/Zeugin 1738 (C1738-148.5) | Jean pujol, Zeuge/Zeugin 1740 (C1740-91.4) | Nachname Poujol ~ Pujol (83%); Vorname Jean; Geburt möglich 1650–1724; beide Male Zeuge |
@@ -5786,6 +5808,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.6 | jeanne miquel, Mutter 1738 (C1738-90.3) | jeanne Miquel, Braut 1738 (C1738b-19.4) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1688–1723; gleicher Ort; anderer Ehepartner |
 | 7.6 | jeanne Miquel, Braut 1737 (C1737a-59.2) | jeanne miquel, Mutter des Bräutigams 1742 (C1742-114.3) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1677–1712; gleicher Ort; anderer Ehepartner |
 | 7.6 | Marguerite reynal veuve de jean soulié, Patin 1737 (MS1737-10.5) | margueritte de rival, Mutter der Braut 1738 (C1738-88.6) | Nachname Raynal ~ Rival (79%); Vorname Marguerite; Geburt möglich 1652–1708; anderer Ort |
+| 7.6 | marie de cabos, Braut 1730 (R1730-29.2) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1717; anderer Ehepartner |
+| 7.6 | marie cabos, Mutter 1737 (C1737a-35.3) | marie Cabos, Braut 1771 (EV1750-2.2) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1711–1722; anderer Ehepartner |
 | 7.6 | Marie miquel, Mutter 1739 (C1739-84.3) | Marie Miquel, Mutter 1740 (C1740-181.3) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1690–1724; gleicher Ort; anderer Ehepartner |
 | 7.6 | Marie miquel, Mutter 1739 (C1739-84.3) | marie miquel, Mutter des Bräutigams 1741 (C1741-23.3) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1689–1711; gleicher Ort; anderer Ehepartner |
 | 7.6 | Marie Miquel, Mutter 1740 (C1740-181.3) | marie miquel, Mutter des Bräutigams 1741 (C1741-23.3) | Nachname Miquel = Miquel; Vorname Marie; Geburt möglich 1690–1711; gleicher Ort; anderer Ehepartner |
@@ -5802,7 +5826,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.5 | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | jean Massip, Bräutigam 1739 (C1739-129.1) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1669–1724; anderer Beruf |
 | 7.5 | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | jean Massip, Vater des Bräutigams 1739 (C1739-129.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1649–1707; anderer Beruf |
 | 7.5 | jean massip, Zeuge/Zeugin 1739 (C1739-61.6) | jean Massip, Ehemann 1740 (C1740-126.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1649–1722; anderer Beruf |
-| 7.5 | pierre boussi, Pate 1741 (C1741-5.4) | pierre boyssi, Zeuge/Zeugin 1741 (C1741-70.4) | Nachname Boussi ~ Boyssi (83%); Vorname Pierre; Geburt möglich 1656–1727 |
 | 7.5 | jean grimal tailleur, Zeuge/Zeugin 1737 (C1737a-7.5) | jean grimal brassier, Vater der Braut 1737 (MS1737-3.5) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1647–1705; anderer Beruf |
 | 7.5 | jean grimal tailleur, Zeuge/Zeugin 1737 (C1737a-7.5) | jean grimal, Bräutigam 1738 (C1738-120.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1668–1723; anderer Beruf |
 | 7.5 | jean grimal tailleur, Zeuge/Zeugin 1737 (C1737a-7.5) | Jean grimal, verstorben 1741 (C1741-147.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1662–1680; anderer Beruf |
@@ -5825,21 +5848,20 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.5 | jean grimal, Zeuge/Zeugin 1740 (C1740-34.2) | Jean grimal, Vater 1742 (C1742-64.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1650–1726; anderer Beruf |
 | 7.5 | jean grimal, Zeuge/Zeugin 1740 (C1740-34.2) | jean grimal, Bräutigam 1742 (C1742-72.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1672–1726; anderer Beruf |
 | 7.5 | Jean grimal, Vater 1742 (C1742-64.2) | jean grimal, Zeuge/Zeugin 1742 (C1742-72.7) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1652–1726; anderer Beruf |
+| 7.5 | pierre boussi, Pate 1741 (C1741-5.4) | pierre boyssi, Zeuge/Zeugin 1741 (C1741-70.4) | Nachname Boussi ~ Boyssi (83%); Vorname Pierre; Geburt möglich 1656–1727 |
 | 7.5 | Antoine Lacoste, Pate 1739 (C1739-23.4) | Antoine Laporte, Pate 1741 (C1741-51.4) | Nachname Lacoste ~ Laporte (79%); Vorname Antoine; Geburt möglich 1656–1732 |
 
-## Vage (1673)
+## Vage (1772)
 
 | Punkte | A | B | Gründe |
 |---|---|---|---|
 | 7.5 | jean teuillieres tuillier, Zeuge/Zeugin 1737 (MS1737-14.7) | jean Teulieres, Vater 1738 (C1738-113.2) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1663–1722; anderer Beruf; anderer Ort |
 | 7.5 | jean Teulieres, Vater 1738 (C1738-113.2) | jean teulieres tuillier, Zeuge/Zeugin 1755 (MS1755-2.10) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1665–1722; anderer Beruf; anderer Ort |
 | 7.5 | jean teulieres, Vater der Braut 1739 (C1739-103.5) | Jean Teulières, Zeuge/Zeugin 1760 (S1760-1.11) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1670–1707; anderer Beruf; anderer Ort |
+| 7.5 | pierre bourrel, verstorben 1742 (C1742-69.1) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bourrel ~ Borrel (86%); Vorname Pierre; Geburt möglich 1738–1741; anderer Ort |
 | 7.5 | jeanne roudés, Patin 1740 (C1740-17.5) | jeanne rodés, Braut 1741 (C1741-15.4) | Nachname Roudès ~ Rodès (83%); Vorname Jeanne; Geburt möglich 1681–1728; Lesung unsicher (C1740-17.5) |
 | 7.5 | jeanne roudés, Patin 1740 (C1740-17.5) | jeanne rodés de laserre, Vertreterin der Patin 1741 (C1741-177.6) | Nachname Roudès ~ Rodès (83%); Vorname Jeanne; Geburt möglich 1656–1729; Lesung unsicher (C1740-17.5) |
 | 7.5 | jeanne roudés, Patin 1740 (C1740-17.5) | jeanne rodés, Patin 1742 (C1742-127.5) | Nachname Roudès ~ Rodès (83%); Vorname Jeanne; Geburt möglich 1657–1733; Lesung unsicher (C1740-17.5) |
-| 7.5 | pierre bourrel, verstorben 1742 (C1742-69.1) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bourrel ~ Borrel (86%); Vorname Pierre; Geburt möglich 1738–1741; anderer Ort |
-| 7.5 | autre Jean [Combettes], Vater 1733 (MS1732-6.2) | jean vital combettes, Vater 1789 (MS1787-41.2) | Nachname Combettes = Combettes; Vorname Jean ~ Jean Vital; Geburt möglich 1714–1717; gleicher Ort; anderer Ehepartner |
-| 7.5 | jean Lonjon, Vertreter des Paten 1741 (C1741-39.5) | jean hugues Lonjou, zeigt den Tod an 1797 (C1797-6.2) | Nachname Lonjou = Lonjou; Vorname Jean ~ Jean Hugues; Geburt möglich 1707–1729; wäre 1797 mindestens 68 Jahre alt; anderer Ort |
 | 7.5 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, Zeuge/Zeugin 1740 (C1740-131.9) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 7.5 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard boulanger, Pate 1737 (C1737a-66.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
 | 7.5 | Jean grieumard menuisier, Vater 1737 (C1737a-1.2) | jean grieumard, Pate 1737 (C1737b-33.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf |
@@ -5879,6 +5901,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.5 | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | jean grieumard, Pate 1740 (C1740-15.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1655–1725; anderer Beruf |
 | 7.5 | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | jean grieumard, Pate 1741 (C1741-9.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1656–1725; anderer Beruf |
 | 7.5 | jean grieumard, Zeuge/Zeugin 1739 (C1739-168.8) | jean grieumard, Ehemann 1741 (C1741-10.2) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1649–1723; anderer Beruf |
+| 7.5 | autre Jean [Combettes], Vater 1733 (MS1732-6.2) | jean vital combettes, Vater 1789 (MS1787-41.2) | Nachname Combettes = Combettes; Vorname Jean ~ Jean Vital; Geburt möglich 1714–1717; gleicher Ort; anderer Ehepartner |
+| 7.5 | jean Lonjon, Vertreter des Paten 1741 (C1741-39.5) | jean hugues Lonjou, zeigt den Tod an 1797 (C1797-6.2) | Nachname Lonjou = Lonjou; Vorname Jean ~ Jean Hugues; Geburt möglich 1707–1729; wäre 1797 mindestens 68 Jahre alt; anderer Ort |
 | 7.5 | Pierre [grimal], Vater 1730 (R1730-21.2) | Pierre [grimal], Vater 1730 (R1730-26.2) | Nachname Grimal = Grimal; Vorname Pierre; Geburt möglich 1655–1714; gleicher Ort; anderer Ehepartner |
 | 7.4 | pierre bouys, Vater 1738 (C1738-109.2) | pierre bouyssi, Zeuge/Zeugin 1742 (C1742-88.4) | Nachname Bouys ~ Bouyssi (83%); Vorname Pierre; Geburt möglich 1663–1722 |
 | 7.4 | pierre bouys, Zeuge/Zeugin 1738 (C1738-109.4) | pierre bouyssi, Bräutigam 1740 (C1740-69.1) | Nachname Bouys ~ Bouyssi (83%); Vorname Pierre; Geburt möglich 1670–1724 |
@@ -5889,16 +5913,17 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.4 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean gautier, Zeuge/Zeugin 1788 (MS1787-24.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1725; beide Male Zeuge |
 | 7.4 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean gautier, Zeuge/Zeugin 1788 (MS1787-25.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1725; beide Male Zeuge |
 | 7.4 | jean goutiere, Zeuge/Zeugin 1739 (C1739-47.3) | jean gautier, Zeuge/Zeugin 1788 (MS1787-26.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1725; beide Male Zeuge |
-| 7.4 | jean vigourdou[x?], Vertreter des Paten 1737 (C1737a-2.5) | jean vigourdan, Bräutigam 1739 (C1739-62.1) | Nachname Vigourdoux ~ Vigourdan (88%); Vorname Jean; Geburt möglich 1669–1724 |
-| 7.4 | jean Estaries, Pate 1737 (C1737b-9.4) | jean Estarios, Pate 1742 (C1742-6.4) | Nachname Estaries ~ Estarios (88%); Vorname Jean; Geburt möglich 1657–1730 |
-| 7.4 | jean Estaries, Pate 1740 (C1740-6.4) | jean Estarios, Pate 1742 (C1742-6.4) | Nachname Estariès ~ Estarios (88%); Vorname Jean; Geburt möglich 1657–1733 |
 | 7.4 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-25.4) | [And]rieu, Vater 1737 (C1737b-46.2) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1721; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737b-46.2) |
 | 7.4 | [And]rieu, Vater 1737 (C1737b-46.2) | jean Andrieu, Vater 1739 (C1739-158.2) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1664–1721; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737b-46.2) |
 | 7.4 | [And]rieu, Vater 1737 (C1737b-46.2) | Jean Andrieu, Vater 1741 (C1741-7.2) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1666–1721; gleicher Beruf; gleicher Ort; Lesung unsicher (C1737b-46.2) |
+| 7.4 | jean vigourdou[x?], Vertreter des Paten 1737 (C1737a-2.5) | jean vigourdan, Bräutigam 1739 (C1739-62.1) | Nachname Vigourdoux ~ Vigourdan (88%); Vorname Jean; Geburt möglich 1669–1724 |
+| 7.4 | jean Estaries, Pate 1737 (C1737b-9.4) | jean Estarios, Pate 1742 (C1742-6.4) | Nachname Estaries ~ Estarios (88%); Vorname Jean; Geburt möglich 1657–1730 |
+| 7.4 | jean Estaries, Pate 1740 (C1740-6.4) | jean Estarios, Pate 1742 (C1742-6.4) | Nachname Estariès ~ Estarios (88%); Vorname Jean; Geburt möglich 1657–1733 |
 | 7.4 | jean roques garçon cordonier, Pate 1737 (C1737a-6.4) | jean roques, Zeuge/Zeugin 1738 (C1738-119.7) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1738-119.7) |
 | 7.4 | jean roques, Zeuge/Zeugin 1738 (C1738-119.7) | jean roques, Pate 1739 (C1739-28.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1724; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1738-119.7) |
 | 7.4 | jean roques, Zeuge/Zeugin 1738 (C1738-119.7) | Jean roques, Pate 1739 (C1739-49.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1724; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1738-119.7) |
 | 7.4 | jean roques, Zeuge/Zeugin 1738 (C1738-119.7) | jean roques, Pate 1739 (C1739-86.4) | Nachname Roques = Roques; Vorname Jean; Geburt möglich 1654–1724; einer unterschreibt, der andere kann es nicht; Lesung unsicher (C1738-119.7) |
+| 7.4 | marie teulieres, Mutter 1738 (C1738-17.3) | marie teulieres, Braut 1755 (EV1750-8.2) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1695–1723; anderer Ehepartner |
 | 7.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-3.5) | Jean lagane, Pate 1731 (MS1731-12.4) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1646–1716 |
 | 7.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-4.6) | Jean lagane, Pate 1731 (MS1731-12.4) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1646–1716 |
 | 7.4 | iean lagarde, Zeuge/Zeugin 1730 (LC1730-11.6) | Jean lagane, Pate 1731 (MS1731-12.4) | Nachname Lagarde ~ Lagane (87%); Vorname Jean; Geburt möglich 1646–1716 |
@@ -5909,7 +5934,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.4 | Jean lagane, Pate 1731 (MS1731-12.4) | jean Lagarde, Bräutigam 1742 (C1742-100.1) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1672–1724 |
 | 7.4 | Jean lagane, Pate 1731 (MS1731-12.4) | jean Lagarde, Vater des Bräutigams 1742 (C1742-100.2) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1646–1710 |
 | 7.4 | Jean lagane, Pate 1731 (MS1731-12.4) | jean Lagarde, Zeuge/Zeugin 1742 (C1742-100.8) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1652–1724 |
-| 7.4 | marie teulieres, Mutter 1738 (C1738-17.3) | marie teulieres, Braut 1755 (EV1750-8.2) | Nachname Teulières = Teulières; Vorname Marie; Geburt möglich 1695–1723; anderer Ehepartner |
 | 7.4 | jeanne cros, Mutter der Braut 1741 (C1741-26.6) | jeanne cros, Mutter der Braut 1741 (C1741-85.6) | Nachname Cros = Cros; Vorname Jeanne; Geburt möglich 1631–1711; anderer Ort; anderer Ehepartner |
 | 7.4 | jeanne cros, Mutter der Braut 1741 (C1741-26.6) | jeanne cros, Braut 1742 (C1742-82.4) | Nachname Cros = Cros; Vorname Jeanne; Geburt möglich 1682–1711; anderer Ort; anderer Ehepartner |
 | 7.3 | Jeanne Boyé, Mutter 1730 (R1730-35.3) | jeanne boyé, Patin 1737 (C1737a-51.5) | Nachname Boyé ~ Boyer (80%); Vorname Jeanne; Geburt möglich 1680–1715 |
@@ -5928,52 +5952,53 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.3 | jean Lassaignes, Zeuge/Zeugin 1740 (C1740-120.5) | jean Lacassaigne, Zeuge/Zeugin 1741 (C1741-138.4) | Nachname Lassaigne ~ Lacassaigne (82%); Vorname Jean; Geburt möglich 1651–1726; beide Male Zeuge |
 | 7.3 | Jean [Delpéch], Vater 1732 (MS1732-1.5) | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1657–1716; anderer Ort |
 | 7.3 | Jean [Delpéch], Vater 1732 (MS1732-1.5) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1657–1703; anderer Ort |
-| 7.3 | jeanne roques, Mutter 1736 (MS1735-26.3) | Jeanne Roques, verstorben 1742 (C1742-42.1) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1698; anderer Ort; anderer Ehepartner |
-| 7.3 | jeanne roques, Mutter 1736 (MS1735-27.3) | Jeanne Roques, verstorben 1742 (C1742-42.1) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1698; anderer Ort; anderer Ehepartner |
-| 7.3 | pierre conté, Vater der Braut 1737 (C1737a-38.5) | pierre condi, Zeuge/Zeugin 1738 (C1738-70.4) | Nachname Conté ~ Condi (82%); Vorname Pierre; Geburt möglich 1648–1705 |
 | 7.3 | marie de preuot, Braut 1730 (LC1730-5.2) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1697–1717; anderer Ehepartner |
 | 7.3 | marie prevot, Mutter der Braut 1737 (C1737a-59.6) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1697–1707; anderer Ehepartner |
 | 7.3 | marie prevot, Mutter 1737 (C1737b-36.3) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prevot = Prévôt; Vorname Marie; Geburt möglich 1697–1722; anderer Ehepartner |
 | 7.3 | marie prevôt, Braut 1742 (C1742-115.4) | marie prevot, Braut 1757 (EV1750-4.2) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1697–1729; anderer Ehepartner |
+| 7.3 | jeanne roques, Mutter 1736 (MS1735-26.3) | Jeanne Roques, verstorben 1742 (C1742-42.1) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1698; anderer Ort; anderer Ehepartner |
+| 7.3 | jeanne roques, Mutter 1736 (MS1735-27.3) | Jeanne Roques, verstorben 1742 (C1742-42.1) | Nachname Roques = Roques; Vorname Jeanne; Geburt möglich 1686–1698; anderer Ort; anderer Ehepartner |
+| 7.3 | pierre conté, Vater der Braut 1737 (C1737a-38.5) | pierre condi, Zeuge/Zeugin 1738 (C1738-70.4) | Nachname Conté ~ Condi (82%); Vorname Pierre; Geburt möglich 1648–1705 |
 | 7.3 | jean lalegre, Zeuge/Zeugin 1738 (MS1737-20.7) | jean Lassaignes, Zeuge/Zeugin 1740 (C1740-120.5) | Nachname Lalegre ~ Lassaigne (82%); Vorname Jean; Geburt möglich 1650–1724; beide Male Zeuge |
-| 7.3 | pierre verbié, Ehemann 1755 (MS1755-4.6) | pierre verbiere, Pate 1787 (MS1787-1.3) | Nachname Verbié ~ Verbière (83%); Vorname Pierre; Geburt möglich 1702–1737 |
 | 7.3 | marie berbié, Braut 1738 (MS1737-23.2) | marie berbié, Mutter 1741 (C1741-148.3) | Nachname Berbié = Berbié; Vorname Marie; Geburt möglich 1691–1725; anderer Ort; anderer Ehepartner |
+| 7.3 | pierre verbié, Ehemann 1755 (MS1755-4.6) | pierre verbiere, Pate 1787 (MS1787-1.3) | Nachname Verbié ~ Verbière (83%); Vorname Pierre; Geburt möglich 1702–1737 |
 | 7.2 | jean Cavalié, Vertreter des Paten 1737 (C1737b-18.5) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1653–1725; einer unterschreibt, der andere kann es nicht |
 | 7.2 | jean cavalié, Pate 1737 (C1737b-31.4) | Jean Cavalié, Pate 1738 (C1738b-27.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1653–1730; einer unterschreibt, der andere kann es nicht |
 | 7.2 | Jean Cavalié, Pate 1738 (C1738b-27.4) | Jean cavalié, Vertreter des Paten 1740 (C1740-176.5) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
 | 7.2 | Jean Cavalié, Pate 1738 (C1738b-27.4) | jean cavalié, Pate 1742 (C1742-17.4) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1657–1731; einer unterschreibt, der andere kann es nicht |
 | 7.2 | Jean Cavalié, Pate 1738 (C1738b-27.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-43.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1653–1728; einer unterschreibt, der andere kann es nicht |
 | 7.2 | Jean Cavalié, Pate 1738 (C1738b-27.4) | jean cavalié, Zeuge/Zeugin 1742 (C1742-115.8) | Nachname Cavalié = Cavalié; Vorname Jean; Geburt möglich 1653–1728; einer unterschreibt, der andere kann es nicht |
-| 7.2 | jeanne courtés, Mutter 1740 (C1740-117.3) | jeanne Courpét, Patin 1741 (C1741-48.5) | Nachname Courtés ~ Courpet (79%); Vorname Jeanne; Geburt möglich 1690–1725 |
-| 7.2 | jeanne Courpét, Patin 1741 (C1741-48.5) | jeanne bayol de courtés, Patin 1747 (C1747-3.5) | Nachname Courpet ~ Courtés (79%); Vorname Jeanne; Geburt möglich 1662–1734 |
 | 7.2 | piere deian, Ehemann 1730 (LC1730-14.2) | pierre dejean, Bräutigam 1741 (C1741-194.1) | Nachname Dejean = Dejean; Vorname Pierre; Geburt möglich 1671–1712; anderer Ort; anderer Ehepartner |
 | 7.2 | piere deian, Ehemann 1730 (LC1730-14.2) | pierre dejean, Vater des Bräutigams 1741 (C1741-194.2) | Nachname Dejean = Dejean; Vorname Pierre; Geburt möglich 1620–1709; anderer Ort; anderer Ehepartner |
 | 7.2 | pierre quercy brassier, Bräutigam 1730 (R1730-7.1) | Pierre [Quercy], Vater 1731 (R1731-32.2) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1660–1715; anderer Ort; anderer Ehepartner |
 | 7.2 | Pierre [Quercy], Vater 1731 (R1731-32.2) | pierre quercy, Ehemann 1738 (C1738b-39.2) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1656–1715; anderer Ort; anderer Ehepartner |
 | 7.2 | Pierre [Quercy], Vater 1731 (R1731-32.2) | pierre quercy, Bräutigam 1739 (C1739-61.1) | Nachname Quercy = Quercy; Vorname Pierre; Geburt möglich 1669–1715; anderer Ort; anderer Ehepartner |
 | 7.2 | pierre pagés presseur d'huile, Bräutigam 1737 (C1737a-72.1) | pierre pagés, Vater des Bräutigams 1738 (C1738-139.2) | Nachname Pagès = Pagés; Vorname Pierre; Geburt möglich 1667–1706; anderer Ort; anderer Ehepartner |
+| 7.2 | jean Andrieu, Vater 1741 (C1741-98.2) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1725; gleicher Beruf; anderer Ort; anderer Ehepartner |
+| 7.2 | jean Andrieu, Pate 1738 (C1738-56.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1731; anderer Beruf |
 | 7.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1678–1724 |
 | 7.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1714–1724 |
 | 7.2 | pierre bonet, Kind 1740 (C1740-86.1) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt 1740 |
 | 7.2 | pierre bonet, Pate 1740 (C1740-86.4) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1699–1733 |
-| 7.2 | jean Andrieu, Vater 1741 (C1741-98.2) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1725; gleicher Beruf; anderer Ort; anderer Ehepartner |
-| 7.2 | jean Andrieu, Pate 1738 (C1738-56.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1731; anderer Beruf |
+| 7.2 | jeanne courtés, Mutter 1740 (C1740-117.3) | jeanne Courpét, Patin 1741 (C1741-48.5) | Nachname Courtés ~ Courpet (79%); Vorname Jeanne; Geburt möglich 1690–1725 |
+| 7.2 | jeanne Courpét, Patin 1741 (C1741-48.5) | jeanne bayol de courtés, Patin 1747 (C1747-3.5) | Nachname Courpet ~ Courtés (79%); Vorname Jeanne; Geburt möglich 1662–1734 |
+| 7.2 | jean baysse, Pate 1739 (C1739-60.4) | jean pierre besse, Pate 1741 (C1741-37.4) | Nachname Baysse ~ Besse (96%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1656–1732; einer unterschreibt, der andere kann es nicht |
+| 7.2 | jean pierre besse, Pate 1741 (C1741-37.4) | pierre baysse, Zeuge/Zeugin 1741 (C1741-143.3) | Nachname Besse ~ Baysse (96%); Vorname Jean-Pierre ~ Pierre; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
+| 7.2 | Antoine conte, Vater 1741 (C1741-135.2) | Antoine conté, Vater der Braut 1742 (C1742-40.5) | Nachname Conte = Conté; Vorname Antoine; Geburt möglich 1666–1710; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 7.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | pierre boudet, Vater 1739 (C1739-51.2) | Nachname Bonet ~ Boudet (82%); Vorname Pierre; Geburt möglich 1664–1723 |
 | 7.2 | pierre bonet, Zeuge/Zeugin 1738 (C1738-20.8) | Pierre Boudet, erwähnt 1764 (S1908-24.3) | Nachname Bonet ~ Boudet (82%); Vorname Pierre; Geburt möglich 1704–1705 |
 | 7.2 | pierre boudet, Vater 1739 (C1739-51.2) | pierre Bonnet, Pate 1739 (C1739-135.4) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt möglich 1664–1723 |
 | 7.2 | pierre boudet, Vater 1739 (C1739-51.2) | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt möglich 1664–1723 |
 | 7.2 | pierre Bonnet, Pate 1739 (C1739-135.4) | Pierre Boudet, erwähnt 1764 (S1908-24.3) | Nachname Bonnet ~ Boudet (82%); Vorname Pierre; Geburt möglich 1704–1705 |
 | 7.2 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | Pierre Boudet, erwähnt 1764 (S1908-24.3) | Nachname Bonnet ~ Boudet (82%); Vorname Pierre; Geburt möglich 1704–1705 |
-| 7.2 | jean baysse, Pate 1739 (C1739-60.4) | jean pierre besse, Pate 1741 (C1741-37.4) | Nachname Baysse ~ Besse (96%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1656–1732; einer unterschreibt, der andere kann es nicht |
-| 7.2 | jean pierre besse, Pate 1741 (C1741-37.4) | pierre baysse, Zeuge/Zeugin 1741 (C1741-143.3) | Nachname Besse ~ Baysse (96%); Vorname Jean-Pierre ~ Pierre; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
-| 7.2 | Antoine conte, Vater 1741 (C1741-135.2) | Antoine conté, Vater der Braut 1742 (C1742-40.5) | Nachname Conte = Conté; Vorname Antoine; Geburt möglich 1666–1710; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 7.2 | Marie de foures, Braut 1730 (U1730-8.2) | Marie fourlas, verstorben 1742 (C1742-33.1) | Nachname Fourès ~ Fourlas (79%); Vorname Marie; Geburt möglich 1670–1676 |
 | 7.2 | Marie labelle, Patin 1734 (MS1732-24.5) | demoiselle marie saleles, Patin 1737 (C1737a-30.5) | Nachname Labelle ~ Salèles (79%); Vorname Marie; Geburt möglich 1652–1727 |
 | 7.2 | jean miquel, Vertreter des Paten 1738 (C1738-156.5) | jean Miquel, Ehemann 1740 (C1740-4.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1653–1722; anderer Beruf |
 | 7.2 | jean miquel, Vertreter des Paten 1738 (C1738-156.5) | jean miquel, Ehemann 1741 (C1741-46.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1653–1723; anderer Beruf |
 | 7.2 | jean miquel, Pate 1739 (C1739-84.4) | jean Miquel, Ehemann 1740 (C1740-4.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1654–1722; anderer Beruf |
 | 7.2 | jean miquel, Pate 1739 (C1739-84.4) | jean miquel, Ehemann 1741 (C1741-46.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1654–1723; anderer Beruf |
-| 7.2 | marie de cabos, Braut 1730 (R1730-29.2) | marie cabos, Mutter 1737 (C1737a-35.3) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1687–1717; anderer Ort; anderer Ehepartner |
+| 7.2 | marie cordes, Mutter 1738 (C1738-105.3) | marie condi, Patin 1742 (C1742-17.5) | Nachname Cordes ~ Condi (79%); Vorname Marie; Geburt möglich 1688–1723 |
+| 7.2 | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Verbier ~ Verbière (96%); Vorname Jean; Geburt möglich 1714–1723; wäre 1789 mindestens 66 Jahre alt |
 | 7.2 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | ieanne de delpex, Mutter 1730 (LC1730-11.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1715; gleicher Ort; anderer Ehepartner |
 | 7.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1707; gleicher Ort; anderer Ehepartner |
 | 7.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | jeanne delpech, Mutter 1739 (C1739-77.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1722; gleicher Ort; anderer Ehepartner |
@@ -5981,22 +6006,22 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | jeanne delpech, Mutter 1739 (C1739-77.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1707; gleicher Ort; anderer Ehepartner |
 | 7.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1627–1707; gleicher Ort; anderer Ehepartner |
 | 7.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1711; gleicher Ort; anderer Ehepartner |
-| 7.2 | marie cordes, Mutter 1738 (C1738-105.3) | marie condi, Patin 1742 (C1742-17.5) | Nachname Cordes ~ Condi (79%); Vorname Marie; Geburt möglich 1688–1723 |
-| 7.2 | jean verbier, Zeuge/Zeugin 1737 (MS1737-8.7) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Verbier ~ Verbière (96%); Vorname Jean; Geburt möglich 1714–1723; wäre 1789 mindestens 66 Jahre alt |
-| 7.2 | Pierre quarantelle, Pate 1731 (R1731-21.4) | pierre crantelle, Vater der Braut 1742 (C1742-86.5) | Nachname Quarantelle ~ Crantelle (84%); Vorname Pierre; Geburt möglich 1646–1710; Lesung unsicher (R1731-21.4) |
-| 7.1 | autre antoine [bede], Vater 1730 (LC1730-2.2) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1714; anderer Ort; anderer Ehepartner |
-| 7.1 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1714; anderer Ort; anderer Ehepartner |
-| 7.1 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1723; anderer Ort; anderer Ehepartner |
+| 7.2 | autre antoine [bede], Vater 1730 (LC1730-2.2) | d'Antoine bedé, Vater 1739 (C1739-183.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1664–1714; anderer Ort; anderer Ehepartner |
+| 7.2 | autre antoine [bede], Vater 1730 (LC1730-2.2) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1714; anderer Ort; anderer Ehepartner |
+| 7.2 | d'Antoine bedé, Vater 1739 (C1739-183.2) | antoine Bédé, Vater 1787 (MS1787-4.2) | Nachname Bedé = Bedé; Vorname Antoine; Geburt möglich 1712–1723; anderer Ort; anderer Ehepartner |
+| 7.1 | Pierre quarantelle, Pate 1731 (R1731-21.4) | pierre crantelle, Vater der Braut 1742 (C1742-86.5) | Nachname Quarantelle ~ Crantelle (84%); Vorname Pierre; Geburt möglich 1646–1710; Lesung unsicher (R1731-21.4) |
 | 7.1 | marie delpech, Mutter 1740 (C1740-97.3) | marie Delpech, Mutter 1741 (C1741-48.3) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1691–1725; gleicher Ort; anderer Ehepartner |
 | 7.1 | marie delpech, Braut 1739 (C1739-180.4) | marie delpech, Mutter 1740 (C1740-97.3) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
 | 7.1 | marie delpech, Braut 1739 (C1739-180.4) | marie Delpech, Mutter 1741 (C1741-48.3) | Nachname Delpech = Delpech; Vorname Marie; Geburt möglich 1691–1726; gleicher Ort; anderer Ehepartner |
 | 7.1 | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Marie Anne delpech, Braut 1742 (C1742-117.4) | Nachname Delpech = Delpech; Vorname Marie-Anne; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
 | 7.1 | Delpech, Notar 1760 (EV1750-7.3) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1736; gleicher Beruf; gleicher Ort |
+| 7.1 | Delpech, Notar 1760 (EV1750-7.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728; gleicher Beruf; gleicher Ort |
+| 7.1 | Delpech, Notar 1760 (EV1750-7.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728; gleicher Beruf; gleicher Ort |
+| 7.1 | Delpech, Notar 1765 (EV1750-9.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728; gleicher Beruf; gleicher Ort |
+| 7.1 | Delpech, Notar 1765 (EV1750-9.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728; gleicher Beruf; gleicher Ort |
+| 7.1 | Delpech, Notar 1752 (EV1750-13.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728; gleicher Beruf; gleicher Ort |
 | 7.1 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard boulanger, Pate 1737 (C1737a-66.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1652–1723; anderer Beruf |
 | 7.1 | jean pierre grieumard menuisier, Zeuge/Zeugin 1737 (C1737-11.8) | jean grieumard, Pate 1737 (C1737b-33.4) | Nachname Grieumard = Grieumard; Vorname Jean Pierre ~ Jean; Geburt möglich 1652–1723; anderer Beruf |
-| 7.1 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723 |
-| 7.1 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723 |
-| 7.1 | jacques sevieres, Zeuge/Zeugin 1737 (C1737b-23.2) | jean isaac teulieres, Vater 1741 (C1741-67.2) | Nachname Sevières ~ Teulières (79%); Vorname Jacques ~ Jean-Isaac; Geburt möglich 1666–1723 |
 | 7.1 | mr martin curé, erwähnt 1737 (C1737a-59.12) | mr Martin curé, erwähnt 1738 (C1738-119.11) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1723; gleicher Beruf; anderer Ort |
 | 7.1 | mr martin curé, erwähnt 1738 (C1738-88.13) | mr Martin curé, erwähnt 1738 (C1738-119.11) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1724; gleicher Beruf; anderer Ort |
 | 7.1 | mr Martin curé, erwähnt 1738 (C1738-119.11) | mr martin, erwähnt 1739 (C1739-168.11) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1724; gleicher Beruf; anderer Ort |
@@ -6004,6 +6029,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.1 | mr Martin curé, erwähnt 1738 (C1738-119.11) | martin, Geistlicher 1741 (C1741-90.7) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1653–1717; gleicher Beruf; anderer Ort |
 | 7.1 | mr Martin curé, erwähnt 1738 (C1738-119.11) | Martin, Geistlicher 1742 (C1742-40.7) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718; gleicher Beruf; anderer Ort |
 | 7.1 | mr Martin curé, erwähnt 1738 (C1738-119.11) | martin, Geistlicher 1742 (C1742-145.9) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718; gleicher Beruf; anderer Ort |
+| 7.1 | jacques sevieres, Zeuge/Zeugin 1737 (C1737b-23.2) | jean isaac teulieres, Vater 1741 (C1741-67.2) | Nachname Sevières ~ Teulières (79%); Vorname Jacques ~ Jean-Isaac; Geburt möglich 1666–1723 |
+| 7.1 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-12.6) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723 |
+| 7.1 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-27.5) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723 |
 | 7.1 | marieanne delpech, Patin 1737 (C1737b-13.5) | Marie petronille delpech, Vertreterin der Patin 1739 (C1739-30.7) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie-Pétronille; Geburt möglich 1654–1727; einer unterschreibt, der andere kann es nicht |
 | 7.1 | Marie Anne delpech, Patin 1738 (C1738-11.5) | Marie petronille delpech, Vertreterin der Patin 1739 (C1739-30.7) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie-Pétronille; Geburt möglich 1654–1727; einer unterschreibt, der andere kann es nicht |
 | 7.1 | jean veyrés, Zeuge/Zeugin 1738 (C1738-32.4) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.9) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1652–1724; beide Male Zeuge |
@@ -6016,12 +6044,13 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.1 | jean veyrés, Zeuge/Zeugin 1741 (C1741-149.3) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.10) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1652–1727; beide Male Zeuge |
 | 7.1 | toinete vaysset, Mutter 1738 (C1738-1.3) | toinette veyrés, Mutter 1738 (C1738-96.3) | Nachname Vaysset ~ Veyrès (82%); Vorname Antoinette; Geburt möglich 1688–1723; gleicher Ort; anderer Ehepartner |
 | 7.1 | toinette vaysset, Mutter 1739 (C1739-194.3) | toinette veyrés, Mutter 1741 (C1741-81.3) | Nachname Vaysset ~ Veyrès (82%); Vorname Antoinette; Geburt möglich 1691–1724; gleicher Ort; anderer Ehepartner |
+| 7.1 | françoise besse, verstorben 1738 (C1738b-22.1) | françoise beli, Mutter der Braut 1742 (C1742-95.6) | Nachname Besse ~ Béli (78%); Vorname Françoise; Geburt möglich 1648–1668; gleicher Ort; anderer Ehepartner |
 | 7.1 | jeanne masuc, Patin 1739 (C1739-2.5) | jeanne Mauruc, Patin 1739 (C1739-130.5) | Nachname Masuc ~ Mauruc (79%); Vorname Jeanne; Geburt möglich 1654–1732 |
 | 7.1 | jeanne Mauruc, Patin 1739 (C1739-130.5) | jeanne masuc, Patin 1741 (C1741-41.5) | Nachname Mauruc ~ Masuc (79%); Vorname Jeanne; Geburt möglich 1656–1732 |
-| 7.1 | françoise besse, verstorben 1738 (C1738b-22.1) | françoise beli, Mutter der Braut 1742 (C1742-95.6) | Nachname Besse ~ Béli (78%); Vorname Françoise; Geburt möglich 1648–1668; gleicher Ort; anderer Ehepartner |
 | 7.1 | marie aurel, Patin 1737 (C1737a-57.5) | marthe maurel, Mutter des Bräutigams 1741 (C1741-184.3) | Nachname Aurel ~ Maurel (83%); Vorname Marie ~ Marthe; Geburt möglich 1652–1711 |
 | 7.1 | Marie Aurel, Patin 1739 (C1739-4.5) | marthe maurel, Mutter des Bräutigams 1741 (C1741-184.3) | Nachname Aurel ~ Maurel (83%); Vorname Marie ~ Marthe; Geburt möglich 1654–1711 |
 | 7.1 | marie Aurel, Patin 1740 (C1740-155.5) | marthe maurel, Mutter des Bräutigams 1741 (C1741-184.3) | Nachname Aurel ~ Maurel (83%); Vorname Marie ~ Marthe; Geburt möglich 1655–1711 |
+| 7.1 | marie de cabos, Braut 1730 (R1730-29.2) | marie cabos, Mutter 1737 (C1737a-35.3) | Nachname Cabos = Cabos; Vorname Marie; Geburt möglich 1687–1717; anderer Ort; anderer Ehepartner |
 | 7.1 | jean Lacombe, Zeuge/Zeugin 1737 (C1737b-57.6) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1723; einer unterschreibt, der andere kann es nicht |
 | 7.1 | jean Lacombe, Zeuge/Zeugin 1738 (C1738-98.5) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1724; einer unterschreibt, der andere kann es nicht |
 | 7.1 | jean Lacombe, Zeuge/Zeugin 1739 (C1739-32.2) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1725; einer unterschreibt, der andere kann es nicht |
@@ -6032,7 +6061,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.0 | Jean gisbert, Pate 1734 (MS1732-22.4) | jean gibert travailleur, Pate 1737 (C1737a-64.4) | Nachname Gisbert ~ Gibert (86%); Vorname Jean; Geburt möglich 1652–1727 |
 | 7.0 | Jean gisbert, Pate 1734 (MS1732-22.4) | Jean gibert, verstorben 1739 (C1739-34.1) | Nachname Gisbert ~ Gibert (86%); Vorname Jean; Geburt möglich 1712–1718 |
 | 7.0 | jean sirech, Zeuge/Zeugin 1738 (C1738-33.7) | Jean siriech, verstorben 1741 (C1741-166.1) | Nachname Sirech ~ Siriech (86%); Vorname Jean; Geburt möglich 1673–1689 |
-| 7.0 | ieanne de barte, Patin 1730 (LC1730-15.5) | jeanne de bartas, Mutter des Bräutigams 1737 (C1737b-10.3) | Nachname Barthe ~ Bartas (78%); Vorname Jeanne; Geburt möglich 1645–1707 |
 | 7.0 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-3.3) | jean Andrieu, Pate 1738 (C1738-56.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1653–1723; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-3.3) | jean Andrieu, Pate 1738 (C1738-96.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1653–1723; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-3.3) | jean Andrieu, Pate 1739 (C1739-184.4) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1654–1723; einer unterschreibt, der andere kann es nicht |
@@ -6073,18 +6101,19 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.0 | jean Andrieu, Vertreter des Paten 1740 (C1740-77.6) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-28.3) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jean Andrieu, Vertreter des Paten 1740 (C1740-77.6) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-119.5) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jean Andrieu, Vertreter des Paten 1740 (C1740-77.6) | jean Andrieu, Zeuge/Zeugin 1742 (C1742-143.3) | Nachname Andrieu = Andrieu; Vorname Jean; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
+| 7.0 | ieanne de barte, Patin 1730 (LC1730-15.5) | jeanne de bartas, Mutter des Bräutigams 1737 (C1737b-10.3) | Nachname Barthe ~ Bartas (78%); Vorname Jeanne; Geburt möglich 1645–1707 |
 | 7.0 | jean Rousset, Vater der Braut 1738 (C1738-14.5) | jean rouzet, Vater der Braut 1742 (C1742-79.5) | Nachname Rousset ~ Rouzet (96%); Vorname Jean; Geburt möglich 1632–1706; gleicher Ort; anderer Ehepartner |
 | 7.0 | jean gautieres, Bräutigam 1739 (C1739-7.1) | jean goüttieres, Vater des Bräutigams 1741 (C1741-85.2) | Nachname Goutières ~ Gouttière (96%); Vorname Jean; Geburt möglich 1669–1709; gleicher Ort; anderer Ehepartner |
+| 7.0 | jean teuillieres tuillier, Zeuge/Zeugin 1737 (MS1737-14.7) | jean teulieres, Pate 1738 (C1738-35.4) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1653–1723; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jeanne benech, Kind 1740 (C1740-17.1) | jeanne Bennac, Mutter 1788 (MS1787-27.3) | Nachname Benech ~ Bennac (81%); Vorname Jeanne; Geburt 1740; anderer Ort |
 | 7.0 | jeanne benech, Patin 1787 (MS1787-7.5) | jeanne Bennac, Mutter 1788 (MS1787-27.3) | Nachname Benech ~ Bennac (81%); Vorname Jeanne; Geburt möglich 1738–1773; anderer Ort |
-| 7.0 | jean teuillieres tuillier, Zeuge/Zeugin 1737 (MS1737-14.7) | jean teulieres, Pate 1738 (C1738-35.4) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1653–1723; anderer Ort; einer unterschreibt, der andere kann es nicht |
-| 7.0 | jeanne maurice [?], Patin 1737 (C1737a-43.5) | jeanne Mauruc, Patin 1739 (C1739-130.5) | Nachname Maurice ~ Mauruc (81%); Vorname Jeanne; Geburt möglich 1654–1730; Lesung unsicher (C1737a-43.5) |
 | 7.0 | marie veyrés, Patin 1738 (C1738-51.5) | Marie vaysset, verstorben 1740 (C1740-4.1) | Nachname Veyrès ~ Vaysset (82%); Vorname Marie; Geburt möglich 1653–1673; anderer Ort |
 | 7.0 | pierre gibert, Vater 1739 (C1739-34.2) | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | Nachname Guibert ~ Gibert (86%); Vorname Pierre; Geburt möglich 1664–1723; anderer Beruf |
 | 7.0 | jean [Couffinial], Vater 1729 (R1729b-7.2) | jean Couffignal, Zeuge/Zeugin 1771 (R1771-2.5) | Nachname Couffinhal ~ Couffignal (85%); Vorname Jean; Geburt möglich 1681–1713 |
 | 7.0 | Jean coffinal, Pate 1730 (R1730-51.4) | jean Couffignal, Zeuge/Zeugin 1771 (R1771-2.5) | Nachname Couffinhal ~ Couffignal (85%); Vorname Jean; Geburt möglich 1681–1723 |
 | 7.0 | jean [coffinial], Vater 1730 (R1730-53.2) | jean Couffignal, Zeuge/Zeugin 1771 (R1771-2.5) | Nachname Couffinhal ~ Couffignal (85%); Vorname Jean; Geburt möglich 1681–1714 |
 | 7.0 | jean coffinial, Pate 1730 (R1730-53.4) | jean Couffignal, Zeuge/Zeugin 1771 (R1771-2.5) | Nachname Couffinhal ~ Couffignal (85%); Vorname Jean; Geburt möglich 1681–1723 |
+| 7.0 | jeanne maurice [?], Patin 1737 (C1737a-43.5) | jeanne Mauruc, Patin 1739 (C1739-130.5) | Nachname Maurice ~ Mauruc (81%); Vorname Jeanne; Geburt möglich 1654–1730; Lesung unsicher (C1737a-43.5) |
 | 7.0 | guillaume treilles, Pate 1737 (C1737b-39.4) | guillaume deilles, Vertreter des Paten 1738 (C1738b-31.5) | Nachname Treilles ~ Deilles (82%); Vorname Guillaume; Geburt möglich 1653–1726; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 7.0 | jerome Roüilhé, Pate 1740 (C1740-79.4) | jean noualhe, Vater der Braut 1741 (C1741-26.5) | Nachname Rouilhé ~ Noualhe (79%); Vorname Jérôme ~ Jean; Geburt möglich 1655–1709; anderer Beruf; anderer Ort |
 | 7.0 | Jean grieumard menuisier, Pate 1737 (C1737a-1.4) | jean grieumard, Zeuge/Zeugin 1738 (C1738-44.4) | Nachname Grieumard = Grieumard; Vorname Jean; Geburt möglich 1652–1724; einer unterschreibt, der andere kann es nicht |
@@ -6120,9 +6149,9 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 7.0 | jean vidal, Zeuge/Zeugin 1741 (C1741-88.4) | jean vidau, Zeuge/Zeugin 1741 (C1741-153.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean; Geburt möglich 1651–1727; beide Male Zeuge |
 | 7.0 | jean vidal, Zeuge/Zeugin 1741 (C1741-88.4) | jean vidau, Zeuge/Zeugin 1741 (C1741-173.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean; Geburt möglich 1651–1727; beide Male Zeuge |
 | 7.0 | jean vidal, Zeuge/Zeugin 1741 (C1741-88.4) | Jean vidau, Zeuge/Zeugin 1742 (C1742-91.4) | Nachname Vidal ~ Vidau (80%); Vorname Jean; Geburt möglich 1652–1727; beide Male Zeuge |
-| 6.9 | jean barrau, Zeuge/Zeugin 1737 (C1737a-17.6) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Barreau ~ Laroche (85%); Vorname Jean; Geburt möglich 1647–1710 |
-| 6.9 | jean perry, Zeuge/Zeugin 1737 (C1737a-32.7) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1723 |
-| 6.9 | jean paris, Vater 1739 (C1739-10.2) | jean periés, Pate 1742 (C1742-70.4) | Nachname Paris ~ Périès (85%); Vorname Jean; Geburt möglich 1664–1723 |
+| 7.0 | jean barrau, Zeuge/Zeugin 1737 (C1737a-17.6) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Barreau ~ Laroche (85%); Vorname Jean; Geburt möglich 1647–1710 |
+| 7.0 | jean perry, Zeuge/Zeugin 1737 (C1737a-32.7) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1723 |
+| 7.0 | jean paris, Vater 1739 (C1739-10.2) | jean periés, Pate 1742 (C1742-70.4) | Nachname Paris ~ Périès (85%); Vorname Jean; Geburt möglich 1664–1723 |
 | 6.9 | pierre vidalet, Vater 1740 (C1740-17.2) | pierre vidal, Vater der Braut 1741 (C1741-85.5) | Nachname Vidalet ~ Vidal (96%); Vorname Pierre; Geburt möglich 1665–1709; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.9 | pierre vidal, Vater der Braut 1741 (C1741-85.5) | pierre vidalet, Vater 1741 (C1741-113.2) | Nachname Vidal ~ Vidalet (96%); Vorname Pierre; Geburt möglich 1666–1709; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.9 | jean fournié, Zeuge/Zeugin 1741 (C1741-10.3) | Jean Fournier, erwähnt 1717 (S1908-3.2) | Nachname Fournié ~ Fournier (95%); Vorname Jean; Geburt möglich 1651–1703; anderer Beruf |
@@ -6134,21 +6163,21 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.9 | jean moulis, Pate 1738 (C1738b-32.4) | jean moulet, Ehemann 1739 (C1739-7.3) | Nachname Moulis ~ Moulet (85%); Vorname Jean; Geburt möglich 1653–1721 |
 | 6.9 | jean moulis, Pate 1738 (C1738b-32.4) | jean moulet causon, Vater 1789 (MS1787-31.2) | Nachname Moulis ~ Moulet (85%); Vorname Jean; Geburt möglich 1714–1731 |
 | 6.9 | jean moulis, Zeuge/Zeugin 1741 (C1741-105.4) | jean moulet causon, Vater 1789 (MS1787-31.2) | Nachname Moulis ~ Moulet (85%); Vorname Jean; Geburt möglich 1714–1727 |
-| 6.9 | Jeanne roux, Mutter 1731 (MS1731-4.3) | jeanne rousset, Braut 1738 (C1738b-23.4) | Nachname Roux ~ Rousset (96%); Vorname Jeanne; Geburt möglich 1681–1716; anderer Ort; anderer Ehepartner |
 | 6.9 | sieur Jean [prevost] bourgeois, Vater 1734 (MS1732-24.2) | sieur jean prevot marchand, Ehemann 1737 (C1737a-76.2) | Nachname Prévôt = Prévôt; Vorname Jean; Geburt möglich 1659–1718; gleicher Ort; anderer Ehepartner |
 | 6.9 | sieur Jean [prevost] bourgeois, Vater 1734 (MS1732-24.2) | jean prevôt, Vater der Braut 1742 (C1742-115.5) | Nachname Prévôt = Prévôt; Vorname Jean; Geburt möglich 1659–1710; gleicher Ort; anderer Ehepartner |
+| 6.9 | Jeanne roux, Mutter 1731 (MS1731-4.3) | jeanne rousset, Braut 1738 (C1738b-23.4) | Nachname Roux ~ Rousset (96%); Vorname Jeanne; Geburt möglich 1681–1716; anderer Ort; anderer Ehepartner |
+| 6.9 | sieur jacques moysset, Vater 1737 (C1737-3.2) | jacques noyé, Ehemann 1740 (C1740-148.2) | Nachname Moysset ~ Noyé (82%); Vorname Jacques; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.9 | pierre Laveyrie, Vater 1737 (C1737b-45.2) | pierre Lavergnhe, Zeuge/Zeugin 1739 (C1739-151.4) | Nachname Laveyrie ~ Lavernhe (80%); Vorname Pierre; Geburt möglich 1662–1721 |
 | 6.9 | pierre desquines, Pate 1741 (C1741-189.5) | pierre squire, Pate 1742 (C1742-135.4) | Nachname Desquines ~ Esquire (80%); Vorname Pierre; Geburt möglich 1657–1734 |
 | 6.9 | pierre desquines, Pate 1741 (C1741-202.4) | pierre squire, Pate 1742 (C1742-135.4) | Nachname Desquines ~ Esquire (80%); Vorname Pierre; Geburt möglich 1657–1734 |
-| 6.9 | sieur jacques moysset, Vater 1737 (C1737-3.2) | jacques noyé, Ehemann 1740 (C1740-148.2) | Nachname Moysset ~ Noyé (82%); Vorname Jacques; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
-| 6.9 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne soulié, Mutter 1730 (R1730-40.3) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1714; anderer Ort; anderer Ehepartner |
-| 6.9 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne de soulié, Braut 1731 (R1731-11.4) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1679–1714; anderer Ort; anderer Ehepartner |
-| 6.9 | marie de valés, Mutter 1729 (R1729b-5.3) | marie valette, Mutter 1737 (C1737b-27.3) | Nachname Valès ~ Valette (96%); Vorname Marie; Geburt möglich 1687–1714; anderer Ort; anderer Ehepartner |
-| 6.9 | marie de valés, Mutter 1729 (R1729b-5.3) | Marie valette, Mutter 1739 (C1739-196.3) | Nachname Valès ~ Valette (96%); Vorname Marie; Geburt möglich 1689–1714; anderer Ort; anderer Ehepartner |
-| 6.9 | marie de miramon, Mutter 1730 (R1730-41.3) | marie miramond, Mutter der Braut 1739 (C1739-87.6) | Nachname Miramon ~ Miramond (96%); Vorname Marie; Geburt möglich 1680–1709; anderer Ort; anderer Ehepartner |
 | 6.9 | jean pradines, Zeuge/Zeugin 1738 (C1738b-7.10) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1724; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 6.9 | jean pradines, Zeuge/Zeugin 1739 (C1739-13.10) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1725; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 6.9 | jean pradine, Zeuge/Zeugin 1739 (C1739-161.5) | Jean pierre pradines, Pate 1742 (C1742-167.4) | Nachname Pradines = Pradines; Vorname Jean ~ Jean-Pierre; Geburt möglich 1657–1725; anderer Beruf; einer unterschreibt, der andere kann es nicht |
+| 6.9 | marie de valés, Mutter 1729 (R1729b-5.3) | marie valette, Mutter 1737 (C1737b-27.3) | Nachname Valès ~ Valette (96%); Vorname Marie; Geburt möglich 1687–1714; anderer Ort; anderer Ehepartner |
+| 6.9 | marie de valés, Mutter 1729 (R1729b-5.3) | Marie valette, Mutter 1739 (C1739-196.3) | Nachname Valès ~ Valette (96%); Vorname Marie; Geburt möglich 1689–1714; anderer Ort; anderer Ehepartner |
+| 6.9 | marie de miramon, Mutter 1730 (R1730-41.3) | marie miramond, Mutter der Braut 1739 (C1739-87.6) | Nachname Miramon ~ Miramond (96%); Vorname Marie; Geburt möglich 1680–1709; anderer Ort; anderer Ehepartner |
+| 6.9 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne soulié, Mutter 1730 (R1730-40.3) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1680–1714; anderer Ort; anderer Ehepartner |
+| 6.9 | jeanne la Soulié, Mutter 1729 (R1729b-4.3) | Jeanne de soulié, Braut 1731 (R1731-11.4) | Nachname Soulié = Soulié; Vorname Jeanne; Geburt möglich 1679–1714; anderer Ort; anderer Ehepartner |
 | 6.9 | jean Bée, Vater 1740 (C1740-136.3) | jean bedé, Zeuge/Zeugin 1741 (C1741-18.7) | Nachname Bée ~ Bedé (85%); Vorname Jean; Geburt möglich 1665–1724 |
 | 6.9 | jean Bée, Vater 1740 (C1740-136.3) | jean bedé, Zeuge/Zeugin 1741 (C1741-18.8) | Nachname Bée ~ Bedé (85%); Vorname Jean; Geburt möglich 1665–1724 |
 | 6.9 | jean Bée, Vater 1740 (C1740-136.3) | Jean bedé, Pate 1741 (C1741-45.4) | Nachname Bée ~ Bedé (85%); Vorname Jean; Geburt möglich 1665–1724 |
@@ -6200,32 +6229,32 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.8 | marie prevot, Mutter der Braut 1737 (C1737a-59.6) | Marie prevot, verstorben 1741 (C1741-33.1) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1676–1690; anderer Ort; anderer Ehepartner |
 | 6.8 | marie prevot, Mutter der Braut 1737 (C1737a-59.6) | marie prevôt, Braut 1742 (C1742-115.4) | Nachname Prévôt = Prévôt; Vorname Marie; Geburt möglich 1682–1707; anderer Ort; anderer Ehepartner |
 | 6.8 | jeanne Lacombe, Mutter 1737 (C1737a-53.3) | jeanne Lacombe, Mutter des Bräutigams 1739 (C1739-80.3) | Nachname Lacombe = Lacombe; Vorname Jeanne; Geburt möglich 1687–1709; anderer Ort; anderer Ehepartner |
-| 6.8 | jeanne Roüilhé, Mutter 1740 (C1740-79.3) | jeanne souillé, Mutter der Braut 1741 (C1741-87.6) | Nachname Rouilhé ~ Souillé (87%); Vorname Jeanne; Geburt möglich 1690–1711; gleicher Ort; anderer Ehepartner |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1655–1714 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1655–1714 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, Pate 1730 (R1730-36.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1723 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulié, Pate 1730 (R1730-49.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1723 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1675–1687 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1656–1715 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1717 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | pierre Soulié, Pate 1736 (MS1735-20.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1651–1723 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | pierre Soulié, Pate 1736 (MS1735-23.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1651–1723 |
-| 6.8 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1703 |
-| 6.8 | pierre bourgés, Pate 1738 (C1738-67.4) | pierre bourdet, verstorben 1739 (C1739-140.1) | Nachname Bourgés ~ Bourdet (79%); Vorname Pierre; Geburt möglich 1666–1682 |
-| 6.8 | pierre bourgés, Pate 1738 (C1738b-40.4) | pierre bourdet, verstorben 1739 (C1739-140.1) | Nachname Bourgès ~ Bourdet (79%); Vorname Pierre; Geburt möglich 1666–1682 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | autre [Pierre soulié], Vater 1730 (R1730-31.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1655–1714 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre [soulié], Vater 1730 (R1730-36.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1655–1714 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, Pate 1730 (R1730-36.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1723 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre soulié, Pate 1730 (R1730-49.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1723 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, verstorben 1731 (R1731-1.1) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1675–1687 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre [soulié], Vater 1731 (R1731-7.2) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1656–1715 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre soulié, Zeuge/Zeugin 1731 (R1731-11.7) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1717 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre Soulié, Pate 1736 (MS1735-20.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1651–1723 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | pierre Soulié, Pate 1736 (MS1735-23.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1651–1723 |
+| 6.7 | pierre souliac, Pate 1730 (R1730-15.4) | Pierre Soulié, erwähnt 1717 (S1908-3.4) | Nachname Souliac ~ Soulié (79%); Vorname Pierre; Geburt möglich 1645–1703 |
+| 6.7 | pierre bourgés, Pate 1738 (C1738-67.4) | pierre bourdet, verstorben 1739 (C1739-140.1) | Nachname Bourgés ~ Bourdet (79%); Vorname Pierre; Geburt möglich 1666–1682 |
+| 6.7 | pierre bourgés, Pate 1738 (C1738b-40.4) | pierre bourdet, verstorben 1739 (C1739-140.1) | Nachname Bourgès ~ Bourdet (79%); Vorname Pierre; Geburt möglich 1666–1682 |
+| 6.7 | jeanne Roüilhé, Mutter 1740 (C1740-79.3) | jeanne souillé, Mutter der Braut 1741 (C1741-87.6) | Nachname Rouilhé ~ Souillé (87%); Vorname Jeanne; Geburt möglich 1690–1711; gleicher Ort; anderer Ehepartner |
 | 6.7 | jean brandouois, Zeuge/Zeugin 1737 (C1737a-67.3) | jean brandois, Vater 1737 (C1737b-16.2) | Nachname Brandoui ~ Brandois (84%); Vorname Jean; Geburt möglich 1662–1721 |
 | 6.7 | Marie de foures, Braut 1730 (U1730-8.2) | Marie faurés, verstorben 1738 (C1738b-13.1) | Nachname Fourès ~ Faurès (92%); Vorname Marie; Geburt möglich 1670–1682; anderer Ehepartner |
 | 6.7 | pierre souloumiac, Vater 1771 (B1771-8.2) | pierre souloumiac, Vater 1797 (C1797-3.2) | Nachname Souloumiac = Souloumiac; Vorname Pierre; Geburt möglich 1722–1755; anderer Beruf; anderer Ehepartner |
-| 6.7 | pierre bonet, Kind 1740 (C1740-86.1) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt 1740; anderer Ort |
-| 6.7 | pierre bonet, Kind 1740 (C1740-86.1) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt 1740; anderer Ort |
-| 6.7 | pierre bonet, Pate 1740 (C1740-86.4) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1678–1733; anderer Ort |
-| 6.7 | pierre bonet, Pate 1740 (C1740-86.4) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1714–1733; anderer Ort |
-| 6.7 | toinete barrieres, Mutter 1737 (C1737a-18.3) | toinette marnieres, Mutter des Bräutigams 1741 (C1741-84.3) | Nachname Barrières ~ Marnières (79%); Vorname Antoinette; Geburt möglich 1687–1711; gleicher Ort; anderer Ehepartner |
 | 6.7 | jean andrieu, Zeuge/Zeugin 1737 (C1737b-25.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1723; anderer Beruf; anderer Ort |
 | 6.7 | jean Andrieu, Pate 1738 (C1738-96.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1731; anderer Beruf; anderer Ort |
 | 6.7 | jean Andrieu, Vater 1739 (C1739-158.2) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1723; anderer Beruf; anderer Ort |
 | 6.7 | jean Andrieu, Pate 1739 (C1739-184.4) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1732; anderer Beruf; anderer Ort |
 | 6.7 | Jean Andrieu, Vater 1741 (C1741-7.2) | Jean Pierre andrieu, Bräutigam 1771 (EV1750-2.1) | Nachname Andrieu = Andrieu; Vorname Jean ~ Jean Pierre; Geburt möglich 1701–1725; anderer Beruf; anderer Ort |
+| 6.7 | pierre bonet, Kind 1740 (C1740-86.1) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt 1740; anderer Ort |
+| 6.7 | pierre bonet, Kind 1740 (C1740-86.1) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt 1740; anderer Ort |
+| 6.7 | pierre bonet, Pate 1740 (C1740-86.4) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1678–1733; anderer Ort |
+| 6.7 | pierre bonet, Pate 1740 (C1740-86.4) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonet ~ Borrel (82%); Vorname Pierre; Geburt möglich 1714–1733; anderer Ort |
+| 6.7 | toinete barrieres, Mutter 1737 (C1737a-18.3) | toinette marnieres, Mutter des Bräutigams 1741 (C1741-84.3) | Nachname Barrières ~ Marnières (79%); Vorname Antoinette; Geburt möglich 1687–1711; gleicher Ort; anderer Ehepartner |
 | 6.7 | pierre boudet, Vater 1739 (C1739-51.2) | pierre bonet, Pate 1740 (C1740-86.4) | Nachname Boudet ~ Bonet (82%); Vorname Pierre; Geburt möglich 1664–1723; anderer Ort |
 | 6.7 | pierre bonet, Pate 1740 (C1740-86.4) | Pierre Boudet, erwähnt 1764 (S1908-24.3) | Nachname Bonet ~ Boudet (82%); Vorname Pierre; Geburt möglich 1704–1705; anderer Ort |
 | 6.7 | demoiselle marie vergnes, Mutter 1730 (R1730-25.3) | Marie vignes, Patin 1740 (C1740-22.5) | Nachname Vergnes ~ Vignes (79%); Vorname Marie; Geburt möglich 1680–1715; anderer Ort |
@@ -6237,18 +6266,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.7 | jean Lacoste, Zeuge/Zeugin 1739 (C1739-58.4) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Lacoste ~ Laroche (85%); Vorname Jean; Geburt möglich 1649–1710 |
 | 6.7 | jean Lacoste, Zeuge/Zeugin 1739 (C1739-145.4) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Lacoste ~ Laroche (85%); Vorname Jean; Geburt möglich 1649–1710 |
 | 6.7 | jean Lacoste, Zeuge/Zeugin 1742 (C1742-50.4) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Lacoste ~ Laroche (85%); Vorname Jean; Geburt möglich 1652–1710 |
-| 6.7 | pierre constans, Zeuge/Zeugin 1730 (R1730-13.4) | pierre coustou dit perry, Pate 1735 (MS1735-14.3) | Nachname Constans ~ Coustou (79%); Vorname Pierre; Geburt möglich 1650–1716 |
-| 6.6 | pierre Cayrou, Pate 1732 (MS1732-2.4) | Pierre theron, Pate 1738 (C1738-63.4) | Nachname Cayrou ~ Théron (79%); Vorname Pierre; Geburt möglich 1653–1725 |
-| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
-| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival, Pate 1738 (C1738-42.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
-| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre Rival, Pate 1738 (C1738-90.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
-| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
-| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
-| 6.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1650–1705 |
-| 6.6 | pierre rival, Pate 1738 (C1738-42.4) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1724 |
-| 6.6 | pierre raynal, Vater 1740 (C1740-51.2) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1665–1724 |
-| 6.6 | pierre raynal, Vater 1740 (C1740-51.2) | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1665–1724 |
-| 6.6 | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1650–1726 |
+| 6.6 | pierre constans, Zeuge/Zeugin 1730 (R1730-13.4) | pierre coustou dit perry, Pate 1735 (MS1735-14.3) | Nachname Constans ~ Coustou (79%); Vorname Pierre; Geburt möglich 1650–1716 |
 | 6.6 | thomas palmié, Vater 1741 (C1741-178.2) | un fils [Palmié], erwähnt 1706 (S1908-20.1) | Nachname Palmié = Palmié; Vorname fehlt bei einem Eintrag; Geburt 1706; gleicher Ort |
 | 6.6 | thomas palmié, Vater 1741 (C1741-178.2) | Palmié l'aîné de Campieu, erwähnt 1782 (S1908-26.1) | Nachname Palmié = Palmié; Vorname fehlt bei einem Eintrag; Geburt möglich 1692–1725; gleicher Ort |
 | 6.6 | Jacques l'hopital, Kind 1734 (MS1732-19.1) | Lhospital de Gouzes, erwähnt 1794 (S1908-29.1) | Nachname Lhospital = Lhospital; Vorname fehlt bei einem Eintrag; Geburt 1734; gleicher Ort |
@@ -6285,16 +6303,27 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.6 | jean pierre grieumard, Vertreter des Paten 1738 (C1738-43.5) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-81.8) | Nachname Grieumard = Grieumard; Vorname Jean-Pierre ~ Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 6.6 | jean pierre grieumard, Vertreter des Paten 1738 (C1738-43.5) | pierre grieumard, Zeuge/Zeugin 1742 (C1742-82.10) | Nachname Grieumard = Grieumard; Vorname Jean-Pierre ~ Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 6.6 | jean grieumard, Pate 1740 (C1740-129.4) | jean pierre grieumard, Zeuge/Zeugin 1742 (C1742-145.11) | Nachname Grieumard = Grieumard; Vorname Jean ~ Jean-Pierre; Geburt möglich 1655–1728; einer unterschreibt, der andere kann es nicht |
-| 6.6 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723; anderer Ort |
-| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | jean vidau, Zeuge/Zeugin 1741 (C1741-153.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1651–1723; beide Male Zeuge |
-| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | jean vidau, Zeuge/Zeugin 1741 (C1741-173.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1651–1723; beide Male Zeuge |
-| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean vidau, Zeuge/Zeugin 1742 (C1742-91.4) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1652–1723; beide Male Zeuge |
+| 6.6 | pierre Cayrou, Pate 1732 (MS1732-2.4) | Pierre theron, Pate 1738 (C1738-63.4) | Nachname Cayrou ~ Théron (79%); Vorname Pierre; Geburt möglich 1653–1725 |
+| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
+| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival, Pate 1738 (C1738-42.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
+| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre Rival, Pate 1738 (C1738-90.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
+| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
+| 6.6 | pierre [Raynal], Vater 1735 (MS1735-13.2) | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1660–1719 |
+| 6.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1650–1705 |
+| 6.6 | pierre rival, Pate 1738 (C1738-42.4) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1724 |
+| 6.6 | pierre raynal, Vater 1740 (C1740-51.2) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1665–1724 |
+| 6.6 | pierre raynal, Vater 1740 (C1740-51.2) | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1665–1724 |
+| 6.6 | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | pierre Rival, erwähnt 1740 (C1740-138.6) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1650–1726 |
 | 6.6 | Marguerite delpech, verstorben 1737 (C1737b-48.1) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1647–1667; anderer Ort; anderer Ehepartner |
 | 6.6 | margueritte delpech, Braut 1739 (C1739-102.4) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1679–1712; anderer Ort; anderer Ehepartner |
 | 6.6 | margueritte delpech, Mutter des Bräutigams 1741 (C1741-85.3) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1632–1711; anderer Ort; anderer Ehepartner |
 | 6.6 | Margueritte delpech, Mutter 1742 (C1742-23.3) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1692–1712; anderer Ort; anderer Ehepartner |
-| 6.6 | jeanne fournié, Mutter des Bräutigams 1739 (C1739-180.3) | jeanne fournié, Mutter 1742 (C1742-75.3) | Nachname Fournié = Fournié; Vorname Jeanne; Geburt möglich 1692–1709; anderer Ort; anderer Ehepartner |
+| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | jean vidau, Zeuge/Zeugin 1741 (C1741-153.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1651–1723; beide Male Zeuge |
+| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | jean vidau, Zeuge/Zeugin 1741 (C1741-173.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1651–1723; beide Male Zeuge |
+| 6.6 | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Jean vidau, Zeuge/Zeugin 1742 (C1742-91.4) | Nachname Vidal ~ Vidau (80%); Vorname Jean Antoine ~ Jean; Geburt möglich 1652–1723; beide Male Zeuge |
+| 6.6 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Patin 1788 (MS1787-23.5) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1703–1723; anderer Ort |
 | 6.6 | Antoine Reynal, Pate 1738 (C1738-87.4) | d'Antoine rival, Ehemann 1739 (C1739-133.2) | Nachname Reynal ~ Rival (79%); Vorname Antoine; Geburt möglich 1653–1721; anderer Beruf |
+| 6.6 | jeanne fournié, Mutter des Bräutigams 1739 (C1739-180.3) | jeanne fournié, Mutter 1742 (C1742-75.3) | Nachname Fournié = Fournié; Vorname Jeanne; Geburt möglich 1692–1709; anderer Ort; anderer Ehepartner |
 | 6.6 | Marie Anne delpech, Mutter 1740 (C1740-63.3) | marie delpech, Mutter 1740 (C1740-97.3) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
 | 6.6 | marie delpech, Braut 1739 (C1739-180.4) | Marie Anne delpech, Mutter 1740 (C1740-63.3) | Nachname Delpech = Delpech; Vorname Marie ~ Marie-Anne; Geburt möglich 1690–1725; gleicher Ort; anderer Ehepartner |
 | 6.6 | Marie Anne delpech, Mutter 1740 (C1740-63.3) | marie Delpech, Mutter 1741 (C1741-48.3) | Nachname Delpech = Delpech; Vorname Marie-Anne ~ Marie; Geburt möglich 1691–1725; gleicher Ort; anderer Ehepartner |
@@ -6312,29 +6341,30 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.6 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1678–1727 |
 | 6.6 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1714–1727 |
 | 6.6 | pierre Bonnet, Vertreter des Paten 1739 (C1739-135.5) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1699–1727 |
-| 6.6 | jean Bée, Vater 1740 (C1740-136.3) | jean pierre besse, Pate 1741 (C1741-37.4) | Nachname Bée ~ Besse (85%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1665–1724 |
 | 6.6 | Jean laveran, Pate 1733 (MS1732-5.4) | jean Lavergnhe, Vater 1741 (C1741-64.2) | Nachname Laveran ~ Lavergne (83%); Vorname Jean; Geburt möglich 1666–1725 |
-| 6.5 | s.r pierre charrel, Vertreter des Paten 1730 (R1730-24.5) | Pierre castel, Pate 1730 (R1730-31.4) | Nachname Charrel ~ Cassel (81%); Vorname Pierre; Geburt möglich 1645–1718; Lesung unsicher (R1730-24.5) |
-| 6.5 | pierre barreau, Zeuge/Zeugin 1737 (C1737a-17.5) | pierre Larrieu, Zeuge/Zeugin 1771 (R1771-4.10) | Nachname Barreau ~ Larrieu (81%); Vorname Pierre; Geburt möglich 1681–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 6.6 | jean Bée, Vater 1740 (C1740-136.3) | jean pierre besse, Pate 1741 (C1741-37.4) | Nachname Bée ~ Besse (85%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1665–1724 |
 | 6.5 | jean grimal brassier, Vater der Braut 1737 (MS1737-3.5) | jean grimal, Vater des Bräutigams 1738 (C1738-120.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1628–1705; gleicher Ort; anderer Ehepartner |
 | 6.5 | jean grimal, Vater des Bräutigams 1738 (C1738-120.2) | Jean grimal, Vater 1740 (C1740-109.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1665–1706; gleicher Ort; anderer Ehepartner |
 | 6.5 | jean grimal, Vater des Bräutigams 1738 (C1738-120.2) | Jean grimal, Vater 1742 (C1742-64.2) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1628–1706; gleicher Ort; anderer Ehepartner |
-| 6.5 | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gibert ~ Gisbert (86%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1713–1728; anderer Beruf |
+| 6.5 | s.r pierre charrel, Vertreter des Paten 1730 (R1730-24.5) | Pierre castel, Pate 1730 (R1730-31.4) | Nachname Charrel ~ Cassel (81%); Vorname Pierre; Geburt möglich 1645–1718; Lesung unsicher (R1730-24.5) |
+| 6.5 | pierre barreau, Zeuge/Zeugin 1737 (C1737a-17.5) | pierre Larrieu, Zeuge/Zeugin 1771 (R1771-4.10) | Nachname Barreau ~ Larrieu (81%); Vorname Pierre; Geburt möglich 1681–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 6.5 | antoine durand fils, Zeuge/Zeugin 1737 (MS1737-3.13) | noble jean Antoine de Turene Lapere marquis de sales, Pate 1738 (C1738-52.4) | Nachname Durand ~ de Turenne (79%); Vorname Antoine ~ Jean-Antoine; Geburt möglich 1653–1723; Lesung unsicher (C1738-52.4) |
-| 6.5 | jean besse, Zeuge/Zeugin 1738 (C1738-14.8) | jean baysse, Pate 1739 (C1739-60.4) | Nachname Besse ~ Baysse (96%); Vorname Jean; Geburt möglich 1654–1724; anderer Beruf; einer unterschreibt, der andere kann es nicht |
+| 6.5 | pierre gibert, Zeuge/Zeugin 1742 (C1742-91.5) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gibert ~ Gisbert (86%); Vorname Pierre ~ Jean Pierre; Geburt möglich 1713–1728; anderer Beruf |
 | 6.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Vater 1740 (C1740-179.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1665–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.5 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 6.5 | jean besse, Zeuge/Zeugin 1738 (C1738-14.8) | jean baysse, Pate 1739 (C1739-60.4) | Nachname Besse ~ Baysse (96%); Vorname Jean; Geburt möglich 1654–1724; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 6.5 | jean bouys, Zeuge/Zeugin 1738 (C1738b-36.2) | jean bouyssi, Vater des Bräutigams 1740 (C1740-69.2) | Nachname Bouys ~ Bouyssi (83%); Vorname Jean; Geburt möglich 1648–1708 |
 | 6.5 | pierre boudet, Vater 1739 (C1739-51.2) | pierre bourdet, verstorben 1739 (C1739-140.1) | Nachname Boudet ~ Bourdet (86%); Vorname Pierre; Geburt möglich 1666–1682; anderer Beruf; anderer Ort |
-| 6.4 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip, Mutter 1738 (C1738-141.3) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1688–1716; anderer Ort; anderer Ehepartner |
 | 6.4 | pierre bouys, Vater 1738 (C1738-109.2) | pierre bouyssi, Zeuge/Zeugin 1741 (C1741-185.3) | Nachname Bouys ~ Bouyssi (83%); Vorname Pierre; Geburt möglich 1663–1722; anderer Beruf |
+| 6.4 | ieanne de pierre massip, Mutter 1731 (LC1730-25.3) | jeanne massip, Mutter 1738 (C1738-141.3) | Nachname Massip = Massip; Vorname Jeanne; Geburt möglich 1688–1716; anderer Ort; anderer Ehepartner |
 | 6.4 | Marie Massip, Braut 1736 (MS1735-17.2) | marie massip, Mutter des Bräutigams 1737 (C1737a-36.4) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1676–1707; anderer Ort; anderer Ehepartner |
 | 6.4 | Marie Massip, Braut 1736 (MS1735-17.2) | marie massip, Mutter 1737 (C1737a-62.3) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1687–1722; anderer Ort; anderer Ehepartner |
 | 6.4 | marie massip, Mutter des Bräutigams 1737 (C1737a-36.4) | marie massip, Mutter 1737 (C1737a-62.3) | Nachname Massip = Massip; Vorname Marie; Geburt möglich 1687–1707; anderer Ort; anderer Ehepartner |
 | 6.4 | Jean bec frere à l'Epouse, Zeuge/Zeugin 1732 (MS1731-21.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bec ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1718; anderer Ort |
 | 6.4 | Jean castel, Pate 1731 (R1731-7.4) | jean costes, Vater des Bräutigams 1741 (C1741-89.2) | Nachname Castel ~ Costes (85%); Vorname Jean; Geburt möglich 1646–1709; anderer Ort |
 | 6.4 | jean bec, verstorben 1737 (MS1737-9.1) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bec ~ Bée (85%); Vorname Jean; Geburt möglich 1717–1723; anderer Ort |
+| 6.4 | marie grimal, Mutter 1731 (R1731-5.3) | marie grimal, Mutter 1738 (C1738-42.3) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1688–1716; anderer Ort; anderer Ehepartner |
 | 6.4 | Jean laveran, Pate 1733 (MS1732-5.4) | jean Lavernhe, Pate 1737 (C1737b-18.4) | Nachname Laveran ~ Lavernhe (82%); Vorname Jean; Geburt möglich 1652–1726 |
 | 6.4 | jean goutieres, Pate 1738 (C1738-64.4) | jean gautier carrilloneur, Zeuge/Zeugin 1789 (MS1787-32.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1699–1731 |
 | 6.4 | jean goutieres, Pate 1738 (C1738-64.4) | jean gautier, Zeuge/Zeugin 1788 (MS1787-21.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1731 |
@@ -6346,7 +6376,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.4 | jean gautieres, Bräutigam 1739 (C1739-7.1) | jean gautier, Zeuge/Zeugin 1788 (MS1787-25.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1724 |
 | 6.4 | jean gautieres, Bräutigam 1739 (C1739-7.1) | jean gautier, Zeuge/Zeugin 1788 (MS1787-26.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1698–1724 |
 | 6.4 | jean gautieres, Bräutigam 1739 (C1739-7.1) | jean gautier carrilloneur, Zeuge/Zeugin 1789 (MS1787-32.4) | Nachname Goutières ~ Gautier (82%); Vorname Jean; Geburt möglich 1699–1724 |
-| 6.4 | marie grimal, Mutter 1731 (R1731-5.3) | marie grimal, Mutter 1738 (C1738-42.3) | Nachname Grimal = Grimal; Vorname Marie; Geburt möglich 1688–1716; anderer Ort; anderer Ehepartner |
 | 6.4 | françois andrieu, Pate 1737 (C1737b-42.4) | [And]rieu, Vater 1737 (C1737b-46.2) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1721; gleicher Beruf; Lesung unsicher (C1737b-46.2) |
 | 6.4 | grimal curé, erwähnt 1740 (C1740-85.8) | grimal, Geistlicher 1742 (C1742-12.7) | Nachname Grimal = Grimal; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718; gleicher Beruf; anderer Ort |
 | 6.4 | Pierre Soulié, Zeuge/Zeugin 1729 (R1729-1.6) | pierre souliac, Pate 1730 (R1730-15.4) | Nachname Soulié ~ Souliac (79%); Vorname Pierre; Geburt möglich 1645–1715 |
@@ -6354,10 +6383,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.4 | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | jean Lagarde, Bräutigam 1742 (C1742-100.1) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1672–1727; anderer Beruf |
 | 6.4 | jean Lagane, Zeuge/Zeugin 1742 (C1742-76.8) | jean Lagarde, Vater des Bräutigams 1742 (C1742-100.2) | Nachname Lagane ~ Lagarde (87%); Vorname Jean; Geburt möglich 1652–1710; anderer Beruf |
 | 6.3 | Pierre Montet, Zeuge/Zeugin 1730 (R1730-29.3) | pierre Moulet, Vertreter des Paten 1739 (C1739-109.5) | Nachname Montet ~ Moulet (85%); Vorname Pierre; Geburt möglich 1654–1716; einer unterschreibt, der andere kann es nicht |
-| 6.3 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne paris, Mutter 1739 (C1739-85.3) | Nachname Periés ~ Paris (85%); Vorname Jeanne; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
-| 6.3 | jeanne paris, Mutter 1739 (C1739-85.3) | jeanne Periéz, Braut 1741 (C1741-192.2) | Nachname Paris ~ Périé (85%); Vorname Jeanne; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
 | 6.3 | jean castagné, Vater 1736 (MS1735-26.2) | jean cassaignes, Pate 1742 (C1742-7.4) | Nachname Castagné ~ Cassaignes (82%); Vorname Jean; Geburt möglich 1661–1720 |
 | 6.3 | jean [castagné], Vater 1736 (MS1735-27.2) | jean cassaignes, Pate 1742 (C1742-7.4) | Nachname Castagné ~ Cassaignes (82%); Vorname Jean; Geburt möglich 1661–1720 |
+| 6.3 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne paris, Mutter 1739 (C1739-85.3) | Nachname Periés ~ Paris (85%); Vorname Jeanne; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
+| 6.3 | jeanne paris, Mutter 1739 (C1739-85.3) | jeanne Periéz, Braut 1741 (C1741-192.2) | Nachname Paris ~ Périé (85%); Vorname Jeanne; Geburt möglich 1689–1724; gleicher Ort; anderer Ehepartner |
 | 6.3 | marguerite rigal, Mutter 1737 (C1737-27.3) | margueritte de rival, Mutter der Braut 1738 (C1738-88.6) | Nachname Rigal ~ Rival (80%); Vorname Marguerite; Geburt möglich 1687–1708; gleicher Ort; anderer Ehepartner |
 | 6.3 | marguerite noyé, Mutter 1737 (C1737a-29.3) | margueritte noyer, Mutter 1738 (C1738-39.3) | Nachname Noyé ~ Noyer (80%); Vorname Marguerite; Geburt möglich 1688–1722; gleicher Ort; anderer Ehepartner |
 | 6.3 | jean Lacassaigne, Vater 1738 (C1738-140.2) | jean Lassaignes, Zeuge/Zeugin 1740 (C1740-120.5) | Nachname Lacassaigne ~ Lassaigne (82%); Vorname Jean; Geburt möglich 1663–1722 |
@@ -6368,6 +6397,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.3 | autre [Jean benech], Vater 1731 (R1731-5.2) | jean benech, Vater der Braut 1741 (C1741-176.5) | Nachname Benech = Benech; Vorname Jean; Geburt möglich 1656–1709; anderer Ort; anderer Ehepartner |
 | 6.3 | autre [Jean benech], Vater 1731 (R1731-5.2) | Jean Benech, Bräutigam 1755 (EV1750-8.1) | Nachname Benech = Benech; Vorname Jean; Geburt möglich 1685–1715; anderer Ort; anderer Ehepartner |
 | 6.3 | Jean [boissy], Vater 1731 (R1731-8.2) | jean boissy, Vater 1738 (C1738-143.2) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1663–1715; anderer Ort; anderer Ehepartner |
+| 6.3 | Jean [boissy], Vater 1731 (R1731-8.2) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1708–1715; anderer Ort; anderer Ehepartner |
 | 6.3 | autre Jean [rousset], Vater 1733 (MS1732-14.2) | jean Rousset, Vater der Braut 1738 (C1738-14.5) | Nachname Rousset = Rousset; Vorname Jean; Geburt möglich 1658–1706; anderer Ort; anderer Ehepartner |
 | 6.3 | Jean Savi Nontou, Ehemann 1735 (MS1735-4.2) | jean savi, Vater 1740 (C1740-35.2) | Nachname Savi = Savi; Vorname Jean; Geburt möglich 1665–1717; anderer Ort; anderer Ehepartner |
 | 6.3 | jean moulet, Bräutigam 1738 (C1738-88.1) | jean moulet causon, Vater 1789 (MS1787-31.2) | Nachname Moulet = Moulet; Vorname Jean; Geburt möglich 1714–1723; anderer Ort; anderer Ehepartner |
@@ -6385,7 +6415,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.3 | Jean vaysset, verstorben 1740 (C1740-60.1) | jean veyrés, Vater 1740 (C1740-179.2) | Nachname Vaysset ~ Veyrès (82%); Vorname Jean; Geburt möglich 1678–1692; anderer Beruf; gleicher Ort |
 | 6.3 | Jean vaysset, verstorben 1740 (C1740-60.1) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Vaysset ~ Veyrès (82%); Vorname Jean; Geburt möglich 1678–1692; anderer Beruf; gleicher Ort |
 | 6.2 | pierre Lacoste, Vater 1741 (C1741-50.2) | feu pierre lacoste brassier, Vater der Braut 1788 (MS1787-9.5) | Nachname Lacoste = Lacoste; Vorname Pierre; Geburt möglich 1666–1725; anderer Beruf; anderer Ehepartner |
-| 6.2 | ieanne de loniou, Braut 1730 (U1730-2.2) | jeanne Lonjou, Mutter 1740 (C1740-143.3) | Nachname Loniou ~ Lonjou (92%); Vorname Jeanne; Geburt möglich 1690–1717; anderer Ehepartner; Lesung unsicher (U1730-2.2) |
 | 6.2 | iean bede, Zeuge/Zeugin 1730 (LC1730-2.7) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1716 |
 | 6.2 | iean bede barbe, Vater 1730 (LC1730-9.2) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1714 |
 | 6.2 | Jean bédé, Pate 1735 (MS1735-2.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1724 |
@@ -6396,22 +6425,20 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.2 | jean bedé, Zeuge/Zeugin 1740 (C1740-68.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1724 |
 | 6.2 | jean gibert, Kind 1737 (C1737a-64.1) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gibert ~ Gisbert (86%); Vorname Jean ~ Jean Pierre; Geburt 1737; anderer Ort |
 | 6.2 | Jean gibert, verstorben 1739 (C1739-34.1) | jean pierre gisbert travailleur, Vater 1788 (MS1787-11.2) | Nachname Gibert ~ Gisbert (86%); Vorname Jean ~ Jean Pierre; Geburt möglich 1713–1718; anderer Ort |
+| 6.2 | ieanne de loniou, Braut 1730 (U1730-2.2) | jeanne Lonjou, Mutter 1740 (C1740-143.3) | Nachname Loniou ~ Lonjou (92%); Vorname Jeanne; Geburt möglich 1690–1717; anderer Ehepartner; Lesung unsicher (U1730-2.2) |
 | 6.2 | pierre pagés, Bräutigam 1738 (C1738-139.1) | pierre pagés, Vater 1738 (C1738b-35.4) | Nachname Pagés = Pagès; Vorname Pierre; Geburt möglich 1668–1722; anderer Beruf; anderer Ort; anderer Ehepartner |
-| 6.2 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre conté, Vater der Braut 1737 (C1737a-38.5) | Nachname Quans ~ Conté (82%); Vorname Pierre; Geburt möglich 1652–1705; anderer Ort; Lesung unsicher (C1737a-16.4) |
 | 6.2 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Bräutigam 1740 (C1740-5.1) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1670–1723; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.2 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Vater des Bräutigams 1740 (C1740-5.2) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1708; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 6.2 | pierre quans [ruans?], Pate 1737 (C1737a-16.4) | pierre conté, Vater der Braut 1737 (C1737a-38.5) | Nachname Quans ~ Conté (82%); Vorname Pierre; Geburt möglich 1652–1705; anderer Ort; Lesung unsicher (C1737a-16.4) |
 | 6.2 | pierre [Raynal], Vater 1735 (MS1735-13.2) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1660–1719 |
 | 6.2 | pierre [Raynal], Vater 1735 (MS1735-13.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1660–1719 |
 | 6.2 | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | jean pierre rival, Pate 1741 (C1741-91.5) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1656–1726 |
-| 6.2 | francoise cabos, Mutter 1730 (R1730-20.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1715; gleicher Ort |
-| 6.2 | marie de cabos, Braut 1730 (R1730-29.2) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1717; gleicher Ort |
-| 6.2 | Catherine de cabos, Kind 1730 (R1730-54.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1730; gleicher Ort |
-| 6.2 | pierre cabos, verstorben 1737 (C1737-22.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1734–1737; gleicher Ort |
-| 6.2 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1735–1737; gleicher Ort |
-| 6.2 | Jean [Cabos], Bräutigam 1760 (S1760-1.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; gleicher Ort |
+| 6.2 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1715; anderer Ehepartner |
+| 6.2 | ieanne de delpex, Mutter 1730 (LC1730-11.3) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1715; anderer Ehepartner |
+| 6.2 | jeanne delpech, Mutter 1737 (C1737a-26.3) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1722; anderer Ehepartner |
+| 6.2 | jeanne delpech, Mutter der Braut 1737 (C1737b-51.6) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1707; anderer Ehepartner |
+| 6.2 | jeanne delpech, Mutter 1739 (C1739-77.3) | Jeanne Delpech, Braut 1752 (EV1750-13.2) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1692–1724; anderer Ehepartner |
 | 6.2 | jean gouttiere, Bräutigam 1741 (C1741-85.1) | jean gautier bordier, Zeuge/Zeugin 1788 (MS1787-19.4) | Nachname Gouttière ~ Gautier (89%); Vorname Jean; Geburt möglich 1698–1726; anderer Beruf; anderer Ort |
-| 6.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1706; anderer Beruf; anderer Ort; anderer Ehepartner |
-| 6.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1706; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 6.1 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1650–1723; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 6.1 | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | pierre rival, Zeuge/Zeugin 1742 (C1742-43.9) | Nachname Raynal ~ Rival (79%); Vorname Pierre; Geburt möglich 1652–1726; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 6.1 | Jean cassagne, Pate 1730 (R1730-40.4) | jean cassaignes, Pate 1742 (C1742-7.4) | Nachname Cassagne ~ Cassaignes (89%); Vorname Jean; Geburt möglich 1657–1723; einer unterschreibt, der andere kann es nicht |
@@ -6420,6 +6447,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.1 | marguerite delpech vefve, Braut 1731 (R1731-11.2) | Margueritte delpech, Mutter 1742 (C1742-23.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1692–1718; anderer Ort; anderer Ehepartner; Lesung unsicher (R1731-11.2) |
 | 6.1 | marguerite delpech vefve, Braut 1731 (R1731-11.2) | margueritte delpech, Mutter des Bräutigams 1742 (C1742-100.3) | Nachname Delpech = Delpech; Vorname Marguerite; Geburt möglich 1671–1712; anderer Ort; anderer Ehepartner; Lesung unsicher (R1731-11.2) |
 | 6.1 | Marie vaysset, verstorben 1740 (C1740-4.1) | Marie veyrés, Patin 1740 (C1740-179.5) | Nachname Vaysset ~ Veyrès (82%); Vorname Marie; Geburt möglich 1655–1673; wäre 1740 mindestens 67 Jahre alt |
+| 6.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine cavalié, Vater 1738 (C1738-97.2) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1663–1706; anderer Beruf; anderer Ort; anderer Ehepartner |
+| 6.1 | d'antoine cavalié, Vater des Bräutigams 1738 (C1738-9.2) | Antoine Cavalié, Bräutigam 1742 (C1742-43.1) | Nachname Cavalié = Cavalié; Vorname Antoine; Geburt möglich 1672–1706; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 6.1 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.9) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1652–1728 |
 | 6.1 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.10) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1652–1728 |
 | 6.1 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | Jean vaysset, verstorben 1740 (C1740-60.1) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1678–1692; anderer Beruf; gleicher Ort |
@@ -6436,6 +6465,12 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.1 | jeanne Miquel, Braut 1738 (C1738b-19.4) | jeanne miquel, Mutter des Bräutigams 1742 (C1742-114.3) | Nachname Miquel = Miquel; Vorname Jeanne; Geburt möglich 1678–1712; anderer Ort; anderer Ehepartner |
 | 6.1 | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | pierre Borrel, Vater 1789 (MS1787-33.2) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1714–1773; anderer Ort |
 | 6.1 | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | pierre borrel, Zeuge/Zeugin 1789 (MS1787-37.6) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1699–1774; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
+| 6.1 | francoise cabos, Mutter 1730 (R1730-20.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1715; gleicher Ort |
+| 6.1 | marie de cabos, Braut 1730 (R1730-29.2) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1717; gleicher Ort |
+| 6.1 | Catherine de cabos, Kind 1730 (R1730-54.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1730; gleicher Ort |
+| 6.1 | pierre cabos, verstorben 1737 (C1737-22.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1734–1737; gleicher Ort |
+| 6.1 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1735–1737; gleicher Ort |
+| 6.1 | Jean [Cabos], Bräutigam 1760 (S1760-1.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; gleicher Ort |
 | 6.1 | jean Moles, Vater 1738 (C1738-36.2) | jean moles, Vater der Braut 1741 (C1741-24.5) | Nachname Molès = Molès; Vorname Jean; Geburt möglich 1663–1709; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 6.1 | Jean Lacombe, Zeuge/Zeugin 1739 (C1739-14.5) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1725; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 6.1 | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | jean pierre Lacombe, Geistlicher 1771 (R1771-4.7) | Nachname Lacombe = Lacombe; Vorname Jean ~ Jean Pierre; Geburt möglich 1683–1728; anderer Beruf; einer unterschreibt, der andere kann es nicht |
@@ -6481,7 +6516,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 6.0 | jean boissy, Zeuge/Zeugin 1738 (C1738-143.4) | jean bouyssi, Vater des Bräutigams 1740 (C1740-69.2) | Nachname Boissy ~ Bouyssi (80%); Vorname Jean; Geburt möglich 1648–1708 |
 | 6.0 | Jean vidau, Vater 1741 (C1741-38.2) | jean vidal, Zeuge/Zeugin 1741 (C1741-88.4) | Nachname Vidau ~ Vidal (80%); Vorname Jean; Geburt möglich 1666–1725 |
 | 6.0 | jean bayol, Zeuge/Zeugin 1742 (C1742-44.9) | Sr Jean Bayol, Bräutigam 1757 (EV1750-4.1) | Nachname Bajol ~ Bayol (80%); Vorname Jean; Geburt möglich 1687–1728 |
-| 5.9 | jean perry, Pate 1738 (C1738-34.4) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1723; anderer Beruf |
+| 6.0 | jean perry, Pate 1738 (C1738-34.4) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1723; anderer Beruf |
 | 5.9 | jean Lassaignes, Zeuge/Zeugin 1740 (C1740-120.5) | jean cassaigne, Zeuge/Zeugin 1742 (C1742-100.11) | Nachname Lassaigne ~ Cassaignes (82%); Vorname Jean; Geburt möglich 1652–1726; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 5.9 | jean bec laboureur, Pate 1737 (C1737a-79.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bec ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1724; anderer Beruf |
 | 5.9 | jean bec laboureur, Pate 1737 (C1737a-83.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bec ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1724; anderer Beruf |
@@ -6523,10 +6558,10 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.8 | jean Lacoste laboureur, Vater 1737 (C1737a-16.2) | jean [Lacoste], Vater 1771 (R1771-5.2) | Nachname Lacoste = Lacoste; Vorname Jean; Geburt möglich 1696–1721; anderer Ort; anderer Ehepartner |
 | 5.8 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.9) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723 |
 | 5.8 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean vaysset, Zeuge/Zeugin 1742 (C1742-14.10) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723 |
-| 5.8 | jean durand marguilier, Zeuge/Zeugin 1729 (R1729b-15.6) | iean [durou], Vater 1730 (LC1730-7.2) | Nachname Durand ~ Durou (79%); Vorname Jean; Geburt möglich 1655–1714 |
-| 5.8 | jean durand marguilier, Zeuge/Zeugin 1729 (R1729b-15.6) | iean durou, Pate 1730 (LC1730-17.4) | Nachname Durand ~ Durou (79%); Vorname Jean; Geburt möglich 1645–1715 |
 | 5.8 | jean berbié, Zeuge/Zeugin 1739 (C1739-140.2) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Berbié ~ Berbier (86%); Vorname Jean; Geburt möglich 1714–1725; anderer Beruf |
 | 5.8 | jean berbié, Zeuge/Zeugin 1742 (C1742-161.10) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Berbié ~ Berbier (86%); Vorname Jean; Geburt möglich 1714–1728; anderer Beruf |
+| 5.8 | jean durand marguilier, Zeuge/Zeugin 1729 (R1729b-15.6) | iean [durou], Vater 1730 (LC1730-7.2) | Nachname Durand ~ Durou (79%); Vorname Jean; Geburt möglich 1655–1714 |
+| 5.8 | jean durand marguilier, Zeuge/Zeugin 1729 (R1729b-15.6) | iean durou, Pate 1730 (LC1730-17.4) | Nachname Durand ~ Durou (79%); Vorname Jean; Geburt möglich 1645–1715 |
 | 5.8 | jean lafite, Vater 1737 (C1737b-61.2) | jean Lafite, Ehemann 1740 (C1740-25.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 5.8 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | jean delpech, Ehemann 1740 (C1740-92.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1663–1722; gleicher Ort; anderer Ehepartner |
 | 5.8 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | jean delpech, Vater 1741 (C1741-79.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1663–1722; gleicher Ort; anderer Ehepartner |
@@ -6535,14 +6570,14 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.8 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1663–1710; gleicher Ort; anderer Ehepartner |
 | 5.8 | toinete teulieres, Braut 1737 (C1737b-51.4) | antoinette feullieres, Mutter 1771 (B1771-4.3) | Nachname Teulières ~ Feuillières (85%); Vorname Antoinette; Geburt möglich 1721–1724; anderer Ort; anderer Ehepartner |
 | 5.8 | Jean [bordes], Vater 1735 (MS1735-1.2) | jean barthe, Pate 1741 (C1741-38.4) | Nachname Bordes ~ Barthe (82%); Vorname Jean; Geburt möglich 1660–1719; anderer Ort |
-| 5.8 | pierre vizaret, verstorben 1730 (R1730-17.1) | pierre vidalet, Vater 1740 (C1740-17.2) | Nachname Viratet ~ Vidalet (79%); Vorname Pierre; Geburt möglich 1674–1686; anderer Ort; Lesung unsicher (R1730-17.1) |
-| 5.8 | pierre vizaret, verstorben 1730 (R1730-17.1) | pierre vidalet, Vater 1741 (C1741-113.2) | Nachname Viratet ~ Vidalet (79%); Vorname Pierre; Geburt möglich 1674–1686; anderer Ort; Lesung unsicher (R1730-17.1) |
+| 5.7 | pierre vizaret, verstorben 1730 (R1730-17.1) | pierre vidalet, Vater 1740 (C1740-17.2) | Nachname Viratet ~ Vidalet (79%); Vorname Pierre; Geburt möglich 1674–1686; anderer Ort; Lesung unsicher (R1730-17.1) |
+| 5.7 | pierre vizaret, verstorben 1730 (R1730-17.1) | pierre vidalet, Vater 1741 (C1741-113.2) | Nachname Viratet ~ Vidalet (79%); Vorname Pierre; Geburt möglich 1674–1686; anderer Ort; Lesung unsicher (R1730-17.1) |
 | 5.7 | jean Lacombe, Vertreter des Paten 1737 (C1737b-35.5) | Maître Lacombe, Notar 1760 (S1760-1.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1725; gleicher Ort |
 | 5.7 | iean bede, verstorben 1730 (LC1730-6.1) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1687–1697; anderer Ort |
 | 5.7 | jean theron, Vater 1738 (C1738-63.2) | jean cayrou, Zeuge/Zeugin 1741 (C1741-116.8) | Nachname Théron ~ Cayrou (79%); Vorname Jean; Geburt möglich 1663–1722 |
 | 5.7 | jean nauville, Vater 1739 (C1739-161.2) | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | Nachname Nauville ~ Rouille (79%); Vorname Jean; Geburt möglich 1664–1723 |
-| 5.7 | jeanne Roüilhé, Mutter 1740 (C1740-79.3) | jeanne nouailhe, Mutter 1741 (C1741-187.3) | Nachname Rouilhé ~ Nouailhe (82%); Vorname Jeanne; Geburt möglich 1691–1725; gleicher Ort; anderer Ehepartner |
 | 5.7 | toinete marnieres, Mutter 1730 (R1730-38.3) | toinete barrieres, Mutter 1737 (C1737a-18.3) | Nachname Marnières ~ Barrières (79%); Vorname Antoinette; Geburt möglich 1687–1715; anderer Ehepartner |
+| 5.7 | jeanne Roüilhé, Mutter 1740 (C1740-79.3) | jeanne nouailhe, Mutter 1741 (C1741-187.3) | Nachname Rouilhé ~ Nouailhe (82%); Vorname Jeanne; Geburt möglich 1691–1725; gleicher Ort; anderer Ehepartner |
 | 5.7 | jean Lacassaigne, Vater 1738 (C1738-140.2) | jean cassaignes, Pate 1742 (C1742-7.4) | Nachname Lacassaigne ~ Cassaignes (79%); Vorname Jean; Geburt möglich 1663–1722 |
 | 5.7 | jean richard brassier, Pate 1737 (C1737a-48.4) | jean ricaud dit gamnax, Ehemann 1738 (MS1737-19.2) | Nachname Richard ~ Ricaud (79%); Vorname Jean; Geburt möglich 1652–1720 |
 | 5.7 | ianetoun de delpeh, Mutter 1730 (LC1730-8.3) | jeanne delpech, Mutter 1737 (C1737a-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1687–1715; anderer Ort; anderer Ehepartner |
@@ -6554,8 +6589,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.7 | ieanne de delpex, Mutter 1730 (LC1730-11.3) | jeanne delpech, Mutter 1739 (C1739-77.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1689–1715; anderer Ort; anderer Ehepartner |
 | 5.7 | ieanne de delpex, Mutter 1730 (LC1730-11.3) | jeanne delpech, Mutter des Bräutigams 1741 (C1741-26.3) | Nachname Delpech = Delpech; Vorname Jeanne; Geburt möglich 1680–1711; anderer Ort; anderer Ehepartner |
 | 5.7 | jean Lacoste, Pate 1739 (C1739-178.4) | jean Laroche, Vater der Braut 1742 (C1742-72.5) | Nachname Lacoste ~ Laroche (85%); Vorname Jean; Geburt möglich 1654–1710; anderer Beruf |
-| 5.6 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1723; anderer Beruf |
-| 5.6 | pierre Rival, Pate 1738 (C1738-90.4) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1724; anderer Beruf |
 | 5.6 | Gisbert, Geistlicher 1729 (R1729-1.7) | Jean gisbert, Pate 1734 (MS1732-22.4) | Nachname Gisbert = Gisbert; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1705 |
 | 5.6 | s.r antoine larrieu, Zeuge/Zeugin 1729 (R1729b-6.6) | Larrieu, Notar 1771 (EV1750-2.3) | Nachname Larrieu = Larrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1686–1715 |
 | 5.6 | marie lagarde, Patin 1729 (R1729b-15.5) | Lagarde, unterschreibt mit 1730 (R1730-48.6) | Nachname Lagarde = Lagarde; Vorname fehlt bei einem Eintrag; Geburt möglich 1644–1716 |
@@ -6664,6 +6697,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.6 | J. baptiste gerlié, Geistlicher 1741 (C1741-62.7) | m<onsieu>r gerlié, erwähnt 1742 (C1742-170.5) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1653–1717 |
 | 5.6 | pierre boyssi, Zeuge/Zeugin 1741 (C1741-70.4) | de boyssi, Geistlicher 1742 (C1742-8.7) | Nachname Boyssi = de Boyssi; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718 |
 | 5.6 | raymond marciel, Zeuge/Zeugin 1741 (C1741-72.4) | le nommé marciel, erwähnt 1771 (B1771-3.6) | Nachname Marciel = Marciel; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1727 |
+| 5.6 | m<ada>me gerlié, erwähnt 1741 (C1741-163.2) | Dem.lle Jeanne gerlié[?], Braut 1769 (EV1750-15.2) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1709–1727 |
 | 5.6 | jean Michel palmié, Pate 1741 (C1741-178.4) | un fils [Palmié], erwähnt 1706 (S1908-20.1) | Nachname Palmié = Palmié; Vorname fehlt bei einem Eintrag; Geburt 1706 |
 | 5.6 | jean Michel palmié, Pate 1741 (C1741-178.4) | Palmié l'aîné de Campieu, erwähnt 1782 (S1908-26.1) | Nachname Palmié = Palmié; Vorname fehlt bei einem Eintrag; Geburt möglich 1692–1734 |
 | 5.6 | raymond paris, Zeuge/Zeugin 1741 (C1741-182.4) | paris, erwähnt 1742 (C1742-113.11) | Nachname Paris = Paris; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1727 |
@@ -6680,6 +6714,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.6 | Jean Thuet, erwähnt 1766 (S1908-8.2) | les Thuet, erwähnt 1734 (S1908-22.1) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1720 |
 | 5.6 | Jacques Thuet, erwähnt 1766 (S1908-8.3) | les Thuet, erwähnt 1734 (S1908-22.1) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1720 |
 | 5.6 | Jacques Thuet, erwähnt 1765 (S1908-25.3) | Citoyen Thuet, erwähnt 1797 (C1797-2.3) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1707–1751 |
+| 5.6 | pierre rival hote, Zeuge/Zeugin 1737 (C1737a-59.7) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1723; anderer Beruf |
+| 5.6 | pierre Rival, Pate 1738 (C1738-90.4) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1724; anderer Beruf |
 | 5.6 | jean Rigal, Vater 1738 (C1738-17.2) | jean pierre rival, Pate 1739 (C1739-111.4) | Nachname Rigal ~ Rival (80%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
 | 5.6 | jean Rigal, Vater 1738 (C1738-17.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Rigal ~ Rival (80%); Vorname Jean ~ Jean-Pierre; Geburt möglich 1663–1722 |
 | 5.6 | Jean baptiste vidal, Vater des Bräutigams 1741 (C1741-62.2) | jean vidau, Zeuge/Zeugin 1741 (C1741-153.3) | Nachname Vidal ~ Vidau (80%); Vorname Jean-Baptiste ~ Jean; Geburt möglich 1651–1709 |
@@ -6716,6 +6752,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.5 | Jean [boissy], Vater 1731 (R1731-8.2) | Jean bouyssi, Pate 1742 (C1742-59.4) | Nachname Boissy ~ Bouyssi (80%); Vorname Jean; Geburt möglich 1657–1715; anderer Ort |
 | 5.5 | jean salvi boulanger, Vater 1737 (C1737a-11.2) | jean savi, Zeuge/Zeugin 1737 (C1737a-38.10) | Nachname Salvi ~ Savi (80%); Vorname Jean; Geburt möglich 1662–1721; anderer Ort |
 | 5.5 | jean boissy, Vater 1738 (C1738-143.2) | Jean bouyssi, Pate 1742 (C1742-59.4) | Nachname Boissy ~ Bouyssi (80%); Vorname Jean; Geburt möglich 1663–1722; anderer Ort |
+| 5.5 | Jean bouyssi, Pate 1742 (C1742-59.4) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Bouyssi ~ Boissy (80%); Vorname Jean; Geburt möglich 1708–1735; anderer Ort |
 | 5.4 | jean peyret moulis, Zeuge/Zeugin 1737 (MS1737-4.8) | Jean Moulet, verstorben 1738 (C1738-135.1) | Nachname Moulis ~ Moulet (85%); Vorname Jean; Geburt möglich 1648–1668; wäre 1737 mindestens 69 Jahre alt |
 | 5.4 | jean Lonjon, Vertreter des Paten 1741 (C1741-39.5) | jean danjou, Zeuge/Zeugin 1741 (C1741-194.10) | Nachname Lonjou ~ Danjou (85%); Vorname Jean; Geburt möglich 1656–1727; einer unterschreibt, der andere kann es nicht |
 | 5.4 | jean danjou, Zeuge/Zeugin 1741 (C1741-194.10) | Jean Lonjou, Pate 1742 (C1742-36.4) | Nachname Danjou ~ Lonjou (85%); Vorname Jean; Geburt möglich 1657–1727; einer unterschreibt, der andere kann es nicht |
@@ -6727,45 +6764,32 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.3 | iean terrieu coucharlet, verstorben 1730 (LC1730-1.1) | jean delrieu, Vater 1737 (C1737b-36.2) | Nachname Terrieu ~ Delrieu (79%); Vorname Jean; Geburt möglich 1662–1716; anderer Ort |
 | 5.3 | iean laporte, Zeuge/Zeugin 1730 (LC1730-4.5) | jean lacoste tailleur, Zeuge/Zeugin 1789 (MS1787-41.4) | Nachname Laporte ~ Lacoste (79%); Vorname Jean; Geburt möglich 1699–1716; wäre 1789 mindestens 73 Jahre alt; beide Male Zeuge |
 | 5.3 | iean laporte, Zeuge/Zeugin 1730 (LC1730-4.5) | jean lacoste, Zeuge/Zeugin 1789 (MS1787-40.4) | Nachname Laporte ~ Lacoste (79%); Vorname Jean; Geburt möglich 1699–1716; wäre 1789 mindestens 73 Jahre alt; beide Male Zeuge |
-| 5.3 | jeanne moulis, Mutter des Bräutigams 1737 (MS1737-4.4) | jeanne moulet, Mutter 1742 (C1742-63.3) | Nachname Moulis ~ Moulet (85%); Vorname Jeanne; Geburt möglich 1692–1707; anderer Ehepartner |
-| 5.3 | iean durou, Kind 1730 (LC1730-17.1) | jean durand, Zeuge/Zeugin 1789 (MS1787-43.5) | Nachname Durou ~ Durand (79%); Vorname Jean; Geburt 1730; anderer Ort |
 | 5.3 | jean berbié, Pate 1738 (C1738-22.4) | jean Berbier charpentier, Vater 1789 (MS1787-35.2) | Nachname Berbié ~ Berbier (86%); Vorname Jean; Geburt möglich 1714–1731; einer unterschreibt, der andere kann es nicht |
+| 5.3 | iean durou, Kind 1730 (LC1730-17.1) | jean durand, Zeuge/Zeugin 1789 (MS1787-43.5) | Nachname Durou ~ Durand (79%); Vorname Jean; Geburt 1730; anderer Ort |
 | 5.3 | autre [Jean lafite], Vater 1730 (R1730-1.2) | jean lafite, Vater 1737 (C1737b-61.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1662–1714; anderer Ort; anderer Ehepartner |
 | 5.3 | autre [Jean lafite], Vater 1730 (R1730-1.2) | jean lafite brassier, Bräutigam 1738 (MS1737-23.1) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1668–1714; anderer Ort; anderer Ehepartner |
 | 5.3 | autre [Jean lafite], Vater 1730 (R1730-1.2) | jean Lafite, Ehemann 1740 (C1740-25.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1655–1714; anderer Ort; anderer Ehepartner |
 | 5.3 | autre [Jean lafite], Vater 1730 (R1730-1.2) | autre jean lafitte laboureur, Vater 1755 (MS1755-6.2) | Nachname Lafite = Lafite; Vorname Jean; Geburt möglich 1680–1714; anderer Ort; anderer Ehepartner |
+| 5.3 | jeanne moulis, Mutter des Bräutigams 1737 (MS1737-4.4) | jeanne moulet, Mutter 1742 (C1742-63.3) | Nachname Moulis ~ Moulet (85%); Vorname Jeanne; Geburt möglich 1692–1707; anderer Ehepartner |
 | 5.3 | jean Lugan Laboureur, Vater des Bräutigams 1737 (C1737-11.3) | jean Lugan, Vater des Bräutigams 1740 (C1740-130.2) | Nachname Lugan = Lugan; Vorname Jean; Geburt möglich 1630–1705; anderer Beruf; anderer Ort; anderer Ehepartner |
+| 5.3 | jean boissy, Vater 1738 (C1738-143.2) | jean Boissy, Bräutigam 1778 (EV1750-12.1) | Nachname Boissy = Boissy; Vorname Jean; Geburt möglich 1708–1722; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 5.3 | Jean vaysset, verstorben 1740 (C1740-60.1) | jean veyrés, Pate 1740 (C1740-176.4) | Nachname Vaysset ~ Veyrès (82%); Vorname Jean; Geburt möglich 1678–1692; anderer Beruf |
-| 5.3 | jeanne de novalles, Mutter 1729 (R1729b-17.3) | jeanne noualhe, Braut 1741 (C1741-26.4) | Nachname Novalles ~ Noualhe (87%); Vorname Jeanne; Geburt möglich 1681–1714; anderer Ort; anderer Ehepartner |
-| 5.2 | jean sol, Pate 1738 (C1738-108.4) | jean sales, Ehemann 1740 (C1740-164.2) | Nachname Sol ~ Salles (82%); Vorname Jean; Geburt möglich 1653–1722; anderer Beruf |
+| 5.3 | jean sol, Pate 1738 (C1738-108.4) | jean sales, Ehemann 1740 (C1740-164.2) | Nachname Sol ~ Salles (82%); Vorname Jean; Geburt möglich 1653–1722; anderer Beruf |
+| 5.2 | jeanne de novalles, Mutter 1729 (R1729b-17.3) | jeanne noualhe, Braut 1741 (C1741-26.4) | Nachname Novalles ~ Noualhe (87%); Vorname Jeanne; Geburt möglich 1681–1714; anderer Ort; anderer Ehepartner |
 | 5.2 | jean bedé, Pate 1740 (C1740-75.4) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1724; anderer Beruf |
-| 5.2 | jeanne Lapise, Mutter 1738 (C1738-83.3) | jeanne Lapile, Mutter 1742 (C1742-69.3) | Nachname Lapise ~ Lapeile (79%); Vorname Jeanne; Geburt möglich 1692–1723; gleicher Ort; anderer Ehepartner |
 | 5.2 | jean sauseres, verstorben 1729 (R1729b-3.1) | jean Lasserre, Vater der Braut 1738 (C1738-15.5) | Nachname Sauzeres ~ Lasserre (79%); Vorname Jean; Geburt möglich 1639–1706; anderer Ort |
 | 5.2 | Jean Laserre, Kind 1740 (C1740-119.1) | jean teysseiré sergier, Vater des Bräutigams 1789 (MS1787-34.3) | Nachname Lasserre ~ Teysseyre (79%); Vorname Jean; Geburt 1740; anderer Ort |
+| 5.2 | jeanne Lapise, Mutter 1738 (C1738-83.3) | jeanne Lapile, Mutter 1742 (C1742-69.3) | Nachname Lapise ~ Lapeile (79%); Vorname Jeanne; Geburt möglich 1692–1723; gleicher Ort; anderer Ehepartner |
 | 5.2 | jean Lacassaigne, Zeuge/Zeugin 1739 (C1739-124.4) | jean cassaigne, Zeuge/Zeugin 1742 (C1742-100.11) | Nachname Lacassaigne ~ Cassaignes (79%); Vorname Jean; Geburt möglich 1652–1725; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 5.2 | jean Lacassaigne, Zeuge/Zeugin 1741 (C1741-138.4) | jean cassaigne, Zeuge/Zeugin 1742 (C1742-100.11) | Nachname Lacassaigne ~ Cassaignes (79%); Vorname Jean; Geburt möglich 1652–1727; einer unterschreibt, der andere kann es nicht; beide Male Zeuge |
 | 5.2 | Pierre Boudet, erwähnt 1764 (S1908-24.3) | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | Nachname Boudet ~ Bonnet (82%); Vorname Pierre; Geburt möglich 1704–1705; wäre 1788 mindestens 83 Jahre alt; anderer Ort |
 | 5.2 | marie Aymard, Mutter 1737 (C1737-1.3) | Marie Magnard, Mutter 1739 (C1739-145.3) | Nachname Aymard ~ Maynard (79%); Vorname Marie; Geburt möglich 1689–1722; gleicher Ort; anderer Ehepartner |
-| 5.2 | pierre raynal, Vater 1740 (C1740-51.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1665–1724; anderer Beruf |
 | 5.2 | jean miquel, Vater 1737 (C1737b-43.2) | jean Miquel, Ehemann 1740 (C1740-4.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 5.2 | jean miquel, Vater 1737 (C1737b-43.2) | jean miquel, Ehemann 1741 (C1741-46.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1662–1721; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 5.2 | jean Miquel, Ehemann 1740 (C1740-4.2) | jean miquel, Ehemann 1741 (C1741-46.2) | Nachname Miquel = Miquel; Vorname Jean; Geburt möglich 1631–1722; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 5.2 | pierre raynal, Vater 1740 (C1740-51.2) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1665–1724; anderer Beruf |
 | 5.2 | sieur pierre fournier grefier, Vater 1737 (C1737a-49.2) | pierre fournié, Bräutigam 1742 (C1742-114.1) | Nachname Fournié = Fournié; Vorname Pierre; Geburt möglich 1672–1721; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 5.2 | pierre fournié, Vater 1742 (C1742-90.2) | pierre fournié, Bräutigam 1742 (C1742-114.1) | Nachname Fournié = Fournié; Vorname Pierre; Geburt möglich 1672–1726; anderer Beruf; anderer Ort; anderer Ehepartner |
-| 5.2 | Jean cabos sarger, Bräutigam 1730 (R1730-13.1) | Sr Cabos, erwähnt 1734 (MS1732-21.6) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1660–1715 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos cordonier, Zeuge/Zeugin 1737 (C1737-11.10) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | autre pierre cabos tisseran, Vater 1737 (C1737-22.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | Etiene cabos, Pate 1737 (C1737b-11.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | d'étienne cabos, Vater 1741 (C1741-126.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1666–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean son frere, erwähnt 1741 (C1741-197.6) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1720 |
-| 5.2 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1696–1720 |
-| 5.2 | Etiene cabos, Pate 1737 (C1737b-11.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1730; anderer Beruf; gleicher Ort |
-| 5.2 | marie Cabos, Braut 1771 (EV1750-2.2) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1711–1757 |
-| 5.1 | pierre rival, Pate 1738 (C1738-42.4) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
-| 5.1 | pierre Rival, Pate 1738 (C1738-90.4) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 5.1 | Gerlié Curé, Geistlicher 1731 (MS1731-0.1) | A Gerlié, unterschreibt mit 1741 (C1741-89.12) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1707; Lesung unsicher (C1741-89.12) |
 | 5.1 | Mr Morét ptre, Geistlicher 1732 (MS1731-18.4) | jean moret, Zeuge/Zeugin 1741 (C1741-62.11) | Nachname Moret = Moret; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1708; anderer Ort |
 | 5.1 | Pierre Rey, Kind 1731 (R1731-31.1) | des Rey, erwähnt 1771 (S1908-10.1) | Nachname Rey = Rey; Vorname fehlt bei einem Eintrag; Geburt 1731; anderer Ort |
@@ -6815,6 +6839,8 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.1 | le Capdétou Thuet, erwähnt 1765 (S1908-25.2) | Jean Thuet, erwähnt 1793 (S1908-27.1) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1703–1751; anderer Ort |
 | 5.1 | le Capdétou Thuet, erwähnt 1765 (S1908-25.2) | Citoyen Thuet, erwähnt 1797 (C1797-2.3) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1707–1751; anderer Ort |
 | 5.1 | Palmié l'aîné de Campieu, erwähnt 1782 (S1908-26.1) | pierre palmié, Vater 1788 (MS1787-15.2) | Nachname Palmié = Palmié; Vorname fehlt bei einem Eintrag; Geburt möglich 1713–1768; anderer Ort |
+| 5.1 | pierre rival, Pate 1738 (C1738-42.4) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
+| 5.1 | pierre Rival, Pate 1738 (C1738-90.4) | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1653–1726; einer unterschreibt, der andere kann es nicht |
 | 5.1 | Jean seguy, Bräutigam 1730 (R1730-28.1) | jean joseph segur, Pate 1740 (C1740-167.4) | Nachname Seguy ~ Ségur (80%); Vorname Jean ~ Jean-Joseph; Geburt möglich 1660–1715; anderer Ort |
 | 5.1 | jean pierre salvi, Kind 1739 (C1739-111.1) | jean savi, Pate 1789 (MS1787-31.4) | Nachname Salvi ~ Savi (80%); Vorname Jean-Pierre ~ Jean; Geburt 1739; anderer Ort |
 | 5.1 | monsieur martin pretre, Geistlicher 1730 (LC1730-13.4) | jean martin, Pate 1730 (R1730-45.4) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1645–1706 |
@@ -6854,6 +6880,21 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.1 | jean veyrés cordonier, Pate 1737 (C1737a-44.4) | Jean vaysset, verstorben 1740 (C1740-60.1) | Nachname Veyrès ~ Vaysset (82%); Vorname Jean; Geburt möglich 1678–1692; anderer Beruf |
 | 5.1 | ean ouiol illegitime, Kind 1730 (U1730-7.1) | jean pujol, Beamter 1797 (C1797-0.1) | Nachname Poujol ~ Pujol (83%); Vorname Jean; Geburt 1730; wäre 1797 mindestens 67 Jahre alt |
 | 5.1 | jean auguié, Vater 1771 (B1771-12.2) | jean alguié, verstorben 1797 (C1797-6.1) | Nachname Auguié ~ Alguié (83%); Vorname Jean; Geburt möglich 1749–1755; anderer Beruf; anderer Ort |
+| 5.1 | Jean cabos sarger, Bräutigam 1730 (R1730-13.1) | Sr Cabos, erwähnt 1734 (MS1732-21.6) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1660–1715 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos cordonier, Zeuge/Zeugin 1737 (C1737-11.10) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | autre pierre cabos tisseran, Vater 1737 (C1737-22.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | Etiene cabos, Pate 1737 (C1737b-11.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1649–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | d'étienne cabos, Vater 1741 (C1741-126.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1666–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean son frere, erwähnt 1741 (C1741-197.6) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1682–1720 |
+| 5.1 | Sr Cabos, erwähnt 1734 (MS1732-21.6) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1696–1720 |
+| 5.1 | Etiene cabos, Pate 1737 (C1737b-11.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1730; anderer Beruf; gleicher Ort |
+| 5.1 | marie Cabos, Braut 1771 (EV1750-2.2) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1711–1757 |
+| 5.1 | jeanne cabos, Braut 1778 (EV1750-12.2) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1718–1757 |
 | 5.0 | jean grimal, Vater des Bräutigams 1738 (C1738-120.2) | jean grimal, Bräutigam 1742 (C1742-72.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1672–1706; anderer Ort; anderer Ehepartner |
 | 5.0 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean veyrés, Vater des Bräutigams 1740 (C1740-5.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1708; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 5.0 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean veyrés, Vater des Bräutigams 1740 (C1740-5.2) | Nachname Veyrès = Veyrès; Vorname Jean; Geburt möglich 1662–1708; anderer Beruf; anderer Ort; anderer Ehepartner |
@@ -6865,11 +6906,11 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 5.0 | pierre massip, Vater 1738 (C1738-101.2) | pierre Massip laboureur, Vater 1755 (MS1755-5.2) | Nachname Massip = Massip; Vorname Pierre; Geburt möglich 1680–1722; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.9 | Jean castel, Pate 1731 (R1731-7.4) | jean costes, Bräutigam 1741 (C1741-89.1) | Nachname Castel ~ Costes (85%); Vorname Jean; Geburt möglich 1671–1724; anderer Ort; einer unterschreibt, der andere kann es nicht |
 | 4.9 | noble jean Antoine de Turene Lapere marquis de sales, Pate 1738 (C1738-52.4) | jean durand, Zeuge/Zeugin 1789 (MS1787-43.5) | Nachname de Turenne ~ Durand (79%); Vorname Jean-Antoine ~ Jean; Geburt möglich 1699–1731; Lesung unsicher (C1738-52.4) |
-| 4.9 | jean Estaries, Pate 1737 (C1737b-9.4) | jean Estarios, Pate 1741 (C1741-64.4) | Nachname Estaries ~ Estarios (88%); Vorname Jean; Geburt möglich 1656–1730; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 4.9 | françoise Andrieu, Mutter 1737 (C1737-5.3) | [And]rieu, verstorben 1737 (C1737b-46.1) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; gleicher Ort; Lesung unsicher (C1737b-46.1) |
 | 4.9 | françoise Andrieu, Mutter 1737 (C1737b-42.3) | [And]rieu, verstorben 1737 (C1737b-46.1) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; gleicher Ort; Lesung unsicher (C1737b-46.1) |
 | 4.9 | [And]rieu, verstorben 1737 (C1737b-46.1) | catherine andrieu, Mutter 1738 (C1738-43.3) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1723; gleicher Ort; Lesung unsicher (C1737b-46.1) |
 | 4.9 | [And]rieu, verstorben 1737 (C1737b-46.1) | Anne Andrieu, Mutter 1739 (C1739-54.3) | Nachname Andrieu = Andrieu; Vorname fehlt bei einem Eintrag; Geburt möglich 1689–1723; gleicher Ort; Lesung unsicher (C1737b-46.1) |
+| 4.9 | jean Estaries, Pate 1737 (C1737b-9.4) | jean Estarios, Pate 1741 (C1741-64.4) | Nachname Estaries ~ Estarios (88%); Vorname Jean; Geburt möglich 1656–1730; anderer Beruf; einer unterschreibt, der andere kann es nicht |
 | 4.9 | Jean Boissy, Pate 1729 (R1729b-11.4) | de boyssi, Geistlicher 1742 (C1742-8.7) | Nachname Boissy ~ de Boyssi (96%); Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718 |
 | 4.9 | pierre lafon, Pate 1730 (R1730-10.4) | Lafont ptre et vicaire de St Sernin, Geistlicher 1735 (MS1735-0.3) | Nachname Lafon ~ Lafont (96%); Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1711 |
 | 4.9 | pierre lafon, Pate 1730 (R1730-10.4) | pasteur Lafond, Geistlicher 1760 (S1760-2.3) | Nachname Lafon ~ Lafond (96%); Vorname fehlt bei einem Eintrag; Geburt möglich 1672–1723 |
@@ -6995,28 +7036,16 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.7 | jean souillé, Zeuge/Zeugin 1738 (C1738-139.7) | jerome Roüilhé, Pate 1740 (C1740-79.4) | Nachname Souillé ~ Rouilhé (87%); Vorname Jean ~ Jérôme; Geburt möglich 1655–1724; anderer Beruf; anderer Ort |
 | 4.7 | hugues pouzergues, Zeuge/Zeugin 1730 (R1730-7.4) | pouselgues, Zeuge/Zeugin 1741 (C1741-181.3) | Nachname Pouzergues ~ Pouzelgues (90%); Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1716; beide Male Zeuge |
 | 4.7 | Jean bédé munier de tréillou, erwähnt 1735 (MS1735-2.6) | jean Bée, Vater 1740 (C1740-136.3) | Nachname Bedé ~ Bée (85%); Vorname Jean; Geburt möglich 1665–1721; anderer Beruf; anderer Ort |
+| 4.7 | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname Jean; Geburt möglich 1696–1736; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.7 | autre jean veyrés [...] de tailleur, Vater 1737 (C1737a-44.2) | jean pierre veyrés, Vater 1739 (C1739-167.2) | Nachname Veyrès = Veyrès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1664–1721; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.7 | jean veyrés cordonier, Vater 1737 (C1737a-52.2) | jean pierre veyrés, Vater 1739 (C1739-167.2) | Nachname Veyrès = Veyrès; Vorname Jean ~ Jean-Pierre; Geburt möglich 1664–1721; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.7 | jean pierre veyrés, Vater 1739 (C1739-167.2) | jean veyrés, Ehemann 1741 (C1741-149.2) | Nachname Veyrès = Veyrès; Vorname Jean-Pierre ~ Jean; Geburt möglich 1664–1723; anderer Beruf; anderer Ort; anderer Ehepartner |
+| 4.7 | marie cournut, Braut 1738 (C1738-88.4) | marie coustut, Mutter des Bräutigams 1741 (C1741-24.3) | Nachname Cournut ~ Coustut (79%); Vorname Marie; Geburt möglich 1678–1711; gleicher Ort; anderer Ehepartner; Lesung unsicher (C1741-24.3) |
 | 4.7 | Jacques l'hopital, Kind 1734 (MS1732-19.1) | mr l'hopital cadet, erwähnt 1789 (MS1787-30.6) | Nachname Lhospital ~ Lhôpital (95%); Vorname fehlt bei einem Eintrag; Geburt 1734 |
 | 4.7 | Mathurin combarieu, Pate 1739 (C1739-159.4) | Combarieu vicaire, Geistlicher 1787 (MS1787-7.6) | Nachname Combarieu ~ Combarrieu (95%); Vorname fehlt bei einem Eintrag; Geburt möglich 1699–1732 |
 | 4.7 | Lhospital de Gouzes, erwähnt 1794 (S1908-29.1) | mr l'hopital cadet, erwähnt 1789 (MS1787-30.6) | Nachname Lhospital ~ Lhôpital (95%); Vorname fehlt bei einem Eintrag; Geburt möglich 1704–1775 |
-| 4.7 | marie cournut, Braut 1738 (C1738-88.4) | marie coustut, Mutter des Bräutigams 1741 (C1741-24.3) | Nachname Cournut ~ Coustut (79%); Vorname Marie; Geburt möglich 1678–1711; gleicher Ort; anderer Ehepartner; Lesung unsicher (C1741-24.3) |
 | 4.7 | pierre raynal, Zeuge/Zeugin 1740 (C1740-51.4) | jean pierre rival, Pate 1742 (C1742-65.4) | Nachname Raynal ~ Rival (79%); Vorname Pierre ~ Jean-Pierre; Geburt möglich 1657–1726; einer unterschreibt, der andere kann es nicht |
 | 4.7 | jean isaac teulieres, Vater 1741 (C1741-67.2) | jean teulieres briquetier, Vater 1789 (MS1787-42.2) | Nachname Teulières = Teulières; Vorname Jean-Isaac ~ Jean; Geburt möglich 1714–1725; anderer Beruf; anderer Ehepartner |
-| 4.7 | pierre cabos, verstorben 1737 (C1737-22.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1734–1737; anderer Ort |
-| 4.7 | demoiselle jeanne cabos, Mutter 1737 (C1737a-21.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; anderer Ort |
-| 4.7 | marie cabos, Mutter 1737 (C1737a-35.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; anderer Ort |
-| 4.7 | Margueritte cabos, Braut 1740 (C1740-5.4) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1727; anderer Ort |
-| 4.7 | Margueritte cabos, Kind 1740 (C1740-29.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1740; anderer Ort |
-| 4.7 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1735–1738; anderer Ort |
-| 4.7 | Jean pierre cabos, Kind 1741 (C1741-197.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1741; anderer Ort |
-| 4.7 | Marie Anne cabos, Kind 1742 (C1742-120.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1742; anderer Ort |
-| 4.7 | Pierre Cabos, Kind 1747 (C1747-7.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1747; anderer Ort |
-| 4.7 | un Cabos, verstorben 1769 (S1908-9.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
-| 4.7 | un Cabos, verstorben 1769 (S1908-9.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1752; anderer Ort |
-| 4.7 | le frère aîné, erwähnt 1775 (S1908-11.2) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
-| 4.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre Raynal, Vater 1740 (C1740-80.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1705; gleicher Ort; anderer Ehepartner |
 | 4.6 | Liausu juge royal de Caussade, Beamter 1730 (LC1730-0.2) | joseph Liausu, Pate 1737 (C1737b-43.4) | Nachname Liausu = Liausu; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1706; anderer Beruf |
 | 4.6 | Gerlié Curé, Geistlicher 1731 (MS1731-0.1) | sr arnaud gerlié Marchant, Zeuge/Zeugin 1731 (MS1731-2.3) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1643–1707; anderer Beruf |
 | 4.6 | sr arnaud gerlié Marchant, Zeuge/Zeugin 1731 (MS1731-2.3) | Gerlié curé de St Sernin, Geistlicher 1736 (MS1735-27.4) | Nachname Gerlié = Gerlié; Vorname fehlt bei einem Eintrag; Geburt möglich 1648–1712; anderer Beruf |
@@ -7031,19 +7060,32 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.6 | Jean Thuet, erwähnt 1766 (S1908-8.2) | Citoyen Thuet, erwähnt 1797 (C1797-2.3) | Nachname Thuet = Thuet; Vorname fehlt bei einem Eintrag; Geburt möglich 1707–1752; anderer Beruf |
 | 4.6 | guillaume delpech, Zeuge/Zeugin 1737 (C1737b-8.3) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1723; gleicher Ort |
 | 4.6 | guillaume delpech, Zeuge/Zeugin 1737 (C1737b-8.3) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1723; gleicher Ort |
+| 4.6 | guillaume delpech, Zeuge/Zeugin 1737 (C1737b-8.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723; gleicher Ort |
+| 4.6 | guillaume delpech, Zeuge/Zeugin 1737 (C1737b-8.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723; gleicher Ort |
 | 4.6 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1722; gleicher Ort |
 | 4.6 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1722; gleicher Ort |
+| 4.6 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1722; gleicher Ort |
+| 4.6 | jean delpech Ladaunague, Vater 1738 (C1738-69.2) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1722; gleicher Ort |
 | 4.6 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1724; gleicher Ort |
 | 4.6 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1724; gleicher Ort |
+| 4.6 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1724; gleicher Ort |
+| 4.6 | Monsieur jean delpech bourgeois de caussade, Zeuge/Zeugin 1738 (MS1737-22.6) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1724; gleicher Ort |
 | 4.6 | jean delpech, Kind 1738 (C1738-96.1) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt 1738; gleicher Ort |
 | 4.6 | françois delpech, Vater 1742 (C1742-156.2) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1726; gleicher Ort |
 | 4.6 | françois delpech, Vater 1742 (C1742-156.2) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1726; gleicher Ort |
+| 4.6 | françois delpech, Vater 1742 (C1742-156.2) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1726; gleicher Ort |
+| 4.6 | françois delpech, Vater 1742 (C1742-156.2) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1726; gleicher Ort |
 | 4.6 | l'autre S.r pierre delpech, Vertreter des Paten 1747 (C1747-7.5) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1735; gleicher Ort |
 | 4.6 | l'autre S.r pierre delpech, Vertreter des Paten 1747 (C1747-7.5) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1735; gleicher Ort |
+| 4.6 | l'autre S.r pierre delpech, Vertreter des Paten 1747 (C1747-7.5) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728; gleicher Ort |
+| 4.6 | l'autre S.r pierre delpech, Vertreter des Paten 1747 (C1747-7.5) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728; gleicher Ort |
 | 4.6 | Antoine Michel delpech, Kind 1739 (C1739-110.1) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt 1739; gleicher Ort |
 | 4.6 | pierre delpech, Kind 1741 (C1741-81.1) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt 1741; gleicher Ort |
 | 4.6 | raymond delpech, Zeuge/Zeugin 1741 (C1741-136.3) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1727; gleicher Ort |
 | 4.6 | raymond delpech, Zeuge/Zeugin 1741 (C1741-136.3) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1727; gleicher Ort |
+| 4.6 | raymond delpech, Zeuge/Zeugin 1741 (C1741-136.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1727; gleicher Ort |
+| 4.6 | raymond delpech, Zeuge/Zeugin 1741 (C1741-136.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1727; gleicher Ort |
+| 4.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre Raynal, Vater 1740 (C1740-80.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1705; gleicher Ort; anderer Ehepartner |
 | 4.6 | jean vidau charpantier, Vater 1737 (C1737a-9.2) | jean antoine vidal brassier, Zeuge/Zeugin 1737 (C1737a-17.3) | Nachname Vidau ~ Vidal (80%); Vorname Jean ~ Jean Antoine; Geburt möglich 1662–1721; anderer Beruf |
 | 4.6 | jean Loüis Auteserre, Pate 1739 (C1739-56.4) | jacques Louis teysseyré brassier, Bräutigam 1789 (MS1787-34.1) | Nachname Auteserre ~ Teysseyre (80%); Vorname Jean-Louis ~ Jacques Louis; Geburt möglich 1719–1732; anderer Beruf |
 | 4.6 | jean Loüis Auteserre, Pate 1739 (C1739-56.4) | jean teysseiré sergier, Vater des Bräutigams 1789 (MS1787-34.3) | Nachname Auteserre ~ Teysseyre (80%); Vorname Jean-Louis ~ Jean; Geburt möglich 1679–1732; anderer Beruf |
@@ -7082,7 +7124,28 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.6 | paul fournié, verstorben 1741 (C1741-119.1) | Fournié, erwähnt 1682 (S2019-1.3) | Nachname Fournié = Fournié; Vorname fehlt bei einem Eintrag; Geburt möglich 1651–1668; anderer Beruf; gleicher Ort |
 | 4.6 | pierre fournié, Vater 1742 (C1742-90.2) | Fournié, erwähnt 1682 (S2019-1.3) | Nachname Fournié = Fournié; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1668; anderer Beruf; gleicher Ort |
 | 4.6 | jean neuville, Pate 1737 (C1737b-53.4) | jean rouille, Zeuge/Zeugin 1742 (C1742-12.9) | Nachname Naville ~ Rouille (81%); Vorname Jean; Geburt möglich 1652–1728; einer unterschreibt, der andere kann es nicht |
+| 4.6 | jean Aboulene, Zeuge/Zeugin 1740 (C1740-93.3) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1726 |
+| 4.6 | pierre Aboulene, Zeuge/Zeugin 1740 (C1740-93.4) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1726 |
+| 4.6 | pierre Aboulene, Bräutigam 1742 (C1742-44.1) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1727 |
+| 4.6 | jean Aboulene, Zeuge/Zeugin 1742 (C1742-44.7) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1728 |
+| 4.6 | Arnaud Aboulene, Zeuge/Zeugin 1742 (C1742-95.8) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1728 |
 | 4.6 | pierre bonet, Zeuge/Zeugin 1788 (MS1787-9.8) | pierre borrel, Ehemann 1788 (MS1787-17.2) | Nachname Bonnet ~ Borrel (78%); Vorname Pierre; Geburt möglich 1698–1770; anderer Ort; einer unterschreibt, der andere kann es nicht |
+| 4.6 | pierre cabos, verstorben 1737 (C1737-22.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1734–1737; anderer Ort |
+| 4.6 | demoiselle jeanne cabos, Mutter 1737 (C1737a-21.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; anderer Ort |
+| 4.6 | marie cabos, Mutter 1737 (C1737a-35.3) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1687–1722; anderer Ort |
+| 4.6 | Margueritte cabos, Braut 1740 (C1740-5.4) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1727; anderer Ort |
+| 4.6 | Margueritte cabos, Kind 1740 (C1740-29.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1740; anderer Ort |
+| 4.6 | Jean pierre cabos, verstorben 1741 (C1741-126.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1735–1738; anderer Ort |
+| 4.6 | Jean pierre cabos, Kind 1741 (C1741-197.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1741; anderer Ort |
+| 4.6 | Marie Anne cabos, Kind 1742 (C1742-120.1) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1742; anderer Ort |
+| 4.6 | Pierre Cabos, Kind 1747 (C1747-7.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt 1747; anderer Ort |
+| 4.6 | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1736; anderer Ort |
+| 4.6 | Jean Cabos, Bräutigam 1751 (EV1750-10.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1736; anderer Ort |
+| 4.6 | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | un Cabos, verstorben 1769 (S1908-9.1) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
+| 4.6 | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
+| 4.6 | un Cabos, verstorben 1769 (S1908-9.1) | le frère aîné, erwähnt 1775 (S1908-11.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
+| 4.6 | un Cabos, verstorben 1769 (S1908-9.1) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1752; anderer Ort |
+| 4.6 | le frère aîné, erwähnt 1775 (S1908-11.2) | jean cabos, Vater 1771 (B1771-3.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1729–1737; anderer Ort |
 | 4.5 | Marieanne belaygue, Mutter 1738 (C1738-93.3) | fëue Marie beulaigue, Mutter des Bräutigams 1755 (MS1755-7.4) | Nachname Belaygue ~ Beulaigue (84%); Vorname Marie-Anne ~ Marie; Geburt möglich 1688–1723; anderer Ehepartner |
 | 4.5 | jean Teulieres, Vater 1738 (C1738-113.2) | jean teulieres, Vater der Braut 1739 (C1739-103.5) | Nachname Teulières = Teulières; Vorname Jean; Geburt möglich 1663–1707; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.5 | jeanne periés, Braut 1738 (C1738-29.2) | jeanne perges, Mutter des Bräutigams 1740 (C1740-5.3) | Nachname Periés ~ Perges (83%); Vorname Jeanne; Geburt möglich 1678–1710; anderer Ort; anderer Ehepartner |
@@ -7157,7 +7220,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.3 | Jean [Delpéch], Vater 1732 (MS1732-1.5) | jean delpech, Ehemann 1742 (C1742-42.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1657–1716; anderer Ort; anderer Ehepartner |
 | 4.3 | Jean [Delpéch], Vater 1732 (MS1732-1.5) | jean delpech, Bräutigam 1742 (C1742-113.1) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1672–1716; anderer Ort; anderer Ehepartner |
 | 4.3 | Jean [Delpéch], Vater 1732 (MS1732-1.5) | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Nachname Delpech = Delpech; Vorname Jean; Geburt möglich 1657–1710; anderer Ort; anderer Ehepartner |
-| 4.2 | jean sol, Vater 1739 (C1739-106.2) | jean sales, Ehemann 1740 (C1740-164.2) | Nachname Sol ~ Salles (82%); Vorname Jean; Geburt möglich 1664–1722; gleicher Ort; anderer Ehepartner |
+| 4.3 | jean sol, Vater 1739 (C1739-106.2) | jean sales, Ehemann 1740 (C1740-164.2) | Nachname Sol ~ Salles (82%); Vorname Jean; Geburt möglich 1664–1722; gleicher Ort; anderer Ehepartner |
 | 4.2 | jean Laserre, Zeuge/Zeugin 1739 (C1739-165.7) | jean teysseiré sergier, Vater des Bräutigams 1789 (MS1787-34.3) | Nachname Laserre ~ Teysseyre (79%); Vorname Jean; Geburt möglich 1679–1725; einer unterschreibt, der andere kann es nicht |
 | 4.2 | jean Laserre, Pate 1740 (C1740-119.4) | jean teysseiré sergier, Vater des Bräutigams 1789 (MS1787-34.3) | Nachname Lasserre ~ Teysseyre (79%); Vorname Jean; Geburt möglich 1679–1733; einer unterschreibt, der andere kann es nicht |
 | 4.2 | jean Laserre, Zeuge/Zeugin 1741 (C1741-15.7) | jean teysseiré sergier, Vater des Bräutigams 1789 (MS1787-34.3) | Nachname Laserre ~ Teysseyre (79%); Vorname Jean; Geburt möglich 1679–1727; einer unterschreibt, der andere kann es nicht |
@@ -7169,7 +7232,6 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.2 | jean vidalet, Vater 1738 (C1738-150.2) | Jean baptiste vidal, Vater des Bräutigams 1741 (C1741-62.2) | Nachname Vidalet ~ Vidal (96%); Vorname Jean ~ Jean-Baptiste; Geburt möglich 1663–1709; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.2 | Mathurin combarieu, Kind 1739 (C1739-159.1) | Combarieu vicaire, Geistlicher 1787 (MS1787-7.6) | Nachname Combarieu ~ Combarrieu (95%); Vorname fehlt bei einem Eintrag; Geburt 1739; anderer Ort |
 | 4.2 | Jean pierre Combarieu, Kind 1742 (C1742-29.1) | Combarieu vicaire, Geistlicher 1787 (MS1787-7.6) | Nachname Combarieu ~ Combarrieu (95%); Vorname fehlt bei einem Eintrag; Geburt 1742; anderer Ort |
-| 4.2 | pierre cabos, Pate 1740 (C1740-2.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1733; anderer Beruf |
 | 4.1 | Decurton, Geistlicher 1729 (R1729b-0.2) | de curton, Geistlicher 1742 (C1742-79.7) | Nachname De Curton = de Curton; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1705; anderer Beruf; anderer Ort |
 | 4.1 | Alard juge, Beamter 1729 (R1729b-0.3) | pierre Alard, verstorben 1738 (C1738-91.1) | Nachname Alard = Alard; Vorname fehlt bei einem Eintrag; Geburt möglich 1702–1705; anderer Beruf; anderer Ort |
 | 4.1 | Alard juge, Beamter 1729 (R1729b-0.3) | jean Alard, Vater 1738 (C1738-93.2) | Nachname Alard = Alard; Vorname fehlt bei einem Eintrag; Geburt möglich 1663–1705; anderer Beruf; anderer Ort |
@@ -7269,6 +7331,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.1 | Pierre Fournier, Zeuge/Zeugin 1760 (S1760-1.10) | Fournier, erwähnt 1764 (S1908-24.2) | Nachname Fournier = Fournier; Vorname fehlt bei einem Eintrag; Geburt möglich 1674–1746; anderer Ort |
 | 4.1 | Jean Fournier, erwähnt 1717 (S1908-3.2) | Fournier, erwähnt 1764 (S1908-24.2) | Nachname Fournier = Fournier; Vorname fehlt bei einem Eintrag; Geburt möglich 1674–1703; anderer Ort |
 | 4.1 | Joseph Fournier, erwähnt 1795 (S1908-13.1) | Fournier, erwähnt 1764 (S1908-24.2) | Nachname Fournier = Fournier; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1750; anderer Ort |
+| 4.1 | pierre cabos, Pate 1740 (C1740-2.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1733; anderer Beruf |
 | 4.0 | Jean massis / jean massip, Vater 1737 (C1737-1.2) | jean Massip, Vater des Bräutigams 1739 (C1739-129.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1662–1707; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.0 | jean Massip, Vater des Bräutigams 1739 (C1739-129.2) | jean Massip, Ehemann 1740 (C1740-126.2) | Nachname Massip = Massip; Vorname Jean; Geburt möglich 1629–1707; anderer Beruf; anderer Ort; anderer Ehepartner |
 | 4.0 | jean grimal brassier, Vater der Braut 1737 (MS1737-3.5) | jean grimal, Bräutigam 1742 (C1742-72.1) | Nachname Grimal = Grimal; Vorname Jean; Geburt möglich 1672–1705; anderer Beruf; anderer Ort; anderer Ehepartner |
@@ -7277,7 +7340,7 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 4.0 | jeanne veyrés, Mutter des Bräutigams 1737 (C1737-11.4) | jeanne vaysse, Mutter der Braut 1742 (C1742-40.6) | Nachname Veyrès ~ Vaysse (82%); Vorname Jeanne; Geburt möglich 1632–1707; anderer Ort; anderer Ehepartner |
 | 4.0 | jean salvi boulanger, Vater 1737 (C1737a-11.2) | jean savi, Pate 1789 (MS1787-31.4) | Nachname Salvi ~ Savi (80%); Vorname Jean; Geburt möglich 1704–1721; wäre 1789 mindestens 68 Jahre alt; anderer Ort |
 | 4.0 | jean Rigal, Vater 1738 (C1738-17.2) | Jean Rival, Vater 1741 (C1741-75.2) | Nachname Rigal ~ Rival (80%); Vorname Jean; Geburt möglich 1666–1722; gleicher Ort; anderer Ehepartner |
-| 3.9 | jean perry travailleur, Vater des Bräutigams 1737 (C1737a-32.3) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1705; anderer Beruf; gleicher Ort; anderer Ehepartner |
+| 4.0 | jean perry travailleur, Vater des Bräutigams 1737 (C1737a-32.3) | jean paris, Vater 1739 (C1739-10.2) | Nachname Perry ~ Paris (85%); Vorname Jean; Geburt möglich 1664–1705; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 3.9 | pierre colon, Pate 1741 (C1741-52.4) | sieur colom, erwähnt 1742 (C1742-5.2) | Nachname Colon ~ Colom (91%); Vorname fehlt bei einem Eintrag; Geburt möglich 1656–1728 |
 | 3.9 | Raymond vergnhes, Pate 1740 (C1740-106.4) | verines, Geistlicher 1741 (C1741-63.7) | Nachname Vergnes ~ Vérines (86%); Vorname fehlt bei einem Eintrag; Geburt möglich 1655–1717; gleicher Ort |
 | 3.9 | jean Lacassaigne, Zeuge/Zeugin 1739 (C1739-124.4) | Lacassagne, Geistlicher 1742 (C1742-82.7) | Nachname Lacassaigne ~ Lacassagne (91%); Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1718 |
@@ -7373,26 +7436,23 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 3.7 | geraud Lacombe, Pate 1740 (C1740-49.4) | Maître Lacombe, Notar 1760 (S1760-1.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1733; anderer Beruf |
 | 3.7 | jean Lacombe, Zeuge/Zeugin 1742 (C1742-144.2) | Maître Lacombe, Notar 1760 (S1760-1.5) | Nachname Lacombe = Lacombe; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728; anderer Beruf |
 | 3.7 | pouselgues, Zeuge/Zeugin 1741 (C1741-181.3) | pierre pousergues, Vater 1788 (MS1787-25.2) | Nachname Pouzelgues ~ Pouzergues (90%); Vorname fehlt bei einem Eintrag; Geburt möglich 1713–1727 |
+| 3.7 | Marie daris, Mutter 1737 (C1737a-23.3) | marie Leris, Mutter der Braut 1741 (C1741-107.6) | Nachname Daris ~ Leris (82%); Vorname Marie; Geburt möglich 1687–1711; anderer Ort; anderer Ehepartner; Lesung unsicher (C1737a-23.3) |
 | 3.7 | demoiselle jeanne fayssé, Mutter 1737 (C1737a-13.3) | jeanne vaysse, Mutter der Braut 1742 (C1742-40.6) | Nachname Frayssé ~ Vaysse (79%); Vorname Jeanne; Geburt möglich 1687–1712; anderer Ort; anderer Ehepartner |
 | 3.7 | jeanne fraysse, Mutter 1737 (C1737a-33.3) | jeanne vaysse, Mutter der Braut 1742 (C1742-40.6) | Nachname Fraysse ~ Vaysse (79%); Vorname Jeanne; Geburt möglich 1687–1712; anderer Ort; anderer Ehepartner |
-| 3.7 | Marie daris, Mutter 1737 (C1737a-23.3) | marie Leris, Mutter der Braut 1741 (C1741-107.6) | Nachname Daris ~ Leris (82%); Vorname Marie; Geburt möglich 1687–1711; anderer Ort; anderer Ehepartner; Lesung unsicher (C1737a-23.3) |
 | 3.7 | demoiselle marie vergnes, Mutter 1730 (R1730-25.3) | Marie vignes, Mutter 1740 (C1740-49.3) | Nachname Vergnes ~ Vignes (79%); Vorname Marie; Geburt möglich 1690–1715; anderer Ort; anderer Ehepartner |
-| 3.7 | autre pierre cabos tisseran, Vater 1737 (C1737-22.2) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1721; wäre 1795 mindestens 74 Jahre alt; anderer Beruf; gleicher Ort |
-| 3.7 | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1723; wäre 1795 mindestens 72 Jahre alt |
-| 3.7 | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1725; wäre 1795 mindestens 70 Jahre alt |
-| 3.7 | d'étienne cabos, Vater 1741 (C1741-126.2) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1725; wäre 1795 mindestens 70 Jahre alt; anderer Beruf; gleicher Ort |
-| 3.7 | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1727; wäre 1795 mindestens 68 Jahre alt |
-| 3.7 | marie cabos, Patin 1741 (C1741-197.5) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1734; einer unterschreibt, der andere kann es nicht |
 | 3.7 | marie de condi, Mutter 1737 (MS1737-14.3) | marie cordes, Mutter 1738 (C1738-105.3) | Nachname Condi ~ Cordes (79%); Vorname Marie; Geburt möglich 1688–1722; anderer Ort; anderer Ehepartner |
-| 3.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1705; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 3.6 | Alard juge, Beamter 1729 (R1729b-0.3) | Antoine Alard, Vater 1738 (C1738-89.2) | Nachname Alard = Alard; Vorname fehlt bei einem Eintrag; Geburt möglich 1663–1705; anderer Beruf; anderer Ort; Lesung unsicher (C1738-89.2) |
 | 3.6 | jean Rigal, Vater 1738 (C1738-17.2) | rigal, Ehemann 1740 (C1740-41.2) | Nachname Rigal = Rigal; Vorname fehlt bei einem Eintrag; Geburt möglich 1663–1722; gleicher Ort; anderer Ehepartner |
 | 3.6 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1646–1710 |
 | 3.6 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1716 |
 | 3.6 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1716 |
+| 3.6 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1716 |
+| 3.6 | iean delpeh, Zeuge/Zeugin 1730 (LC1730-8.6) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1716 |
 | 3.6 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1646–1710 |
 | 3.6 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1716 |
 | 3.6 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1716 |
+| 3.6 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1716 |
+| 3.6 | iean delpex, Zeuge/Zeugin 1730 (LC1730-20.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1716 |
 | 3.6 | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | Antoine delpech, unterschreibt mit 1737 (C1737b-11.6) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1710 |
 | 3.6 | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | pierre delpech, Pate 1737 (C1737b-58.4) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1710 |
 | 3.6 | Delpech curé de labeneche, Geistlicher 1734 (MS1732-25.8) | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1647–1710 |
@@ -7416,59 +7476,113 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 3.6 | Monsieur délpéch Curé dud St pierre, erwähnt 1735 (MS1735-3.6) | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.4) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1652–1721 |
 | 3.6 | Antoine delpech, unterschreibt mit 1737 (C1737b-11.6) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1723 |
 | 3.6 | Antoine delpech, unterschreibt mit 1737 (C1737b-11.6) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1723 |
+| 3.6 | Antoine delpech, unterschreibt mit 1737 (C1737b-11.6) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723 |
+| 3.6 | Antoine delpech, unterschreibt mit 1737 (C1737b-11.6) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723 |
 | 3.6 | pierre delpech, Pate 1737 (C1737b-58.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1730 |
 | 3.6 | pierre delpech, Pate 1737 (C1737b-58.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1730 |
+| 3.6 | pierre delpech, Pate 1737 (C1737b-58.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | pierre delpech, Pate 1737 (C1737b-58.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1723 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1723 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1737 (MS1737-3.11) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723 |
 | 3.6 | françois delpech, Pate 1738 (C1738-11.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1731 |
 | 3.6 | françois delpech, Pate 1738 (C1738-11.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1731 |
+| 3.6 | françois delpech, Pate 1738 (C1738-11.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | françois delpech, Pate 1738 (C1738-11.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | maffré delpech, Zeuge/Zeugin 1738 (C1738-27.9) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1724 |
 | 3.6 | maffré delpech, Zeuge/Zeugin 1738 (C1738-27.9) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1724 |
+| 3.6 | maffré delpech, Zeuge/Zeugin 1738 (C1738-27.9) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1724 |
+| 3.6 | maffré delpech, Zeuge/Zeugin 1738 (C1738-27.9) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1724 |
 | 3.6 | françois delpech, Pate 1738 (C1738-78.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1731 |
 | 3.6 | françois delpech, Pate 1738 (C1738-78.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1731 |
+| 3.6 | françois delpech, Pate 1738 (C1738-78.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | françois delpech, Pate 1738 (C1738-78.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | antoine delpech, Vertreter des Paten 1738 (C1738-78.5) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1726 |
 | 3.6 | antoine delpech, Vertreter des Paten 1738 (C1738-78.5) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1726 |
+| 3.6 | antoine delpech, Vertreter des Paten 1738 (C1738-78.5) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1726 |
+| 3.6 | antoine delpech, Vertreter des Paten 1738 (C1738-78.5) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1726 |
 | 3.6 | jean delpech, Pate 1739 (C1739-30.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1732 |
 | 3.6 | jean delpech, Pate 1739 (C1739-30.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1732 |
+| 3.6 | jean delpech, Pate 1739 (C1739-30.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | jean delpech, Pate 1739 (C1739-30.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | jean delpech, Vertreter des Paten 1739 (C1739-30.5) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1727 |
 | 3.6 | jean delpech, Vertreter des Paten 1739 (C1739-30.5) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1727 |
+| 3.6 | jean delpech, Vertreter des Paten 1739 (C1739-30.5) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1727 |
+| 3.6 | jean delpech, Vertreter des Paten 1739 (C1739-30.5) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1727 |
 | 3.6 | Michel delpech, Vater 1739 (C1739-110.2) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1723; anderer Beruf; gleicher Ort |
 | 3.6 | Michel delpech, Vater 1739 (C1739-110.2) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1723; anderer Beruf; gleicher Ort |
+| 3.6 | Michel delpech, Vater 1739 (C1739-110.2) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723; anderer Beruf; gleicher Ort |
+| 3.6 | Michel delpech, Vater 1739 (C1739-110.2) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1723; anderer Beruf; gleicher Ort |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1725 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1725 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1725 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1739 (C1739-180.9) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1725 |
 | 3.6 | guillaume delpech, Pate 1740 (C1740-97.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1733 |
 | 3.6 | guillaume delpech, Pate 1740 (C1740-97.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1733 |
+| 3.6 | guillaume delpech, Pate 1740 (C1740-97.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | guillaume delpech, Pate 1740 (C1740-97.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | jean delpech, Vertreter des Paten 1741 (C1741-200.5) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1729 |
 | 3.6 | jean delpech, Vertreter des Paten 1741 (C1741-200.5) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1729 |
+| 3.6 | jean delpech, Vertreter des Paten 1741 (C1741-200.5) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | jean delpech, Vertreter des Paten 1741 (C1741-200.5) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.3) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.3) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.3) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.3) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | raymond delpech, Zeuge/Zeugin 1742 (C1742-42.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | raymond delpech, Pate 1742 (C1742-75.4) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1735 |
 | 3.6 | raymond delpech, Pate 1742 (C1742-75.4) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1735 |
+| 3.6 | raymond delpech, Pate 1742 (C1742-75.4) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | raymond delpech, Pate 1742 (C1742-75.4) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | jean delpech, Bräutigam 1742 (C1742-113.1) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1727; anderer Beruf; gleicher Ort |
 | 3.6 | jean delpech, Bräutigam 1742 (C1742-113.1) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1727; anderer Beruf; gleicher Ort |
+| 3.6 | jean delpech, Bräutigam 1742 (C1742-113.1) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1672–1727; anderer Beruf; gleicher Ort |
+| 3.6 | jean delpech, Bräutigam 1742 (C1742-113.1) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1672–1727; anderer Beruf; gleicher Ort |
 | 3.6 | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1710; anderer Beruf; gleicher Ort |
 | 3.6 | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1710; anderer Beruf; gleicher Ort |
+| 3.6 | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1710; anderer Beruf; gleicher Ort |
+| 3.6 | jean delpech, Vater des Bräutigams 1742 (C1742-113.2) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1710; anderer Beruf; gleicher Ort |
 | 3.6 | David delpech, Vater der Braut 1742 (C1742-113.5) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1710; anderer Beruf; gleicher Ort |
 | 3.6 | David delpech, Vater der Braut 1742 (C1742-113.5) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1710; anderer Beruf; gleicher Ort |
+| 3.6 | David delpech, Vater der Braut 1742 (C1742-113.5) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1710; anderer Beruf; gleicher Ort |
+| 3.6 | David delpech, Vater der Braut 1742 (C1742-113.5) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1710; anderer Beruf; gleicher Ort |
 | 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.7) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | jean delpech, Zeuge/Zeugin 1742 (C1742-113.8) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | pierre delpech, Zeuge/Zeugin 1742 (C1742-113.9) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1728 |
 | 3.6 | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1728 |
+| 3.6 | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
+| 3.6 | françois delpech, Zeuge/Zeugin 1742 (C1742-117.9) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1728 |
 | 3.6 | joseph delpech, Bräutigam 1742 (C1742-155.1) | Delpech, Notar 1760 (EV1750-7.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1727; anderer Beruf; gleicher Ort |
 | 3.6 | joseph delpech, Bräutigam 1742 (C1742-155.1) | Delpech, Notar 1765 (EV1750-9.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1727; anderer Beruf; gleicher Ort |
+| 3.6 | joseph delpech, Bräutigam 1742 (C1742-155.1) | Delpech, Notar 1752 (EV1750-13.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1672–1727; anderer Beruf; gleicher Ort |
+| 3.6 | joseph delpech, Bräutigam 1742 (C1742-155.1) | delpech, Notar 1752 (EV1750-14.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1672–1727; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1760 (EV1750-7.3) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1675–1703; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1760 (EV1750-7.3) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1736; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1760 (EV1750-7.3) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1736; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1765 (EV1750-9.3) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1703; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1765 (EV1750-9.3) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1737; anderer Beruf; gleicher Ort |
 | 3.6 | Delpech, Notar 1765 (EV1750-9.3) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1680–1737; anderer Beruf; gleicher Ort |
-| 3.6 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Braut 1755 (MS1755-7.2) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1695–1723; anderer Ort; anderer Ehepartner |
+| 3.6 | Delpech, Notar 1752 (EV1750-13.3) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1703; anderer Beruf; gleicher Ort |
+| 3.6 | Delpech, Notar 1752 (EV1750-13.3) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1728; anderer Beruf; gleicher Ort |
+| 3.6 | Delpech, Notar 1752 (EV1750-13.3) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1728; anderer Beruf; gleicher Ort |
+| 3.6 | delpech, Notar 1752 (EV1750-14.3) | Jean Delpech, erwähnt 1717 (S1908-3.5) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1667–1703; anderer Beruf; gleicher Ort |
+| 3.6 | delpech, Notar 1752 (EV1750-14.3) | Raymond Delpech Saint-Maurice, Beamter 1761 (S1908-5.1) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1728; anderer Beruf; gleicher Ort |
+| 3.6 | delpech, Notar 1752 (EV1750-14.3) | Raymond Delpech, Beamter 1761 (S1908-5.3) | Nachname Delpech = Delpech; Vorname fehlt bei einem Eintrag; Geburt möglich 1676–1728; anderer Beruf; gleicher Ort |
+| 3.6 | pierre rival hôte, Vater des Bräutigams 1737 (C1737a-59.3) | pierre raynal, Vater 1740 (C1740-51.2) | Nachname Rival ~ Raynal (79%); Vorname Pierre; Geburt möglich 1665–1705; anderer Beruf; gleicher Ort; anderer Ehepartner |
 | 3.6 | george Martin brassier, Vater 1737 (C1737a-18.2) | mr martin curé, erwähnt 1737 (C1737a-59.12) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1721; anderer Beruf; anderer Ort |
 | 3.6 | george Martin brassier, Vater 1737 (C1737a-18.2) | mr martin curé, erwähnt 1738 (C1738-88.13) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1721; anderer Beruf; anderer Ort |
 | 3.6 | george Martin brassier, Vater 1737 (C1737a-18.2) | mr Martin curé, erwähnt 1738 (C1738-119.11) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1662–1721; anderer Beruf; anderer Ort |
@@ -7501,6 +7615,15 @@ Die Punkte sind Indizien, keine Wahrscheinlichkeiten: Seltene Namen, gleicher Be
 | 3.6 | d'Antoine martin, Vater der Braut 1739 (C1739-79.5) | martin, Geistlicher 1741 (C1741-90.7) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1653–1707; anderer Beruf; anderer Ort |
 | 3.6 | d'Antoine martin, Vater der Braut 1739 (C1739-79.5) | Martin, Geistlicher 1742 (C1742-40.7) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1707; anderer Beruf; anderer Ort |
 | 3.6 | d'Antoine martin, Vater der Braut 1739 (C1739-79.5) | martin, Geistlicher 1742 (C1742-145.9) | Nachname Martin = Martin; Vorname fehlt bei einem Eintrag; Geburt möglich 1654–1707; anderer Beruf; anderer Ort |
+| 3.6 | jeanne Loubieres, Mutter 1738 (C1738-11.3) | jeanne teulieres, Braut 1755 (MS1755-7.2) | Nachname Loubières ~ Teulières (79%); Vorname Jeanne; Geburt möglich 1695–1723; anderer Ort; anderer Ehepartner |
 | 3.6 | iean bories, Vater 1730 (U1730-6.2) | Jean [bordes], Vater 1735 (MS1735-1.2) | Nachname Bories ~ Bordes (83%); Vorname Jean; Geburt möglich 1660–1714; anderer Ehepartner |
 | 3.6 | jean pujol, Zeuge/Zeugin 1738 (C1738-148.5) | jean pujol, Beamter 1797 (C1797-0.1) | Nachname Poujol ~ Pujol (83%); Vorname Jean; Geburt möglich 1712–1724; wäre 1797 mindestens 73 Jahre alt; einer unterschreibt, der andere kann es nicht |
 | 3.6 | jean danjou, Zeuge/Zeugin 1741 (C1741-194.10) | jean hugues Lonjou, zeigt den Tod an 1797 (C1797-6.2) | Nachname Danjou ~ Lonjou (85%); Vorname Jean ~ Jean Hugues; Geburt möglich 1707–1727; wäre 1797 mindestens 70 Jahre alt; einer unterschreibt, der andere kann es nicht |
+| 3.6 | jean Aboulene, Ehemann 1740 (C1740-93.2) | aboulenc, Notar 1778 (EV1750-12.3) | Nachname Aboulène ~ Aboulenc (94%); Vorname fehlt bei einem Eintrag; Geburt möglich 1693–1722; anderer Beruf |
+| 3.6 | autre pierre cabos tisseran, Vater 1737 (C1737-22.2) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1721; wäre 1795 mindestens 74 Jahre alt; anderer Beruf; gleicher Ort |
+| 3.6 | pierre cabos, Zeuge/Zeugin 1737 (C1737-22.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1723; wäre 1795 mindestens 72 Jahre alt |
+| 3.6 | pierre cabos, Zeuge/Zeugin 1739 (C1739-70.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1725; wäre 1795 mindestens 70 Jahre alt |
+| 3.6 | d'étienne cabos, Vater 1741 (C1741-126.2) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1725; wäre 1795 mindestens 70 Jahre alt; anderer Beruf; gleicher Ort |
+| 3.6 | d'étienne cabos, Zeuge/Zeugin 1741 (C1741-126.4) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1727; wäre 1795 mindestens 68 Jahre alt |
+| 3.6 | marie cabos, Patin 1741 (C1741-197.5) | Cabos de larrieu, unterschreibt mit 1771 (R1771-4.12) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1681–1734; einer unterschreibt, der andere kann es nicht |
+| 3.6 | pierre Cabos, Bräutigam 1752 (EV1750-11.1) | Cabos, erwähnt 1795 (S1908-13.2) | Nachname Cabos = Cabos; Vorname fehlt bei einem Eintrag; Geburt möglich 1705–1737; anderer Beruf; anderer Ort |

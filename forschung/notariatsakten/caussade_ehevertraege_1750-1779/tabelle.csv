@@ -354,4 +354,205 @@ bild;zeile;name;vorname;beruf;ort;frau;er;sie;summe;datum;notar;bemerkung
 12;34;Bouissou;antoine;laboureur;bosc;Elizabeth Roux;2120;1000;;1772-02-08;Sol;
 12;35;Barthe;hugues;brassier;Barthe Bas;marie moisset;rien;2330;;1772-02-04;aboulenc;
 12;36;Bargeres;Pierre;brassier;Réalville;marie Bousquet;300;320;;1772-02-25;Larrieu;
-12;37;[...]combes;Jean Baptiste;laboureur;Cayriech;Catherine Descousse[?];rien;400;;1772-02-20;aboulenc;
+12;37;[Bes]ombes;Jean Baptiste;laboureur;Cayriech;Catherine Descousse[?];rien;400;;1772-02-20;aboulenc;
+13;1;Burgeres;Pierre;brassier;Réalville;marie Bousquet;320;300;;1772-02-25;Larrieu;Wiederholung von 12-36, dort sind die beiden Beträge vertauscht
+13;2;Besombes;Jn Baptiste;laboureur;Cayriech;Catherine Descousse[?];rien;400;;1772-02-20;aboulenc;Wiederholung von 12-37
+13;3;Boucheu;Geraud;travailleur;Caussade;Jeanne Golse;rien;28;;1772-03-09;Delpech;
+13;4;Bely[?];françois;brassier;Bosc;Jeanne proués[?];150;rien;;1772-05-17;Vaisse;
+13;5;Bourres;Pierre;travailleur;aliguieres;Jeanne Miquel;rien;520;;1772-07-31;Vaisse;
+13;6;Bec;antoine;brassier;Caussade;Jeanne Soulignac;rien;rien;;1772-09-03;Lacombe;
+13;7;Brouilhonesque;Barthelemy;travailleur;St Julien;françoise Raffaille[?];rien;668;;1772-11-14;Batut;
+13;8;Brouilhonesques;Pierre;brassier;Granés;Jeanne andurand;380;rien;;1772-12-28;Larrieu;
+13;9;Bessede;Jean;brassier;St Cirq;marie Lapeyre;rien;230;;1772-12-31;Vaisse;
+13;10;Bonhome;Jean;brassier;Septfons;françoise Bergoux;rien;rien;;1773-01-30;Vaisse;
+13;11;Benech;Jean;brassier;St Cirq;antoinette Benech;850;rien;;1773-02-06;gailhard;
+13;12;Bedene;antoine;tonnelier;Caussade;marie Coutoujou;rien;462;;1773-04-13;Lacombe;
+13;13;Bonneville;antoine;tailleur;Septfons;Cecille Baudou;rien;330;;1773-04-24;gailhard;
+13;14;Baudou;françois;tailleur;Septfons;Jeanne Peyrieres;rien;220;;1773-06-04;Gailhard;Betrag überschrieben, vielleicht 210
+13;15;Bourrel;Pierre;sabotier;St Cernin;marie Sicard;1016;rien;;1773-06-06;Lacombe;
+13;16;Bosc;Jean;brassier;Roché;antoinette Lagarde;rien;200;;1773-06-21;Gailhard;
+13;17;Bertrand;Pierre;meunier;monteils;anne montet;rien;139;;1773-10-17;Gailhard;
+13;18;Bessede;Jean;brassier;Bosc;marie Tabarly;660;rien;;1773-10-28;Gailhard;
+13;19;Bergines;françois;brassier;Lassaig[...];françoise Miquel;rien;203;;1774-03-21;Batut;
+13;20;Bourdoncle;Jean;travailleur;montricoux;Jeanne Rodolosse;rien;3;;1774-04-06;Batut;die Zahl steht so da
+13;21;Bessieres;Joseph;boulanger;Caussade;Jeanne aurel;rien;1524;;1774-05-01;Lacombe;
+13;22;Bessieres;Joseph;boulanger;Caussade;Dem.lle anne Calmettes;rien;1548;;1774-06-07;Lacombe;derselbe Mann wie in 13-21 („Idem“), fünf Wochen später
+13;23;Bonnefé[?];Jean;brassier;Cayrac;antoinette Lamolinairie;rien;138;;1774-06-02;alauzet;
+13;24;B[au]dou;antoine;travailleur;vieuche[?];marie foissac;rien;1380;;1774-05-29;Larrieu;
+13;25;Bert[ra]nd;Jean;meunier;Couston[?];marie Plegebou[?];rien;140;;1774-06-19;alauzet;
+13;26;Bez;Jean;brassier;aliguieres;Jeanne Sabattié;rien;800;;1774-12-18;Vaisse;
+13;27;Benech;Guillaume;brassier;St Cirq;marie Prevost;270;rien;;1775-01-06;Lacombe;
+13;28;Bezio;Bernard;travailleur;les Couderc;anne Courtes;rien;336;;1775-01-14;Lacombe;Contenant Donnation
+13;29;Bede;antoine;valet meunier;;antoinette merle;rien;550;;1775-02-25;Miquel;
+13;30;Bourres;antoine;tisserand;Contense[?];marie Bourdaries;rien;480;;1775;Vaisse;statt des Monats steht „avaisse“, der Tag ist der 16.
+13;31;Benech;pierre;travailleur;St pierre;Jeanne Lapeyre;rien;440;;1775-08-27;Lacombe;
+13;32;Bayol;jean;brassier;Cayriech;Marie Bessieres;150;210;;1775-10-01;Miquel;
+13;33;Bo[...];Pierre;travailleur;aliguieres;jeanne alauzet;rien;420;;1775-10-23;Delpech;
+14;1;Burgines;Guill.e;laboureur;St martin;Guill.e Bedé;rien;620;;1775-11-12;Lacombe;
+14;2;Bourrés;p.re;brassier;Servanac;Cath.e Viguié;800;824;;1775-11-12;Sol;C.t Donation
+14;3;Bezio;jean;travailleur;St Sernin;Ant.ette Noailles;rien;330;;1775-11-11;Larrieu;
+14;4;Bouyssy;ant.e;laboureur;Puilaroque;jeanne Roux;rien;1240;;1776-01-03;Sol;
+14;5;Bec;Raym.d;travailleur;Saliac[?];Marie Rascoussié;rien;300;;1776-01-24;Lacombe;Tag überschrieben
+14;6;Bessieres;jean;brassier;St hugues;Margte Parayre;120;120;;1776-02-04;miquel;
+14;7;Barrau;ant.e;tailleur d'habits;aliguieres;Guil.ette Mazuc;rien;160;;1776-01-24;Gaillard;
+14;8;Bro;arnaud;brassier;Réalville;Perrette Girbaud;rien;115;;1776-02-08;alauzet;
+14;9;Bouyssy;jean;brassier;Cayriech;jeanne Bezombes;80;50;;1776-02-18;Miquel;
+14;10;Bourrés;ant.e;brassier;Servanac;Anne dejan;rien;699;;1776-04-09;Sol;
+14;11;Bournet;jean;serger;Réalville;françoise Marthe fargues;rien;145;;1776-05-07;alauzet;
+14;12;Bournet;jean;serger;Réalville;Marie Vignes;rien;rien;;1776-05-27;alauzet;sans des.on de bien
+14;13;Bedé;Pierre;meunier;Caussade;jeanne Pagés;190;120;;1776-06-30;Lacombe;
+14;14;Bezombes;ant.e;tailleur;Monteils;Anne Golse;38;10;;1776-07-07;Lacombe;
+14;15;Bedé;Geraud;meunier;Lapenche;jeanne Lacassagne;20;40;;1776-07-28;Miquel;
+14;16;Borios;jean;laboureur;albias;Marie Montet[?];rien;1500;;1776-07-21;Larrieu;
+14;17;Bourrel;jean;brassier;St hugues;jeanne Rascoussié;600;112;;1776-08-18;Miquel;
+14;18;Bessede;Louis;travailleur;Monteils;Marie Daradés;1500;645;;1776-10-24;Delpech;
+14;19;Blanchou;jean pierre;laboureur;St George;Marie Lacassagne;rien;2810;;1776-11-03;Miquel;
+14;20;Blanchou;p.re;laboureur;St George;Marie Sol Calvet;3024;rien;;1776-12-14;Sol;
+14;21;Baudou;Geraud;tailleur[...];Septfons;françoise Bosc[?];rien;218;;1776-12-31;Gaillard;
+14;22;Becays;Blaise;travailleur;Lapenche;Perrette Bedé;400;400;;1777-01-19;Poujade;Con.t Donation
+14;23;Boutet;p.re;brassier;St martin;Marie Terrisse[?];rien;42;;1777-01-13;Aboulene;
+14;24;Baudou;jean;tailleur;Septfons;anne Cadene;240;rien;;1777-01-16;Vaysse;
+14;25;Biargues;jean Louis;laboureur;Septfons;jeanne Sabatier;2240;rien;;1777-01-18;Vaysse;
+14;26;Bribes;jean;travailleur;St Nazaire;jeanne Coupet;rien;545;;1777-01-24;Lacombe;
+14;27;Boyer;Raym.d;travailleur;Monteils;Marianne Gibert;rien;199;;1777-01-25;Poujade;
+14;28;Bourrel;Pierre;journalier;Caussade;Louise Barrau;rien;85;;1777-03-14;Delpech;
+14;29;Bouyssou;jean;laboureur;Lavaurette;Margte Teullieres;1640;rien;;1777-03-31;Sol;
+14;30;Bouyssy;Pierre;laboureur;Servanac;françoise Tabarly;rien;1600;;1777-04-24;Gaillard;
+14;31;Burgeres;jean;laboureur;;Cath.e Carcuat;rien;2690;;1777-04-24;Larrieu;
+15;1;Barthe;jean;travailleur;St julien;Marie Sourbayrol;158;592;;1777-06-03;Batut;
+15;2;Benech Pechbas;Pierre;cordonnier;Caussade;Elizabeth fournier;rien;460;;1777-06-29;Lacombe;
+15;3;Bergon;antoine;laboureur;Ste victoire;Antoinette Bouyssou;1322;1370;;1777-06-24;Batut;
+15;4;Bez;antoine;travailleur;St Cirq;Elizabeth Segondat;rien;263;;1777-06-24;Vaysse;
+15;5;Bismes;Bernard;tisserand;Clapas;Marie Bose;rien;1240;;1777-09-04;Aboulene;
+15;6;Bouzenau[?];Mathieu;laboureur;Gandoules;Antoinette Marty;150;600;;1777-10-07;Lacombe;
+15;7;Bosc Marre[?];Jean;travailleur;Daliguères;Elizabeth Tuffal;rien;rien;;1777-10-19;Vaysse;Sans designation de Biens
+15;8;Bouys;Maffre;tisserand;Caussade;Margte Saux;rien;75;;1777-11-17;Delpech;
+15;9;Barthe;Pierre;praticien;Caussade;Gasparde Chaubard;rien;1000;;1778-01-05;Delpech;
+15;10;Biargues;joseph;laboureur;St Cirq;Marie jeanne Laffon;2320;rien;;1778-01-28;Vaysse;
+15;11;Beaudou;jean;charron;Septfonds;Antoinette angely;1200;980;;1778-01-29;Vaysse;
+15;12;Bonais;Guillaume;cordonnier;Auty;Marie pichon;rien;299;;1778-01-28;Poujade;
+15;13;Baduel;jean;travailleur;St julien;Marie Pern;rien;rien;;1778-02-05;Pujol;sans designation de Biens
+15;14;Bedé;françois;meunier;St marcel;Catherine ambayrac;600;445;;1778-01-29;Larrieu;
+15;15;Bistour;pierre;travailleur;Auty;jeanne Rigal;rien;515;;1778-02-21;Aboulene;
+15;16;Benech Bichel;antoine;travailleur;St martin;jeanne miquel;rien;845;;1778-02-13;Larrieu;
+15;17;Benech bolhomme;pierre;travailleur;la beneche;françoise hermene;rien;1445;;1778-04-25;lacombe;les biens du mari non evalués
+15;18;Boissy jean;jean;brassier;castanede;jeanne cabos;615;rien;;1778-08-22;aboulenc;
+15;19;Barrau;françois;brassier;puilaroque;margte lajunie[?];400;rien;;1778-08-22;vaisse;Tag vielleicht 27
+15;20;Bernadou;jean;tisserand;Septfonds;anne besse;100;300;;1778-10-04;vaisse;
+15;21;Bourdoncle;jean;brassier;St laurents;rose alric;180;ne;;1778-10-08;vaisse;
+15;22;Bourbon[?];guillaume;serger;Septfonds;marie henriette bedé;rien;106:10;;1778-10-22;vaisse;Betrag überschrieben, vielleicht 105 Livres 10 Sous
+15;23;Bosc;jean pierre;travailleur;cairiech;margte vert;199:18;ne;;1778-12-29;lacombe;
+15;24;Bouissy;pierre;valet;St fleurien;antoinette taillade;210;ne;;1779-01-13;aboulenc;
+15;25;Boisset;Barthelemy;;;jeanne cavaillé;428;ne;;1779-01-21;Sol;letzte Ziffer verkleckst
+15;26;Boudou;jacques;laboureur;St Martin;marie lamontaye[?];ne;1500;;1779-01-30;larrieu;
+15;27;Bergines;jean;brassier;St vincents;antoinette debernard;ne;449;;1779-02-01;lacombe;
+15;28;Bezio;bernard;travailleur;St pierre de lherm;marie caminel;ne;426;;1779-02-03;lacombe;Betrag überschrieben, vielleicht 428
+15;29;Bessede;antoine;travailleur;alieres;jeanne coustillieres;ne;1436;;1779-02-02;gaillard;
+15;30;Bec;antoine;laboureur;moulets[?];marie longaigne;511:6;103:10;;1779-01-31;pujol;
+15;31;Benech jean;;brassier;lalande;antoinette valés[?];ne;340;;1779-03-13;Sol;
+15;32;Berger;antoine;journalier;cairac;marianne bessieres;ne;200;;1779-05-06;alauzet;
+15;33;Bonnefoy;jean;garçon tisserand;montalzat;quitterie miquel;260;624;;1779-05-09;Batut;
+15;34;Borrel;antoine;laboureur;perrelle[?];anne solomiac;rien;rien;;1779-06-02;Larrieu;
+15;35;Bedé;pierre;garçon meunier;;elizabeth augé;100;140;;1779-06-19;lacombe;Betrag überschrieben, vielleicht 150
+15;36;Benech;pierre;brassier;d'homené[?], St martin;jeanne riviere;rien;145;;1779-06-26;lacombe;in der Spalte „Mobilier“ 25
+15;37;[...];pierre;brassier;Servanac;marianne nouorgues;rien;200;;1779-10-08;Sol;in der Spalte „Mobilier“ 40
+16;1;Cassagnes caubin;Joseph[?];trafiquant;Caussade;antoinette gautier;2000;1030;;1750-01-06;lacombe de Caussade;emancipé par guill[...], in der Spalte „Mobilier“: argent
+16;2;Catusse;Guill.me;[...];Claux, paroisse de Septfons;[nicht genannt];600;600;;1750-01-12;miquel Cayriech;er: les Biens a luy donnés par perrette Catusse sa tante, sie: ceux a elle donnés par Etienne Bouissy son oncle, Mobilier 170, Renvoyé à la senechaussée a montauban
+16;3;Coulenson;francois;brassier;Servanac;;;;;1750-01-04;Sol Lavaurette;se prennent avec leurs droits, non evalués ni designés
+16;4;Cavalié bessard;Jean;valet meunier;Caussade;catherine cassan;299;499;;1750-01-07;Souliagou Caussade;en mobilier
+16;5;Cavalié;Jean;brassier;lentarenque;marie Caila;200;240;440;1750-01-14;gaillard à Septfons;
+16;6;Courpet;Jean;brassier;Ramié[?] de Caussade;jeanne Bec;120;280;400;1750-01-11;lacombe Caussade;
+16;7;Crabié;pierre;charpentier;Balze[?];antoinette verchai[?];250;315;565;1750-01-14;Lacombe;
+16;8;Cautecor[?];Blaize;brassier;Roubert;marie Delmas;450;nd;;1750-01-17;miquel Cayriech;
+16;9;Caissac;Mathieu;peigneur de laine;puilaroque;Jeanne Boudou;nd;250;;1750-01-21;miquel;
+16;10;Calvet;antoine;brassier;Belfort;marie valdigué;nd;740;;1750-01-21;miquel;
+16;11;Carbonel;thomas;tonnelier;Caussade;margte villeneuve;150;840;990;1750-02-01;delpech Caussade;
+16;12;Caors;Jean pierre;peigneur de laine;Septfons;margte Cubaines;260;100;360;1750-04-04;gaillard;
+16;13;Claris;Jean;cordonnier;Caussade;marie querte[?];115;255;370;1750-05-10;delpech Caussade;
+16;14;Couderc;antoine;brassier;Beneche;antoinette couderc;nd;740;;1750-06-07;lacombe;
+16;15;Cavalié;antoine;laboureur;mouilhac;antoinette bessiere;;;;1750-07-14;miquel;avec leurs droits, non evalués, avec augt reciproque de 200 l
+16;16;Couvrejou;antoine;brassier;pages;marie couronnet;ne;600;600;1750-09-12;miquel;
+16;17;Conducé;francois;brassier;Caussade;margte vidal;180;180;360;1750-12-13;lacombe;
+16;18;Caissac;antoine;brassier;puilaroque;jeanne orsinal[?];nd;220;;1750-12-30;miquel;beim Mann stand erst 220
+16;19;Cavalié soulage[?];Jean;laboureur;St martin;anne Riviere;1230;nd;;1751-01-03;gaillard;Jeanne Riviere donne a la future sa niece la moitié de ses Biens evalués 400 l
+16;20;Couderc;antoine;brassier;lapenche;margte molas;nd;460;;1751-01-12;miquel;
+16;21;Couronnes[?];Jean;laboureur;la barthe;catherine baile;nd;1880;;1751-01-16;miquel;
+16;22;Cabos;Jean;brassier;St Jullien;antoinette Lafargu[e];nd;670;;1751-01-24;lacombe;Name der Frau verkleckst
+16;23;[C]oustilleres;Jean pierre;laboureur;montpalach;marie Saux;2000;2000;4000;1751-01-23;gaillard;
+16;24;[Co]uderc;louis;brassier;doumere;Jeanne gairal;50;82;132;1751-02-06;gaillard;
+16;25;[Cas]telnau;pierre;brassier;Septfons;anne Montagne;280;300;580;1751-02-05;gaillard;
+16;26;[C]atusse;guillaume;laboureur;St martin;marie Robert;nd;1305;;1751-02-06;lacombe;
+16;27;[C]arbonel;pierre;valet de bo[...];conal[...];marie grezel;1100;840;1940;1751-05-24;delpech;
+16;28;[C]atusse;bernard;brassier;St martin;jeanne couderc;nd;456;;1751-07-04;lacombe;
+16;29;[Car]bonel;pierre;brassier;Rattié;Jeanne Roumeguié;36;60;96;1751-12-06;lacombe;
+16;30;[C]ouderc;pierre;brassier;Labeneche;cath. L[...]gueirne[?];90;120;210;1751-12-06;lacombe;
+17;1;Crantelle;pierre;cordonnier;Caussade;françoise chaubin;50;220;270;1751-12-09;Delpech;
+17;2;Courtés;guillaume;laboureur;moutech[?];françoise badet;ne;800;;1752-01-25;lacombe;
+17;3;Clemens;Raymond;brassier;labiasse;Elizabet poux;nd;380;;1752-01-28;lacombe;
+17;4;Calmettes;Sr pierre;marchand;Caussade;Jeanne Delpech;2050;600;;1752-05-04;Delpech;
+17;5;Citan;Jean;brassier;Caussade;Jeanne Boulet;90;100;190;1752-05-13;Souliagou;
+17;6;Cassagnes caubin;Joseph[?];trafiquant;Caussade;margte gerlié;nd;529;;1752-05-07;lacombe;wohl die zweite Ehe des Mannes von 16-1
+17;7;Carcuat;bernard;brassier;St martin;Jeanne Soulié;250;nd;;1752-06-04;lacombe;
+17;8;Courcieres;pierre;travailleur;alieres;françoise lacam;nd;1100;;1752-06-24;Vaisse;
+17;9;Cavalié;gregoire;brassier;fourx[?];jeanne loupiac;nd;165;;1752-08-02;Sol;
+17;10;Cavalié;antoine;tailleur d'habits;Caussade;anne cabaroque;nd;212;;1752-08-22;miquel;
+17;11;Couaray[?];Jean;brassier;Vaissof[...];marie moulet;nd;168;;1752-08-24;Vaisse;
+17;12;Cabos;pierre;charpentier;St Cirq;catherine laporte;90;40;130;1752-09-17;lacombe;
+17;13;Cavalié;Jean pierre;brassier;St martin;anne verdié;300;200;500;1752-09-23;Vaisse;
+17;14;Catusse;Jean;laboureur;St martin;marie coustilleres;nd;1930;;1752-10-15;lacombe;
+17;15;Cairac;antoine;brassier;vidal;margte linon;nd;390;;1752-10-11;miquel;
+17;16;Cavalié;Sr Joseph;marchand;Caussade;Jeanne gombeaud;1500;3000;4500;1752-10-18;delpech;bei der Frau steht „300“, nach der Summe sind es 3000
+17;17;Cavailhé;antoine;brassier;Septfons;Jeanne pages;100;400;;1752-11-27;gailhard;
+17;18;Cabanes;Samuel;tisserand;negrepelisse;Elizabeth Rey;80;200;;1752-12-01;Souliagou;geschrieben steht das Jahr 1776, der Platz in der Liste verlangt 1752
+17;19;Couderc;Louis;brassier;doumere;marie Segondat;100;250;;1753-01-19;gailhard;
+17;20;Calvet;geraud;brassier;puilaroque;marie gauzelle;rien;600;;1753-02-24;miquel;
+17;21;Catusse;Raymond;laboureur;moureous;Jeanne Turies;1015;rien;;1753-05-17;Lacombe;
+17;22;Calvet;Raymond;bourgeois;Caussade;Dem.lle françoise rigal;rien;2000;;1753-05-29;Delpech;beim Mann stand erst 2000
+17;23;Cavaillié;Pierre;brassier;St martin;antoinette delmas;360;630;;1753-09-23;Lacombe;geschrieben steht 1752, der Platz in der Liste verlangt 1753
+17;24;Caors;pierre Pierre;peigneur;Septfons;antoinette Laroque;rien;rien;;1753-09-23;Vaisse;
+17;25;Couderc;Pierre;brassier;les couderc;marie moureous;40;345;;1753-10-04;Lacombe;
+17;26;Caors;Pierre;peigneur;Septfons;Louise miquel;rien;515;;1753-10-08;Batut;
+17;27;Crantelle;Jean;brassier;russac;margte Burguieres;209;110;;1753-10-29;Batut;
+17;28;Crais Jean[?];Jean;brassier;larenga[...];marie vaissieres;100;46;;1753-11-10;Batut;
+17;29;Crabié;antoine;brassier;St martin;Jeanne Sauely[?];rien;330;;1753-12-30;Lacombe;
+17;30;Coustel;antoine;meunier;richard;Jeanne Seubes[?];508;408;;1754-01-19;Batut;
+17;31;Crosat;antoine;tisserand;lavaurette;jeanne Nouorgues;140;rien;;1754-01-19;miquel;
+17;32;[...]bere;Louis;brassier;St Projet;marguerite valdiguié;860;rien;;1754-01-24;miquel;Tag unsicher
+21;1;Courdesses;Guillaume;travailleur;St nazayre;marie pauliet[?];rien;160;;1767-05-16;Larrieu;Contenant donnation, Tag vielleicht 6
+21;2;Couderc;Pierre;brassier;la parre, St martin;françoise vaissieres;rien;620;;1767-05-10;Lacombe;
+21;3;Caussy;Etienne;boulanger;Sardos en gascongne;Catherine David;rien;420;;1767-06-09;Souliagou;
+21;4;Calvet;noble Louis;;montalzat;Dem.lle ursule de villeneuve;rien;2500;;1767-09-14;Larrieu;
+21;5;Cousteil;Jean;serger;St nazaire;Catherine Campmas;rien;150;;1767-09-20;alauzet;
+21;6;Capsal;michel;travailleur;St pierre de milhac;anne vernhes;rien;220;;1767-10-03;Souliagou;
+21;7;Cattusse;françois;laboureur;St Cirq;marie Latguié[?];2300;rien;;1768-01-28;gailhard;
+21;8;Cavaillié;Jean;travailleur;les granges;antoinette vinel[?];rien;850;;1768-04-09;Lacombe;
+21;9;Carcuat;antoine;travailleur;Cayrac;anne deystal[?];rien;550;;1768-04-21;Larrieu;
+21;10;Carbonnel;Pierre;brassier;puilaroque;marie Bonnal;rien;350;;1768-05-09;miquel;
+21;11;Couronnet;Pierre;travailleur;St alauzi;marie Jeanne miquel;rien;800;;1768-05-14;miquel;
+21;12;Coudy;Pierre;travailleur;montauban;anne Rouiou[?];rien;130;;1768-05-15;Larrieu;
+21;13;Constans;Jean;cordonnier;Réalville;Catherine veyres;95;164;;1768-06-04;alauzet;
+21;14;Carrieou[?];Pierre;tisserand;Réalville;antoinette Carbonnel;40;110;;1768-12-12;Lacombe;
+21;15;Cattusse;Jean;laboureur;lmespoulie[?];marie Costes;rien;1296;;1769-01-21;Batut;
+21;16;Cibiel;Sr Pierre;marchand;Caussade;Dem.lle Jeanne gerlié[?];rien;1690;;1769-02-05;Lacombe;
+21;17;Crais;Pierre;tisserand;Caussade;anne Tabarly;390;399;;1769-02-25;Lacombe;
+21;18;Cailliot;Jean;tisserand;Cayrac;françoise delpeyrou;rien;130;;1769-06-19;alauzet;
+21;19;Chabrielle;Bertrand;serger;St nazaire;margte gardes;rien;130;;1769-06-24;alauzet;Betrag vielleicht 230
+21;20;Contrasty;Jean;serrurier;albias;Elizabeth Coufinial;1000;1600;;1769-08-06;Larrieu;
+21;21;Clare St quintel[?];Pierre;maréchal ferrant;Caussade;anne Reval;200;530;;1769-08-26;Delpech;
+21;22;Cavaillié;Jean [L...];laboureur;St Jean de mazerac;Jeanne Cavaillié;rien;1400;;1770-01-29;Sol;
+21;23;Cadenne;Jean Louis;brassier;garlesque;Raymonde Bec;rien;1200;;1770-02-03;Vaisse;
+21;24;Caussanel;Pierre;tonnelier;St antonin;guillaumette Tabarly;rien;49;;1770-02-04;Vaisse;
+21;25;Coufinial;françois;charron;Réalville;Jeanne vernhes;rien;400;;1770-02-02;Larrieu;
+21;26;Cattusse;françois;serger;la beneche;Jeanne Soulié;1100;1110;;1770-02-06;Batut;Contenant Donnation, Tag vielleicht 16
+21;27;Cousteil;Jean;serger;St nazaire;antoinette Lafon;rien;300;;1770-02-11;alauzet;Betrag überschrieben
+21;28;Cayrac;Pierre;laboureur;Cattusse;marie Bede;rien;299;;1770-06-04;Lacombe;
+21;29;Costes;antoine;laboureur;faumeu[?];Cecille Lavernhe;rien;700;;1770-06-10;Larrieu;
+21;30;Courrejou;Jean;travailleur;St martin;anne Cattusse;rien;430;;1770-06-30;Larrieu;
+21;31;Corn;Jean;brassier;monteils;Jeanne massip;199;199;;1770-12-09;Lacombe;
+21;32;Carles;Jean;valet;pouzelgues;margte Soulié;rien;275;;1771-01-16;Batut;
+21;33;Carcuat;[...] Jean;laboureur;Réalville;marie vela[?];rien;1365;;1771-01-17;Larrieu;
+21;34;Cayla;Jean;laboureur;combettes;marguerite Lacoste;rien;1598;;1771-01-24;Vaisse;
+21;35;Coste;hugues;travailleur;Cere;Catherine Barthe;rien;rien;;1771-02-02;Larrieu;
+21;36;Costes;Sr françois;chirurgien;Septfons;Dem.lle Therese de villeneuve;999;rien;;1771-03-17;gailhard;
+21;37;Catusse;antoine;travailleur;guillemy;marie Prunes;rien;998;;1771-05-29;Vaisse;Betrag überschrieben, vielleicht 996 oder 968, Tag vielleicht 27
+21;38;Cavaillié;françois;tailleur de pierre;lavaurette;Elizabeth azam;rien;140;;1771-09-08;Sol;Betrag vielleicht 110

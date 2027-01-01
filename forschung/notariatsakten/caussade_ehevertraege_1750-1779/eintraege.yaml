@@ -1,20 +1,21 @@
 seite:
   id: EV1750
-  titel: "Eheverträge im Bezirk Caussade, 1750 bis 1774: Familien, die wir kennen"
+  titel: "Eheverträge im Bezirk Caussade, 1750 bis 1779: Familien, die wir kennen"
   ort: Caussade
   quellenart: "Verzeichnis der Eheverträge, geführt von der Steuerverwaltung (Contrôle des actes)"
   jahr: 1750
   sprache: Französisch
-  schreiber: "mindestens zwei Hände, Wechsel im Dezember 1752"
+  schreiber: "mehrere Hände"
   bilder: []
   archiv: "Archives départementales de Tarn-et-Garonne, Montauban"
-  signatur: "2 C 545, Bilder 2 bis 12 (Buchstaben A und B)"
+  signatur: "2 C 545, Bilder 2 bis 17 und 21 (Buchstaben A, B und Teile von C)"
   link: null
-  status: "ganz gelesen; hier nur neun ausgewählte Verträge, alle 356 Zeilen stehen in tabelle.md"
+  status: "ganz gelesen; hier nur fünfzehn ausgewählte Verträge, alle 557 Zeilen stehen in tabelle.md"
   bemerkungen:
-    - "**Was bringt das für die Familie Cabos?** Cabos-Männer stehen hier noch nicht: Die Liste ist nach den Ehemännern geordnet, und die Bilder enden im Buchstaben B. **Auf Bild 13 oder wenig später dürfte C beginnen.** Dort müsste Jean Cabos mit Jeanne Fournier stehen (3. Februar 1760, Notar Lacombe), mit dem Wert dessen, was beide mitbekamen."
-    - "**Der wichtigste Fund:** Der Kaufmann Jacques Boudet heiratet eine Jeanne Thuet. Sie bringt 16.000 Livres mit, doppelt so viel wie die nächste Frau in der Liste und gut fünfzigmal so viel wie eine übliche Braut (300 Livres). Damit ist die Verschwägerung der Boudet und der Thuet, die Catherine Lenglet 2019 erwähnt, in einer Quelle der Zeit belegt."
-    - "**Alle Verträge, die Auswertung und die Bilder:** [tabelle.md](tabelle.md), dazu [tabelle.csv](tabelle.csv) und `bild-02.jpg` bis `bild-12.jpg` in diesem Ordner. Die Originaldateien hießen `ad82_2_c_545_2.jpg` bis `ad82_2_c_545_12.jpg`."
+    - "**Was bringt das für die Familie Cabos?** Etiennes Bruder Jean ist noch nicht dabei. Sein Vertrag mit Jeanne Fournier ist vom 3. Februar 1760 (Notar Lacombe). Bild 17 endet im Januar 1754, Bild 21 beginnt im Mai 1767. **Er müsste also auf Bild 18, 19 oder 20 stehen**, und die fehlen noch."
+    - "**Vier andere Cabos sind gefunden:** ein Tagelöhner Jean (1751), ein Zimmermann Pierre (1752) und zwei Bräute, Marie (1771) und Jeanne (1778), beide mit Landarbeitern verheiratet. Dass sie mit dem Kaufmann Laurens verwandt waren, ist nicht belegt. Der Name war in der Gegend auch unter einfachen Leuten verbreitet."
+    - "**Der wichtigste Fund:** Der Kaufmann Jacques Boudet heiratet eine Jeanne Thuet. Sie bringt 16.000 Livres mit, doppelt so viel wie die nächste Frau in der Liste und gut fünfzigmal so viel wie eine Arbeiterbraut (300 Livres). Damit ist die Verschwägerung der Boudet und der Thuet, die Catherine Lenglet 2019 erwähnt, in einer Quelle der Zeit belegt."
+    - "**Alle Verträge, die Auswertung und die Bilder:** [tabelle.md](tabelle.md), dazu [tabelle.csv](tabelle.csv) und `bild-02.jpg` bis `bild-17.jpg` und `bild-21.jpg` in diesem Ordner. Die Originaldateien hießen `ad82_2_c_545_2.jpg` bis `ad82_2_c_545_17.jpg` und `ad82_2_c_545_21.jpg`."
     - "Der Name des Bezirks steht nicht auf den Bildern. Er folgt aus den Notaren: Lacombe, Delpech und Souliagou in Caussade, Miquel in Cayriech, Gailhard in Septfonds, Larrieu in Réalville, Sol in Lavaurette."
     - "**Nebenbefund zu Notar Lacombe:** Im Archivverzeichnis fehlt sein Band von Dezember 1760 bis Dezember 1762. Die Liste nennt neun Eheverträge aus dieser Zeit. Er hat also weitergearbeitet, der Band ist verlegt oder verloren."
 eintraege:
@@ -29,7 +30,7 @@ eintraege:
       Boudet, Sieur Jacques, Kaufmann aus Caussade | Jeanne Thuet | er 600, sie 16.000 Livres | 10. Februar 1764 | S. S. P. [ohne Notar] | Vertragsartikel mit privater Unterschrift
     anmerkungen:
       - "**Die höchste Mitgift der Liste.** Zum Vergleich: 1733 wurde das ganze Gut Campieu mit Mühle für 8.000 Livres verkauft, 1738 ein Haus eines Pierre Boudet für 300 ([Galabert und Boscus, S. 239](../../sekundaerquellen/1908_galabert-boscus/uebersetzung/06_der-fall-rochette.md))."
-      - "**Ohne Notar und spät gemeldet.** Der Vertrag ist vom Februar 1764, steht aber zwischen Verträgen vom November und Dezember 1766. Vermutlich erfuhr die Steuerverwaltung erst dann davon. [Schluss] Es ist der einzige private Vertrag unter 354."
+      - "**Ohne Notar und spät gemeldet.** Der Vertrag ist vom Februar 1764, steht aber zwischen Verträgen vom November und Dezember 1766. Vermutlich erfuhr die Steuerverwaltung erst dann davon. [Schluss] Es ist der einzige private Vertrag unter 553."
       - "Warum ohne Notar? Beide Familien waren protestantisch. Vielleicht wollten sie nichts Schriftliches über eine Trauung, die vor dem Staat nicht galt. [Hypothese] Nötig war das nicht: Jean Cabos und Jeanne Fournier schlossen 1760 einen Vertrag beim Notar und wurden trotzdem von einem Pastor getraut (S1760)."
       - "**Zwei Handelshäuser.** Um diese Zeit betrieben vier Brüder Boudet, darunter ein Jacques, eine Mühle, deren Mehl in Cap-Français verkauft wurde ([S. 255](../../sekundaerquellen/1908_galabert-boscus/uebersetzung/07_die-letzten-jahre-des-ancien-regime.md)). Dort saß der Kaufmann Jean Thuet. Ob dieser Jacques der Bräutigam ist, sagt die Liste nicht. [Hypothese]"
       - "**Welche Jeanne Thuet?** Bekannt sind zwei Töchter des Antoine und der Jeanne Fournier (getauft 1737 und 1740) und eine des Perückenmachers Jacques (getauft 1739). Auch eine Tochter oder Schwester des Kaufmanns Thomas Thuet ist möglich. Klären würden es nur die Eltern, und die nennt die Liste nicht."
@@ -47,7 +48,7 @@ eintraege:
     uebersetzung: |-
       Andrieu, Jean-Pierre, Arbeiter aus Saint-Vincent | Marie Cabos | er nichts, sie 380 Livres | 24. November 1771 | Notar Larrieu [Réalville]
     anmerkungen:
-      - "**Die einzige Cabos auf diesen Bildern.** Mann und Mitgift passen zu einer Familie von Landarbeitern, nicht zum Kaufmann Laurens Cabos. Möglich ist Marie, die Tochter des Landarbeiters Etienne Cabos in Boyse, die 1741 Patin war (C1741-197). Sie wäre dann aber schon etwa vierzig gewesen. [Hypothese]"
+      - "Mann und Mitgift passen zu einer Familie von Landarbeitern, nicht zum Kaufmann Laurens Cabos. Möglich ist Marie, die Tochter des Landarbeiters Etienne Cabos in Boyse, die 1741 Patin war (C1741-197). Sie wäre dann aber schon etwa vierzig gewesen. [Hypothese]"
       - "Sieben Wochen vorher hatte Etiennes Schwester Anne in Réalville geheiratet. Ihren Ehevertrag schrieb derselbe Notar Larrieu (R1771-4). Ihre Mitgift müsste in derselben Liste unter L stehen, bei Lacombe."
     personen:
       - {nr: 1, name: "Jean Pierre andrieu", vn: "Jean Pierre", nn: Andrieu, rolle: braeutigam, g: m, beruf: "travailleur (Arbeiter)", ort: Saint-Vincent, lebt: ja}
@@ -160,3 +161,100 @@ eintraege:
       - {nr: 1, name: "Pierre Bougrain", vn: Pierre, nn: Bougrain, rolle: braeutigam, g: m, beruf: "dragon (Dragoner im Regiment Bauffremont)", lebt: ja}
       - {nr: 2, name: "Elizabeth Theulieres", vn: Elisabeth, nn: Teulières, rolle: braut, g: w, lebt: ja}
       - {nr: 3, name: "Delpech", nn: Delpech, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}
+  - nr: 10
+    art: vertrag
+    datum: 1751-01-24
+    titel: "Jean Cabos, Tagelöhner, und Antoinette Lafargue, 670 Livres"
+    bild: [16]
+    original: |-
+      Cabos | Jean | brassier | S‹ain›t Jullien | antoinette Lafargu[e] | non Designé | 670 | 24 Janv‹i›er 1751 | lacombe
+    uebersetzung: |-
+      Cabos, Jean, Tagelöhner, Saint-Julien | Antoinette Lafargue | er nicht beziffert, sie 670 Livres | 24. Januar 1751 | Notar Lacombe
+    anmerkungen:
+      - "**Nicht Etiennes Bruder.** Der Bruder Jean war Kaufmann und heiratete 1760 Jeanne Fournier. Dieser Jean ist Tagelöhner in Saint-Julien."
+      - "Zehn Jahre vorher gab es in Boyse einen Jean Cabos, den Sohn des Landarbeiters Etienne (C1741-197). Er könnte es sein; Name und Stand passen, mehr wissen wir nicht. [Hypothese]"
+      - "670 Livres sind für diesen Stand viel. Die Frau eines Tagelöhners oder Arbeiters brachte meist um 300 Livres mit."
+      - "Der Name der Frau ist verkleckst. Der Anfang „Lafarg“ ist sicher, das Ende nicht."
+    personen:
+      - {nr: 1, name: "Jean Cabos", vn: Jean, nn: Cabos, rolle: braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: Saint-Julien, lebt: ja}
+      - {nr: 2, name: "antoinette Lafargu[e]", vn: Antoinette, nn: Lafargue, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "lacombe", vn: Antoine, nn: Lacombe, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}
+  - nr: 11
+    art: vertrag
+    datum: 1752-09-17
+    titel: "Pierre Cabos, Zimmermann, und Catherine Laporte, 40 Livres"
+    bild: [17]
+    original: |-
+      Cabos | pierre | charp‹enti›er | S‹ain›t Cirq | catherine laporte | 90 | 40 | 130 | 17 7bre 1752 | lacombe
+    uebersetzung: |-
+      Cabos, Pierre, Zimmermann, Saint-Cirq | Catherine Laporte | er 90, sie 40, zusammen 130 Livres | 17. September 1752 | Notar Lacombe
+    anmerkungen:
+      - "**Nicht Etiennes Bruder.** Der Bruder Pierre war 1752 erst vier Jahre alt (C1747-7). Auch der Weber und der Schuhmacher namens Pierre Cabos in Caussade haben andere Berufe."
+      - "130 Livres für beide zusammen: Das ist einer der kleineren Verträge der Liste."
+    personen:
+      - {nr: 1, name: "pierre Cabos", vn: Pierre, nn: Cabos, rolle: braeutigam, g: m, beruf: "charpentier (Zimmermann)", ort: Saint-Cirq, lebt: ja}
+      - {nr: 2, name: "catherine laporte", vn: Catherine, nn: Laporte, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "lacombe", vn: Antoine, nn: Lacombe, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}
+  - nr: 12
+    art: vertrag
+    datum: 1778-08-22
+    titel: "Jean Boissy und Jeanne Cabos"
+    bild: [15]
+    original: |-
+      Boissy jean | jean | bra‹ssie›r | castanede | jeanne cabos | 615 | rien | 22 aoust [1778] | aboulenc
+    uebersetzung: |-
+      Boissy, Jean, Tagelöhner, Castanède | Jeanne Cabos | er 615 Livres, sie nichts | 22. August 1778 | Notar Aboulenc
+    anmerkungen:
+      - "Auch diese Braut heiratet einen Tagelöhner. Dem Alter nach könnte sie eine Tochter des Jean Cabos von 1751 oder des Pierre von 1752 sein. Einen Beleg gibt es nicht. [Hypothese]"
+    personen:
+      - {nr: 1, name: "jean Boissy", vn: Jean, nn: Boissy, rolle: braeutigam, g: m, beruf: "brassier (Tagelöhner)", ort: Castanède, lebt: ja}
+      - {nr: 2, name: "jeanne cabos", vn: Jeanne, nn: Cabos, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "aboulenc", nn: Aboulenc, rolle: notar, g: m, beruf: "notaire (Notar)"}
+  - nr: 13
+    art: vertrag
+    datum: 1752-05-04
+    titel: "Pierre Calmettes, Kaufmann, und Jeanne Delpech, 600 Livres"
+    bild: [17]
+    original: |-
+      Calmettes | S‹ieu›r pierre | m‹archan›d | Caussade | Jeanne Delpech | 2050 | 600 | 4 may 1752 | Delpech
+    uebersetzung: |-
+      Calmettes, Sieur Pierre, Kaufmann, Caussade | Jeanne Delpech | er 2.050, sie 600 Livres | 4. Mai 1752 | Notar Delpech
+    anmerkungen:
+      - "**Vielleicht die Patin von Etiennes Bruder Pierre.** Bei dessen Taufe im November 1747 steht eine Demoiselle Jeanne Delpech Patin, die unterschreibt (C1747-7). Der Name ist aber häufig, und im Vertrag fehlt die Anrede Demoiselle. [Hypothese]"
+      - "Ein Kaufmann Pierre Calmettes heiratete schon 1737 Jeanne Prunières (C1737b-5). Ist es derselbe, war er 1752 Witwer. [Hypothese]"
+    personen:
+      - {nr: 1, name: "Sr pierre Calmettes", vn: Pierre, nn: Calmettes, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Jeanne Delpech", vn: Jeanne, nn: Delpech, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "Delpech", nn: Delpech, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}
+  - nr: 14
+    art: vertrag
+    datum: 1752-10-18
+    titel: "Joseph Cavalié, Kaufmann, und Jeanne Gombeaud, 3.000 Livres"
+    bild: [17]
+    original: |-
+      Cavalié | S‹ieu›r Joseph | m‹archan›d | Caussade | Jeanne gombeaud | 1500 | 300[0] | 4500 | 18 8bre 1752 | delpech
+    uebersetzung: |-
+      Cavalié, Sieur Joseph, Kaufmann, Caussade | Jeanne Gombeaud | er 1.500, sie 3.000, zusammen 4.500 Livres | 18. Oktober 1752 | Notar Delpech
+    anmerkungen:
+      - "Bei der Frau steht „300“. Die Summe 4.500 geht nur mit 3.000 auf."
+      - "Ein Vergleichswert für eine Kaufmannsheirat in Caussade, gut sieben Jahre vor der von Jean Cabos."
+    personen:
+      - {nr: 1, name: "Sr Joseph Cavalié", vn: Joseph, nn: Cavalié, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Jeanne gombeaud", vn: Jeanne, nn: Gombeaud, rolle: braut, g: w, lebt: ja}
+      - {nr: 3, name: "delpech", nn: Delpech, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}
+  - nr: 15
+    art: vertrag
+    datum: 1769-02-05
+    titel: "Pierre Cibiel, Kaufmann, und Jeanne Gerlié, 1.690 Livres"
+    bild: [21]
+    original: |-
+      Cibiel | S‹ieu›r Pierre | m‹archan›d | de Caussade | Dem‹oise›lle Jeanne gerlié[?] | Rien | 1690 | 5 fev‹rie›r 1769 | Lacombe
+    uebersetzung: |-
+      Cibiel, Sieur Pierre, Kaufmann aus Caussade | Demoiselle Jeanne Gerlié[?] | er nichts, sie 1.690 Livres | 5. Februar 1769 | Notar Lacombe
+    anmerkungen:
+      - "Gerlié hießen ein Tuchunternehmer und ein Jurist in Caussade und die zwei Pfarrer von Saint-Sernin, die 1761 Kugeln gegen die Protestanten gossen (S1908-28). Wessen Tochter Jeanne war, sagt die Liste nicht."
+      - "Mit den Bräuten von Besse (1.650) und Bayol (1.440) die dritte Kaufmannsheirat beim Notar Lacombe in derselben Größenordnung."
+    personen:
+      - {nr: 1, name: "Sr Pierre Cibiel", vn: Pierre, nn: Cibiel, rolle: braeutigam, g: m, beruf: "marchand (Kaufmann)", stand: Sieur, ort: Caussade, lebt: ja}
+      - {nr: 2, name: "Dem.lle Jeanne gerlié[?]", vn: Jeanne, nn: Gerlié, rolle: braut, g: w, stand: Demoiselle, lebt: ja}
+      - {nr: 3, name: "Lacombe", vn: Antoine, nn: Lacombe, rolle: notar, g: m, beruf: "notaire (Notar)", ort: Caussade}

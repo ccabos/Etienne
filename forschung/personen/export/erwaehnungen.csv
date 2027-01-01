@@ -7399,6 +7399,24 @@ EV1750-8.3,1755-09-20,vertrag,Caussade,Lacombe,Antoine,Lacombe,notar,m,,notaire 
 EV1750-9.1,1765-03-15,vertrag,Caussade,Pierre Bougrain,Pierre,Bougrain,braeutigam,m,,dragon (Dragoner im Regiment Bauffremont),,,,ja,sicher,,1695,1750,
 EV1750-9.2,1765-03-15,vertrag,Caussade,Elizabeth Theulieres,Elisabeth,Teulières,braut,w,,,,,,ja,sicher,,1705,1752,
 EV1750-9.3,1765-03-15,vertrag,Caussade,Delpech,,Delpech,notar,m,,notaire (Notar),,Caussade,,,sicher,,1680,1741,
+EV1750-10.1,1751-01-24,vertrag,Caussade,Jean Cabos,Jean,Cabos,braeutigam,m,,brassier (Tagelöhner),,Saint-Julien,,ja,sicher,,1681,1736,jean-cabos-tageloehner
+EV1750-10.2,1751-01-24,vertrag,Caussade,antoinette Lafargu[e],Antoinette,Lafargue,braut,w,,,,,,ja,sicher,,1691,1738,
+EV1750-10.3,1751-01-24,vertrag,Caussade,lacombe,Antoine,Lacombe,notar,m,,notaire (Notar),,Caussade,,,sicher,,1666,1727,antoine-lacombe
+EV1750-11.1,1752-09-17,vertrag,Caussade,pierre Cabos,Pierre,Cabos,braeutigam,m,,charpentier (Zimmermann),,Saint-Cirq,,ja,sicher,,1682,1737,pierre-cabos-zimmermann
+EV1750-11.2,1752-09-17,vertrag,Caussade,catherine laporte,Catherine,Laporte,braut,w,,,,,,ja,sicher,,1692,1739,
+EV1750-11.3,1752-09-17,vertrag,Caussade,lacombe,Antoine,Lacombe,notar,m,,notaire (Notar),,Caussade,,,sicher,,1667,1728,antoine-lacombe
+EV1750-12.1,1778-08-22,vertrag,Caussade,jean Boissy,Jean,Boissy,braeutigam,m,,brassier (Tagelöhner),,Castanède,,ja,sicher,,1708,1763,
+EV1750-12.2,1778-08-22,vertrag,Caussade,jeanne cabos,Jeanne,Cabos,braut,w,,,,,,ja,sicher,,1718,1765,jeanne-cabos-boissy
+EV1750-12.3,1778-08-22,vertrag,Caussade,aboulenc,,Aboulenc,notar,m,,notaire (Notar),,,,,sicher,,1693,1754,
+EV1750-13.1,1752-05-04,vertrag,Caussade,Sr pierre Calmettes,Pierre,Calmettes,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,,ja,sicher,,1682,1737,
+EV1750-13.2,1752-05-04,vertrag,Caussade,Jeanne Delpech,Jeanne,Delpech,braut,w,,,,,,ja,sicher,,1692,1739,
+EV1750-13.3,1752-05-04,vertrag,Caussade,Delpech,,Delpech,notar,m,,notaire (Notar),,Caussade,,,sicher,,1667,1728,
+EV1750-14.1,1752-10-18,vertrag,Caussade,Sr Joseph Cavalié,Joseph,Cavalié,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,,ja,sicher,,1682,1737,
+EV1750-14.2,1752-10-18,vertrag,Caussade,Jeanne gombeaud,Jeanne,Gombeaud,braut,w,,,,,,ja,sicher,,1692,1739,
+EV1750-14.3,1752-10-18,vertrag,Caussade,delpech,,Delpech,notar,m,,notaire (Notar),,Caussade,,,sicher,,1667,1728,
+EV1750-15.1,1769-02-05,vertrag,Caussade,Sr Pierre Cibiel,Pierre,Cibiel,braeutigam,m,,marchand (Kaufmann),Sieur,Caussade,,ja,sicher,,1699,1754,
+EV1750-15.2,1769-02-05,vertrag,Caussade,Dem.lle Jeanne gerlié[?],Jeanne,Gerlié,braut,w,,,Demoiselle,,,ja,sicher,,1709,1756,
+EV1750-15.3,1769-02-05,vertrag,Caussade,Lacombe,Antoine,Lacombe,notar,m,,notaire (Notar),,Caussade,,,sicher,,1684,1745,antoine-lacombe
 MS1755-0.1,1755-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Gerlié Curé,,Gerlié,priester,m,,curé (Pfarrer),,Saint-Sernin,ja,,sicher,,1667,1731,gerlie-francois
 MS1755-0.2,1755-01-01,amtspersonen,Saint-Sernin de Montevols (bei Caussade),Liausu commissaire,,Liausu,beamter,m,,juge royal et commissaire (königlicher Richter von Caussade und Kommissar),,Caussade,ja,,sicher,,1670,1731,raymond-liausu
 MS1755-1.1,1755-01-22,begraebnis,Saint-Sernin de Montevols (bei Caussade),Marie periès,Marie,Périé,verstorben,w,30,,,Gamarre (Réalville),,,sicher,Periès,1721,1729,

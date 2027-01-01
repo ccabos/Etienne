@@ -72,7 +72,7 @@ Dazu kommt der Sieur **Pierre Lhospital**, Bürger. Sein Sohn wird im April 1734
 
 - Im Februar 1733 durfte der Kaufmann Etienne Palmié aus La Rochelle das Gut **Campieu**, das Familiengrab und die Mühle an seinen Bruder Thomas verkaufen, einen Arzt in Caussade (S. 239). [Beleg]
 - 1731 heißt der Besitzer des Hofs in Saint-Sernin nur „bourgeois“, 1736 ist er Arzt. Dieselben Pächter blieben über 1733 hinaus. Das passt genau zu diesem Verkauf.
-- Der Hof ist also **wahrscheinlich Campieu**, und Campieu lag dann in dieser Pfarrei. [Schluss] Kein Eintrag nennt den Namen des Guts. Nachtrag: Dagegen könnte sprechen, dass der Müller Jean Barrau, 1755 Trauzeuge, in der Pfarrei Caussade wohnt; 1760 heißt ein Mann dieses Namens „Müller in Campieu“ ([EV1750-7](../notariatsakten/caussade_ehevertraege_1750-1774/lesefassung.md)).
+- Der Hof ist also **wahrscheinlich Campieu**, und Campieu lag dann in dieser Pfarrei. [Schluss] Kein Eintrag nennt den Namen des Guts. Nachtrag: Dagegen könnte sprechen, dass der Müller Jean Barrau, 1755 Trauzeuge, in der Pfarrei Caussade wohnt; 1760 heißt ein Mann dieses Namens „Müller in Campieu“ ([EV1750-7](../notariatsakten/caussade_ehevertraege_1750-1779/lesefassung.md)).
 
 ### Was daraus folgt
 

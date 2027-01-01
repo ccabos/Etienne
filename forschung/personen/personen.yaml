@@ -117,6 +117,9 @@ personen:
       - {id: C1742-95.7, sicherheit: sicher, grund: "Name, Amt und Unterschrift"}
       - {id: EV1750-3.3, sicherheit: sicher, grund: "Name, Amt und Zeit; seine Bände reichen von 1745 bis 1772"}
       - {id: EV1750-4.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-10.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-11.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-15.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
       - {id: EV1750-8.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
   thomas-thuet:
     name: "Thomas Thuet der Jüngere, Kaufmann"
@@ -7863,7 +7866,7 @@ personen:
     leben: "Ehevertrag 1764 mit dem Kaufmann Jacques Boudet"
     erwaehnungen:
       - {id: EV1750-1.2, sicherheit: sicher}
-    notiz: "Bringt 16.000 Livres mit, die höchste Mitgift unter 354 Verträgen. Ihre Eltern sind nicht genannt; welche der bekannten Jeanne Thuet sie ist, bleibt offen."
+    notiz: "Bringt 16.000 Livres mit, die höchste Mitgift unter 553 Verträgen. Ihre Eltern sind nicht genannt; welche der bekannten Jeanne Thuet sie ist, bleibt offen."
   jacques-boudet-kaufmann:
     name: "Jacques Boudet, Kaufmann"
     kreis: Kaufleute in Caussade
@@ -7878,6 +7881,27 @@ personen:
     erwaehnungen:
       - {id: EV1750-2.2, sicherheit: sicher}
     notiz: "Mitgift 380 Livres. Eine Verwandtschaft mit Laurens Cabos ist nicht belegt."
+  jean-cabos-tageloehner:
+    name: "Jean Cabos, Tagelöhner in Saint-Julien"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1751 mit Antoinette Lafargue"
+    erwaehnungen:
+      - {id: EV1750-10.1, sicherheit: sicher}
+    notiz: "Nicht Etiennes Bruder Jean, der Kaufmann war. Vielleicht der Jean Cabos aus Boyse."
+  pierre-cabos-zimmermann:
+    name: "Pierre Cabos, Zimmermann in Saint-Cirq"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1752 mit Catherine Laporte"
+    erwaehnungen:
+      - {id: EV1750-11.1, sicherheit: sicher}
+    notiz: "Nicht Etiennes Bruder Pierre, der 1747 geboren ist. Verwandtschaft mit Laurens Cabos nicht belegt."
+  jeanne-cabos-boissy:
+    name: "Jeanne Cabos, verh. Boissy"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1778 mit einem Tagelöhner aus Castanède"
+    erwaehnungen:
+      - {id: EV1750-12.2, sicherheit: sicher}
+    notiz: "Eltern nicht genannt. Nicht Jeanne Cabos, die Frau des Advokaten Teulières."
   marie-cabos-boyse:
     name: "Marie Cabos aus Boyse"
     kreis: Cabos in Caussade
@@ -8853,8 +8877,14 @@ vermutet:
 
   - {von: EV1750-1.1, art: "vielleicht derselbe wie", zu: C1742-92.1, grund: "gleicher Name, Kaufmannssohn in derselben Stadt; 1764 wäre er 21 gewesen"}
   - {von: EV1750-2.2, art: "vielleicht dieselbe wie", zu: C1741-197.5, grund: "gleicher Name, beide Male Landarbeiter; 1771 wäre sie etwa vierzig gewesen"}
+  - {von: EV1750-10.1, art: "vielleicht derselbe wie", zu: C1741-197.6, grund: "gleicher Name, beide Male Landarbeiter, zehn Jahre Abstand"}
+  - {von: EV1750-13.1, art: "vielleicht derselbe wie", zu: C1742-54.2, grund: "gleicher Name, beide Kaufleute in Caussade; er wäre dann 1752 Witwer gewesen"}
+  - {von: EV1750-13.2, art: "vielleicht dieselbe wie", zu: C1747-7.6, grund: "gleicher Name, fünf Jahre Abstand; der Name ist häufig"}
   - {von: EV1750-7.1, art: "vielleicht derselbe wie", zu: MS1755-7.10, grund: "gleicher Name und Beruf, fünf Jahre Abstand"}
 nicht_identisch:
+  - {a: EV1750-10.1, b: S1760-2.1, grund: "Der eine ist 1751 Tagelöhner, Etiennes Bruder ist Kaufmann und heiratet 1760."}
+  - {a: EV1750-11.1, b: C1747-7.1, grund: "Etiennes Bruder Pierre war 1752 vier Jahre alt."}
+  - {a: EV1750-12.2, b: C1737a-21.3, grund: "Die Frau des Advokaten Teulières heiratete vor 1737; die andere ist 1778 Braut."}
   - {a: B1771-3.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
   - {a: B1771-5.2, b: S1760-1.1, grund: "Etiennes Bruder Jean war von 1760 bis zu seinem Tod mit Jeanne Fournier verheiratet; der Pächter hat 1771 eine andere Frau."}
   - {a: C1737-11.10, b: C1737-22.2, grund: "Der eine ist Schuhmacher, der andere Weber."}

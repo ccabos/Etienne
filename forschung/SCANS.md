@@ -336,4 +336,12 @@ Diese Seiten stammen aus dem Buch. Welcher Film es war, ist nicht vermerkt.
 | Caussade | 5.12.1797 – 20.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier.jpg; bytegleich mit docs/images/1796-11-04-Tod Jean.jpg |
 | Caussade | 20.12.1797 – 29.12.1797 | [C1797](kirchenbuecher/caussade/1797-12_sterberegister/lesefassung.md) | docs/images/1760-02-03-Jean cabos jeanne Fournier2.jpg |
 
+## Notariatsakten
+
+Urkundenbände zählen oben nicht mit.
+
+| Signatur | Bilder | Anzahl | Was | Abschrift | Hochgeladen als |
+|---|---|---|---|---|---|
+| AD 82, 5 E 7515 | 143 bis 150 | 8 | Notar Demestre, Moissac, Mai 1661 (nicht Caussade, kein Cabos) | [Abschrift](notariatsakten/moissac_1661_demestre/lesefassung.md) | `ad82_5_e_7515_143.jpg bis ad82_5_e_7515_150.jpg` |
+
 Dokumente aus Stettin, Rotterdam und Berlin stehen nicht hier, sondern im [Quellenverzeichnis des Buchs](../docs/quellen.de.md).

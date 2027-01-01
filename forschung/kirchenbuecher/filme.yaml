@@ -1,5 +1,8 @@
 # Ancestry-Filme, aus denen Seiten erfasst sind. Daraus und aus den eintraege.yaml entsteht SCANS.md.
 # „gesucht“: Bilder, die weiterhelfen. Was davon schon erfasst ist, verschwindet in SCANS.md von selbst.
+# „notariat“: Urkundenbände. Sie stehen nur in SCANS.md, nicht in der Personendatenbank.
+notariat:
+  - {signatur: "AD 82, 5 E 7515", bilder: "143 bis 150", anzahl: 8, was: "Notar Demestre, Moissac, Mai 1661 (nicht Caussade, kein Cabos)", ordner: "notariatsakten/moissac_1661_demestre", original: "ad82_5_e_7515_143.jpg bis ad82_5_e_7515_150.jpg"}
 sammlung: 62342
 adresse: "https://www.ancestry.de/imageviewer/collections/62342/images/"
 filme:

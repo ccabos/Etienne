@@ -83,7 +83,7 @@ Entwurf für eine Anfrage beim Verein in Caussade, noch nicht verschickt:
 
 | Was | Wo |
 |---|---|
-| **Aufzeichnungen der Notare Lacombe** („Mémoires des Lacombe“): Stadtereignisse zwischen den Urkunden, 1755–1775. Eine Hinrichtung im Bildnis könnte dort vermerkt sein | Notariatsakten Caussade, 1908 im Notariat Granié; heute vermutlich Archives départementales de Tarn-et-Garonne |
+| **Aufzeichnungen der Notare Lacombe** („Mémoires des Lacombe“): Stadtereignisse zwischen den Urkunden, 1755–1775. Eine Hinrichtung im Bildnis könnte dort vermerkt sein | Notariatsakten Caussade, 1908 im Notariat Granié; heute vermutlich Archives départementales de Tarn-et-Garonne, Serie 5 E. Geprüft und nicht der richtige Band: [5 E 7515](../notariatsakten/moissac_1661_demestre/lesefassung.md) (Notar Demestre, Moissac, 1661) |
 | **Grundsteuerbuch („compoix“, „cadastre“) von Caussade, 18. Jahrhundert**: Besitz der Cabos, Lage des Pachthofs von 1734 | Stadtarchiv Caussade oder Archives départementales de Tarn-et-Garonne |
 | Aufsatz im [Bulletin 1907](https://gallica.bnf.fr/ark:/12148/bpt6k5663511j), Seiten vor 142 und nach 144 | Gallica |
 | O. de Grenier-Fajal, François Rochette et les trois frères de Grenier (1886): Dokumente zu den Verfolgten von 1761 | Gallica oder Bibliothek |

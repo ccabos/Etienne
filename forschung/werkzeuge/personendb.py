@@ -825,6 +825,8 @@ def scanliste(db):
             fehlt = bereiche(set(range(g["von"], g["bis"] + 1)) - da)
             if fehlt:
                 gesucht.append([film, ", ".join(bereich_text(*b) for b in fehlt), g["was"]])
+    notariat = [[n["signatur"], n["bilder"], n["anzahl"], n["was"], f"[Abschrift]({n['ordner']}/lesefassung.md)",
+                 f"`{n['original']}`"] for n in db.filme.get("notariat") or []]
     ohne = [[x["seite"]["ort"], zeitraum(x["tage"]), seite(x), x["bild"]["herkunft"]] for x in alle if not x["film"]]
     schreibe(db.basis / "SCANS.md", f"""# Welche Scans sind schon da?
 
@@ -850,6 +852,11 @@ Die Links führen zu Ancestry und gehen nur mit Zugang.
 Diese Seiten stammen aus dem Buch. Welcher Film es war, ist nicht vermerkt.
 
 {tabelle(["Ort", "Einträge vom", "Abschrift", "Herkunft"], ohne)}
+## Notariatsakten
+
+Urkundenbände zählen oben nicht mit.
+
+{tabelle(["Signatur", "Bilder", "Anzahl", "Was", "Abschrift", "Hochgeladen als"], notariat)}
 Dokumente aus Stettin, Rotterdam und Berlin stehen nicht hier, sondern im [Quellenverzeichnis des Buchs](../docs/quellen.de.md).
 """)
 

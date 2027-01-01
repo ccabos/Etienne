@@ -36,6 +36,7 @@ Dieser Ordner begleitet das Buch, gehört aber nicht dazu. Er wird weder auf der
 | [personen/berufe.md](personen/berufe.md) | Berufsstatistik für Caussade ab Januar 1737, entsteht bei jedem `bauen` neu |
 | [personen/netzwerk.md](personen/netzwerk.md) | Beziehungsdiagramm und Belege |
 | `kirchenbuecher/<ort>/<zeitraum>/` | Bild, `eintraege.yaml` (Daten) und `lesefassung.md` (lesbar) |
+| `notariatsakten/<ort>_<jahr>_<notar>/` | Urkunden von Notaren: Bilder, Abschrift und Übersetzung in `lesefassung.md`; bisher [Moissac 1661](notariatsakten/moissac_1661_demestre/lesefassung.md), ohne Bezug zur Familie |
 | `sekundaerquellen/` | Ausgewertete Aufsätze und Bücher; Auszüge, deren Original fehlt |
 | `eingang/` | Ablage für neue, noch unbearbeitete Bilder |
 

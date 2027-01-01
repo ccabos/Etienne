@@ -10,7 +10,7 @@
 | Kirchenbuch Caussade | Taufeintrag Etienne Cabos | 10. Juli 1737 |
 | Kirchenbuch Caussade | Taufeintrag Anne Cabos | 21. September 1742 |
 | Kirchenbuch Caussade | Taufeintrag Pierre Cabos | 1. November 1747 |
-| Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier (nur moderner Auszug) | 3. Februar 1760 |
+| Notar Lacombe, Caussade | Ehevertrag Jean Cabos und Jeanne Fournier (Wortlaut nur als moderner Auszug; in der Liste der Eheverträge belegt) | 3. oder 11. Februar 1760 |
 | Protestantisches Register Montauban (1757-1764) | Trauung Jean Cabos durch Pastor Lafond ("au Désert") | 8. Februar 1760 |
 | Kirchenregister Saint-Jean de Réalville | Heiratseintrag Anne Cabos und Pierre Lacombe (Eltern als "feus"/verstorben genannt) | 2. Oktober 1771 |
 | Zivilstandsregister Commune de Caussade | Sterbeeintrag Jeanne Fournier, Witwe von Jean Cabos (30 Frimaire An VI) | 20. Dezember 1797 |
@@ -30,7 +30,7 @@
 
 *Die Originale liegen in den [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). Die Bilder dieser Register stammen aus der Ancestry-Sammlung "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (Nr. 62342). Das Heft mit Etiennes Taufe trägt auf seiner letzten Seite die Signatur 6 E 037-5. Für die meisten anderen Bände ist die Signatur noch nicht festgestellt.*
 
-**Liste der Eheverträge.** Die Steuerverwaltung hielt im Bezirk Caussade fest, was Mann und Frau laut Vertrag mitbekamen. Dort steht auch der Vertrag von Jacques Boudet und Jeanne Thuet vom 10. Februar 1764. Archives départementales de Tarn-et-Garonne, 2 C 545, Januar 1750 bis Oktober 1779. Gelesen sind bisher die Männer mit A und B und ein Teil von C.
+**Liste der Eheverträge.** Die Steuerverwaltung hielt im Bezirk Caussade fest, was Mann und Frau laut Vertrag mitbekamen. Dort stehen auch die Verträge von Jean Cabos und Jeanne Fournier (11. Februar 1760) und von Jacques Boudet und Jeanne Thuet (10. Februar 1764). Archives départementales de Tarn-et-Garonne, 2 C 545, Januar 1750 bis Januar 1782. Gelesen sind bisher die Männer mit A, B und C; bei C fehlt ein Stück von Ende 1777 bis Anfang 1779.
 
 ### Preußen (Stettin)
 

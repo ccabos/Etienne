@@ -155,7 +155,7 @@ Dazu kam ein Sonderauftrag des Generalvikars.
 | Jahr | Brautpaar | Weg |
 |------|-----------|-----|
 | 1729 | Laurens Cabos und Marie Rey | katholisch, mit allen Auflagen |
-| 1760 | Jean Cabos und Jeanne Fournier | Vertrag beim Notar, dann Segen eines protestantischen Pastors |
+| 1760 | Jean Cabos und Jeanne Fournier | Vertrag beim Notar und Segen eines protestantischen Pastors |
 | 1771 | Anne Cabos und Pierre Lacombe | katholisch, mit Dispens des Bischofs |
 
 Der Vater fügte sich nach außen. Etiennes Bruder Jean tat es [1760](dokumente/hochzeit-jean-1760.md) nicht mehr. Die Schwester Anne heiratete [1771](dokumente/hochzeit-anne-1771.md) wieder in der Kirche.
@@ -270,9 +270,19 @@ Nach der Stadtgeschichte von 1908 heiratete auch eine Schwester des Berliner Wei
 
 *Die mittlere Zeile: "Jeanne Thuet", vom Mann 600 Livres, von ihr 16.000. Die Braut darüber hat 699 Livres, die darunter 260. Rechts steht "S. S. P.", "articles sous signature privée": ein privat unterschriebener Vertrag, ohne Notar.*
 
-Es ist der höchste Betrag unter den 553 Verträgen, die wir bisher gelesen haben, und doppelt so viel wie der zweithöchste. Bekam die Frau eines Tagelöhners etwas mit, waren es im Mittel 300 Livres, bei der Frau eines Bauern mit eigenem Gespann 1300. Für 16.000 Livres hätte man 1733 das Gut Campieu mit seiner Mühle zweimal kaufen können. Die beiden Schulmeister der Stadt hätten zusammen gut 53 Jahre dafür gearbeitet.
+Es ist der höchste Betrag unter den 817 Verträgen, die wir bisher gelesen haben. Die zweithöchste Mitgift, 10.240 Livres, brachte 1776 die Braut eines Advokaten aus Verfeil mit. Bekam die Frau eines Tagelöhners etwas mit, waren es im Mittel 300 Livres, bei der Frau eines Bauern mit eigenem Gespann 1300. Für 16.000 Livres hätte man 1733 das Gut Campieu mit seiner Mühle zweimal kaufen können. Die beiden Schulmeister der Stadt hätten zusammen gut 53 Jahre dafür gearbeitet.
 
-Woher das Geld kam und wer Jeannes Eltern waren, steht nicht in der Liste. Wahrscheinlich gehörte sie zu den Thuet, die mit Berlin und der Karibik handelten. Auch was Jeanne Fournier 1760 in die Ehe mit Etiennes Bruder Jean brachte, wissen wir noch nicht. Bei drei anderen Bräuten von Kaufleuten, deren Vertrag derselbe Notar Lacombe schrieb, waren es 1440 bis 1690 Livres.
+Woher das Geld kam und wer Jeannes Eltern waren, steht nicht in der Liste. Wahrscheinlich gehörte sie zu den Thuet, die mit Berlin und der Karibik handelten.
+
+**999 Livres für Jean.** In derselben Liste steht auch Etiennes Bruder:
+
+![Ehevertrag Jean Cabos und Jeanne Fournier 1760](images/ehevertrag-jean-cabos-1760.jpg)
+
+*Die mittlere Zeile: "Cabos, Sr Jean, md, de Caussade", Sieur Jean Cabos, Kaufmann aus Caussade, und "Demlle Jeanne fournié". Vom Mann 999 Livres, von der Frau "Rien", nichts. 11. Februar 1760, Notar Lacombe. Die drei Teile der Zeile sind hier zusammengerückt.*
+
+Die 999 Livres waren vermutlich der Wert der beiden Weizenfelder, die Laurens seinem Sohn gab. Das "Rien" täuscht. Nach einem [modernen Auszug des Vertrags](dokumente/hochzeit-jean-1760.md) kam von der Seite der Braut der Laden gegenüber der Markthalle, samt Waren. Die Liste nennt nur, was im Vertrag beziffert war.
+
+Zehn Männer namens Cabos stehen in der Liste. Die anderen sind Tagelöhner, Handwerker oder Bauern, soweit ihr Beruf dasteht, und ihre Verwandtschaft mit Etienne ist nicht belegt. Nur Jean heißt "Sieur" und ist Kaufmann.
 
 **Ein Pate in Berlin.** Am 1. November 1741 ließ der Arzt Thomas Palmié seinen Sohn Michel-Barthélemy taufen. Pate war ein Jean-Michel Palmié. Er war nicht da, ein anderer vertrat ihn:
 
@@ -434,7 +444,7 @@ Etienne lebte seit mindestens siebzehn Jahren im Ausland, als die Revolution sei
 ## Quellen und offene Fragen
 
 - **Kirchenbücher:** Caussade Januar 1737 bis Dezember 1742 und 1747; Réalville 1729-1731 und 1771; Saint-Sernin de Montevols 1731-1738, 1755 und 1787-1789; dazu einzelne Seiten aus Le Colombier und Bioule. Ziviles Sterberegister von Caussade 1797
-- **Liste der Eheverträge** im Bezirk Caussade, 1750-1779, geführt von der Steuerverwaltung: Archives départementales de Tarn-et-Garonne, 2 C 545. Gelesen sind bisher die Männer mit A und B und ein Teil von C. Das Mittel ist jeweils der Median, gerechnet ohne die Verträge, in denen bei der Frau "rien" (nichts) oder kein Betrag steht
+- **Liste der Eheverträge** im Bezirk Caussade, 1750-1782, geführt von der Steuerverwaltung: Archives départementales de Tarn-et-Garonne, 2 C 545. Gelesen sind bisher die Männer mit A, B und C; bei C fehlt ein Stück von Ende 1777 bis Anfang 1779. Das Mittel ist jeweils der Median, gerechnet ohne die Verträge, in denen bei der Frau "rien" (nichts) oder kein Betrag steht
 - **Firmin Galabert und Louis Boscus:** *La Ville de Caussade*, Montauban 1908, besonders S. 166, 181-188, 195-198, 204-206, 216-219, 225, 227-274, 282, 297-303, 311 und 321 ([Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k378588t)). Die Kapitel zum 17. und 18. Jahrhundert gibt es jetzt auch [auf Deutsch](https://github.com/ccabos/etienne/tree/main/forschung/sekundaerquellen/1908_galabert-boscus/uebersetzung). Beim Jahr 1744 ist die letzte Ziffer im Druck beschädigt; es passt, weil der 13. Dezember in diesem Jahrzehnt nur 1744 auf einen Sonntag fiel
 - **Anfrage des Pfarrers Feyt an die Sorbonne**, 1728, ediert von [Jean Donat](https://bibnum.savsa.net/files/original/4267/3660/Consultation_en_Sorbonne_sur_la_question_des_mariages_de_protestants.pdf)
 - **Catherine Lenglet:** *Protestants et catholiques à Caussade et à Saint-Antonin pendant la Révolution*, [2019](https://bibnum.savsa.net/files/original/89/96/A_Caussade_la_resurgence_des_antagonismes.pdf) (Einwohnerzahl, Geldanlagen in Saint-Domingue, Revolutionsjahre)

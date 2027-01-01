@@ -15,6 +15,7 @@
 
 **Zur Seite**
 
+- **Seit Januar 2027 bestätigt:** Die Liste der Steuerverwaltung nennt den Vertrag mit Namen, Stand, Notar und 999 Livres für Jean, aber unter dem 11. Februar 1760 statt dem 3. (EV1750-16).
 - Die beiden Bilder, die im Buch bis Dezember 2026 als diese Dokumente beschriftet waren, sind Seiten des Sterberegisters von 1797 (siehe C1797).
 
 *Zeichen: `[...]` unleserlich, `[wort?]` unsicher, `‹...›` aufgelöste Abkürzung, `{...}` gestrichen, `||` Seitenwechsel.*

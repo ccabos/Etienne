@@ -3,7 +3,7 @@
 # „notariat“: Notariatsakten und Verzeichnisse von Eheverträgen. Sie zählen in SCANS.md getrennt von den Kirchenbüchern.
 notariat:
   - {signatur: "AD 82, 5 E 7515", bilder: "143 bis 150", anzahl: 8, was: "Notar Demestre, Moissac, Mai 1661 (nicht Caussade, kein Cabos)", ordner: "notariatsakten/moissac_1661_demestre", original: "ad82_5_e_7515_143.jpg bis ad82_5_e_7515_150.jpg"}
-  - {signatur: "AD 82, 2 C 545", bilder: "2 bis 17, 21", anzahl: 17, was: "Liste aller Eheverträge im Bezirk Caussade 1750–1779, Ehemänner mit A, B und Teilen von C (C: 1750–1754 und 1767–1771)", ordner: "notariatsakten/caussade_ehevertraege_1750-1779", original: "ad82_2_c_545_2.jpg bis ad82_2_c_545_17.jpg, ad82_2_c_545_21.jpg"}
+  - {signatur: "AD 82, 2 C 545", bilder: "2 bis 29", anzahl: 28, was: "Liste aller Eheverträge im Bezirk Caussade 1750–1782, Ehemänner mit A, B und C. Die Datei von Bild 24 ist beschädigt und wird noch einmal gebraucht", ordner: "notariatsakten/caussade_ehevertraege_1750-1782", original: "ad82_2_c_545_2.jpg bis ad82_2_c_545_29.jpg"}
   - {signatur: "Archives nationales, ZZ/1/59", bilder: "3", anzahl: 1, was: "Lateinischer Kaufvertrag über ein Haus, wahrscheinlich in Cayriech bei Caussade, um 1480 (kein Cabos)", ordner: "notariatsakten/caussade_1479-1483_notar-unbekannt", original: "an_zz_1_59_3.jpg"}
 sammlung: 62342
 adresse: "https://www.ancestry.de/imageviewer/collections/62342/images/"

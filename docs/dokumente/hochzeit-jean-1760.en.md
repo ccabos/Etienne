@@ -1,13 +1,13 @@
 # Jean Cabos - Etienne's Brother (Marriage 1760)
 
 !!! warning "Corrected in December 2026"
-    The pictures on this page used to be labelled as the marriage contract of 1760, the Protestant register of 1760 and Jean's death certificate of 1796. They show none of these documents, but two pages of the civil death register of December 1797. The marriage contract and the wedding are known only from a modern extract. We have no death certificate for Jean.
+    The pictures on this page used to be labelled as the marriage contract of 1760, the Protestant register of 1760 and Jean's death certificate of 1796. They show none of these documents, but two pages of the civil death register of December 1797. The wording of the marriage contract and the wedding are known only from a modern extract. Since January 2027, however, the contract has also been found in a [list kept by the tax administration](#the-contract-in-the-tax-list). We have no death certificate for Jean.
 
 ## Document Information
 
 | Field | Value |
 |------|------|
-| **Marriage Contract** | February 3, 1760, Notary Lacombe, Caussade (modern extract) |
+| **Marriage Contract** | Notary Lacombe, Caussade: February 3, 1760 (modern extract) or February 11, 1760 (tax list) |
 | **Wedding** | February 8, 1760, Protestant register Montauban (modern extract) |
 | **Groom** | Jean Cabos, son of Laurent Cabos |
 | **Bride** | Jeanne Fournier |
@@ -79,15 +79,36 @@ This text is a modern extract. The originals in Caussade and Montauban have not 
 
 ---
 
+### The Contract in the Tax List
+
+The tax administration kept a list of all marriage contracts. Jean's is in it:
+
+![Jean Cabos and Jeanne Fournier in the list of marriage contracts](../images/ehevertrag-jean-cabos-1760.jpg){ loading=lazy }
+
+*The middle line, moved together from three parts (Archives départementales de Tarn-et-Garonne, 2 C 545, image 19).*
+
+> *"Cabos | Sr Jean | md | de Caussade | Demlle Jeanne fournié | 999 | Rien | 11 fevr 1760 | Lacombe"*
+
+> Cabos, Sieur Jean, merchant of Caussade. Demoiselle Jeanne Fournier. From the husband 999 livres, from the wife nothing. February 11, 1760, notary Lacombe.
+
+- **This documents the contract.** Names, place and notary agree with the extract, only the day does not.
+- **February 3 or 11?** The extract is surprised: "la date du mariage est le 8!" The exclamation mark fits February 11 better, because then the pastor would have married the couple three days before the contract. Only the original can decide.
+- **999 livres** is presumably the value of the two fields Laurens gave his son.
+- **"Rien" does not mean poor.** The list does not mention the shop and goods which, according to the extract, came from the bride's side. It only recorded what was given a figure.
+
+[→ The list in the Caussade chapter](../caussade.md)
+
+---
+
 ## What We Know About Jean
 
 | Fact | Details |
 |------|---------|
 | **Father** | Laurent Cabos (identical to Etienne's father) |
 | **Birth** | unknown; presumably about 1730, because his wife was born about 1730 |
-| **Marriage** | February 3/8, 1760 in Caussade |
+| **Marriage** | February 8, 1760, marriage contract February 3 or 11 |
 | **Wife** | Jeanne Fournier (about 1730 - 1797) |
-| **Occupation** | Merchant (marchand), according to his wife's death entry |
+| **Occupation** | Merchant (marchand), according to the tax list of 1760 and his wife's death entry of 1797 |
 | **Religion** | Protestant (wedding by Pastor Lafond) |
 | **Death** | before December 19, 1797 |
 
@@ -157,6 +178,7 @@ The **Lacombe** family also reappears: in 1771, Etienne's sister **Anne Cabos** 
 
 - **Death register of Caussade**: 30 Frimaire Year VI (December 20, 1797), Jeanne Fournier
 - **Marriage Contract**: Notary Lacombe, Caussade, February 3, 1760 (modern extract)
+- **List of marriage contracts** in the Caussade district: Archives départementales de Tarn-et-Garonne, 2 C 545, image 19, entry of February 11, 1760
 - **Protestant Register**: Montauban, 1757-1764, wedding February 8, 1760 (modern extract)
 - **"Cabos, marchand" 1795**: Firmin Galabert and Louis Boscus, *La Ville de Caussade*, 1908, p. 321
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)

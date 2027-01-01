@@ -11,7 +11,7 @@ class Ehevertraege(unittest.TestCase):
     def test_ehevertraege_tabelle_stimmt(self):
         zeilen = ev.lade()
         self.assertEqual(ev.pruefe(zeilen), [])
-        self.assertEqual((len(zeilen), sum(map(ev.zaehlt, zeilen))), (557, 553))
+        self.assertEqual((len(zeilen), sum(map(ev.zaehlt, zeilen))), (822, 817))
         with tempfile.TemporaryDirectory() as d:      # tabelle.md muss zur CSV passen
             for n in ("tabelle.csv", "einleitung.md"):
                 copy(ev.ORDNER / n, d)

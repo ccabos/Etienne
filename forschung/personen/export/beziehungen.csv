@@ -2646,8 +2646,22 @@ EV1750-13.3,Delpech,Notar,EV1750-13.1,Pierre Calmettes,zeugnis,EV1750-13
 EV1750-14.1,Joseph Cavalié,verheiratet,EV1750-14.2,Jeanne Gombeaud,ehe,EV1750-14
 EV1750-14.3,Delpech,Notar,EV1750-14.1,Joseph Cavalié,zeugnis,EV1750-14
 EV1750-15.1,Pierre Cibiel,verheiratet,EV1750-15.2,Jeanne Gerlié,ehe,EV1750-15
+EV1750-17.1,Bernard Cattusse,verheiratet,francoise-cabos-cattusse,"Françoise Cabos, verh. Cattusse",ehe,EV1750-17
+EV1750-18.1,Antoine Chaubin,vielleicht derselbe wie,C1738-16.1,Antoine Chaubin,beruf,EV1750-18
+EV1750-18.1,Antoine Chaubin,verheiratet,jeanne-cabos-chaubin,"Jeanne Cabos, verh. Chaubin",ehe,EV1750-18
+EV1750-18.3,Alauzet,Notar,EV1750-18.1,Antoine Chaubin,zeugnis,EV1750-18
 EV1750-2.1,Jean Pierre Andrieu,verheiratet,marie-cabos-andrieu,"Marie Cabos, verh. Andrieu",ehe,EV1750-2
 EV1750-2.3,Larrieu,Notar,EV1750-2.1,Jean Pierre Andrieu,zeugnis,EV1750-2
+EV1750-22.3,Batut,Notar,raymond-cabos-auty,"Raymond Cabos, Arbeiter in Auty",zeugnis,EV1750-22
+EV1750-23.3,Vaysse,Notar,jean-cabos-realville-1777,"Jean Cabos, Tagelöhner in Réalville",zeugnis,EV1750-23
+EV1750-24.3,Pujol,Notar,jean-cabos-lastours,Jean Cabos in Saint-Martin de Lastours,zeugnis,EV1750-24
+EV1750-25.3,Lacombe,Notar,etienne-cabos-bauer-1780,"Etienne Cabos, Bauer in der Pfarrei Caussade",zeugnis,EV1750-25
+EV1750-26.1,Jean Antoine Colard,verheiratet,EV1750-26.2,Jeanne Besse,ehe,EV1750-26
+EV1750-26.3,Lacombe,Notar,EV1750-26.1,Jean Antoine Colard,zeugnis,EV1750-26
+EV1750-26.4,Delpech,Notar,EV1750-26.1,Jean Antoine Colard,zeugnis,EV1750-26
+EV1750-27.1,Guillaume Cibiel,verheiratet,EV1750-27.2,Louise Fonsagrives,ehe,EV1750-27
+EV1750-28.1,Antoine Cornède,verheiratet,EV1750-28.2,Susanne Molinier,ehe,EV1750-28
+EV1750-28.3,Souliagou,Notar,EV1750-28.1,Antoine Cornède,zeugnis,EV1750-28
 EV1750-3.1,Antoine Besse,verheiratet (Person unsicher),jeanne-bayol,Jeanne Bayol,ehe,EV1750-3
 EV1750-4.1,Jean Bayol,verheiratet,EV1750-4.2,Marie Prévôt,ehe,EV1750-4
 EV1750-5.1,Jean,verheiratet,EV1750-5.2,Anne Pouchet,ehe,EV1750-5
@@ -3892,18 +3906,23 @@ antoine-lacombe,"Antoine Lacombe, königlicher Notar",Pate,C1741-169.1,Antoine L
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,C1741-74.1,Jean-Pierre Lacombe,familie,C1741-74
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,C1742-44.1,Pierre Aboulène,zeugnis,C1742-44
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-15.1,Pierre Cibiel,zeugnis,EV1750-15
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-17.1,Bernard Cattusse,zeugnis,EV1750-17
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-27.1,Guillaume Cibiel,zeugnis,EV1750-27
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-3.1,Antoine Besse,zeugnis,EV1750-3
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-4.1,Jean Bayol,zeugnis,EV1750-4
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,EV1750-8.1,Jean Benech,zeugnis,EV1750-8
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,arnaud-richard,"Arnaud Richard, Tagelöhner",zeugnis,C1739-82
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,geraud-lacombe-sohn,"Géraud Lacombe, Sohn des Notars",familie,C1742-146
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,jacques-lonjou,"Jacques Lonjou, Hufschmied",zeugnis,C1742-95
-antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,S1760-1
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos,Jean Cabos,zeugnis,EV1750-16 S1760-1
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos-boize,"Jean Cabos aus Boize, Tagelöhner",zeugnis,EV1750-20
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos-tageloehner,"Jean Cabos, Tagelöhner in Saint-Julien",zeugnis,EV1750-10
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,jean-cabos-weber,"Jean Cabos, Weber",zeugnis,EV1750-19
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,jean-rebellet,"Jean Rebellet, Weber",zeugnis,C1739-50
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,marie-lacombe-kind,Marie Lacombe (Kind),familie,C1738-47 C1738-57
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",verheiratet,marthe-lafon,"Marthe Lafon, verh. Lacombe",ehe,C1738-47 C1738-57 C1739-75 C1741-74 C1742-146 R1771-4
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Zeuge,pierre-brandouy,"Pierre Brandouy, Bürger",zeugnis,C1741-193
+antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,pierre-cabos-crantelle,"Pierre Cabos, Tagelöhner, verh. Crantelle",zeugnis,EV1750-21
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Notar,pierre-cabos-zimmermann,"Pierre Cabos, Zimmermann in Saint-Cirq",zeugnis,EV1750-11
 antoine-lacombe,"Antoine Lacombe, königlicher Notar",Vater,pierre-lacombe,Pierre Lacombe,familie,R1771-4
 antoine-lafargue,"Antoine Lafargue, Hutmacher",Vater,C1741-56.1,Marthe Lafargue,familie,C1741-56
@@ -4287,6 +4306,8 @@ elisabeth-salus,"Elisabeth Salus, verh. Vidalet",Mutter,C1738-154.1,Jean Vidalet
 elisabeth-salus,"Elisabeth Salus, verh. Vidalet",Mutter,jean-pierre-vidalet-kind,Jean-Pierre Vidalet (Kind),familie,C1739-112 C1739-96
 elisabeth-salus,"Elisabeth Salus, verh. Vidalet",Mutter,marie-jeanne-vidalet-kind,Marie-Jeanne Vidalet (Kind),familie,C1741-139 C1741-17
 elisabeth-venerailles,"Elisabeth Venerailles, verh. Doumerc",Mutter,marie-jeanne-doumerc-kind,Marie Jeanne Doumerc (Kind),familie,C1737a-80 C1737b-21
+etienne-cabos-bauer-1780,"Etienne Cabos, Bauer in der Pfarrei Caussade",verheiratet,EV1750-25.2,Elisabeth Prévôt,ehe,EV1750-25
+etienne-cabos-bauer-1780,"Etienne Cabos, Bauer in der Pfarrei Caussade",vielleicht Nachkomme,etienne-cabos-laboureur,"Etienne Cabos, Bauer",beruf,EV1750-25
 etienne-cabos-boyse,"Etienne Cabos, Landarbeiter in Boyse",Vater,C1741-126.1,Jean-Pierre Cabos,familie,C1741-126
 etienne-cabos-boyse,"Etienne Cabos, Landarbeiter in Boyse",Zeuge,C1741-180.1,Pierre Gibert,zeugnis,C1741-180
 etienne-cabos-boyse,"Etienne Cabos, Landarbeiter in Boyse",Zeuge,anne-cabos-boyse,Anne Cabos aus Boyse,zeugnis,C1741-136
@@ -4842,15 +4863,19 @@ jean-boye-hutmacher,"Jean Boyé, Hutmacher",Vater,jacques-boye,"Jacques Boyé, H
 jean-boye-hutmacher,"Jean Boyé, Hutmacher",Vater,marthe-boye,"Marthe Boyé, verh. Lafargue",familie,C1739-80
 jean-brandois,"Jean Brandois, Müller",verheiratet,francoise-ratie,"Françoise Ratié, verh. Brandois",ehe,C1737b-16 C1738-92
 jean-brandois,"Jean Brandois, Müller",Vater,marguerite-brandois-kind,Marguerite Brandois (Kind),familie,C1737b-16 C1738-92
-jean-cabos,Jean Cabos,verheiratet,jeanne-fournier,Jeanne Fournier,ehe,C1797-4 S1760-1 S1760-2
+jean-cabos,Jean Cabos,verheiratet,jeanne-fournier,Jeanne Fournier,ehe,C1797-4 EV1750-16 S1760-1 S1760-2
+jean-cabos-boize,"Jean Cabos aus Boize, Tagelöhner",verheiratet,EV1750-20.2,Marie Grimal,ehe,EV1750-20
+jean-cabos-boize,"Jean Cabos aus Boize, Tagelöhner",sehr wahrscheinlich derselbe wie,jean-cabos-boyse,Jean Cabos aus Boyse,beruf,EV1750-20
+jean-cabos-lastours,Jean Cabos in Saint-Martin de Lastours,verheiratet,EV1750-24.2,Jeanne Marty,ehe,EV1750-24
 jean-cabos-paechter,"Jean Cabos, Pächter bei Bioule",verheiratet,jeanne-sudre-cabos,"Jeanne Sudré, verh. Cabos",ehe,B1771-3 B1771-5
 jean-cabos-paechter,"Jean Cabos, Pächter bei Bioule",Vater,pierre-cabos-1771,"Pierre Cabos, Sohn des Pächters",familie,B1771-3 B1771-5
+jean-cabos-realville-1777,"Jean Cabos, Tagelöhner in Réalville",verheiratet,EV1750-23.2,Antoinette Marnières,ehe,EV1750-23
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Pate,R1730-22.1,Jean Loubradou,patenschaft,R1730-22
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Zeuge (Person unsicher),R1730-29.1,Pierre Anglas,zeugnis,R1730-29
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",Vater,R1730-54.1,Catherine Cabos,familie,R1730-54
 jean-cabos-sergeweber,"Jean Cabos, Sergeweber",verheiratet,anne-loubradou,Anne Loubradou,ehe,R1730-13 R1730-54
 jean-cabos-tageloehner,"Jean Cabos, Tagelöhner in Saint-Julien",verheiratet,EV1750-10.2,Antoinette Lafargue,ehe,EV1750-10
-jean-cabos-tageloehner,"Jean Cabos, Tagelöhner in Saint-Julien",vielleicht derselbe wie,jean-cabos-boyse,Jean Cabos aus Boyse,beruf,EV1750-10
+jean-cabos-weber,"Jean Cabos, Weber",verheiratet,EV1750-19.2,Anne Miramont,ehe,EV1750-19
 jean-cambou-realville,Jean Cambou,Vater,MS1737-6.1,Anne Cambou,familie,MS1737-6
 jean-cambou-realville,Jean Cambou,Vater,R1730-14.1,Suzanne Cambou,familie,R1730-14
 jean-cambou-realville,Jean Cambou,verheiratet,jeanne-burgeres-cambou,"Jeanne Burgères, verh. Cambou",ehe,MS1737-6 R1730-14
@@ -6303,6 +6328,7 @@ pierre-bouyssou,"Pierre Bouyssou, Schuhmacher",Vater,gabert-bouyssou-kind,Jean G
 pierre-bouyssou,"Pierre Bouyssou, Schuhmacher",verheiratet,petronille-grimal,"Pétronille Grimal, verh. Bouyssou",ehe,C1737a-2 C1738-60 C1739-22 C1739-33
 pierre-brandouy,"Pierre Brandouy, Bürger",Zeuge,joseph-delpech-sohn,"Joseph Delpech, Kaufmann, der Sohn",zeugnis,C1742-155
 pierre-brandouy,"Pierre Brandouy, Bürger",verheiratet,marguerite-fraysse,"Marguerite Frayssé, verh. Brandouy",ehe,C1741-193
+pierre-cabos-crantelle,"Pierre Cabos, Tagelöhner, verh. Crantelle",verheiratet,EV1750-21.2,Anne Crantelle,ehe,EV1750-21
 pierre-cabos-schuhmacher,"Pierre Cabos, Schuhmacher",Zeuge,C1737-11.1,Antoine Lugan,zeugnis,C1737-11
 pierre-cabos-schuhmacher,"Pierre Cabos, Schuhmacher",Pate,C1740-141.1,Pierre Fournié,patenschaft,C1740-141
 pierre-cabos-schuhmacher,"Pierre Cabos, Schuhmacher",Pate,C1740-179.1,Marie Veyrès,patenschaft,C1740-179
@@ -6600,6 +6626,7 @@ ponsian-longairou,"Ponsian Longairou, Bauer mit eigenem Gespann",verheiratet,mar
 raymond-brandouy,"Raymond Brandouy, Kaufmann",Vater,marie-brandouy,"Marie Brandouy, verh. Delpech",familie,C1742-155
 raymond-brandouy,"Raymond Brandouy, Kaufmann",verheiratet,marie-martin,"Marie Martin, verh. Brandouy",ehe,C1741-193 C1742-155
 raymond-brandouy,"Raymond Brandouy, Kaufmann",Vater,pierre-brandouy,"Pierre Brandouy, Bürger",familie,C1741-193
+raymond-cabos-auty,"Raymond Cabos, Arbeiter in Auty",verheiratet,EV1750-22.2,Marguerite Alard,ehe,EV1750-22
 raymond-cavalie,"Raymond Cavalié, Schmied",Vater,C1737b-31.1,Jeanne Cavalié,familie,C1737b-31
 raymond-cavalie,"Raymond Cavalié, Schmied",Vater,C1740-176.1,Jean Cavalié,familie,C1740-176
 raymond-cavalie,"Raymond Cavalié, Schmied",verheiratet,therese-veyres,"Thérèse Veyrès, verh. Cavalié",ehe,C1737b-31 C1740-176

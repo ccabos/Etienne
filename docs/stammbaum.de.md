@@ -132,7 +132,7 @@ graph TD
 #### 👦 Jean Cabos (~1730 - vor Dezember 1797)
 - **Geburt:** ca. 1730 (geschätzt)
 - **Tod:** vor dem 19. Dezember 1797, da war seine Frau Witwe (genannt wird der 4. November 1796, ohne Beleg)
-- **Hochzeit:** 3./8. Februar 1760 mit Jeanne Fournier
+- **Hochzeit:** 8. Februar 1760 (Ehevertrag am 3. oder 11. Februar) mit Jeanne Fournier
 - **Religion:** Protestantisch (Trauung "au Désert" durch Pastor Lafond)
 - **Beruf:** Kaufmann, vermutlich noch 1795 in Caussade
 

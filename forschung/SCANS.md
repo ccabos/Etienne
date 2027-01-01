@@ -343,7 +343,7 @@ Urkundenbände zählen oben nicht mit.
 | Signatur | Bilder | Anzahl | Was | Abschrift | Hochgeladen als |
 |---|---|---|---|---|---|
 | AD 82, 5 E 7515 | 143 bis 150 | 8 | Notar Demestre, Moissac, Mai 1661 (nicht Caussade, kein Cabos) | [Abschrift](notariatsakten/moissac_1661_demestre/lesefassung.md) | `ad82_5_e_7515_143.jpg bis ad82_5_e_7515_150.jpg` |
-| AD 82, 2 C 545 | 2 bis 17, 21 | 17 | Liste aller Eheverträge im Bezirk Caussade 1750–1779, Ehemänner mit A, B und Teilen von C (C: 1750–1754 und 1767–1771) | [Abschrift](notariatsakten/caussade_ehevertraege_1750-1779/lesefassung.md) | `ad82_2_c_545_2.jpg bis ad82_2_c_545_17.jpg, ad82_2_c_545_21.jpg` |
+| AD 82, 2 C 545 | 2 bis 29 | 28 | Liste aller Eheverträge im Bezirk Caussade 1750–1782, Ehemänner mit A, B und C. Die Datei von Bild 24 ist beschädigt und wird noch einmal gebraucht | [Abschrift](notariatsakten/caussade_ehevertraege_1750-1782/lesefassung.md) | `ad82_2_c_545_2.jpg bis ad82_2_c_545_29.jpg` |
 | Archives nationales, ZZ/1/59 | 3 | 1 | Lateinischer Kaufvertrag über ein Haus, wahrscheinlich in Cayriech bei Caussade, um 1480 (kein Cabos) | [Abschrift](notariatsakten/caussade_1479-1483_notar-unbekannt/lesefassung.md) | `an_zz_1_59_3.jpg` |
 
 Dokumente aus Stettin, Rotterdam und Berlin stehen nicht hier, sondern im [Quellenverzeichnis des Buchs](../docs/quellen.de.md).

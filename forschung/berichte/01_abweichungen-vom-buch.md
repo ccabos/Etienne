@@ -182,3 +182,14 @@ Außerdem stehen der Speisewirt, der Sattler, der Nadler und der Tapezierer jetz
 ## Die Braut von 1772
 
 Unter dem Bild der Stettiner Heirat stand „mit Frau Justine Maria Siercken“. Im Register steht „Jgfr“, also Jungfer. Eine Zeile darüber heißt eine Witwe dagegen „Frau“. Seit dem 31. Dezember 2026 steht im Buch „Jungfer“, deutsch und englisch.
+
+## Die Liste der Eheverträge, Buchstabe C (Januar 2027)
+
+| Im Buch stand | Jetzt | Grund |
+|---|---|---|
+| Ehevertrag Jean Cabos und Jeanne Fournier am 3. Februar 1760 | 3. oder 11. Februar | Der moderne Auszug nennt den 3., die Steuerliste den 11. (EV1750-16). Das Original entscheidet |
+| Die Mitgift der Jeanne Thuet ist „doppelt so viel wie die zweithöchste“ | gut anderthalbmal so viel | Auf Bild 23 steht eine von 10.240 Livres (EV1750-26) |
+| 553 Verträge, Männer mit A, B und ein Teil von C | 817 Verträge, Männer mit A, B und C | neue Bilder 18 bis 20 und 22 bis 29 |
+| Was Jeanne Fournier in die Ehe brachte, „wissen wir noch nicht“ | „Rien“, aber die Liste nennt nur, was beziffert wurde | EV1750-16 |
+
+Die Mittelwerte bleiben: 300 Livres für die Frau eines Tagelöhners, rund 1300 für die eines Bauern.

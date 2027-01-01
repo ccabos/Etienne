@@ -120,7 +120,7 @@ The godfather lives on Grenada in the Caribbean
 <div class="timeline-item right" style="margin-top: 10px;">
 <div class="timeline-year">1760</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-jean-1760/">Wedding Jean Cabos</a></div>
-<div class="timeline-location">February 3/8 - Caussade</div>
+<div class="timeline-location">February - Caussade</div>
 Brother Jean marries Jeanne Fournier.<br>
 Ceremony by Pastor Lafond (underground)
 </div>

@@ -57,6 +57,7 @@ personen:
     erwaehnungen:
       - {id: S1760-1.1, sicherheit: sicher}
       - {id: S1760-2.1, sicherheit: sicher}
+      - {id: EV1750-16.1, sicherheit: sicher, grund: "Name, Ehefrau, Beruf, Notar und Monat"}
       - {id: C1797-4.3, sicherheit: sicher, grund: "Ehefrau Jeanne Fournier, Kaufmann, Verwandtschaft Teulières"}
       - {id: S1908-13.2, sicherheit: möglich, grund: "„Cabos, marchand“ 1795 neben einem Fournier und einem Thuet; der Vorname fehlt, es kann auch Pierre sein"}
   bruder-effigie:
@@ -80,7 +81,7 @@ personen:
     leben: "1771 in Réalville"
     erwaehnungen:
       - {id: R1771-4.12, sicherheit: sicher}
-    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit einem Larrieu, vielleicht dem Notar Pierre, sollte in den Büchern von Réalville oder Caussade stehen. 1730 unterschreibt in Réalville umgekehrt eine Marianne Larrieu als „Larieu de cabos“. Dass es dieselbe Frau ist, die 41 Jahre später die Namen vertauscht, ist unwahrscheinlich, aber nicht ausgeschlossen."
+    notiz: "Schwester oder Tante der Anne. Ihre Heirat mit einem Larrieu, vielleicht dem Notar Pierre, sollte in den Büchern von Réalville oder Caussade stehen. 1730 unterschreibt in Réalville umgekehrt eine Marianne Larrieu als „Larieu de cabos“. Dass es dieselbe Frau ist, die 41 Jahre später die Namen vertauscht, ist unwahrscheinlich, aber nicht ausgeschlossen. **Hinweis aus einem Ancestry-Stammbaum (Januar 2027, Quelle noch offen):** eine Marthe Cabos, gestorben 1804, Frau eines Pierre Larrieu, mit Kindern von 1766 und 1767. Siehe Bericht 15."
   jeanne-fournier:
     name: Jeanne Fournier
     kreis: Fournier
@@ -88,6 +89,7 @@ personen:
     erwaehnungen:
       - {id: S1760-1.2, sicherheit: sicher}
       - {id: S1760-2.2, sicherheit: sicher}
+      - {id: EV1750-16.2, sicherheit: sicher, grund: "Name, Ehemann, Notar und Monat"}
       - {id: C1797-4.1, sicherheit: sicher, grund: "Name und Ehemann"}
   pierre-lacombe:
     name: Pierre Lacombe
@@ -121,6 +123,12 @@ personen:
       - {id: EV1750-11.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
       - {id: EV1750-15.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
       - {id: EV1750-8.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-16.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-17.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-19.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-20.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-21.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
+      - {id: EV1750-27.3, sicherheit: sicher, grund: "Name, Amt und Zeit"}
   thomas-thuet:
     name: "Thomas Thuet der Jüngere, Kaufmann"
     kreis: Thuet und Palmié
@@ -7866,7 +7874,7 @@ personen:
     leben: "Ehevertrag 1764 mit dem Kaufmann Jacques Boudet"
     erwaehnungen:
       - {id: EV1750-1.2, sicherheit: sicher}
-    notiz: "Bringt 16.000 Livres mit, die höchste Mitgift unter 553 Verträgen. Ihre Eltern sind nicht genannt; welche der bekannten Jeanne Thuet sie ist, bleibt offen."
+    notiz: "Bringt 16.000 Livres mit, die höchste Mitgift unter 817 Verträgen. Ihre Eltern sind nicht genannt; welche der bekannten Jeanne Thuet sie ist, bleibt offen."
   jacques-boudet-kaufmann:
     name: "Jacques Boudet, Kaufmann"
     kreis: Kaufleute in Caussade
@@ -7887,7 +7895,7 @@ personen:
     leben: "Ehevertrag 1751 mit Antoinette Lafargue"
     erwaehnungen:
       - {id: EV1750-10.1, sicherheit: sicher}
-    notiz: "Nicht Etiennes Bruder Jean, der Kaufmann war. Vielleicht der Jean Cabos aus Boyse."
+    notiz: "Nicht Etiennes Bruder Jean, der Kaufmann war."
   pierre-cabos-zimmermann:
     name: "Pierre Cabos, Zimmermann in Saint-Cirq"
     kreis: Cabos in Caussade
@@ -7902,6 +7910,69 @@ personen:
     erwaehnungen:
       - {id: EV1750-12.2, sicherheit: sicher}
     notiz: "Eltern nicht genannt. Nicht Jeanne Cabos, die Frau des Advokaten Teulières."
+  francoise-cabos-cattusse:
+    name: "Françoise Cabos, verh. Cattusse"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1760 mit einem Tagelöhner aus Peyras[?]"
+    erwaehnungen:
+      - {id: EV1750-17.2, sicherheit: sicher}
+    notiz: "Der Vertrag entstand neun Tage vor dem von Jean Cabos, beim selben Notar. Verwandtschaft nicht belegt."
+  jeanne-cabos-chaubin:
+    name: "Jeanne Cabos, verh. Chaubin"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1776 mit einem Schneider in Caussade"
+    erwaehnungen:
+      - {id: EV1750-18.2, sicherheit: sicher}
+    notiz: "Mitgift 100 Livres. Eltern nicht genannt."
+  jean-cabos-weber:
+    name: "Jean Cabos, Weber"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1757 mit Anne Miramont"
+    erwaehnungen:
+      - {id: EV1750-19.1, sicherheit: sicher}
+    notiz: "Verwandtschaft mit den Webern Cabos in Caussade und Réalville möglich, nicht belegt."
+  jean-cabos-boize:
+    name: "Jean Cabos aus Boize, Tagelöhner"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1758 mit Marie Grimal"
+    erwaehnungen:
+      - {id: EV1750-20.1, sicherheit: sicher}
+    notiz: "Sehr wahrscheinlich der Jean Cabos aus Boyse von 1741."
+  pierre-cabos-crantelle:
+    name: "Pierre Cabos, Tagelöhner, verh. Crantelle"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1763 mit Anne Crantelle"
+    erwaehnungen:
+      - {id: EV1750-21.1, sicherheit: sicher}
+    notiz: "Nicht Etiennes Bruder Pierre."
+  raymond-cabos-auty:
+    name: "Raymond Cabos, Arbeiter in Auty"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1774 mit Marguerite Alard"
+    erwaehnungen:
+      - {id: EV1750-22.1, sicherheit: sicher}
+    notiz: "Verwandtschaft nicht belegt."
+  jean-cabos-realville-1777:
+    name: "Jean Cabos, Tagelöhner in Réalville"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1777 mit Antoinette Marnières"
+    erwaehnungen:
+      - {id: EV1750-23.1, sicherheit: sicher}
+    notiz: "Vielleicht ein Nachkomme des Sergewebers Jean Cabos von 1730."
+  jean-cabos-lastours:
+    name: "Jean Cabos in Saint-Martin de Lastours"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1780 mit Jeanne Marty"
+    erwaehnungen:
+      - {id: EV1750-24.1, sicherheit: sicher}
+    notiz: "Beruf nicht genannt."
+  etienne-cabos-bauer-1780:
+    name: "Etienne Cabos, Bauer in der Pfarrei Caussade"
+    kreis: Cabos in Caussade
+    leben: "Ehevertrag 1780 mit Elisabeth Prévôt"
+    erwaehnungen:
+      - {id: EV1750-25.1, sicherheit: sicher}
+    notiz: "Namensvetter. Unser Etienne lebte damals in Rotterdam."
   marie-cabos-boyse:
     name: "Marie Cabos aus Boyse"
     kreis: Cabos in Caussade
@@ -8877,11 +8948,17 @@ vermutet:
 
   - {von: EV1750-1.1, art: "vielleicht derselbe wie", zu: C1742-92.1, grund: "gleicher Name, Kaufmannssohn in derselben Stadt; 1764 wäre er 21 gewesen"}
   - {von: EV1750-2.2, art: "vielleicht dieselbe wie", zu: C1741-197.5, grund: "gleicher Name, beide Male Landarbeiter; 1771 wäre sie etwa vierzig gewesen"}
-  - {von: EV1750-10.1, art: "vielleicht derselbe wie", zu: C1741-197.6, grund: "gleicher Name, beide Male Landarbeiter, zehn Jahre Abstand"}
+  - {von: EV1750-18.1, art: "vielleicht derselbe wie", zu: C1738-16.1, grund: "gleicher Name, dieselbe Stadt, Handwerkersohn; 1776 wäre er 37 gewesen"}
+  - {von: EV1750-20.1, art: "sehr wahrscheinlich derselbe wie", zu: C1741-197.6, grund: "gleicher Name, derselbe Weiler Boyse oder Boize, beide Male Landarbeiter"}
+  - {von: EV1750-25.1, art: "vielleicht Nachkomme", zu: C1737b-11.4, grund: "gleicher Name und Stand, dieselbe Pfarrei, 43 Jahre Abstand"}
   - {von: EV1750-13.1, art: "vielleicht derselbe wie", zu: C1742-54.2, grund: "gleicher Name, beide Kaufleute in Caussade; er wäre dann 1752 Witwer gewesen"}
   - {von: EV1750-13.2, art: "vielleicht dieselbe wie", zu: C1747-7.6, grund: "gleicher Name, fünf Jahre Abstand; der Name ist häufig"}
   - {von: EV1750-7.1, art: "vielleicht derselbe wie", zu: MS1755-7.10, grund: "gleicher Name und Beruf, fünf Jahre Abstand"}
 nicht_identisch:
+  - {a: EV1750-25.1, b: C1737-6.1, grund: "Unser Etienne war seit 1772 mit Justine Siercken verheiratet und lebte 1780 in Rotterdam."}
+  - {a: EV1750-21.1, b: C1747-7.1, grund: "Etiennes Bruder Pierre war im Mai 1763 fünfzehn Jahre alt; der andere ist Tagelöhner."}
+  - {a: EV1750-19.1, b: S1760-1.1, grund: "Der eine ist Weber und heiratet 1757 Anne Miramont, Etiennes Bruder ist Kaufmann."}
+  - {a: EV1750-20.1, b: S1760-1.1, grund: "Der eine ist Tagelöhner und heiratet 1758 Marie Grimal, Etiennes Bruder ist Kaufmann."}
   - {a: EV1750-10.1, b: S1760-2.1, grund: "Der eine ist 1751 Tagelöhner, Etiennes Bruder ist Kaufmann und heiratet 1760."}
   - {a: EV1750-11.1, b: C1747-7.1, grund: "Etiennes Bruder Pierre war 1752 vier Jahre alt."}
   - {a: EV1750-12.2, b: C1737a-21.3, grund: "Die Frau des Advokaten Teulières heiratete vor 1737; die andere ist 1778 Braut."}

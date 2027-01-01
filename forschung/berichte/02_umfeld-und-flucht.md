@@ -279,6 +279,6 @@ Die Quellen nennen keinen Grund, nur eine Andeutung: „motifs moins avouables�
 - Die Verfasser sind bei Jahreszahlen ungenau. Etienne war schon 1772 in Stettin, nicht erst „vers 1775“. Holland wurde 1795 von Frankreich besetzt, nicht 1791 oder 1792.
 - Wertungen wie „Abenteurer“ stammen von den Verfassern oder den Briefschreibern und sind keine Tatsachen.
 - Das Jahr 1729 der Heirat steht nicht auf der Seite, ist aber durch die Folgeseiten gesichert.
-- Der Ehevertrag von 1760 und die protestantische Trauung sind nur als moderner Auszug bekannt.
+- Was im Ehevertrag von 1760 steht, kennen wir nur aus einem modernen Auszug, ebenso die protestantische Trauung. Dass es den Vertrag gab, bestätigt seit Januar 2027 die Liste der Steuerverwaltung (EV1750-16), dort unter dem 11. statt dem 3. Februar.
 - Feyt schätzt 1728 die Hälfte der Stadt als protestantisch; Lenglet errechnet aus den Registern um 1780 höchstens 14 %. Beides kann stimmen, wenn viele nach außen katholisch lebten.
 - Einige Fachtexte waren nur über Suchauszüge zugänglich; sie sind oben gekennzeichnet.

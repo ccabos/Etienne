@@ -10,7 +10,7 @@
 | Kirchenbuch Caussade | Baptism record Etienne Cabos | July 10, 1737 |
 | Kirchenbuch Caussade | Baptism record Anne Cabos | September 21, 1742 |
 | Kirchenbuch Caussade | Baptism record Pierre Cabos | November 1, 1747 |
-| Notary Lacombe, Caussade | Marriage contract Jean Cabos and Jeanne Fournier (modern extract only) | February 3, 1760 |
+| Notary Lacombe, Caussade | Marriage contract Jean Cabos and Jeanne Fournier (wording only in a modern extract; documented in the list of marriage contracts) | February 3 or 11, 1760 |
 | Protestant register Montauban (1757-1764) | Wedding of Jean Cabos by Pastor Lafond ("au Désert") | February 8, 1760 |
 | Church register Saint-Jean de Réalville | Marriage record Anne Cabos and Pierre Lacombe (parents recorded as "feus"/deceased) | October 2, 1771 |
 | Civil register Commune de Caussade | Death record Jeanne Fournier, widow of Jean Cabos (30 Frimaire An VI) | December 20, 1797 |
@@ -30,7 +30,7 @@
 
 *The originals are held by the [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/). The images of these registers come from the Ancestry collection listed in German as "Tarn-et-Garonne, Frankreich, Geburts-, Heirats- und Sterberegister, 1750-1912" (no. 62342). The booklet with Etienne's baptism bears the shelfmark 6 E 037-5 on its last page. For most of the other volumes the shelfmark has not been established yet.*
 
-**List of marriage contracts.** In the Caussade district the tax administration recorded what husband and wife were given under their contract. The list includes the contract of Jacques Boudet and Jeanne Thuet of 10 February 1764. Archives départementales de Tarn-et-Garonne, 2 C 545, January 1750 to October 1779. So far the husbands with A and B and part of C have been read.
+**List of marriage contracts.** In the Caussade district the tax administration recorded what husband and wife were given under their contract. The list includes the contracts of Jean Cabos and Jeanne Fournier (11 February 1760) and of Jacques Boudet and Jeanne Thuet (10 February 1764). Archives départementales de Tarn-et-Garonne, 2 C 545, January 1750 to January 1782. So far the husbands with A, B and C have been read; for C a stretch from late 1777 to early 1779 is missing.
 
 ### Prussia (Stettin)
 

@@ -120,7 +120,7 @@ Der Pate lebt auf Grenada in der Karibik
 <div class="timeline-item right" style="margin-top: 10px;">
 <div class="timeline-year">1760</div>
 <div class="timeline-event">💒 <a href="../dokumente/hochzeit-jean-1760/">Hochzeit Jean Cabos</a></div>
-<div class="timeline-location">3./8. Februar - Caussade</div>
+<div class="timeline-location">Februar - Caussade</div>
 Bruder Jean heiratet Jeanne Fournier.<br>
 Trauung durch Pastor Lafond (im Untergrund)
 </div>

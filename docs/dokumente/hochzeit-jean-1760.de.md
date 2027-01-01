@@ -1,13 +1,13 @@
 # Jean Cabos - Etiennes Bruder (Hochzeit 1760)
 
 !!! warning "Berichtigt im Dezember 2026"
-    Die Bilder auf dieser Seite waren früher als Ehevertrag 1760, protestantisches Register 1760 und Sterbeurkunde von Jean 1796 beschriftet. Sie zeigen keines dieser Dokumente, sondern zwei Seiten des zivilen Sterberegisters vom Dezember 1797. Vom Ehevertrag und von der Trauung kennen wir nur einen modernen Auszug. Eine Sterbeurkunde von Jean liegt nicht vor.
+    Die Bilder auf dieser Seite waren früher als Ehevertrag 1760, protestantisches Register 1760 und Sterbeurkunde von Jean 1796 beschriftet. Sie zeigen keines dieser Dokumente, sondern zwei Seiten des zivilen Sterberegisters vom Dezember 1797. Den Wortlaut des Ehevertrags und die Trauung kennen wir nur aus einem modernen Auszug. Seit Januar 2027 ist der Vertrag aber auch in einer [Liste der Steuerverwaltung](#der-vertrag-in-der-steuerliste) gefunden. Eine Sterbeurkunde von Jean liegt nicht vor.
 
 ## Dokumentinformationen
 
 | Feld | Wert |
 |------|------|
-| **Ehevertrag** | 3. Februar 1760, Notar Lacombe, Caussade (moderner Auszug) |
+| **Ehevertrag** | Notar Lacombe, Caussade: 3. Februar 1760 (moderner Auszug) oder 11. Februar 1760 (Steuerliste) |
 | **Trauung** | 8. Februar 1760, protestantisches Register Montauban (moderner Auszug) |
 | **Bräutigam** | Jean Cabos, Sohn von Laurent Cabos |
 | **Braut** | Jeanne Fournier |
@@ -79,15 +79,36 @@ Dieser Text ist ein moderner Auszug. Die Originale in Caussade und Montauban sin
 
 ---
 
+### Der Vertrag in der Steuerliste
+
+Die Steuerverwaltung führte über alle Eheverträge eine Liste. Dort steht auch der von Jean:
+
+![Jean Cabos und Jeanne Fournier in der Liste der Eheverträge](../images/ehevertrag-jean-cabos-1760.jpg){ loading=lazy }
+
+*Die mittlere Zeile, aus drei Teilen zusammengerückt (Archives départementales de Tarn-et-Garonne, 2 C 545, Bild 19).*
+
+> *"Cabos | Sr Jean | md | de Caussade | Demlle Jeanne fournié | 999 | Rien | 11 fevr 1760 | Lacombe"*
+
+> Cabos, Sieur Jean, Kaufmann aus Caussade. Demoiselle Jeanne Fournier. Vom Mann 999 Livres, von der Frau nichts. 11. Februar 1760, Notar Lacombe.
+
+- **Damit ist der Vertrag belegt.** Namen, Ort und Notar stimmen mit dem Auszug überein, nur der Tag nicht.
+- **3. oder 11. Februar?** Der Auszug wundert sich: "la date du mariage est le 8!" Das Ausrufezeichen passt besser zum 11. Februar, denn dann hätte der Pastor das Paar drei Tage vor dem Vertrag getraut. Entscheiden kann es nur das Original.
+- **999 Livres** sind vermutlich der Wert der beiden Felder, die Laurens seinem Sohn gab.
+- **"Rien" heißt nicht arm.** Laden und Waren, die nach dem Auszug von der Seite der Braut kamen, nennt die Liste nicht. Sie hielt nur fest, was beziffert war.
+
+[→ Die Liste im Kapitel Caussade](../caussade.md)
+
+---
+
 ## Was wir über Jean wissen
 
 | Fakt | Details |
 |------|---------|
 | **Vater** | Laurent Cabos (identisch mit Etiennes Vater) |
 | **Geburt** | unbekannt; vermutlich um 1730, weil seine Frau um 1730 geboren wurde |
-| **Hochzeit** | 3./8. Februar 1760 in Caussade |
+| **Hochzeit** | 8. Februar 1760, Ehevertrag am 3. oder 11. Februar |
 | **Ehefrau** | Jeanne Fournier (um 1730 - 1797) |
-| **Beruf** | Kaufmann (marchand), so im Sterbeeintrag seiner Frau |
+| **Beruf** | Kaufmann (marchand), so 1760 in der Steuerliste und 1797 im Sterbeeintrag seiner Frau |
 | **Religion** | Protestant (Trauung durch Pastor Lafond) |
 | **Tod** | vor dem 19. Dezember 1797 |
 
@@ -157,6 +178,7 @@ Auch die Familie **Lacombe** taucht erneut auf: 1771 heiratete Etiennes Schweste
 
 - **Sterberegister Caussade**: 30 Frimaire An VI (20. Dezember 1797), Jeanne Fournier
 - **Ehevertrag**: Notar Lacombe, Caussade, 3. Februar 1760 (moderner Auszug)
+- **Liste der Eheverträge** im Bezirk Caussade: Archives départementales de Tarn-et-Garonne, 2 C 545, Bild 19, Eintrag vom 11. Februar 1760
 - **Protestantisches Register**: Montauban, 1757-1764, Trauung 8. Februar 1760 (moderner Auszug)
 - **"Cabos, marchand" 1795**: Firmin Galabert und Louis Boscus, *La Ville de Caussade*, 1908, S. 321
 - [Archives départementales de Tarn-et-Garonne](https://archivesdepartementales.ledepartement82.fr/)

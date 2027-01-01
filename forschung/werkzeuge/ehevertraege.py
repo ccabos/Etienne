@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 from statistics import median
 
-ORDNER = Path(__file__).resolve().parents[1] / "notariatsakten/caussade_ehevertraege_1750-1779"
+ORDNER = Path(__file__).resolve().parents[1] / "notariatsakten/caussade_ehevertraege_1750-1782"
 FELDER = ["bild", "zeile", "name", "vorname", "beruf", "ort", "frau", "er", "sie", "summe", "datum", "notar", "bemerkung"]
 GRUPPEN = ("Herren und Kaufleute", "Bauern und Pächter", "Handwerker, Müller, Wirte, kleine Händler",
            "Tagelöhner, Arbeiter, Knechte", "Übrige")
@@ -35,9 +35,9 @@ def livres(text):
 
 def gruppe(z):
     """Stand des Mannes. Wer „Sieur“, „Maître“ oder „noble“ heißt, zählt zur ersten Gruppe, auch als Handwerker."""
-    if re.match(r"(Sr|Me|noble) ", z["vorname"]) or re.match(r"bourgeois|marchand|praticien", z["beruf"]):
+    if re.match(r"(Sr|Me|noble) ", z["vorname"]) or re.match(r"bourgeois|marchand|praticien|avocat|procureur|négociant", z["beruf"]):
         return GRUPPEN[0]
-    if re.match(r"laboureur|métayer", z["beruf"]):
+    if re.match(r"laboureur|métayer|bordier", z["beruf"]):
         return GRUPPEN[1]
     if re.match(ARBEIT, z["beruf"]):
         return GRUPPEN[3]
@@ -105,7 +105,7 @@ def schreibe(ordner=ORDNER):
     vertraege = [z for z in zeilen if zaehlt(z)]
     groesste = sorted((z for z in vertraege if livres(z["sie"])), key=lambda z: -livres(z["sie"]))[:10]
     notare = Counter(re.sub(r" (à|fils|père|de|Lavaurette|Caussade|Cayriech|et) ?.*", "", z["notar"]).lower()
-                     .replace("gaillard", "gailhard").replace("vaysse", "vaisse")
+                     .replace("gaillard", "gailhard").replace("galhiard", "gailhard").replace("vaysse", "vaisse")
                      .replace("aboulene", "aboulenc") for z in vertraege if z["notar"] and z["notar"] != "[...]")
     teile = [(ordner / "einleitung.md").read_text("utf-8").rstrip(),
              "\n\n## Wie viel brachte eine Braut mit?\n",
